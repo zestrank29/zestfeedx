@@ -16,7 +16,2049 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 256,
+    title: `Injured Coetzee, Maphaka out of SA's white-ball series against Bangladesh`,
+    slug: `injured-coetzee-maphaka-out-of-sas-white-ball-series-against-bang-2026`,
+    original_title: `Injured Coetzee, Maphaka out of SA's white-ball series against Bangladesh`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:55:36Z`,
+    updated_at: `2026-11-28T22:55:36Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564291.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Injured Coetzee, Maphaka out of SA's white-ball series against Bangladesh`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The uncapped van Vuuren has been called up to the ODI squad, while Eathan Bosch and uncapped Basson have come into the T20I squad`,
+    content: `The uncapped van Vuuren has been called up to the ODI squad, while Eathan Bosch and uncapped Basson have come into the T20I squad
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564291.html?ex_cid=OTC-RSS)`,
+    title_en: `Injured Coetzee, Maphaka out of SA's white-ball series against Bangladesh`,
+    summary_en: `The uncapped van Vuuren has been called up to the ODI squad, while Eathan Bosch and uncapped Basson have come into the T20I squad`,
+    content_en: `The uncapped van Vuuren has been called up to the ODI squad, while Eathan Bosch and uncapped Basson have come into the T20I squad
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564291.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-256`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Official Squad Announcement`,
+    score_verified_at: `2026-11-29 04:25:36 IST`,
+    detected_at: `2026-11-28T22:55:35Z`,
+    verified_at: `2026-11-28T22:55:36Z`,
+    approved_at: `2026-11-28T22:55:36Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Injured Coetzee, Maphaka out of SA's white-ball series against Bangladesh.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 257,
+    title: `Banton 'pretty emotional' about England captaincy call-up`,
+    slug: `banton-pretty-emotional-about-england-captaincy-call-up-2026`,
+    original_title: `Banton 'pretty emotional' about England captaincy call-up`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:55:36Z`,
+    updated_at: `2026-11-28T22:55:36Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564216.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Banton 'pretty emotional' about England captaincy call-up`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `England batter "didn't know how to react" when coach Brendon McCullum confirmed he would lead his country in final T20I after Brook departure`,
+    content: `England batter "didn't know how to react" when coach Brendon McCullum confirmed he would lead his country in final T20I after Brook departure
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564216.html?ex_cid=OTC-RSS)`,
+    title_en: `Banton 'pretty emotional' about England captaincy call-up`,
+    summary_en: `England batter "didn't know how to react" when coach Brendon McCullum confirmed he would lead his country in final T20I after Brook departure`,
+    content_en: `England batter "didn't know how to react" when coach Brendon McCullum confirmed he would lead his country in final T20I after Brook departure
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564216.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-257`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-29 04:25:36 IST`,
+    detected_at: `2026-11-28T22:55:35Z`,
+    verified_at: `2026-11-28T22:55:36Z`,
+    approved_at: `2026-11-28T22:55:36Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Banton 'pretty emotional' about England captaincy call-up.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 240,
+    title: `ICMR Survey Reveals Widespread Vitamin B12 Deficiency Among Teenagers and Adults in India - The Indian Practitioner`,
+    slug: `icmr-survey-reveals-widespread-vitamin-b12-deficiency-among-teenagers-2026`,
+    original_title: `ICMR Survey Reveals Widespread Vitamin B12 Deficiency Among Teenagers and Adults in India - The Indian Practitioner`,
+    category: `health`,
+    topic: `nutrition`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:31Z`,
+    updated_at: `2026-11-28T22:54:31Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://theindianpractitioner.com/icmr-survey-reveals-widespread-vitamin-b12-deficiency-among-teenagers-and-adults-in-india/`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/icmr-survey-reveals-widespread-vitamin-b12-deficiency-among-teenagers-2026.jpg`,
+    image_alt: `ICMR Survey Reveals Widespread Vitamin B12 Deficiency Among Teenagers and Adults in India - The Indian Practitioner`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Nearly 66% of teenagers and 60% of adult men are affected, while the deficiency remains prevalent among pregnant and lactating women, according to a national survey.`,
+    content: `Nearly 66% of teenagers and 60% of adult men are affected, while the deficiency remains prevalent among pregnant and lactating women, according to a national survey.
+
+Vitamin B12 deficiency has emerged as a significant nutritional concern in India, affecting nearly two in three teenagers and six in every 10 adult men. A national survey conducted by the Indian Council of Medical Research (ICMR) between 2023 and 2025 has highlighted the widespread prevalence of this deficiency across different age groups.
+
+According to the survey, approximately 66% of teenagers, 60% of adult men, 55% of adult women and 63% of pregnant women have inadequate vitamin B12 levels.
+
+The findings also indicate that, in most age groups, vitamin B12 deficiency is more prevalent than iron deficiency.
+
+The survey identified adolescents aged 10–19 years as one of the most affected groups. Among teenagers, 66.1% of boys and 65.4% of girls had vitamin B12 deficiency.
+
+Similarly, the deficiency affected 63.1% of pregnant women and 60.4% of adult men aged 20–59 years. Among women aged 15–49 years, 57.4% had inadequate vitamin B12 levels. Meanwhile, the prevalence stood at 55.2% among adult women aged 20–59 years.
+
+Furthermore, more than half (51.8%) of lactating women were found to be deficient, highlighting the nutritional challenges faced by women during pregnancy and breastfeeding.
+
+The survey findings indicate that vitamin B12 deficiency extends beyond teenagers and adults, affecting younger children and older individuals as well.
+
+Approximately 46.5% of children aged 5–9 years and 37.3% of those aged 1–5 years had low vitamin B12 levels. Among individuals above 60 years, the deficiency affected 46.8% of men and 41.2% of women.
+
+These findings highlight the widespread nature of vitamin B12 deficiency across different stages of life.
+
+One of the significant observations from the survey was that vitamin B12 deficiency was considerably more common than iron deficiency in several population groups.
+
+Among adult men, 60.4% had vitamin B12 deficiency, compared with just 3.4% who had iron deficiency. Similarly, among teenage boys, 66.1% had vitamin B12 deficiency, while only 10% had iron deficiency.
+
+The survey also examined folate deficiency, another nutritional concern. However, its prevalence was considerably lower, affecting approximately 3–10% of people across different population groups.
+
+The survey also highlighted that vitamin B12 deficiency was common among individuals who did not have anaemia. This makes identifying the deficiency particularly important, as its presence may not always be accompanied by the commonly recognised signs of anaemia.
+
+According to public health expert and epidemiologist Chandrakant Lahariya, this is one of the most consequential findings of the Sampada survey.
+
+Vitamin B12 plays an essential role in red blood cell production, DNA synthesis and the proper functioning of the nervous system. Moreover, prolonged deficiency can lead to neurological complications and developmental difficulties.
+
+Experts have also highlighted the relationship between dietary habits and vitamin B12 deficiency.
+
+Tulika Seth, Professor of Haematology at AIIMS, New Delhi, explained that vitamin B12 is not naturally available in vegetables or fruits. People who consume dairy products can obtain some vitamin B12 through these sources. However, individuals following strict vegetarian diets may face a higher risk of deficiency.
+
+The findings underline the importance of nutritional awareness, early identification and appropriate interventions to address vitamin B12 deficiency across different age groups in India. As reported by thehindubusinessline.com, the findings also highlight the need to strengthen public health initiatives and improve awareness about the importance of adequate vitamin B12 intake and timely diagnosis.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://theindianpractitioner.com/icmr-survey-reveals-widespread-vitamin-b12-deficiency-among-teenagers-and-adults-in-india/)`,
+    title_en: `ICMR Survey Reveals Widespread Vitamin B12 Deficiency Among Teenagers and Adults in India - The Indian Practitioner`,
+    summary_en: `Nearly 66% of teenagers and 60% of adult men are affected, while the deficiency remains prevalent among pregnant and lactating women, according to a national survey.`,
+    content_en: `Nearly 66% of teenagers and 60% of adult men are affected, while the deficiency remains prevalent among pregnant and lactating women, according to a national survey.
+
+Vitamin B12 deficiency has emerged as a significant nutritional concern in India, affecting nearly two in three teenagers and six in every 10 adult men. A national survey conducted by the Indian Council of Medical Research (ICMR) between 2023 and 2025 has highlighted the widespread prevalence of this deficiency across different age groups.
+
+According to the survey, approximately 66% of teenagers, 60% of adult men, 55% of adult women and 63% of pregnant women have inadequate vitamin B12 levels.
+
+The findings also indicate that, in most age groups, vitamin B12 deficiency is more prevalent than iron deficiency.
+
+The survey identified adolescents aged 10–19 years as one of the most affected groups. Among teenagers, 66.1% of boys and 65.4% of girls had vitamin B12 deficiency.
+
+Similarly, the deficiency affected 63.1% of pregnant women and 60.4% of adult men aged 20–59 years. Among women aged 15–49 years, 57.4% had inadequate vitamin B12 levels. Meanwhile, the prevalence stood at 55.2% among adult women aged 20–59 years.
+
+Furthermore, more than half (51.8%) of lactating women were found to be deficient, highlighting the nutritional challenges faced by women during pregnancy and breastfeeding.
+
+The survey findings indicate that vitamin B12 deficiency extends beyond teenagers and adults, affecting younger children and older individuals as well.
+
+Approximately 46.5% of children aged 5–9 years and 37.3% of those aged 1–5 years had low vitamin B12 levels. Among individuals above 60 years, the deficiency affected 46.8% of men and 41.2% of women.
+
+These findings highlight the widespread nature of vitamin B12 deficiency across different stages of life.
+
+One of the significant observations from the survey was that vitamin B12 deficiency was considerably more common than iron deficiency in several population groups.
+
+Among adult men, 60.4% had vitamin B12 deficiency, compared with just 3.4% who had iron deficiency. Similarly, among teenage boys, 66.1% had vitamin B12 deficiency, while only 10% had iron deficiency.
+
+The survey also examined folate deficiency, another nutritional concern. However, its prevalence was considerably lower, affecting approximately 3–10% of people across different population groups.
+
+The survey also highlighted that vitamin B12 deficiency was common among individuals who did not have anaemia. This makes identifying the deficiency particularly important, as its presence may not always be accompanied by the commonly recognised signs of anaemia.
+
+According to public health expert and epidemiologist Chandrakant Lahariya, this is one of the most consequential findings of the Sampada survey.
+
+Vitamin B12 plays an essential role in red blood cell production, DNA synthesis and the proper functioning of the nervous system. Moreover, prolonged deficiency can lead to neurological complications and developmental difficulties.
+
+Experts have also highlighted the relationship between dietary habits and vitamin B12 deficiency.
+
+Tulika Seth, Professor of Haematology at AIIMS, New Delhi, explained that vitamin B12 is not naturally available in vegetables or fruits. People who consume dairy products can obtain some vitamin B12 through these sources. However, individuals following strict vegetarian diets may face a higher risk of deficiency.
+
+The findings underline the importance of nutritional awareness, early identification and appropriate interventions to address vitamin B12 deficiency across different age groups in India. As reported by thehindubusinessline.com, the findings also highlight the need to strengthen public health initiatives and improve awareness about the importance of adequate vitamin B12 intake and timely diagnosis.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://theindianpractitioner.com/icmr-survey-reveals-widespread-vitamin-b12-deficiency-among-teenagers-and-adults-in-india/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR Survey Reveals Widespread Vitamin B12 Deficiency Among Teenagers and Adults in India - The Indian Practitioner.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 241,
+    title: `रोज़मर्रा के सामान में छिपे रसायन, शरीर के हार्मोन सन्तुलन व स्वास्थ्य से खिलवाड़ - UN News`,
+    slug: `health-breaking-report-60162-241-2026`,
+    original_title: `रोज़मर्रा के सामान में छिपे रसायन, शरीर के हार्मोन सन्तुलन व स्वास्थ्य से खिलवाड़ - UN News`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:32Z`,
+    updated_at: `2026-11-28T22:54:32Z`,
+    source_name: `UN News`,
+    source_url: `https://news.un.org/hi/story/2026/11/1088865`,
+    source_courtesy: `Source: UN News`,
+    image_url: `/images/articles/health-breaking-report-60162-241-2026.jpg`,
+    image_alt: `रोज़मर्रा के सामान में छिपे रसायन, शरीर के हार्मोन सन्तुलन व स्वास्थ्य से खिलवाड़ - UN News`,
+    image_courtesy: `Image: UN News (External Source Attribution)`,
+    image_photographer: `UN News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `खिलौनों से लेकर सौन्दर्य प्रसाधनों (cosmetics) और खाना पकाने के बर्तनों तक, दैनिक जीवन में इस्तेमाल किए जाने वाले ऐसे सामानों में कुछ ऐसे रसायनों का इस्तेमाल किया जाता है जो मानव स्वास्थ्य और पर्यावरण पर गहरा असर डाल सकते हैं. यूएन एजेंसियो`,
+    content: `खिलौनों से लेकर सौन्दर्य प्रसाधनों (cosmetics) और खाना पकाने के बर्तनों तक, दैनिक जीवन में इस्तेमाल किए जाने वाले ऐसे सामानों में कुछ ऐसे रसायनों का इस्तेमाल किया जाता है जो मानव स्वास्थ्य और पर्यावरण पर गहरा असर डाल सकते हैं. यूएन एजेंसियों ने आगाह किया है कि ये केमिकल शारीरिक विकास और प्रजनन विकार समेत अन्य समस्याओं की वजह बन सकते हैं और इसलिए यह ज़रूरी है कि उपभोक्ताओं के लिए सुरक्षित उत्पाद ही सुनिश्चित किए जाएं.
+
+विश्व स्वास्थ्य संगठन ( WHO ) और यूएन पर्यावरण एजेंसी ( UNEP ) ने हाल ही में प्रकाशित अपनी एक नई रिपोर्ट, State of the Science of Endocrine Disrupting Chemicals 2026, में बताया कि ऐसे रसायन का इस्तेमाल व्यापक स्तर पर हो रहा है.
+
+यूएन पर्यावरण एजेंसी में वरिष्ठ अधिकारी शीला अग्रवाल-ख़ान के अनुसार, अब हमारे पास लगभग एक दशक की अवधि में जुटाए गए नए वैज्ञानिक प्रमाण हैं, जो दर्शाते हैं कि ये रसायन किस तरह लोगों और पर्यावरण को नुक़सान पहुँचा सकते हैं.
+
+एक नज़र, हमारे शरीर व पर्यावरण के लिए उपजने वाले जोखिमों और उनसे बचाव के उपायों पर:
+
+हमारे शरीर में Endocrine System (अन्तःस्रावी तंत्र) एक ऐसी प्रणाली है, जो विभिन्न प्रकार के हार्मोन बनाती है और उन्हें रक्त के माध्यम से शरीर के अलग-अलग अंगों तक पहुँचाती है. यह तंत्र शरीर के आकार व बनावट में वृद्धि, विकास, प्रजनन और चयापचय (metabolism) जैसी अहम प्रक्रियाओं को नियंत्रित करता है.
+
+इस प्रणाली में व्यवधान डालने वाले रसायन, हार्मोन के उत्पादन, उनके निकलने और प्रभावी होने की क्षमता को प्रभावित कर सकते हैं, जिससे स्वास्थ्य को दीर्घकालिक नुक़सान हो सकता है.
+
+ये रसायन भोजन, पेयजल, हवा, धूल और कुछ उपभोक्ता उत्पादों के सीधे सम्पर्क में आने से शरीर में प्रवेश कर सकते हैं.
+
+ये रसायन खाद्य पैकेजिंग, खाना पकाने के बर्तनों, सौन्दर्य प्रसाधनों, खिलौनों, कपड़ों, फ़र्नीचर और निर्माण सामग्री समेत रोज़मर्रा के अनेक उत्पादों में पाए जाते हैं.
+
+उदारण के लिए, कुछ प्लास्टिक उत्पादों व खिलौनों में 'बिसफ़ेनॉल' और 'फ़्थैलेट', खाद्य पैकेजिंग व कपड़ों में 'पॉलीफ़्लूरोएल्काइल' का इस्तेमाल किया जाता है, जबकि व्यक्तिगत देखभाल के उत्पादों में 'पैराबेन' प्रयुक्त होता है. इन रसायनों की मौजूदगी मात्र से कोई उत्पाद ख़तरनाक नहीं हो जाता है. स्वास्थ्य के लिए जोखिम अनेक कारकों पर निर्भर होता है, जैसे कि रसायन के प्रकार, उसके सम्पर्क में आने की मात्रा व उसकी अवधि.
+
+इन रसायनों के सम्पर्क में आना आम बात है. दुनिया भर में इस्तेमाल के लिए पंजीकृत साढ़े तीन लाख से अधिक रसायनों और रासायनिक मिश्रणों को पंजीकृत किया गया है, लेकिन इनमें से बहुत कम की जाँच यह पता लगाने के लिए की गई है कि वे शरीर की हार्मोन प्रणाली को प्रभावित करते हैं या नहीं.
+
+वैज्ञानिक शोध में इन रसायनों के सम्पर्क में आने की स्थिति को कई स्वास्थ्य समस्याओं से जोड़ा गया है:
+
+नए शोध में हृदय और गुर्दों पर भी इनके सम्भावित दुष्प्रभावों को लेकर चिन्ता जताई गई है.
+
+इनमें से कई बीमारियों के मामले इतनी तेज़ी से बढ़ रहे हैं कि इसकी वजह केवल आनुवंशिक कारक नहीं हो सकते. हालाँकि, इस बढ़ोत्तरी में इन रसायनों की कितनी भूमिका है, इसका सटीक आकलन अब भी मुश्किल है.
+
+बच्चों की शारीरिक वृद्धि, मस्तिष्क के विकास और यौन परिपक्वता में हार्मोन की अहम भूमिका होती है. इसलिए बच्चे इन रसायनों के प्रति अधिक सम्वेदनशील होते हैं.
+
+वयस्कों की तुलना में बच्चे अपने वज़न के अनुपात में अधिक भोजन, पानी और हवा ग्रहण करते हैं. खिलौने व अन्य वस्तुएँ मुँह में डालने से भी इन रसायनों के सम्पर्क में आने का जोखिम बढ़ता है. माँ के दूध और गर्भनाल के रक्त में भी इन रसायनों की मौजूदगी पाई गई है, जिससे स्पष्ट है कि जन्म से पहले ही इनका सम्पर्क शुरू हो सकता है.
+
+ये रसायन औद्योगिक प्रदूषण और अपशिष्ट जल (waste water) समेत विभिन्न माध्यमों से पर्यावरण में पहुँचते हैं.
+
+कुछ रसायन जल्दी विघटित हो जाते हैं, जबकि अन्य दशकों तक पर्यावरण में बने रह सकते हैं. इनमें से कुछ जीवों के ऊतकों में जमा होते हैं और खाद्य श्रृंखला में ऊपर जाने के साथ उनकी मात्रा बढ़ती जाती है. वैज्ञानिकों ने वन्यजीवों में नर-मादा अनुपात में बदलाव, प्रजनन सफलता में गिरावट और समागम, प्रवास व खान-पान के व्यवहार में परिवर्तन दर्ज किए हैं.
+
+कुछ रसायन हवा के ज़रिए हज़ारों किलोमीटर दूर तक फैल सकते हैं. यही वजह है कि आर्कटिक के वन्यजीवों में भी ऐसे प्रदूषक पाए गए हैं, जिनके मूल स्रोत वहाँ से हज़ारों किलोमीटर दूर हैं.
+
+अनुमान है कि इन रसायनों के सम्पर्क से स्वास्थ्य सेवाओं पर बढ़ते ख़र्च और उत्पादकता में गिरावट के कारण वैश्विक अर्थव्यवस्था को हर साल 1,100 अरब डॉलर से अधिक का नुक़सान होता है.
+
+रिपोर्ट के अनुसार, वास्तविक नुक़सान इससे कहीं अधिक हो सकता है, क्योंकि इस आकलन में कुछ ही रसायनों और स्वास्थ्य समस्याओं को शामिल किया गया है. पर्यावरणीय नुक़सान का आकलन और भी कठिन है, क्योंकि इसके दूरगामी असर खाद्य उत्पादन, जल की गुणवत्ता और अन्य प्राकृतिक संसाधनों पर पड़ सकते हैं.
+
+ख़तरनाक रसायनों के इस्तेमाल की नियामन व्यवस्था के लिए राष्ट्रीय क़ानून और अन्तरराष्ट्रीय समझौते मौजूद हैं. मगर हार्मोन प्रणाली को प्रभावित करने वाले इन रसायनों की पहचान के लिए कोई सर्वमान्य वैश्विक मानक नहीं है.
+
+अनेक रसायनों की पर्याप्त जाँच भी नहीं हुई है और विकासशील देशों में निगरानी की क्षमता भी सीमित है. यूएन पर्यावरण कार्यक्रम और विश्व स्वास्थ्य संगठन ने सख़्त नियमों, उत्पादों की बेहतर जाँच, पर्यावरणीय निगरानी और रसायनों के इस्तेमाल में अधिक पारदर्शिता पर ज़ोर दिया है.
+
+सामान के निर्माता इन अनावश्यक रसायनों को हटाकर ख़तरनाक पदार्थों की जगह सुरक्षित विकल्प अपना सकते हैं. हालांकि, यह सुनिश्चित किया जाना ज़रूरी है कि वैकल्पिक रसायन भी ऐसे ही जोखिम पैदा न करें.
+
+सीमा-पार प्रदूषण से निपटने और विकासशील देशों में जाँच व नियमन की क्षमता बढ़ाने के लिए अन्तरराष्ट्रीय सहयोग भी अहम है.
+
+अनेक उत्पादों के सुरक्षित विकल्प उपलब्ध हैं. कुछ ऐहतियाती क़दमों से भी इन रसायनों के सम्पर्क में आने का जोखिम कम किया जा सकता है:
+
+---
+
+**मूल स्रोत (Original Source):** [UN News](https://news.un.org/hi/story/2026/11/1088865)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `रोज़मर्रा के सामान में छिपे रसायन, शरीर के हार्मोन सन्तुलन व स्वास्थ्य से खिलवाड़ - UN News`,
+    summary_hi: `खिलौनों से लेकर सौन्दर्य प्रसाधनों (cosmetics) और खाना पकाने के बर्तनों तक, दैनिक जीवन में इस्तेमाल किए जाने वाले ऐसे सामानों में कुछ ऐसे रसायनों का इस्तेमाल किया जाता है जो मानव स्वास्थ्य और पर्यावरण पर गहरा असर डाल सकते हैं. यूएन एजेंसियो`,
+    content_hi: `खिलौनों से लेकर सौन्दर्य प्रसाधनों (cosmetics) और खाना पकाने के बर्तनों तक, दैनिक जीवन में इस्तेमाल किए जाने वाले ऐसे सामानों में कुछ ऐसे रसायनों का इस्तेमाल किया जाता है जो मानव स्वास्थ्य और पर्यावरण पर गहरा असर डाल सकते हैं. यूएन एजेंसियों ने आगाह किया है कि ये केमिकल शारीरिक विकास और प्रजनन विकार समेत अन्य समस्याओं की वजह बन सकते हैं और इसलिए यह ज़रूरी है कि उपभोक्ताओं के लिए सुरक्षित उत्पाद ही सुनिश्चित किए जाएं.
+
+विश्व स्वास्थ्य संगठन ( WHO ) और यूएन पर्यावरण एजेंसी ( UNEP ) ने हाल ही में प्रकाशित अपनी एक नई रिपोर्ट, State of the Science of Endocrine Disrupting Chemicals 2026, में बताया कि ऐसे रसायन का इस्तेमाल व्यापक स्तर पर हो रहा है.
+
+यूएन पर्यावरण एजेंसी में वरिष्ठ अधिकारी शीला अग्रवाल-ख़ान के अनुसार, अब हमारे पास लगभग एक दशक की अवधि में जुटाए गए नए वैज्ञानिक प्रमाण हैं, जो दर्शाते हैं कि ये रसायन किस तरह लोगों और पर्यावरण को नुक़सान पहुँचा सकते हैं.
+
+एक नज़र, हमारे शरीर व पर्यावरण के लिए उपजने वाले जोखिमों और उनसे बचाव के उपायों पर:
+
+हमारे शरीर में Endocrine System (अन्तःस्रावी तंत्र) एक ऐसी प्रणाली है, जो विभिन्न प्रकार के हार्मोन बनाती है और उन्हें रक्त के माध्यम से शरीर के अलग-अलग अंगों तक पहुँचाती है. यह तंत्र शरीर के आकार व बनावट में वृद्धि, विकास, प्रजनन और चयापचय (metabolism) जैसी अहम प्रक्रियाओं को नियंत्रित करता है.
+
+इस प्रणाली में व्यवधान डालने वाले रसायन, हार्मोन के उत्पादन, उनके निकलने और प्रभावी होने की क्षमता को प्रभावित कर सकते हैं, जिससे स्वास्थ्य को दीर्घकालिक नुक़सान हो सकता है.
+
+ये रसायन भोजन, पेयजल, हवा, धूल और कुछ उपभोक्ता उत्पादों के सीधे सम्पर्क में आने से शरीर में प्रवेश कर सकते हैं.
+
+ये रसायन खाद्य पैकेजिंग, खाना पकाने के बर्तनों, सौन्दर्य प्रसाधनों, खिलौनों, कपड़ों, फ़र्नीचर और निर्माण सामग्री समेत रोज़मर्रा के अनेक उत्पादों में पाए जाते हैं.
+
+उदारण के लिए, कुछ प्लास्टिक उत्पादों व खिलौनों में 'बिसफ़ेनॉल' और 'फ़्थैलेट', खाद्य पैकेजिंग व कपड़ों में 'पॉलीफ़्लूरोएल्काइल' का इस्तेमाल किया जाता है, जबकि व्यक्तिगत देखभाल के उत्पादों में 'पैराबेन' प्रयुक्त होता है. इन रसायनों की मौजूदगी मात्र से कोई उत्पाद ख़तरनाक नहीं हो जाता है. स्वास्थ्य के लिए जोखिम अनेक कारकों पर निर्भर होता है, जैसे कि रसायन के प्रकार, उसके सम्पर्क में आने की मात्रा व उसकी अवधि.
+
+इन रसायनों के सम्पर्क में आना आम बात है. दुनिया भर में इस्तेमाल के लिए पंजीकृत साढ़े तीन लाख से अधिक रसायनों और रासायनिक मिश्रणों को पंजीकृत किया गया है, लेकिन इनमें से बहुत कम की जाँच यह पता लगाने के लिए की गई है कि वे शरीर की हार्मोन प्रणाली को प्रभावित करते हैं या नहीं.
+
+वैज्ञानिक शोध में इन रसायनों के सम्पर्क में आने की स्थिति को कई स्वास्थ्य समस्याओं से जोड़ा गया है:
+
+नए शोध में हृदय और गुर्दों पर भी इनके सम्भावित दुष्प्रभावों को लेकर चिन्ता जताई गई है.
+
+इनमें से कई बीमारियों के मामले इतनी तेज़ी से बढ़ रहे हैं कि इसकी वजह केवल आनुवंशिक कारक नहीं हो सकते. हालाँकि, इस बढ़ोत्तरी में इन रसायनों की कितनी भूमिका है, इसका सटीक आकलन अब भी मुश्किल है.
+
+बच्चों की शारीरिक वृद्धि, मस्तिष्क के विकास और यौन परिपक्वता में हार्मोन की अहम भूमिका होती है. इसलिए बच्चे इन रसायनों के प्रति अधिक सम्वेदनशील होते हैं.
+
+वयस्कों की तुलना में बच्चे अपने वज़न के अनुपात में अधिक भोजन, पानी और हवा ग्रहण करते हैं. खिलौने व अन्य वस्तुएँ मुँह में डालने से भी इन रसायनों के सम्पर्क में आने का जोखिम बढ़ता है. माँ के दूध और गर्भनाल के रक्त में भी इन रसायनों की मौजूदगी पाई गई है, जिससे स्पष्ट है कि जन्म से पहले ही इनका सम्पर्क शुरू हो सकता है.
+
+ये रसायन औद्योगिक प्रदूषण और अपशिष्ट जल (waste water) समेत विभिन्न माध्यमों से पर्यावरण में पहुँचते हैं.
+
+कुछ रसायन जल्दी विघटित हो जाते हैं, जबकि अन्य दशकों तक पर्यावरण में बने रह सकते हैं. इनमें से कुछ जीवों के ऊतकों में जमा होते हैं और खाद्य श्रृंखला में ऊपर जाने के साथ उनकी मात्रा बढ़ती जाती है. वैज्ञानिकों ने वन्यजीवों में नर-मादा अनुपात में बदलाव, प्रजनन सफलता में गिरावट और समागम, प्रवास व खान-पान के व्यवहार में परिवर्तन दर्ज किए हैं.
+
+कुछ रसायन हवा के ज़रिए हज़ारों किलोमीटर दूर तक फैल सकते हैं. यही वजह है कि आर्कटिक के वन्यजीवों में भी ऐसे प्रदूषक पाए गए हैं, जिनके मूल स्रोत वहाँ से हज़ारों किलोमीटर दूर हैं.
+
+अनुमान है कि इन रसायनों के सम्पर्क से स्वास्थ्य सेवाओं पर बढ़ते ख़र्च और उत्पादकता में गिरावट के कारण वैश्विक अर्थव्यवस्था को हर साल 1,100 अरब डॉलर से अधिक का नुक़सान होता है.
+
+रिपोर्ट के अनुसार, वास्तविक नुक़सान इससे कहीं अधिक हो सकता है, क्योंकि इस आकलन में कुछ ही रसायनों और स्वास्थ्य समस्याओं को शामिल किया गया है. पर्यावरणीय नुक़सान का आकलन और भी कठिन है, क्योंकि इसके दूरगामी असर खाद्य उत्पादन, जल की गुणवत्ता और अन्य प्राकृतिक संसाधनों पर पड़ सकते हैं.
+
+ख़तरनाक रसायनों के इस्तेमाल की नियामन व्यवस्था के लिए राष्ट्रीय क़ानून और अन्तरराष्ट्रीय समझौते मौजूद हैं. मगर हार्मोन प्रणाली को प्रभावित करने वाले इन रसायनों की पहचान के लिए कोई सर्वमान्य वैश्विक मानक नहीं है.
+
+अनेक रसायनों की पर्याप्त जाँच भी नहीं हुई है और विकासशील देशों में निगरानी की क्षमता भी सीमित है. यूएन पर्यावरण कार्यक्रम और विश्व स्वास्थ्य संगठन ने सख़्त नियमों, उत्पादों की बेहतर जाँच, पर्यावरणीय निगरानी और रसायनों के इस्तेमाल में अधिक पारदर्शिता पर ज़ोर दिया है.
+
+सामान के निर्माता इन अनावश्यक रसायनों को हटाकर ख़तरनाक पदार्थों की जगह सुरक्षित विकल्प अपना सकते हैं. हालांकि, यह सुनिश्चित किया जाना ज़रूरी है कि वैकल्पिक रसायन भी ऐसे ही जोखिम पैदा न करें.
+
+सीमा-पार प्रदूषण से निपटने और विकासशील देशों में जाँच व नियमन की क्षमता बढ़ाने के लिए अन्तरराष्ट्रीय सहयोग भी अहम है.
+
+अनेक उत्पादों के सुरक्षित विकल्प उपलब्ध हैं. कुछ ऐहतियाती क़दमों से भी इन रसायनों के सम्पर्क में आने का जोखिम कम किया जा सकता है:
+
+---
+
+**मूल स्रोत (Original Source):** [UN News](https://news.un.org/hi/story/2026/11/1088865)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट UN News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक रोज़मर्रा के सामान में छिपे रसायन, शरीर के हार्मोन सन्तुलन व स्वास्थ्य से खिलवाड़ - UN News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `UN News`,
+  },
+  {
+    id: 242,
+    title: `Delimitation Bill highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal`,
+    slug: `delimitation-bill-highlights-the-number-850-represents-murder-of-democ-2026`,
+    original_title: `Delimitation Bill highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:34Z`,
+    updated_at: `2026-11-28T22:54:34Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/delimitation-bill-highlights-the-number-850-represents-murder-of-democ-2026.jpg`,
+    image_alt: `Delimitation Bill highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `You don’t have any Active Subscription.`,
+    content: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 28, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### Rahul Gandhi alleged that the move to bring the bill is the new way of the BJP to change the foundation of this country
+
+Updated - November 28, 2026 11:16 pm IST
+
+Leader of Opposition Rahul Gandhi addresses media at the party headquarters in New Delhi. 
+                                                  | Photo Credit:  
+                          Sushil Kumar Verma
+
+Alleging that the BJP is pushing India towards “dictatorship”, Leader of Opposition in the Lok Sabha, Rahul Gandhi, on Saturday (November 28, 2026) said that the 850 seats proposed for the Lok Sabha in the government’s Constitution amendment bill represent the “murder of Indian democracy”.
+
+He said that “the three musketeers” (PM Narendra Modi, Home Minister Amit Shah and CEC Gyanesh Kumar) have come out with a new idea to rig elections after the Opposition has blocked “vote chori.”
+
+The Leader of Opposition in Lok Sabha alleged that the move to bring the bill is the new way of the BJP to change the foundation of this country.
+
+The Union Cabinet has approved the Constitution Amendment Bill providing a proportionate increase of 50% seats across all States. This ratio will continue for 25 years till it changes according to the population in the Census after 2051.
+
+The government has called for a special sitting of Parliament beginning Monday (November 30, 2026) to move the Bills to implement the delimitation exercise across the nation.
+
+The NDA government received a shot in the arm with the DMK extending its support to the Bills, claiming the amended Bill wasn’t against Tamil Nadu.
+
+### The federal dilemma of delimitation
+
+The Centre made an oral assurance while introducing the Bill to increase Lok Sabha seats that each State’s share would increase by 50% on a pro-rata basis. However, the increase could weaken the Rajya Sabha’s role as a check on the lower House, while the Lok Sabha’s limited sitting days would leave MPs with less time to raise issues
+
+​ Centre proposes freeze on Lok Sabha seat proportions for States until 2051 Centre proposes 25-year freeze on inter-State Lok Sabha seat distribution, plus 50% seat rise and 33% women reservation by 2051. ​
+
+### Centre proposes freeze on Lok Sabha seat proportions for States until 2051
+
+Centre proposes 25-year freeze on inter-State Lok Sabha seat distribution, plus 50% seat rise and 33% women reservation by 2051.
+
+A group of former civil servants, academics, constitutional experts and civil society activists has urged the Union government to defer the introduction and consideration of the proposed 132nd Constitution (Amendment) and the Delimitation (Second) Bills in Parliament, seeking a minimum 30-day period for public consultation.
+
+Assam Chief Minister Himanta Biswa Sarma hailed the Union Cabinet’s approval of the Constitution (132nd Amendment) Bill, 2026, describing it as a historic step towards enhancing women’s participation in democracy.
+
+In a social media post, Mr. Sarma said the proposed legislation was a decisive move towards providing 33% reservation for women in the Lok Sabha and State Legislative Assemblies.
+
+“A historic step towards taking women’s participation in democracy to new heights! Under the leadership of the respected Prime Minister, Shri @narendramodi ji, the Cabinet’s approval of the 132nd Constitution Amendment Bill is a decisive move towards realising 33 per cent reservation for women in the Lok Sabha and state legislative assemblies,” he said.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece)`,
+    title_en: `Delimitation Bill highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal`,
+    summary_en: `You don’t have any Active Subscription.`,
+    content_en: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 28, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### Rahul Gandhi alleged that the move to bring the bill is the new way of the BJP to change the foundation of this country
+
+Updated - November 28, 2026 11:16 pm IST
+
+Leader of Opposition Rahul Gandhi addresses media at the party headquarters in New Delhi. 
+                                                  | Photo Credit:  
+                          Sushil Kumar Verma
+
+Alleging that the BJP is pushing India towards “dictatorship”, Leader of Opposition in the Lok Sabha, Rahul Gandhi, on Saturday (November 28, 2026) said that the 850 seats proposed for the Lok Sabha in the government’s Constitution amendment bill represent the “murder of Indian democracy”.
+
+He said that “the three musketeers” (PM Narendra Modi, Home Minister Amit Shah and CEC Gyanesh Kumar) have come out with a new idea to rig elections after the Opposition has blocked “vote chori.”
+
+The Leader of Opposition in Lok Sabha alleged that the move to bring the bill is the new way of the BJP to change the foundation of this country.
+
+The Union Cabinet has approved the Constitution Amendment Bill providing a proportionate increase of 50% seats across all States. This ratio will continue for 25 years till it changes according to the population in the Census after 2051.
+
+The government has called for a special sitting of Parliament beginning Monday (November 30, 2026) to move the Bills to implement the delimitation exercise across the nation.
+
+The NDA government received a shot in the arm with the DMK extending its support to the Bills, claiming the amended Bill wasn’t against Tamil Nadu.
+
+### The federal dilemma of delimitation
+
+The Centre made an oral assurance while introducing the Bill to increase Lok Sabha seats that each State’s share would increase by 50% on a pro-rata basis. However, the increase could weaken the Rajya Sabha’s role as a check on the lower House, while the Lok Sabha’s limited sitting days would leave MPs with less time to raise issues
+
+​ Centre proposes freeze on Lok Sabha seat proportions for States until 2051 Centre proposes 25-year freeze on inter-State Lok Sabha seat distribution, plus 50% seat rise and 33% women reservation by 2051. ​
+
+### Centre proposes freeze on Lok Sabha seat proportions for States until 2051
+
+Centre proposes 25-year freeze on inter-State Lok Sabha seat distribution, plus 50% seat rise and 33% women reservation by 2051.
+
+A group of former civil servants, academics, constitutional experts and civil society activists has urged the Union government to defer the introduction and consideration of the proposed 132nd Constitution (Amendment) and the Delimitation (Second) Bills in Parliament, seeking a minimum 30-day period for public consultation.
+
+Assam Chief Minister Himanta Biswa Sarma hailed the Union Cabinet’s approval of the Constitution (132nd Amendment) Bill, 2026, describing it as a historic step towards enhancing women’s participation in democracy.
+
+In a social media post, Mr. Sarma said the proposed legislation was a decisive move towards providing 33% reservation for women in the Lok Sabha and State Legislative Assemblies.
+
+“A historic step towards taking women’s participation in democracy to new heights! Under the leadership of the respected Prime Minister, Shri @narendramodi ji, the Cabinet’s approval of the 132nd Constitution Amendment Bill is a decisive move towards realising 33 per cent reservation for women in the Lok Sabha and state legislative assemblies,” he said.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Delimitation Bill highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 243,
+    title: `डीलिमिटेशन पर राहुल गांधी की विपक्ष से अपील- इस लड़ाई में सब साथ आएं, शरद पवार के 'स्टैंड' पर ये बोले`,
+    slug: `politics-breaking-report-44032-243-2026`,
+    original_title: `डीलिमिटेशन पर राहुल गांधी की विपक्ष से अपील- इस लड़ाई में सब साथ आएं, शरद पवार के 'स्टैंड' पर ये बोले`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:35Z`,
+    updated_at: `2026-11-28T22:54:35Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cm0evzq7yxlzo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-44032-243-2026.png`,
+    image_alt: `डीलिमिटेशन पर राहुल गांधी की विपक्ष से अपील- इस लड़ाई में सब साथ आएं, शरद पवार के 'स्टैंड' पर ये बोले`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `कांग्रेस सांसद राहुल गांधी ने शनिवार को प्रेस कॉन्फ़्रेंस में परिसीमन को लेकर केंद्र सरकार पर निशाना साधा.`,
+    content: `कांग्रेस सांसद राहुल गांधी ने शनिवार को प्रेस कॉन्फ़्रेंस में परिसीमन को लेकर केंद्र सरकार पर निशाना साधा.
+
+उन्होंने आरोप लगाया कि सीटों की संख्या 850 हुई तो भारतीय जनता पार्टी (बीजेपी) को ब्लैंक चेक मिल जाएगा.
+
+साथ ही उन्होंने सभी विपक्षी दलों से इस मुद्दे पर एकजुट होकर इसका विरोध करने की अपील की. इस दौरान पत्रकारों ने राहुल गांधी से एनसीपी-एसपी के नेता शरद पवार के स्टैंड को लेकर भी सवाल किया.
+
+राहुल गांधी ने प्रेस कॉन्फ़्रेंस में कहा कि प्रधानमंत्री नरेंद्र मोदी, केंद्रीय गृह मंत्री अमित शाह और मुख्य चुनाव आयुक्त ज्ञानेश कुमार अब लोकसभा की 850 सीटें करने का नया प्रस्ताव लेकर आए हैं.
+
+उन्होंने इसे भारतीय लोकतंत्र के लिए ख़तरा बताते हुए कहा कि इससे लोकतांत्रिक व्यवस्था कमज़ोर होगी. राहुल ने दावा किया कि जेन-ज़ी का मानना है कि देश में वोट चोरी हो रही है और युवा उनके साथ हैं.
+
+### 'बीजेपी देश का राजनीतिक नक़्शा बदलना चाहती है'
+
+राहुल गांधी का कहना है कि केंद्र सरकार कह रही है कि लोकसभा में 543 सदस्यों की जगह 850 सदस्य होने चाहिए, इसके लिए वह महिला आरक्षण का तर्क दे रहे हैं.
+
+राहुल गांधी ने कहा, "ऐसा करके उनके पास भारत के मानचित्र में बड़े राजनीतिक बदलाव करने का मौका होगा. जैसे कोई कोरे कैनवास पर जैसे चाहे वैसे पेंटिंग कर सकता है. ठीक वैसे ही एक बड़ी संसदीय सीटों वाले देश में वे अपने हिसाब से ज़्यादा राजनीतिक बदलाव ला सकते हैं."
+
+"उनके पास मौका होगा कि वे जिस तरह चाहे भारतीय लोकतंत्र को रीड्रॉ करके ध्वस्त करें."
+
+उन्होंने कहा कि इस तरह से क्षेत्रों को रीमैप किया जाएगा, जिसमें वे अपने मुताबिक़ इलाकों और लोगों का चुनाव करेंगे.
+
+राहुल गांधी ने कहा, "यह कहा जा रहा है कि हर राज्य को समान अनुपात में 50 फ़ीसदी बढ़ी हुई सीटें मिलेंगी. यह मुद्दा ही नहीं है क्योंकि जब सरकार को 850 सीटें बढ़ाकर एक ब्लैंकचेक मिल जाएगा तो वे जैसा मन चाहेंगे, लोकतंत्र में वैसा बदलाव करेंगे."
+
+दरअसल, अप्रैल में सरकार ने जो प्रस्ताव संसद में पेश किया था, उसमें संसद की सीटें बढ़ाकर 850 सीटें किए जाने का प्रस्ताव था जो पारित होने में विफल रहा.
+
+### विपक्षी नेताओं से राहुल गांधी की अपील
+
+राहुल गांधी ने इंडिया गठबंधन और विपक्षी एनडीए गठबंधन के प्रमुख नेताओं से अपील करते करते हुए कहा कि लोकतंत्र की इस लड़ाई में सबको साथ आना होगा.
+
+पत्रकारों ने राहुल गांधी से जब सवाल किया कि इंडिया गठबंधन के प्रमुख नेता शरद पवार की गठबंधन के अंदर क्या स्थिति बदल जाएगी क्योंकि उनकी पार्टी एनसीपी इस विधेयक के लिए केंद्र सरकार का समर्थन करने का संकेत दे चुकी है?
+
+इस पर राहुल गांधी बोले, "भले शरद पवार इस बिल का समर्थन कर दें मगर इंडिया ब्लॉक में उनकी पोजीशन चेंज नहीं होगी."
+
+अपने संबोधन में बार-बार वे जेन-ज़ी को संबोधित कर रहे थे और उन्होंने कहा, "मैं साफ़-साफ़ कहता हूं कि आज लोग डरपोक हो गए हैं. जो डरते हैं वो भाग जाते हैं, जो नहीं डरते वो खड़े रहते हैं और मैंने देखा है कि जेन-ज़ी डरता नहीं है इसलिए मैं उनपर भरोसा करता हूं."
+
+उन्होंने आगे कहा कि ये मामला हर स्टेट के बराबर प्रतिनिधित्व, सीटों को फ़्रीज करने या महिला आरक्षण से जुड़ा नहीं है. उन्होंने कहा कि महिला आरक्षण का तो हम समर्थन कर चुके हैं और यह 543 सीटों के आधार पर पहले ही पास हो चुका है, हमारी मांग है कि सरकार इसे तुरंत लागू करे.
+
+राहुल ने कहा कि यह मामला सरकार को 850 सीटें देने जैसे ब्लैंक चेक से जुड़ा है.
+
+वह बोले, "मैं सभी नेताओं को, चाहे वो हमसे अलाइन्ड हों या न हों.. यह समझाना चाहता हूं कि वो इस मुद्दे को समझें."
+
+राहुल ने आगे कहा, "मैं जगन मोहन जी, चंद्रबाबू नायडू जी से कह रहा हूं कि हिन्दुस्तान के लोकतंत्र की हत्या हो रही है, जाग जाइए प्लीज़."
+
+### ज्ञानेश कुमार पर भी बोले राहुल गांधी
+
+राहुल गांधी ने दावा किया है कि उन्होंने प्रधानमंत्री नरेंद्र मोदी, केंद्रीय गृह मंत्री अमित शाह और मुख्य चुनाव आयुक्त ज्ञानेश कुमार को घेर लिया है.
+
+उन्होंने कहा कि इन नेताओं को भी इसकी जानकारी है और उनके पास भी मुख्य चुनाव आयुक्त ज्ञानेश कुमार के बारे में पर्याप्त जानकारी है, जिसे जल्द सार्वजनिक किया जाएगा.
+
+वहीं, परिसीमन आयोग को लेकर राहुल गांधी ने उसकी प्रस्तावित संरचना पर सवाल उठाए.
+
+उन्होंने दावा किया कि आयोग में एक पूर्व सुप्रीम कोर्ट जज का चयन प्रधानमंत्री नरेंद्र मोदी और अमित शाह करेंगे, जबकि तीसरे सदस्य की नियुक्ति मुख्य चुनाव आयुक्त ज्ञानेश कुमार करेंगे.
+
+राहुल गांधी ने आरोप लगाया कि आयोग की नियुक्ति प्रक्रिया से सरकार को निर्वाचन क्षेत्रों की सीमाएं तय करने में सीधा नियंत्रण मिल सकता है.
+
+इससे पहले इंडिया ब्लॉक के नेताओं की शनिवार को राज्यसभा में नेता प्रतिपक्ष मल्लिकार्जुन खड़गे के नई दिल्ली स्थित आवास पर बैठक हुई.
+
+इसके बाद परिसीमन की प्रस्तावित प्रक्रिया को लेकर इंडिया ब्लॉक ने केंद्र सरकार के सामने तीन प्रमुख मांगें रखी हैं.
+
+विपक्षी दलों ने लोकसभा की मौजूदा सदस्य संख्या बरकरार रखने, वर्तमान सीटों के आधार पर ही महिलाओं को आरक्षण देने और अगले 25 वर्षों तक राज्यों के बीच सीटों का मौजूदा आवंटन बनाए रखने की मांग की है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evzq7yxlzo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `डीलिमिटेशन पर राहुल गांधी की विपक्ष से अपील- इस लड़ाई में सब साथ आएं, शरद पवार के 'स्टैंड' पर ये बोले`,
+    summary_hi: `कांग्रेस सांसद राहुल गांधी ने शनिवार को प्रेस कॉन्फ़्रेंस में परिसीमन को लेकर केंद्र सरकार पर निशाना साधा.`,
+    content_hi: `कांग्रेस सांसद राहुल गांधी ने शनिवार को प्रेस कॉन्फ़्रेंस में परिसीमन को लेकर केंद्र सरकार पर निशाना साधा.
+
+उन्होंने आरोप लगाया कि सीटों की संख्या 850 हुई तो भारतीय जनता पार्टी (बीजेपी) को ब्लैंक चेक मिल जाएगा.
+
+साथ ही उन्होंने सभी विपक्षी दलों से इस मुद्दे पर एकजुट होकर इसका विरोध करने की अपील की. इस दौरान पत्रकारों ने राहुल गांधी से एनसीपी-एसपी के नेता शरद पवार के स्टैंड को लेकर भी सवाल किया.
+
+राहुल गांधी ने प्रेस कॉन्फ़्रेंस में कहा कि प्रधानमंत्री नरेंद्र मोदी, केंद्रीय गृह मंत्री अमित शाह और मुख्य चुनाव आयुक्त ज्ञानेश कुमार अब लोकसभा की 850 सीटें करने का नया प्रस्ताव लेकर आए हैं.
+
+उन्होंने इसे भारतीय लोकतंत्र के लिए ख़तरा बताते हुए कहा कि इससे लोकतांत्रिक व्यवस्था कमज़ोर होगी. राहुल ने दावा किया कि जेन-ज़ी का मानना है कि देश में वोट चोरी हो रही है और युवा उनके साथ हैं.
+
+### 'बीजेपी देश का राजनीतिक नक़्शा बदलना चाहती है'
+
+राहुल गांधी का कहना है कि केंद्र सरकार कह रही है कि लोकसभा में 543 सदस्यों की जगह 850 सदस्य होने चाहिए, इसके लिए वह महिला आरक्षण का तर्क दे रहे हैं.
+
+राहुल गांधी ने कहा, "ऐसा करके उनके पास भारत के मानचित्र में बड़े राजनीतिक बदलाव करने का मौका होगा. जैसे कोई कोरे कैनवास पर जैसे चाहे वैसे पेंटिंग कर सकता है. ठीक वैसे ही एक बड़ी संसदीय सीटों वाले देश में वे अपने हिसाब से ज़्यादा राजनीतिक बदलाव ला सकते हैं."
+
+"उनके पास मौका होगा कि वे जिस तरह चाहे भारतीय लोकतंत्र को रीड्रॉ करके ध्वस्त करें."
+
+उन्होंने कहा कि इस तरह से क्षेत्रों को रीमैप किया जाएगा, जिसमें वे अपने मुताबिक़ इलाकों और लोगों का चुनाव करेंगे.
+
+राहुल गांधी ने कहा, "यह कहा जा रहा है कि हर राज्य को समान अनुपात में 50 फ़ीसदी बढ़ी हुई सीटें मिलेंगी. यह मुद्दा ही नहीं है क्योंकि जब सरकार को 850 सीटें बढ़ाकर एक ब्लैंकचेक मिल जाएगा तो वे जैसा मन चाहेंगे, लोकतंत्र में वैसा बदलाव करेंगे."
+
+दरअसल, अप्रैल में सरकार ने जो प्रस्ताव संसद में पेश किया था, उसमें संसद की सीटें बढ़ाकर 850 सीटें किए जाने का प्रस्ताव था जो पारित होने में विफल रहा.
+
+### विपक्षी नेताओं से राहुल गांधी की अपील
+
+राहुल गांधी ने इंडिया गठबंधन और विपक्षी एनडीए गठबंधन के प्रमुख नेताओं से अपील करते करते हुए कहा कि लोकतंत्र की इस लड़ाई में सबको साथ आना होगा.
+
+पत्रकारों ने राहुल गांधी से जब सवाल किया कि इंडिया गठबंधन के प्रमुख नेता शरद पवार की गठबंधन के अंदर क्या स्थिति बदल जाएगी क्योंकि उनकी पार्टी एनसीपी इस विधेयक के लिए केंद्र सरकार का समर्थन करने का संकेत दे चुकी है?
+
+इस पर राहुल गांधी बोले, "भले शरद पवार इस बिल का समर्थन कर दें मगर इंडिया ब्लॉक में उनकी पोजीशन चेंज नहीं होगी."
+
+अपने संबोधन में बार-बार वे जेन-ज़ी को संबोधित कर रहे थे और उन्होंने कहा, "मैं साफ़-साफ़ कहता हूं कि आज लोग डरपोक हो गए हैं. जो डरते हैं वो भाग जाते हैं, जो नहीं डरते वो खड़े रहते हैं और मैंने देखा है कि जेन-ज़ी डरता नहीं है इसलिए मैं उनपर भरोसा करता हूं."
+
+उन्होंने आगे कहा कि ये मामला हर स्टेट के बराबर प्रतिनिधित्व, सीटों को फ़्रीज करने या महिला आरक्षण से जुड़ा नहीं है. उन्होंने कहा कि महिला आरक्षण का तो हम समर्थन कर चुके हैं और यह 543 सीटों के आधार पर पहले ही पास हो चुका है, हमारी मांग है कि सरकार इसे तुरंत लागू करे.
+
+राहुल ने कहा कि यह मामला सरकार को 850 सीटें देने जैसे ब्लैंक चेक से जुड़ा है.
+
+वह बोले, "मैं सभी नेताओं को, चाहे वो हमसे अलाइन्ड हों या न हों.. यह समझाना चाहता हूं कि वो इस मुद्दे को समझें."
+
+राहुल ने आगे कहा, "मैं जगन मोहन जी, चंद्रबाबू नायडू जी से कह रहा हूं कि हिन्दुस्तान के लोकतंत्र की हत्या हो रही है, जाग जाइए प्लीज़."
+
+### ज्ञानेश कुमार पर भी बोले राहुल गांधी
+
+राहुल गांधी ने दावा किया है कि उन्होंने प्रधानमंत्री नरेंद्र मोदी, केंद्रीय गृह मंत्री अमित शाह और मुख्य चुनाव आयुक्त ज्ञानेश कुमार को घेर लिया है.
+
+उन्होंने कहा कि इन नेताओं को भी इसकी जानकारी है और उनके पास भी मुख्य चुनाव आयुक्त ज्ञानेश कुमार के बारे में पर्याप्त जानकारी है, जिसे जल्द सार्वजनिक किया जाएगा.
+
+वहीं, परिसीमन आयोग को लेकर राहुल गांधी ने उसकी प्रस्तावित संरचना पर सवाल उठाए.
+
+उन्होंने दावा किया कि आयोग में एक पूर्व सुप्रीम कोर्ट जज का चयन प्रधानमंत्री नरेंद्र मोदी और अमित शाह करेंगे, जबकि तीसरे सदस्य की नियुक्ति मुख्य चुनाव आयुक्त ज्ञानेश कुमार करेंगे.
+
+राहुल गांधी ने आरोप लगाया कि आयोग की नियुक्ति प्रक्रिया से सरकार को निर्वाचन क्षेत्रों की सीमाएं तय करने में सीधा नियंत्रण मिल सकता है.
+
+इससे पहले इंडिया ब्लॉक के नेताओं की शनिवार को राज्यसभा में नेता प्रतिपक्ष मल्लिकार्जुन खड़गे के नई दिल्ली स्थित आवास पर बैठक हुई.
+
+इसके बाद परिसीमन की प्रस्तावित प्रक्रिया को लेकर इंडिया ब्लॉक ने केंद्र सरकार के सामने तीन प्रमुख मांगें रखी हैं.
+
+विपक्षी दलों ने लोकसभा की मौजूदा सदस्य संख्या बरकरार रखने, वर्तमान सीटों के आधार पर ही महिलाओं को आरक्षण देने और अगले 25 वर्षों तक राज्यों के बीच सीटों का मौजूदा आवंटन बनाए रखने की मांग की है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evzq7yxlzo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक डीलिमिटेशन पर राहुल गांधी की विपक्ष से अपील- इस लड़ाई में सब साथ आएं, शरद पवार के 'स्टैंड' पर ये बोले से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 244,
+    title: `Sebi working on new exchange for pre-IPO shares, consultation paper out soon: Tuhin Kanta Pandey - The Economic Times`,
+    slug: `sebi-working-on-new-exchange-for-pre-ipo-shares-consultation-paper-out-2026`,
+    original_title: `Sebi working on new exchange for pre-IPO shares, consultation paper out soon: Tuhin Kanta Pandey - The Economic Times`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:38Z`,
+    updated_at: `2026-11-28T22:54:38Z`,
+    source_name: `The Economic Times`,
+    source_url: `https://m.economictimes.com/markets/stocks/news/sebi-working-on-new-exchange-for-pre-ipo-shares-consultation-paper-out-soon-tuhin-kanta-pandey/articleshow/136242080.cms`,
+    source_courtesy: `Source: The Economic Times`,
+    image_url: `/images/articles/sebi-working-on-new-exchange-for-pre-ipo-shares-consultation-paper-out-2026.jpg`,
+    image_alt: `Sebi working on new exchange for pre-IPO shares, consultation paper out soon: Tuhin Kanta Pandey - The Economic Times`,
+    image_courtesy: `Image: The Economic Times (External Source Attribution)`,
+    image_photographer: `The Economic Times`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `The Securities and Exchange Board of India (Sebi) is exploring setting up a separate trading exchange for pre-IPO shares. The market regulator is working on the proposal and plans to issue a consultation paper soon. Sebi Chairman Tuhin Kant`,
+    content: `The Securities and Exchange Board of India (Sebi) is exploring setting up a separate trading exchange for pre-IPO shares. The market regulator is working on the proposal and plans to issue a consultation paper soon. Sebi Chairman Tuhin Kanta Pandey said the proposal is under consideration and that further details would be shared through the consultation process.Speaking at CNBC Awaaz's Market Mahakumbh event, Pandey said the idea was among the measures being examined amid the significant expansion of India's IPO market over the past three to four years.
+
+He said the regulator was considering a separate trading platform for pre-IPO shares, adding that work on the proposal was already underway.Responding to a question on whether investors could trade unlisted and pre-IPO shares on such a platform, Pandey clarified that Sebi's proposal would be limited to companies preparing to launch an IPO.
+
+The regulator does not intend to cover the entire unlisted market, which comprises lakhs of companies.Also Read | From attracting FIIs to starting Demat 2.0 accounts, Sebi chair Tuhin Kanta Pandey lists 4 prioritiesPandey also indicated that investor protection would be an important consideration while designing the proposed mechanism.
+
+He said the regulator would need to work out the framework, including safeguards for investors and additional disclosure requirements.On the scope of the proposed platform, including whether it would cover companies across market capitalisations or be restricted to a particular category, Pandey reiterated that the mechanism would be linked to the IPO process.
+
+He made it clear that Sebi would not extend the proposed arrangement to companies not connected to an upcoming IPO.The SEBI chief did not provide a specific timeline for the proposed platform but said the consultation paper would be issued soon, after which more details would become available.Sebi curbs on GMPThe development comes just days after Sebi cautioned investors against relying on grey market premium (GMP) figures, describing them as unofficial, unverified and unregulated.
+
+The regulator also clarified that investors cannot use SEBI or stock exchange grievance redressal mechanisms to resolve disputes arising from such transactions.In an advisory issued on November 23, Sebi noted that GMP figures for upcoming IPOs were being widely circulated through websites, digital platforms and newspapers.
+
+It also flagged instances of such figures being shared by certain SEBI-registered intermediaries and market participants.The regulator said these premiums are often presented as indicators of an IPO's expected listing price or potential returns, despite having no regulatory backing.Sebi to ease FII onboarding processSebi is also looking to reduce the time required for foreign portfolio investors (FPIs) to complete onboarding formalities from several months to as little as five business days.
+
+The move is part of a broader review of regulations governing IPOs, corporate bonds and market technology.Also Read | Sebi chairman says looking into Tata Steel-APL Apollo deal to protect minority shareholdersSpeaking at an ASSOCHAM conference in New Delhi on Friday, Sebi Chairman Tuhin Kanta Pandey outlined four key priorities for the regulator: simplifying regulations, deepening markets to support economic growth, facilitating access for global investors and expanding the use of technology while maintaining adequate safeguards.Pandey also said Sebi had proposed doing away with the Additional Disclosure Framework for FPIs, a move aimed at bringing India's regulatory framework closer to global standards.The proposed changes come against the backdrop of India's equity market valuation crossing Rs 500 trillion, equivalent to more than 130% of GDP.
+
+Companies raised around Rs 9 trillion through equity and debt markets in the first seven months of the financial year, including approximately Rs 1.45 trillion through 235 initial public offerings (IPOs), Pandey said.“Can it serve an economy twice its present size, finance a wider range of enterprises and remain fair, stable and trusted?” he asked, referring to the challenge facing the market.
+
+---
+
+**Original Source:** [The Economic Times](https://m.economictimes.com/markets/stocks/news/sebi-working-on-new-exchange-for-pre-ipo-shares-consultation-paper-out-soon-tuhin-kanta-pandey/articleshow/136242080.cms)`,
+    title_en: `Sebi working on new exchange for pre-IPO shares, consultation paper out soon: Tuhin Kanta Pandey - The Economic Times`,
+    summary_en: `The Securities and Exchange Board of India (Sebi) is exploring setting up a separate trading exchange for pre-IPO shares. The market regulator is working on the proposal and plans to issue a consultation paper soon. Sebi Chairman Tuhin Kant`,
+    content_en: `The Securities and Exchange Board of India (Sebi) is exploring setting up a separate trading exchange for pre-IPO shares. The market regulator is working on the proposal and plans to issue a consultation paper soon. Sebi Chairman Tuhin Kanta Pandey said the proposal is under consideration and that further details would be shared through the consultation process.Speaking at CNBC Awaaz's Market Mahakumbh event, Pandey said the idea was among the measures being examined amid the significant expansion of India's IPO market over the past three to four years.
+
+He said the regulator was considering a separate trading platform for pre-IPO shares, adding that work on the proposal was already underway.Responding to a question on whether investors could trade unlisted and pre-IPO shares on such a platform, Pandey clarified that Sebi's proposal would be limited to companies preparing to launch an IPO.
+
+The regulator does not intend to cover the entire unlisted market, which comprises lakhs of companies.Also Read | From attracting FIIs to starting Demat 2.0 accounts, Sebi chair Tuhin Kanta Pandey lists 4 prioritiesPandey also indicated that investor protection would be an important consideration while designing the proposed mechanism.
+
+He said the regulator would need to work out the framework, including safeguards for investors and additional disclosure requirements.On the scope of the proposed platform, including whether it would cover companies across market capitalisations or be restricted to a particular category, Pandey reiterated that the mechanism would be linked to the IPO process.
+
+He made it clear that Sebi would not extend the proposed arrangement to companies not connected to an upcoming IPO.The SEBI chief did not provide a specific timeline for the proposed platform but said the consultation paper would be issued soon, after which more details would become available.Sebi curbs on GMPThe development comes just days after Sebi cautioned investors against relying on grey market premium (GMP) figures, describing them as unofficial, unverified and unregulated.
+
+The regulator also clarified that investors cannot use SEBI or stock exchange grievance redressal mechanisms to resolve disputes arising from such transactions.In an advisory issued on November 23, Sebi noted that GMP figures for upcoming IPOs were being widely circulated through websites, digital platforms and newspapers.
+
+It also flagged instances of such figures being shared by certain SEBI-registered intermediaries and market participants.The regulator said these premiums are often presented as indicators of an IPO's expected listing price or potential returns, despite having no regulatory backing.Sebi to ease FII onboarding processSebi is also looking to reduce the time required for foreign portfolio investors (FPIs) to complete onboarding formalities from several months to as little as five business days.
+
+The move is part of a broader review of regulations governing IPOs, corporate bonds and market technology.Also Read | Sebi chairman says looking into Tata Steel-APL Apollo deal to protect minority shareholdersSpeaking at an ASSOCHAM conference in New Delhi on Friday, Sebi Chairman Tuhin Kanta Pandey outlined four key priorities for the regulator: simplifying regulations, deepening markets to support economic growth, facilitating access for global investors and expanding the use of technology while maintaining adequate safeguards.Pandey also said Sebi had proposed doing away with the Additional Disclosure Framework for FPIs, a move aimed at bringing India's regulatory framework closer to global standards.The proposed changes come against the backdrop of India's equity market valuation crossing Rs 500 trillion, equivalent to more than 130% of GDP.
+
+Companies raised around Rs 9 trillion through equity and debt markets in the first seven months of the financial year, including approximately Rs 1.45 trillion through 235 initial public offerings (IPOs), Pandey said.“Can it serve an economy twice its present size, finance a wider range of enterprises and remain fair, stable and trusted?” he asked, referring to the challenge facing the market.
+
+---
+
+**Original Source:** [The Economic Times](https://m.economictimes.com/markets/stocks/news/sebi-working-on-new-exchange-for-pre-ipo-shares-consultation-paper-out-soon-tuhin-kanta-pandey/articleshow/136242080.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Economic Times.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Sebi working on new exchange for pre-IPO shares, consultation paper out soon: Tuhin Kanta Pandey - The Economic Times.`,
+    primary_source: `The Economic Times`,
+  },
+  {
+    id: 245,
+    title: `डीजल पर दांव, Innova से टक्कर, HYUNDAI ला रही धांसू 7-सीटर - AajTak`,
+    slug: `innova-hyundai-7-aajtak-2026`,
+    original_title: `डीजल पर दांव, Innova से टक्कर, HYUNDAI ला रही धांसू 7-सीटर - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:44Z`,
+    updated_at: `2026-11-28T22:54:44Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/auto/news/story/hyundai-mpv-ki1i-rival-innova-diesel-engine-india-auam-dskc-2709082-2026-11-28`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0ae0a846985-hyundai-stargazer-28094324.jpg`,
+    image_alt: `डीजल पर दांव, Innova से टक्कर, HYUNDAI ला रही धांसू 7-सीटर - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `हुंडई भारत में कई कारों लाने वाली है. कंपनी ने कुछ वक्त पहले ही बताया था कि 2030 तक भारत में 26 कारें लॉन्च करने की उनकी योजना है. इसमें कुछ अपडेट्स और कुछ नए नाम भी शामिल होंगे. इस लिस्ट में अब चर्चा एक नई 7-सीटर कार की हो रही है, जो मारुत`,
+    content: `हुंडई भारत में कई कारों लाने वाली है. कंपनी ने कुछ वक्त पहले ही बताया था कि 2030 तक भारत में 26 कारें लॉन्च करने की उनकी योजना है. इसमें कुछ अपडेट्स और कुछ नए नाम भी शामिल होंगे. इस लिस्ट में अब चर्चा एक नई 7-सीटर कार की हो रही है, जो मारुति सुजुकी अर्टिगा से नहीं बल्कि टोयोटा इनोवा से भिड़ेगी.
+
+और पढ़ेंऑटोकार इंडिया की मानें, तो कंपनी केआई1आई (Ki1i) कोडनेम वाली एक एमपीवी तैयार कर रही है. ये हुंडई की भारतीय बाजार में पहली एमपीवी होगी, जिसका सीधा मुकाबला टोयोटा इनोवा से होगा. पिछले साल ही कंपनी ने कंफर्म किया था कि वो अपने भारतीय पोर्टफोलियो में एक एमपीवी जोड़ने वाले हैं.
+
+क्या होगा कार में खास? हुंडई की अपकमिंग कार सी-सेगमेंट की एमपीवी होगी, जिसमें फीचर्स की भरमार होगी. ये मारुति सुजुकी अर्टिगा से ऊपर के सेगमेंट की कार होगी. ये कार हंडई की मौजूदा सैंटा-फे वाले एन3 प्लेटफॉर्म पर बेस्ड हो सकती है. हुंडई की दूसरी कारों की तरह इसमें कम्फर्ट और फीचर्स का खास ध्यान रखा जाएगा.
+
+यह भी पढ़ें: Hyundai Mercury... कंपनी की सबसे सस्ती इलेक्ट्रिक SUV, क्या है खासइस कार में पैनोरोमिक सनरूफ, डुअल स्क्रीन, वेंटिलेटेड सीट्स, लेवल 2 एडास और दूसरे फीचर्स मिलेंगे. फिलहाल कार के पावरट्रेन की जानकारी नहीं है. लेकिन चर्चा है कि कंपनी इस कार को डीजल इंजन के साथ लॉन्च कर सकती है.
+
+Advertisement        डीजल पर रहेगा जोर इसमें वेन्यू और क्रेटा में मिलने वाला 1.5 लीटर का डीजल इंजन दिया जा सकता है, जो 117 एचपी की पावर जनरेट करेगा. 2027 में टोयोटा इनोवा क्रिस्टा के डिस्कंटीन्यू होने के बाद डीजल का जो गैप सेगमेंट में बनेगा, हुंडई उसे भरने के लिए इस कार को डीजल इंजन के साथ ला सकती है.
+
+यह भी पढ़ें: Hyundai की 7-सीटर MPV की हुई एंट्री... MARUTI के लिए बन सकती है मुसीबत एक दशक से भी ज्यादा पुरानी होने के बाद भी इनोवा क्रिस्टा को लोग काफी पसंद करते हैं. इसका सक्सेसर मॉडल इनोवा हायक्रॉस है, जो पेट्रोल, फ्लेक्स फ्यूल हाइब्रिड और हाइब्रिड अवतार में आती है. ये कार डीजल में नहीं आती है और हुंडई इस गैप को भरने के लिए नई कार ला सकती है.
+
+अगर हुंडई ऐसा करती है, तो कंपनी हर महीने ठीक-ठाक नंबर्स में इस एमपीवी को बेच पाएगी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/auto/news/story/hyundai-mpv-ki1i-rival-innova-diesel-engine-india-auam-dskc-2709082-2026-11-28)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `डीजल पर दांव, Innova से टक्कर, HYUNDAI ला रही धांसू 7-सीटर - AajTak`,
+    summary_hi: `हुंडई भारत में कई कारों लाने वाली है. कंपनी ने कुछ वक्त पहले ही बताया था कि 2030 तक भारत में 26 कारें लॉन्च करने की उनकी योजना है. इसमें कुछ अपडेट्स और कुछ नए नाम भी शामिल होंगे. इस लिस्ट में अब चर्चा एक नई 7-सीटर कार की हो रही है, जो मारुत`,
+    content_hi: `हुंडई भारत में कई कारों लाने वाली है. कंपनी ने कुछ वक्त पहले ही बताया था कि 2030 तक भारत में 26 कारें लॉन्च करने की उनकी योजना है. इसमें कुछ अपडेट्स और कुछ नए नाम भी शामिल होंगे. इस लिस्ट में अब चर्चा एक नई 7-सीटर कार की हो रही है, जो मारुति सुजुकी अर्टिगा से नहीं बल्कि टोयोटा इनोवा से भिड़ेगी.
+
+और पढ़ेंऑटोकार इंडिया की मानें, तो कंपनी केआई1आई (Ki1i) कोडनेम वाली एक एमपीवी तैयार कर रही है. ये हुंडई की भारतीय बाजार में पहली एमपीवी होगी, जिसका सीधा मुकाबला टोयोटा इनोवा से होगा. पिछले साल ही कंपनी ने कंफर्म किया था कि वो अपने भारतीय पोर्टफोलियो में एक एमपीवी जोड़ने वाले हैं.
+
+क्या होगा कार में खास? हुंडई की अपकमिंग कार सी-सेगमेंट की एमपीवी होगी, जिसमें फीचर्स की भरमार होगी. ये मारुति सुजुकी अर्टिगा से ऊपर के सेगमेंट की कार होगी. ये कार हंडई की मौजूदा सैंटा-फे वाले एन3 प्लेटफॉर्म पर बेस्ड हो सकती है. हुंडई की दूसरी कारों की तरह इसमें कम्फर्ट और फीचर्स का खास ध्यान रखा जाएगा.
+
+यह भी पढ़ें: Hyundai Mercury... कंपनी की सबसे सस्ती इलेक्ट्रिक SUV, क्या है खासइस कार में पैनोरोमिक सनरूफ, डुअल स्क्रीन, वेंटिलेटेड सीट्स, लेवल 2 एडास और दूसरे फीचर्स मिलेंगे. फिलहाल कार के पावरट्रेन की जानकारी नहीं है. लेकिन चर्चा है कि कंपनी इस कार को डीजल इंजन के साथ लॉन्च कर सकती है.
+
+Advertisement        डीजल पर रहेगा जोर इसमें वेन्यू और क्रेटा में मिलने वाला 1.5 लीटर का डीजल इंजन दिया जा सकता है, जो 117 एचपी की पावर जनरेट करेगा. 2027 में टोयोटा इनोवा क्रिस्टा के डिस्कंटीन्यू होने के बाद डीजल का जो गैप सेगमेंट में बनेगा, हुंडई उसे भरने के लिए इस कार को डीजल इंजन के साथ ला सकती है.
+
+यह भी पढ़ें: Hyundai की 7-सीटर MPV की हुई एंट्री... MARUTI के लिए बन सकती है मुसीबत एक दशक से भी ज्यादा पुरानी होने के बाद भी इनोवा क्रिस्टा को लोग काफी पसंद करते हैं. इसका सक्सेसर मॉडल इनोवा हायक्रॉस है, जो पेट्रोल, फ्लेक्स फ्यूल हाइब्रिड और हाइब्रिड अवतार में आती है. ये कार डीजल में नहीं आती है और हुंडई इस गैप को भरने के लिए नई कार ला सकती है.
+
+अगर हुंडई ऐसा करती है, तो कंपनी हर महीने ठीक-ठाक नंबर्स में इस एमपीवी को बेच पाएगी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/auto/news/story/hyundai-mpv-ki1i-rival-innova-diesel-engine-india-auam-dskc-2709082-2026-11-28)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक डीजल पर दांव, Innova से टक्कर, HYUNDAI ला रही धांसू 7-सीटर - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 246,
+    title: `OpenAI Rolls Out Private Inference to Win Enterprise Clients, but GPT-6.2 Billing Fix Speeds Users' Quota Depletion by 40% - BigGo Finance`,
+    slug: `openai-rolls-out-private-inference-to-win-enterprise-clients-but-gpt-6-2026`,
+    original_title: `OpenAI Rolls Out Private Inference to Win Enterprise Clients, but GPT-6.2 Billing Fix Speeds Users' Quota Depletion by 40% - BigGo Finance`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:47Z`,
+    updated_at: `2026-11-28T22:54:47Z`,
+    source_name: `BigGo Finance`,
+    source_url: `https://finance.biggo.com/news/9da16396-1528-4aab-a7a4-0c6ead9d795d`,
+    source_courtesy: `Source: BigGo Finance`,
+    image_url: `/images/articles/openai-rolls-out-private-inference-to-win-enterprise-clients-but-gpt-6-2026.webp`,
+    image_alt: `OpenAI Rolls Out Private Inference to Win Enterprise Clients, but GPT-6.2 Billing Fix Speeds Users' Quota Depletion by 40% - BigGo Finance`,
+    image_courtesy: `Image: BigGo Finance (External Source Attribution)`,
+    image_photographer: `BigGo Finance`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `OpenAI is tilting both its computing resources and its commercial focus toward the enterprise side. CEO Sam Altman publicly launched a "private inference mode" that allows enterprise customers to call frontier models without exposing their `,
+    content: `OpenAI is tilting both its computing resources and its commercial focus toward the enterprise side. CEO Sam Altman publicly launched a "private inference mode" that allows enterprise customers to call frontier models without exposing their underlying data to OpenAI; almost simultaneously, OpenAI technical lead Tibo Sottiaux acknowledged on X that a usage-billing error occurred during the GPT-6.2 rollout, and that after the fix users will reach their quota limits noticeably faster. The two moves together have triggered a strong backlash in the developer community.
+
+According to a report by 36Kr, the private inference mode comes with a Zero Data Retention (ZDR) mechanism: data is erased once processing is complete, and OpenAI's internal security review process can run automatically without touching the original content. The design targets a long-standing concern among large enterprises: whether core code and financial data, once fed into a model, will be used to train the next generation of models. For OpenAI, this means a revenue structure shifting from retail subscription fees toward enterprise custom contracts worth millions to tens of millions of dollars a year.
+
+In contrast to the enterprise-facing "safe deposit box" is the tightening of quotas facing ordinary paying users. Sottiaux explained on X on November 25 local time that when GPT-6.2 went live, the system under-deducted Astra and Sol usage for most users — a billing error that has now been corrected. The direct consequence of the fix: doing the same work, users now reach the usage cap 40% faster on GPT-6.2 Astra than last week and 25% faster on Sol.
+
+Note: Data from OpenAI's official statement; the comparison baseline is last week's level.
+
+Sottiaux offered two reassurances: previously under-deducted usage will not be charged retroactively to users; and as compensation for the inconvenience caused by the error, users on all paid tiers will receive a one-time quota reset. A day earlier, he also said the ChatGPT Business team likewise received a quota reset, and that the fast-response mode is free until December 31. He stressed that even after the correction, the per-unit usage output of Astra and Sol remains higher than that of the previous-generation GPT-6 Astra and GPT-6.1 Sol, and that other models were unaffected by the error.
+
+Astra and Sol were released on November 17. The former is positioned for high-quality professional tasks such as documents, slides and coding, while the latter handles everyday office scenarios, covering Plus, Pro, Enterprise and Edu users of ChatGPT Work and Codex. According to data from AI model evaluation firm Artificial Analysis, the per-task cost of Sol is about 15% that of GPT-6 Astra, and Astra ranks second on the composite intelligence index, behind Claude Fable 5.2. Other reports say OpenAI has, since November 25, merged Chat and Work usage quotas for some Pro users.
+
+The developer community's discontent centers on "dumbing down" and "price hikes" happening at the same time. Some test reports say Astra 6.2 and Sol 6.2 both show marked declines in output tokens and reasoning tokens, with the drop in reasoning tokens statistically significant — meaning the computing power the model devotes to deep thinking has been compressed. To some users, faster quota consumption and shallower model thinking point to the same thing: OpenAI is completing the same requests at lower cost.
+
+From a business-logic standpoint, the trade-off is not hard to understand. The per-run training and inference costs of frontier models are high, and consumer subscription fees struggle to cover computing expenses. Shifting resources toward enterprise customers with greater ability to pay is a deliberate adjustment of OpenAI's revenue structure. The problem lies in execution: correcting a billing error is reasonable in itself, but what users feel is a shrinking usable quota and deteriorating model performance arriving at the same time, while official communication stays at the level of technical explanation.
+
+The competitive landscape offers an outlet for this discontent. Anthropic's Claude maintains an edge in coding and long-text processing, Google's Gemini relies on its own ecosystem, and Chinese domestic models keep applying pressure on price and iteration speed. For enterprise customers, private inference and zero data retention are hard thresholds in procurement decisions, and OpenAI's move is expected to open up markets in finance, healthcare and large-scale manufacturing; for individual developers and small-to-medium teams, migration costs are being recalculated.
+
+Worth watching is where the computing power behind the private inference mode will come from. If enterprise custom services require exclusive access to large amounts of inference resources, the quota policies and model specifications of consumer products may come under continued pressure. OpenAI has not yet announced pricing or a launch timetable for private inference, and its contribution to enterprise revenue will need to be verified in subsequent earnings reports.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/9da16396-1528-4aab-a7a4-0c6ead9d795d)`,
+    title_en: `OpenAI Rolls Out Private Inference to Win Enterprise Clients, but GPT-6.2 Billing Fix Speeds Users' Quota Depletion by 40% - BigGo Finance`,
+    summary_en: `OpenAI is tilting both its computing resources and its commercial focus toward the enterprise side. CEO Sam Altman publicly launched a "private inference mode" that allows enterprise customers to call frontier models without exposing their `,
+    content_en: `OpenAI is tilting both its computing resources and its commercial focus toward the enterprise side. CEO Sam Altman publicly launched a "private inference mode" that allows enterprise customers to call frontier models without exposing their underlying data to OpenAI; almost simultaneously, OpenAI technical lead Tibo Sottiaux acknowledged on X that a usage-billing error occurred during the GPT-6.2 rollout, and that after the fix users will reach their quota limits noticeably faster. The two moves together have triggered a strong backlash in the developer community.
+
+According to a report by 36Kr, the private inference mode comes with a Zero Data Retention (ZDR) mechanism: data is erased once processing is complete, and OpenAI's internal security review process can run automatically without touching the original content. The design targets a long-standing concern among large enterprises: whether core code and financial data, once fed into a model, will be used to train the next generation of models. For OpenAI, this means a revenue structure shifting from retail subscription fees toward enterprise custom contracts worth millions to tens of millions of dollars a year.
+
+In contrast to the enterprise-facing "safe deposit box" is the tightening of quotas facing ordinary paying users. Sottiaux explained on X on November 25 local time that when GPT-6.2 went live, the system under-deducted Astra and Sol usage for most users — a billing error that has now been corrected. The direct consequence of the fix: doing the same work, users now reach the usage cap 40% faster on GPT-6.2 Astra than last week and 25% faster on Sol.
+
+Note: Data from OpenAI's official statement; the comparison baseline is last week's level.
+
+Sottiaux offered two reassurances: previously under-deducted usage will not be charged retroactively to users; and as compensation for the inconvenience caused by the error, users on all paid tiers will receive a one-time quota reset. A day earlier, he also said the ChatGPT Business team likewise received a quota reset, and that the fast-response mode is free until December 31. He stressed that even after the correction, the per-unit usage output of Astra and Sol remains higher than that of the previous-generation GPT-6 Astra and GPT-6.1 Sol, and that other models were unaffected by the error.
+
+Astra and Sol were released on November 17. The former is positioned for high-quality professional tasks such as documents, slides and coding, while the latter handles everyday office scenarios, covering Plus, Pro, Enterprise and Edu users of ChatGPT Work and Codex. According to data from AI model evaluation firm Artificial Analysis, the per-task cost of Sol is about 15% that of GPT-6 Astra, and Astra ranks second on the composite intelligence index, behind Claude Fable 5.2. Other reports say OpenAI has, since November 25, merged Chat and Work usage quotas for some Pro users.
+
+The developer community's discontent centers on "dumbing down" and "price hikes" happening at the same time. Some test reports say Astra 6.2 and Sol 6.2 both show marked declines in output tokens and reasoning tokens, with the drop in reasoning tokens statistically significant — meaning the computing power the model devotes to deep thinking has been compressed. To some users, faster quota consumption and shallower model thinking point to the same thing: OpenAI is completing the same requests at lower cost.
+
+From a business-logic standpoint, the trade-off is not hard to understand. The per-run training and inference costs of frontier models are high, and consumer subscription fees struggle to cover computing expenses. Shifting resources toward enterprise customers with greater ability to pay is a deliberate adjustment of OpenAI's revenue structure. The problem lies in execution: correcting a billing error is reasonable in itself, but what users feel is a shrinking usable quota and deteriorating model performance arriving at the same time, while official communication stays at the level of technical explanation.
+
+The competitive landscape offers an outlet for this discontent. Anthropic's Claude maintains an edge in coding and long-text processing, Google's Gemini relies on its own ecosystem, and Chinese domestic models keep applying pressure on price and iteration speed. For enterprise customers, private inference and zero data retention are hard thresholds in procurement decisions, and OpenAI's move is expected to open up markets in finance, healthcare and large-scale manufacturing; for individual developers and small-to-medium teams, migration costs are being recalculated.
+
+Worth watching is where the computing power behind the private inference mode will come from. If enterprise custom services require exclusive access to large amounts of inference resources, the quota policies and model specifications of consumer products may come under continued pressure. OpenAI has not yet announced pricing or a launch timetable for private inference, and its contribution to enterprise revenue will need to be verified in subsequent earnings reports.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/9da16396-1528-4aab-a7a4-0c6ead9d795d)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BigGo Finance.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for OpenAI Rolls Out Private Inference to Win Enterprise Clients, but GPT-6.2 Billing Fix Speeds Users' Quota Depletion by 40% - BigGo Finance.`,
+    primary_source: `BigGo Finance`,
+  },
+  {
+    id: 247,
+    title: `iPhone Air पर 54 हजार की कटौती, बैंक कैशबैक से और होगा सस्ता - AajTak`,
+    slug: `iphone-air-54-aajtak-2026`,
+    original_title: `iPhone Air पर 54 हजार की कटौती, बैंक कैशबैक से और होगा सस्ता - AajTak`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:48Z`,
+    updated_at: `2026-11-28T22:54:48Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/visualstories/technology/iphone-air-price-cut-half-price-black-friday-sale-ttecr-287882-28-11-2026`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `/images/articles/iphone-air-54-aajtak-2026.jpg`,
+    image_alt: `iPhone Air पर 54 हजार की कटौती, बैंक कैशबैक से और होगा सस्ता - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Apple का सबसे स्लिम हैंडसेट iPhone Air है, जिसकी थिकनेस 5.64mm है. अब इस हैंडसेट पर कमाल का डिस्काउंट मिल रहा है.`,
+    content: `Apple का सबसे स्लिम हैंडसेट iPhone Air है, जिसकी थिकनेस 5.64mm है. अब इस हैंडसेट पर कमाल का डिस्काउंट मिल रहा है.
+
+iPhone Air को रिलायंस डिजिटल पर जारी ब्लैक फ्राइडे सेल के दौरान  लिस्ट किया है.
+
+सेल पेज पर iPhone Air एक बड़े प्राइस कट के साथ लिस्ट है. iPhone Air अभी 94,990 रुपये में लिस्ट है.
+
+iPhone Air की कीमत ऐपल के ऑफिशियल पोर्टल पर 1,49,900 रुपये है. रिलायंस डिजिटल पर जारी ब्लैक फ्राइडे सेल में सीधे 54 हजार रुपये की कटौती है.
+
+iPhone Air पर बैंक ऑफर और पुराने हैंडसेट को एक्सचेंज करके भी कीमत को कम किया जा सकेगा. 
+HDFC बैंक के कार्ड पर नो कॉस्ट EMI लेने पर इफेक्टिव कीमत 91 हजार रुपये है.
+
+iPhone Air खरीदते समय पुराने हैंडसेट को एक्सचेंज कर सकते हैं. एक्सचेंज वैल्यू आपके स्मार्टफोन की कंडिशन पर निर्भर करती है.
+
+iPhone Air में 6.5 इंच का LTPO सुपर रेटिना एक्सडीआर OLED डिस्प्ले दिया है. इसमें 1260 x 2736 पिक्सल रेजोल्युशन मिलेगा. इसमें 120Hz का रिफ्रेश रेट्स है.
+
+iPhone Air में बैक पैनल पर सिंगल कैमरा मिलता है, जो 48 मेगापिक्सल का फ्यूजन कैमरा है. रियर कैमरा 2X टेलीफोटो कैपिबिलिटीज के साथ आता है.
+
+iPhone Air में 18 मेगापिक्सल का सेल्फी कैमरा दिया गया है. साथ ही कंपनी का दावा है कि यह सिंगल चार्ज में 27 घंटे का वीडियो प्लेबैक दे सकेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/visualstories/technology/iphone-air-price-cut-half-price-black-friday-sale-ttecr-287882-28-11-2026)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `iPhone Air पर 54 हजार की कटौती, बैंक कैशबैक से और होगा सस्ता - AajTak`,
+    summary_hi: `Apple का सबसे स्लिम हैंडसेट iPhone Air है, जिसकी थिकनेस 5.64mm है. अब इस हैंडसेट पर कमाल का डिस्काउंट मिल रहा है.`,
+    content_hi: `Apple का सबसे स्लिम हैंडसेट iPhone Air है, जिसकी थिकनेस 5.64mm है. अब इस हैंडसेट पर कमाल का डिस्काउंट मिल रहा है.
+
+iPhone Air को रिलायंस डिजिटल पर जारी ब्लैक फ्राइडे सेल के दौरान  लिस्ट किया है.
+
+सेल पेज पर iPhone Air एक बड़े प्राइस कट के साथ लिस्ट है. iPhone Air अभी 94,990 रुपये में लिस्ट है.
+
+iPhone Air की कीमत ऐपल के ऑफिशियल पोर्टल पर 1,49,900 रुपये है. रिलायंस डिजिटल पर जारी ब्लैक फ्राइडे सेल में सीधे 54 हजार रुपये की कटौती है.
+
+iPhone Air पर बैंक ऑफर और पुराने हैंडसेट को एक्सचेंज करके भी कीमत को कम किया जा सकेगा. 
+HDFC बैंक के कार्ड पर नो कॉस्ट EMI लेने पर इफेक्टिव कीमत 91 हजार रुपये है.
+
+iPhone Air खरीदते समय पुराने हैंडसेट को एक्सचेंज कर सकते हैं. एक्सचेंज वैल्यू आपके स्मार्टफोन की कंडिशन पर निर्भर करती है.
+
+iPhone Air में 6.5 इंच का LTPO सुपर रेटिना एक्सडीआर OLED डिस्प्ले दिया है. इसमें 1260 x 2736 पिक्सल रेजोल्युशन मिलेगा. इसमें 120Hz का रिफ्रेश रेट्स है.
+
+iPhone Air में बैक पैनल पर सिंगल कैमरा मिलता है, जो 48 मेगापिक्सल का फ्यूजन कैमरा है. रियर कैमरा 2X टेलीफोटो कैपिबिलिटीज के साथ आता है.
+
+iPhone Air में 18 मेगापिक्सल का सेल्फी कैमरा दिया गया है. साथ ही कंपनी का दावा है कि यह सिंगल चार्ज में 27 घंटे का वीडियो प्लेबैक दे सकेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/visualstories/technology/iphone-air-price-cut-half-price-black-friday-sale-ttecr-287882-28-11-2026)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक iPhone Air पर 54 हजार की कटौती, बैंक कैशबैक से और होगा सस्ता - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 248,
+    title: `Israel unity government talks stall: What happens now? - Al Jazeera`,
+    slug: `israel-unity-government-talks-stall-what-happens-now-al-jazeera-2026`,
+    original_title: `Israel unity government talks stall: What happens now? - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:50Z`,
+    updated_at: `2026-11-28T22:54:50Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/israel-unity-government-talks-stall-what-happens-now-al-jazeera-2026.webp`,
+    image_alt: `Israel unity government talks stall: What happens now? - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.`,
+    content: `Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.
+
+The future of Israel’s government remains unclear following October elections that produced no clear winner.
+
+The leader of the centrist Yashar party, Gadi Eisenkot, and his main rival, caretaker Prime Minister Benjamin Netanyahu’s Likud party, have been convening for rounds of talks in a bid to establish a “unity government”.
+
+But the talks ended on Sunday without a conclusive deal, with the two parties announcing that a “follow-up” meeting will be held soon.
+
+So, what is the latest on the talks? And what happens if they fail to reach an agreement?
+
+### Why are Eisenkot and Netanyahu in talks?
+
+Following the October 27 general election, Israeli President Isaac Herzog held consultations with political parties to decide who he would appoint to form a government after neither side secured a majority. Eisenkot and his presumed partners won 48 seats between them, while Netanyahu’s alliance won 53.
+
+Some 67 lawmakers, including from Arab-led parties, endorsed Eisenkot to form the next government, while only 46 backed Netanyahu.
+
+In November, Eisenkot was instructed by Israel’s president to form a new government by December 6, with a deadline that can be extended by 14 days.
+
+In order to form a government, one party, alliance or coalition requires a minimum 61 seats in the 120-seat Knesset. This means Eisenkot must ally with other parties or lawmakers to make up the seat numbers.
+
+Arab-led parties, representing Palestinian citizens of Israel, won a record 19 seats in the election. But Eisenkot has ruled out forming a government with them, which would have given him a 67-seat bloc. Winning over Israel’s two ultra-Orthodox parties, United Torah Judaism and Shas, would give him exactly 61 seats.
+
+He could also form a government with fewer than 61 seats if he wins a parliamentary confidence vote.
+
+Until this week, Eisenkot had struck firm coalition deals with only the Democrats and Yisrael Beiteinu, bringing his total to 36 seats out of a potential 48 – still far from any majority.
+
+Eisenkot has, therefore, been talking to Netanyahu’s right-wing Likud party in hopes of establishing a unity government , but Likud wants a rotation deal that would go against Eisenkot’s promise to replace Netanyahu.
+
+The talks have caused other complications as well. The left-wing Democrats party, which won eight parliament seats, separately said it was suspending talks with Eisenkot this week in protest at the prospect of Netanyahu’s party remaining in government.
+
+On Tuesday, the Yashar party announced that it agreed to sign a coalition pact with the Yisrael Beiteinu party, after meeting with leader Avigdor Lieberman, marking the first confirmed alliance since the election.
+
+Israeli media also reported on Friday that Netanyahu is “preparing” to announce that he is willing to serve second in a prime minister rotation with Eisenkot under a unity government deal.
+
+Israel’s public broadcaster Kan reported that the offer had already been proposed unofficially, so Likud could assume “plausible deniability”, as the party remains conflicted on the terms of the offer.
+
+The rotation deal would mean that Eisenkot would serve for the first two years as prime minister, and Netanyahu would serve the final two years.
+
+But in a statement on Friday, Eisenkot accused the Likud party of stalling coalition talks in a bid to bring about new elections. He claimed that Likud was “unwilling to compromise, and, over two weeks, refused to put a single concrete proposal on the table”.
+
+Eisenkot said the two sides are “approaching a moment of decision”, but the question is “whether Likud will engage in serious negotiations and commit to a partnership that requires compromise or keep up appearances and continue to stall”.
+
+Meanwhile, Eisenkot is grappling with division among his own side as the options of forging alliances with ultra-Orthodox parties or the Arab-majority parties, who are willing to back him, have proved controversial.
+
+The Arab-led parties could give Yashar 19 seats, but Lieberman has said he will not support any government that includes those parties.
+
+### Why is Eisenkot accusing Netanyahu of ‘stalling’?
+
+Eisenkot said Likud’s negotiating team had refused to meet more frequently over the past two weeks. The two sides have met five times.
+
+He added that their team was uncooperative and had rejected three proposals, including one for a state inquiry into the “failures” of October 7, the removal of “extremists” from government and a law making military or national service mandatory for all.
+
+Instead, Eisenkot claimed that Likud proposed “the worst” proposal for a unity government with “the same government, the same partners, no change, no conscription law”.
+
+Eisenkot said Netanyahu’s strategy is to “run down the clock until the mandate expires”, attempting to “drag Israel into another election under the outgoing government”.
+
+“I do not intend to cooperate with such a charade,” he added.
+
+### What happens if no agreement is reached?
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now)`,
+    title_en: `Israel unity government talks stall: What happens now? - Al Jazeera`,
+    summary_en: `Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.`,
+    content_en: `Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.
+
+The future of Israel’s government remains unclear following October elections that produced no clear winner.
+
+The leader of the centrist Yashar party, Gadi Eisenkot, and his main rival, caretaker Prime Minister Benjamin Netanyahu’s Likud party, have been convening for rounds of talks in a bid to establish a “unity government”.
+
+But the talks ended on Sunday without a conclusive deal, with the two parties announcing that a “follow-up” meeting will be held soon.
+
+So, what is the latest on the talks? And what happens if they fail to reach an agreement?
+
+### Why are Eisenkot and Netanyahu in talks?
+
+Following the October 27 general election, Israeli President Isaac Herzog held consultations with political parties to decide who he would appoint to form a government after neither side secured a majority. Eisenkot and his presumed partners won 48 seats between them, while Netanyahu’s alliance won 53.
+
+Some 67 lawmakers, including from Arab-led parties, endorsed Eisenkot to form the next government, while only 46 backed Netanyahu.
+
+In November, Eisenkot was instructed by Israel’s president to form a new government by December 6, with a deadline that can be extended by 14 days.
+
+In order to form a government, one party, alliance or coalition requires a minimum 61 seats in the 120-seat Knesset. This means Eisenkot must ally with other parties or lawmakers to make up the seat numbers.
+
+Arab-led parties, representing Palestinian citizens of Israel, won a record 19 seats in the election. But Eisenkot has ruled out forming a government with them, which would have given him a 67-seat bloc. Winning over Israel’s two ultra-Orthodox parties, United Torah Judaism and Shas, would give him exactly 61 seats.
+
+He could also form a government with fewer than 61 seats if he wins a parliamentary confidence vote.
+
+Until this week, Eisenkot had struck firm coalition deals with only the Democrats and Yisrael Beiteinu, bringing his total to 36 seats out of a potential 48 – still far from any majority.
+
+Eisenkot has, therefore, been talking to Netanyahu’s right-wing Likud party in hopes of establishing a unity government , but Likud wants a rotation deal that would go against Eisenkot’s promise to replace Netanyahu.
+
+The talks have caused other complications as well. The left-wing Democrats party, which won eight parliament seats, separately said it was suspending talks with Eisenkot this week in protest at the prospect of Netanyahu’s party remaining in government.
+
+On Tuesday, the Yashar party announced that it agreed to sign a coalition pact with the Yisrael Beiteinu party, after meeting with leader Avigdor Lieberman, marking the first confirmed alliance since the election.
+
+Israeli media also reported on Friday that Netanyahu is “preparing” to announce that he is willing to serve second in a prime minister rotation with Eisenkot under a unity government deal.
+
+Israel’s public broadcaster Kan reported that the offer had already been proposed unofficially, so Likud could assume “plausible deniability”, as the party remains conflicted on the terms of the offer.
+
+The rotation deal would mean that Eisenkot would serve for the first two years as prime minister, and Netanyahu would serve the final two years.
+
+But in a statement on Friday, Eisenkot accused the Likud party of stalling coalition talks in a bid to bring about new elections. He claimed that Likud was “unwilling to compromise, and, over two weeks, refused to put a single concrete proposal on the table”.
+
+Eisenkot said the two sides are “approaching a moment of decision”, but the question is “whether Likud will engage in serious negotiations and commit to a partnership that requires compromise or keep up appearances and continue to stall”.
+
+Meanwhile, Eisenkot is grappling with division among his own side as the options of forging alliances with ultra-Orthodox parties or the Arab-majority parties, who are willing to back him, have proved controversial.
+
+The Arab-led parties could give Yashar 19 seats, but Lieberman has said he will not support any government that includes those parties.
+
+### Why is Eisenkot accusing Netanyahu of ‘stalling’?
+
+Eisenkot said Likud’s negotiating team had refused to meet more frequently over the past two weeks. The two sides have met five times.
+
+He added that their team was uncooperative and had rejected three proposals, including one for a state inquiry into the “failures” of October 7, the removal of “extremists” from government and a law making military or national service mandatory for all.
+
+Instead, Eisenkot claimed that Likud proposed “the worst” proposal for a unity government with “the same government, the same partners, no change, no conscription law”.
+
+Eisenkot said Netanyahu’s strategy is to “run down the clock until the mandate expires”, attempting to “drag Israel into another election under the outgoing government”.
+
+“I do not intend to cooperate with such a charade,” he added.
+
+### What happens if no agreement is reached?
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Israel unity government talks stall: What happens now? - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 249,
+    title: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    slug: `world-breaking-report-92824-249-2026`,
+    original_title: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:51Z`,
+    updated_at: `2026-11-28T22:54:51Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cmg462vzpg1wo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-92824-249-2026.png`,
+    image_alt: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.`,
+    content: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.
+
+इसराइली मीडिया ने रिपोर्ट किया है कि उन्होंने विपक्षी नेता और प्रधानमंत्री पद के प्रबल दावेदार गादी आइज़नकोट को पीएम पद के लिए रोटेशन का प्रस्ताव दिया है.
+
+इसके तहत पहले दो साल आइज़नकोट और अगले दो साल नेतन्याहू प्रधानमंत्री रह सकते हैं. हालांकि, कुछ मुद्दे ऐसे हैं जिनकी वजह से नेतन्याहू और आइज़नकोट के बीच असहमतियां बरकरार हैं.
+
+लेकिन सवाल है कि जिस आइज़नकोट को चुनाव में नेतन्याहू के ख़िलाफ़ जनादेश मिलने की बात कही जा रही है, वह आख़िर उनके साथ सरकार बनाने पर विचार क्यों करेंगे?
+
+और क्या नेतन्याहू का यह प्रस्ताव वास्तव में सत्ता साझा करने की कोशिश है या फिर सरकार गठन की प्रक्रिया को लंबा खींचकर नए चुनाव का रास्ता तैयार करने की रणनीति?
+
+### नेतन्याहू के प्रस्ताव के पीछे क्या है रणनीति?
+
+टाइम्स ऑफ़ इसराइल ने बताया कि शुक्रवार रात आई एक रिपोर्ट के मुताबिक़, नेतन्याहू इस बात की घोषणा करने की तैयारी में हैं कि वह आइज़नकोट के साथ सत्ता साझा करने के लिए तैयार हैं.
+
+हालांकि, नेतन्याहू की पार्टी लिकुड के भीतर ही इस प्रस्ताव को लेकर मतभेद हैं.
+
+इसराइल के चैनल 13 की रिपोर्ट कहती है कि प्रधानमंत्री कार्यालय से जुड़े अधिकारियों के बीच भी इस कदम को लेकर अलग-अलग विचार हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कान पब्लिक ब्रॉडकास्टर के मुताबिक़, यह प्रस्ताव अनौपचारिक रूप से आइज़नकोट तक पहुंचाया गया है ताकि लिकुड (नेतन्याहू की पार्टी) सार्वजनिक तौर पर इसकी ज़िम्मेदारी लेने से बच सके.
+
+मिडिल ईस्ट मामलों के जानकार क़मर आग़ा का मानना है कि इसराइल में मौजूदा हालात को देखते हुए नेतन्याहू और आइज़नकोट के गठबंधन वाली सरकार बनने की संभावना अधिक है.
+
+बीबीसी न्यूज़ हिन्दी से बातचीत में क़मर आग़ा ने कहा, ''इसराइल में जब भी इस तरह का संकट आता है तो 'नेशनल यूनिटी' गवर्नमेंट बनाने की कोशिश होती है. आइज़नकोट हों या नेतन्याहू, फ़लीस्तीन, ग़ज़ा, लेबनान और सीरिया के मुद्दों पर उनकी नीतियों में बहुत बड़ा अंतर नहीं है.''
+
+इसराइल में नेशनल यूनिटी सरकार ऐसी सरकार होती है, जिसमें सत्ताधारी पार्टी और विपक्ष की प्रमुख पार्टियां मिलकर काम करती हैं. आमतौर पर ऐसी सरकार का गठन युद्ध, आर्थिक संकट या किसी बड़ी राष्ट्रीय आपात स्थिति के समय किया जाता है.
+
+इसके अलावा, जब चुनाव में किसी भी पार्टी या गठबंधन को स्पष्ट बहुमत नहीं मिलता और सरकार बनाने को लेकर राजनीतिक गतिरोध पैदा हो जाता है, तब भी ऐसी सरकार बनाने की कोशिश की जाती है, ताकि बार-बार चुनाव कराने की नौबत न आए.
+
+क़मर आग़ा के मुताबिक़, दोनों नेताओं के बीच असली मतभेद घरेलू राजनीति, आर्थिक स्थिति, अल्ट्रा-ऑर्थोडॉक्स यहूदी समुदाय के युवाओं की मिलिट्री सर्विस और युद्ध के बाद इसराइल की सुरक्षा व्यवस्था को लेकर हैं.
+
+वह कहते हैं, ''इसराइल मूल रूप से एक यहूदी राष्ट्र है. वहां की बड़ी आबादी नहीं चाहती कि अरब दलों की सरकार में कोई बड़ी भूमिका हो. अगर अरब पार्टियां समर्थन देती हैं तो उनकी कुछ शर्तें भी होंगी, जिन्हें स्वीकार करने के लिए आइज़नकोट तैयार नहीं दिखते.''
+
+हालांकि, नेतन्याहू के लिए भी यह गठबंधन केवल प्रधानमंत्री पद बचाने का मामला नहीं है.
+
+सत्ता से बाहर होने पर उन्हें 7 अक्तूबर के हमले के दौरान सुरक्षा व्यवस्था की नाकामी को लेकर गंभीर सवालों का सामना करना पड़ सकता है.
+
+इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमे भी उनकी स्थिति को प्रभावित कर सकते हैं.
+
+जामिया मिल्लिया इस्लामिया विश्वविद्यालय के राजनीति विज्ञान विभाग की प्रोफ़ेसर रेशमी काज़ी मानती हैं कि नेतन्याहू केवल प्रधानमंत्री की कुर्सी बचाने की कोशिश नहीं कर रहे, बल्कि लिकुड पार्टी के भीतर अपनी पकड़ और इसराइल की राजनीति में अपनी केंद्रीय भूमिका भी बनाए रखना चाहते हैं.
+
+प्रो. काज़ी ने बीबीसी न्यूज़ हिन्दी से कहा, "सत्ता से बाहर होने की स्थिति में लिकुड के भीतर उनके नेतृत्व को चुनौती मिल सकती है और पार्टी में नेतृत्व परिवर्तन की मांग उठ सकती है. इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमों और 7 अक्तूबर के हमले की जवाबदेही से जुड़े सवाल भी उनकी राजनीतिक मुश्किलें बढ़ा सकते हैं."
+
+नेतन्याहू सरकार स्वतंत्र जांच के बजाय ऐसी जांच के पक्ष में रही है, जिस पर सरकार का प्रभाव बना रह सके. विपक्ष का आरोप है कि स्वतंत्र जांच से नेतन्याहू और उनकी सरकार की भूमिका पर गंभीर सवाल खड़े हो सकते हैं.
+
+दरअसल, आइज़नकोट और नेतन्याहू के बीच समझौते की सबसे बड़ी मुश्किलों में से एक 7 अक्तूबर 2023 को हमास के हमले की जांच है.
+
+इस हमले में इसराइल की सुरक्षा व्यवस्था की गंभीर नाकामी सामने आई थी. आइज़नकोट चाहते हैं कि इस घटना और उससे पहले की ख़ुफ़िया और सुरक्षा संबंधी चूकों की जांच के लिए स्वतंत्र जांच आयोग बनाया जाए.
+
+आइज़नकोट ने शुक्रवार को सोशल मीडिया पर एक एक्स पोस्ट में कहा कि उनकी पार्टी और लिकुड (नेतन्याहू की पार्टी) के बीच पिछले दो सप्ताह में पांच बार बातचीत हुई है.
+
+उनके मुताबिक़, लिकुड ने इससे ज़्यादा बैठक करने की मांग को स्वीकार नहीं किया.
+
+उन्होंने आरोप लगाया कि लिकुड ने न तो 7 अक्तूबर के हमले की जांच के लिए स्वतंत्र आयोग बनाने पर सहमति दी और न ही सरकार से कट्टरपंथी तत्वों को हटाने या सभी नागरिकों के लिए मिलिट्री सर्विस अनिवार्य करने वाले क़ानून पर चर्चा करने की इच्छा दिखाई.
+
+आइज़नकोट ने लिखा, "लिकुड की ओर से एक ऐसी सरकार का प्रस्ताव रखा गया, जिसमें मौजूदा सरकार और उसके सहयोगी दल बने रहें, लेकिन कोई वास्तविक बदलाव न हो. मैं इस तरह की प्रक्रिया में शामिल नहीं हो सकता."
+
+### अरब दलों से समर्थन लेने में क्यों हिचकिचा रहे आइज़नकोट?
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmg462vzpg1wo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    summary_hi: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.`,
+    content_hi: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.
+
+इसराइली मीडिया ने रिपोर्ट किया है कि उन्होंने विपक्षी नेता और प्रधानमंत्री पद के प्रबल दावेदार गादी आइज़नकोट को पीएम पद के लिए रोटेशन का प्रस्ताव दिया है.
+
+इसके तहत पहले दो साल आइज़नकोट और अगले दो साल नेतन्याहू प्रधानमंत्री रह सकते हैं. हालांकि, कुछ मुद्दे ऐसे हैं जिनकी वजह से नेतन्याहू और आइज़नकोट के बीच असहमतियां बरकरार हैं.
+
+लेकिन सवाल है कि जिस आइज़नकोट को चुनाव में नेतन्याहू के ख़िलाफ़ जनादेश मिलने की बात कही जा रही है, वह आख़िर उनके साथ सरकार बनाने पर विचार क्यों करेंगे?
+
+और क्या नेतन्याहू का यह प्रस्ताव वास्तव में सत्ता साझा करने की कोशिश है या फिर सरकार गठन की प्रक्रिया को लंबा खींचकर नए चुनाव का रास्ता तैयार करने की रणनीति?
+
+### नेतन्याहू के प्रस्ताव के पीछे क्या है रणनीति?
+
+टाइम्स ऑफ़ इसराइल ने बताया कि शुक्रवार रात आई एक रिपोर्ट के मुताबिक़, नेतन्याहू इस बात की घोषणा करने की तैयारी में हैं कि वह आइज़नकोट के साथ सत्ता साझा करने के लिए तैयार हैं.
+
+हालांकि, नेतन्याहू की पार्टी लिकुड के भीतर ही इस प्रस्ताव को लेकर मतभेद हैं.
+
+इसराइल के चैनल 13 की रिपोर्ट कहती है कि प्रधानमंत्री कार्यालय से जुड़े अधिकारियों के बीच भी इस कदम को लेकर अलग-अलग विचार हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कान पब्लिक ब्रॉडकास्टर के मुताबिक़, यह प्रस्ताव अनौपचारिक रूप से आइज़नकोट तक पहुंचाया गया है ताकि लिकुड (नेतन्याहू की पार्टी) सार्वजनिक तौर पर इसकी ज़िम्मेदारी लेने से बच सके.
+
+मिडिल ईस्ट मामलों के जानकार क़मर आग़ा का मानना है कि इसराइल में मौजूदा हालात को देखते हुए नेतन्याहू और आइज़नकोट के गठबंधन वाली सरकार बनने की संभावना अधिक है.
+
+बीबीसी न्यूज़ हिन्दी से बातचीत में क़मर आग़ा ने कहा, ''इसराइल में जब भी इस तरह का संकट आता है तो 'नेशनल यूनिटी' गवर्नमेंट बनाने की कोशिश होती है. आइज़नकोट हों या नेतन्याहू, फ़लीस्तीन, ग़ज़ा, लेबनान और सीरिया के मुद्दों पर उनकी नीतियों में बहुत बड़ा अंतर नहीं है.''
+
+इसराइल में नेशनल यूनिटी सरकार ऐसी सरकार होती है, जिसमें सत्ताधारी पार्टी और विपक्ष की प्रमुख पार्टियां मिलकर काम करती हैं. आमतौर पर ऐसी सरकार का गठन युद्ध, आर्थिक संकट या किसी बड़ी राष्ट्रीय आपात स्थिति के समय किया जाता है.
+
+इसके अलावा, जब चुनाव में किसी भी पार्टी या गठबंधन को स्पष्ट बहुमत नहीं मिलता और सरकार बनाने को लेकर राजनीतिक गतिरोध पैदा हो जाता है, तब भी ऐसी सरकार बनाने की कोशिश की जाती है, ताकि बार-बार चुनाव कराने की नौबत न आए.
+
+क़मर आग़ा के मुताबिक़, दोनों नेताओं के बीच असली मतभेद घरेलू राजनीति, आर्थिक स्थिति, अल्ट्रा-ऑर्थोडॉक्स यहूदी समुदाय के युवाओं की मिलिट्री सर्विस और युद्ध के बाद इसराइल की सुरक्षा व्यवस्था को लेकर हैं.
+
+वह कहते हैं, ''इसराइल मूल रूप से एक यहूदी राष्ट्र है. वहां की बड़ी आबादी नहीं चाहती कि अरब दलों की सरकार में कोई बड़ी भूमिका हो. अगर अरब पार्टियां समर्थन देती हैं तो उनकी कुछ शर्तें भी होंगी, जिन्हें स्वीकार करने के लिए आइज़नकोट तैयार नहीं दिखते.''
+
+हालांकि, नेतन्याहू के लिए भी यह गठबंधन केवल प्रधानमंत्री पद बचाने का मामला नहीं है.
+
+सत्ता से बाहर होने पर उन्हें 7 अक्तूबर के हमले के दौरान सुरक्षा व्यवस्था की नाकामी को लेकर गंभीर सवालों का सामना करना पड़ सकता है.
+
+इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमे भी उनकी स्थिति को प्रभावित कर सकते हैं.
+
+जामिया मिल्लिया इस्लामिया विश्वविद्यालय के राजनीति विज्ञान विभाग की प्रोफ़ेसर रेशमी काज़ी मानती हैं कि नेतन्याहू केवल प्रधानमंत्री की कुर्सी बचाने की कोशिश नहीं कर रहे, बल्कि लिकुड पार्टी के भीतर अपनी पकड़ और इसराइल की राजनीति में अपनी केंद्रीय भूमिका भी बनाए रखना चाहते हैं.
+
+प्रो. काज़ी ने बीबीसी न्यूज़ हिन्दी से कहा, "सत्ता से बाहर होने की स्थिति में लिकुड के भीतर उनके नेतृत्व को चुनौती मिल सकती है और पार्टी में नेतृत्व परिवर्तन की मांग उठ सकती है. इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमों और 7 अक्तूबर के हमले की जवाबदेही से जुड़े सवाल भी उनकी राजनीतिक मुश्किलें बढ़ा सकते हैं."
+
+नेतन्याहू सरकार स्वतंत्र जांच के बजाय ऐसी जांच के पक्ष में रही है, जिस पर सरकार का प्रभाव बना रह सके. विपक्ष का आरोप है कि स्वतंत्र जांच से नेतन्याहू और उनकी सरकार की भूमिका पर गंभीर सवाल खड़े हो सकते हैं.
+
+दरअसल, आइज़नकोट और नेतन्याहू के बीच समझौते की सबसे बड़ी मुश्किलों में से एक 7 अक्तूबर 2023 को हमास के हमले की जांच है.
+
+इस हमले में इसराइल की सुरक्षा व्यवस्था की गंभीर नाकामी सामने आई थी. आइज़नकोट चाहते हैं कि इस घटना और उससे पहले की ख़ुफ़िया और सुरक्षा संबंधी चूकों की जांच के लिए स्वतंत्र जांच आयोग बनाया जाए.
+
+आइज़नकोट ने शुक्रवार को सोशल मीडिया पर एक एक्स पोस्ट में कहा कि उनकी पार्टी और लिकुड (नेतन्याहू की पार्टी) के बीच पिछले दो सप्ताह में पांच बार बातचीत हुई है.
+
+उनके मुताबिक़, लिकुड ने इससे ज़्यादा बैठक करने की मांग को स्वीकार नहीं किया.
+
+उन्होंने आरोप लगाया कि लिकुड ने न तो 7 अक्तूबर के हमले की जांच के लिए स्वतंत्र आयोग बनाने पर सहमति दी और न ही सरकार से कट्टरपंथी तत्वों को हटाने या सभी नागरिकों के लिए मिलिट्री सर्विस अनिवार्य करने वाले क़ानून पर चर्चा करने की इच्छा दिखाई.
+
+आइज़नकोट ने लिखा, "लिकुड की ओर से एक ऐसी सरकार का प्रस्ताव रखा गया, जिसमें मौजूदा सरकार और उसके सहयोगी दल बने रहें, लेकिन कोई वास्तविक बदलाव न हो. मैं इस तरह की प्रक्रिया में शामिल नहीं हो सकता."
+
+### अरब दलों से समर्थन लेने में क्यों हिचकिचा रहे आइज़नकोट?
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmg462vzpg1wo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 250,
+    title: `Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise - Chess.com`,
+    slug: `sindarov-holds-draw-in-game-4-as-gukesh-again-springs-early-surprise-c-2026`,
+    original_title: `Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise - Chess.com`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:52Z`,
+    updated_at: `2026-11-28T22:54:52Z`,
+    source_name: `Chess.com`,
+    source_url: `https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4`,
+    source_courtesy: `Source: Chess.com`,
+    image_url: `/images/articles/sindarov-holds-draw-in-game-4-as-gukesh-again-springs-early-surprise-c-2026.png`,
+    image_alt: `Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise - Chess.com`,
+    image_courtesy: `Image: Chess.com (External Source Attribution)`,
+    image_photographer: `Chess.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov 's Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who clai`,
+    content: `World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov 's Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who claimed a fourth draw in a row on move 34. The score in the Salesforce FIDE World Championship 2026 is now level at 2-2 with 10 games to go.
+
+Game five, when Sindarov will have the white pieces, starts on Sunday, November 29, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .
+
+Check out Nakamura's recap of the game, as well as our full playlist with recaps by partner streamers , including IM Levy Rozman .
+
+GM Dejan Bojkov has annotated the game below.
+
+After the game, but before the press conference, the players summed up the day's action.
+
+Sindarov: "In general chess is an equal game — if both sides play well it always will be a draw. Today was a tricky game, but I think we both played well!" Gukesh: "Qb1 is so beautiful I just had to play it!" #GukeshSindarov https://t.co/ZdEA2gR0Zs
+
+Gukesh had managed to land an amazing idea on the board, but Sindarov quickly saw the danger and then defended brilliantly to hold a draw. Neither player has yet made a single serious mistake in Geneva.
+
+Game four gave us the first idea of what Sindarov had planned to meet 1.e4 , as he went for the rock-solid Petroff Defense, an opening more familiar as Black to his second, GM Nikita Vitiugov , who worked extensively with GM Ian Nepomniachtchi during the latter's world championship campaign.
+
+Sindarov had rarely played the opening himself, but noted, "I played all my life 1.e4, I played many, many times against the Petroff, so it’s not a new position for me."
+
+Sindarov said he expected to be surprised early on, but not the way he was—after playing the less common 5...Be7 in game three, Gukesh unleashed the near novelty 5.Be2 in game four.
+
+Sindarov didn't try to bluff, and instead spent 18 minutes on his reply, later explaining he was trying to work out the best way to develop his pieces.
+
+In fact, after 5...Nc6 6.0-0 , Sindarov's 6...a6 seemed to achieve the goal of getting Gukesh at least somewhat out of his preparation.
+
+The suspicion, however, is that the game transposed back to Gukesh's preparation, and Sindarov confessed it was a "big surprise" when Gukesh blitzed out 9.Qb1! .
+
+"This is modern chess!" exclaimed GM Judit Polgar , while in the press conference Gukesh couldn't stop smiling as he commented, "It was just too beautiful—I was hoping that I get to play this and I was just too happy to actually play it on the board!"
+
+The seemingly absurdly-placed queen is in fact targeting the e4-knight, so that the natural 9...0-0? loses to 10.Nxd5!! Bxd5 11.c4!, hitting the knight's defender.
+
+In a way, however, the idea would have been much stronger for a blitz game, with Sindarov telling FM Mike Klein afterward that it took him about 30 seconds to work out the trap.
+
+Sindarov tells @ChessMike how long it took to spot Gukesh's trap: "If someone plays some rare move like 9.Qb1! you always understand what's the idea of this move, so it doesn't take too much time to see the 10.Nxd5! idea — two minutes, maybe 30 seconds!" #GukeshSindarov https://t.co/HhuxhnbfLM
+
+Sindarov solved the problem by taking on c3, after an around eight-minute think, but he admitted he'd again lost an opening battle: "He got the position which he really wants. In general, I'm thinking my position is super solid, hard to beat, but OK, I think he got a position which is easier to play with White."
+
+What followed was, in GM Wesley So 's words, "perfect defense."
+
+Perfect defense by Javo today. Gukesh pushed and shows interesting opening ideas every game. 😀
+
+Again and again, whenever there was a clear move to most efficiently shut down White's play, Sindarov would find it. He correctly reasoned that if he was going to play ...f6 he had to do it at the first opportunity, on move 13, before Gukesh could fully arrange his pieces to prevent it.
+
+Still, our commentators liked the position Gukesh achieved after 18.Qb4 .
+
+After 18.Qb4 Judit says Gukesh has "an extremely pleasant position!" https://t.co/nOXGqrIMwA #GukeshSindarov https://t.co/NiqQzpxfQN
+
+Gukesh had a similar feeling, explaining:
+
+I thought I might have something, because the a6-pawn is a permanent weakness, the c5-square is mine now, but I think he just solved it very concretely. This 18...Bf5! and what he did in the game, because he constantly keeps getting this ...Be4 move, which is very annoying.
+
+It wasn't just on the board that Sindarov was solving his problems. He also managed to take over on the clock after 20...Rae8! .
+
+A few moves later, Gukesh thought for 15 minutes, while Sindarov paced around the playing hall, not wanting to go too far from the board.
+
+Sindarov can't sit still with the tension, and gets up, "circling like a shark!" (Neiksans) #GukeshSindarov https://t.co/o1jF3z3FOM
+
+If either player decided to go all-out for a win there were ways that could backfire disastrously, but both controlled their emotions and soon decided there was nothing better than to make a draw in the tricky endgame.
+
+Gukesh had previously dodged claiming the draw by repetition, but this time he was the one to call over the arbiter and fix the peaceful outcome.
+
+---
+
+**Original Source:** [Chess.com](https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4)`,
+    title_en: `Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise - Chess.com`,
+    summary_en: `World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov 's Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who clai`,
+    content_en: `World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov 's Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who claimed a fourth draw in a row on move 34. The score in the Salesforce FIDE World Championship 2026 is now level at 2-2 with 10 games to go.
+
+Game five, when Sindarov will have the white pieces, starts on Sunday, November 29, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .
+
+Check out Nakamura's recap of the game, as well as our full playlist with recaps by partner streamers , including IM Levy Rozman .
+
+GM Dejan Bojkov has annotated the game below.
+
+After the game, but before the press conference, the players summed up the day's action.
+
+Sindarov: "In general chess is an equal game — if both sides play well it always will be a draw. Today was a tricky game, but I think we both played well!" Gukesh: "Qb1 is so beautiful I just had to play it!" #GukeshSindarov https://t.co/ZdEA2gR0Zs
+
+Gukesh had managed to land an amazing idea on the board, but Sindarov quickly saw the danger and then defended brilliantly to hold a draw. Neither player has yet made a single serious mistake in Geneva.
+
+Game four gave us the first idea of what Sindarov had planned to meet 1.e4 , as he went for the rock-solid Petroff Defense, an opening more familiar as Black to his second, GM Nikita Vitiugov , who worked extensively with GM Ian Nepomniachtchi during the latter's world championship campaign.
+
+Sindarov had rarely played the opening himself, but noted, "I played all my life 1.e4, I played many, many times against the Petroff, so it’s not a new position for me."
+
+Sindarov said he expected to be surprised early on, but not the way he was—after playing the less common 5...Be7 in game three, Gukesh unleashed the near novelty 5.Be2 in game four.
+
+Sindarov didn't try to bluff, and instead spent 18 minutes on his reply, later explaining he was trying to work out the best way to develop his pieces.
+
+In fact, after 5...Nc6 6.0-0 , Sindarov's 6...a6 seemed to achieve the goal of getting Gukesh at least somewhat out of his preparation.
+
+The suspicion, however, is that the game transposed back to Gukesh's preparation, and Sindarov confessed it was a "big surprise" when Gukesh blitzed out 9.Qb1! .
+
+"This is modern chess!" exclaimed GM Judit Polgar , while in the press conference Gukesh couldn't stop smiling as he commented, "It was just too beautiful—I was hoping that I get to play this and I was just too happy to actually play it on the board!"
+
+The seemingly absurdly-placed queen is in fact targeting the e4-knight, so that the natural 9...0-0? loses to 10.Nxd5!! Bxd5 11.c4!, hitting the knight's defender.
+
+In a way, however, the idea would have been much stronger for a blitz game, with Sindarov telling FM Mike Klein afterward that it took him about 30 seconds to work out the trap.
+
+Sindarov tells @ChessMike how long it took to spot Gukesh's trap: "If someone plays some rare move like 9.Qb1! you always understand what's the idea of this move, so it doesn't take too much time to see the 10.Nxd5! idea — two minutes, maybe 30 seconds!" #GukeshSindarov https://t.co/HhuxhnbfLM
+
+Sindarov solved the problem by taking on c3, after an around eight-minute think, but he admitted he'd again lost an opening battle: "He got the position which he really wants. In general, I'm thinking my position is super solid, hard to beat, but OK, I think he got a position which is easier to play with White."
+
+What followed was, in GM Wesley So 's words, "perfect defense."
+
+Perfect defense by Javo today. Gukesh pushed and shows interesting opening ideas every game. 😀
+
+Again and again, whenever there was a clear move to most efficiently shut down White's play, Sindarov would find it. He correctly reasoned that if he was going to play ...f6 he had to do it at the first opportunity, on move 13, before Gukesh could fully arrange his pieces to prevent it.
+
+Still, our commentators liked the position Gukesh achieved after 18.Qb4 .
+
+After 18.Qb4 Judit says Gukesh has "an extremely pleasant position!" https://t.co/nOXGqrIMwA #GukeshSindarov https://t.co/NiqQzpxfQN
+
+Gukesh had a similar feeling, explaining:
+
+I thought I might have something, because the a6-pawn is a permanent weakness, the c5-square is mine now, but I think he just solved it very concretely. This 18...Bf5! and what he did in the game, because he constantly keeps getting this ...Be4 move, which is very annoying.
+
+It wasn't just on the board that Sindarov was solving his problems. He also managed to take over on the clock after 20...Rae8! .
+
+A few moves later, Gukesh thought for 15 minutes, while Sindarov paced around the playing hall, not wanting to go too far from the board.
+
+Sindarov can't sit still with the tension, and gets up, "circling like a shark!" (Neiksans) #GukeshSindarov https://t.co/o1jF3z3FOM
+
+If either player decided to go all-out for a win there were ways that could backfire disastrously, but both controlled their emotions and soon decided there was nothing better than to make a draw in the tricky endgame.
+
+Gukesh had previously dodged claiming the draw by repetition, but this time he was the one to call over the arbiter and fix the peaceful outcome.
+
+---
+
+**Original Source:** [Chess.com](https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Chess.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise - Chess.com.`,
+    primary_source: `Chess.com`,
+  },
+  {
+    id: 251,
+    title: `भारतीय महिलाओं ने चौथी बार एशियन चैंपियंस ट्रॉफी खिताब पर किया कब्‍जा, चीन को हराकर रचा इतिहास - Jagran`,
+    slug: `sports-breaking-report-45902-251-2026`,
+    original_title: `भारतीय महिलाओं ने चौथी बार एशियन चैंपियंस ट्रॉफी खिताब पर किया कब्‍जा, चीन को हराकर रचा इतिहास - Jagran`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:54Z`,
+    updated_at: `2026-11-28T22:54:54Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/hockey/headlines-india-women-hockey-team-beat-china-to-win-womens-asian-champions-trophy-title-40451678.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/sports-breaking-report-45902-251-2026.webp`,
+    image_alt: `भारतीय महिलाओं ने चौथी बार एशियन चैंपियंस ट्रॉफी खिताब पर किया कब्‍जा, चीन को हराकर रचा इतिहास - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय महिला हॉकी टीम ने महिला एशियन चैंपियंस ट्रॉफी के फाइनल में चीन को 3-1 से मात देकर इतिहास रच दिया। भारत ने चौथी बार खिताब अपने नाम किया।`,
+    content: `भारतीय महिला हॉकी टीम ने महिला एशियन चैंपियंस ट्रॉफी के फाइनल में चीन को 3-1 से मात देकर इतिहास रच दिया। भारत ने चौथी बार खिताब अपने नाम किया।
+
+भारतीय महिला हॉकी टीम (Pic Credit- Hockey India X)
+
+भारत ने महिला एश‍ियन चैंपियंस ट्रॉफी का खिताब जीता
+
+भारत ने फाइनल में चीन को 3-1 से मात दी
+
+भारत ने चौथी बार महिला एशियन चैंपियंस ट्रॉफी का खिताब जीता
+
+स्‍पोर्ट्स डेस्‍क, नई दिल्‍ली । भारतीय महिला हॉकी टीम ने शनिवार को महिला एशियन चैंपियंस ट्रॉफी का खिताब जीतकर इतिहास रच दिया। भारतीय टीम ने भोपाल के इंटरनेशनल स्पोर्ट्स काम्प्लेक्स में खेले गए फाइनल में चीन को 3-1 से मात दी।
+
+भारत ने रिकॉर्ड चौथी बार महिला एशियन चैंपियंस ट्रॉफी का खिताब जीता। वैसे, यह लगातार तीसरा मौका है, जब भारत ने महिला एशियन चैंपियंस ट्रॉफी का खिताब अपने नाम किया यानी खिताबी हैट्रिक पूरी की। भारत इस प्रतियोगिता की सबसे सफल टीम बन चुकी है। भारत ने 2016, 2023, 2024 और 2026 में खिताब अपने नाम किए।
+
+रांची (2023), राजगीर (2024) के बाद भोपाल में भी खिताब जीतकर भारतीय टीम ने अपनी मेजबानी में लगातार तीसरी बार चैंपियन बनने का इतिहास रचा। जीत के बाद मुख्यमंत्री डॉ. मोहन यादव ने खिलाड़ियों का उत्साह बढ़ाया।
+
+मैच के पहले क्वार्टर में चीन ने आक्रामक खेल दिखाया। तीन बार की चैंपियन भारतीय टीम को उसने लगातार दबाव में रखा और तीन पेनाल्टी कॉर्नर हासिल किए। हालांकि भारतीय रक्षापंक्ति ने चीन को गोल करने का मौका नहीं दिया।
+
+दूसरे क्वार्टर में भी चीन का दबदबा कायम रहा। मैच के 25वें मिनट में यूजुन चेन ने गोलकर चीन को 1-0 की बढ़त दिला दी। हाफ टाइम तक भारत बराबरी का गोल नहीं कर सका।
+
+तीसरे क्वार्टर में भारतीय टीम ने पलटवार किया। 38वें मिनट में मिले पेनाल्टी कॉर्नर पर कप्तान सलीमा के पास से दीपिका ने गोलकर स्कोर 1-1 कर दिया। इसके चार मिनट बाद 42वें मिनट में ईशिका ने मैदानी गोलकर भारत को 2-1 से आगे कर दिया।
+
+अगले ही मिनट भारत को एक और पेनाल्टी कॉर्नर मिला, जिस पर दीपिका ने अपना दूसरा और टीम का तीसरा गोल दाग दिया। चौथे क्वार्टर में चीन ने वापसी के कई प्रयास किए, लेकिन भारतीय खिलाड़ियों ने मजबूत रक्षापंक्ति के दम पर बढ़त कायम रखी। दर्शकों के लगातार उत्साहवर्धन के बीच भारत ने 3-1 से जीत दर्ज कर खिताब पर कब्जा जमा लिया।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/hockey/headlines-india-women-hockey-team-beat-china-to-win-womens-asian-champions-trophy-title-40451678.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `भारतीय महिलाओं ने चौथी बार एशियन चैंपियंस ट्रॉफी खिताब पर किया कब्‍जा, चीन को हराकर रचा इतिहास - Jagran`,
+    summary_hi: `भारतीय महिला हॉकी टीम ने महिला एशियन चैंपियंस ट्रॉफी के फाइनल में चीन को 3-1 से मात देकर इतिहास रच दिया। भारत ने चौथी बार खिताब अपने नाम किया।`,
+    content_hi: `भारतीय महिला हॉकी टीम ने महिला एशियन चैंपियंस ट्रॉफी के फाइनल में चीन को 3-1 से मात देकर इतिहास रच दिया। भारत ने चौथी बार खिताब अपने नाम किया।
+
+भारतीय महिला हॉकी टीम (Pic Credit- Hockey India X)
+
+भारत ने महिला एश‍ियन चैंपियंस ट्रॉफी का खिताब जीता
+
+भारत ने फाइनल में चीन को 3-1 से मात दी
+
+भारत ने चौथी बार महिला एशियन चैंपियंस ट्रॉफी का खिताब जीता
+
+स्‍पोर्ट्स डेस्‍क, नई दिल्‍ली । भारतीय महिला हॉकी टीम ने शनिवार को महिला एशियन चैंपियंस ट्रॉफी का खिताब जीतकर इतिहास रच दिया। भारतीय टीम ने भोपाल के इंटरनेशनल स्पोर्ट्स काम्प्लेक्स में खेले गए फाइनल में चीन को 3-1 से मात दी।
+
+भारत ने रिकॉर्ड चौथी बार महिला एशियन चैंपियंस ट्रॉफी का खिताब जीता। वैसे, यह लगातार तीसरा मौका है, जब भारत ने महिला एशियन चैंपियंस ट्रॉफी का खिताब अपने नाम किया यानी खिताबी हैट्रिक पूरी की। भारत इस प्रतियोगिता की सबसे सफल टीम बन चुकी है। भारत ने 2016, 2023, 2024 और 2026 में खिताब अपने नाम किए।
+
+रांची (2023), राजगीर (2024) के बाद भोपाल में भी खिताब जीतकर भारतीय टीम ने अपनी मेजबानी में लगातार तीसरी बार चैंपियन बनने का इतिहास रचा। जीत के बाद मुख्यमंत्री डॉ. मोहन यादव ने खिलाड़ियों का उत्साह बढ़ाया।
+
+मैच के पहले क्वार्टर में चीन ने आक्रामक खेल दिखाया। तीन बार की चैंपियन भारतीय टीम को उसने लगातार दबाव में रखा और तीन पेनाल्टी कॉर्नर हासिल किए। हालांकि भारतीय रक्षापंक्ति ने चीन को गोल करने का मौका नहीं दिया।
+
+दूसरे क्वार्टर में भी चीन का दबदबा कायम रहा। मैच के 25वें मिनट में यूजुन चेन ने गोलकर चीन को 1-0 की बढ़त दिला दी। हाफ टाइम तक भारत बराबरी का गोल नहीं कर सका।
+
+तीसरे क्वार्टर में भारतीय टीम ने पलटवार किया। 38वें मिनट में मिले पेनाल्टी कॉर्नर पर कप्तान सलीमा के पास से दीपिका ने गोलकर स्कोर 1-1 कर दिया। इसके चार मिनट बाद 42वें मिनट में ईशिका ने मैदानी गोलकर भारत को 2-1 से आगे कर दिया।
+
+अगले ही मिनट भारत को एक और पेनाल्टी कॉर्नर मिला, जिस पर दीपिका ने अपना दूसरा और टीम का तीसरा गोल दाग दिया। चौथे क्वार्टर में चीन ने वापसी के कई प्रयास किए, लेकिन भारतीय खिलाड़ियों ने मजबूत रक्षापंक्ति के दम पर बढ़त कायम रखी। दर्शकों के लगातार उत्साहवर्धन के बीच भारत ने 3-1 से जीत दर्ज कर खिताब पर कब्जा जमा लिया।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/hockey/headlines-india-women-hockey-team-beat-china-to-win-womens-asian-champions-trophy-title-40451678.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक भारतीय महिलाओं ने चौथी बार एशियन चैंपियंस ट्रॉफी खिताब पर किया कब्‍जा, चीन को हराकर रचा इतिहास - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 252,
+    title: `Ramayana: Part 1' box office collection day 23: The Ranbir Kapoor, Yash, Sai Pallavi starrer touches Rs`,
+    slug: `ramayana-part-1-box-office-collection-day-23-the-ranbir-kapoor-yash-sa-2026`,
+    original_title: `Ramayana: Part 1' box office collection day 23: The Ranbir Kapoor, Yash, Sai Pallavi starrer touches Rs`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:58Z`,
+    updated_at: `2026-11-28T22:54:58Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-part-1-box-office-collection-day-23-live-the-ranbir-kapoor-yash-sai-pallavi-starrer-set-to-cross-rs-1000-crore-net-in-india-on-fourth-friday/articleshow/136215628.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/ramayana-part-1-box-office-collection-day-23-the-ranbir-kapoor-yash-sa-2026.jpg`,
+    image_alt: `Ramayana: Part 1' box office collection day 23: The Ranbir Kapoor, Yash, Sai Pallavi starrer touches Rs`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `'Ramayana' is nearing a major milestone at the Indian box office as it enters its fourth Friday in theatres. The Ranbir Kapoor and Yash-starrer has collected Rs 992.10 crore net in India in 22 days and is now just Rs 7.90 crore away from cr`,
+    content: `'Ramayana' is nearing a major milestone at the Indian box office as it enters its fourth Friday in theatres. The Ranbir Kapoor and Yash-starrer has collected Rs 992.10 crore net in India in 22 days and is now just Rs 7.90 crore away from crossing the Rs 1,000 crore mark. The film wrapped up its third week with a collection of Rs 128.35 crore net.'Ramayana' is witnessing a gradual slowdown in its theatrical run as it enters its fourth week.
+
+The mythological epic has collected an estimated Rs 8.45 crore net in India so far on Day 23, according to Sacnilk's live tracking data updated till afternoon. With this, its total domestic net collection has reached Rs 1,000.55 crore.'Ramayana' Day 23 collection: Language-wise breakdownThe Hindi version has contributed the largest share of Friday's earnings so far, collecting Rs 1.39 crore from 2,466 shows.
+
+The Kannada version has added Rs 52 lakh from 157 shows, while the Tamil version has earned Rs 28 lakh from 290 shows. The Telugu version has contributed another Rs 5 lakh from 73 shows. These are live estimates and are likely to change as more shows are tracked through the day.Day wise net collection of 'Ramayana: Part 1'Day 1 – Rs 64.85 crDay 2 – Rs 48.05 crDay 3 – Rs 69.80 crDay 4 – Rs 56.15 crDay 5 – Rs 107.50 crDay 6 – Rs 94.10 crDay 7 – Rs 70.65 crDay 8 – Rs 53.50 crDay 9 – Rs 48.10 crDay 10 – Rs 72.90 crDay 11 – Rs 75 crDay 12 – Rs 32 crDay 13 – Rs 28.60 crDay 14 – Rs 23.20 crDay 15 – Rs 19.35 crDay 16 – Rs 15.75 crDay 17 – Rs 27.65 crDay 18 – Rs 35.60 crDay 19 – Rs 12.70 crDay 20 – Rs 17.50 crDay 21 – Rs 9.50 crDay 22 – Rs 9.65 crDay 23 - Rs 8.45 crTotal: Rs 1,000.55 crore net'Ramayana' box office collection Day 24 [LIVE]: Ranbir Kapoor, Sai Pallavi, and Yash starrer set to cross Rs 1010 crore net in IndiaGet the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-part-1-box-office-collection-day-23-live-the-ranbir-kapoor-yash-sai-pallavi-starrer-set-to-cross-rs-1000-crore-net-in-india-on-fourth-friday/articleshow/136215628.cms)`,
+    title_en: `Ramayana: Part 1' box office collection day 23: The Ranbir Kapoor, Yash, Sai Pallavi starrer touches Rs`,
+    summary_en: `'Ramayana' is nearing a major milestone at the Indian box office as it enters its fourth Friday in theatres. The Ranbir Kapoor and Yash-starrer has collected Rs 992.10 crore net in India in 22 days and is now just Rs 7.90 crore away from cr`,
+    content_en: `'Ramayana' is nearing a major milestone at the Indian box office as it enters its fourth Friday in theatres. The Ranbir Kapoor and Yash-starrer has collected Rs 992.10 crore net in India in 22 days and is now just Rs 7.90 crore away from crossing the Rs 1,000 crore mark. The film wrapped up its third week with a collection of Rs 128.35 crore net.'Ramayana' is witnessing a gradual slowdown in its theatrical run as it enters its fourth week.
+
+The mythological epic has collected an estimated Rs 8.45 crore net in India so far on Day 23, according to Sacnilk's live tracking data updated till afternoon. With this, its total domestic net collection has reached Rs 1,000.55 crore.'Ramayana' Day 23 collection: Language-wise breakdownThe Hindi version has contributed the largest share of Friday's earnings so far, collecting Rs 1.39 crore from 2,466 shows.
+
+The Kannada version has added Rs 52 lakh from 157 shows, while the Tamil version has earned Rs 28 lakh from 290 shows. The Telugu version has contributed another Rs 5 lakh from 73 shows. These are live estimates and are likely to change as more shows are tracked through the day.Day wise net collection of 'Ramayana: Part 1'Day 1 – Rs 64.85 crDay 2 – Rs 48.05 crDay 3 – Rs 69.80 crDay 4 – Rs 56.15 crDay 5 – Rs 107.50 crDay 6 – Rs 94.10 crDay 7 – Rs 70.65 crDay 8 – Rs 53.50 crDay 9 – Rs 48.10 crDay 10 – Rs 72.90 crDay 11 – Rs 75 crDay 12 – Rs 32 crDay 13 – Rs 28.60 crDay 14 – Rs 23.20 crDay 15 – Rs 19.35 crDay 16 – Rs 15.75 crDay 17 – Rs 27.65 crDay 18 – Rs 35.60 crDay 19 – Rs 12.70 crDay 20 – Rs 17.50 crDay 21 – Rs 9.50 crDay 22 – Rs 9.65 crDay 23 - Rs 8.45 crTotal: Rs 1,000.55 crore net'Ramayana' box office collection Day 24 [LIVE]: Ranbir Kapoor, Sai Pallavi, and Yash starrer set to cross Rs 1010 crore net in IndiaGet the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-part-1-box-office-collection-day-23-live-the-ranbir-kapoor-yash-sai-pallavi-starrer-set-to-cross-rs-1000-crore-net-in-india-on-fourth-friday/articleshow/136215628.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Ramayana: Part 1' box office collection day 23: The Ranbir Kapoor, Yash, Sai Pallavi starrer touches Rs.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 253,
+    title: `भारत की 'तमाशा क्वीन' की कहानी, जिस पर बनी है श्रद्धा कपूर की फ़िल्म 'ईथा'`,
+    slug: `entertainment-breaking-report-98752-253-2026`,
+    original_title: `भारत की 'तमाशा क्वीन' की कहानी, जिस पर बनी है श्रद्धा कपूर की फ़िल्म 'ईथा'`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:54:59Z`,
+    updated_at: `2026-11-28T22:54:59Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cr62pl7zn7npo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/entertainment-breaking-report-98752-253-2026.jpg`,
+    image_alt: `भारत की 'तमाशा क्वीन' की कहानी, जिस पर बनी है श्रद्धा कपूर की फ़िल्म 'ईथा'`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `महाराष्ट्र के लोक रंगमंच की सबसे महान कलाकारों में से एक, विठाबाई नारायणगांवकर को मंच से दूर रखने वाली बहुत कम चीजें थीं. यहां तक कि उनके बच्चे का जन्म भी उन्हें मंच से दूर नहीं रख सका.`,
+    content: `महाराष्ट्र के लोक रंगमंच की सबसे महान कलाकारों में से एक, विठाबाई नारायणगांवकर को मंच से दूर रखने वाली बहुत कम चीजें थीं. यहां तक कि उनके बच्चे का जन्म भी उन्हें मंच से दूर नहीं रख सका.
+
+1960 के दशक में, गायिका, नर्तकी और तमाशा मंडली की प्रमुख विठाबाई महाराष्ट्र राज्य के एक गांव शिखर शिंगणापुर में प्रस्तुति दे रही थीं, तभी उन्हें प्रसव पीड़ा शुरू हो गई.
+
+उनकी बेटी और वरिष्ठ लोक कलाकार मंगला बनसोडे ने बीबीसी मराठी को बताया, "वह चुपचाप मंच के पीछे बने एक अस्थायी तंबू में चली गईं, जबकि हममें से बाक़ी लोग प्रस्तुति जारी रखे हुए थे."
+
+बाहर बेचैन दर्शक लगातार चिल्ला रहे थे, "विठा कहां है?"
+
+जब विठाबाई मंच पर लौटीं, तो उनकी गोद में उनका नवजात बेटा था, जो उनके आठ बच्चों में सातवां था.
+
+बनसोडे ने याद करते हुए बताया, "दर्शक स्तब्ध रह गए, लेकिन वे चुपचाप यह कहते हुए चले गए कि 'हम आपका कार्यक्रम बाद में देखेंगे'."
+
+बेबाक और हाजिरजवाब विठाबाई ने दशकों तक पूरे महाराष्ट्र के दर्शकों को मंत्रमुग्ध रखा.
+
+इसी वजह से उन्हें 'तमाशा सम्राज्ञी' की उपाधि मिली, जिसका अर्थ है तमाशा की महारानी.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+तमाशा महाराष्ट्र का पारंपरिक घुमंतू लोक रंगमंच है.
+
+अब, उनकी मृत्यु के दो दशक से भी अधिक समय बाद, उनके जीवन से प्रेरणा लेकर एक बॉलीवुड म्यूज़िकल फ़िल्म 'ईथा' बनाई गई है, जिसमें श्रद्धा कपूर मुख्य भूमिका में हैं.
+
+यह फ़िल्म 4 दिसंबर को रिलीज होने वाली है.
+
+लक्ष्मण उतेकर के निर्देशन में बनी 'ईथा', योगीराज बागुल की मराठी पुस्तक पर आधारित है, जिसमें विठाबाई के जीवन के बारे में बताया गया है.
+
+भक्ति कविता में मौजूद 'तमाशा' समय के साथ संगीत, नृत्य, हास्य और नाटक के जीवंत मिश्रण के रूप में विकसित हुआ.
+
+इसका केंद्र लावणी है, जो गीत और नृत्य की एक परंपरा है. इसमें अश्लीलता से लेकर राजनीतिक रूप से तीखी टिप्पणियों तक वाले छंद ढोलकी नामक ताल वाद्य की थाप पर प्रस्तुत किए जाते हैं.
+
+'ईथा' तमाशा के गोल्डन टाइम की दुनिया को जीवंत करती है. श्रद्धा कपूर ने इससे पहले कभी लावणी नहीं की थी. उन्होंने नृत्य सीखने के दौरान चार-चार किलोग्राम वजन के घुंघरू पहने.
+
+कपूर ने एक प्रचार कार्यक्रम में याद करते हुए कहा, "तमाशा कलाकारों का जीवन बहुत कठिन रहा है, इसलिए उनके नृत्य में आपको दर्द के साथ-साथ खुशी भी दिखाई देती है."
+
+### कलाकारों को भेदभाव का सामना करना पड़ता था
+
+विठाबाई सहित तमाशा के कई कलाकार वंचित जातियों से आते थे. उनकी कला बड़ी संख्या में दर्शकों को आकर्षित करती थी, लेकिन इसके बावजूद उन्हें भेदभाव का सामना करना पड़ता था.
+
+'ईथा' इस इतिहास के कितने हिस्से को पर्दे पर उतार पाएगी, इस पर बहस जारी है.
+
+उतेकर का कहना है कि यह कोई बायोपिक नहीं है, लेकिन मुख्य किरदार का नाम विठाबाई भाऊ मांग नारायणगांवकर के बजाय विठाबाई भाऊ गावकर रखने के उनके फैसले की आलोचना हुई है.
+
+आलोचकों के अनुसार, विठाबाई के इतिहास का एक बड़ा हिस्सा उनके नाम में ही समाहित था. 'मांग' शब्द उन्हें ऐतिहासिक रूप से उत्पीड़ित दलित समुदाय से जोड़ता था, जबकि 'नारायणगांवकर' उनके परिवार की नारायणगांव से जुड़ी जड़ों को दर्शाता था.
+
+ये दोनों ही नाम उस तमाशा मंडली के नाम में शामिल थे, जो उन्हें अपने पिता से विरासत में मिली थी—भाऊ-बापू मांग नारायणगांवकर तमाशा मंडल.
+
+विठाबाई जाति और तमाशा कलाकारों को झेलनी पड़ने वाली बेइज्जती के बारे में खुलकर बोलती थीं. ये विषय उनके गीतों में भी सामने आते थे.
+
+इतिहासकार शैलजा पाइक द्वारा दर्ज 1960 के दशक की एक लावणी में उन्होंने पुरुषों को अश्लील इशारे करने के लिए फटकार लगाई थी.
+
+उन्होंने उन्हें याद दिलाया था कि वह अपनी रोजी-रोटी कमाने के लिए नृत्य करती हैं, उन्हें खुश करने के लिए नहीं.
+
+यह वह आजीविका थी, जो उन्हें अपने परिवार में पीढ़ियों से चले आ रहे कलाकारों की परंपरा से विरासत में मिली थी.
+
+अपने बेटे की तरह विठाबाई का जन्म भी 1935 में एक तमाशा प्रस्तुति के दौरान हुआ था.
+
+उनकी मां शांता ने गर्भावस्था के दौरान भी अपने पति भाऊ की मंडली के साथ यात्राएं जारी रखी थीं.
+
+विठाबाई आठ साल की उम्र में एक नाटक मंडली से जुड़ गईं और 13 साल की उम्र में अपने पिता की मंडली में शामिल हो गईं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cr62pl7zn7npo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `भारत की 'तमाशा क्वीन' की कहानी, जिस पर बनी है श्रद्धा कपूर की फ़िल्म 'ईथा'`,
+    summary_hi: `महाराष्ट्र के लोक रंगमंच की सबसे महान कलाकारों में से एक, विठाबाई नारायणगांवकर को मंच से दूर रखने वाली बहुत कम चीजें थीं. यहां तक कि उनके बच्चे का जन्म भी उन्हें मंच से दूर नहीं रख सका.`,
+    content_hi: `महाराष्ट्र के लोक रंगमंच की सबसे महान कलाकारों में से एक, विठाबाई नारायणगांवकर को मंच से दूर रखने वाली बहुत कम चीजें थीं. यहां तक कि उनके बच्चे का जन्म भी उन्हें मंच से दूर नहीं रख सका.
+
+1960 के दशक में, गायिका, नर्तकी और तमाशा मंडली की प्रमुख विठाबाई महाराष्ट्र राज्य के एक गांव शिखर शिंगणापुर में प्रस्तुति दे रही थीं, तभी उन्हें प्रसव पीड़ा शुरू हो गई.
+
+उनकी बेटी और वरिष्ठ लोक कलाकार मंगला बनसोडे ने बीबीसी मराठी को बताया, "वह चुपचाप मंच के पीछे बने एक अस्थायी तंबू में चली गईं, जबकि हममें से बाक़ी लोग प्रस्तुति जारी रखे हुए थे."
+
+बाहर बेचैन दर्शक लगातार चिल्ला रहे थे, "विठा कहां है?"
+
+जब विठाबाई मंच पर लौटीं, तो उनकी गोद में उनका नवजात बेटा था, जो उनके आठ बच्चों में सातवां था.
+
+बनसोडे ने याद करते हुए बताया, "दर्शक स्तब्ध रह गए, लेकिन वे चुपचाप यह कहते हुए चले गए कि 'हम आपका कार्यक्रम बाद में देखेंगे'."
+
+बेबाक और हाजिरजवाब विठाबाई ने दशकों तक पूरे महाराष्ट्र के दर्शकों को मंत्रमुग्ध रखा.
+
+इसी वजह से उन्हें 'तमाशा सम्राज्ञी' की उपाधि मिली, जिसका अर्थ है तमाशा की महारानी.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+तमाशा महाराष्ट्र का पारंपरिक घुमंतू लोक रंगमंच है.
+
+अब, उनकी मृत्यु के दो दशक से भी अधिक समय बाद, उनके जीवन से प्रेरणा लेकर एक बॉलीवुड म्यूज़िकल फ़िल्म 'ईथा' बनाई गई है, जिसमें श्रद्धा कपूर मुख्य भूमिका में हैं.
+
+यह फ़िल्म 4 दिसंबर को रिलीज होने वाली है.
+
+लक्ष्मण उतेकर के निर्देशन में बनी 'ईथा', योगीराज बागुल की मराठी पुस्तक पर आधारित है, जिसमें विठाबाई के जीवन के बारे में बताया गया है.
+
+भक्ति कविता में मौजूद 'तमाशा' समय के साथ संगीत, नृत्य, हास्य और नाटक के जीवंत मिश्रण के रूप में विकसित हुआ.
+
+इसका केंद्र लावणी है, जो गीत और नृत्य की एक परंपरा है. इसमें अश्लीलता से लेकर राजनीतिक रूप से तीखी टिप्पणियों तक वाले छंद ढोलकी नामक ताल वाद्य की थाप पर प्रस्तुत किए जाते हैं.
+
+'ईथा' तमाशा के गोल्डन टाइम की दुनिया को जीवंत करती है. श्रद्धा कपूर ने इससे पहले कभी लावणी नहीं की थी. उन्होंने नृत्य सीखने के दौरान चार-चार किलोग्राम वजन के घुंघरू पहने.
+
+कपूर ने एक प्रचार कार्यक्रम में याद करते हुए कहा, "तमाशा कलाकारों का जीवन बहुत कठिन रहा है, इसलिए उनके नृत्य में आपको दर्द के साथ-साथ खुशी भी दिखाई देती है."
+
+### कलाकारों को भेदभाव का सामना करना पड़ता था
+
+विठाबाई सहित तमाशा के कई कलाकार वंचित जातियों से आते थे. उनकी कला बड़ी संख्या में दर्शकों को आकर्षित करती थी, लेकिन इसके बावजूद उन्हें भेदभाव का सामना करना पड़ता था.
+
+'ईथा' इस इतिहास के कितने हिस्से को पर्दे पर उतार पाएगी, इस पर बहस जारी है.
+
+उतेकर का कहना है कि यह कोई बायोपिक नहीं है, लेकिन मुख्य किरदार का नाम विठाबाई भाऊ मांग नारायणगांवकर के बजाय विठाबाई भाऊ गावकर रखने के उनके फैसले की आलोचना हुई है.
+
+आलोचकों के अनुसार, विठाबाई के इतिहास का एक बड़ा हिस्सा उनके नाम में ही समाहित था. 'मांग' शब्द उन्हें ऐतिहासिक रूप से उत्पीड़ित दलित समुदाय से जोड़ता था, जबकि 'नारायणगांवकर' उनके परिवार की नारायणगांव से जुड़ी जड़ों को दर्शाता था.
+
+ये दोनों ही नाम उस तमाशा मंडली के नाम में शामिल थे, जो उन्हें अपने पिता से विरासत में मिली थी—भाऊ-बापू मांग नारायणगांवकर तमाशा मंडल.
+
+विठाबाई जाति और तमाशा कलाकारों को झेलनी पड़ने वाली बेइज्जती के बारे में खुलकर बोलती थीं. ये विषय उनके गीतों में भी सामने आते थे.
+
+इतिहासकार शैलजा पाइक द्वारा दर्ज 1960 के दशक की एक लावणी में उन्होंने पुरुषों को अश्लील इशारे करने के लिए फटकार लगाई थी.
+
+उन्होंने उन्हें याद दिलाया था कि वह अपनी रोजी-रोटी कमाने के लिए नृत्य करती हैं, उन्हें खुश करने के लिए नहीं.
+
+यह वह आजीविका थी, जो उन्हें अपने परिवार में पीढ़ियों से चले आ रहे कलाकारों की परंपरा से विरासत में मिली थी.
+
+अपने बेटे की तरह विठाबाई का जन्म भी 1935 में एक तमाशा प्रस्तुति के दौरान हुआ था.
+
+उनकी मां शांता ने गर्भावस्था के दौरान भी अपने पति भाऊ की मंडली के साथ यात्राएं जारी रखी थीं.
+
+विठाबाई आठ साल की उम्र में एक नाटक मंडली से जुड़ गईं और 13 साल की उम्र में अपने पिता की मंडली में शामिल हो गईं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cr62pl7zn7npo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक भारत की 'तमाशा क्वीन' की कहानी, जिस पर बनी है श्रद्धा कपूर की फ़िल्म 'ईथा' से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 254,
+    title: `Ramayana: Rise of a Legend Opens BRICS Film Showcase at 57th IFFI - DD India`,
+    slug: `ramayana-rise-of-a-legend-opens-brics-film-showcase-at-57th-iffi-dd-in-2026`,
+    original_title: `Ramayana: Rise of a Legend Opens BRICS Film Showcase at 57th IFFI - DD India`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:55:33Z`,
+    updated_at: `2026-11-28T22:55:33Z`,
+    source_name: `DD India`,
+    source_url: `https://ddindia.co.in/2026/11/ramayana-rise-of-a-legend-opens-brics-film-showcase-at-57th-iffi/`,
+    source_courtesy: `Source: DD India`,
+    image_url: `/images/articles/ramayana-rise-of-a-legend-opens-brics-film-showcase-at-57th-iffi-dd-in-2026.jpg`,
+    image_alt: `Ramayana: Rise of a Legend Opens BRICS Film Showcase at 57th IFFI - DD India`,
+    image_courtesy: `Image: DD India (External Source Attribution)`,
+    image_photographer: `DD India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Ramayana | IFFI 2026 | 57th International Film Festival of India | Nitesh Tiwari | Ramayana Rise of a Legend | Part 1`,
+    content: `Ramayana | IFFI 2026 | 57th International Film Festival of India | Nitesh Tiwari | Ramayana Rise of a Legend | Part 1
+
+### Ramayana: Rise of a Legend Opens BRICS Film Showcase at 57th IFFI
+
+Nitesh Tiwari’s Ramayana: Rise of a Legend (Part 1) premiered as the opening film of the ‘Films from BRICS’ section at the 57th International Film Festival of India (IFFI) on Sunday, bringing Indian mythology to an international cinematic platform.
+
+The film, screened on Day 3 of the festival, draws on the Ramayana, one of India’s most enduring epics, and opened a showcase aimed at highlighting cinematic narratives from BRICS member countries and partner nations.
+
+The inaugural event also featured the felicitation of diplomatic representatives from Nigeria, Indonesia, Russia and Iran, alongside representatives of cultural and diplomatic institutions.
+
+Festival Director Ashutosh Gowariker felicitated Tiwari in recognition of the film’s selection as the opening title of the showcase.
+
+The ‘Films from BRICS’ section features productions from 11 member countries and 10 partner nations , bringing together films across genres, languages and cultural backgrounds.
+
+Press Information Bureau stated “From sweeping mythological spectacle and animated historical reimaginings, such as Nitesh Tiwari’s Ramayana: Rise of a Legend (Part 1) and Brenda Lígia and Edu Felistoque’s Amadeo and the Hypothetical New World, to intimate dramas and genre-blending narratives such as Nguyen Hoang Diep’s 1982, Sompot Chidgasornpongse’s 9 Temples to Heaven, Andrei Egorov’s And the Snow was Falling, Nayla Al Khaja’s Baab, Ariff Zulkarnain’s Baga: Tomorrow Belongs to No One, Luis Ernesto Donas’s Baracoa, Anastasia Kuzina’s Bo Bo, Rashid Malikov’s Cotton and Katrine Weber’s Dreaming of Serenada, these films explore themes of family memory, social pressures, resilience and ecological belonging.”
+
+The films explore themes ranging from family memory and social pressures to resilience and ecological belonging, reflecting varied cultural experiences and contemporary storytelling traditions.
+
+The showcase aims to promote cross-cultural exchange and collaboration through cinema, highlighting stories that reflect distinct societies while addressing shared human experiences.
+
+---
+
+**Original Source:** [DD India](https://ddindia.co.in/2026/11/ramayana-rise-of-a-legend-opens-brics-film-showcase-at-57th-iffi/)`,
+    title_en: `Ramayana: Rise of a Legend Opens BRICS Film Showcase at 57th IFFI - DD India`,
+    summary_en: `Ramayana | IFFI 2026 | 57th International Film Festival of India | Nitesh Tiwari | Ramayana Rise of a Legend | Part 1`,
+    content_en: `Ramayana | IFFI 2026 | 57th International Film Festival of India | Nitesh Tiwari | Ramayana Rise of a Legend | Part 1
+
+### Ramayana: Rise of a Legend Opens BRICS Film Showcase at 57th IFFI
+
+Nitesh Tiwari’s Ramayana: Rise of a Legend (Part 1) premiered as the opening film of the ‘Films from BRICS’ section at the 57th International Film Festival of India (IFFI) on Sunday, bringing Indian mythology to an international cinematic platform.
+
+The film, screened on Day 3 of the festival, draws on the Ramayana, one of India’s most enduring epics, and opened a showcase aimed at highlighting cinematic narratives from BRICS member countries and partner nations.
+
+The inaugural event also featured the felicitation of diplomatic representatives from Nigeria, Indonesia, Russia and Iran, alongside representatives of cultural and diplomatic institutions.
+
+Festival Director Ashutosh Gowariker felicitated Tiwari in recognition of the film’s selection as the opening title of the showcase.
+
+The ‘Films from BRICS’ section features productions from 11 member countries and 10 partner nations , bringing together films across genres, languages and cultural backgrounds.
+
+Press Information Bureau stated “From sweeping mythological spectacle and animated historical reimaginings, such as Nitesh Tiwari’s Ramayana: Rise of a Legend (Part 1) and Brenda Lígia and Edu Felistoque’s Amadeo and the Hypothetical New World, to intimate dramas and genre-blending narratives such as Nguyen Hoang Diep’s 1982, Sompot Chidgasornpongse’s 9 Temples to Heaven, Andrei Egorov’s And the Snow was Falling, Nayla Al Khaja’s Baab, Ariff Zulkarnain’s Baga: Tomorrow Belongs to No One, Luis Ernesto Donas’s Baracoa, Anastasia Kuzina’s Bo Bo, Rashid Malikov’s Cotton and Katrine Weber’s Dreaming of Serenada, these films explore themes of family memory, social pressures, resilience and ecological belonging.”
+
+The films explore themes ranging from family memory and social pressures to resilience and ecological belonging, reflecting varied cultural experiences and contemporary storytelling traditions.
+
+The showcase aims to promote cross-cultural exchange and collaboration through cinema, highlighting stories that reflect distinct societies while addressing shared human experiences.
+
+---
+
+**Original Source:** [DD India](https://ddindia.co.in/2026/11/ramayana-rise-of-a-legend-opens-brics-film-showcase-at-57th-iffi/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to DD India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Ramayana: Rise of a Legend Opens BRICS Film Showcase at 57th IFFI - DD India.`,
+    primary_source: `DD India`,
+  },
+  {
+    id: 255,
+    title: `भारत में 1000 करोड़ नेट पार कर 'रामायण' ने रचा इतिहास, 23वें दिन 1800 करोड़ के करीब पहुंचा वर्ल्डवाइड कलेक्शन - Navbharat Live`,
+    slug: `1000-23-1800-navbharat-live-2026`,
+    original_title: `भारत में 1000 करोड़ नेट पार कर 'रामायण' ने रचा इतिहास, 23वें दिन 1800 करोड़ के करीब पहुंचा वर्ल्डवाइड कलेक्शन - Navbharat Live`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-28T22:55:34Z`,
+    updated_at: `2026-11-28T22:55:34Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/entertainment/ramayana-box-office-collection-day-23-india-1000-crore-net-worldwide-1790-crore-ranbir-kapoor-yash-yss14`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/1000-23-1800-navbharat-live-2026.jpg`,
+    image_alt: `भारत में 1000 करोड़ नेट पार कर 'रामायण' ने रचा इतिहास, 23वें दिन 1800 करोड़ के करीब पहुंचा वर्ल्डवाइड कलेक्शन - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Highlightsरामायण ने 23वें दिन भारत में 1,000 करोड़ नेट का आंकड़ा पार किया।फिल्म रामायण का भारतीय नेट कलेक्शन 1,000.55 करोड़ रुपये पहुंच गया।विदेशों से 595 करोड़ रुपये ग्रॉस कलेक्शन के साथ वर्ल्डवाइड कलेक्शन 1,790.10 करोड़ रुपये हुआ।5 भाषाओं`,
+    content: `Highlightsरामायण ने 23वें दिन भारत में 1,000 करोड़ नेट का आंकड़ा पार किया।फिल्म रामायण का भारतीय नेट कलेक्शन 1,000.55 करोड़ रुपये पहुंच गया।विदेशों से 595 करोड़ रुपये ग्रॉस कलेक्शन के साथ वर्ल्डवाइड कलेक्शन 1,790.10 करोड़ रुपये हुआ।5 भाषाओं में रिलीज फिल्म चौथे हफ्ते में भी बॉक्स ऑफिस पर मजबूत प्रदर्शन कर रही है।.Ramayana Worldwide Collection Day 23: रणबीर कपूर, यश और साई पल्लवी की फिल्म रामायण पार्ट-1 ने बॉक्स ऑफिस पर ऐतिहासिक मुकाम हासिल कर लिया है।
+
+नितेश तिवारी के डायरेक्शन में बनी इस फिल्म ने सिनेमाघरों में अपने 23वें दिन 8.45 करोड़ रुपये के कलेक्शन के साथ भारत में नेट बॉक्स ऑफिस कलेक्शन में 1,000 करोड़ रुपये का आंकड़ा पार कर लिया। .अब फिल्म का कुल भारतीय नेट कलेक्शन 1000.55 करोड़ रुपये और घरेलू ग्रॉस 1195.10 करोड़ रुपये हो गया है।
+
+विदेशों से 595 करोड़ रुपये का ग्रॉस कलेक्शन जोड़ने के बाद फिल्म की वर्ल्डवाइड कलेक्शन 1790.10 करोड़ रुपये पर पहुंच गई है, जो एक आम दर्शक के लिए भी किसी बड़ी सिनेमाई घटना से कम नहीं है।.चौथे हफ्ते भी नहीं थमी फिल्म रामायण की रफ्तारफिल्म रामायण ने अपने लंबे शुरुआती हफ्ते यानी पहले 8 दिनों में भारत में 564.60 करोड़ रुपये नेट और 675.05 करोड़ रुपये ग्रॉस का मजबूत कलेक्शन किया था।
+
+अगले 7 दिनों में यह आंकड़ा 299.15 करोड़ रुपये नेट और 357.10 करोड़ रुपये ग्रॉस रहा, जो पहले हफ्ते के मुकाबले 47 प्रतिशत कम था।.तीसरे हफ्ते में फिल्म रामायण ने 128.35 करोड़ रुपये नेट और 152.85 करोड़ रुपये ग्रॉस जुटाए, जो दूसरे हफ्ते से 57.1 प्रतिशत कम रहा। शुक्रवार को चौथे हफ्ते की शुरुआत 8.45 करोड़ रुपये नेट और 10.10 करोड़ रुपये ग्रॉस के साथ हुई, जो गुरुवार के 9.65 करोड़ रुपये नेट से 12.4 प्रतिशत ही कम है।.5 भाषाओं और 6,584 शो में किसका रहा दबदबाताजा आंकड़े के अनुसार रणबीर कपूर और एक्टर यश की फिल्म रामायण ने 5 भाषाओं के कुल 6,584 शो में दर्ज किए।
+
+घरेलू नेट कलेक्शन में हिंदी भाषा की हिस्सेदारी सबसे ज्यादा 75.7 प्रतिशत रही, जिसने कुल 757.65 करोड़ रुपये और शुक्रवार को 4,976 स्क्रीनिंग से 5 करोड़ रुपये जुटाए। .कन्नड़ भाषा 79.90 करोड़ रुपये के साथ 8 प्रतिशत हिस्सेदारी के साथ दूसरे स्थान पर रहा और शुक्रवार को 1.25 करोड़ रुपये जुटाए।
+
+तेलुगु ने कुल 58.05 करोड़ रुपये यानी 5.8 प्रतिशत, मलयालम ने 54.30 करोड़ रुपये यानी 5.4 प्रतिशत और तमिल ने 50.65 करोड़ रुपये यानी 5.1 प्रतिशत का योगदान दिया। शुक्रवार को कन्नड़ संस्करण ने 1.25 करोड़ रुपये, तमिल ने 1.05 करोड़ रुपये, मलयालम ने 1 करोड़ रुपये और तेलुगु ने 15 लाख रुपये का कलेक्शन किया।.'रामायण' ने 22वें दिन 1777 करोड़ कमाकर रचा इतिहास, 27 देशों में बनी सबसे ज्यादा कलेक्शन करने वाली भारतीय फिल्म.ऑक्यूपेंसी और वर्ल्डवाइड ने कैसे दिया बड़ा सहाराशुक्रवार की ऑक्यूपेंसी को देखा जाए तो कन्नड़ ने 43.7 प्रतिशत के साथ सबसे बेहतर प्रदर्शन किया, जबकि मलयालम में 38.1 प्रतिशत, तमिल में 27.2 प्रतिशत, तेलुगु में 23.9 प्रतिशत और हिंदी में 18.3 प्रतिशत ऑक्यूपेंसी रही।
+
+हिंदी 3D में 23.48 प्रतिशत और हिंदी 2D में 22.61 प्रतिशत ऑक्यूपेंसी दर्ज की गई।.वहीं तमिल 3D में 34.69 प्रतिशत और कन्नड़ 3D में 57.89 प्रतिशत ऑक्यूपेंसी रही, जिसके दोपहर के शो में 68.09 प्रतिशत दर्शक पहुंचे। खबरों के अनुसार शुक्रवार को लगभग 3,94,518 टिकट बिके और कुल टिकट बिक्री 4,17,51,090 तक पहुंच गई।
+
+विदेशी बाजार ने शुक्रवार को 5 करोड़ रुपये जोड़कर कुल 595 करोड़ रुपये ग्रॉस का योगदान दिया, जो वैश्विक ग्रॉस कमाई का लगभग 33.2 प्रतिशत है जबकि भारत का हिस्सा 66.8 प्रतिशत है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ramayana-box-office-collection-day-23-india-1000-crore-net-worldwide-1790-crore-ranbir-kapoor-yash-yss14)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `भारत में 1000 करोड़ नेट पार कर 'रामायण' ने रचा इतिहास, 23वें दिन 1800 करोड़ के करीब पहुंचा वर्ल्डवाइड कलेक्शन - Navbharat Live`,
+    summary_hi: `Highlightsरामायण ने 23वें दिन भारत में 1,000 करोड़ नेट का आंकड़ा पार किया।फिल्म रामायण का भारतीय नेट कलेक्शन 1,000.55 करोड़ रुपये पहुंच गया।विदेशों से 595 करोड़ रुपये ग्रॉस कलेक्शन के साथ वर्ल्डवाइड कलेक्शन 1,790.10 करोड़ रुपये हुआ।5 भाषाओं`,
+    content_hi: `Highlightsरामायण ने 23वें दिन भारत में 1,000 करोड़ नेट का आंकड़ा पार किया।फिल्म रामायण का भारतीय नेट कलेक्शन 1,000.55 करोड़ रुपये पहुंच गया।विदेशों से 595 करोड़ रुपये ग्रॉस कलेक्शन के साथ वर्ल्डवाइड कलेक्शन 1,790.10 करोड़ रुपये हुआ।5 भाषाओं में रिलीज फिल्म चौथे हफ्ते में भी बॉक्स ऑफिस पर मजबूत प्रदर्शन कर रही है।.Ramayana Worldwide Collection Day 23: रणबीर कपूर, यश और साई पल्लवी की फिल्म रामायण पार्ट-1 ने बॉक्स ऑफिस पर ऐतिहासिक मुकाम हासिल कर लिया है।
+
+नितेश तिवारी के डायरेक्शन में बनी इस फिल्म ने सिनेमाघरों में अपने 23वें दिन 8.45 करोड़ रुपये के कलेक्शन के साथ भारत में नेट बॉक्स ऑफिस कलेक्शन में 1,000 करोड़ रुपये का आंकड़ा पार कर लिया। .अब फिल्म का कुल भारतीय नेट कलेक्शन 1000.55 करोड़ रुपये और घरेलू ग्रॉस 1195.10 करोड़ रुपये हो गया है।
+
+विदेशों से 595 करोड़ रुपये का ग्रॉस कलेक्शन जोड़ने के बाद फिल्म की वर्ल्डवाइड कलेक्शन 1790.10 करोड़ रुपये पर पहुंच गई है, जो एक आम दर्शक के लिए भी किसी बड़ी सिनेमाई घटना से कम नहीं है।.चौथे हफ्ते भी नहीं थमी फिल्म रामायण की रफ्तारफिल्म रामायण ने अपने लंबे शुरुआती हफ्ते यानी पहले 8 दिनों में भारत में 564.60 करोड़ रुपये नेट और 675.05 करोड़ रुपये ग्रॉस का मजबूत कलेक्शन किया था।
+
+अगले 7 दिनों में यह आंकड़ा 299.15 करोड़ रुपये नेट और 357.10 करोड़ रुपये ग्रॉस रहा, जो पहले हफ्ते के मुकाबले 47 प्रतिशत कम था।.तीसरे हफ्ते में फिल्म रामायण ने 128.35 करोड़ रुपये नेट और 152.85 करोड़ रुपये ग्रॉस जुटाए, जो दूसरे हफ्ते से 57.1 प्रतिशत कम रहा। शुक्रवार को चौथे हफ्ते की शुरुआत 8.45 करोड़ रुपये नेट और 10.10 करोड़ रुपये ग्रॉस के साथ हुई, जो गुरुवार के 9.65 करोड़ रुपये नेट से 12.4 प्रतिशत ही कम है।.5 भाषाओं और 6,584 शो में किसका रहा दबदबाताजा आंकड़े के अनुसार रणबीर कपूर और एक्टर यश की फिल्म रामायण ने 5 भाषाओं के कुल 6,584 शो में दर्ज किए।
+
+घरेलू नेट कलेक्शन में हिंदी भाषा की हिस्सेदारी सबसे ज्यादा 75.7 प्रतिशत रही, जिसने कुल 757.65 करोड़ रुपये और शुक्रवार को 4,976 स्क्रीनिंग से 5 करोड़ रुपये जुटाए। .कन्नड़ भाषा 79.90 करोड़ रुपये के साथ 8 प्रतिशत हिस्सेदारी के साथ दूसरे स्थान पर रहा और शुक्रवार को 1.25 करोड़ रुपये जुटाए।
+
+तेलुगु ने कुल 58.05 करोड़ रुपये यानी 5.8 प्रतिशत, मलयालम ने 54.30 करोड़ रुपये यानी 5.4 प्रतिशत और तमिल ने 50.65 करोड़ रुपये यानी 5.1 प्रतिशत का योगदान दिया। शुक्रवार को कन्नड़ संस्करण ने 1.25 करोड़ रुपये, तमिल ने 1.05 करोड़ रुपये, मलयालम ने 1 करोड़ रुपये और तेलुगु ने 15 लाख रुपये का कलेक्शन किया।.'रामायण' ने 22वें दिन 1777 करोड़ कमाकर रचा इतिहास, 27 देशों में बनी सबसे ज्यादा कलेक्शन करने वाली भारतीय फिल्म.ऑक्यूपेंसी और वर्ल्डवाइड ने कैसे दिया बड़ा सहाराशुक्रवार की ऑक्यूपेंसी को देखा जाए तो कन्नड़ ने 43.7 प्रतिशत के साथ सबसे बेहतर प्रदर्शन किया, जबकि मलयालम में 38.1 प्रतिशत, तमिल में 27.2 प्रतिशत, तेलुगु में 23.9 प्रतिशत और हिंदी में 18.3 प्रतिशत ऑक्यूपेंसी रही।
+
+हिंदी 3D में 23.48 प्रतिशत और हिंदी 2D में 22.61 प्रतिशत ऑक्यूपेंसी दर्ज की गई।.वहीं तमिल 3D में 34.69 प्रतिशत और कन्नड़ 3D में 57.89 प्रतिशत ऑक्यूपेंसी रही, जिसके दोपहर के शो में 68.09 प्रतिशत दर्शक पहुंचे। खबरों के अनुसार शुक्रवार को लगभग 3,94,518 टिकट बिके और कुल टिकट बिक्री 4,17,51,090 तक पहुंच गई।
+
+विदेशी बाजार ने शुक्रवार को 5 करोड़ रुपये जोड़कर कुल 595 करोड़ रुपये ग्रॉस का योगदान दिया, जो वैश्विक ग्रॉस कमाई का लगभग 33.2 प्रतिशत है जबकि भारत का हिस्सा 66.8 प्रतिशत है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ramayana-box-office-collection-day-23-india-1000-crore-net-worldwide-1790-crore-ranbir-kapoor-yash-yss14)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक भारत में 1000 करोड़ नेट पार कर 'रामायण' ने रचा इतिहास, 23वें दिन 1800 करोड़ के करीब पहुंचा वर्ल्डवाइड कलेक्शन - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+{
     id: 238,
     title: `Naseem and Shamar ruled out of ILT20 with injuries`,
     slug: `naseem-and-shamar-ruled-out-of-ilt20-with-injuries-2026`,
