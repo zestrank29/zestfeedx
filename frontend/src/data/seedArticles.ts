@@ -18,7 +18,1953 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 274,
+    title: `Prasidh comes in as concussion sub for Akash Deep in Christchurch`,
+    slug: `prasidh-comes-in-as-concussion-sub-for-akash-deep-in-christchurch-2026`,
+    original_title: `Prasidh comes in as concussion sub for Akash Deep in Christchurch`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:57Z`,
+    updated_at: `2026-11-29T03:52:57Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564588.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Prasidh comes in as concussion sub for Akash Deep in Christchurch`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Akash Deep was hit in the helmet twice in the same Kyle Jamieson over; Prasidh Krishna has now become India's first concussion substitute in Test cricket`,
+    content: `Akash Deep was hit in the helmet twice in the same Kyle Jamieson over; Prasidh Krishna has now become India's first concussion substitute in Test cricket
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564588.html?ex_cid=OTC-RSS)`,
+    title_en: `Prasidh comes in as concussion sub for Akash Deep in Christchurch`,
+    summary_en: `Akash Deep was hit in the helmet twice in the same Kyle Jamieson over; Prasidh Krishna has now become India's first concussion substitute in Test cricket`,
+    content_en: `Akash Deep was hit in the helmet twice in the same Kyle Jamieson over; Prasidh Krishna has now become India's first concussion substitute in Test cricket
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564588.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-274`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-29 09:22:57 IST`,
+    detected_at: `2026-11-29T03:52:56Z`,
+    verified_at: `2026-11-29T03:52:57Z`,
+    approved_at: `2026-11-29T03:52:57Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Prasidh comes in as concussion sub for Akash Deep in Christchurch.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 275,
+    title: `Ireland to tour Pakistan for three ODIs ahead of World Cup qualifier`,
+    slug: `ireland-to-tour-pakistan-for-three-odis-ahead-of-world-cup-qualif-2026`,
+    original_title: `Ireland to tour Pakistan for three ODIs ahead of World Cup qualifier`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:57Z`,
+    updated_at: `2026-11-29T03:52:57Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564225.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Ireland to tour Pakistan for three ODIs ahead of World Cup qualifier`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The three ODIs will be played on January 20, 22, and 24 at Gaddafi Stadium, and will be followed by a three-match one-day series between Ireland and Pakistan Shaheens`,
+    content: `The three ODIs will be played on January 20, 22, and 24 at Gaddafi Stadium, and will be followed by a three-match one-day series between Ireland and Pakistan Shaheens
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564225.html?ex_cid=OTC-RSS)`,
+    title_en: `Ireland to tour Pakistan for three ODIs ahead of World Cup qualifier`,
+    summary_en: `The three ODIs will be played on January 20, 22, and 24 at Gaddafi Stadium, and will be followed by a three-match one-day series between Ireland and Pakistan Shaheens`,
+    content_en: `The three ODIs will be played on January 20, 22, and 24 at Gaddafi Stadium, and will be followed by a three-match one-day series between Ireland and Pakistan Shaheens
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564225.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-275`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-29 09:22:57 IST`,
+    detected_at: `2026-11-29T03:52:56Z`,
+    verified_at: `2026-11-29T03:52:57Z`,
+    approved_at: `2026-11-29T03:52:57Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Ireland to tour Pakistan for three ODIs ahead of World Cup qualifier.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 258,
+    title: `ICMR Finds Alarming Vitamin B12 Deficiency in Adolescents - OC Academy`,
+    slug: `icmr-finds-alarming-vitamin-b12-deficiency-in-adolescents-oc-academy-2026`,
+    original_title: `ICMR Finds Alarming Vitamin B12 Deficiency in Adolescents - OC Academy`,
+    category: `health`,
+    topic: `nutrition`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:07Z`,
+    updated_at: `2026-11-29T03:52:07Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://www.ocacademy.in/blogs/vitamin-b12-deficiency-icmr-survey-adolescents`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/icmr-finds-alarming-vitamin-b12-deficiency-in-adolescents-oc-academy-2026.webp`,
+    image_alt: `ICMR Finds Alarming Vitamin B12 Deficiency in Adolescents - OC Academy`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Recent findings from the ICMR-NIN SAMPADA survey reveal alarming rates of vitamin B12 deficiency across India. Specifically, nearly two-thirds of Indian teenagers show deficient serum concentrations. Adolescent boys exhibit a 66.1 percent p`,
+    content: `Recent findings from the ICMR-NIN SAMPADA survey reveal alarming rates of vitamin B12 deficiency across India. Specifically, nearly two-thirds of Indian teenagers show deficient serum concentrations. Adolescent boys exhibit a 66.1 percent prevalence rate. Similarly, 65.4 percent of adolescent girls have low levels. These numbers show that nutritional challenges extend far beyond simple caloric deprivation.
+
+### Prevalence of Vitamin B12 Deficiency in India
+
+The SAMPADA survey evaluated over two lakh individuals across 183 districts in 35 states. Furthermore, investigators analysed more than 1.7 lakh venous blood samples using automated analysers. The survey defined deficiency as serum vitamin B12 levels falling below 203 pg/mL. Consequently, researchers found widespread micronutrient depletion across multiple demographic brackets. Deficiency affects 55.2 percent of adult non-pregnant women and 60.4 percent of adult men. Moreover, low levels appear in 63.1 percent of pregnant women and 51.8 percent of lactating mothers. The deficit even emerges early during childhood. Indeed, 37.3 percent of children under five and 46.5 percent of school-age children show deficient levels.
+
+### Comparing Vitamin B12 and Iron Deficiency
+
+Traditionally, national public health strategies focus primarily on iron deficiency anaemia. However, these new survey data highlight a stark divergence in clinical presentations. Among adolescent girls, vitamin B12 deficiency affects 65.4 percent, whereas iron deficiency affects only 36.3 percent. Similarly, 66.1 percent of adolescent boys lack adequate B12, but only 10 percent show iron deficits. Therefore, clinicians cannot assume that all cases of adolescent fatigue stem from low iron stores. In addition, folate deficiency remained remarkably low at under nine percent across adolescents. These striking discrepancies demand a comprehensive diagnostic re-evaluation in everyday outpatient clinics.
+
+### Clinical Implications for Healthcare Providers
+
+Physicians in India should recognize the broader physiological effects of micronutrient depletion. Vitamin B12 plays an indispensable role in neural myelination and haematopoiesis . Consequently, chronic deficiency can trigger peripheral neuropathy, cognitive sluggishness, and mood changes. Moreover, untreated deficiency during pregnancy elevates long-term cardiometabolic risks for the offspring. Clinicians should routinely screen symptomatic adolescents for serum cobalamin levels. Furthermore, healthcare teams must encourage balanced dietary choices or targeted oral supplementation. Because predominantly vegetarian diets supply minimal cobalamin, proactive clinical guidance remains vital.
+
+Q1: What serum threshold defines vitamin B12 deficiency in the SAMPADA survey?
+
+The ICMR survey defined vitamin B12 deficiency as a serum level below 203 pg/mL.
+
+Q2: Why is vitamin B12 deficiency higher than iron deficiency among adolescents?
+
+Diets low in animal-source foods contribute significantly to low cobalamin stores, whereas cereal fortification may supply modest iron.
+
+Q3: Which symptoms should prompt testing for low vitamin B12 in teenagers?
+
+Clinicians should evaluate teenagers who present with unexplained fatigue, paraesthesia, poor concentration, or macrocytic anaemia.
+
+For primary care physicians looking to expand their expertise in managing common nutritional and metabolic conditions, exploring structured general practice training can be highly beneficial.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://www.ocacademy.in/blogs/vitamin-b12-deficiency-icmr-survey-adolescents)`,
+    title_en: `ICMR Finds Alarming Vitamin B12 Deficiency in Adolescents - OC Academy`,
+    summary_en: `Recent findings from the ICMR-NIN SAMPADA survey reveal alarming rates of vitamin B12 deficiency across India. Specifically, nearly two-thirds of Indian teenagers show deficient serum concentrations. Adolescent boys exhibit a 66.1 percent p`,
+    content_en: `Recent findings from the ICMR-NIN SAMPADA survey reveal alarming rates of vitamin B12 deficiency across India. Specifically, nearly two-thirds of Indian teenagers show deficient serum concentrations. Adolescent boys exhibit a 66.1 percent prevalence rate. Similarly, 65.4 percent of adolescent girls have low levels. These numbers show that nutritional challenges extend far beyond simple caloric deprivation.
+
+### Prevalence of Vitamin B12 Deficiency in India
+
+The SAMPADA survey evaluated over two lakh individuals across 183 districts in 35 states. Furthermore, investigators analysed more than 1.7 lakh venous blood samples using automated analysers. The survey defined deficiency as serum vitamin B12 levels falling below 203 pg/mL. Consequently, researchers found widespread micronutrient depletion across multiple demographic brackets. Deficiency affects 55.2 percent of adult non-pregnant women and 60.4 percent of adult men. Moreover, low levels appear in 63.1 percent of pregnant women and 51.8 percent of lactating mothers. The deficit even emerges early during childhood. Indeed, 37.3 percent of children under five and 46.5 percent of school-age children show deficient levels.
+
+### Comparing Vitamin B12 and Iron Deficiency
+
+Traditionally, national public health strategies focus primarily on iron deficiency anaemia. However, these new survey data highlight a stark divergence in clinical presentations. Among adolescent girls, vitamin B12 deficiency affects 65.4 percent, whereas iron deficiency affects only 36.3 percent. Similarly, 66.1 percent of adolescent boys lack adequate B12, but only 10 percent show iron deficits. Therefore, clinicians cannot assume that all cases of adolescent fatigue stem from low iron stores. In addition, folate deficiency remained remarkably low at under nine percent across adolescents. These striking discrepancies demand a comprehensive diagnostic re-evaluation in everyday outpatient clinics.
+
+### Clinical Implications for Healthcare Providers
+
+Physicians in India should recognize the broader physiological effects of micronutrient depletion. Vitamin B12 plays an indispensable role in neural myelination and haematopoiesis . Consequently, chronic deficiency can trigger peripheral neuropathy, cognitive sluggishness, and mood changes. Moreover, untreated deficiency during pregnancy elevates long-term cardiometabolic risks for the offspring. Clinicians should routinely screen symptomatic adolescents for serum cobalamin levels. Furthermore, healthcare teams must encourage balanced dietary choices or targeted oral supplementation. Because predominantly vegetarian diets supply minimal cobalamin, proactive clinical guidance remains vital.
+
+Q1: What serum threshold defines vitamin B12 deficiency in the SAMPADA survey?
+
+The ICMR survey defined vitamin B12 deficiency as a serum level below 203 pg/mL.
+
+Q2: Why is vitamin B12 deficiency higher than iron deficiency among adolescents?
+
+Diets low in animal-source foods contribute significantly to low cobalamin stores, whereas cereal fortification may supply modest iron.
+
+Q3: Which symptoms should prompt testing for low vitamin B12 in teenagers?
+
+Clinicians should evaluate teenagers who present with unexplained fatigue, paraesthesia, poor concentration, or macrocytic anaemia.
+
+For primary care physicians looking to expand their expertise in managing common nutritional and metabolic conditions, exploring structured general practice training can be highly beneficial.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://www.ocacademy.in/blogs/vitamin-b12-deficiency-icmr-survey-adolescents)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR Finds Alarming Vitamin B12 Deficiency in Adolescents - OC Academy.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 259,
+    title: `नियमित दवा से एचआईवी को एड्स में बदलने से रोका जा सकता है: गुप्ता - Dainik Bhaskar`,
+    slug: `health-breaking-report-2881-259-2026`,
+    original_title: `नियमित दवा से एचआईवी को एड्स में बदलने से रोका जा सकता है: गुप्ता - Dainik Bhaskar`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:08Z`,
+    updated_at: `2026-11-29T03:52:08Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/regular-medication-can-prevent-hiv-from-turning-into-aids-gupta-dbp-139828440.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/health-breaking-report-2881-259-2026.jpg`,
+    image_alt: `नियमित दवा से एचआईवी को एड्स में बदलने से रोका जा सकता है: गुप्ता - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `विश्व एड्स दिवस के उपलक्ष्य में जिला एड्स नियंत्रण समिति सरगुजा द्वारा विद्यार्थियों के लिए जिला स्तरीय जागरूकता कार्यक्रम आयोजित किए जा रहे हैं। इसी कड़ी में शनिवार को अंबिकापुर के हायर सेकेंडरी स्कूल में जागरूकता कार्यक्रम हुआ। इसका उद्दे`,
+    content: `विश्व एड्स दिवस के उपलक्ष्य में जिला एड्स नियंत्रण समिति सरगुजा द्वारा विद्यार्थियों के लिए जिला स्तरीय जागरूकता कार्यक्रम आयोजित किए जा रहे हैं। इसी कड़ी में शनिवार को अंबिकापुर के हायर सेकेंडरी स्कूल में जागरूकता कार्यक्रम हुआ। इसका उद्देश्य समय पर एचआईवी जांच, उपचार की जानकारी और एचआईवी संक्रमित लोगों के प्रति भेदभाव दूर करना रहा।
+
+कार्यक्रम में एड्स नियंत्रण कार्यक्रम के नोडल अधिकारी डॉ. शैलेंद्र गुप्ता ने बताया कि समय पर उपचार शुरू करने और एंटीरेट्रोवायरल थेरेपी (एआरटी) की दवाएं नियमित लेने से एचआईवी को एड्स की अवस्था तक पहुंचने से रोका जा सकता है। ये दवाएं शरीर में वायरस की मात्रा कम करती हैं। नियमित उपचार से वायरल लोड जांच में वायरस का पता नहीं चलने की स्थिति आने पर यौन संपर्क से साथी को एचआईवी संक्रमण नहीं फैलता।
+
+उन्होंने बताया कि एचआईवी के साथ जीवन जी रहे दंपति भी एचआईवी मुक्त शिशु के माता-पिता बन सकते हैं। संतान की योजना बनाने से पहले एआरटी केंद्र में परामर्श लेना चाहिए। गर्भवती महिला द्वारा गर्भावस्था से स्तनपान तक नियमित दवा लेने और चिकित्सकीय देखरेख में रहने से शिशु में संक्रमण का जोखिम काफी कम किया जा सकता है।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/regular-medication-can-prevent-hiv-from-turning-into-aids-gupta-dbp-139828440.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `नियमित दवा से एचआईवी को एड्स में बदलने से रोका जा सकता है: गुप्ता - Dainik Bhaskar`,
+    summary_hi: `विश्व एड्स दिवस के उपलक्ष्य में जिला एड्स नियंत्रण समिति सरगुजा द्वारा विद्यार्थियों के लिए जिला स्तरीय जागरूकता कार्यक्रम आयोजित किए जा रहे हैं। इसी कड़ी में शनिवार को अंबिकापुर के हायर सेकेंडरी स्कूल में जागरूकता कार्यक्रम हुआ। इसका उद्दे`,
+    content_hi: `विश्व एड्स दिवस के उपलक्ष्य में जिला एड्स नियंत्रण समिति सरगुजा द्वारा विद्यार्थियों के लिए जिला स्तरीय जागरूकता कार्यक्रम आयोजित किए जा रहे हैं। इसी कड़ी में शनिवार को अंबिकापुर के हायर सेकेंडरी स्कूल में जागरूकता कार्यक्रम हुआ। इसका उद्देश्य समय पर एचआईवी जांच, उपचार की जानकारी और एचआईवी संक्रमित लोगों के प्रति भेदभाव दूर करना रहा।
+
+कार्यक्रम में एड्स नियंत्रण कार्यक्रम के नोडल अधिकारी डॉ. शैलेंद्र गुप्ता ने बताया कि समय पर उपचार शुरू करने और एंटीरेट्रोवायरल थेरेपी (एआरटी) की दवाएं नियमित लेने से एचआईवी को एड्स की अवस्था तक पहुंचने से रोका जा सकता है। ये दवाएं शरीर में वायरस की मात्रा कम करती हैं। नियमित उपचार से वायरल लोड जांच में वायरस का पता नहीं चलने की स्थिति आने पर यौन संपर्क से साथी को एचआईवी संक्रमण नहीं फैलता।
+
+उन्होंने बताया कि एचआईवी के साथ जीवन जी रहे दंपति भी एचआईवी मुक्त शिशु के माता-पिता बन सकते हैं। संतान की योजना बनाने से पहले एआरटी केंद्र में परामर्श लेना चाहिए। गर्भवती महिला द्वारा गर्भावस्था से स्तनपान तक नियमित दवा लेने और चिकित्सकीय देखरेख में रहने से शिशु में संक्रमण का जोखिम काफी कम किया जा सकता है।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/chhattisgarh/ambikapur/news/regular-medication-can-prevent-hiv-from-turning-into-aids-gupta-dbp-139828440.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक नियमित दवा से एचआईवी को एड्स में बदलने से रोका जा सकता है: गुप्ता - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 260,
+    title: `Delimitation Bill Live: Rahul calls 850 seats ‘murder of democracy’, Shiv Sena UBT MPs to discuss Bill in Delhi`,
+    slug: `delimitation-bill-live-rahul-calls-850-seats-murder-of-democracy-shiv-2026`,
+    original_title: `Delimitation Bill Live: Rahul calls 850 seats ‘murder of democracy’, Shiv Sena UBT MPs to discuss Bill in Delhi`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:09Z`,
+    updated_at: `2026-11-29T03:52:09Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/delimitation-bill-live-rahul-calls-850-seats-murder-of-democracy-shiv-2026.jpg`,
+    image_alt: `Delimitation Bill Live: Rahul calls 850 seats ‘murder of democracy’, Shiv Sena UBT MPs to discuss Bill in Delhi`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `You don’t have any Active Subscription.`,
+    content: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 29, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### The Shiv Sena (UBT) has issued a whip, directing its MPs to remain present in Delhi today to discuss the delimitation bill
+
+Updated - November 29, 2026 08:43 am IST
+
+Indian National Congress (INC) leader and leader of opposition Rahul Gandhi speaks during a press conference, in New Delhi, India, November 28, 2026. 
+                                                  | Photo Credit:  
+                          Reuters
+
+T he Union Cabinet has approved the Constitution Amendment Bill providing a proportionate increase of 50% seats across all States. This ratio will continue for 25 years till it changes according to the population in the Census after 2051.
+
+The government has called for a special sitting of Parliament beginning Monday (November 30, 2026) to move the Bills to implement the delimitation exercise across the nation.
+
+Alleging that the BJP is pushing India towards “dictatorship”, Leader of Opposition in the Lok Sabha, Rahul Gandhi, on Saturday (November 28, 2026) said that the 850 seats proposed for the Lok Sabha in the government’s Constitution amendment bill represent the “murder of Indian democracy”.
+
+A group of former civil servants, academics, constitutional experts and civil society activists has urged the Union government to defer the introduction and consideration of the proposed 132nd Constitution (Amendment) and the Delimitation (Second) Bills in Parliament, seeking a minimum 30-day period for public consultation.
+
+The NDA government received a shot in the arm with the DMK extending its support to the Bills, claiming the amended Bill wasn’t against Tamil Nadu.
+
+### The federal dilemma of delimitation
+
+The Centre made an oral assurance while introducing the Bill to increase Lok Sabha seats that each State’s share would increase by 50% on a pro-rata basis. However, the increase could weaken the Rajya Sabha’s role as a check on the lower House, while the Lok Sabha’s limited sitting days would leave MPs with less time to raise issues
+
+The BJP termed Rahul Gandhi’s claims about the Centre’s fresh attempt to bring the women quota and delimitation bills “baseless” and accused the Congress leader of being “anti-women” and a “super PhD” in speaking lies.
+
+Addressing a press conference at the Bharatiya Janata Party (BJP) headquarters in New Delhi, senior leader Ravi Shankar Prasad said the Constitution (132nd Amendment) Bill seeks to empower women and appealed to all Opposition parties to support the Centre’s initiative, leaving Mr. Gandhi if he wants to go alone in politics.
+
+“Both Rahul Gandhi and the Congress are anti-women. Rahul Gandhi is a super PhD in lying,” Mr. Prasad said.
+
+“The remarks that Rahul Gandhi made today demonstrate his frustration. He is making baseless allegations in his desperation to become the prime minister,” the BJP MP said.
+
+DMK president M.K. Stalin justified his party’s decision to support the new Constitutional Amendment Bill on delimitation , saying that if the DMK did not support it, the Union government would proceed with delimitation based on the latest Census instead of the 1971 Census, posing a grave danger to Tamil Nadu.
+
+Read more Delimitation based on latest census will pose a danger to Tamil Nadu: M.K Stalin DMK chief Stalin justifies backing the delimitation Bill, claiming it protects Tamil Nadu’s seats and share while preventing BJP-led losses.
+
+### Delimitation based on latest census will pose a danger to Tamil Nadu: M.K Stalin
+
+DMK chief Stalin justifies backing the delimitation Bill, claiming it protects Tamil Nadu’s seats and share while preventing BJP-led losses.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece)`,
+    title_en: `Delimitation Bill Live: Rahul calls 850 seats ‘murder of democracy’, Shiv Sena UBT MPs to discuss Bill in Delhi`,
+    summary_en: `You don’t have any Active Subscription.`,
+    content_en: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 29, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### The Shiv Sena (UBT) has issued a whip, directing its MPs to remain present in Delhi today to discuss the delimitation bill
+
+Updated - November 29, 2026 08:43 am IST
+
+Indian National Congress (INC) leader and leader of opposition Rahul Gandhi speaks during a press conference, in New Delhi, India, November 28, 2026. 
+                                                  | Photo Credit:  
+                          Reuters
+
+T he Union Cabinet has approved the Constitution Amendment Bill providing a proportionate increase of 50% seats across all States. This ratio will continue for 25 years till it changes according to the population in the Census after 2051.
+
+The government has called for a special sitting of Parliament beginning Monday (November 30, 2026) to move the Bills to implement the delimitation exercise across the nation.
+
+Alleging that the BJP is pushing India towards “dictatorship”, Leader of Opposition in the Lok Sabha, Rahul Gandhi, on Saturday (November 28, 2026) said that the 850 seats proposed for the Lok Sabha in the government’s Constitution amendment bill represent the “murder of Indian democracy”.
+
+A group of former civil servants, academics, constitutional experts and civil society activists has urged the Union government to defer the introduction and consideration of the proposed 132nd Constitution (Amendment) and the Delimitation (Second) Bills in Parliament, seeking a minimum 30-day period for public consultation.
+
+The NDA government received a shot in the arm with the DMK extending its support to the Bills, claiming the amended Bill wasn’t against Tamil Nadu.
+
+### The federal dilemma of delimitation
+
+The Centre made an oral assurance while introducing the Bill to increase Lok Sabha seats that each State’s share would increase by 50% on a pro-rata basis. However, the increase could weaken the Rajya Sabha’s role as a check on the lower House, while the Lok Sabha’s limited sitting days would leave MPs with less time to raise issues
+
+The BJP termed Rahul Gandhi’s claims about the Centre’s fresh attempt to bring the women quota and delimitation bills “baseless” and accused the Congress leader of being “anti-women” and a “super PhD” in speaking lies.
+
+Addressing a press conference at the Bharatiya Janata Party (BJP) headquarters in New Delhi, senior leader Ravi Shankar Prasad said the Constitution (132nd Amendment) Bill seeks to empower women and appealed to all Opposition parties to support the Centre’s initiative, leaving Mr. Gandhi if he wants to go alone in politics.
+
+“Both Rahul Gandhi and the Congress are anti-women. Rahul Gandhi is a super PhD in lying,” Mr. Prasad said.
+
+“The remarks that Rahul Gandhi made today demonstrate his frustration. He is making baseless allegations in his desperation to become the prime minister,” the BJP MP said.
+
+DMK president M.K. Stalin justified his party’s decision to support the new Constitutional Amendment Bill on delimitation , saying that if the DMK did not support it, the Union government would proceed with delimitation based on the latest Census instead of the 1971 Census, posing a grave danger to Tamil Nadu.
+
+Read more Delimitation based on latest census will pose a danger to Tamil Nadu: M.K Stalin DMK chief Stalin justifies backing the delimitation Bill, claiming it protects Tamil Nadu’s seats and share while preventing BJP-led losses.
+
+### Delimitation based on latest census will pose a danger to Tamil Nadu: M.K Stalin
+
+DMK chief Stalin justifies backing the delimitation Bill, claiming it protects Tamil Nadu’s seats and share while preventing BJP-led losses.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Delimitation Bill Live: Rahul calls 850 seats ‘murder of democracy’, Shiv Sena UBT MPs to discuss Bill in Delhi.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 261,
+    title: `डीलिमिटेशन बिल पर इंडिया ब्लॉक ने रखीं ये तीन मांगें, बैठक में कौन-कौन से दल हुए शामिल?`,
+    slug: `politics-breaking-report-25846-261-2026`,
+    original_title: `डीलिमिटेशन बिल पर इंडिया ब्लॉक ने रखीं ये तीन मांगें, बैठक में कौन-कौन से दल हुए शामिल?`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:10Z`,
+    updated_at: `2026-11-29T03:52:10Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqx2xr9lykn9o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-25846-261-2026.jpg`,
+    image_alt: `डीलिमिटेशन बिल पर इंडिया ब्लॉक ने रखीं ये तीन मांगें, बैठक में कौन-कौन से दल हुए शामिल?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `इंडिया ब्लॉक के नेताओं ने शनिवार को सरकार की ओर से बुलाए गए संसद के विशेष सत्र से पहले बैठक की.`,
+    content: `इंडिया ब्लॉक के नेताओं ने शनिवार को सरकार की ओर से बुलाए गए संसद के विशेष सत्र से पहले बैठक की.
+
+इस बैठक में उपस्थित दलों ने संसद में परिसीमन बिल के ख़िलाफ़ मिलकर विरोध करने का फ़ैसला किया है.
+
+विपक्षी नेताओं ने आरोप लगाया कि भारतीय जनता पार्टी (बीजेपी) और राष्ट्रीय स्वयं सेवक संघ (आरएसएस) इस क़दम के ज़रिए हमेशा सत्ता में बने रहना चाहते हैं और देश में लोकतंत्र ख़त्म करना चाहती है.
+
+इंडिया ब्लॉक के नेताओं का कहना है कि वे महिला आरक्षण के विरोध में नहीं हैं और इसे मौजूदा लोकसभा की सीटों के आधार पर तत्काल लागू किया जा सकता है. उनकी आपत्ति परिसीमन की प्रक्रिया और लोकसभा की सीटों में प्रस्तावित बढ़ोतरी को लेकर है.
+
+विपक्षी दलों के नेताओं की क़रीब दो घंटे तक चली बैठक के बाद कांग्रेस अध्यक्ष मल्लिकार्जुन खड़गे ने मीडिया से बातचीत में कहा कि परिसीमन विधेयक अनुसूचित जाति (एससी) और अनुसूचित जनजाति (एसटी) के हितों के ख़िलाफ़ है. वहीं, कांग्रेस ने इंडिया ब्लॉक की ओर से तीन मांगें सामने रखी हैं.
+
+### इंडिया ब्लॉक की बैठक में शामिल हुए ये दल
+
+केंद्र सरकार ने संसद का विशेष सत्र 30 नवंबर से बुलाया है. लोकसभा की कार्यवाही 30 नवंबर से शुरू होगी, जबकि राज्यसभा की 2 दिसंबर से शुरू होगी.
+
+इससे पहले विपक्षी दलों के नेताओं की शनिवार को राज्यसभा में नेता प्रतिपक्ष मल्लिकार्जुन खड़गे के नई दिल्ली स्थित आवास पर बैठक हुई.
+
+समाचार एजेंसी पीटीआई के मुताबिक़ , बैठक में कांग्रेस अध्यक्ष खड़गे, पार्टी के पूर्व अध्यक्ष राहुल गांधी, तृणमूल कांग्रेस (टीएमसी) के अभिषेक बनर्जी, निर्दलीय राज्यसभा सांसद कपिल सिब्बल, राष्ट्रीय जनता दल (आरजेडी) के अभय कुमार सिंह और मनोज झा, कम्युनिस्ट पार्टी ऑफ़ इंडिया (सीपीआई) के पी. संतोष कुमार, इंडियन यूनियन मुस्लिम लीग (आईयूएमएल) के ईटी मोहम्मद बशीर, रिवोल्यूशनरी सोशलिस्ट पार्टी (आरएसपी) के एनके प्रेमचंद्रन समेत कई नेता शामिल हुए.
+
+कांग्रेस महासचिव जयराम रमेश, प्रियंका गांधी वाड्रा और केसी वेणुगोपाल भी बैठक में मौजूद रहे.
+
+वहीं, डीएमके, आम आदमी पार्टी (आप) और बीजू जनता दल (बीजेडी) को भी बैठक में बुलाया गया था, लेकिन इन दलों ने इसमें हिस्सा नहीं लिया.
+
+हालांकि, आप के राज्यसभा सांसद संजय सिंह ने शुक्रवार को ही कह दिया था कि उनकी पार्टी इस बिल का दोनों सदनों में मुखर होकर विरोध करेगी.
+
+उन्होंने इसे 'बीजेपी जिताओ बिल' क़रार दिया था.
+
+समाजवादी पार्टी (सपा) के राष्ट्रीय अध्यक्ष अखिलेश यादव ने भी शुक्रवार को परिसीमन बिल का विरोध करने की बात कही थी, इसे उन्होंने 'बीजेपी की सबसे बड़ी भूल' बताया था.
+
+दूसरी ओर, डीएमके ने शनिवार को को चेन्नई में हुई सांसदों की बैठक के बाद केंद्र के संशोधित परिसीमन विधेयक को औपचारिक रूप से समर्थन देने की घोषणा कर दी है.
+
+परिसीमन की प्रस्तावित प्रक्रिया को लेकर इंडिया ब्लॉक ने केंद्र सरकार के सामने तीन प्रमुख मांगें रखी हैं.
+
+विपक्षी दलों ने लोकसभा की मौजूदा सदस्य संख्या बरकरार रखने, वर्तमान सीटों के आधार पर ही महिलाओं को आरक्षण देने और अगले 25 वर्षों तक राज्यों के बीच सीटों का मौजूदा आवंटन बनाए रखने की मांग की है.
+
+बैठक के बाद कांग्रेस ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर एक पोस्ट साझा कर विपक्ष की तीनों मांगों को स्पष्ट किया.
+
+कांग्रेस ने पोस्ट में कहा कि परिसीमन विधेयक पर बैठक में विस्तार से चर्चा हुई और विपक्ष की इन मांगों पर सहमति बनी है.
+
+दरअसल, केंद्र सरकार संसद के आगामी विशेष सत्र में परिसीमन से जुड़े नए संविधान संशोधन विधेयक को पेश करने की तैयारी कर रही है.
+
+इस प्रस्ताव को लेकर सरकार और विपक्ष के बीच मतभेद हैं.
+
+सरकार परिसीमन के ज़रिए लोकसभा और विधानसभा सीटों की संख्या बढ़ाने की तैयारी में है, वहीं विपक्ष मौजूदा सीटों के आधार पर महिला आरक्षण लागू करने की मांग कर रहा है.
+
+विपक्षी नेताओं का कहना है कि वे महिला आरक्षण के विरोध में नहीं हैं और इसे मौजूदा लोकसभा की सीटों के आधार पर तत्काल लागू किया जा सकता है.
+
+उनकी आपत्ति परिसीमन की प्रक्रिया और लोकसभा की सीटों में प्रस्तावित बढ़ोतरी को लेकर है.
+
+### खड़गे बोले- इनका इरादा '800 पार' का आंकड़ा हासिल करना
+
+मल्लिकार्जुन खड़गे ने बैठक के बाद एक प्रेस कॉन्फ़्रेंस में कहा कि परिसीमन विधेयक एससी-एसटी के हितों के ख़िलाफ़ है.
+
+उन्होंने कहा कि इन वर्गों की आबादी बढ़ने के बावजूद उन्हें उसी हिसाब से ज़्यादा सीटें नहीं मिलेंगी.
+
+उन्होंने कहा कि प्रधानमंत्री नरेंद्र मोदी ने पिछले लोकसभा चुनाव के दौरान '400 पार' का नारा दिया था, लेकिन इस विधेयक को पास कराकर उनका इरादा '800 पार' का आंकड़ा हासिल करना है, ताकि वे हमेशा सत्ता में बने रहें और संविधान को बदल सकें.
+
+खड़गे ने कहा, "एक बार सत्ता उनके हाथ में चली गई तो वे हमेशा सत्ता में बने रहने के लिए इस विधेयक को हथियार की तरह इस्तेमाल करने के लिए कुछ भी करेंगे. हम इस विधेयक का विरोध करेंगे."
+
+कांग्रेस अध्यक्ष ने दावा किया कि भारत भी चीन जैसा बन जाएगा, जहां बहुमत हासिल करने के लिए हज़ारों लोग हाथ उठाते हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqx2xr9lykn9o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `डीलिमिटेशन बिल पर इंडिया ब्लॉक ने रखीं ये तीन मांगें, बैठक में कौन-कौन से दल हुए शामिल?`,
+    summary_hi: `इंडिया ब्लॉक के नेताओं ने शनिवार को सरकार की ओर से बुलाए गए संसद के विशेष सत्र से पहले बैठक की.`,
+    content_hi: `इंडिया ब्लॉक के नेताओं ने शनिवार को सरकार की ओर से बुलाए गए संसद के विशेष सत्र से पहले बैठक की.
+
+इस बैठक में उपस्थित दलों ने संसद में परिसीमन बिल के ख़िलाफ़ मिलकर विरोध करने का फ़ैसला किया है.
+
+विपक्षी नेताओं ने आरोप लगाया कि भारतीय जनता पार्टी (बीजेपी) और राष्ट्रीय स्वयं सेवक संघ (आरएसएस) इस क़दम के ज़रिए हमेशा सत्ता में बने रहना चाहते हैं और देश में लोकतंत्र ख़त्म करना चाहती है.
+
+इंडिया ब्लॉक के नेताओं का कहना है कि वे महिला आरक्षण के विरोध में नहीं हैं और इसे मौजूदा लोकसभा की सीटों के आधार पर तत्काल लागू किया जा सकता है. उनकी आपत्ति परिसीमन की प्रक्रिया और लोकसभा की सीटों में प्रस्तावित बढ़ोतरी को लेकर है.
+
+विपक्षी दलों के नेताओं की क़रीब दो घंटे तक चली बैठक के बाद कांग्रेस अध्यक्ष मल्लिकार्जुन खड़गे ने मीडिया से बातचीत में कहा कि परिसीमन विधेयक अनुसूचित जाति (एससी) और अनुसूचित जनजाति (एसटी) के हितों के ख़िलाफ़ है. वहीं, कांग्रेस ने इंडिया ब्लॉक की ओर से तीन मांगें सामने रखी हैं.
+
+### इंडिया ब्लॉक की बैठक में शामिल हुए ये दल
+
+केंद्र सरकार ने संसद का विशेष सत्र 30 नवंबर से बुलाया है. लोकसभा की कार्यवाही 30 नवंबर से शुरू होगी, जबकि राज्यसभा की 2 दिसंबर से शुरू होगी.
+
+इससे पहले विपक्षी दलों के नेताओं की शनिवार को राज्यसभा में नेता प्रतिपक्ष मल्लिकार्जुन खड़गे के नई दिल्ली स्थित आवास पर बैठक हुई.
+
+समाचार एजेंसी पीटीआई के मुताबिक़ , बैठक में कांग्रेस अध्यक्ष खड़गे, पार्टी के पूर्व अध्यक्ष राहुल गांधी, तृणमूल कांग्रेस (टीएमसी) के अभिषेक बनर्जी, निर्दलीय राज्यसभा सांसद कपिल सिब्बल, राष्ट्रीय जनता दल (आरजेडी) के अभय कुमार सिंह और मनोज झा, कम्युनिस्ट पार्टी ऑफ़ इंडिया (सीपीआई) के पी. संतोष कुमार, इंडियन यूनियन मुस्लिम लीग (आईयूएमएल) के ईटी मोहम्मद बशीर, रिवोल्यूशनरी सोशलिस्ट पार्टी (आरएसपी) के एनके प्रेमचंद्रन समेत कई नेता शामिल हुए.
+
+कांग्रेस महासचिव जयराम रमेश, प्रियंका गांधी वाड्रा और केसी वेणुगोपाल भी बैठक में मौजूद रहे.
+
+वहीं, डीएमके, आम आदमी पार्टी (आप) और बीजू जनता दल (बीजेडी) को भी बैठक में बुलाया गया था, लेकिन इन दलों ने इसमें हिस्सा नहीं लिया.
+
+हालांकि, आप के राज्यसभा सांसद संजय सिंह ने शुक्रवार को ही कह दिया था कि उनकी पार्टी इस बिल का दोनों सदनों में मुखर होकर विरोध करेगी.
+
+उन्होंने इसे 'बीजेपी जिताओ बिल' क़रार दिया था.
+
+समाजवादी पार्टी (सपा) के राष्ट्रीय अध्यक्ष अखिलेश यादव ने भी शुक्रवार को परिसीमन बिल का विरोध करने की बात कही थी, इसे उन्होंने 'बीजेपी की सबसे बड़ी भूल' बताया था.
+
+दूसरी ओर, डीएमके ने शनिवार को को चेन्नई में हुई सांसदों की बैठक के बाद केंद्र के संशोधित परिसीमन विधेयक को औपचारिक रूप से समर्थन देने की घोषणा कर दी है.
+
+परिसीमन की प्रस्तावित प्रक्रिया को लेकर इंडिया ब्लॉक ने केंद्र सरकार के सामने तीन प्रमुख मांगें रखी हैं.
+
+विपक्षी दलों ने लोकसभा की मौजूदा सदस्य संख्या बरकरार रखने, वर्तमान सीटों के आधार पर ही महिलाओं को आरक्षण देने और अगले 25 वर्षों तक राज्यों के बीच सीटों का मौजूदा आवंटन बनाए रखने की मांग की है.
+
+बैठक के बाद कांग्रेस ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर एक पोस्ट साझा कर विपक्ष की तीनों मांगों को स्पष्ट किया.
+
+कांग्रेस ने पोस्ट में कहा कि परिसीमन विधेयक पर बैठक में विस्तार से चर्चा हुई और विपक्ष की इन मांगों पर सहमति बनी है.
+
+दरअसल, केंद्र सरकार संसद के आगामी विशेष सत्र में परिसीमन से जुड़े नए संविधान संशोधन विधेयक को पेश करने की तैयारी कर रही है.
+
+इस प्रस्ताव को लेकर सरकार और विपक्ष के बीच मतभेद हैं.
+
+सरकार परिसीमन के ज़रिए लोकसभा और विधानसभा सीटों की संख्या बढ़ाने की तैयारी में है, वहीं विपक्ष मौजूदा सीटों के आधार पर महिला आरक्षण लागू करने की मांग कर रहा है.
+
+विपक्षी नेताओं का कहना है कि वे महिला आरक्षण के विरोध में नहीं हैं और इसे मौजूदा लोकसभा की सीटों के आधार पर तत्काल लागू किया जा सकता है.
+
+उनकी आपत्ति परिसीमन की प्रक्रिया और लोकसभा की सीटों में प्रस्तावित बढ़ोतरी को लेकर है.
+
+### खड़गे बोले- इनका इरादा '800 पार' का आंकड़ा हासिल करना
+
+मल्लिकार्जुन खड़गे ने बैठक के बाद एक प्रेस कॉन्फ़्रेंस में कहा कि परिसीमन विधेयक एससी-एसटी के हितों के ख़िलाफ़ है.
+
+उन्होंने कहा कि इन वर्गों की आबादी बढ़ने के बावजूद उन्हें उसी हिसाब से ज़्यादा सीटें नहीं मिलेंगी.
+
+उन्होंने कहा कि प्रधानमंत्री नरेंद्र मोदी ने पिछले लोकसभा चुनाव के दौरान '400 पार' का नारा दिया था, लेकिन इस विधेयक को पास कराकर उनका इरादा '800 पार' का आंकड़ा हासिल करना है, ताकि वे हमेशा सत्ता में बने रहें और संविधान को बदल सकें.
+
+खड़गे ने कहा, "एक बार सत्ता उनके हाथ में चली गई तो वे हमेशा सत्ता में बने रहने के लिए इस विधेयक को हथियार की तरह इस्तेमाल करने के लिए कुछ भी करेंगे. हम इस विधेयक का विरोध करेंगे."
+
+कांग्रेस अध्यक्ष ने दावा किया कि भारत भी चीन जैसा बन जाएगा, जहां बहुमत हासिल करने के लिए हज़ारों लोग हाथ उठाते हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqx2xr9lykn9o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक डीलिमिटेशन बिल पर इंडिया ब्लॉक ने रखीं ये तीन मांगें, बैठक में कौन-कौन से दल हुए शामिल? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 262,
+    title: `SEBI chief on APL Apollo-Tata Steel deal: ‘Need to examine RPT framework, safeguard minority shareholders’ interests’ - Moneycontrol.com`,
+    slug: `sebi-chief-on-apl-apollo-tata-steel-deal-need-to-examine-rpt-framework-2026`,
+    original_title: `SEBI chief on APL Apollo-Tata Steel deal: ‘Need to examine RPT framework, safeguard minority shareholders’ interests’ - Moneycontrol.com`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:12Z`,
+    updated_at: `2026-11-29T03:52:12Z`,
+    source_name: `Moneycontrol.com`,
+    source_url: `https://www.moneycontrol.com/news/business/sebi-chief-on-apl-apollo-tata-steel-deal-need-to-examine-rpt-framework-safeguard-minority-shareholders-interests-14090778.html`,
+    source_courtesy: `Source: Moneycontrol.com`,
+    image_url: `/images/articles/sebi-chief-on-apl-apollo-tata-steel-deal-need-to-examine-rpt-framework-2026.webp`,
+    image_alt: `SEBI chief on APL Apollo-Tata Steel deal: ‘Need to examine RPT framework, safeguard minority shareholders’ interests’ - Moneycontrol.com`,
+    image_courtesy: `Image: Moneycontrol.com (External Source Attribution)`,
+    image_photographer: `Moneycontrol.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `SEBI Chairman Tuhin Kanta Pandey on Saturday stressed the need to protect minority shareholders and ensure compliance with corporate governance requirements while commenting on the proposed transactions between APL Apollo Tubes and Tata Ste`,
+    content: `SEBI Chairman Tuhin Kanta Pandey on Saturday stressed the need to protect minority shareholders and ensure compliance with corporate governance requirements while commenting on the proposed transactions between APL Apollo Tubes and Tata Steel. He said the regulator would examine any departure from established governance principles.
+
+Speaking at CNBC-Awaaz's Market Mahakumbh event, Pandey said the Securities and Exchange Board of India (SEBI) would examine whether the proposed arrangement falls within the related-party transaction (RPT) framework.
+
+“It is important to safeguard the interests of minority shareholders. Everyone must operate within the rules,” Pandey said.
+
+Referring specifically to the APL Apollo-Tata Steel arrangement, he said it was necessary to establish whether the transactions qualified as related-party dealings. “If there are any plusses and minuses in corporate governance, we will take a look,” he added.
+
+SEBI chief explains minority shareholder safeguards
+
+Elaborating on the safeguards available to minority investors, Pandey said their interests extended beyond individual retail investors to institutional shareholders as well.
+
+“When we talk about minority interest, it includes everyone, not just retail shareholders but institutional shareholders as well,” he said.
+
+Under the existing regulatory framework, related-party transactions are subject to a Majority of Minority approval mechanism. This requires the matter to be placed before shareholders, with promoters and other interested parties barred from participating in the voting process.
+
+“There is a mechanism for the protection of minority shareholders. Under this mechanism, if related party transactions (RPTs) are taking place, they require Majority of Minority approval, which means the matter goes before the shareholders. The promoters and interested groups cannot participate in that vote; they are not allowed to vote on it,” Pandey said.
+
+He also highlighted the distinction between the legal presentation of a transaction and its underlying commercial purpose, saying regulatory scrutiny should not be restricted to the manner in which an arrangement is structured.
+
+“When it comes to related party transactions, we have an issue of form versus substance. It is not just about the form in which you are presenting a transaction, but also about its underlying intent,” he said.
+
+Referring to amendments introduced in 2023, Pandey said the regulator needed to assess the actual substance of transactions to establish whether they attracted RPT provisions.
+
+“I believe everyone must operate within the framework of the rules and regulations prescribed for them. And if there is any deviation from corporate governance principles, we will take action on it,” he added.
+
+SEBI summons APL Apollo officials over Tata Steel arrangement
+
+Pandey's remarks come against the backdrop of Moneycontrol's exclusive report that SEBI has summoned senior officials of APL Apollo Tubes to explain the structure of its proposed transactions with Tata Steel. The regulator is examining whether the arrangement breaches related-party transaction requirements, sources familiar with the development told Moneycontrol.
+
+SEBI may also seek explanations from Tata Steel executives as part of its examination.
+
+The investigation centres on whether multiple connected arrangements involving the two companies and entities associated with APL Apollo's outgoing promoters should be considered collectively as related-party transactions, despite being executed and disclosed separately.
+
+A person familiar with the matter told Moneycontrol that the regulator could direct the companies to obtain shareholder approval if it concludes that the arrangement was structured to avoid mandatory RPT requirements.
+
+The central question is whether the business transfers were agreed upon shortly before Tata Steel acquired control, potentially keeping them outside the mandatory minority shareholder approval mechanism under Regulation 23 of the SEBI Listing Obligations and Disclosure Requirements (LODR) Regulations.
+
+The regulations require prior shareholder approval for material related-party transactions and subsequent material modifications. Promoters are not permitted to vote on such resolutions.
+
+The materiality threshold is linked to annual consolidated turnover. It stands at 10% for companies with turnover of up to Rs 20,000 crore; Rs 2,000 crore plus 5% of the excess turnover for companies with turnover between Rs 20,000 crore and Rs 40,000 crore; and Rs 3,000 crore plus 2.5% of the excess above Rs 40,000 crore, subject to a ceiling of Rs 5,000 crore.
+
+What is the Tata Steel-APL Apollo deal?
+
+The proposed arrangement involves Tata Steel transferring its Steel Tubes business, valued at Rs 11,700 crore, and Tata Steel Colors Private Limited, valued at Rs 16,300 crore, to APL Apollo for a combined consideration of Rs 28,000 crore.
+
+Tata Steel directly owns 50% of Tata Steel Colors, while its wholly owned subsidiary, Tata Steel Downstream Products Limited, holds the remaining 50%.
+
+The broader arrangement also involves Tata Steel acquiring a stake in APL Apollo's promoter group and a proposed manufacturing arrangement with SG Tech Engineering, an entity associated with the outgoing promoters.
+
+Proxy advisers question transaction structure
+
+Proxy advisory firms have raised concerns about the governance implications of the arrangement and called for the four connected transactions to be assessed together.
+
+SES alleged that the structure could have been designed to keep the asset transfers outside the RPT framework. It questioned the signing of business transfer agreements on November 22, followed by Tata Steel's acquisition of a 9.91% stake in APL Apollo the next day.
+
+SES also flagged possible promoter conflicts, saying, “Finding a way out and ensuring a law is not applicable is an art, unfortunately while art of Picasso may be appreciated by all, however, art of dodging law is not appreciated by investors.”
+
+Institutional Investor Advisory Services (IiAS) said the commercial rationale was understandable but questioned the decision to present one composite arrangement through multiple transactions. “The deal makes commercial sense... Where the parties went wrong was in presenting a single deal as several separate transactions,” it said.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/sebi-chief-on-apl-apollo-tata-steel-deal-need-to-examine-rpt-framework-safeguard-minority-shareholders-interests-14090778.html)`,
+    title_en: `SEBI chief on APL Apollo-Tata Steel deal: ‘Need to examine RPT framework, safeguard minority shareholders’ interests’ - Moneycontrol.com`,
+    summary_en: `SEBI Chairman Tuhin Kanta Pandey on Saturday stressed the need to protect minority shareholders and ensure compliance with corporate governance requirements while commenting on the proposed transactions between APL Apollo Tubes and Tata Ste`,
+    content_en: `SEBI Chairman Tuhin Kanta Pandey on Saturday stressed the need to protect minority shareholders and ensure compliance with corporate governance requirements while commenting on the proposed transactions between APL Apollo Tubes and Tata Steel. He said the regulator would examine any departure from established governance principles.
+
+Speaking at CNBC-Awaaz's Market Mahakumbh event, Pandey said the Securities and Exchange Board of India (SEBI) would examine whether the proposed arrangement falls within the related-party transaction (RPT) framework.
+
+“It is important to safeguard the interests of minority shareholders. Everyone must operate within the rules,” Pandey said.
+
+Referring specifically to the APL Apollo-Tata Steel arrangement, he said it was necessary to establish whether the transactions qualified as related-party dealings. “If there are any plusses and minuses in corporate governance, we will take a look,” he added.
+
+SEBI chief explains minority shareholder safeguards
+
+Elaborating on the safeguards available to minority investors, Pandey said their interests extended beyond individual retail investors to institutional shareholders as well.
+
+“When we talk about minority interest, it includes everyone, not just retail shareholders but institutional shareholders as well,” he said.
+
+Under the existing regulatory framework, related-party transactions are subject to a Majority of Minority approval mechanism. This requires the matter to be placed before shareholders, with promoters and other interested parties barred from participating in the voting process.
+
+“There is a mechanism for the protection of minority shareholders. Under this mechanism, if related party transactions (RPTs) are taking place, they require Majority of Minority approval, which means the matter goes before the shareholders. The promoters and interested groups cannot participate in that vote; they are not allowed to vote on it,” Pandey said.
+
+He also highlighted the distinction between the legal presentation of a transaction and its underlying commercial purpose, saying regulatory scrutiny should not be restricted to the manner in which an arrangement is structured.
+
+“When it comes to related party transactions, we have an issue of form versus substance. It is not just about the form in which you are presenting a transaction, but also about its underlying intent,” he said.
+
+Referring to amendments introduced in 2023, Pandey said the regulator needed to assess the actual substance of transactions to establish whether they attracted RPT provisions.
+
+“I believe everyone must operate within the framework of the rules and regulations prescribed for them. And if there is any deviation from corporate governance principles, we will take action on it,” he added.
+
+SEBI summons APL Apollo officials over Tata Steel arrangement
+
+Pandey's remarks come against the backdrop of Moneycontrol's exclusive report that SEBI has summoned senior officials of APL Apollo Tubes to explain the structure of its proposed transactions with Tata Steel. The regulator is examining whether the arrangement breaches related-party transaction requirements, sources familiar with the development told Moneycontrol.
+
+SEBI may also seek explanations from Tata Steel executives as part of its examination.
+
+The investigation centres on whether multiple connected arrangements involving the two companies and entities associated with APL Apollo's outgoing promoters should be considered collectively as related-party transactions, despite being executed and disclosed separately.
+
+A person familiar with the matter told Moneycontrol that the regulator could direct the companies to obtain shareholder approval if it concludes that the arrangement was structured to avoid mandatory RPT requirements.
+
+The central question is whether the business transfers were agreed upon shortly before Tata Steel acquired control, potentially keeping them outside the mandatory minority shareholder approval mechanism under Regulation 23 of the SEBI Listing Obligations and Disclosure Requirements (LODR) Regulations.
+
+The regulations require prior shareholder approval for material related-party transactions and subsequent material modifications. Promoters are not permitted to vote on such resolutions.
+
+The materiality threshold is linked to annual consolidated turnover. It stands at 10% for companies with turnover of up to Rs 20,000 crore; Rs 2,000 crore plus 5% of the excess turnover for companies with turnover between Rs 20,000 crore and Rs 40,000 crore; and Rs 3,000 crore plus 2.5% of the excess above Rs 40,000 crore, subject to a ceiling of Rs 5,000 crore.
+
+What is the Tata Steel-APL Apollo deal?
+
+The proposed arrangement involves Tata Steel transferring its Steel Tubes business, valued at Rs 11,700 crore, and Tata Steel Colors Private Limited, valued at Rs 16,300 crore, to APL Apollo for a combined consideration of Rs 28,000 crore.
+
+Tata Steel directly owns 50% of Tata Steel Colors, while its wholly owned subsidiary, Tata Steel Downstream Products Limited, holds the remaining 50%.
+
+The broader arrangement also involves Tata Steel acquiring a stake in APL Apollo's promoter group and a proposed manufacturing arrangement with SG Tech Engineering, an entity associated with the outgoing promoters.
+
+Proxy advisers question transaction structure
+
+Proxy advisory firms have raised concerns about the governance implications of the arrangement and called for the four connected transactions to be assessed together.
+
+SES alleged that the structure could have been designed to keep the asset transfers outside the RPT framework. It questioned the signing of business transfer agreements on November 22, followed by Tata Steel's acquisition of a 9.91% stake in APL Apollo the next day.
+
+SES also flagged possible promoter conflicts, saying, “Finding a way out and ensuring a law is not applicable is an art, unfortunately while art of Picasso may be appreciated by all, however, art of dodging law is not appreciated by investors.”
+
+Institutional Investor Advisory Services (IiAS) said the commercial rationale was understandable but questioned the decision to present one composite arrangement through multiple transactions. “The deal makes commercial sense... Where the parties went wrong was in presenting a single deal as several separate transactions,” it said.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/sebi-chief-on-apl-apollo-tata-steel-deal-need-to-examine-rpt-framework-safeguard-minority-shareholders-interests-14090778.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Moneycontrol.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for SEBI chief on APL Apollo-Tata Steel deal: ‘Need to examine RPT framework, safeguard minority shareholders’ interests’ - Moneycontrol.com.`,
+    primary_source: `Moneycontrol.com`,
+  },
+  {
+    id: 263,
+    title: `लोगों को पसंद आई 7-सीटर Mahindra... पलट सकती है टाटा का खेल - AajTak`,
+    slug: `7-mahindra-aajtak-2026`,
+    original_title: `लोगों को पसंद आई 7-सीटर Mahindra... पलट सकती है टाटा का खेल - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:13Z`,
+    updated_at: `2026-11-29T03:52:13Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/visualstories/auto/mahindra-xev-9s-october-2026-sales-range-price-features-auam-287890-29-11-2026`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `/images/articles/7-mahindra-aajtak-2026.jpg`,
+    image_alt: `लोगों को पसंद आई 7-सीटर Mahindra... पलट सकती है टाटा का खेल - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `भारतीय बाजार में इलेक्ट्रिक कारों का दबदबा बढ़ रहा है. लोग अब इन कारों को पसंद कर रहे हैं, जिसका फायदा टाटा और महिंद्रा को मिल रहा है.`,
+    content: `भारतीय बाजार में इलेक्ट्रिक कारों का दबदबा बढ़ रहा है. लोग अब इन कारों को पसंद कर रहे हैं, जिसका फायदा टाटा और महिंद्रा को मिल रहा है.
+
+महिंद्रा एक्सईवी 9एस अक्टूबर महीने में दूसरी सबसे ज्यादा बिकने वाली इलेक्ट्रिक कार है. हालांकि, ये सबसे ज्यादा बिकने वाली महिंद्रा ईवी है.
+
+इस 7-सीटर को बड़ी संख्या में लोग इसलिए भी खरीद रहे हैं क्योंकि इसका मार्केट में कोई खास कंपटीशन नहीं है.
+
+ऑटो पंडित्ज की रिपोर्ट के मुताबिक, अक्टूबर महीने में महिंद्रा एक्सईवी 9एस की 4,865 यूनिट्स बिकी हैं. ये टाटा पंच ईवी से सिर्फ 195 यूनिट्स पीछे है.
+
+साइज में ये कार टाटा पंच से काफी बड़ी है. पंच ने 5000 यूनिट्स की सेल्स का आंकड़ा पार कर लिया है. दोनों कारों का 25 परसेंट मार्केट पर कब्जा है.
+
+ये कार मल्टीपल कॉन्फिग्रेशन में आती है. इसकी कीमत 21.4 लाख रुपये एक्स शोरूम से शुरू होती है. ये कीमत 59kWh वाले वेरिएंट की है.
+
+वहीं कार का 70kWh वाला वेरिएंट 26.9 लाख रुपये का है, जबकि 79kWh बैटरी वाले वेरिएंट की कीमत 28.80 लाख रुपये एक्स शोरूम से शुरू है.
+
+ये कार 7-सीटर और 6-सीटर दोनों ही कॉन्फिग्रेशन में आती है. वैसे ये कार बिना चार्जर और बीएएएस के तहत भी आती है.
+
+बास के तहत आप इस कार को 12.65 लाख रुपये की शुरुआती कीमत और 3.75 रुपये प्रति किलोमीटर के चार्ज पर खरीद सकते हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/visualstories/auto/mahindra-xev-9s-october-2026-sales-range-price-features-auam-287890-29-11-2026)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `लोगों को पसंद आई 7-सीटर Mahindra... पलट सकती है टाटा का खेल - AajTak`,
+    summary_hi: `भारतीय बाजार में इलेक्ट्रिक कारों का दबदबा बढ़ रहा है. लोग अब इन कारों को पसंद कर रहे हैं, जिसका फायदा टाटा और महिंद्रा को मिल रहा है.`,
+    content_hi: `भारतीय बाजार में इलेक्ट्रिक कारों का दबदबा बढ़ रहा है. लोग अब इन कारों को पसंद कर रहे हैं, जिसका फायदा टाटा और महिंद्रा को मिल रहा है.
+
+महिंद्रा एक्सईवी 9एस अक्टूबर महीने में दूसरी सबसे ज्यादा बिकने वाली इलेक्ट्रिक कार है. हालांकि, ये सबसे ज्यादा बिकने वाली महिंद्रा ईवी है.
+
+इस 7-सीटर को बड़ी संख्या में लोग इसलिए भी खरीद रहे हैं क्योंकि इसका मार्केट में कोई खास कंपटीशन नहीं है.
+
+ऑटो पंडित्ज की रिपोर्ट के मुताबिक, अक्टूबर महीने में महिंद्रा एक्सईवी 9एस की 4,865 यूनिट्स बिकी हैं. ये टाटा पंच ईवी से सिर्फ 195 यूनिट्स पीछे है.
+
+साइज में ये कार टाटा पंच से काफी बड़ी है. पंच ने 5000 यूनिट्स की सेल्स का आंकड़ा पार कर लिया है. दोनों कारों का 25 परसेंट मार्केट पर कब्जा है.
+
+ये कार मल्टीपल कॉन्फिग्रेशन में आती है. इसकी कीमत 21.4 लाख रुपये एक्स शोरूम से शुरू होती है. ये कीमत 59kWh वाले वेरिएंट की है.
+
+वहीं कार का 70kWh वाला वेरिएंट 26.9 लाख रुपये का है, जबकि 79kWh बैटरी वाले वेरिएंट की कीमत 28.80 लाख रुपये एक्स शोरूम से शुरू है.
+
+ये कार 7-सीटर और 6-सीटर दोनों ही कॉन्फिग्रेशन में आती है. वैसे ये कार बिना चार्जर और बीएएएस के तहत भी आती है.
+
+बास के तहत आप इस कार को 12.65 लाख रुपये की शुरुआती कीमत और 3.75 रुपये प्रति किलोमीटर के चार्ज पर खरीद सकते हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/visualstories/auto/mahindra-xev-9s-october-2026-sales-range-price-features-auam-287890-29-11-2026)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक लोगों को पसंद आई 7-सीटर Mahindra... पलट सकती है टाटा का खेल - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 264,
+    title: `Today’s NYT Wordle Hints, Answer and Help for Sunday, Nov. 29, #1989 - CNET`,
+    slug: `todays-nyt-wordle-hints-answer-and-help-for-sunday-nov-29-1989-cnet-2026`,
+    original_title: `Today’s NYT Wordle Hints, Answer and Help for Sunday, Nov. 29, #1989 - CNET`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:14Z`,
+    updated_at: `2026-11-29T03:52:14Z`,
+    source_name: `CNET`,
+    source_url: `https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-29-1989/`,
+    source_courtesy: `Source: CNET`,
+    image_url: `/images/articles/todays-nyt-wordle-hints-answer-and-help-for-sunday-nov-29-1989-cnet-2026.webp`,
+    image_alt: `Today’s NYT Wordle Hints, Answer and Help for Sunday, Nov. 29, #1989 - CNET`,
+    image_courtesy: `Image: CNET (External Source Attribution)`,
+    image_photographer: `CNET`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 1,989 on Sunday, Nov. 29, then the answer, plus yesterday's word.`,
+    content: `Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 1,989 on Sunday, Nov. 29, then the answer, plus yesterday's word.
+
+Looking for today’s Wordle answer? We’ve got Wordle hints first, followed by today’s answer for NYT Wordle No. 1,989 for Sunday, Nov. 29, 2026.
+
+Today’s Wordle answer has some unusual letters, but gardeners and florists will appreciate it. If it’s time to rethink your starter word, check out our list of all the letters in the alphabet , ranked by frequency of use. Read on for hints and the answer.
+
+CNET publishes daily answers and hints for The New York Times Mini Crossword, Connections, Connections: Sports Edition and Strands puzzles.
+
+Before we show you today’s Wordle answer, we’ll give you some hints. If you don’t want a spoiler, look away now.
+
+Today’s Wordle answer has no repeated letters.
+
+Today’s Wordle answer has two vowels and one sometimes vowel.
+
+Today’s Wordle answer begins with P.
+
+Today’s Wordle answer can refer to a perennial plant known for its large, showy flowers.
+
+### Today’s NYT Wordle Hints, Answer and Help for Wednesday, Nov. 25, #1985
+
+### Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Nov. 25, #997
+
+### Today’s NYT Connections Hints and Answers for Wednesday, Nov. 25, #1263
+
+### Today’s NYT Connections: Sports Edition Hints and Answers for Nov. 25 #793
+
+Yesterday’s Wordle answer, Nov. 28, No. 1,988, was WOOZY.
+
+Live Most popular among CNET readers right now
+
+---
+
+**Original Source:** [CNET](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-29-1989/)`,
+    title_en: `Today’s NYT Wordle Hints, Answer and Help for Sunday, Nov. 29, #1989 - CNET`,
+    summary_en: `Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 1,989 on Sunday, Nov. 29, then the answer, plus yesterday's word.`,
+    content_en: `Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 1,989 on Sunday, Nov. 29, then the answer, plus yesterday's word.
+
+Looking for today’s Wordle answer? We’ve got Wordle hints first, followed by today’s answer for NYT Wordle No. 1,989 for Sunday, Nov. 29, 2026.
+
+Today’s Wordle answer has some unusual letters, but gardeners and florists will appreciate it. If it’s time to rethink your starter word, check out our list of all the letters in the alphabet , ranked by frequency of use. Read on for hints and the answer.
+
+CNET publishes daily answers and hints for The New York Times Mini Crossword, Connections, Connections: Sports Edition and Strands puzzles.
+
+Before we show you today’s Wordle answer, we’ll give you some hints. If you don’t want a spoiler, look away now.
+
+Today’s Wordle answer has no repeated letters.
+
+Today’s Wordle answer has two vowels and one sometimes vowel.
+
+Today’s Wordle answer begins with P.
+
+Today’s Wordle answer can refer to a perennial plant known for its large, showy flowers.
+
+### Today’s NYT Wordle Hints, Answer and Help for Wednesday, Nov. 25, #1985
+
+### Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Nov. 25, #997
+
+### Today’s NYT Connections Hints and Answers for Wednesday, Nov. 25, #1263
+
+### Today’s NYT Connections: Sports Edition Hints and Answers for Nov. 25 #793
+
+Yesterday’s Wordle answer, Nov. 28, No. 1,988, was WOOZY.
+
+Live Most popular among CNET readers right now
+
+---
+
+**Original Source:** [CNET](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-29-1989/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to CNET.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Today’s NYT Wordle Hints, Answer and Help for Sunday, Nov. 29, #1989 - CNET.`,
+    primary_source: `CNET`,
+  },
+  {
+    id: 265,
+    title: `बात काम की: मोबाइल का स्टोरेज बार-बार हो रहा है फुल? तो ये 4 तरीके आएंगे काम - Amar Ujala`,
+    slug: `4-amar-ujala-2026`,
+    original_title: `बात काम की: मोबाइल का स्टोरेज बार-बार हो रहा है फुल? तो ये 4 तरीके आएंगे काम - Amar Ujala`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:16Z`,
+    updated_at: `2026-11-29T03:52:16Z`,
+    source_name: `Amar Ujala`,
+    source_url: `https://www.amarujala.com/photo-gallery/utility/4-easy-ways-to-free-up-storage-space-on-your-smartphone-ka-storage-kaise-khali-karein-2026-11-27`,
+    source_courtesy: `Source: Amar Ujala`,
+    image_url: `/images/articles/4-amar-ujala-2026.jpg`,
+    image_alt: `बात काम की: मोबाइल का स्टोरेज बार-बार हो रहा है फुल? तो ये 4 तरीके आएंगे काम - Amar Ujala`,
+    image_courtesy: `Image: Amar Ujala (External Source Attribution)`,
+    image_photographer: `Amar Ujala`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `बात काम की: मोबाइल का स्टोरेज बार-बार हो रहा है फुल? तो ये 4 तरीके आएंगे काम Amar Ujala Mobile Phone Storage: मोबाइल का स्टोरेज बार-बार हो रहा है फुल? तो इन आसान स्टेप्स से फोन में बनाएं जगह... चुटकियों में झंझट होगी दूर गुड न्यूज़ टुडे`,
+    content: `### Smartphone Ka Storage Kaise Khali Karien: मोबाइल का स्टोरेज फुल होने पर फोन की स्पीड धीमी हो सकती है और नए फोटो, वीडियो या एप डाउनलोड करने में परेशानी आती है ऐसे में कुछ आसान तरीकों से बिना जरूरी डाटा गंवाए फोन में जगह खाली की जा सकती है
+
+Smartphone Storage: आजकल स्मार्टफोन का इस्तेमाल सिर्फ कॉल करने या मैसेज भेजने तक सीमित नहीं रह गया है। लोग फोन में फोटो, वीडियो, दस्तावेज और कई तरह के एप रखते हैं। इसके अलावा व्हाट्सएप जैसे एप पर रोजाना आने वाली फोटो और वीडियो भी धीरे-धीरे फोन की मेमोरी भर देते हैं। कई बार फोन में स्टोरेज कम होने का मैसेज आने लगता है। इसके बाद नए एप डाउनलोड करने, फोटो खींचने या वीडियो रिकॉर्ड करने में परेशानी होती है। कुछ मामलों में फोन की परफॉर्मेंस भी स्लो हो सकती है। ऐसे में अगर आपके स्मार्टफोन में भी स्टोरेज फुल होने की दिक्कत आ रही है तो घबराने की जरूरत नहीं है। कुछ आसान तरीकों को अपनाकर आप फोन में काफी जगह खाली कर सकते हैं। चलिए जानते हैं इसका तरीका क्या है। आप आगे इस बारे में जान सकते हैं...
+
+कैसे करें स्टोरेज खाली? बेकार पड़े एप हटाएं
+
+---
+
+**मूल स्रोत (Original Source):** [Amar Ujala](https://www.amarujala.com/photo-gallery/utility/4-easy-ways-to-free-up-storage-space-on-your-smartphone-ka-storage-kaise-khali-karein-2026-11-27)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `बात काम की: मोबाइल का स्टोरेज बार-बार हो रहा है फुल? तो ये 4 तरीके आएंगे काम - Amar Ujala`,
+    summary_hi: `बात काम की: मोबाइल का स्टोरेज बार-बार हो रहा है फुल? तो ये 4 तरीके आएंगे काम Amar Ujala Mobile Phone Storage: मोबाइल का स्टोरेज बार-बार हो रहा है फुल? तो इन आसान स्टेप्स से फोन में बनाएं जगह... चुटकियों में झंझट होगी दूर गुड न्यूज़ टुडे`,
+    content_hi: `### Smartphone Ka Storage Kaise Khali Karien: मोबाइल का स्टोरेज फुल होने पर फोन की स्पीड धीमी हो सकती है और नए फोटो, वीडियो या एप डाउनलोड करने में परेशानी आती है ऐसे में कुछ आसान तरीकों से बिना जरूरी डाटा गंवाए फोन में जगह खाली की जा सकती है
+
+Smartphone Storage: आजकल स्मार्टफोन का इस्तेमाल सिर्फ कॉल करने या मैसेज भेजने तक सीमित नहीं रह गया है। लोग फोन में फोटो, वीडियो, दस्तावेज और कई तरह के एप रखते हैं। इसके अलावा व्हाट्सएप जैसे एप पर रोजाना आने वाली फोटो और वीडियो भी धीरे-धीरे फोन की मेमोरी भर देते हैं। कई बार फोन में स्टोरेज कम होने का मैसेज आने लगता है। इसके बाद नए एप डाउनलोड करने, फोटो खींचने या वीडियो रिकॉर्ड करने में परेशानी होती है। कुछ मामलों में फोन की परफॉर्मेंस भी स्लो हो सकती है। ऐसे में अगर आपके स्मार्टफोन में भी स्टोरेज फुल होने की दिक्कत आ रही है तो घबराने की जरूरत नहीं है। कुछ आसान तरीकों को अपनाकर आप फोन में काफी जगह खाली कर सकते हैं। चलिए जानते हैं इसका तरीका क्या है। आप आगे इस बारे में जान सकते हैं...
+
+कैसे करें स्टोरेज खाली? बेकार पड़े एप हटाएं
+
+---
+
+**मूल स्रोत (Original Source):** [Amar Ujala](https://www.amarujala.com/photo-gallery/utility/4-easy-ways-to-free-up-storage-space-on-your-smartphone-ka-storage-kaise-khali-karein-2026-11-27)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Amar Ujala के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक बात काम की: मोबाइल का स्टोरेज बार-बार हो रहा है फुल? तो ये 4 तरीके आएंगे काम - Amar Ujala से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Amar Ujala`,
+  },
+  {
+    id: 266,
+    title: `Watch: Terrifying moment flight aborts landing as 5.0 earthquake shakes Los Angeles`,
+    slug: `watch-terrifying-moment-flight-aborts-landing-as-50-earthquake-shakes-2026`,
+    original_title: `Watch: Terrifying moment flight aborts landing as 5.0 earthquake shakes Los Angeles`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:18Z`,
+    updated_at: `2026-11-29T03:52:18Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/world/us/watch-terrifying-moment-flight-aborts-landing-as-5-0-earthquake-shakes-los-angeles/articleshow/136258135.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/watch-terrifying-moment-flight-aborts-landing-as-50-earthquake-shakes-2026.webp`,
+    image_alt: `Watch: Terrifying moment flight aborts landing as 5.0 earthquake shakes Los Angeles`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `A Delta Air Lines flight aborted its landing at Los Angeles International Airport (LAX) after a magnitude 5.0 earthquake struck off the Southern California coast on Saturday morning. Air traffic control instructed the aircraft to remain air`,
+    content: `A Delta Air Lines flight aborted its landing at Los Angeles International Airport (LAX) after a magnitude 5.0 earthquake struck off the Southern California coast on Saturday morning. Air traffic control instructed the aircraft to remain airborne as tremors shook the Los Angeles area, while authorities reported no immediate major structural damage or serious injuries.A video captured during a livestream at LAX recorded the exchange between the control tower and the flight crew as the aircraft approached the runway.
+
+The camera suddenly began shaking as the earthquake struck, while car alarms could be heard in the background. Moments later, an air traffic controller instructed the pilots to abort the landing. The footage showed the aircraft pulling up and climbing away from the runway to make another approach.“Delta 1972, go around,” the air traffic controller told the pilots.
+
+“We’re having a big earthquake.”The aircraft was identified as Delta flight 1972. Flight-tracking data from FlightAware showed that the flight was delayed by one hour and 13 minutes.The earthquake struck at around 9.30 am Pacific Time, with the United States Geological Survey (USGS) locating its epicentre about 5 kilometres southwest of Manhattan Beach, beneath Santa Monica Bay.
+
+The reported depth was around 12 to 13 kilometres.The tremors were felt across the Los Angeles region, including at the airport, where reports indicated that ceiling tiles fell inside a terminal. Videos shared on social media showed ceiling fixtures and other objects shaking, while reports from the airport indicated that some ceiling tiles had fallen.
+
+The Los Angeles Fire Department (LAFD) activated its earthquake response, deploying personnel from all 106 neighbourhood fire stations to assess possible impacts.“There are currently no initial reports of structural damage or injuries,” LAFD spokesperson Lyndsey Lantz said in an update.Los Angeles mayor Karen Bass said the department was assessing the situation across the city.“A preliminary 5.0-magnitude earthquake centered near Manhattan Beach was felt across Los Angeles just after 9:30 AM this morning.
+
+So far, while there are no reports of major damage, the LAFD is in earthquake mode to assess potential impacts across the city. City teams will continue to monitor and update as needed,” Bass said in a post on X.She also urged residents to prepare for aftershocks, advising them: “Drop, Cover, and Hold on until shaking stops.”The California Governor's Office of Emergency Services said it was working with local officials to assess the impact of the earthquake.
+
+It also advised residents to remain alert for aftershocks.“ALERT: A M5.0 earthquake was felt near Manhattan Beach in Los Angeles County at 9:30 a.m. @Cal_OES is actively working with local officials to assess any impacts. Earthquakes are unpredictable, so be prepared for aftershocks,” the agency said on X.The US National Tsunami Warning Center separately confirmed there was no tsunami threat.
+
+“NO tsunami, NO danger from a recent earthquake,” it said in a statement.Meanwhile, flames seen rising from Chevron's El Segundo refinery near LAX prompted concern after the earthquake. However, the City of El Segundo confirmed that the refinery was carrying out “safety flaring”, a controlled process used to burn excess gas during operational interruptions.
+
+The activity was not attributed to earthquake damage.According to the New York Post, at least 19 aftershocks were recorded along the coastline in the following 45 minutes, including a magnitude 3.7 tremor.You use AI every day. Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/us/watch-terrifying-moment-flight-aborts-landing-as-5-0-earthquake-shakes-los-angeles/articleshow/136258135.cms)`,
+    title_en: `Watch: Terrifying moment flight aborts landing as 5.0 earthquake shakes Los Angeles`,
+    summary_en: `A Delta Air Lines flight aborted its landing at Los Angeles International Airport (LAX) after a magnitude 5.0 earthquake struck off the Southern California coast on Saturday morning. Air traffic control instructed the aircraft to remain air`,
+    content_en: `A Delta Air Lines flight aborted its landing at Los Angeles International Airport (LAX) after a magnitude 5.0 earthquake struck off the Southern California coast on Saturday morning. Air traffic control instructed the aircraft to remain airborne as tremors shook the Los Angeles area, while authorities reported no immediate major structural damage or serious injuries.A video captured during a livestream at LAX recorded the exchange between the control tower and the flight crew as the aircraft approached the runway.
+
+The camera suddenly began shaking as the earthquake struck, while car alarms could be heard in the background. Moments later, an air traffic controller instructed the pilots to abort the landing. The footage showed the aircraft pulling up and climbing away from the runway to make another approach.“Delta 1972, go around,” the air traffic controller told the pilots.
+
+“We’re having a big earthquake.”The aircraft was identified as Delta flight 1972. Flight-tracking data from FlightAware showed that the flight was delayed by one hour and 13 minutes.The earthquake struck at around 9.30 am Pacific Time, with the United States Geological Survey (USGS) locating its epicentre about 5 kilometres southwest of Manhattan Beach, beneath Santa Monica Bay.
+
+The reported depth was around 12 to 13 kilometres.The tremors were felt across the Los Angeles region, including at the airport, where reports indicated that ceiling tiles fell inside a terminal. Videos shared on social media showed ceiling fixtures and other objects shaking, while reports from the airport indicated that some ceiling tiles had fallen.
+
+The Los Angeles Fire Department (LAFD) activated its earthquake response, deploying personnel from all 106 neighbourhood fire stations to assess possible impacts.“There are currently no initial reports of structural damage or injuries,” LAFD spokesperson Lyndsey Lantz said in an update.Los Angeles mayor Karen Bass said the department was assessing the situation across the city.“A preliminary 5.0-magnitude earthquake centered near Manhattan Beach was felt across Los Angeles just after 9:30 AM this morning.
+
+So far, while there are no reports of major damage, the LAFD is in earthquake mode to assess potential impacts across the city. City teams will continue to monitor and update as needed,” Bass said in a post on X.She also urged residents to prepare for aftershocks, advising them: “Drop, Cover, and Hold on until shaking stops.”The California Governor's Office of Emergency Services said it was working with local officials to assess the impact of the earthquake.
+
+It also advised residents to remain alert for aftershocks.“ALERT: A M5.0 earthquake was felt near Manhattan Beach in Los Angeles County at 9:30 a.m. @Cal_OES is actively working with local officials to assess any impacts. Earthquakes are unpredictable, so be prepared for aftershocks,” the agency said on X.The US National Tsunami Warning Center separately confirmed there was no tsunami threat.
+
+“NO tsunami, NO danger from a recent earthquake,” it said in a statement.Meanwhile, flames seen rising from Chevron's El Segundo refinery near LAX prompted concern after the earthquake. However, the City of El Segundo confirmed that the refinery was carrying out “safety flaring”, a controlled process used to burn excess gas during operational interruptions.
+
+The activity was not attributed to earthquake damage.According to the New York Post, at least 19 aftershocks were recorded along the coastline in the following 45 minutes, including a magnitude 3.7 tremor.You use AI every day. Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/us/watch-terrifying-moment-flight-aborts-landing-as-5-0-earthquake-shakes-los-angeles/articleshow/136258135.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Watch: Terrifying moment flight aborts landing as 5.0 earthquake shakes Los Angeles.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 267,
+    title: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    slug: `world-breaking-report-61347-267-2026`,
+    original_title: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:19Z`,
+    updated_at: `2026-11-29T03:52:19Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cmg462vzpg1wo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-61347-267-2026.png`,
+    image_alt: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.`,
+    content: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.
+
+इसराइली मीडिया ने रिपोर्ट किया है कि उन्होंने विपक्षी नेता और प्रधानमंत्री पद के प्रबल दावेदार गादी आइज़नकोट को पीएम पद के लिए रोटेशन का प्रस्ताव दिया है.
+
+इसके तहत पहले दो साल आइज़नकोट और अगले दो साल नेतन्याहू प्रधानमंत्री रह सकते हैं. हालांकि, कुछ मुद्दे ऐसे हैं जिनकी वजह से नेतन्याहू और आइज़नकोट के बीच असहमतियां बरकरार हैं.
+
+लेकिन सवाल है कि जिस आइज़नकोट को चुनाव में नेतन्याहू के ख़िलाफ़ जनादेश मिलने की बात कही जा रही है, वह आख़िर उनके साथ सरकार बनाने पर विचार क्यों करेंगे?
+
+और क्या नेतन्याहू का यह प्रस्ताव वास्तव में सत्ता साझा करने की कोशिश है या फिर सरकार गठन की प्रक्रिया को लंबा खींचकर नए चुनाव का रास्ता तैयार करने की रणनीति?
+
+### नेतन्याहू के प्रस्ताव के पीछे क्या है रणनीति?
+
+टाइम्स ऑफ़ इसराइल ने बताया कि शुक्रवार रात आई एक रिपोर्ट के मुताबिक़, नेतन्याहू इस बात की घोषणा करने की तैयारी में हैं कि वह आइज़नकोट के साथ सत्ता साझा करने के लिए तैयार हैं.
+
+हालांकि, नेतन्याहू की पार्टी लिकुड के भीतर ही इस प्रस्ताव को लेकर मतभेद हैं.
+
+इसराइल के चैनल 13 की रिपोर्ट कहती है कि प्रधानमंत्री कार्यालय से जुड़े अधिकारियों के बीच भी इस कदम को लेकर अलग-अलग विचार हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कान पब्लिक ब्रॉडकास्टर के मुताबिक़, यह प्रस्ताव अनौपचारिक रूप से आइज़नकोट तक पहुंचाया गया है ताकि लिकुड (नेतन्याहू की पार्टी) सार्वजनिक तौर पर इसकी ज़िम्मेदारी लेने से बच सके.
+
+मिडिल ईस्ट मामलों के जानकार क़मर आग़ा का मानना है कि इसराइल में मौजूदा हालात को देखते हुए नेतन्याहू और आइज़नकोट के गठबंधन वाली सरकार बनने की संभावना अधिक है.
+
+बीबीसी न्यूज़ हिन्दी से बातचीत में क़मर आग़ा ने कहा, ''इसराइल में जब भी इस तरह का संकट आता है तो 'नेशनल यूनिटी' गवर्नमेंट बनाने की कोशिश होती है. आइज़नकोट हों या नेतन्याहू, फ़लीस्तीन, ग़ज़ा, लेबनान और सीरिया के मुद्दों पर उनकी नीतियों में बहुत बड़ा अंतर नहीं है.''
+
+इसराइल में नेशनल यूनिटी सरकार ऐसी सरकार होती है, जिसमें सत्ताधारी पार्टी और विपक्ष की प्रमुख पार्टियां मिलकर काम करती हैं. आमतौर पर ऐसी सरकार का गठन युद्ध, आर्थिक संकट या किसी बड़ी राष्ट्रीय आपात स्थिति के समय किया जाता है.
+
+इसके अलावा, जब चुनाव में किसी भी पार्टी या गठबंधन को स्पष्ट बहुमत नहीं मिलता और सरकार बनाने को लेकर राजनीतिक गतिरोध पैदा हो जाता है, तब भी ऐसी सरकार बनाने की कोशिश की जाती है, ताकि बार-बार चुनाव कराने की नौबत न आए.
+
+क़मर आग़ा के मुताबिक़, दोनों नेताओं के बीच असली मतभेद घरेलू राजनीति, आर्थिक स्थिति, अल्ट्रा-ऑर्थोडॉक्स यहूदी समुदाय के युवाओं की मिलिट्री सर्विस और युद्ध के बाद इसराइल की सुरक्षा व्यवस्था को लेकर हैं.
+
+वह कहते हैं, ''इसराइल मूल रूप से एक यहूदी राष्ट्र है. वहां की बड़ी आबादी नहीं चाहती कि अरब दलों की सरकार में कोई बड़ी भूमिका हो. अगर अरब पार्टियां समर्थन देती हैं तो उनकी कुछ शर्तें भी होंगी, जिन्हें स्वीकार करने के लिए आइज़नकोट तैयार नहीं दिखते.''
+
+हालांकि, नेतन्याहू के लिए भी यह गठबंधन केवल प्रधानमंत्री पद बचाने का मामला नहीं है.
+
+सत्ता से बाहर होने पर उन्हें 7 अक्तूबर के हमले के दौरान सुरक्षा व्यवस्था की नाकामी को लेकर गंभीर सवालों का सामना करना पड़ सकता है.
+
+इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमे भी उनकी स्थिति को प्रभावित कर सकते हैं.
+
+जामिया मिल्लिया इस्लामिया विश्वविद्यालय के राजनीति विज्ञान विभाग की प्रोफ़ेसर रेशमी काज़ी मानती हैं कि नेतन्याहू केवल प्रधानमंत्री की कुर्सी बचाने की कोशिश नहीं कर रहे, बल्कि लिकुड पार्टी के भीतर अपनी पकड़ और इसराइल की राजनीति में अपनी केंद्रीय भूमिका भी बनाए रखना चाहते हैं.
+
+प्रो. काज़ी ने बीबीसी न्यूज़ हिन्दी से कहा, "सत्ता से बाहर होने की स्थिति में लिकुड के भीतर उनके नेतृत्व को चुनौती मिल सकती है और पार्टी में नेतृत्व परिवर्तन की मांग उठ सकती है. इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमों और 7 अक्तूबर के हमले की जवाबदेही से जुड़े सवाल भी उनकी राजनीतिक मुश्किलें बढ़ा सकते हैं."
+
+नेतन्याहू सरकार स्वतंत्र जांच के बजाय ऐसी जांच के पक्ष में रही है, जिस पर सरकार का प्रभाव बना रह सके. विपक्ष का आरोप है कि स्वतंत्र जांच से नेतन्याहू और उनकी सरकार की भूमिका पर गंभीर सवाल खड़े हो सकते हैं.
+
+दरअसल, आइज़नकोट और नेतन्याहू के बीच समझौते की सबसे बड़ी मुश्किलों में से एक 7 अक्तूबर 2023 को हमास के हमले की जांच है.
+
+इस हमले में इसराइल की सुरक्षा व्यवस्था की गंभीर नाकामी सामने आई थी. आइज़नकोट चाहते हैं कि इस घटना और उससे पहले की ख़ुफ़िया और सुरक्षा संबंधी चूकों की जांच के लिए स्वतंत्र जांच आयोग बनाया जाए.
+
+आइज़नकोट ने शुक्रवार को सोशल मीडिया पर एक एक्स पोस्ट में कहा कि उनकी पार्टी और लिकुड (नेतन्याहू की पार्टी) के बीच पिछले दो सप्ताह में पांच बार बातचीत हुई है.
+
+उनके मुताबिक़, लिकुड ने इससे ज़्यादा बैठक करने की मांग को स्वीकार नहीं किया.
+
+उन्होंने आरोप लगाया कि लिकुड ने न तो 7 अक्तूबर के हमले की जांच के लिए स्वतंत्र आयोग बनाने पर सहमति दी और न ही सरकार से कट्टरपंथी तत्वों को हटाने या सभी नागरिकों के लिए मिलिट्री सर्विस अनिवार्य करने वाले क़ानून पर चर्चा करने की इच्छा दिखाई.
+
+आइज़नकोट ने लिखा, "लिकुड की ओर से एक ऐसी सरकार का प्रस्ताव रखा गया, जिसमें मौजूदा सरकार और उसके सहयोगी दल बने रहें, लेकिन कोई वास्तविक बदलाव न हो. मैं इस तरह की प्रक्रिया में शामिल नहीं हो सकता."
+
+### अरब दलों से समर्थन लेने में क्यों हिचकिचा रहे आइज़नकोट?
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmg462vzpg1wo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    summary_hi: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.`,
+    content_hi: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.
+
+इसराइली मीडिया ने रिपोर्ट किया है कि उन्होंने विपक्षी नेता और प्रधानमंत्री पद के प्रबल दावेदार गादी आइज़नकोट को पीएम पद के लिए रोटेशन का प्रस्ताव दिया है.
+
+इसके तहत पहले दो साल आइज़नकोट और अगले दो साल नेतन्याहू प्रधानमंत्री रह सकते हैं. हालांकि, कुछ मुद्दे ऐसे हैं जिनकी वजह से नेतन्याहू और आइज़नकोट के बीच असहमतियां बरकरार हैं.
+
+लेकिन सवाल है कि जिस आइज़नकोट को चुनाव में नेतन्याहू के ख़िलाफ़ जनादेश मिलने की बात कही जा रही है, वह आख़िर उनके साथ सरकार बनाने पर विचार क्यों करेंगे?
+
+और क्या नेतन्याहू का यह प्रस्ताव वास्तव में सत्ता साझा करने की कोशिश है या फिर सरकार गठन की प्रक्रिया को लंबा खींचकर नए चुनाव का रास्ता तैयार करने की रणनीति?
+
+### नेतन्याहू के प्रस्ताव के पीछे क्या है रणनीति?
+
+टाइम्स ऑफ़ इसराइल ने बताया कि शुक्रवार रात आई एक रिपोर्ट के मुताबिक़, नेतन्याहू इस बात की घोषणा करने की तैयारी में हैं कि वह आइज़नकोट के साथ सत्ता साझा करने के लिए तैयार हैं.
+
+हालांकि, नेतन्याहू की पार्टी लिकुड के भीतर ही इस प्रस्ताव को लेकर मतभेद हैं.
+
+इसराइल के चैनल 13 की रिपोर्ट कहती है कि प्रधानमंत्री कार्यालय से जुड़े अधिकारियों के बीच भी इस कदम को लेकर अलग-अलग विचार हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कान पब्लिक ब्रॉडकास्टर के मुताबिक़, यह प्रस्ताव अनौपचारिक रूप से आइज़नकोट तक पहुंचाया गया है ताकि लिकुड (नेतन्याहू की पार्टी) सार्वजनिक तौर पर इसकी ज़िम्मेदारी लेने से बच सके.
+
+मिडिल ईस्ट मामलों के जानकार क़मर आग़ा का मानना है कि इसराइल में मौजूदा हालात को देखते हुए नेतन्याहू और आइज़नकोट के गठबंधन वाली सरकार बनने की संभावना अधिक है.
+
+बीबीसी न्यूज़ हिन्दी से बातचीत में क़मर आग़ा ने कहा, ''इसराइल में जब भी इस तरह का संकट आता है तो 'नेशनल यूनिटी' गवर्नमेंट बनाने की कोशिश होती है. आइज़नकोट हों या नेतन्याहू, फ़लीस्तीन, ग़ज़ा, लेबनान और सीरिया के मुद्दों पर उनकी नीतियों में बहुत बड़ा अंतर नहीं है.''
+
+इसराइल में नेशनल यूनिटी सरकार ऐसी सरकार होती है, जिसमें सत्ताधारी पार्टी और विपक्ष की प्रमुख पार्टियां मिलकर काम करती हैं. आमतौर पर ऐसी सरकार का गठन युद्ध, आर्थिक संकट या किसी बड़ी राष्ट्रीय आपात स्थिति के समय किया जाता है.
+
+इसके अलावा, जब चुनाव में किसी भी पार्टी या गठबंधन को स्पष्ट बहुमत नहीं मिलता और सरकार बनाने को लेकर राजनीतिक गतिरोध पैदा हो जाता है, तब भी ऐसी सरकार बनाने की कोशिश की जाती है, ताकि बार-बार चुनाव कराने की नौबत न आए.
+
+क़मर आग़ा के मुताबिक़, दोनों नेताओं के बीच असली मतभेद घरेलू राजनीति, आर्थिक स्थिति, अल्ट्रा-ऑर्थोडॉक्स यहूदी समुदाय के युवाओं की मिलिट्री सर्विस और युद्ध के बाद इसराइल की सुरक्षा व्यवस्था को लेकर हैं.
+
+वह कहते हैं, ''इसराइल मूल रूप से एक यहूदी राष्ट्र है. वहां की बड़ी आबादी नहीं चाहती कि अरब दलों की सरकार में कोई बड़ी भूमिका हो. अगर अरब पार्टियां समर्थन देती हैं तो उनकी कुछ शर्तें भी होंगी, जिन्हें स्वीकार करने के लिए आइज़नकोट तैयार नहीं दिखते.''
+
+हालांकि, नेतन्याहू के लिए भी यह गठबंधन केवल प्रधानमंत्री पद बचाने का मामला नहीं है.
+
+सत्ता से बाहर होने पर उन्हें 7 अक्तूबर के हमले के दौरान सुरक्षा व्यवस्था की नाकामी को लेकर गंभीर सवालों का सामना करना पड़ सकता है.
+
+इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमे भी उनकी स्थिति को प्रभावित कर सकते हैं.
+
+जामिया मिल्लिया इस्लामिया विश्वविद्यालय के राजनीति विज्ञान विभाग की प्रोफ़ेसर रेशमी काज़ी मानती हैं कि नेतन्याहू केवल प्रधानमंत्री की कुर्सी बचाने की कोशिश नहीं कर रहे, बल्कि लिकुड पार्टी के भीतर अपनी पकड़ और इसराइल की राजनीति में अपनी केंद्रीय भूमिका भी बनाए रखना चाहते हैं.
+
+प्रो. काज़ी ने बीबीसी न्यूज़ हिन्दी से कहा, "सत्ता से बाहर होने की स्थिति में लिकुड के भीतर उनके नेतृत्व को चुनौती मिल सकती है और पार्टी में नेतृत्व परिवर्तन की मांग उठ सकती है. इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमों और 7 अक्तूबर के हमले की जवाबदेही से जुड़े सवाल भी उनकी राजनीतिक मुश्किलें बढ़ा सकते हैं."
+
+नेतन्याहू सरकार स्वतंत्र जांच के बजाय ऐसी जांच के पक्ष में रही है, जिस पर सरकार का प्रभाव बना रह सके. विपक्ष का आरोप है कि स्वतंत्र जांच से नेतन्याहू और उनकी सरकार की भूमिका पर गंभीर सवाल खड़े हो सकते हैं.
+
+दरअसल, आइज़नकोट और नेतन्याहू के बीच समझौते की सबसे बड़ी मुश्किलों में से एक 7 अक्तूबर 2023 को हमास के हमले की जांच है.
+
+इस हमले में इसराइल की सुरक्षा व्यवस्था की गंभीर नाकामी सामने आई थी. आइज़नकोट चाहते हैं कि इस घटना और उससे पहले की ख़ुफ़िया और सुरक्षा संबंधी चूकों की जांच के लिए स्वतंत्र जांच आयोग बनाया जाए.
+
+आइज़नकोट ने शुक्रवार को सोशल मीडिया पर एक एक्स पोस्ट में कहा कि उनकी पार्टी और लिकुड (नेतन्याहू की पार्टी) के बीच पिछले दो सप्ताह में पांच बार बातचीत हुई है.
+
+उनके मुताबिक़, लिकुड ने इससे ज़्यादा बैठक करने की मांग को स्वीकार नहीं किया.
+
+उन्होंने आरोप लगाया कि लिकुड ने न तो 7 अक्तूबर के हमले की जांच के लिए स्वतंत्र आयोग बनाने पर सहमति दी और न ही सरकार से कट्टरपंथी तत्वों को हटाने या सभी नागरिकों के लिए मिलिट्री सर्विस अनिवार्य करने वाले क़ानून पर चर्चा करने की इच्छा दिखाई.
+
+आइज़नकोट ने लिखा, "लिकुड की ओर से एक ऐसी सरकार का प्रस्ताव रखा गया, जिसमें मौजूदा सरकार और उसके सहयोगी दल बने रहें, लेकिन कोई वास्तविक बदलाव न हो. मैं इस तरह की प्रक्रिया में शामिल नहीं हो सकता."
+
+### अरब दलों से समर्थन लेने में क्यों हिचकिचा रहे आइज़नकोट?
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmg462vzpg1wo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 268,
+    title: `Gukesh vs Sindarov Game 4 highlights: Fourth successive draw leaves scores level at 2-2`,
+    slug: `gukesh-vs-sindarov-game-4-highlights-fourth-successive-draw-leaves-sco-2026`,
+    original_title: `Gukesh vs Sindarov Game 4 highlights: Fourth successive draw leaves scores level at 2-2`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:37Z`,
+    updated_at: `2026-11-29T03:52:37Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/sport/gukesh-sindarov-live-world-chess-championship-2026-geneva-game-4-live-score-latest-updates/article71754751.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/gukesh-vs-sindarov-game-4-highlights-fourth-successive-draw-leaves-sco-2026.webp`,
+    image_alt: `Gukesh vs Sindarov Game 4 highlights: Fourth successive draw leaves scores level at 2-2`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `You don’t have any Active Subscription.`,
+    content: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 29, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### The result left the scores level at 2-2 in the 14-game championship; Sindarov will have the white pieces in Game 5
+
+Updated - November 29, 2026 12:51 am IST
+
+D. Gukesh and challenger Javokhir Sindarov resumes the battle on the board for Game 4 in Geneva. File
+                                                  | Photo Credit:  
+                          Special arrangement
+
+Reigning champion D. Gukesh and challenger Javokhir Sindarov played out their fourth successive draw in Game 4 of the World Chess Championship in Geneva on November 28, 2026. Playing with white pieces, Gukesh could not break Sindarov’s defence as the game ended in a draw after 34 moves.
+
+Read | World Chess Championship: Nothing to separate Gukesh, Sindarov after three games
+
+Both players continued their cautious approach, avoiding major risks in a closely fought contest. The result left the scores level at 2-2 in the 14-game championship. Sindarov will have the white pieces in Game 5. The first three classical games had also ended in draws, with neither player managing to gain an advantage in the title contest.
+
+In the larger picture, Gukesh shows that his form in the run-up to the championship is now practically of no consideration as he has matched Sindarov in playing risk-free and solid chess besides showing some mettle in preparation in Games 3 and 4. A maximum of 10 more games to go as the two 20-year olds chase 7.5 points to win the title.
+
+Any chance of a win for either player will be helped only by any inaccurate moves by the opponent. And there have barely been any in this game or all four played so far.
+
+Another long think for Gukesh for move no 24 as the time left for him to complete 40 moves reduces to close to 13 minutes and change. The game has now entered the endgame phase.
+
+Rxe8, which took away his time advantage, but he probably has a clear line now to press an advantage if he can.
+
+Players complete half of the 40 moves required before the first time control at the two-hour mark. Gukesh has to finish his 20 in roughly 40 minutes (and counting down) while Sindarov has 28 and a half minutes. The position on the board doesn’t seem too complicated, but Gukesh has a bit more leeway even if engines show positions still being even.
+
+Gukesh is still mulling move no 11 after 10..Qc8 and the time advantage he had over Sindarov reduces significantly. - Sports Bureau
+
+Sindarov’s Be7 move is generally used to allow for a Castling on the king side. But Gukesh’s Qb1 is potentially a tricky move and if Sindarov castled, it could have led to a trap that would gain a pawn advantage for Gukesh. Sindarov probably saw the trap and went with Nxc3, keeping the battle close. - Sports Bureau
+
+The challenger continues to take time to make his moves after Gukesh moved his queen to b1. – Sports Bureau
+
+Sindarov takes his time to make the 7th move and pushes the Bishop to e7. - Sports Bureau
+
+Gukesh has “blitzed” out his first six moves, suggesting that he is well prepared to play Petrov’s Defence. His fifth move, Be2, is a relatively rare one according to chess databases, leading to Sindarov taking good amount of time to respond with Nc6.
+
+Gukesh plays e4 as the first move and Sindarov responds with the Petrov’s defence
+
+Despite having a weak 2026 compared to the challenger, Sindarov, Gukesh has shown his mettle in all three games.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sport/gukesh-sindarov-live-world-chess-championship-2026-geneva-game-4-live-score-latest-updates/article71754751.ece)`,
+    title_en: `Gukesh vs Sindarov Game 4 highlights: Fourth successive draw leaves scores level at 2-2`,
+    summary_en: `You don’t have any Active Subscription.`,
+    content_en: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 29, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### The result left the scores level at 2-2 in the 14-game championship; Sindarov will have the white pieces in Game 5
+
+Updated - November 29, 2026 12:51 am IST
+
+D. Gukesh and challenger Javokhir Sindarov resumes the battle on the board for Game 4 in Geneva. File
+                                                  | Photo Credit:  
+                          Special arrangement
+
+Reigning champion D. Gukesh and challenger Javokhir Sindarov played out their fourth successive draw in Game 4 of the World Chess Championship in Geneva on November 28, 2026. Playing with white pieces, Gukesh could not break Sindarov’s defence as the game ended in a draw after 34 moves.
+
+Read | World Chess Championship: Nothing to separate Gukesh, Sindarov after three games
+
+Both players continued their cautious approach, avoiding major risks in a closely fought contest. The result left the scores level at 2-2 in the 14-game championship. Sindarov will have the white pieces in Game 5. The first three classical games had also ended in draws, with neither player managing to gain an advantage in the title contest.
+
+In the larger picture, Gukesh shows that his form in the run-up to the championship is now practically of no consideration as he has matched Sindarov in playing risk-free and solid chess besides showing some mettle in preparation in Games 3 and 4. A maximum of 10 more games to go as the two 20-year olds chase 7.5 points to win the title.
+
+Any chance of a win for either player will be helped only by any inaccurate moves by the opponent. And there have barely been any in this game or all four played so far.
+
+Another long think for Gukesh for move no 24 as the time left for him to complete 40 moves reduces to close to 13 minutes and change. The game has now entered the endgame phase.
+
+Rxe8, which took away his time advantage, but he probably has a clear line now to press an advantage if he can.
+
+Players complete half of the 40 moves required before the first time control at the two-hour mark. Gukesh has to finish his 20 in roughly 40 minutes (and counting down) while Sindarov has 28 and a half minutes. The position on the board doesn’t seem too complicated, but Gukesh has a bit more leeway even if engines show positions still being even.
+
+Gukesh is still mulling move no 11 after 10..Qc8 and the time advantage he had over Sindarov reduces significantly. - Sports Bureau
+
+Sindarov’s Be7 move is generally used to allow for a Castling on the king side. But Gukesh’s Qb1 is potentially a tricky move and if Sindarov castled, it could have led to a trap that would gain a pawn advantage for Gukesh. Sindarov probably saw the trap and went with Nxc3, keeping the battle close. - Sports Bureau
+
+The challenger continues to take time to make his moves after Gukesh moved his queen to b1. – Sports Bureau
+
+Sindarov takes his time to make the 7th move and pushes the Bishop to e7. - Sports Bureau
+
+Gukesh has “blitzed” out his first six moves, suggesting that he is well prepared to play Petrov’s Defence. His fifth move, Be2, is a relatively rare one according to chess databases, leading to Sindarov taking good amount of time to respond with Nc6.
+
+Gukesh plays e4 as the first move and Sindarov responds with the Petrov’s defence
+
+Despite having a weak 2026 compared to the challenger, Sindarov, Gukesh has shown his mettle in all three games.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sport/gukesh-sindarov-live-world-chess-championship-2026-geneva-game-4-live-score-latest-updates/article71754751.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Gukesh vs Sindarov Game 4 highlights: Fourth successive draw leaves scores level at 2-2.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 269,
+    title: `IND vs NZ 2nd Test Day 3 Live Score: क्राइस्टचर्च टेस्ट में ध्रुव जुरेल की फिफ्टी, आकाशदीप बने स्मिथ का शिकार - AajTak`,
+    slug: `ind-vs-nz-2nd-test-day-3-live-score-aajtak-2026`,
+    original_title: `IND vs NZ 2nd Test Day 3 Live Score: क्राइस्टचर्च टेस्ट में ध्रुव जुरेल की फिफ्टी, आकाशदीप बने स्मिथ का शिकार - AajTak`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:42Z`,
+    updated_at: `2026-11-29T03:52:42Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-3-match-tspoa-dskc-2708696-2026-11-29`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0b8fd0dfd33-team-india-293704152.jpg`,
+    image_alt: `IND vs NZ 2nd Test Day 3 Live Score: क्राइस्टचर्च टेस्ट में ध्रुव जुरेल की फिफ्टी, आकाशदीप बने स्मिथ का शिकार - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `India vs New Zealand 2nd Test Day 3 Live Updates: भारत और न्यूजीलैंड के बीच टेस्ट सीरीज का दूसरा एवं आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में खेला जा रहा है. मुकाबले में भारतीय टीम ने अपनी पहली पारी में 246 रन बनाए. पहली पारी के आधार पर `,
+    content: `India vs New Zealand 2nd Test Day 3 Live Updates: भारत और न्यूजीलैंड के बीच टेस्ट सीरीज का दूसरा एवं आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में खेला जा रहा है. मुकाबले में भारतीय टीम ने अपनी पहली पारी में 246 रन बनाए. पहली पारी के आधार पर न्यूजीलैंड को 110 रनों की लीड मिली. अब न्यूजीलैंड की दूसरी पारी में बैटिंग चल रही है.
+
+और पढ़ेंमुकाबले में न्यूजीलैंड की टीम ने अपनी पहली पारी में 356 रन बनाए थे. इस मुकाबले में टॉस भारतीय टीम ने जीता था और पहले गेंदबाजी का फैसला किया. दोनों टीम्स के बीच टेस्ट सीरीज का पहला मुकाबला वेलिंगटन के बेसिन रिजर्व में खेला गया था, जो ड्रॉ रहा. भारत-न्यूजीलैंड मैच से जुड़े अपडेट्स के लिए इस पेज को रिफ्रेश करते रहिए...न्यूजीलैंड की दूसरी पारी में शुरुआत कुछ खास नहीं रही.
+
+कप्तान टॉम लैथम 9 रनों के निजी स्कोर पर जसप्रीत बुमराह का शिकार बने.न्यूजीलैंड की दूसरी पारी का स्कोरकार्डबल्लेबाज			विकेट			रन		टॉम लैथम			बोल्ड जसप्रीत बुमराह			9		डेवोन कॉन्वे			नाबाद			 		हेनरी निकोल्स			कॉट एंड बोल्ड जसप्रीत बुमराह			22		रचिन रवींद्र			नाबाद			 		विकेट पतन: 1-22 (टॉम लैथम, 6.1 ओवर), 2-63 (हेनरी निकोल्स, 17.3 ओवर)भारत की पहली पारी: जुरेल ने जड़े 88 रनभारत की पहली पारी में उसका टॉप आर्डर कीवी तेज गेंदबाजों के सामने पूरी तरह चरमरा गया.
+
+दूसरे दिन के खेल में उसने छह विकेट खो दिए थे. मैच के तीसरे दिन शुरुआत में ही अंशुल कंबोज खाता नहीं खोल सके. ओपनर केएल राहुल (25 रन), देवदत्त पडिक्कल (21 रन), कप्तान शुभमन गिल (17 रन) और विकेटकीपर बल्लेबाज ऋषभ पंत (23 रन) ने क्रीज पर जमने के बाद अपने-अपने विकेट गिफ्ट कर दिए. वहीं सलामी बल्लेबाज यशस्वी जायसवाल का खाता तक नहीं खुला.यह भी पढ़ें: क्राइस्टचर्च टेस्ट में टीम इंडिया को बड़ा झटका, पहली पारी के हीरो आकाश दीप OUT, प्रसिद्ध कृष्णा की एंट्री Advertisement        तीसरे दिन भारत के निचले क्रम के बल्लेबाजों ने संघर्ष किया.
+
+अंशुल कम्बोज खाता नहीं खोल सके और हेनरी का शिकार बने. फिर ध्रुव जुरेल और आकाश दीप ने आठवें विकेट के लिए 46 रन जोड़कर पारी संभालने की कोशिश की. आकाश दीप 29 रन बनाकर नाथन स्मिथ का शिकार बने. यहां से गुरनूर बरार और जुरेल ने नौवें विकेट के लिए 64 रनों की साझेदारी की. गुरनूर 10 रनों के निजी स्कोर पर काइल जेमिसन का शिकार बने.भारतीय टीम का आखिरी विकेट ध्रुव जुरेल के रूप में गिरा, जो मैट हेनरी का शिकार बने.
+
+जुरेल ने 170 गेंदों पर 88 रन बनाए, जिसमें 14 चौके शामिल रहे. न्यूजीलैंड की ओर से मैट हेनरी ने सबसे ज्यादा 4 विकेट झटके. नाथन स्मिथ, काइल जेमिसन और जैकब डफी को दो-दो सफलताएं मिलीं.भारत की पहली पारी का स्कोरकार्ड: 246/10 (86.1 ओवर)बल्लेबाज			विकेट			रन		यशस्वी जायसवाल 			बोल्ड मैट हेनरी 			00		केएल राहुल 			कॉट डेवोन कॉन्वे बोल्ड जैकब डफी			25		देवदत्त पड‍िक्कल 			कॉट टॉम ब्लंडेल बोल्ड काइल जेमिसन 			21 		शुभमन ग‍िल 			कॉट टॉम लैथम बोल्ड काइल जेमिसन 			17		ऋषभ पंत 			कॉट काइल जेमिसन बोल्ड जैकब डफी			23		वॉशिंगटन सुंदर			कॉट टॉम लैथम बोल्ड नाथन स्मिथ			10		ध्रुव जुरेल			कॉट टॉम ब्लंडेल बोल्ड मैट हेनरी			88		अंशुल कम्बोज			कॉट हेनरी निकोल्स बोल्ड मैट हेनरी			00		आकाश दीप			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			29		गुरनूर बरार			बोल्ड काइल जेमिसन			10		जसप्रीत बुमराह			नाबाद			4		विकेट पतन: 1-0 (यशस्वी जायसवाल, 0.6 ओवर), 2-33 (देवदत्त पडिक्कल, 7.2 ओवर), 3-59 (शुभमन गिल, 14.4 ओवर), 4-96 (ऋषभ पंत, 26.6 ओवर), 5-104 (केएल राहुल, 30.5 ओवर), 6-116 (वॉशिंगटन सुंदर, 45.6 ओवर), 7-117 (अंशुल कम्बोज, 47.4 ओवर), 8-163 (आकाश दीप, 59.6 ओवर), 9-227 (गुरनूर बरार, 80.3 ओवर), 10-246 (ध्रुव जुरेल, 86.1 ओवर)न्यूजीलैंड की पहली पारी: आकाश दीप के 5 विकेट, ब्लंंडेल ने ठोके 89न्यूजीलैंड के लिए पहली पारी में विकेटकीपर बल्लेबाज टॉम ब्लंडेल ने सबसे ज्यादा 211 गेंदों पर 89 रन बनाए, जिसमें 10 चौके शामिल रहे.
+
+वहीं कप्तान टॉम लैथम ने 6 चौके की मदद से 128 बॉल पर 59 रनों का योगदान दिया. ग्लेन फिलिप्स (36 रन), डेरिल मिचेल (31 रन) और डेवोन कॉन्वे (31 रन) ने भी क्रीज पर टिकने की कोशिश की. भारत की ओर से आकाश दीप ने सबसे ज्यादा 5 विकेट चटकाए. वहीं अंशुल कम्बोज और गुरनूर बरार को दो सफलताएं हाथ लगीं.
+
+वॉशिंगटन सुंदर ने एक विकेट झटका. Advertisement        न्यूजीलैंड की पहली पारी का स्कोरकार्ड: 356-10 (116.3 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			कॉट ऋषभ पंत बोल्ड आकाश दीप			59		डेवोन कॉन्वे			LBW गुरनूर बरार			31		हेनरी निकोल्स			कॉट आकाश दीप बोल्ड अंशुल कम्बोज			16		रचिन रवींद्र			कॉट ऋषभ पंत बोल्ड आकाश दीप			00		डेरिल मिचेल			कॉट ध्रुव जुरेल बोल्ड वॉशिंगटन सुंदर			31		टॉम ब्लंडेल			कॉट आकाशदीप बोल्ड गुरनूर बरार			89		ग्लेन फिलिप्स			कॉट पंत बोल्ड अंशुल कम्बोज			36		नाथन स्मिथ			कॉट एंड बोल्ड आकाश दीप			26		काइल जेमिसन 			कॉट यशस्वी बोल्ड आकाश दीप			19		मैट हेनरी			कॉट पंत बोल्ड आकाश दीप 			19		जैकब डफी 			नाबाद			2		विकेट पतन: 1-77 (डेवोन कॉन्वे, 25.6 ओवर), 2-110 (टॉम लैथम, 41.3 ओवर), 3-110 (हेनरी निकोल्स, 42.1 ओवर), 4-110 (रचिन रवींद्र, 43.6 ओवर), 5-184 (डेरिल मिचेल, 64.4 ओवर), 6-247 (ग्लेन फिलिप्स, 86.2 ओवर), 7-291 (नाथन स्मिथ, 100.1 ओवर), 8-324 (काइल जेमीसन, 106.5 ओवर), 9-346 (टॉम ब्लंडेल, 115.4 ओवर), 10-356 (मैट हेनरी, 116.3 ओवर)मुकाबले में भारत की प्लेइंग XI: केएल राहुल, यशस्वी जायसवाल, देवदत्त पडिक्कल, शुभमन गिल (कप्तान), ऋषभ पंत (विकेटकीपर), वॉशिंगटन सुंदर, ध्रुव जुरेल, अंशुल कम्बोज, आकाश दीप, जसप्रीत बुमराह और गुरनूर बरार.मुकाबले में न्यूजीलैंड की प्लेइंग XI: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, काइल जेमिसन, मैट हेनरी और जैकब डफी.
+
+Advertisement        भारत और न्यूजीलैंड के बीच अब तक 66 टेस्ट मैच खेले गए हैं. इस दौरान टीम इंडिया ने 22 मैचों में जीत दर्ज की. वहीं कीवी टीम ने 16 मुकाबले अपने नाम किए. इसके अलावा 28 टेस्ट मैच ड्रॉ पर छूटे.भारत बनाम न्यूजीलैंड (H2H)कुल टेस्ट मैच: 66भारत ने जीते: 22न्यूजीलैंड ने जीते: 16ड्रॉ रहे: 28भारत का फुल स्क्वॉड: शुभमन गिल (कप्तान), यशस्वी जायसवाल, केएल राहुल (उप-कप्तान), देवदत्त पडिक्कल, ऋषभ पंत (विकेटकीपर), ध्रुव जुरेल (विकेटकीपर), रवींद्र जडेजा, अंशुल कम्बोज, जसप्रीत बुमराह, आकाश दीप, साई सुदर्शन, नीतीश कुमार रेड्डी, प्रसिद्ध कृष्णा, वॉशिंगटन सुंदर, मोहम्मद सिराज और गुरनूर बरार.न्यूजीलैंड का फुल स्क्वॉड: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, डीन फॉक्सक्रॉफ्ट, मैथ्यू फिशर, विल यंग, काइल जेमिसन, मैट हेनरी और जैकब डफी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-3-match-tspoa-dskc-2708696-2026-11-29)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `IND vs NZ 2nd Test Day 3 Live Score: क्राइस्टचर्च टेस्ट में ध्रुव जुरेल की फिफ्टी, आकाशदीप बने स्मिथ का शिकार - AajTak`,
+    summary_hi: `India vs New Zealand 2nd Test Day 3 Live Updates: भारत और न्यूजीलैंड के बीच टेस्ट सीरीज का दूसरा एवं आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में खेला जा रहा है. मुकाबले में भारतीय टीम ने अपनी पहली पारी में 246 रन बनाए. पहली पारी के आधार पर `,
+    content_hi: `India vs New Zealand 2nd Test Day 3 Live Updates: भारत और न्यूजीलैंड के बीच टेस्ट सीरीज का दूसरा एवं आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में खेला जा रहा है. मुकाबले में भारतीय टीम ने अपनी पहली पारी में 246 रन बनाए. पहली पारी के आधार पर न्यूजीलैंड को 110 रनों की लीड मिली. अब न्यूजीलैंड की दूसरी पारी में बैटिंग चल रही है.
+
+और पढ़ेंमुकाबले में न्यूजीलैंड की टीम ने अपनी पहली पारी में 356 रन बनाए थे. इस मुकाबले में टॉस भारतीय टीम ने जीता था और पहले गेंदबाजी का फैसला किया. दोनों टीम्स के बीच टेस्ट सीरीज का पहला मुकाबला वेलिंगटन के बेसिन रिजर्व में खेला गया था, जो ड्रॉ रहा. भारत-न्यूजीलैंड मैच से जुड़े अपडेट्स के लिए इस पेज को रिफ्रेश करते रहिए...न्यूजीलैंड की दूसरी पारी में शुरुआत कुछ खास नहीं रही.
+
+कप्तान टॉम लैथम 9 रनों के निजी स्कोर पर जसप्रीत बुमराह का शिकार बने.न्यूजीलैंड की दूसरी पारी का स्कोरकार्डबल्लेबाज			विकेट			रन		टॉम लैथम			बोल्ड जसप्रीत बुमराह			9		डेवोन कॉन्वे			नाबाद			 		हेनरी निकोल्स			कॉट एंड बोल्ड जसप्रीत बुमराह			22		रचिन रवींद्र			नाबाद			 		विकेट पतन: 1-22 (टॉम लैथम, 6.1 ओवर), 2-63 (हेनरी निकोल्स, 17.3 ओवर)भारत की पहली पारी: जुरेल ने जड़े 88 रनभारत की पहली पारी में उसका टॉप आर्डर कीवी तेज गेंदबाजों के सामने पूरी तरह चरमरा गया.
+
+दूसरे दिन के खेल में उसने छह विकेट खो दिए थे. मैच के तीसरे दिन शुरुआत में ही अंशुल कंबोज खाता नहीं खोल सके. ओपनर केएल राहुल (25 रन), देवदत्त पडिक्कल (21 रन), कप्तान शुभमन गिल (17 रन) और विकेटकीपर बल्लेबाज ऋषभ पंत (23 रन) ने क्रीज पर जमने के बाद अपने-अपने विकेट गिफ्ट कर दिए. वहीं सलामी बल्लेबाज यशस्वी जायसवाल का खाता तक नहीं खुला.यह भी पढ़ें: क्राइस्टचर्च टेस्ट में टीम इंडिया को बड़ा झटका, पहली पारी के हीरो आकाश दीप OUT, प्रसिद्ध कृष्णा की एंट्री Advertisement        तीसरे दिन भारत के निचले क्रम के बल्लेबाजों ने संघर्ष किया.
+
+अंशुल कम्बोज खाता नहीं खोल सके और हेनरी का शिकार बने. फिर ध्रुव जुरेल और आकाश दीप ने आठवें विकेट के लिए 46 रन जोड़कर पारी संभालने की कोशिश की. आकाश दीप 29 रन बनाकर नाथन स्मिथ का शिकार बने. यहां से गुरनूर बरार और जुरेल ने नौवें विकेट के लिए 64 रनों की साझेदारी की. गुरनूर 10 रनों के निजी स्कोर पर काइल जेमिसन का शिकार बने.भारतीय टीम का आखिरी विकेट ध्रुव जुरेल के रूप में गिरा, जो मैट हेनरी का शिकार बने.
+
+जुरेल ने 170 गेंदों पर 88 रन बनाए, जिसमें 14 चौके शामिल रहे. न्यूजीलैंड की ओर से मैट हेनरी ने सबसे ज्यादा 4 विकेट झटके. नाथन स्मिथ, काइल जेमिसन और जैकब डफी को दो-दो सफलताएं मिलीं.भारत की पहली पारी का स्कोरकार्ड: 246/10 (86.1 ओवर)बल्लेबाज			विकेट			रन		यशस्वी जायसवाल 			बोल्ड मैट हेनरी 			00		केएल राहुल 			कॉट डेवोन कॉन्वे बोल्ड जैकब डफी			25		देवदत्त पड‍िक्कल 			कॉट टॉम ब्लंडेल बोल्ड काइल जेमिसन 			21 		शुभमन ग‍िल 			कॉट टॉम लैथम बोल्ड काइल जेमिसन 			17		ऋषभ पंत 			कॉट काइल जेमिसन बोल्ड जैकब डफी			23		वॉशिंगटन सुंदर			कॉट टॉम लैथम बोल्ड नाथन स्मिथ			10		ध्रुव जुरेल			कॉट टॉम ब्लंडेल बोल्ड मैट हेनरी			88		अंशुल कम्बोज			कॉट हेनरी निकोल्स बोल्ड मैट हेनरी			00		आकाश दीप			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			29		गुरनूर बरार			बोल्ड काइल जेमिसन			10		जसप्रीत बुमराह			नाबाद			4		विकेट पतन: 1-0 (यशस्वी जायसवाल, 0.6 ओवर), 2-33 (देवदत्त पडिक्कल, 7.2 ओवर), 3-59 (शुभमन गिल, 14.4 ओवर), 4-96 (ऋषभ पंत, 26.6 ओवर), 5-104 (केएल राहुल, 30.5 ओवर), 6-116 (वॉशिंगटन सुंदर, 45.6 ओवर), 7-117 (अंशुल कम्बोज, 47.4 ओवर), 8-163 (आकाश दीप, 59.6 ओवर), 9-227 (गुरनूर बरार, 80.3 ओवर), 10-246 (ध्रुव जुरेल, 86.1 ओवर)न्यूजीलैंड की पहली पारी: आकाश दीप के 5 विकेट, ब्लंंडेल ने ठोके 89न्यूजीलैंड के लिए पहली पारी में विकेटकीपर बल्लेबाज टॉम ब्लंडेल ने सबसे ज्यादा 211 गेंदों पर 89 रन बनाए, जिसमें 10 चौके शामिल रहे.
+
+वहीं कप्तान टॉम लैथम ने 6 चौके की मदद से 128 बॉल पर 59 रनों का योगदान दिया. ग्लेन फिलिप्स (36 रन), डेरिल मिचेल (31 रन) और डेवोन कॉन्वे (31 रन) ने भी क्रीज पर टिकने की कोशिश की. भारत की ओर से आकाश दीप ने सबसे ज्यादा 5 विकेट चटकाए. वहीं अंशुल कम्बोज और गुरनूर बरार को दो सफलताएं हाथ लगीं.
+
+वॉशिंगटन सुंदर ने एक विकेट झटका. Advertisement        न्यूजीलैंड की पहली पारी का स्कोरकार्ड: 356-10 (116.3 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			कॉट ऋषभ पंत बोल्ड आकाश दीप			59		डेवोन कॉन्वे			LBW गुरनूर बरार			31		हेनरी निकोल्स			कॉट आकाश दीप बोल्ड अंशुल कम्बोज			16		रचिन रवींद्र			कॉट ऋषभ पंत बोल्ड आकाश दीप			00		डेरिल मिचेल			कॉट ध्रुव जुरेल बोल्ड वॉशिंगटन सुंदर			31		टॉम ब्लंडेल			कॉट आकाशदीप बोल्ड गुरनूर बरार			89		ग्लेन फिलिप्स			कॉट पंत बोल्ड अंशुल कम्बोज			36		नाथन स्मिथ			कॉट एंड बोल्ड आकाश दीप			26		काइल जेमिसन 			कॉट यशस्वी बोल्ड आकाश दीप			19		मैट हेनरी			कॉट पंत बोल्ड आकाश दीप 			19		जैकब डफी 			नाबाद			2		विकेट पतन: 1-77 (डेवोन कॉन्वे, 25.6 ओवर), 2-110 (टॉम लैथम, 41.3 ओवर), 3-110 (हेनरी निकोल्स, 42.1 ओवर), 4-110 (रचिन रवींद्र, 43.6 ओवर), 5-184 (डेरिल मिचेल, 64.4 ओवर), 6-247 (ग्लेन फिलिप्स, 86.2 ओवर), 7-291 (नाथन स्मिथ, 100.1 ओवर), 8-324 (काइल जेमीसन, 106.5 ओवर), 9-346 (टॉम ब्लंडेल, 115.4 ओवर), 10-356 (मैट हेनरी, 116.3 ओवर)मुकाबले में भारत की प्लेइंग XI: केएल राहुल, यशस्वी जायसवाल, देवदत्त पडिक्कल, शुभमन गिल (कप्तान), ऋषभ पंत (विकेटकीपर), वॉशिंगटन सुंदर, ध्रुव जुरेल, अंशुल कम्बोज, आकाश दीप, जसप्रीत बुमराह और गुरनूर बरार.मुकाबले में न्यूजीलैंड की प्लेइंग XI: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, काइल जेमिसन, मैट हेनरी और जैकब डफी.
+
+Advertisement        भारत और न्यूजीलैंड के बीच अब तक 66 टेस्ट मैच खेले गए हैं. इस दौरान टीम इंडिया ने 22 मैचों में जीत दर्ज की. वहीं कीवी टीम ने 16 मुकाबले अपने नाम किए. इसके अलावा 28 टेस्ट मैच ड्रॉ पर छूटे.भारत बनाम न्यूजीलैंड (H2H)कुल टेस्ट मैच: 66भारत ने जीते: 22न्यूजीलैंड ने जीते: 16ड्रॉ रहे: 28भारत का फुल स्क्वॉड: शुभमन गिल (कप्तान), यशस्वी जायसवाल, केएल राहुल (उप-कप्तान), देवदत्त पडिक्कल, ऋषभ पंत (विकेटकीपर), ध्रुव जुरेल (विकेटकीपर), रवींद्र जडेजा, अंशुल कम्बोज, जसप्रीत बुमराह, आकाश दीप, साई सुदर्शन, नीतीश कुमार रेड्डी, प्रसिद्ध कृष्णा, वॉशिंगटन सुंदर, मोहम्मद सिराज और गुरनूर बरार.न्यूजीलैंड का फुल स्क्वॉड: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, डीन फॉक्सक्रॉफ्ट, मैथ्यू फिशर, विल यंग, काइल जेमिसन, मैट हेनरी और जैकब डफी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-3-match-tspoa-dskc-2708696-2026-11-29)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक IND vs NZ 2nd Test Day 3 Live Score: क्राइस्टचर्च टेस्ट में ध्रुव जुरेल की फिफ्टी, आकाशदीप बने स्मिथ का शिकार - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 270,
+    title: `Aditya Dhar says he is a 'Yami PAGLU' in heartfelt birthday post for Yami Gautam: 'The person who has pus`,
+    slug: `aditya-dhar-says-he-is-a-yami-paglu-in-heartfelt-birthday-post-for-yam-2026`,
+    original_title: `Aditya Dhar says he is a 'Yami PAGLU' in heartfelt birthday post for Yami Gautam: 'The person who has pus`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:45Z`,
+    updated_at: `2026-11-29T03:52:45Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aditya-dhar-says-he-is-a-yami-paglu-in-heartfelt-birthday-post-for-yami-gautam-the-person-who-has-pushed-me-to-become-the-man-i-am-today/articleshow/136245322.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/aditya-dhar-says-he-is-a-yami-paglu-in-heartfelt-birthday-post-for-yam-2026.jpg`,
+    image_alt: `Aditya Dhar says he is a 'Yami PAGLU' in heartfelt birthday post for Yami Gautam: 'The person who has pus`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Yami Gautam turned 38 on Saturday, and her husband, filmmaker Aditya Dhar, marked the day with a loving social media post. Sharing unseen vacation pictures, the 'Dhurandhar' director described what she means to him and how much she has shap`,
+    content: `Yami Gautam turned 38 on Saturday, and her husband, filmmaker Aditya Dhar, marked the day with a loving social media post. Sharing unseen vacation pictures, the 'Dhurandhar' director described what she means to him and how much she has shaped his life. The warm note has won hearts online.Aditya Dhar's loving birthday post for Yami GautamAditya Dhar posted a set of previously unseen photos from the couple's holiday on Instagram.
+
+The pictures show the two laughing freely and standing close together for the camera. The filmmaker has never hesitated to openly express his love for his wife, and this post once again showed his admiration for her. Alongside the photos, he wrote a note for her.The caption read, "Happy Birthday Yami, the most beautiful woman I have ever known.
+
+❤️ Your smile has a way of lighting up not just a room but my entire world. You are my home, my biggest strength, my fiercest supporter and the person who has pushed me to become the man I am today."Yami Gautam's relationship and family lifeYami Gautam has often shared that their bond grew naturally, without a filmy proposal or typical romantic gestures.
+
+According to her, common values, respect and understanding brought them together. The couple became parents to son Vedavid in May 2024 and prefer to keep their private life away from the public glare.Upcoming projects of Aditya Dhar and Yami GautamAditya Dhar is currently riding high on 'Dhurandhar: The Revenge', which became the first Hindi film to cross Rs 1,000 crore at the domestic box office and earned over Rs 1,800 crore globally.
+
+The film remains a major talking point in the industry because of its record-setting numbers. Reports claim he will team up with Ranveer Singh again for another big-budget venture, though nothing has been officially announced.Yami, on the other hand, will next be seen in 'Chor Nikal Ke Bhaga 2', directed by Ajay Singh.
+
+The sequel takes the franchise in a fresh direction and will stream on Netflix from December 17.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aditya-dhar-says-he-is-a-yami-paglu-in-heartfelt-birthday-post-for-yami-gautam-the-person-who-has-pushed-me-to-become-the-man-i-am-today/articleshow/136245322.cms)`,
+    title_en: `Aditya Dhar says he is a 'Yami PAGLU' in heartfelt birthday post for Yami Gautam: 'The person who has pus`,
+    summary_en: `Yami Gautam turned 38 on Saturday, and her husband, filmmaker Aditya Dhar, marked the day with a loving social media post. Sharing unseen vacation pictures, the 'Dhurandhar' director described what she means to him and how much she has shap`,
+    content_en: `Yami Gautam turned 38 on Saturday, and her husband, filmmaker Aditya Dhar, marked the day with a loving social media post. Sharing unseen vacation pictures, the 'Dhurandhar' director described what she means to him and how much she has shaped his life. The warm note has won hearts online.Aditya Dhar's loving birthday post for Yami GautamAditya Dhar posted a set of previously unseen photos from the couple's holiday on Instagram.
+
+The pictures show the two laughing freely and standing close together for the camera. The filmmaker has never hesitated to openly express his love for his wife, and this post once again showed his admiration for her. Alongside the photos, he wrote a note for her.The caption read, "Happy Birthday Yami, the most beautiful woman I have ever known.
+
+❤️ Your smile has a way of lighting up not just a room but my entire world. You are my home, my biggest strength, my fiercest supporter and the person who has pushed me to become the man I am today."Yami Gautam's relationship and family lifeYami Gautam has often shared that their bond grew naturally, without a filmy proposal or typical romantic gestures.
+
+According to her, common values, respect and understanding brought them together. The couple became parents to son Vedavid in May 2024 and prefer to keep their private life away from the public glare.Upcoming projects of Aditya Dhar and Yami GautamAditya Dhar is currently riding high on 'Dhurandhar: The Revenge', which became the first Hindi film to cross Rs 1,000 crore at the domestic box office and earned over Rs 1,800 crore globally.
+
+The film remains a major talking point in the industry because of its record-setting numbers. Reports claim he will team up with Ranveer Singh again for another big-budget venture, though nothing has been officially announced.Yami, on the other hand, will next be seen in 'Chor Nikal Ke Bhaga 2', directed by Ajay Singh.
+
+The sequel takes the franchise in a fresh direction and will stream on Netflix from December 17.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aditya-dhar-says-he-is-a-yami-paglu-in-heartfelt-birthday-post-for-yami-gautam-the-person-who-has-pushed-me-to-become-the-man-i-am-today/articleshow/136245322.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Aditya Dhar says he is a 'Yami PAGLU' in heartfelt birthday post for Yami Gautam: 'The person who has pus.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 271,
+    title: `Ramayana Box Office Day 24: रामायण के आगे सब फेल! धुरंधर 2-बाहुबली 2 को पछाड़ बनी भारत की दूसरी सबसे बड़ी फिल्म - AajTak`,
+    slug: `ramayana-box-office-day-24-2-2-aajtak-2026`,
+    original_title: `Ramayana Box Office Day 24: रामायण के आगे सब फेल! धुरंधर 2-बाहुबली 2 को पछाड़ बनी भारत की दूसरी सबसे बड़ी फिल्म - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:51Z`,
+    updated_at: `2026-11-29T03:52:51Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-worldwide-box-office-collection-1800-crore-second-highest-grossing-indian-film-tmovj-tmovj-dskc-2709155-2026-11-29`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0b094045bcb-ramayana-box-office-collection-day-24-280254812.jpg`,
+    image_alt: `Ramayana Box Office Day 24: रामायण के आगे सब फेल! धुरंधर 2-बाहुबली 2 को पछाड़ बनी भारत की दूसरी सबसे बड़ी फिल्म - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `डायरेक्टर नितेश तिवारी ने वो कर दिखाया है, जो आज से पहले किसी भी इंडियन फिल्ममेकर ने नहीं किया था. उनकी फिल्म रामायण, बॉक्स ऑफिस पर भारत की सबसे ज्यादा कमाई करने वाली दूसरी फिल्म बन चुकी है. दंगल के बाद रामायण उस लिस्ट में सबसे ऊपर है, जिसन`,
+    content: `डायरेक्टर नितेश तिवारी ने वो कर दिखाया है, जो आज से पहले किसी भी इंडियन फिल्ममेकर ने नहीं किया था. उनकी फिल्म रामायण, बॉक्स ऑफिस पर भारत की सबसे ज्यादा कमाई करने वाली दूसरी फिल्म बन चुकी है. दंगल के बाद रामायण उस लिस्ट में सबसे ऊपर है, जिसने बिना चीन में रिलीज हुए इतना बड़ा कलेक्शन किया.
+
+और पढ़ेंरामायण ने 23वें दिन बॉक्स ऑफिस पर 1000 करोड़ का आंकड़ा पार कर लिया था. अपने चौथे हफ्ते तक आते-आते फिल्म की कमाई में गिरावट आनी शुरू हो गई थी. शुक्रवार तक ये सिंगल डिजिट में कमा रही थी. लेकिन चौथे शनिवार को इसने फिर अच्छा जंप लिया, और बॉक्स ऑफिस पर अपनी पकड़ दोबारा मजबूत की.
+
+रामायण ने बनाई हुई है अपनी पकड़सैकनिल्क की रिपोर्ट अनुसार, 24वें दिन रामायण ने 14.65 करोड़ का नेट कलेक्शन किया. इसमें हिंदी के अलावा, तमिल-मलयालम-कन्नड़ भाषाओं का सबसे ज्यादा योगदान रहा. तेलुगू में फिल्म की कमाई 1 करोड़ भी पार नहीं कर पाई. 24 दिनों में फिल्म का टोटल नेट कलेक्शन 1015.20 करोड़ पहुंच चुका है.
+
+वर्ल्डवाइड कलेक्शन की बात करें, तो रामायण अब ऑफिशियली 1800 करोड़ क्लब में एंट्री ले चुकी है. 24वें दिन विदेशों में इसने 7 करोड़ कमाए और वर्ल्डवाइड अपनी कुल कमाई 1814.55 करोड़ रुपये किए. रामायण ने धुरंधर 2 को पीछे छोड़ दिया है. आदित्य धर की फिल्म ने अपने लाइफटाइम 1813 करोड़ का वर्ल्डवाइड कलेक्शन किया था.
+
+धुरंधर 2 आज से छह महीनों पहले तक भारत की दूसरी सबसे कमाऊ फिल्म थी. मगर अब रामायण इंडिया की सेकेंड हाइएस्ट ग्रॉसिंग मूवी बन चुकी है. Advertisement        रामायण के आगे अब बस नितेश तिवारी की ही 10 साल पुरानी फिल्म दंगल है, जिसका वर्ल्डवाइड कलेक्शन 2000 करोड़ था. ये कमाई चीन की मदद से इतनी पहुंची थी.
+
+नमित मल्होत्रा की रामायण अगले साल चीन, जापान, रूस, साउथ कोरिया जैसे एशियाई देशों में रिलीज होनी है. देखना है कि क्या रामायण, दंगल को पछाड़कर भारत की सबसे कामयाब फिल्म बनेगी या नहीं. बात करें फिल्म रामायण की, तो इसमें रणबीर कपूर, यश, साई पल्लवी, रवि दुबे, अरुण गोविल, रकुल प्रीत सिंह, शोभना, विवेक ओबेरॉय जैसे सितारों ने अहम भूमिका निभाई.
+
+अब दूसरे पार्ट में सनी देओल भी नजर आएंगे, जो दिवाली 2028 पर रिलीज होगा.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-worldwide-box-office-collection-1800-crore-second-highest-grossing-indian-film-tmovj-tmovj-dskc-2709155-2026-11-29)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Ramayana Box Office Day 24: रामायण के आगे सब फेल! धुरंधर 2-बाहुबली 2 को पछाड़ बनी भारत की दूसरी सबसे बड़ी फिल्म - AajTak`,
+    summary_hi: `डायरेक्टर नितेश तिवारी ने वो कर दिखाया है, जो आज से पहले किसी भी इंडियन फिल्ममेकर ने नहीं किया था. उनकी फिल्म रामायण, बॉक्स ऑफिस पर भारत की सबसे ज्यादा कमाई करने वाली दूसरी फिल्म बन चुकी है. दंगल के बाद रामायण उस लिस्ट में सबसे ऊपर है, जिसन`,
+    content_hi: `डायरेक्टर नितेश तिवारी ने वो कर दिखाया है, जो आज से पहले किसी भी इंडियन फिल्ममेकर ने नहीं किया था. उनकी फिल्म रामायण, बॉक्स ऑफिस पर भारत की सबसे ज्यादा कमाई करने वाली दूसरी फिल्म बन चुकी है. दंगल के बाद रामायण उस लिस्ट में सबसे ऊपर है, जिसने बिना चीन में रिलीज हुए इतना बड़ा कलेक्शन किया.
+
+और पढ़ेंरामायण ने 23वें दिन बॉक्स ऑफिस पर 1000 करोड़ का आंकड़ा पार कर लिया था. अपने चौथे हफ्ते तक आते-आते फिल्म की कमाई में गिरावट आनी शुरू हो गई थी. शुक्रवार तक ये सिंगल डिजिट में कमा रही थी. लेकिन चौथे शनिवार को इसने फिर अच्छा जंप लिया, और बॉक्स ऑफिस पर अपनी पकड़ दोबारा मजबूत की.
+
+रामायण ने बनाई हुई है अपनी पकड़सैकनिल्क की रिपोर्ट अनुसार, 24वें दिन रामायण ने 14.65 करोड़ का नेट कलेक्शन किया. इसमें हिंदी के अलावा, तमिल-मलयालम-कन्नड़ भाषाओं का सबसे ज्यादा योगदान रहा. तेलुगू में फिल्म की कमाई 1 करोड़ भी पार नहीं कर पाई. 24 दिनों में फिल्म का टोटल नेट कलेक्शन 1015.20 करोड़ पहुंच चुका है.
+
+वर्ल्डवाइड कलेक्शन की बात करें, तो रामायण अब ऑफिशियली 1800 करोड़ क्लब में एंट्री ले चुकी है. 24वें दिन विदेशों में इसने 7 करोड़ कमाए और वर्ल्डवाइड अपनी कुल कमाई 1814.55 करोड़ रुपये किए. रामायण ने धुरंधर 2 को पीछे छोड़ दिया है. आदित्य धर की फिल्म ने अपने लाइफटाइम 1813 करोड़ का वर्ल्डवाइड कलेक्शन किया था.
+
+धुरंधर 2 आज से छह महीनों पहले तक भारत की दूसरी सबसे कमाऊ फिल्म थी. मगर अब रामायण इंडिया की सेकेंड हाइएस्ट ग्रॉसिंग मूवी बन चुकी है. Advertisement        रामायण के आगे अब बस नितेश तिवारी की ही 10 साल पुरानी फिल्म दंगल है, जिसका वर्ल्डवाइड कलेक्शन 2000 करोड़ था. ये कमाई चीन की मदद से इतनी पहुंची थी.
+
+नमित मल्होत्रा की रामायण अगले साल चीन, जापान, रूस, साउथ कोरिया जैसे एशियाई देशों में रिलीज होनी है. देखना है कि क्या रामायण, दंगल को पछाड़कर भारत की सबसे कामयाब फिल्म बनेगी या नहीं. बात करें फिल्म रामायण की, तो इसमें रणबीर कपूर, यश, साई पल्लवी, रवि दुबे, अरुण गोविल, रकुल प्रीत सिंह, शोभना, विवेक ओबेरॉय जैसे सितारों ने अहम भूमिका निभाई.
+
+अब दूसरे पार्ट में सनी देओल भी नजर आएंगे, जो दिवाली 2028 पर रिलीज होगा.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-worldwide-box-office-collection-1800-crore-second-highest-grossing-indian-film-tmovj-tmovj-dskc-2709155-2026-11-29)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Ramayana Box Office Day 24: रामायण के आगे सब फेल! धुरंधर 2-बाहुबली 2 को पछाड़ बनी भारत की दूसरी सबसे बड़ी फिल्म - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 272,
+    title: `Ramayana's Big Paycheques: How Much Ranbir Kapoor, Yash And Others Are Earning - Brut`,
+    slug: `ramayanas-big-paycheques-how-much-ranbir-kapoor-yash-and-others-are-ea-2026`,
+    original_title: `Ramayana's Big Paycheques: How Much Ranbir Kapoor, Yash And Others Are Earning - Brut`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:53Z`,
+    updated_at: `2026-11-29T03:52:53Z`,
+    source_name: `Brut`,
+    source_url: `https://www.brut.media/in/articles/culture-lifestyle/movies/ramayana-s-big-paycheques-how-much-ranbir-kapoor-yash-and-others-are-earning`,
+    source_courtesy: `Source: Brut`,
+    image_url: `/images/articles/ramayanas-big-paycheques-how-much-ranbir-kapoor-yash-and-others-are-ea-2026.jpg`,
+    image_alt: `Ramayana's Big Paycheques: How Much Ranbir Kapoor, Yash And Others Are Earning - Brut`,
+    image_courtesy: `Image: Brut (External Source Attribution)`,
+    image_photographer: `Brut`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Nitesh Tiwari's Ramayana brings together Ranbir Kapoor, Yash, Sai Pallavi and Sunny Deol to recreate one of India's most celebrated epics.`,
+    content: `Nitesh Tiwari's Ramayana brings together Ranbir Kapoor, Yash, Sai Pallavi and Sunny Deol to recreate one of India's most celebrated epics.
+
+With a reported combined budget of $500 million (over Rs. 4,000 crore), the two-part film is among the most ambitious productions in Indian cinema.
+
+But how much are its lead actors being paid? And who is taking home the biggest cheque?
+
+Here's a look at the reported salaries of the Ramayana cast.
+
+### Ranbir Kapoor Takes The Biggest Paycheque As Lord Ram
+
+Ranbir Kapoor, who plays Lord Ram, is reportedly earning Rs. 75 crore for each instalment of Ramayana .
+
+A post shared by T-Series (@tseries.official)
+
+This takes his total reported remuneration to Rs. 150 crore for both films.
+
+According to reports, the actor's fee is a significant jump from his earlier projects. He reportedly earned between Rs. 25 crore and Rs. 30 crore for Brahmastra: Part One - Shiva . For Animal , his reported remuneration was between Rs. 30 crore and Rs. 35 crore, along with a share of the profits.
+
+### Yash Plays Ravana And Co-Produces Ramayana
+
+Yash, who plays Ravana, is also co-producing Ramayana through his banner Monster Mind Creations, alongside Namit Malhotra’s Prime Focus Studios. The production partnership was announced in April 2024.
+
+A post shared by The World Of Ramayana (@worldoframayana)
+
+His earnings are linked to his stake as a producer rather than a conventional upfront acting fee.
+
+### Sai Pallavi Will Reportedly Earn Rs. 12 Crore As Sita
+
+Sai Pallavi, who portrays Sita, is reportedly charging Rs. 6 crore per instalment.
+
+Her combined reported fee for both films is Rs. 12 crore.
+
+According to NDTV , this is higher than her reported remuneration of Rs 2.5 crore to Rs. 3 crore for some of her South Indian projects. She reportedly earned Rs. 5 crore for Thandel , which was among her highest-paying projects before Ramayana .
+
+### Sunny Deol's Reported Salary As Lord Hanuman
+
+Sunny Deol, who plays Lord Hanuman, is reportedly earning Rs. 20 crore per instalment.
+
+This brings his reported total fee for the two films to Rs. 40 crore.
+
+The figure is also close to the remuneration he reportedly received for Gadar 2 .
+
+### How Much Is Ravi Dubey Being Paid To Play Lakshman?
+
+Ravi Dubey, who plays Lakshman, is reportedly earning between Rs. 2 crore and Rs. 4 crore for his role.
+
+However, reports do not clearly establish whether this amount covers one instalment or both films. His combined remuneration for the two-part project, therefore, cannot be confirmed from the available reports.
+
+### What Is The Total Budget Of Ramayana?
+
+The reported salaries are part of a much larger production budget.
+
+Producer Namit Malhotra has said that the two Ramayana films together are being made on a budget of around $500 million, which was estimated at over Rs. 4,000 crore when he discussed the figure.
+
+The project brings together international and Indian talent, including composers Hans Zimmer and AR Rahman, who have collaborated on the film's music.
+
+The first instalment, Ramayana: Part 1 , was released in cinemas on 5 November 2026. The second part is scheduled for Diwali 2027.
+
+With the first film now in theatres, the reported salaries offer a glimpse into the scale of the production and the investment behind its star cast.
+
+---
+
+**Original Source:** [Brut](https://www.brut.media/in/articles/culture-lifestyle/movies/ramayana-s-big-paycheques-how-much-ranbir-kapoor-yash-and-others-are-earning)`,
+    title_en: `Ramayana's Big Paycheques: How Much Ranbir Kapoor, Yash And Others Are Earning - Brut`,
+    summary_en: `Nitesh Tiwari's Ramayana brings together Ranbir Kapoor, Yash, Sai Pallavi and Sunny Deol to recreate one of India's most celebrated epics.`,
+    content_en: `Nitesh Tiwari's Ramayana brings together Ranbir Kapoor, Yash, Sai Pallavi and Sunny Deol to recreate one of India's most celebrated epics.
+
+With a reported combined budget of $500 million (over Rs. 4,000 crore), the two-part film is among the most ambitious productions in Indian cinema.
+
+But how much are its lead actors being paid? And who is taking home the biggest cheque?
+
+Here's a look at the reported salaries of the Ramayana cast.
+
+### Ranbir Kapoor Takes The Biggest Paycheque As Lord Ram
+
+Ranbir Kapoor, who plays Lord Ram, is reportedly earning Rs. 75 crore for each instalment of Ramayana .
+
+A post shared by T-Series (@tseries.official)
+
+This takes his total reported remuneration to Rs. 150 crore for both films.
+
+According to reports, the actor's fee is a significant jump from his earlier projects. He reportedly earned between Rs. 25 crore and Rs. 30 crore for Brahmastra: Part One - Shiva . For Animal , his reported remuneration was between Rs. 30 crore and Rs. 35 crore, along with a share of the profits.
+
+### Yash Plays Ravana And Co-Produces Ramayana
+
+Yash, who plays Ravana, is also co-producing Ramayana through his banner Monster Mind Creations, alongside Namit Malhotra’s Prime Focus Studios. The production partnership was announced in April 2024.
+
+A post shared by The World Of Ramayana (@worldoframayana)
+
+His earnings are linked to his stake as a producer rather than a conventional upfront acting fee.
+
+### Sai Pallavi Will Reportedly Earn Rs. 12 Crore As Sita
+
+Sai Pallavi, who portrays Sita, is reportedly charging Rs. 6 crore per instalment.
+
+Her combined reported fee for both films is Rs. 12 crore.
+
+According to NDTV , this is higher than her reported remuneration of Rs 2.5 crore to Rs. 3 crore for some of her South Indian projects. She reportedly earned Rs. 5 crore for Thandel , which was among her highest-paying projects before Ramayana .
+
+### Sunny Deol's Reported Salary As Lord Hanuman
+
+Sunny Deol, who plays Lord Hanuman, is reportedly earning Rs. 20 crore per instalment.
+
+This brings his reported total fee for the two films to Rs. 40 crore.
+
+The figure is also close to the remuneration he reportedly received for Gadar 2 .
+
+### How Much Is Ravi Dubey Being Paid To Play Lakshman?
+
+Ravi Dubey, who plays Lakshman, is reportedly earning between Rs. 2 crore and Rs. 4 crore for his role.
+
+However, reports do not clearly establish whether this amount covers one instalment or both films. His combined remuneration for the two-part project, therefore, cannot be confirmed from the available reports.
+
+### What Is The Total Budget Of Ramayana?
+
+The reported salaries are part of a much larger production budget.
+
+Producer Namit Malhotra has said that the two Ramayana films together are being made on a budget of around $500 million, which was estimated at over Rs. 4,000 crore when he discussed the figure.
+
+The project brings together international and Indian talent, including composers Hans Zimmer and AR Rahman, who have collaborated on the film's music.
+
+The first instalment, Ramayana: Part 1 , was released in cinemas on 5 November 2026. The second part is scheduled for Diwali 2027.
+
+With the first film now in theatres, the reported salaries offer a glimpse into the scale of the production and the investment behind its star cast.
+
+---
+
+**Original Source:** [Brut](https://www.brut.media/in/articles/culture-lifestyle/movies/ramayana-s-big-paycheques-how-much-ranbir-kapoor-yash-and-others-are-earning)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Brut.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Ramayana's Big Paycheques: How Much Ranbir Kapoor, Yash And Others Are Earning - Brut.`,
+    primary_source: `Brut`,
+  },
+  {
+    id: 273,
+    title: `कौन थीं माता शबरी और कैसे हुई थी वन में प्रभु श्रीराम से उनकी भेंट? पढ़ें अरण्यकांड का यह प्रेरक प्रसंग - Jagran`,
+    slug: `ramayana-breaking-report-2048-273-2026`,
+    original_title: `कौन थीं माता शबरी और कैसे हुई थी वन में प्रभु श्रीराम से उनकी भेंट? पढ़ें अरण्यकांड का यह प्रेरक प्रसंग - Jagran`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T03:52:55Z`,
+    updated_at: `2026-11-29T03:52:55Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/spiritual/religion-who-was-mata-shabari-lord-ram-meeting-story-ramayana-aranya-kanda-40451277.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/ramayana-breaking-report-2048-273-2026.webp`,
+    image_alt: `कौन थीं माता शबरी और कैसे हुई थी वन में प्रभु श्रीराम से उनकी भेंट? पढ़ें अरण्यकांड का यह प्रेरक प्रसंग - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `रामायण के अरण्यकांड में माता शबरी और प्रभु श्रीराम की भावुक भेंट का वर्णन है। शबरी ने अपनी अटूट भक्ति से प्रभु को चखकर बेर खिलाए, जिससे राम जी भावुक हो गए और यह निस्वार्थ प्रेम का प्रतीक बना।`,
+    content: `रामायण के अरण्यकांड में माता शबरी और प्रभु श्रीराम की भावुक भेंट का वर्णन है। शबरी ने अपनी अटूट भक्ति से प्रभु को चखकर बेर खिलाए, जिससे राम जी भावुक हो गए और यह निस्वार्थ प्रेम का प्रतीक बना।
+
+माता शबरी के प्रेम से भरे मीठे बेर स्वीकारते प्रभु श्रीराम। (Picture Credit- AI Generated)
+
+जानिए मुख्य बातें और खबर का सार एक नजर में
+
+धर्म डेस्क, नई दिल्ली। हिंदू धर्म में धार्मिक ग्रंथ रामायण को अत्यंत महत्वपूर्ण माना जाता है। यह एक ऐसा ग्रंथ है, जिसमें कई खास प्रसंग देखने को मिलते हैं। इन प्रसंगों से जीवन जीने की बेहद खास सीख मिलती है। रामायण के अरण्यकांड में माता शबरी और प्रभु श्रीराम की भेंट का बहुत ही भावुक वर्णन किया गया है। उनका यह प्रसंग सबसे अधिक मार्मिक और प्रेरणादायी माना जाता है।
+
+वनवास के समय जब भगवान श्रीराम माता सीता की खोज करते हुए मतंग ऋषि के आश्रम पहुंचे, तो वहां पर उनका इंतजार शबरी कर रही थीं। जब राम जी शबरी की कुटिया में पहुंचे, तो शबरी ने उनको चखकर बेर खिलाए। उनकी इस भक्ति को देख राम जी बेहद भावुक हो गए। ऐसे में आइए इस आर्टिकल में आपको इस प्रसंग के बारे में विस्तार से बताते हैं।
+
+### विवाह से पहले शबरी ने क्यों छोड़ा घर?
+
+पौराणिक कथा के अनुसार, माता शबरी भील समुदाय से थीं। उनका विवाह एक भील कुमार से तय हुआ था। जब उनके विवाह के दौरान पशुओं की बलि दी जाने लगी, तो उससे शबरी अत्यंत दुखी हुईं। इसलिए वे विवाह से पहले ही घर छोड़कर वन में आकर रहने लगीं। वन में मतंग ऋषि तपस्या किया करते थे। शबरी उनकी सेवा करना चाहती थीं, लेकिन भील जाति की होने की वजह से उनको ऐसा लगता था कि उन्हें सेवा करने का अवसर नहीं मिल पाएगा।
+
+### शबरी की भक्ति के आगे नतमस्तक हुए भगवान श्रीराम
+
+इसलिए शबरी रोज जल्दी उठकर आश्रम और नदी तक जाने वाले मार्ग को साफ कर देती थीं। एक दिन इस काम को करते हुए ऋषि ने उन्हें देख लिया। उनके इस सेवा भाव को देख ऋषि प्रसन्न हुए और उन्होंने माता शबरी से कहा कि वे अपने आश्रम में ही प्रभु राम की प्रतीक्षा करें। प्रभु उनसे मिलने के लिए जरूर आएंगे।
+
+इसके बाद शबरी ने आश्रम में प्रभु श्रीराम के आने का इंतजार किया। वे रोज सुबह उठकर आश्रम को साफ करती थीं और श्रीराम के लिए जंगल से बेर तोड़कर लाती थीं। प्रभु को केवल मीठे फल ही अर्पित हों, इसलिए वे हर बेर को चखकर मीठा होने पर ही पात्र में रखती थीं। इसी अटूट प्रतीक्षा में लंबा समय गुजर गया। वनवास के दौरान जब भगवान श्रीराम और लक्ष्मण जी माता शबरी के आश्रम पहुंचे, तो माता शबरी ने प्रभु का आदरपूर्वक स्वागत किया।
+
+उन्होंने बड़े स्नेह से संजोकर रखे गए वन के कंद-मूल और बेर चखकर प्रभु को अर्पित किए। शबरी की इस भक्ति को देख राम जी भावुक हो गए। शबरी के पास वन के साधारण फल ही थे, लेकिन उनमें राम के प्रति अगाध प्रेम और समर्पण छिपा था। यह प्रसंग इस बात का प्रमाण है कि भगवान को अर्पित की जाने वाली वस्तु से कहीं अधिक महत्वपूर्ण भक्त का निस्वार्थ भाव होता है।
+
+यह भी पढ़ें- इंद्र के एक छल ने देवी अहिल्या को बना दिया था पत्थर! पढ़ें रामायण के इस श्राप और उद्धार की अनूठी कथा
+
+यह भी पढ़ें- सिर्फ कथा नहीं, जीवन जीने का सूत्र है रामचरितमानस! पढ़ें इसके 7 कांडों के नाम और हर अध्याय में छिपा गहरा सार
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/spiritual/religion-who-was-mata-shabari-lord-ram-meeting-story-ramayana-aranya-kanda-40451277.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `कौन थीं माता शबरी और कैसे हुई थी वन में प्रभु श्रीराम से उनकी भेंट? पढ़ें अरण्यकांड का यह प्रेरक प्रसंग - Jagran`,
+    summary_hi: `रामायण के अरण्यकांड में माता शबरी और प्रभु श्रीराम की भावुक भेंट का वर्णन है। शबरी ने अपनी अटूट भक्ति से प्रभु को चखकर बेर खिलाए, जिससे राम जी भावुक हो गए और यह निस्वार्थ प्रेम का प्रतीक बना।`,
+    content_hi: `रामायण के अरण्यकांड में माता शबरी और प्रभु श्रीराम की भावुक भेंट का वर्णन है। शबरी ने अपनी अटूट भक्ति से प्रभु को चखकर बेर खिलाए, जिससे राम जी भावुक हो गए और यह निस्वार्थ प्रेम का प्रतीक बना।
+
+माता शबरी के प्रेम से भरे मीठे बेर स्वीकारते प्रभु श्रीराम। (Picture Credit- AI Generated)
+
+जानिए मुख्य बातें और खबर का सार एक नजर में
+
+धर्म डेस्क, नई दिल्ली। हिंदू धर्म में धार्मिक ग्रंथ रामायण को अत्यंत महत्वपूर्ण माना जाता है। यह एक ऐसा ग्रंथ है, जिसमें कई खास प्रसंग देखने को मिलते हैं। इन प्रसंगों से जीवन जीने की बेहद खास सीख मिलती है। रामायण के अरण्यकांड में माता शबरी और प्रभु श्रीराम की भेंट का बहुत ही भावुक वर्णन किया गया है। उनका यह प्रसंग सबसे अधिक मार्मिक और प्रेरणादायी माना जाता है।
+
+वनवास के समय जब भगवान श्रीराम माता सीता की खोज करते हुए मतंग ऋषि के आश्रम पहुंचे, तो वहां पर उनका इंतजार शबरी कर रही थीं। जब राम जी शबरी की कुटिया में पहुंचे, तो शबरी ने उनको चखकर बेर खिलाए। उनकी इस भक्ति को देख राम जी बेहद भावुक हो गए। ऐसे में आइए इस आर्टिकल में आपको इस प्रसंग के बारे में विस्तार से बताते हैं।
+
+### विवाह से पहले शबरी ने क्यों छोड़ा घर?
+
+पौराणिक कथा के अनुसार, माता शबरी भील समुदाय से थीं। उनका विवाह एक भील कुमार से तय हुआ था। जब उनके विवाह के दौरान पशुओं की बलि दी जाने लगी, तो उससे शबरी अत्यंत दुखी हुईं। इसलिए वे विवाह से पहले ही घर छोड़कर वन में आकर रहने लगीं। वन में मतंग ऋषि तपस्या किया करते थे। शबरी उनकी सेवा करना चाहती थीं, लेकिन भील जाति की होने की वजह से उनको ऐसा लगता था कि उन्हें सेवा करने का अवसर नहीं मिल पाएगा।
+
+### शबरी की भक्ति के आगे नतमस्तक हुए भगवान श्रीराम
+
+इसलिए शबरी रोज जल्दी उठकर आश्रम और नदी तक जाने वाले मार्ग को साफ कर देती थीं। एक दिन इस काम को करते हुए ऋषि ने उन्हें देख लिया। उनके इस सेवा भाव को देख ऋषि प्रसन्न हुए और उन्होंने माता शबरी से कहा कि वे अपने आश्रम में ही प्रभु राम की प्रतीक्षा करें। प्रभु उनसे मिलने के लिए जरूर आएंगे।
+
+इसके बाद शबरी ने आश्रम में प्रभु श्रीराम के आने का इंतजार किया। वे रोज सुबह उठकर आश्रम को साफ करती थीं और श्रीराम के लिए जंगल से बेर तोड़कर लाती थीं। प्रभु को केवल मीठे फल ही अर्पित हों, इसलिए वे हर बेर को चखकर मीठा होने पर ही पात्र में रखती थीं। इसी अटूट प्रतीक्षा में लंबा समय गुजर गया। वनवास के दौरान जब भगवान श्रीराम और लक्ष्मण जी माता शबरी के आश्रम पहुंचे, तो माता शबरी ने प्रभु का आदरपूर्वक स्वागत किया।
+
+उन्होंने बड़े स्नेह से संजोकर रखे गए वन के कंद-मूल और बेर चखकर प्रभु को अर्पित किए। शबरी की इस भक्ति को देख राम जी भावुक हो गए। शबरी के पास वन के साधारण फल ही थे, लेकिन उनमें राम के प्रति अगाध प्रेम और समर्पण छिपा था। यह प्रसंग इस बात का प्रमाण है कि भगवान को अर्पित की जाने वाली वस्तु से कहीं अधिक महत्वपूर्ण भक्त का निस्वार्थ भाव होता है।
+
+यह भी पढ़ें- इंद्र के एक छल ने देवी अहिल्या को बना दिया था पत्थर! पढ़ें रामायण के इस श्राप और उद्धार की अनूठी कथा
+
+यह भी पढ़ें- सिर्फ कथा नहीं, जीवन जीने का सूत्र है रामचरितमानस! पढ़ें इसके 7 कांडों के नाम और हर अध्याय में छिपा गहरा सार
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/spiritual/religion-who-was-mata-shabari-lord-ram-meeting-story-ramayana-aranya-kanda-40451277.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक कौन थीं माता शबरी और कैसे हुई थी वन में प्रभु श्रीराम से उनकी भेंट? पढ़ें अरण्यकांड का यह प्रेरक प्रसंग - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+{
     id: 256,
     title: `Injured Coetzee, Maphaka out of SA's white-ball series against Bangladesh`,
     slug: `injured-coetzee-maphaka-out-of-sas-white-ball-series-against-bang-2026`,
