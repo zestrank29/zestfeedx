@@ -22,7 +22,1791 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 310,
+    title: `Madushka and last-wicket pair hand Sri Lanka A title after see-saw final`,
+    slug: `madushka-and-last-wicket-pair-hand-sri-lanka-a-title-after-see-sa-2026`,
+    original_title: `Madushka and last-wicket pair hand Sri Lanka A title after see-saw final`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:54Z`,
+    updated_at: `2026-11-29T21:53:54Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Madushka and last-wicket pair hand Sri Lanka A title after see-saw final`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Pakistan turned the match their way with three quick wickets when Sri Lanka were 19 runs away before the match turned again`,
+    content: `Pakistan turned the match their way with three quick wickets when Sri Lanka were 19 runs away before the match turned again
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS)`,
+    title_en: `Madushka and last-wicket pair hand Sri Lanka A title after see-saw final`,
+    summary_en: `Pakistan turned the match their way with three quick wickets when Sri Lanka were 19 runs away before the match turned again`,
+    content_en: `Pakistan turned the match their way with three quick wickets when Sri Lanka were 19 runs away before the match turned again
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-pakistan-vs-sri-lanka-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-30 03:23:54 IST`,
+    detected_at: `2026-11-29T21:53:53Z`,
+    verified_at: `2026-11-29T21:53:54Z`,
+    approved_at: `2026-11-29T21:53:54Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Madushka and last-wicket pair hand Sri Lanka A title after see-saw final.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 311,
+    title: `Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL`,
+    slug: `chahar-asks-bcci-to-check-weight-of-white-balls-used-in-domestic-2026`,
+    original_title: `Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:54Z`,
+    updated_at: `2026-11-29T21:53:54Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564698.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Chahar claimed that some of the balls being used in the tournaments could be heavier than the 156 grams to 163 grams range, which reduces the swing of the ball`,
+    content: `Chahar claimed that some of the balls being used in the tournaments could be heavier than the 156 grams to 163 grams range, which reduces the swing of the ball
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564698.html?ex_cid=OTC-RSS)`,
+    title_en: `Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL`,
+    summary_en: `Chahar claimed that some of the balls being used in the tournaments could be heavier than the 156 grams to 163 grams range, which reduces the swing of the ball`,
+    content_en: `Chahar claimed that some of the balls being used in the tournaments could be heavier than the 156 grams to 163 grams range, which reduces the swing of the ball
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564698.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `ipl-2027-tournament-hub`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-30 03:23:54 IST`,
+    detected_at: `2026-11-29T21:53:53Z`,
+    verified_at: `2026-11-29T21:53:54Z`,
+    approved_at: `2026-11-29T21:53:54Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 294,
+    title: `Health Watch | Anaemia: Don't blame it on iron - India Today`,
+    slug: `health-watch-anaemia-dont-blame-it-on-iron-india-today-2026`,
+    original_title: `Health Watch | Anaemia: Don't blame it on iron - India Today`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:05Z`,
+    updated_at: `2026-11-29T21:53:05Z`,
+    source_name: `India Today`,
+    source_url: `https://www.indiatoday.in/amp/magazine/up-front/story/20261207-health-watch-anaemia-dont-blame-it-on-iron-3048396-2026-11-27`,
+    source_courtesy: `Source: India Today`,
+    image_url: `/images/articles/health-watch-anaemia-dont-blame-it-on-iron-india-today-2026.webp`,
+    image_alt: `Health Watch | Anaemia: Don't blame it on iron - India Today`,
+    image_courtesy: `Image: India Today (External Source Attribution)`,
+    image_photographer: `India Today`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `For decades, Indian public health—and urban pharmacy counters—treated fatigue as a simple iron deficiency. Feel sluggish climbing the stairs? Pop an over-the-counter iron tablet. Yet a landmark nationwide survey by the Indian Council of Med`,
+    content: `For decades, Indian public health—and urban pharmacy counters—treated fatigue as a simple iron deficiency. Feel sluggish climbing the stairs? Pop an over-the-counter iron tablet. Yet a landmark nationwide survey by the Indian Council of Medical Research and the National Institute of Nutrition (ICMR-NIN), released last week by the ministry of health and family welfare (MoHFW) suggests that half the country is treating the wrong deficiency.Findings from the SAMPADA National Survey (2023-25) reveal that only 50 per cent of anaemia cases in India are actually driven by iron deficiency.
+
+The rest stem largely from hidden shortages of Vitamin B12, folate, Vitamin A, Vitamin D, zinc and riboflavin—an invisible epidemic cutting across affluent, predominantly vegetarian urban households as much as rural ones.Unlike iron-deficiency anaemia, B12 and folate shortfalls quietly disrupt red blood cell maturation and nerve function, triggering brain fog, tingling extremities, and creating persistent exhaustion even when haemoglobin levels appear borderline normal.
+
+Worse, self-medicating with high-dose iron doesn&rsquo;t just leave these deficiencies untouched, it can mask underlying neurological depletion while causing chronic gut inflammation.The takeaway for urban Indians especially is clear: fatigue is no longer a one-pill fix. Before reaching for another strip of ferrous sulphate, a simple micronutrient panel check might reveal what your blood is actually missing.- EndsMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/amp/magazine/up-front/story/20261207-health-watch-anaemia-dont-blame-it-on-iron-3048396-2026-11-27)`,
+    title_en: `Health Watch | Anaemia: Don't blame it on iron - India Today`,
+    summary_en: `For decades, Indian public health—and urban pharmacy counters—treated fatigue as a simple iron deficiency. Feel sluggish climbing the stairs? Pop an over-the-counter iron tablet. Yet a landmark nationwide survey by the Indian Council of Med`,
+    content_en: `For decades, Indian public health—and urban pharmacy counters—treated fatigue as a simple iron deficiency. Feel sluggish climbing the stairs? Pop an over-the-counter iron tablet. Yet a landmark nationwide survey by the Indian Council of Medical Research and the National Institute of Nutrition (ICMR-NIN), released last week by the ministry of health and family welfare (MoHFW) suggests that half the country is treating the wrong deficiency.Findings from the SAMPADA National Survey (2023-25) reveal that only 50 per cent of anaemia cases in India are actually driven by iron deficiency.
+
+The rest stem largely from hidden shortages of Vitamin B12, folate, Vitamin A, Vitamin D, zinc and riboflavin—an invisible epidemic cutting across affluent, predominantly vegetarian urban households as much as rural ones.Unlike iron-deficiency anaemia, B12 and folate shortfalls quietly disrupt red blood cell maturation and nerve function, triggering brain fog, tingling extremities, and creating persistent exhaustion even when haemoglobin levels appear borderline normal.
+
+Worse, self-medicating with high-dose iron doesn&rsquo;t just leave these deficiencies untouched, it can mask underlying neurological depletion while causing chronic gut inflammation.The takeaway for urban Indians especially is clear: fatigue is no longer a one-pill fix. Before reaching for another strip of ferrous sulphate, a simple micronutrient panel check might reveal what your blood is actually missing.- EndsMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/amp/magazine/up-front/story/20261207-health-watch-anaemia-dont-blame-it-on-iron-3048396-2026-11-27)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to India Today.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Health Watch | Anaemia: Don't blame it on iron - India Today.`,
+    primary_source: `India Today`,
+  },
+  {
+    id: 295,
+    title: `जीन थेरेपी से लौट सकती है आंखों की रोशनी, शुरुआती परीक्षणों में मिली उम्मीद - Jagran`,
+    slug: `health-breaking-report-31897-295-2026`,
+    original_title: `जीन थेरेपी से लौट सकती है आंखों की रोशनी, शुरुआती परीक्षणों में मिली उम्मीद - Jagran`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:07Z`,
+    updated_at: `2026-11-29T21:53:07Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/news/national-gene-therapy-new-hope-for-vision-restoration-in-blind-40452522.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/health-breaking-report-31897-295-2026.webp`,
+    image_alt: `जीन थेरेपी से लौट सकती है आंखों की रोशनी, शुरुआती परीक्षणों में मिली उम्मीद - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `जीन थेरेपी आंखों की रोशनी गंवा चुके लोगों के लिए नई उम्मीद लेकर आई है, जिससे वे प्रकाश महसूस कर और वस्तुओं को पहचान पा रहे हैं।`,
+    content: `जीन थेरेपी आंखों की रोशनी गंवा चुके लोगों के लिए नई उम्मीद लेकर आई है, जिससे वे प्रकाश महसूस कर और वस्तुओं को पहचान पा रहे हैं।
+
+जीन थेरेपी से दृष्टिहीनता का इलाज संभव (सांकेतिक तस्वीर)
+
+जीन थेरेपी से दृष्टिहीन लोगों में प्रकाश संवेदनशीलता बढ़ी।
+
+ऑप्टोजेनेटिक्स तकनीक से वस्तुओं को पहचानने में मदद मिली।
+
+रेटिनाइटिस पिगमेंटोसा जैसे रोगों में नई उपचार आशा।
+
+डिजिटल डेस्क, नई दिल्ली। आंखों की रोशनी पूरी तरह गंवा चुके लोगों के लिए विज्ञान एक नई उम्मीद लेकर आया है। जीन थेरेपी की मदद से अब कुछ ऐसे मरीजों में भी प्रकाश को महसूस करने और आसपास रखी वस्तुओं को पहचानने की क्षमता विकसित की जा रही है, जिनकी आंखों की प्रकाश-संवेदी कोशिकाएं नष्ट हो चुकी हैं। शुरुआती परीक्षणों में उत्साहजनक नतीजे सामने आए हैं।
+
+हालांकि, इस उपचार से फिलहाल सामान्य दृष्टि वापस नहीं आती, लेकिन मरीज अपने आसपास की कुछ चीजों को देख और पहचान सकते हैं। हाल ही में इस दिशा में हुए एक छोटे अध्ययन के नतीजे प्रतिष्ठित चिकित्सा पत्रिका 'न्यू इंग्लैंड जर्नल ऑफ मेडिसिन' में प्रकाशित हुए हैं।
+
+शोधकर्ताओं ने 'ऑप्टोजेनेटिक्स' तकनीक का इस्तेमाल किया है। इसमें एक हानिरहित वायरस के जरिये आंख की बची हुई कोशिकाओं में ऐसा जीन पहुंचाया जाता है, जो उन्हें प्रकाश के प्रति संवेदनशील बनाने वाला प्रोटीन तैयार करने में मदद करता है।
+
+विशेष चश्मे से वस्तुओं की पहचान में सुधार इस तकनीक के एक परीक्षण में दस दृष्टिहीन वयस्कों की एक आंख में जीन इंजेक्शन लगाया गया। इसके बाद उन्हें विशेष चश्मे दिए गए, जो सामने के दृश्यों को हल्के नारंगी-पीले रंग की प्रकाश तरंगों में बदल देते हैं। परीक्षण में सात लोगों की प्रकाश के प्रति संवेदनशीलता बढ़ी। इनमें से चार मरीजों ने चश्मे की मदद से मेज पर रखी वस्तुओं को पहचानने जैसे कामों में लगातार बेहतर प्रदर्शन किया।
+
+एक मरीज नोटबुक को लगभग हर बार पहचानने में सफल रहा। वह सड़क पार करने के लिए बने क्रॉसिंग की सफेद पट्टियां भी देख सका। चश्मे के बिना इलाज पर भी नजर इस दिशा में एक और जीन थेरेपी 'मोजेनरी' चर्चा में है। इसमें विशेष चश्मे की जरूरत नहीं पड़ती, क्योंकि उपचार के बाद बनने वाला प्रोटीन सामान्य रोशनी में भी प्रतिक्रिया करता है। इसके परीक्षण में 27 गंभीर दृष्टिबाधित वयस्क शामिल हुए।
+
+एक साल बाद इलाज पाने वाले मरीजों ने लो-विजन चार्ट पर औसतन तीन लाइनें अधिक पढ़ीं, जबकि प्लेसबो यानी डमी इंजेक्शन पाने वालों में खास सुधार नहीं हुआ।
+
+अमेरिकी खाद्य एवं औषधि प्रशासन (एफडीए) इस उपचार की समीक्षा कर रहा है। यह उपचार मुख्य रूप से रेटिनाइटिस पिगमेंटोसा जैसी बीमारी के संदर्भ में महत्वपूर्ण है। इसमें रेटिना की प्रकाश-संवेदी कोशिकाएं धीरे-धीरे नष्ट हो जाती हैं, जबकि कुछ अन्य तंत्रिका कोशिकाएं बची रहती हैं। जीन थेरेपी इन्हीं बची हुई कोशिकाओं को प्रकाश के प्रति संवेदनशील बनाने की कोशिश करती है।
+
+हालांकि, इस तकनीक के सामने बड़ी चुनौती इसकी कीमत है। अमेरिका में इसकी अनुमानित लागत 67,400 से 1,01,300 डालर प्रति आंख बताई गई है। इसके दीर्घकालिक प्रभाव और बड़े स्तर पर सफलता की पुष्टि होना अभी बाकी है।
+
+फिलहाल यह सामान्य दृष्टि लौटाने का इलाज नहीं, बल्कि उन लोगों के लिए उम्मीद की एक नई शुरुआत है, जिनके पास अब तक उपचार के विकल्प बेहद सीमित थे।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/news/national-gene-therapy-new-hope-for-vision-restoration-in-blind-40452522.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `जीन थेरेपी से लौट सकती है आंखों की रोशनी, शुरुआती परीक्षणों में मिली उम्मीद - Jagran`,
+    summary_hi: `जीन थेरेपी आंखों की रोशनी गंवा चुके लोगों के लिए नई उम्मीद लेकर आई है, जिससे वे प्रकाश महसूस कर और वस्तुओं को पहचान पा रहे हैं।`,
+    content_hi: `जीन थेरेपी आंखों की रोशनी गंवा चुके लोगों के लिए नई उम्मीद लेकर आई है, जिससे वे प्रकाश महसूस कर और वस्तुओं को पहचान पा रहे हैं।
+
+जीन थेरेपी से दृष्टिहीनता का इलाज संभव (सांकेतिक तस्वीर)
+
+जीन थेरेपी से दृष्टिहीन लोगों में प्रकाश संवेदनशीलता बढ़ी।
+
+ऑप्टोजेनेटिक्स तकनीक से वस्तुओं को पहचानने में मदद मिली।
+
+रेटिनाइटिस पिगमेंटोसा जैसे रोगों में नई उपचार आशा।
+
+डिजिटल डेस्क, नई दिल्ली। आंखों की रोशनी पूरी तरह गंवा चुके लोगों के लिए विज्ञान एक नई उम्मीद लेकर आया है। जीन थेरेपी की मदद से अब कुछ ऐसे मरीजों में भी प्रकाश को महसूस करने और आसपास रखी वस्तुओं को पहचानने की क्षमता विकसित की जा रही है, जिनकी आंखों की प्रकाश-संवेदी कोशिकाएं नष्ट हो चुकी हैं। शुरुआती परीक्षणों में उत्साहजनक नतीजे सामने आए हैं।
+
+हालांकि, इस उपचार से फिलहाल सामान्य दृष्टि वापस नहीं आती, लेकिन मरीज अपने आसपास की कुछ चीजों को देख और पहचान सकते हैं। हाल ही में इस दिशा में हुए एक छोटे अध्ययन के नतीजे प्रतिष्ठित चिकित्सा पत्रिका 'न्यू इंग्लैंड जर्नल ऑफ मेडिसिन' में प्रकाशित हुए हैं।
+
+शोधकर्ताओं ने 'ऑप्टोजेनेटिक्स' तकनीक का इस्तेमाल किया है। इसमें एक हानिरहित वायरस के जरिये आंख की बची हुई कोशिकाओं में ऐसा जीन पहुंचाया जाता है, जो उन्हें प्रकाश के प्रति संवेदनशील बनाने वाला प्रोटीन तैयार करने में मदद करता है।
+
+विशेष चश्मे से वस्तुओं की पहचान में सुधार इस तकनीक के एक परीक्षण में दस दृष्टिहीन वयस्कों की एक आंख में जीन इंजेक्शन लगाया गया। इसके बाद उन्हें विशेष चश्मे दिए गए, जो सामने के दृश्यों को हल्के नारंगी-पीले रंग की प्रकाश तरंगों में बदल देते हैं। परीक्षण में सात लोगों की प्रकाश के प्रति संवेदनशीलता बढ़ी। इनमें से चार मरीजों ने चश्मे की मदद से मेज पर रखी वस्तुओं को पहचानने जैसे कामों में लगातार बेहतर प्रदर्शन किया।
+
+एक मरीज नोटबुक को लगभग हर बार पहचानने में सफल रहा। वह सड़क पार करने के लिए बने क्रॉसिंग की सफेद पट्टियां भी देख सका। चश्मे के बिना इलाज पर भी नजर इस दिशा में एक और जीन थेरेपी 'मोजेनरी' चर्चा में है। इसमें विशेष चश्मे की जरूरत नहीं पड़ती, क्योंकि उपचार के बाद बनने वाला प्रोटीन सामान्य रोशनी में भी प्रतिक्रिया करता है। इसके परीक्षण में 27 गंभीर दृष्टिबाधित वयस्क शामिल हुए।
+
+एक साल बाद इलाज पाने वाले मरीजों ने लो-विजन चार्ट पर औसतन तीन लाइनें अधिक पढ़ीं, जबकि प्लेसबो यानी डमी इंजेक्शन पाने वालों में खास सुधार नहीं हुआ।
+
+अमेरिकी खाद्य एवं औषधि प्रशासन (एफडीए) इस उपचार की समीक्षा कर रहा है। यह उपचार मुख्य रूप से रेटिनाइटिस पिगमेंटोसा जैसी बीमारी के संदर्भ में महत्वपूर्ण है। इसमें रेटिना की प्रकाश-संवेदी कोशिकाएं धीरे-धीरे नष्ट हो जाती हैं, जबकि कुछ अन्य तंत्रिका कोशिकाएं बची रहती हैं। जीन थेरेपी इन्हीं बची हुई कोशिकाओं को प्रकाश के प्रति संवेदनशील बनाने की कोशिश करती है।
+
+हालांकि, इस तकनीक के सामने बड़ी चुनौती इसकी कीमत है। अमेरिका में इसकी अनुमानित लागत 67,400 से 1,01,300 डालर प्रति आंख बताई गई है। इसके दीर्घकालिक प्रभाव और बड़े स्तर पर सफलता की पुष्टि होना अभी बाकी है।
+
+फिलहाल यह सामान्य दृष्टि लौटाने का इलाज नहीं, बल्कि उन लोगों के लिए उम्मीद की एक नई शुरुआत है, जिनके पास अब तक उपचार के विकल्प बेहद सीमित थे।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/news/national-gene-therapy-new-hope-for-vision-restoration-in-blind-40452522.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक जीन थेरेपी से लौट सकती है आंखों की रोशनी, शुरुआती परीक्षणों में मिली उम्मीद - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 296,
+    title: `Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail`,
+    slug: `delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-2026`,
+    original_title: `Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:09Z`,
+    updated_at: `2026-11-29T21:53:09Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-2026.jpg`,
+    image_alt: `Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Leader of Opposition Rahul Gandhi, after the meeting, with DMK president M.K. Stalin, cautioned that allowing the BJP to reshape the 850 constituencies through delimitation would not only damage the Indian nation but also adversely affect S`,
+    content: `Leader of Opposition Rahul Gandhi, after the meeting, with DMK president M.K. Stalin, cautioned that allowing the BJP to reshape the 850 constituencies through delimitation would not only damage the Indian nation but also adversely affect South India, particularly Tamil Nadu. “We had a cordial meeting with Stalin.
+
+We explained our view to him. Our view is that expanding Parliament to 850 seats through delimitation and allowing the BJP to completely shape those 850 constituencies, thereby changing the nature of constituencies in India, is not only damaging to the Indian nation but also to South India, particularly Tamil Nadu,” he told reporters after the meeting.
+
+Delimitation Bill: Supporting the Bill is a do or die situation for Tamil Nadu, says Stalin Delimitation Bill: Supporting the Bill is a do or die situation for Tamil Nadu, says Stalin ‘It is our stand that if the bill is defeated, we will lose the minimum protection to Tamil Nadu,’ says Stalin INDIA bloc’s outreach fails, Stalin says DMK has no option but to support Delimitation Bill storyline 1 Throughout his address, he referred to Mr.
+
+Stalin as “Brother Stalin”. Congress leaders Sonia Gandhi, Mallikarjun Kharge, Mr. Gandhi, and others arrived at DMK leader Mr. Stalin’s residence in Chennai on Sunday (November 29, 2026) to seek support against the Delimitation Bill. The DMK rejected the request and continues to support the Bill.
+
+The DMK had already announced its support for the Centre’s proposal. Delimitation Bill LIVE updates https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece Mr. Gandhi said he and the other leaders had explained to Mr.
+
+Stalin that the key issue was the proposed expansion of the Lok Sabha to 850 seats and the BJP’s alleged intention to use the space that was going to be provided to them with that expansion to completely change the nature of India’s constituencies. “They have already tested this idea in Assam and Jammu and Kashmir, and they want to implement it across the country.
+
+That is why we requested Mr. Stalin, who is a staunch defender of Tamil Nadu, to defend the State and ensure that this dirty design of the BJP is not allowed to happen,” Mr. Gandhi said. Launching a tirade against the RSS, he alleged that it was an anti-Tamil force that hated Tamil civilisation, language and culture and wanted to bring them to an end and exercise control over them.
+
+“That is why we are telling everybody: please do not allow the BJP to achieve what it wants. Once the BJP reshapes the 850 seats, democracy in India will be finished. A full-scale attack on Tamil culture and language will begin,” he said. Expanding the Lok Sabha to 850 seats gives the BJP the power to redraw India’s electoral map in its favour.
+
+This power will be extremely damaging not just to the Indian nation but especially to South India and Tamil Nadu in particular. We requested Brother Stalin, who is a staunch defender of Tamil culture, to protect Tamil Nadu and ensure the BJP’s nefarious design is not implemented.
+
+It’s not just a few seats. Every single constituency will be redrawn. And who will draw it? A Delimitation Commission that includes Gyanesh Kumar, who has been caught helping the BJP steal votes. Assam and Jammu &amp; Kashmir have already seen what this looks like - boundaries cut to break communities and silence the opposition.
+
+First they stole votes. Now they want to steal the map. If they succeed, elections will be decided before a single vote is cast. It will be the death of democracy in India.&mdash; Rahul Gandhi (@RahulGandhi) November 29, 2026  In the press meet following the DMK and INDIA bloc leaders’ meeting, M.
+
+K. Stalin said, “It is our stand that if the bill is defeated, we will lose the minimum protection for Tamil Nadu. Southern states, including Tamil Nadu, will be betrayed in the Delimitation Commission to be constituted in January 2027. No one can prevent it, and it would become inevitable.
+
+It is the provision of the Constitution. We do not have the political power or two-thirds majority to change it.”  Why Delimitation Bill failed to pass in Parliament in April 2026 Why Delimitation Bill failed to pass in Parliament in April 2026 Why the Delimitation Bill failed in Parliament in April 2026 and how the political arithmetic changed since then; here’s what to know Why Delimitation Bill failed to pass in Parliament in April 2026 storyline 1 The Union Cabinet has approved the Constitution Amendment Bill providing a proportionate increase of 50% seats across all States.
+
+This ratio will continue for 25 years till it changes according to the population in the Census after 2051. Expanding the Lok Sabha to 850 seats gives the BJP the power to redraw India’s electoral map in its favour. This power will be extremely damaging not just to the Indian nation but especially to South India and Tamil Nadu in particular.
+
+We requested Brother Stalin, who is a staunch defender of Tamil culture, to protect Tamil Nadu and ensure the BJP’s nefarious design is not implemented. It’s not just a few seats. Every single constituency will be redrawn. And who will draw it? A Delimitation Commission that includes Gyanesh Kumar, who has been caught helping the BJP steal votes.
+
+Assam and Jammu &amp; Kashmir have already seen what this looks like - boundaries cut to break communities and silence the opposition. First they stole votes. Now they want to steal the map. If they succeed, elections will be decided before a single vote is cast. It will be the death of democracy in India.&mdash; Rahul Gandhi (@RahulGandhi) November 29, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece)`,
+    title_en: `Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail`,
+    summary_en: `Leader of Opposition Rahul Gandhi, after the meeting, with DMK president M.K. Stalin, cautioned that allowing the BJP to reshape the 850 constituencies through delimitation would not only damage the Indian nation but also adversely affect S`,
+    content_en: `Leader of Opposition Rahul Gandhi, after the meeting, with DMK president M.K. Stalin, cautioned that allowing the BJP to reshape the 850 constituencies through delimitation would not only damage the Indian nation but also adversely affect South India, particularly Tamil Nadu. “We had a cordial meeting with Stalin.
+
+We explained our view to him. Our view is that expanding Parliament to 850 seats through delimitation and allowing the BJP to completely shape those 850 constituencies, thereby changing the nature of constituencies in India, is not only damaging to the Indian nation but also to South India, particularly Tamil Nadu,” he told reporters after the meeting.
+
+Delimitation Bill: Supporting the Bill is a do or die situation for Tamil Nadu, says Stalin Delimitation Bill: Supporting the Bill is a do or die situation for Tamil Nadu, says Stalin ‘It is our stand that if the bill is defeated, we will lose the minimum protection to Tamil Nadu,’ says Stalin INDIA bloc’s outreach fails, Stalin says DMK has no option but to support Delimitation Bill storyline 1 Throughout his address, he referred to Mr.
+
+Stalin as “Brother Stalin”. Congress leaders Sonia Gandhi, Mallikarjun Kharge, Mr. Gandhi, and others arrived at DMK leader Mr. Stalin’s residence in Chennai on Sunday (November 29, 2026) to seek support against the Delimitation Bill. The DMK rejected the request and continues to support the Bill.
+
+The DMK had already announced its support for the Centre’s proposal. Delimitation Bill LIVE updates https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece Mr. Gandhi said he and the other leaders had explained to Mr.
+
+Stalin that the key issue was the proposed expansion of the Lok Sabha to 850 seats and the BJP’s alleged intention to use the space that was going to be provided to them with that expansion to completely change the nature of India’s constituencies. “They have already tested this idea in Assam and Jammu and Kashmir, and they want to implement it across the country.
+
+That is why we requested Mr. Stalin, who is a staunch defender of Tamil Nadu, to defend the State and ensure that this dirty design of the BJP is not allowed to happen,” Mr. Gandhi said. Launching a tirade against the RSS, he alleged that it was an anti-Tamil force that hated Tamil civilisation, language and culture and wanted to bring them to an end and exercise control over them.
+
+“That is why we are telling everybody: please do not allow the BJP to achieve what it wants. Once the BJP reshapes the 850 seats, democracy in India will be finished. A full-scale attack on Tamil culture and language will begin,” he said. Expanding the Lok Sabha to 850 seats gives the BJP the power to redraw India’s electoral map in its favour.
+
+This power will be extremely damaging not just to the Indian nation but especially to South India and Tamil Nadu in particular. We requested Brother Stalin, who is a staunch defender of Tamil culture, to protect Tamil Nadu and ensure the BJP’s nefarious design is not implemented.
+
+It’s not just a few seats. Every single constituency will be redrawn. And who will draw it? A Delimitation Commission that includes Gyanesh Kumar, who has been caught helping the BJP steal votes. Assam and Jammu &amp; Kashmir have already seen what this looks like - boundaries cut to break communities and silence the opposition.
+
+First they stole votes. Now they want to steal the map. If they succeed, elections will be decided before a single vote is cast. It will be the death of democracy in India.&mdash; Rahul Gandhi (@RahulGandhi) November 29, 2026  In the press meet following the DMK and INDIA bloc leaders’ meeting, M.
+
+K. Stalin said, “It is our stand that if the bill is defeated, we will lose the minimum protection for Tamil Nadu. Southern states, including Tamil Nadu, will be betrayed in the Delimitation Commission to be constituted in January 2027. No one can prevent it, and it would become inevitable.
+
+It is the provision of the Constitution. We do not have the political power or two-thirds majority to change it.”  Why Delimitation Bill failed to pass in Parliament in April 2026 Why Delimitation Bill failed to pass in Parliament in April 2026 Why the Delimitation Bill failed in Parliament in April 2026 and how the political arithmetic changed since then; here’s what to know Why Delimitation Bill failed to pass in Parliament in April 2026 storyline 1 The Union Cabinet has approved the Constitution Amendment Bill providing a proportionate increase of 50% seats across all States.
+
+This ratio will continue for 25 years till it changes according to the population in the Census after 2051. Expanding the Lok Sabha to 850 seats gives the BJP the power to redraw India’s electoral map in its favour. This power will be extremely damaging not just to the Indian nation but especially to South India and Tamil Nadu in particular.
+
+We requested Brother Stalin, who is a staunch defender of Tamil culture, to protect Tamil Nadu and ensure the BJP’s nefarious design is not implemented. It’s not just a few seats. Every single constituency will be redrawn. And who will draw it? A Delimitation Commission that includes Gyanesh Kumar, who has been caught helping the BJP steal votes.
+
+Assam and Jammu &amp; Kashmir have already seen what this looks like - boundaries cut to break communities and silence the opposition. First they stole votes. Now they want to steal the map. If they succeed, elections will be decided before a single vote is cast. It will be the death of democracy in India.&mdash; Rahul Gandhi (@RahulGandhi) November 29, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 297,
+    title: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    slug: `politics-breaking-report-81975-297-2026`,
+    original_title: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:10Z`,
+    updated_at: `2026-11-29T21:53:10Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cq2d9n1032gdo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-81975-297-2026.jpg`,
+    image_alt: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.`,
+    content: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.
+
+संसदीय कार्य मंत्री किरण रिजिजू ने घोषणा की है कि संसद का विशेष सत्र 30 नवंबर से 3 दिसंबर के बीच आयोजित किया जाएगा. दूसरी ओर देश में राजनीतिक समीकरण तेज़ी से बदल रहे हैं.
+
+डीएमके, बीआरएस और एनसीपी (शरद पवार) ने ऐसे संकेत दिए हैं कि वे केंद्र द्वारा लाए जा रहे परिसीमन विधेयक का समर्थन करेंगे. जबकि स्टालिन और शरद पवार को माने में इंडिया के शीर्ष नेता जुट गए हैं.
+
+27 नवंबर को हुई केंद्रीय मंत्रिमंडल की बैठक में महत्वपूर्ण फैसले लिए गए. द हिंदू की रिपोर्ट के अनुसार, संविधान (132वां संशोधन) विधेयक, 2026 को मंज़ूरी दे दी गई है.
+
+राजनीतिक गलियारों में ऐसी चर्चा है कि संसद के विशेष सत्र में विधेयक पेश करने के उद्देश्य से ही केंद्रीय मंत्रिमंडल ने यह निर्णय लिया है.
+
+केंद्रीय मंत्रिमंडल द्वारा मंजूर किए गए 132वें संविधान संशोधन विधेयक-2026 के अनुसार, देश में लोकसभा सीटों की अधिकतम संख्या 850 और किसी राज्य की विधानसभा में सीटों की अधिकतम संख्या 650 से अधिक नहीं हो सकती.
+
+महिलाओं को विधानमंडलों में 33 प्रतिशत आरक्षण देने वाले विधेयक के अनुच्छेद 334 (ए) में संशोधन करने वाला विधेयक भी केंद्र ने प्रस्तावित किया है.
+
+केंद्रीय कानून मंत्री अर्जुन राम मेघवाल ने एक बयान में कहा कि विधेयक में राज्यों और केंद्र शासित प्रदेशों में लोकसभा और विधानसभा सीटों की संख्या में 50 प्रतिशत तक बढ़ोतरी का प्रस्ताव किया गया है.
+
+हैदराबाद सेंट्रल यूनिवर्सिटी में राजनीति विज्ञान के प्रोफेसर ई. वेंकटेशु ने बीबीसी से कहा कि केंद्र परिसीमन विधेयक को महिला आरक्षण से जोड़कर 2029 के आम चुनावों से ही इसे लागू करने के लिए रणनीतिक कदम उठा रहा है.
+
+उन्होंने कहा, "अगर महिलाओं के लिए 33 प्रतिशत सीटें आरक्षित करनी हैं, तो उन्हें मौजूदा 543 सीटों में ही देना होगा. ऐसा करने पर पुरुषों के अवसर कम हो जाएंगे. पहले से मौजूद कई सांसद अपनी मौजूदा सीटें खो सकते हैं. उनका प्रतिनिधित्व कम न हो, इसके लिए सीटों की संख्या बढ़ाने का विचार केंद्र का प्रतीत होता है."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+केंद्रीय मंत्री अर्जुन मेघवाल ने एक ट्वीट में बताया कि केंद्र सरकार के प्रस्ताव के अनुसार, राज्यों की मौजूदा सीटों में 50 प्रतिशत बढ़ोतरी होने पर लोकसभा निर्वाचन क्षेत्रों की संख्या बढ़कर 816 हो जाएगी.
+
+केंद्र सरकार 2026 के बाद होने वाली पहली जनगणना तक निर्वाचन क्षेत्रों के परिसीमन पर रोक लगाने वाले संविधान के अनुच्छेद 81(3)(i) में संशोधन करने जा रही है.
+
+नए विधेयक के जरिए 2051 के बाद होने वाली पहली जनगणना के आंकड़े प्रकाशित होने तक लोकसभा सीटों के परिसीमन पर 'फ्रीज़' लगाया जाएगा.
+
+साथ ही, राज्यों और केंद्र शासित प्रदेशों की विधानसभा सीटों के परिसीमन से संबंधित मौजूदा '2001 की जनगणना के आधार' वाले प्रावधान को बदलकर, 132वें संविधान संशोधन विधेयक के लागू होने के समय उपलब्ध जनगणना के आंकड़ों के आधार पर सीटों का परिसीमन करने की व्यवस्था भी इस विधेयक में की जाएगी.
+
+हालांकि, प्रोफे़सर ई. वेंकटेशु का कहना है कि 2051 तक सीटों को फ्रीज़ करना उचित निर्णय नहीं है.
+
+उन्होंने कहा, "संविधान के अनुच्छेद 81 और 82 के अनुसार हर जनगणना के बाद निर्वाचन क्षेत्रों का परिसीमन होना चाहिए. लेकिन पिछले 50 वर्षों से निर्वाचन क्षेत्रों का परिसीमन नहीं हुआ है. अब सीटें बढ़ाई भी जाती हैं, तो भी उन्हें अगले 25 वर्षों तक फ्रीज़ करने का प्रस्ताव दिखाई देता है. यह देश की राजनीतिक तस्वीर के लिए अच्छा नहीं है."
+
+### उत्तर भारत की तुलना में दक्षिण भारत में बढ़ोतरी इस तरह
+
+दक्षिण भारत के राज्यों में वर्तमान 129 सीटों की संख्या बढ़कर 195 हो जाएगी.
+
+केंद्र सरकार का कहना है कि मौजूदा सीटों के हिसाब से इनकी हिस्सेदारी 23.76 प्रतिशत है, जो सीटें बढ़ने के बाद 23.90 प्रतिशत हो जाएगी.
+
+उत्तर और मध्य भारत के दस राज्यों की सीटों की संख्या वर्तमान 231 से बढ़कर 349 हो जाएगी.
+
+उत्तर प्रदेश, मध्य प्रदेश, बिहार, राजस्थान, पंजाब, हरियाणा, झारखंड, छत्तीसगढ़, उत्तराखंड और हिमाचल प्रदेश, इन दस राज्यों में लोकसभा की कुल 231 सीटें हैं, जो बढ़कर 349 हो जाएंगी.
+
+वर्तमान में 543 लोकसभा सीटों में इन राज्यों की हिस्सेदारी 42.54 प्रतिशत है. यदि लोकसभा की कुल सीटें बढ़कर 816 हो जाती हैं और इन राज्यों की सीटें 349 तक पहुंचती हैं, तो संसद में इनकी हिस्सेदारी मामूली बढ़कर 42.77 प्रतिशत हो जाएगी.
+
+### दक्षिण भारत में सीटें इस तरह बदलेंगी
+
+दक्षिण भारत के राज्यों के रूप में पहचाने जाने वाले तमिलनाडु, कर्नाटक, आंध्र प्रदेश, केरल और तेलंगाना में वर्तमान में 129 लोकसभा सीटें हैं. इनमें 50 प्रतिशत की वृद्धि होने पर यह संख्या 195 तक पहुंच जाएगी. यानी लगभग 66 अतिरिक्त सीटें बढ़ सकती हैं.
+
+तेलुगु राज्यों की बात करें तो आंध्र प्रदेश में फिलहाल 25 लोकसभा सीटें हैं. इनमें 50 प्रतिशत वृद्धि होने पर 13 सीटें बढ़कर कुल संख्या 38 तक पहुंच सकती है.
+
+विधानसभा सीटों की बात करें तो आंध्र प्रदेश में 175 सीटें हैं. यदि इनकी संख्या 50 प्रतिशत बढ़ाई जाती है तो 88 सीटें बढ़कर कुल संख्या 263 तक पहुंच सकती है.
+
+तेलंगाना में 17 लोकसभा सीटें हैं. यहां 9 सीटें बढ़कर कुल संख्या 26 तक पहुंच सकती है. वहीं विधानसभा सीटों की बात करें तो यहां 119 सीटें हैं. 50 प्रतिशत वृद्धि होने पर इनकी संख्या 179 तक पहुंच सकती है.
+
+हालांकि, विधानसभा सीटों की संख्या को लेकर केंद्र की ओर से कोई आधिकारिक जानकारी नहीं दी गई है.
+
+ऐसे में अगर 2011 की जनगणना के आधार पर सीमाएं तय की जाती हैं, तो क्या परिसीमन पुराने संयुक्त ज़िलों के आधार पर होगा या नए ज़िलों के अनुसार किया जाएगा, इस पर अभी तस्वीर स्पष्ट नहीं है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cq2d9n1032gdo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    summary_hi: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.`,
+    content_hi: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.
+
+संसदीय कार्य मंत्री किरण रिजिजू ने घोषणा की है कि संसद का विशेष सत्र 30 नवंबर से 3 दिसंबर के बीच आयोजित किया जाएगा. दूसरी ओर देश में राजनीतिक समीकरण तेज़ी से बदल रहे हैं.
+
+डीएमके, बीआरएस और एनसीपी (शरद पवार) ने ऐसे संकेत दिए हैं कि वे केंद्र द्वारा लाए जा रहे परिसीमन विधेयक का समर्थन करेंगे. जबकि स्टालिन और शरद पवार को माने में इंडिया के शीर्ष नेता जुट गए हैं.
+
+27 नवंबर को हुई केंद्रीय मंत्रिमंडल की बैठक में महत्वपूर्ण फैसले लिए गए. द हिंदू की रिपोर्ट के अनुसार, संविधान (132वां संशोधन) विधेयक, 2026 को मंज़ूरी दे दी गई है.
+
+राजनीतिक गलियारों में ऐसी चर्चा है कि संसद के विशेष सत्र में विधेयक पेश करने के उद्देश्य से ही केंद्रीय मंत्रिमंडल ने यह निर्णय लिया है.
+
+केंद्रीय मंत्रिमंडल द्वारा मंजूर किए गए 132वें संविधान संशोधन विधेयक-2026 के अनुसार, देश में लोकसभा सीटों की अधिकतम संख्या 850 और किसी राज्य की विधानसभा में सीटों की अधिकतम संख्या 650 से अधिक नहीं हो सकती.
+
+महिलाओं को विधानमंडलों में 33 प्रतिशत आरक्षण देने वाले विधेयक के अनुच्छेद 334 (ए) में संशोधन करने वाला विधेयक भी केंद्र ने प्रस्तावित किया है.
+
+केंद्रीय कानून मंत्री अर्जुन राम मेघवाल ने एक बयान में कहा कि विधेयक में राज्यों और केंद्र शासित प्रदेशों में लोकसभा और विधानसभा सीटों की संख्या में 50 प्रतिशत तक बढ़ोतरी का प्रस्ताव किया गया है.
+
+हैदराबाद सेंट्रल यूनिवर्सिटी में राजनीति विज्ञान के प्रोफेसर ई. वेंकटेशु ने बीबीसी से कहा कि केंद्र परिसीमन विधेयक को महिला आरक्षण से जोड़कर 2029 के आम चुनावों से ही इसे लागू करने के लिए रणनीतिक कदम उठा रहा है.
+
+उन्होंने कहा, "अगर महिलाओं के लिए 33 प्रतिशत सीटें आरक्षित करनी हैं, तो उन्हें मौजूदा 543 सीटों में ही देना होगा. ऐसा करने पर पुरुषों के अवसर कम हो जाएंगे. पहले से मौजूद कई सांसद अपनी मौजूदा सीटें खो सकते हैं. उनका प्रतिनिधित्व कम न हो, इसके लिए सीटों की संख्या बढ़ाने का विचार केंद्र का प्रतीत होता है."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+केंद्रीय मंत्री अर्जुन मेघवाल ने एक ट्वीट में बताया कि केंद्र सरकार के प्रस्ताव के अनुसार, राज्यों की मौजूदा सीटों में 50 प्रतिशत बढ़ोतरी होने पर लोकसभा निर्वाचन क्षेत्रों की संख्या बढ़कर 816 हो जाएगी.
+
+केंद्र सरकार 2026 के बाद होने वाली पहली जनगणना तक निर्वाचन क्षेत्रों के परिसीमन पर रोक लगाने वाले संविधान के अनुच्छेद 81(3)(i) में संशोधन करने जा रही है.
+
+नए विधेयक के जरिए 2051 के बाद होने वाली पहली जनगणना के आंकड़े प्रकाशित होने तक लोकसभा सीटों के परिसीमन पर 'फ्रीज़' लगाया जाएगा.
+
+साथ ही, राज्यों और केंद्र शासित प्रदेशों की विधानसभा सीटों के परिसीमन से संबंधित मौजूदा '2001 की जनगणना के आधार' वाले प्रावधान को बदलकर, 132वें संविधान संशोधन विधेयक के लागू होने के समय उपलब्ध जनगणना के आंकड़ों के आधार पर सीटों का परिसीमन करने की व्यवस्था भी इस विधेयक में की जाएगी.
+
+हालांकि, प्रोफे़सर ई. वेंकटेशु का कहना है कि 2051 तक सीटों को फ्रीज़ करना उचित निर्णय नहीं है.
+
+उन्होंने कहा, "संविधान के अनुच्छेद 81 और 82 के अनुसार हर जनगणना के बाद निर्वाचन क्षेत्रों का परिसीमन होना चाहिए. लेकिन पिछले 50 वर्षों से निर्वाचन क्षेत्रों का परिसीमन नहीं हुआ है. अब सीटें बढ़ाई भी जाती हैं, तो भी उन्हें अगले 25 वर्षों तक फ्रीज़ करने का प्रस्ताव दिखाई देता है. यह देश की राजनीतिक तस्वीर के लिए अच्छा नहीं है."
+
+### उत्तर भारत की तुलना में दक्षिण भारत में बढ़ोतरी इस तरह
+
+दक्षिण भारत के राज्यों में वर्तमान 129 सीटों की संख्या बढ़कर 195 हो जाएगी.
+
+केंद्र सरकार का कहना है कि मौजूदा सीटों के हिसाब से इनकी हिस्सेदारी 23.76 प्रतिशत है, जो सीटें बढ़ने के बाद 23.90 प्रतिशत हो जाएगी.
+
+उत्तर और मध्य भारत के दस राज्यों की सीटों की संख्या वर्तमान 231 से बढ़कर 349 हो जाएगी.
+
+उत्तर प्रदेश, मध्य प्रदेश, बिहार, राजस्थान, पंजाब, हरियाणा, झारखंड, छत्तीसगढ़, उत्तराखंड और हिमाचल प्रदेश, इन दस राज्यों में लोकसभा की कुल 231 सीटें हैं, जो बढ़कर 349 हो जाएंगी.
+
+वर्तमान में 543 लोकसभा सीटों में इन राज्यों की हिस्सेदारी 42.54 प्रतिशत है. यदि लोकसभा की कुल सीटें बढ़कर 816 हो जाती हैं और इन राज्यों की सीटें 349 तक पहुंचती हैं, तो संसद में इनकी हिस्सेदारी मामूली बढ़कर 42.77 प्रतिशत हो जाएगी.
+
+### दक्षिण भारत में सीटें इस तरह बदलेंगी
+
+दक्षिण भारत के राज्यों के रूप में पहचाने जाने वाले तमिलनाडु, कर्नाटक, आंध्र प्रदेश, केरल और तेलंगाना में वर्तमान में 129 लोकसभा सीटें हैं. इनमें 50 प्रतिशत की वृद्धि होने पर यह संख्या 195 तक पहुंच जाएगी. यानी लगभग 66 अतिरिक्त सीटें बढ़ सकती हैं.
+
+तेलुगु राज्यों की बात करें तो आंध्र प्रदेश में फिलहाल 25 लोकसभा सीटें हैं. इनमें 50 प्रतिशत वृद्धि होने पर 13 सीटें बढ़कर कुल संख्या 38 तक पहुंच सकती है.
+
+विधानसभा सीटों की बात करें तो आंध्र प्रदेश में 175 सीटें हैं. यदि इनकी संख्या 50 प्रतिशत बढ़ाई जाती है तो 88 सीटें बढ़कर कुल संख्या 263 तक पहुंच सकती है.
+
+तेलंगाना में 17 लोकसभा सीटें हैं. यहां 9 सीटें बढ़कर कुल संख्या 26 तक पहुंच सकती है. वहीं विधानसभा सीटों की बात करें तो यहां 119 सीटें हैं. 50 प्रतिशत वृद्धि होने पर इनकी संख्या 179 तक पहुंच सकती है.
+
+हालांकि, विधानसभा सीटों की संख्या को लेकर केंद्र की ओर से कोई आधिकारिक जानकारी नहीं दी गई है.
+
+ऐसे में अगर 2011 की जनगणना के आधार पर सीमाएं तय की जाती हैं, तो क्या परिसीमन पुराने संयुक्त ज़िलों के आधार पर होगा या नए ज़िलों के अनुसार किया जाएगा, इस पर अभी तस्वीर स्पष्ट नहीं है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cq2d9n1032gdo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 298,
+    title: `Tata Steel-APL Apollo: Reading Between The Deal Lines - BusinessLine`,
+    slug: `tata-steel-apl-apollo-reading-between-the-deal-lines-businessline-2026`,
+    original_title: `Tata Steel-APL Apollo: Reading Between The Deal Lines - BusinessLine`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `9 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:12Z`,
+    updated_at: `2026-11-29T21:53:12Z`,
+    source_name: `BusinessLine`,
+    source_url: `https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/tata-steel-apl-apollo-reading-between-the-deal-lines/article71751425.ece`,
+    source_courtesy: `Source: BusinessLine`,
+    image_url: `/images/articles/tata-steel-apl-apollo-reading-between-the-deal-lines-businessline-2026.webp`,
+    image_alt: `Tata Steel-APL Apollo: Reading Between The Deal Lines - BusinessLine`,
+    image_courtesy: `Image: BusinessLine (External Source Attribution)`,
+    image_photographer: `BusinessLine`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `bl. research bureau APL Apollo (APL) and Tata Steel intend to join hands tocombine forces and build one of the largest downstream steel companiescompany in the next few years. The growth ambition, though, has run into a volley of questions `,
+    content: `bl. research bureau APL Apollo (APL) and Tata Steel intend to join hands tocombine forces and build one of the largest downstream steel companiescompany in the next few years. The growth ambition, though, has run into a volley of questions from investors and commentators alike! And and now, even the regulator SEBI is examining the deal to protect minority shareholders.
+
+Though the deal can be examined from different angles, Of the several angles to examine the deal, we focus on look at the primary concern: the cost incurred paid by APL’s non-promoter investors throughin the form of earnings dilution, and a relatively-weaker balance sheet overin the next three years consequentlyas a consequence of the deal.
+
+While news reports of SEBI evaluating the deal terms and Tata Steel’s willingness to relook the same are positive developments, uncertainties remain as they do not reduce or remove investor concerns for now — the what and how of the potential changes remain in the realm of speculation.
+
+Reports have now emerged that the timeline to file the public statement for the open offer has been extended to December 8 (from December 1 earlier), as Tata Steel may revise the terms of the deal. The news that SEBI is looking at the terms of the deal and Tata Steel being open to relooking at the deal terms are positive, but do not remove the huge uncertainty for now.
+
+The timeline to file the public statement for the open offer has been extended to December 8 (from December 1 earlier), as Tata Steel may revise the terms of the deal. The wWhat and how of the potential any changes remain in the realm of speculation. That said, putting these concerns aside, here is a detailed look at the deal’s fundamentals and what they mean for APL Apollo’s non-promoter shareholders.
+
+However, keeping all this apart, here is a detailed analysis on the fundamentals of the deal as things stand today and how it will impact the non-promoter shareholders of APL Apollo. Combining forces The deal rationalerational for Tata Steel is to have a strong downstream presence, offsettingwhich offsets the commodity-related volatility found in upstream steel manufacturing.
+
+On the other hand, APL Apollo hopes For APL Apollo, the rationalerational is to attain significant size with strong backend supply-chain linkages. The deal involves three prominent legs. * In order of prominence, Sanjay Gupta, the promoter of APL Apollo, and other promoter entities — holding around 28 per cent of APL shares prior to the deal — will sell around 26.4 per cent of theirof stake to Tata Steel for a total consideration of ₹15,511 crores at a price of ₹2,100 per share.
+
+While a 9.9 per cent stake has been sold to Tata Steel, and two moreother tranches are pending, remaining which will be executed based on regulatory approvals, including the Competition Commission of India and others. A mandatory open offer will follow, wherein Tata Steel will offer to purchase 26 per cent stake from open market at a price of ₹2,300.
+
+* Secondly, and more pertinently, APL, – the company, will acquire Tata Steel’s tubes and colour-coated businessess for a consideration of ₹28,000 crore. This includes a total of 2.5-mtpa capacity, consisting of 1.7-mtpa tubes (₹11,700 crores) and 0.8-mtpa Tata Steel Colours for ₹16,300 crores.
+
+For comparison, APL has a consolidated capacity of 5 mtpa and was valued at ₹59,000 crores on November 20last Friday compared to ₹42,000 now. It is important to note there that the boards of both companies approved this part of the deal (on November 22) before the deal on Tata Steel buying promoter’s stake (November 23), thereby legally avoiding SEBI rules relating to related party transactions (check SimplyPut on Safe Investing page (**link to be given) for more).
+
+Both entities manufacture steel tubes and colour-coated sheets (pre-painted steel products to avoid rusting) as downstream value-added steel products used in construction and infrastructure industries. https://www.thehindubusinessline.com/portfolio/minority-shareholder-rights-india-sebi-related-party-transactions-proxy-advisory/article71753964.ece * Thirdly, and which remains a little abstract currently, is the financing part.
+
+APL Apollo reported an EBITDA of around ₹1,800 crore in FY26. To facilitate the acquisition consideration of ₹28,000 crore, APL is expected to utilisze bridge financing initially. In the next 12 months, and this is as per statements from the Tata Steel’s management, APL will be capitaliszed by Tata Steel to reduce the debt to around 2.5 times net debt to EBITDA — which is expected to assuage should take care of minority shareholder concerns.
+
+A net-debt to EBITDA below 3 times (post capitalisation) can be considered a comfortable zone, compared to the abnormally-high 8 times now. However, till this capitaliszation is completed, the net-debt to EBITDA (based on current deal terms) will remain abnormally high at around 8 times.
+
+However, there is also athe fourth element, relevant to investors as a related party transaction. The former promoter entity, led by Sanjay Gupta, is expected to set upraise (**??**) a 5-mtpa colour-coated steel capacity, which will be utilised for exclusive contract manufacturing by APL, though not owned by either company.
+
+As shown in the figure, the targetambition of 15.5-mtpa total capacity in the next decade consists of 7.5-mtpa combined capacity, 3-mtpa capacity under development and 5-mtpa capacity via contract manufacturing from the third party. Large dilution APL Apollo has reported a solid growth momentum of around 26-28 per cent net profit CAGR in the last two/five/10 years.
+
+Consensus estimates expected a further 25 per cent growth in FY27 PAT to ₹1,486 crore in FY27 as well. According to our estimates, based on the current deal conditions, the PAT may decline to around ₹200 crore in FY28 due to interest costs. Even as PAT rebounds to ₹2,000 crore in FY29, assuming recapitalisation via equity issuance to bring net debt to EBITDA to 2.5 times, equity dilution may imply a flat EPS growth in FY27-29.
+
+The main assumption for the following analysis relates to business combination in FY28 – April to March to April(**??**), followed by equity raise and partial debt payoff in FY29. At the topline, revenues are expected to increase 75 per cent year-on-yearYoY in FY28, supported by a 60 per cent YoY increase in sales volume (2.5 mtpa from Tata entities added toand 5 mtpa from existing APL capacity) and a 9 per cent increase in blended realisations.
+
+APL’s 5-mtpa capacity was utiliszed at 72-73 per cent (*when?*), which can improve to 75 per cent in FY28. The APL management has mentioned that availability of steel for the company has been an issue. This can improve being a downstream subsidiary of Tata Steel, the largest steel maker in the country.
+
+The 2.1-mtpa sales volume of Tata Steel entities can also improve to 2.2 mtpa, as assumed, or higher. The average realisations of the Tata Steel’s entities in this segment is around ₹90,000 per tonne (FY27 revenue run-rate expected at ₹19,000 crore with 2.1-mtpa sales), This compared to an average of ₹73,000 reported in H1FY27 for APL Apollo (another area of synergy, which will be explained later).
+
+We seeexpect scope for a combined blended realisation of at ₹80,000 per tonne onfor the expected 6-mtpa expected sales volume (for a capacity of 7.5 mtpa), thereby supporting FY28 revenuesfor the revenues in FY28. In FY29, we expect half of the proposed 3-mtpa capacity expansion to add incremental volumes, thus supporting revenues of around ₹58,000 crore or 20 per cent year-on-year growth.In FY29, half of the proposed 3-mtpa capacity expansion should add further volumes to support revenues of around ₹58,000 crores or 20 per cent YoY growth.
+
+On the margin front, APL Apollo reported EBITDA per tonne of ₹5,700 in H1FY27 and Tata Steel entities are expected to report around ₹5,500 per tonne in FY27. We conservatively expect this metric to improve to ₹5,800 per tonne in FY28 and ₹6,000 per tonne in FY29. The modest improvement in margins should be supported further by synergies of the combination.
+
+This implies EBITDA expectation of around ₹3,400 crore in FY28 and ₹4,300 crore in FY29. Current-period margins are buoyed by high steel prices, despite high raw material costs. Both the factors are expected to normalise in the next two years, and thereby remaining largely neutral for margins.
+
+On the margin front, APL Apollo reported EBITDA per tonneton of ₹5,700 in H1FY27 and Tata Steel entities are expected to report around ₹5,500 per tonne in FY27. We conservatively expect this metric to improve to ₹5,800 per tonne in FY28 and to ₹6,000 per tonne in FY29. Current-period margins are buoyed by high steel prices, despite high raw material costs.
+
+The current period margins are buoyed by high steel prices and high raw material costs. Both are expected to normalise in the next two years. The two factors may normalisze in the next two years, and thereby remaining largely neutral for margins. The modest improvement in margins should be supported further by synergies of the combination.
+
+This implies EBITDA expectation of around ₹3,400 crore in FY28 and ₹4,300 crore (crore??) in FY29. Interest cost of ₹2,500 crore (₹28,000-crore debt at 9 per cent for full year) in FY28, along with and Depreciation and Amortiszation of ₹650 crore in FY28 (₹125 crore interest/₹230 crore depreciation in FY26), isare expected to leave a PAT of around ₹200 crore in FY28, assuming a 22 per cent tax rate.
+
+(assumed tax rate of 22 per cent). This implies an upto 85 per cent YoY decline in the first full year of consolidation, primarily owing to interest cost. For FY29, we assume debt repayment through an equity fundraise, which is expected to bring down net debt at 2.5 times of EBITDA or about ₹10,000 crore; consequently, interest costs are expected to come down to ₹900 crore from ₹2,500 crore.
+
+The following year —i.e, FY29, we have assumed debt repayment (assumption here is that company issues equity to raise funds) leaving net debt at 2.5 times of EBITDA or ₹10,000 crore of debt, and interest cost reduces to ₹900 crore from ₹2,500 crore. Based on this assumption, the PAT is likely to jump 10-fold to ₹2,000 crore.
+
+However, an equity fundraise of ₹18,000 crore (the structure and timing of which is yet to be announced by the company, and may be different from our assumption) would increase outstanding shares from the current 28 crore to 40 crore (assuming equity raised at around ₹1,500), thereby implying that EPS could see a flat growth from FY27 to FY29.
+
+Following this assumption, the PAT jumps 10-fold to ₹2,000 crore. But raising ₹18,000 through equity issuance (final form and time not announced by company, and may vary), will increase shares outstanding from around 28 crores now to 40 crore, and implying a flat EPS growth from FY27 to FY29.
+
+Flat earnings growth till FY29 could weigh on investor sentiment, and cloud This period of flat earnings growth till FY29 is an overhang for investors, clouding prospects of synergies from the three-legged deal. Synergy assumptions It is important to note here It can be inferred from that APL Apollo has a lower-premium portfolio with a better cost structure compared to the Tata Steel entities: though APL Apollo’s average realisations are of around ₹73,000, they support supporting an EBITDA per tonne of ₹5,700, compared with  for APL Apollo compared to ₹90,000/₹5,500 for the Tata Steel entities.
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/tata-steel-apl-apollo-reading-between-the-deal-lines/article71751425.ece)`,
+    title_en: `Tata Steel-APL Apollo: Reading Between The Deal Lines - BusinessLine`,
+    summary_en: `bl. research bureau APL Apollo (APL) and Tata Steel intend to join hands tocombine forces and build one of the largest downstream steel companiescompany in the next few years. The growth ambition, though, has run into a volley of questions `,
+    content_en: `bl. research bureau APL Apollo (APL) and Tata Steel intend to join hands tocombine forces and build one of the largest downstream steel companiescompany in the next few years. The growth ambition, though, has run into a volley of questions from investors and commentators alike! And and now, even the regulator SEBI is examining the deal to protect minority shareholders.
+
+Though the deal can be examined from different angles, Of the several angles to examine the deal, we focus on look at the primary concern: the cost incurred paid by APL’s non-promoter investors throughin the form of earnings dilution, and a relatively-weaker balance sheet overin the next three years consequentlyas a consequence of the deal.
+
+While news reports of SEBI evaluating the deal terms and Tata Steel’s willingness to relook the same are positive developments, uncertainties remain as they do not reduce or remove investor concerns for now — the what and how of the potential changes remain in the realm of speculation.
+
+Reports have now emerged that the timeline to file the public statement for the open offer has been extended to December 8 (from December 1 earlier), as Tata Steel may revise the terms of the deal. The news that SEBI is looking at the terms of the deal and Tata Steel being open to relooking at the deal terms are positive, but do not remove the huge uncertainty for now.
+
+The timeline to file the public statement for the open offer has been extended to December 8 (from December 1 earlier), as Tata Steel may revise the terms of the deal. The wWhat and how of the potential any changes remain in the realm of speculation. That said, putting these concerns aside, here is a detailed look at the deal’s fundamentals and what they mean for APL Apollo’s non-promoter shareholders.
+
+However, keeping all this apart, here is a detailed analysis on the fundamentals of the deal as things stand today and how it will impact the non-promoter shareholders of APL Apollo. Combining forces The deal rationalerational for Tata Steel is to have a strong downstream presence, offsettingwhich offsets the commodity-related volatility found in upstream steel manufacturing.
+
+On the other hand, APL Apollo hopes For APL Apollo, the rationalerational is to attain significant size with strong backend supply-chain linkages. The deal involves three prominent legs. * In order of prominence, Sanjay Gupta, the promoter of APL Apollo, and other promoter entities — holding around 28 per cent of APL shares prior to the deal — will sell around 26.4 per cent of theirof stake to Tata Steel for a total consideration of ₹15,511 crores at a price of ₹2,100 per share.
+
+While a 9.9 per cent stake has been sold to Tata Steel, and two moreother tranches are pending, remaining which will be executed based on regulatory approvals, including the Competition Commission of India and others. A mandatory open offer will follow, wherein Tata Steel will offer to purchase 26 per cent stake from open market at a price of ₹2,300.
+
+* Secondly, and more pertinently, APL, – the company, will acquire Tata Steel’s tubes and colour-coated businessess for a consideration of ₹28,000 crore. This includes a total of 2.5-mtpa capacity, consisting of 1.7-mtpa tubes (₹11,700 crores) and 0.8-mtpa Tata Steel Colours for ₹16,300 crores.
+
+For comparison, APL has a consolidated capacity of 5 mtpa and was valued at ₹59,000 crores on November 20last Friday compared to ₹42,000 now. It is important to note there that the boards of both companies approved this part of the deal (on November 22) before the deal on Tata Steel buying promoter’s stake (November 23), thereby legally avoiding SEBI rules relating to related party transactions (check SimplyPut on Safe Investing page (**link to be given) for more).
+
+Both entities manufacture steel tubes and colour-coated sheets (pre-painted steel products to avoid rusting) as downstream value-added steel products used in construction and infrastructure industries. https://www.thehindubusinessline.com/portfolio/minority-shareholder-rights-india-sebi-related-party-transactions-proxy-advisory/article71753964.ece * Thirdly, and which remains a little abstract currently, is the financing part.
+
+APL Apollo reported an EBITDA of around ₹1,800 crore in FY26. To facilitate the acquisition consideration of ₹28,000 crore, APL is expected to utilisze bridge financing initially. In the next 12 months, and this is as per statements from the Tata Steel’s management, APL will be capitaliszed by Tata Steel to reduce the debt to around 2.5 times net debt to EBITDA — which is expected to assuage should take care of minority shareholder concerns.
+
+A net-debt to EBITDA below 3 times (post capitalisation) can be considered a comfortable zone, compared to the abnormally-high 8 times now. However, till this capitaliszation is completed, the net-debt to EBITDA (based on current deal terms) will remain abnormally high at around 8 times.
+
+However, there is also athe fourth element, relevant to investors as a related party transaction. The former promoter entity, led by Sanjay Gupta, is expected to set upraise (**??**) a 5-mtpa colour-coated steel capacity, which will be utilised for exclusive contract manufacturing by APL, though not owned by either company.
+
+As shown in the figure, the targetambition of 15.5-mtpa total capacity in the next decade consists of 7.5-mtpa combined capacity, 3-mtpa capacity under development and 5-mtpa capacity via contract manufacturing from the third party. Large dilution APL Apollo has reported a solid growth momentum of around 26-28 per cent net profit CAGR in the last two/five/10 years.
+
+Consensus estimates expected a further 25 per cent growth in FY27 PAT to ₹1,486 crore in FY27 as well. According to our estimates, based on the current deal conditions, the PAT may decline to around ₹200 crore in FY28 due to interest costs. Even as PAT rebounds to ₹2,000 crore in FY29, assuming recapitalisation via equity issuance to bring net debt to EBITDA to 2.5 times, equity dilution may imply a flat EPS growth in FY27-29.
+
+The main assumption for the following analysis relates to business combination in FY28 – April to March to April(**??**), followed by equity raise and partial debt payoff in FY29. At the topline, revenues are expected to increase 75 per cent year-on-yearYoY in FY28, supported by a 60 per cent YoY increase in sales volume (2.5 mtpa from Tata entities added toand 5 mtpa from existing APL capacity) and a 9 per cent increase in blended realisations.
+
+APL’s 5-mtpa capacity was utiliszed at 72-73 per cent (*when?*), which can improve to 75 per cent in FY28. The APL management has mentioned that availability of steel for the company has been an issue. This can improve being a downstream subsidiary of Tata Steel, the largest steel maker in the country.
+
+The 2.1-mtpa sales volume of Tata Steel entities can also improve to 2.2 mtpa, as assumed, or higher. The average realisations of the Tata Steel’s entities in this segment is around ₹90,000 per tonne (FY27 revenue run-rate expected at ₹19,000 crore with 2.1-mtpa sales), This compared to an average of ₹73,000 reported in H1FY27 for APL Apollo (another area of synergy, which will be explained later).
+
+We seeexpect scope for a combined blended realisation of at ₹80,000 per tonne onfor the expected 6-mtpa expected sales volume (for a capacity of 7.5 mtpa), thereby supporting FY28 revenuesfor the revenues in FY28. In FY29, we expect half of the proposed 3-mtpa capacity expansion to add incremental volumes, thus supporting revenues of around ₹58,000 crore or 20 per cent year-on-year growth.In FY29, half of the proposed 3-mtpa capacity expansion should add further volumes to support revenues of around ₹58,000 crores or 20 per cent YoY growth.
+
+On the margin front, APL Apollo reported EBITDA per tonne of ₹5,700 in H1FY27 and Tata Steel entities are expected to report around ₹5,500 per tonne in FY27. We conservatively expect this metric to improve to ₹5,800 per tonne in FY28 and ₹6,000 per tonne in FY29. The modest improvement in margins should be supported further by synergies of the combination.
+
+This implies EBITDA expectation of around ₹3,400 crore in FY28 and ₹4,300 crore in FY29. Current-period margins are buoyed by high steel prices, despite high raw material costs. Both the factors are expected to normalise in the next two years, and thereby remaining largely neutral for margins.
+
+On the margin front, APL Apollo reported EBITDA per tonneton of ₹5,700 in H1FY27 and Tata Steel entities are expected to report around ₹5,500 per tonne in FY27. We conservatively expect this metric to improve to ₹5,800 per tonne in FY28 and to ₹6,000 per tonne in FY29. Current-period margins are buoyed by high steel prices, despite high raw material costs.
+
+The current period margins are buoyed by high steel prices and high raw material costs. Both are expected to normalise in the next two years. The two factors may normalisze in the next two years, and thereby remaining largely neutral for margins. The modest improvement in margins should be supported further by synergies of the combination.
+
+This implies EBITDA expectation of around ₹3,400 crore in FY28 and ₹4,300 crore (crore??) in FY29. Interest cost of ₹2,500 crore (₹28,000-crore debt at 9 per cent for full year) in FY28, along with and Depreciation and Amortiszation of ₹650 crore in FY28 (₹125 crore interest/₹230 crore depreciation in FY26), isare expected to leave a PAT of around ₹200 crore in FY28, assuming a 22 per cent tax rate.
+
+(assumed tax rate of 22 per cent). This implies an upto 85 per cent YoY decline in the first full year of consolidation, primarily owing to interest cost. For FY29, we assume debt repayment through an equity fundraise, which is expected to bring down net debt at 2.5 times of EBITDA or about ₹10,000 crore; consequently, interest costs are expected to come down to ₹900 crore from ₹2,500 crore.
+
+The following year —i.e, FY29, we have assumed debt repayment (assumption here is that company issues equity to raise funds) leaving net debt at 2.5 times of EBITDA or ₹10,000 crore of debt, and interest cost reduces to ₹900 crore from ₹2,500 crore. Based on this assumption, the PAT is likely to jump 10-fold to ₹2,000 crore.
+
+However, an equity fundraise of ₹18,000 crore (the structure and timing of which is yet to be announced by the company, and may be different from our assumption) would increase outstanding shares from the current 28 crore to 40 crore (assuming equity raised at around ₹1,500), thereby implying that EPS could see a flat growth from FY27 to FY29.
+
+Following this assumption, the PAT jumps 10-fold to ₹2,000 crore. But raising ₹18,000 through equity issuance (final form and time not announced by company, and may vary), will increase shares outstanding from around 28 crores now to 40 crore, and implying a flat EPS growth from FY27 to FY29.
+
+Flat earnings growth till FY29 could weigh on investor sentiment, and cloud This period of flat earnings growth till FY29 is an overhang for investors, clouding prospects of synergies from the three-legged deal. Synergy assumptions It is important to note here It can be inferred from that APL Apollo has a lower-premium portfolio with a better cost structure compared to the Tata Steel entities: though APL Apollo’s average realisations are of around ₹73,000, they support supporting an EBITDA per tonne of ₹5,700, compared with  for APL Apollo compared to ₹90,000/₹5,500 for the Tata Steel entities.
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/tata-steel-apl-apollo-reading-between-the-deal-lines/article71751425.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BusinessLine.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Tata Steel-APL Apollo: Reading Between The Deal Lines - BusinessLine.`,
+    primary_source: `BusinessLine`,
+  },
+  {
+    id: 299,
+    title: `Share Market Outlook: अगले हफ्ते कैसा रहा शेयर बाजार? ये अहम फैक्टर्स तय करेंगे मार्केट की चाल - Navbharat Live`,
+    slug: `share-market-outlook-navbharat-live-2026`,
+    original_title: `Share Market Outlook: अगले हफ्ते कैसा रहा शेयर बाजार? ये अहम फैक्टर्स तय करेंगे मार्केट की चाल - Navbharat Live`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:14Z`,
+    updated_at: `2026-11-29T21:53:14Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/business/share-market-outlook-next-week-key-factors-nifty-sensex-rbi-mpc-maa19`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/share-market-outlook-navbharat-live-2026.jpg`,
+    image_alt: `Share Market Outlook: अगले हफ्ते कैसा रहा शेयर बाजार? ये अहम फैक्टर्स तय करेंगे मार्केट की चाल - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Highlights:भारतीय शेयर बाजार के लिए अगला हफ्ता काफी महत्वपूर्ण होने वाला है।इस दौरान RBI MPC, PMI और FII के इनफ्लो से बाजार की चाल निर्धारित होगी।सरकार 30 नवंबर को वित्त वर्ष 27 की दूसरी तिमाही के GDP आंकड़े जारी करेगी।.Share Market Outlook`,
+    content: `Highlights:भारतीय शेयर बाजार के लिए अगला हफ्ता काफी महत्वपूर्ण होने वाला है।इस दौरान RBI MPC, PMI और FII के इनफ्लो से बाजार की चाल निर्धारित होगी।सरकार 30 नवंबर को वित्त वर्ष 27 की दूसरी तिमाही के GDP आंकड़े जारी करेगी।.Share Market Outlook: भारतीय शेयर बाजार के लिए अगला हफ्ता काफी महत्वपूर्ण होने वाला है।
+
+इस दौरान आईबीआई एमपीसी, पीएमआई और एफआईआई के इनफ्लो से बाजार की चाल निर्धारित होगी। भारत सरकार की ओर से 30 नवंबर को वित्त वर्ष 27 की दूसरी तिमाही के जीडीपी के आंकड़े जारी किए जाएंगे। इनका सीधा असर भारतीय शेयर बाजार पर पड़ सकता है। वहीं, एक दिसंबर को पीएमआई का डेटा भी जारी किया जाएगा।.RBI MPC बैठक पर रहेगी नजरइसके अलावा, भारतीय रिजर्व बैंक की मौद्रिक नीति कमेटी (आरबीआई-एमपीसी) की बैठक 2 दिसंबर से 4 दिसंबर के बीच होगी।
+
+आखिरी दिन इसके फैसलों का ऐलान गवर्नर संजय मल्होत्रा की ओर से किया जाएगा।विदेशी संस्थागत निवेशकों (एफआईआई) का इनफ्लो भी बाजार के लिए अहम होगा। नवंबर में विदेशी निवेशक शुद्ध खरीदार रहे हैं और 1-27 नवंबर तक के सत्र तक एफआईआई ने इक्विटी में करीब 1.29 लाख करोड़ रुपए का निवेश किया है।.Gold Silver Price: एक हफ्ते में सोना 1.94% और चांदी 1.16% उछली, जानें तेजी की बड़ी वजह.बीते हफ्ते कैसा रहा शेयर बाजार?भारतीय शेयर बाजार के लिए बीता हफ्ता उतार-चढ़ाव वाला रहा।
+
+इस दौरान सेंसेक्स 580.45 अंक या 0.69 प्रतिशत की कमजोरी के साथ 83,339.26 और निफ्टी 193.40 अंक या 0.75 प्रतिशत की कमजोरी के साछ 25,607.20 पर बंद हुआ।मिडकैप और स्मॉलकैप में मिलाजुला कारोबार देखने को मिला। निफ्टी मिडकैप 100 इंडेक्स 184.70 अंक या 0.30 प्रतिशत की कमजोरी के साथ 61,846.30 और निफ्टी स्मॉलकैप 100 इंडेक्स 37.70 अंक या 0.19 प्रतिशत की तेजी के साथ 19,481.30 पर था।.सेक्टोरल इंडेक्स का कैसा रहा हाल?सूचकांकों में निफ्टी आईटी 4.58 प्रतिशत, निफ्टी इंडिया डिफेंस 3.26 प्रतिशत, निफ्टी रियल्टी 2.14 प्रतिशत, निफ्टी फार्मा 2.07 प्रतिशत, निफ्टी हेल्थकेयर 1.65 प्रतिशत, निफ्टी एफएमसीजी 1.39 प्रतिशत और निफ्टी सर्विसेज 0.14 प्रतिशत की मजबूती के साथ बंद हुआ।.8th Pay Pension से कर्मचारियों की सैलरी और पेंशन में तगड़ी बढ़ोतरी; 25,000 की मूल पेंशन पर कैलकुलेशन देखें.दूसरी तरफ निफ्टी मीडिया -4.62 प्रतिशत, निफ्टी पीएसयू बैंक -3.94 प्रतिशत, निफ्टी मेटल -3.20 प्रतिशत, निफ्टी कमोडिटीज -2.38 प्रतिशत, निफ्टी प्राइवेट बैंक -2.34 प्रतिशत और निफ्टी ऑटो -2.04 प्रतिशत की कमजोरी के साथ बंद हुआ।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/share-market-outlook-next-week-key-factors-nifty-sensex-rbi-mpc-maa19)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Share Market Outlook: अगले हफ्ते कैसा रहा शेयर बाजार? ये अहम फैक्टर्स तय करेंगे मार्केट की चाल - Navbharat Live`,
+    summary_hi: `Highlights:भारतीय शेयर बाजार के लिए अगला हफ्ता काफी महत्वपूर्ण होने वाला है।इस दौरान RBI MPC, PMI और FII के इनफ्लो से बाजार की चाल निर्धारित होगी।सरकार 30 नवंबर को वित्त वर्ष 27 की दूसरी तिमाही के GDP आंकड़े जारी करेगी।.Share Market Outlook`,
+    content_hi: `Highlights:भारतीय शेयर बाजार के लिए अगला हफ्ता काफी महत्वपूर्ण होने वाला है।इस दौरान RBI MPC, PMI और FII के इनफ्लो से बाजार की चाल निर्धारित होगी।सरकार 30 नवंबर को वित्त वर्ष 27 की दूसरी तिमाही के GDP आंकड़े जारी करेगी।.Share Market Outlook: भारतीय शेयर बाजार के लिए अगला हफ्ता काफी महत्वपूर्ण होने वाला है।
+
+इस दौरान आईबीआई एमपीसी, पीएमआई और एफआईआई के इनफ्लो से बाजार की चाल निर्धारित होगी। भारत सरकार की ओर से 30 नवंबर को वित्त वर्ष 27 की दूसरी तिमाही के जीडीपी के आंकड़े जारी किए जाएंगे। इनका सीधा असर भारतीय शेयर बाजार पर पड़ सकता है। वहीं, एक दिसंबर को पीएमआई का डेटा भी जारी किया जाएगा।.RBI MPC बैठक पर रहेगी नजरइसके अलावा, भारतीय रिजर्व बैंक की मौद्रिक नीति कमेटी (आरबीआई-एमपीसी) की बैठक 2 दिसंबर से 4 दिसंबर के बीच होगी।
+
+आखिरी दिन इसके फैसलों का ऐलान गवर्नर संजय मल्होत्रा की ओर से किया जाएगा।विदेशी संस्थागत निवेशकों (एफआईआई) का इनफ्लो भी बाजार के लिए अहम होगा। नवंबर में विदेशी निवेशक शुद्ध खरीदार रहे हैं और 1-27 नवंबर तक के सत्र तक एफआईआई ने इक्विटी में करीब 1.29 लाख करोड़ रुपए का निवेश किया है।.Gold Silver Price: एक हफ्ते में सोना 1.94% और चांदी 1.16% उछली, जानें तेजी की बड़ी वजह.बीते हफ्ते कैसा रहा शेयर बाजार?भारतीय शेयर बाजार के लिए बीता हफ्ता उतार-चढ़ाव वाला रहा।
+
+इस दौरान सेंसेक्स 580.45 अंक या 0.69 प्रतिशत की कमजोरी के साथ 83,339.26 और निफ्टी 193.40 अंक या 0.75 प्रतिशत की कमजोरी के साछ 25,607.20 पर बंद हुआ।मिडकैप और स्मॉलकैप में मिलाजुला कारोबार देखने को मिला। निफ्टी मिडकैप 100 इंडेक्स 184.70 अंक या 0.30 प्रतिशत की कमजोरी के साथ 61,846.30 और निफ्टी स्मॉलकैप 100 इंडेक्स 37.70 अंक या 0.19 प्रतिशत की तेजी के साथ 19,481.30 पर था।.सेक्टोरल इंडेक्स का कैसा रहा हाल?सूचकांकों में निफ्टी आईटी 4.58 प्रतिशत, निफ्टी इंडिया डिफेंस 3.26 प्रतिशत, निफ्टी रियल्टी 2.14 प्रतिशत, निफ्टी फार्मा 2.07 प्रतिशत, निफ्टी हेल्थकेयर 1.65 प्रतिशत, निफ्टी एफएमसीजी 1.39 प्रतिशत और निफ्टी सर्विसेज 0.14 प्रतिशत की मजबूती के साथ बंद हुआ।.8th Pay Pension से कर्मचारियों की सैलरी और पेंशन में तगड़ी बढ़ोतरी; 25,000 की मूल पेंशन पर कैलकुलेशन देखें.दूसरी तरफ निफ्टी मीडिया -4.62 प्रतिशत, निफ्टी पीएसयू बैंक -3.94 प्रतिशत, निफ्टी मेटल -3.20 प्रतिशत, निफ्टी कमोडिटीज -2.38 प्रतिशत, निफ्टी प्राइवेट बैंक -2.34 प्रतिशत और निफ्टी ऑटो -2.04 प्रतिशत की कमजोरी के साथ बंद हुआ।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/share-market-outlook-next-week-key-factors-nifty-sensex-rbi-mpc-maa19)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Share Market Outlook: अगले हफ्ते कैसा रहा शेयर बाजार? ये अहम फैक्टर्स तय करेंगे मार्केट की चाल - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 300,
+    title: `Whatever you do with AI, don’t use it to secretly record your dates - TechCrunch`,
+    slug: `whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates-tech-2026`,
+    original_title: `Whatever you do with AI, don’t use it to secretly record your dates - TechCrunch`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:17Z`,
+    updated_at: `2026-11-29T21:53:17Z`,
+    source_name: `TechCrunch`,
+    source_url: `https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/`,
+    source_courtesy: `Source: TechCrunch`,
+    image_url: `/images/articles/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates-tech-2026.jpg`,
+    image_alt: `Whatever you do with AI, don’t use it to secretly record your dates - TechCrunch`,
+    image_courtesy: `Image: TechCrunch (External Source Attribution)`,
+    image_photographer: `TechCrunch`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback.`,
+    content: `A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback.
+
+That’s one of many startling details found in an eye-opening New York Times profile of a man who the story only refers to by his middle name, Kyle. Apparently, Kyle started out by using AI to improve his photos on Hinge — photos he credited with helping him get lots of matches. But then he struggled with getting ghosted after a date or two.
+
+That’s where the secret recordings came in. Kyle recounted that before the dates he was most excited about, he’d place his phone face down on the table, allowing him to conceal the fact that he was recording the conversation using the AI transcription app Granola. (I’ve reached out to Granola for comment.) He’d then upload the transcript to Anthropic’s chatbot Claude and ask for a “post-date intelligence report.”
+
+Some of Claude’s advice isn’t half-bad: After a date where Kyle spoke extensively about peptides, the chatbot told him, “Never mention gray-market anything to a woman in F.D.A. compliance.”
+
+But what about those recordings? Kyle’s dates took place in New York, which is a one-party consent state — so legally speaking, he didn’t need his date’s consent to record. (There are other states where that’s not true .)
+
+Still, as the profile notes, something can be both legal and very creepy. When the reporter told some of Kyle’s dates about the recordings, one was apparently shocked and said, “It’s not OK to record someone without their permission.” Another described recording the dates as “bizarre” — though she was more bothered by his general obsession with AI, declaring she could not “date someone who trusts AI that much.”
+
+Kyle, meanwhile, said he regretted making the recordings. But in October, his dating life hit its biggest road block yet: He was banned from Hinge, with the ban applying to other Match-owned dating apps like Tinder and The League.
+
+A Hinge spokesperson declined to not share the reason for the ban, but it’s unlikely to have been caused by AI usage alone.
+
+When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.
+
+Anthony Ha is TechCrunch’s weekend editor. Previously, he worked as a tech reporter at Adweek, a senior editor at VentureBeat, a local government reporter at the Hollister Free Lance, and vice president of content at a VC firm. He lives in New York City.
+
+You can contact or verify outreach from Anthony by emailing [email protected] .
+
+### Anthropic denies that Claude is ‘trained to sabotage work’
+
+### A month with the iPhone Duo has changed how I use my phone
+
+### Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it
+
+### The canceled Tesla Cybertruck is the fastest-selling used truck in America
+
+### 1Password said hackers broke into its internal systems, but customer passwords are safe
+
+### Figma employee sues, alleging company forced her to confront harassers
+
+### Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes
+
+---
+
+**Original Source:** [TechCrunch](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)`,
+    title_en: `Whatever you do with AI, don’t use it to secretly record your dates - TechCrunch`,
+    summary_en: `A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback.`,
+    content_en: `A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback.
+
+That’s one of many startling details found in an eye-opening New York Times profile of a man who the story only refers to by his middle name, Kyle. Apparently, Kyle started out by using AI to improve his photos on Hinge — photos he credited with helping him get lots of matches. But then he struggled with getting ghosted after a date or two.
+
+That’s where the secret recordings came in. Kyle recounted that before the dates he was most excited about, he’d place his phone face down on the table, allowing him to conceal the fact that he was recording the conversation using the AI transcription app Granola. (I’ve reached out to Granola for comment.) He’d then upload the transcript to Anthropic’s chatbot Claude and ask for a “post-date intelligence report.”
+
+Some of Claude’s advice isn’t half-bad: After a date where Kyle spoke extensively about peptides, the chatbot told him, “Never mention gray-market anything to a woman in F.D.A. compliance.”
+
+But what about those recordings? Kyle’s dates took place in New York, which is a one-party consent state — so legally speaking, he didn’t need his date’s consent to record. (There are other states where that’s not true .)
+
+Still, as the profile notes, something can be both legal and very creepy. When the reporter told some of Kyle’s dates about the recordings, one was apparently shocked and said, “It’s not OK to record someone without their permission.” Another described recording the dates as “bizarre” — though she was more bothered by his general obsession with AI, declaring she could not “date someone who trusts AI that much.”
+
+Kyle, meanwhile, said he regretted making the recordings. But in October, his dating life hit its biggest road block yet: He was banned from Hinge, with the ban applying to other Match-owned dating apps like Tinder and The League.
+
+A Hinge spokesperson declined to not share the reason for the ban, but it’s unlikely to have been caused by AI usage alone.
+
+When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.
+
+Anthony Ha is TechCrunch’s weekend editor. Previously, he worked as a tech reporter at Adweek, a senior editor at VentureBeat, a local government reporter at the Hollister Free Lance, and vice president of content at a VC firm. He lives in New York City.
+
+You can contact or verify outreach from Anthony by emailing [email protected] .
+
+### Anthropic denies that Claude is ‘trained to sabotage work’
+
+### A month with the iPhone Duo has changed how I use my phone
+
+### Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it
+
+### The canceled Tesla Cybertruck is the fastest-selling used truck in America
+
+### 1Password said hackers broke into its internal systems, but customer passwords are safe
+
+### Figma employee sues, alleging company forced her to confront harassers
+
+### Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes
+
+---
+
+**Original Source:** [TechCrunch](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to TechCrunch.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Whatever you do with AI, don’t use it to secretly record your dates - TechCrunch.`,
+    primary_source: `TechCrunch`,
+  },
+  {
+    id: 301,
+    title: `Realme 17 Ultra: 9000mAh बैटरी और 100W चार्जिंग, आने वाला है रियलमी का पहला Ultra फोन - ABP News`,
+    slug: `realme-17-ultra-9000mah-100w-ultra-abp-news-2026`,
+    original_title: `Realme 17 Ultra: 9000mAh बैटरी और 100W चार्जिंग, आने वाला है रियलमी का पहला Ultra फोन - ABP News`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:18Z`,
+    updated_at: `2026-11-29T21:53:18Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/technology/realme-17-ultra-will-be-launched-in-two-storage-variants-check-the-full-details-3220899`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/realme-17-ultra-9000mah-100w-ultra-abp-news-2026.jpg`,
+    image_alt: `Realme 17 Ultra: 9000mAh बैटरी और 100W चार्जिंग, आने वाला है रियलमी का पहला Ultra फोन - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Realme 17 Ultra: स्मार्टफोन खरीदने के मामले में अब लोगों की पसंद सिर्फ अच्छी कैमरा क्वालिटी तक ही नहीं रही है. लोग अब लंबी चलने वाली बैटरी और बढ़िया प्रोसेसर वाले फोन ज्यादा खरीद रहे हैं. इसलिए बाजार में ऐसे फोन्स काफी डिमांड में है. इसी बी`,
+    content: `Realme 17 Ultra: स्मार्टफोन खरीदने के मामले में अब लोगों की पसंद सिर्फ अच्छी कैमरा क्वालिटी तक ही नहीं रही है. लोग अब लंबी चलने वाली बैटरी और बढ़िया प्रोसेसर वाले फोन ज्यादा खरीद रहे हैं. इसलिए बाजार में ऐसे फोन्स काफी डिमांड में है. इसी बीच अब दिग्गज टेक कंपनी Realme अपनी अपकमिंग नंबर सीरीज में एक बड़ा एक्सपेरिमेंट करने जा रही है.
+
+ताजा रिपोर्ट्स के मुताबिक कंपनी पहली बार अपनी पॉपुलर नंबर सीरीज में एक टॉप-एंड वेरिएंट यानी Realme 17 Ultra पेश कर सकती है.&nbsp;
+अब तक इस सीरीज में केवल स्टैंडर्ड, Pro और Pro+ मॉडल ही देखने को मिलते थे. लेकिन नया अल्ट्रा मॉडल इन सबसे ऊपर रखा जाएगा. फोन के बारे में लीक हुई डिटेल्स से पता लगता है कि कंपनी इसमें भारी-भरकम बैटरी के साथ प्रीमियम डिजाइन और फ्लैगशिप कैमरा सेटअप देगी.
+
+हालांकि कंपनी की तरफ से अभी तक इस फोन को लेकर कोई आधिकारिक ऐलान नहीं किया गया है. डिस्प्ले, प्रोसेसर और स्टोरेज वेरिएंट की डिटेल्स
+लीक रिपोर्ट्स के मुताबिक यह नया स्मार्टफोन RMX5341 मॉडल नंबर के साथ आ सकता है. इसमें बेहद स्मूद विजुअल एक्सपीरियंस के लिए 165Hz रिफ्रेश रेट वाला OLED डिस्प्ले दिया जा सकता है.
+
+जिसका रेजोल्यूशन 1.5K या 2K होने की उम्मीद है. परफॉर्मेंस की बात करें तो फोन में पावरफुल Snapdragon चिपसेट मिलने की चर्चा है, हालांकि इसके नाम का खुलासा अभी नहीं हुआ है.&nbsp;
+सॉफ्टवेयर में ये डिवाइस लेटेस्ट ColorOS 17 पर काम कर सकता है. मेमोरी और स्टोरेज के लिए कंपनी इसे दो खास वेरिएंट में बाजार में उतार सकती है.
+
+दोनों ही मॉडल्स में 12GB की रैम मिलेगी जिसके साथ ग्राहकों को 256GB और 512GB इंटरनल स्टोरेज का ऑप्शन चुनने को मिलेगा. लुक के मामले में भी यह फोन काफी आकर्षक होने वाला है और इसे क्लासी Silver और Red कलर ऑप्शन में पेश किया जा सकता है. 200MP कैमरा और प्रो-लेवल वीडियो रिकॉर्डिंग फीचर्स
+फोटोग्राफी के शौकीनों के लिए Realme 17 Ultra में बेहद एडवांस कैमरा सेटअप देखने को मिल सकता है.
+
+जानकारी के मुताबिक इसके पिछले हिस्से में ट्रिपल रियर कैमरा सिस्टम दिया जाएगा. इसमें सबसे खास 200 मेगापिक्सल का प्राइमरी सेंसर होगा जो बेहद साफ और डिटेलिंग वाली तस्वीरें क्लिक करने में मदद करेगा. इसके साथ ही फोन में 50 मेगापिक्सल का सेकेंडरी कैमरा और एक अल्ट्रा-वाइड लेंस भी शामिल होने की उम्मीद है.&nbsp;
+दूर की चीजों को करीब से देखने के लिए यह कैमरा सिस्टम 120x जूम तक सपोर्ट कर सकता है.
+
+वीडियो बनाने वालों के लिए भी इसमें खास इंतजाम किए गए हैं. यह फोन 120fps पर 4K वीडियो रिकॉर्डिंग को सपोर्ट करेगा. इसके अलावा इसमें Open Gate और Log वीडियो मोड्स जैसे प्रोफेशनल फीचर्स भी दिए जा सकते हैं जो आमतौर पर काफी महंगे फ्लैगशिप फोन्स में ही मिलते हैं. यह भी पढ़ें: eSIM vs Normal SIM: मोबाइल फोन में eSIM और फिजिकल SIM में क्या अंतर, दोनों कैसे काम करते हैं?
+
+9000mAh की तगड़ी बैटरी
+इस फोन की सबसे बड़ी ताकत इसकी बैटरी होने वाली है. रिपोर्ट्स के मुताबिक Realme 17 Ultra में 9000mAh की बड़ी बैटरी दी जा सकती है जो एक बार फुल चार्ज होने पर आराम से दो दिन तक का बैकअप दे सकती है. इतनी बड़ी बैटरी को तेजी से चार्ज करने के लिए इसमें 100W फास्ट चार्जिंग का सपोर्ट भी मिलेगा.
+
+फोन को प्रीमियम और मजबूत बनाने के लिए कंपनी इसमें फुल-मेटल बॉडी का इस्तेमाल कर सकती है.&nbsp;
+इसके अलावा गेमिंग या लंबी 4K वीडियो रिकॉर्डिंग के दौरान फोन को गर्म होने से बचाने के लिए इसमें एक इंटरनल कूलिंग फैन और एक लाइट रिंग भी दी जा सकती है. फिलहाल इस फोन की कीमत और लॉन्च डेट को लेकर कोई आधिकारिक जानकारी सामने नहीं आई है.
+
+इसके लिए फिलहाल थोड़ा और इंतजार करना पड़ सकता है.&nbsp;
+यह भी पढ़ें: Geyser Safety Tips: ठंड में बढ़ जाता है गीजर ब्लास्ट का खतरा, इस्तेमाल करते समय न करें ये गलती
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/realme-17-ultra-will-be-launched-in-two-storage-variants-check-the-full-details-3220899)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Realme 17 Ultra: 9000mAh बैटरी और 100W चार्जिंग, आने वाला है रियलमी का पहला Ultra फोन - ABP News`,
+    summary_hi: `Realme 17 Ultra: स्मार्टफोन खरीदने के मामले में अब लोगों की पसंद सिर्फ अच्छी कैमरा क्वालिटी तक ही नहीं रही है. लोग अब लंबी चलने वाली बैटरी और बढ़िया प्रोसेसर वाले फोन ज्यादा खरीद रहे हैं. इसलिए बाजार में ऐसे फोन्स काफी डिमांड में है. इसी बी`,
+    content_hi: `Realme 17 Ultra: स्मार्टफोन खरीदने के मामले में अब लोगों की पसंद सिर्फ अच्छी कैमरा क्वालिटी तक ही नहीं रही है. लोग अब लंबी चलने वाली बैटरी और बढ़िया प्रोसेसर वाले फोन ज्यादा खरीद रहे हैं. इसलिए बाजार में ऐसे फोन्स काफी डिमांड में है. इसी बीच अब दिग्गज टेक कंपनी Realme अपनी अपकमिंग नंबर सीरीज में एक बड़ा एक्सपेरिमेंट करने जा रही है.
+
+ताजा रिपोर्ट्स के मुताबिक कंपनी पहली बार अपनी पॉपुलर नंबर सीरीज में एक टॉप-एंड वेरिएंट यानी Realme 17 Ultra पेश कर सकती है.&nbsp;
+अब तक इस सीरीज में केवल स्टैंडर्ड, Pro और Pro+ मॉडल ही देखने को मिलते थे. लेकिन नया अल्ट्रा मॉडल इन सबसे ऊपर रखा जाएगा. फोन के बारे में लीक हुई डिटेल्स से पता लगता है कि कंपनी इसमें भारी-भरकम बैटरी के साथ प्रीमियम डिजाइन और फ्लैगशिप कैमरा सेटअप देगी.
+
+हालांकि कंपनी की तरफ से अभी तक इस फोन को लेकर कोई आधिकारिक ऐलान नहीं किया गया है. डिस्प्ले, प्रोसेसर और स्टोरेज वेरिएंट की डिटेल्स
+लीक रिपोर्ट्स के मुताबिक यह नया स्मार्टफोन RMX5341 मॉडल नंबर के साथ आ सकता है. इसमें बेहद स्मूद विजुअल एक्सपीरियंस के लिए 165Hz रिफ्रेश रेट वाला OLED डिस्प्ले दिया जा सकता है.
+
+जिसका रेजोल्यूशन 1.5K या 2K होने की उम्मीद है. परफॉर्मेंस की बात करें तो फोन में पावरफुल Snapdragon चिपसेट मिलने की चर्चा है, हालांकि इसके नाम का खुलासा अभी नहीं हुआ है.&nbsp;
+सॉफ्टवेयर में ये डिवाइस लेटेस्ट ColorOS 17 पर काम कर सकता है. मेमोरी और स्टोरेज के लिए कंपनी इसे दो खास वेरिएंट में बाजार में उतार सकती है.
+
+दोनों ही मॉडल्स में 12GB की रैम मिलेगी जिसके साथ ग्राहकों को 256GB और 512GB इंटरनल स्टोरेज का ऑप्शन चुनने को मिलेगा. लुक के मामले में भी यह फोन काफी आकर्षक होने वाला है और इसे क्लासी Silver और Red कलर ऑप्शन में पेश किया जा सकता है. 200MP कैमरा और प्रो-लेवल वीडियो रिकॉर्डिंग फीचर्स
+फोटोग्राफी के शौकीनों के लिए Realme 17 Ultra में बेहद एडवांस कैमरा सेटअप देखने को मिल सकता है.
+
+जानकारी के मुताबिक इसके पिछले हिस्से में ट्रिपल रियर कैमरा सिस्टम दिया जाएगा. इसमें सबसे खास 200 मेगापिक्सल का प्राइमरी सेंसर होगा जो बेहद साफ और डिटेलिंग वाली तस्वीरें क्लिक करने में मदद करेगा. इसके साथ ही फोन में 50 मेगापिक्सल का सेकेंडरी कैमरा और एक अल्ट्रा-वाइड लेंस भी शामिल होने की उम्मीद है.&nbsp;
+दूर की चीजों को करीब से देखने के लिए यह कैमरा सिस्टम 120x जूम तक सपोर्ट कर सकता है.
+
+वीडियो बनाने वालों के लिए भी इसमें खास इंतजाम किए गए हैं. यह फोन 120fps पर 4K वीडियो रिकॉर्डिंग को सपोर्ट करेगा. इसके अलावा इसमें Open Gate और Log वीडियो मोड्स जैसे प्रोफेशनल फीचर्स भी दिए जा सकते हैं जो आमतौर पर काफी महंगे फ्लैगशिप फोन्स में ही मिलते हैं. यह भी पढ़ें: eSIM vs Normal SIM: मोबाइल फोन में eSIM और फिजिकल SIM में क्या अंतर, दोनों कैसे काम करते हैं?
+
+9000mAh की तगड़ी बैटरी
+इस फोन की सबसे बड़ी ताकत इसकी बैटरी होने वाली है. रिपोर्ट्स के मुताबिक Realme 17 Ultra में 9000mAh की बड़ी बैटरी दी जा सकती है जो एक बार फुल चार्ज होने पर आराम से दो दिन तक का बैकअप दे सकती है. इतनी बड़ी बैटरी को तेजी से चार्ज करने के लिए इसमें 100W फास्ट चार्जिंग का सपोर्ट भी मिलेगा.
+
+फोन को प्रीमियम और मजबूत बनाने के लिए कंपनी इसमें फुल-मेटल बॉडी का इस्तेमाल कर सकती है.&nbsp;
+इसके अलावा गेमिंग या लंबी 4K वीडियो रिकॉर्डिंग के दौरान फोन को गर्म होने से बचाने के लिए इसमें एक इंटरनल कूलिंग फैन और एक लाइट रिंग भी दी जा सकती है. फिलहाल इस फोन की कीमत और लॉन्च डेट को लेकर कोई आधिकारिक जानकारी सामने नहीं आई है.
+
+इसके लिए फिलहाल थोड़ा और इंतजार करना पड़ सकता है.&nbsp;
+यह भी पढ़ें: Geyser Safety Tips: ठंड में बढ़ जाता है गीजर ब्लास्ट का खतरा, इस्तेमाल करते समय न करें ये गलती
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/realme-17-ultra-will-be-launched-in-two-storage-variants-check-the-full-details-3220899)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Realme 17 Ultra: 9000mAh बैटरी और 100W चार्जिंग, आने वाला है रियलमी का पहला Ultra फोन - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 302,
+    title: `Iran used Starlink in attacks on U.S. forces: report`,
+    slug: `iran-used-starlink-in-attacks-on-us-forces-report-2026`,
+    original_title: `Iran used Starlink in attacks on U.S. forces: report`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:21Z`,
+    updated_at: `2026-11-29T21:53:21Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/iran-used-starlink-in-attacks-on-us-forces-report-2026.jpg`,
+    image_alt: `Iran used Starlink in attacks on U.S. forces: report`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `SAN FRANCISCO Iran used SpaceX’s Starlink satellite internet services in attacks ​on U.S. forces after the United States and ‌Israel launched strikes against Iran, the Washington ​Post said in a report ⁠on Saturday (November 28, 2026), citi`,
+    content: `SAN FRANCISCO Iran used SpaceX’s Starlink satellite internet services in attacks ​on U.S. forces after the United States and ‌Israel launched strikes against Iran, the Washington ​Post said in a report ⁠on Saturday (November 28, 2026), citing sources. SpaceX CEO Elon Musk became enraged upon learning of two unauthorised uses of Starlink ‌that his team concluded were related to Iran’s efforts against U.S.
+
+‌forces, the report said, citing two people ‌familiar ⁠with internal company discussions. U.S. disables ship trying to leave Iran, as Tehran vows to confront blockade U.S. disables ship trying to leave Iran, as Tehran vows to confront blockade Mohammad Mokhber, an adviser to ⁠Iran’s Supreme Leader Ayatollah Mojtaba Khamenei, said: “Neither will the Strait of Hormuz be ‌reopened, nor will we allow the blockade to remain in place,” Iranian state media reported U.S.
+
+disables ship trying to leave Iran, as Tehran vows to confront blockade storyline 1 Mr. Musk also ⁠was informed that the U.S. military flew one-way drones on the militarised version of Starlink, called Starshield, but ​on a cheaper ‌plan meant for ground operations, one of the people told the Post.
+
+SpaceX and the U.S. Defence Department did not immediately respond ‌to requests for comment from Reuters. The ​use of Starlink in regions of geopolitical conflict, its control by ⁠the U.S. government as well as its illicit use by sanctioned entities have drawn ‌scrutiny amid the wars in Ukraine and in Iran.
+
+Starlink is not licensed to operate in Iran but Mr. Musk has previously said the service is active there. Iran internet blackout now in its 50th day, says NetBlocks Iran internet blackout now in its 50th day, says NetBlocks Iran's extremely restricted local intranet has been working throughout the war, enabling people to connect to domestic websites Iran internet blackout now in its 50th day, says NetBlocks storyline 1 Iranian authorities have cut public access to the ‌internet during periods of unrest, including during deadly nationwide protests ​in January, after which the U.S.
+
+government smuggled thousands of Starlink terminals ⁠into Iran, according to the Wall Street Journal. The ⁠Iranian government has maintained tight control of internet access since the United ‌States and Israel began the current conflict with Iran at the end of ​February.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece)`,
+    title_en: `Iran used Starlink in attacks on U.S. forces: report`,
+    summary_en: `SAN FRANCISCO Iran used SpaceX’s Starlink satellite internet services in attacks ​on U.S. forces after the United States and ‌Israel launched strikes against Iran, the Washington ​Post said in a report ⁠on Saturday (November 28, 2026), citi`,
+    content_en: `SAN FRANCISCO Iran used SpaceX’s Starlink satellite internet services in attacks ​on U.S. forces after the United States and ‌Israel launched strikes against Iran, the Washington ​Post said in a report ⁠on Saturday (November 28, 2026), citing sources. SpaceX CEO Elon Musk became enraged upon learning of two unauthorised uses of Starlink ‌that his team concluded were related to Iran’s efforts against U.S.
+
+‌forces, the report said, citing two people ‌familiar ⁠with internal company discussions. U.S. disables ship trying to leave Iran, as Tehran vows to confront blockade U.S. disables ship trying to leave Iran, as Tehran vows to confront blockade Mohammad Mokhber, an adviser to ⁠Iran’s Supreme Leader Ayatollah Mojtaba Khamenei, said: “Neither will the Strait of Hormuz be ‌reopened, nor will we allow the blockade to remain in place,” Iranian state media reported U.S.
+
+disables ship trying to leave Iran, as Tehran vows to confront blockade storyline 1 Mr. Musk also ⁠was informed that the U.S. military flew one-way drones on the militarised version of Starlink, called Starshield, but ​on a cheaper ‌plan meant for ground operations, one of the people told the Post.
+
+SpaceX and the U.S. Defence Department did not immediately respond ‌to requests for comment from Reuters. The ​use of Starlink in regions of geopolitical conflict, its control by ⁠the U.S. government as well as its illicit use by sanctioned entities have drawn ‌scrutiny amid the wars in Ukraine and in Iran.
+
+Starlink is not licensed to operate in Iran but Mr. Musk has previously said the service is active there. Iran internet blackout now in its 50th day, says NetBlocks Iran internet blackout now in its 50th day, says NetBlocks Iran's extremely restricted local intranet has been working throughout the war, enabling people to connect to domestic websites Iran internet blackout now in its 50th day, says NetBlocks storyline 1 Iranian authorities have cut public access to the ‌internet during periods of unrest, including during deadly nationwide protests ​in January, after which the U.S.
+
+government smuggled thousands of Starlink terminals ⁠into Iran, according to the Wall Street Journal. The ⁠Iranian government has maintained tight control of internet access since the United ‌States and Israel began the current conflict with Iran at the end of ​February.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Iran used Starlink in attacks on U.S. forces: report.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 303,
+    title: `इजरायल में सरकार गठन पर पेच बरकरार, नेतन्याहू के ऑफर के बावजूद आइजेनकोट नहीं माने - AajTak`,
+    slug: `world-breaking-report-24824-303-2026`,
+    original_title: `इजरायल में सरकार गठन पर पेच बरकरार, नेतन्याहू के ऑफर के बावजूद आइजेनकोट नहीं माने - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:27Z`,
+    updated_at: `2026-11-29T21:53:27Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/world/story/netanyahu-eisenkot-sraeli-unity-government-talks-fail-ntc-dhrj-dskc-2709919-2026-11-29`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0c56bcb0743-netanyahu-and-eisenkot-294547446.jpg`,
+    image_alt: `इजरायल में सरकार गठन पर पेच बरकरार, नेतन्याहू के ऑफर के बावजूद आइजेनकोट नहीं माने - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `इजरायल में एकता सरकार बनाने की कोशिशों को झटका लगा है. बेंजामिन नेतन्याहू और गादी आइजेनकोट के बीच रविवार को करीब दो घंटे तक बातचीत हुई, लेकिन दोनों अपने मतभेद दूर नहीं कर सके. नेतन्याहू ने बारी-बारी से प्रधानमंत्री बनने की व्यवस्था में दूसर`,
+    content: `इजरायल में एकता सरकार बनाने की कोशिशों को झटका लगा है. बेंजामिन नेतन्याहू और गादी आइजेनकोट के बीच रविवार को करीब दो घंटे तक बातचीत हुई, लेकिन दोनों अपने मतभेद दूर नहीं कर सके. नेतन्याहू ने बारी-बारी से प्रधानमंत्री बनने की व्यवस्था में दूसरे नंबर पर रहने का प्रस्ताव दिया था. इसके बावजूद बैठक किसी समझौते तक नहीं पहुंच सकी.
+
+और पढ़ेंइजरायली मीडिया रिपोर्ट्स के मुताबिक, यह मुलाकात तेल अवीव के किरिया सैन्य मुख्यालय में हुई. शुरुआत में दोनों नेताओं को सुरक्षा से जुड़ी जानकारी दी गई, जिसके बाद सरकार बनाने पर चर्चा शुरू हुई. बातचीत में पूर्व स्ट्रेटेजिक अफेयर्स मिनिस्टर रॉन डर्मर भी शामिल हुए. बैठक के बाद लिकुड और याशर पार्टी ने साझा बयान जारी कर कहा कि चर्चा गंभीर रही.
+
+दोनों पक्ष अपने मतभेद दूर करने की कोशिश कर रहे थे, लेकिन कोई ठोस सहमति नहीं बन सकी.अपने सहयोगियों को छोड़ने के लिए तैयार नहीं आइजेनकोटसरकार गठन में सबसे बड़ी अड़चन आइजेनकोट का अपने मौजूदा सहयोगियों से अलग होने से इनकार करना है. 27 अक्टूबर को हुए चुनाव के बाद उनके गुट को संसद में बहुमत मिला था.
+
+आइजेनकोट ने नेतन्याहू से कहा कि वह अपने साथियों के साथ बने रहेंगे. हालांकि, उन्होंने यह भी संकेत दिया कि सरकार बनने के बाद लिकुड और उसके सहयोगी दल इसमें शामिल हो सकते हैं, बशर्ते वे सरकार के तय सिद्धांतों को मानें. Advertisement        यशर पार्टी से अगली सरकार की दिशा पूछे जाने पर आइजेनकोट के कार्यालय ने कहा, &amp;quot;हम यहूदी बहुमत के साथ रहेंगे.&amp;quot; इससे साफ है कि वह ऐसी सरकार चाहते हैं, जिसे संसद में यहूदी बहुमत का समर्थन हासिल हो.नेतन्याहू ने दिया था रोटेशन का प्रस्तावइस बैठक से एक दिन पहले नेतन्याहू ने सार्वजनिक तौर पर कहा था कि वह रोटेशन व्यवस्था के तहत दूसरे प्रधानमंत्री बनने को तैयार हैं.
+
+इस फॉर्मूले में आइजेनकोट पहले प्रधानमंत्री बनते. नेतन्याहू का यह प्रस्ताव आइजेनकोट को लिकुड के बिना वैकल्पिक सरकार बनाने से रोकने की कोशिश माना गया.दरअसल, आइजेनकोट ने नेतन्याहू को प्रस्ताव पर गंभीरता दिखाने के लिए 24 घंटे का समय दिया था. इसके बाद दोनों नेताओं की बैठक तय हुई. बातचीत पहले हर्जलिया में होनी थी, लेकिन बाद में इसे तेल अवीव स्थित किरिया सैन्य मुख्यालय में रखा गया.
+
+बैठक की शुरुआत सुरक्षा जानकारी से हुई, फिर सरकार गठन पर चर्चा चली. इसके बावजूद कोई रास्ता नहीं निकला.बेनेट के साथ बातचीत जारी, लेकिन कई चुनौतियांइसी दौरान यशर के प्रतिनिधियों और नफ्ताली बेनेट की पार्टी &#039;बियाचद&#039; के बीच भी बातचीत हुई. यह बैठक तीन घंटे से ज्यादा चली. दोनों पक्षों के बीच कुछ मुद्दों पर प्रगति की खबर है, लेकिन अल्ट्रा-ऑर्थोडॉक्स यहूदियों की सैन्य भर्ती का सवाल अब भी अटका हुआ है.
+
+बेनेट नेतन्याहू और लिकुड को एकता सरकार में शामिल करने के पक्ष में हैं. इसके उलट, यिसराइल बेयतेनु के एविगडोर लिबरमैन और डेमोक्रेट्स के याइर गोलान  पहले ही यशर के साथ गठबंधन समझौते कर चुके हैं. दोनों नेतन्याहू के साथ एकता सरकार बनाने के खिलाफ हैं. Advertisement        आइजेनकोट को 8 नवंबर को सरकार बनाने का जिम्मा मिला था.
+
+अब उनके पास तय समय का आखिरी सप्ताह बचा है. हालांकि, वह सरकार बनाने के लिए 14 दिन की अतिरिक्त मोहलत मांग सकते हैं. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/netanyahu-eisenkot-sraeli-unity-government-talks-fail-ntc-dhrj-dskc-2709919-2026-11-29)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `इजरायल में सरकार गठन पर पेच बरकरार, नेतन्याहू के ऑफर के बावजूद आइजेनकोट नहीं माने - AajTak`,
+    summary_hi: `इजरायल में एकता सरकार बनाने की कोशिशों को झटका लगा है. बेंजामिन नेतन्याहू और गादी आइजेनकोट के बीच रविवार को करीब दो घंटे तक बातचीत हुई, लेकिन दोनों अपने मतभेद दूर नहीं कर सके. नेतन्याहू ने बारी-बारी से प्रधानमंत्री बनने की व्यवस्था में दूसर`,
+    content_hi: `इजरायल में एकता सरकार बनाने की कोशिशों को झटका लगा है. बेंजामिन नेतन्याहू और गादी आइजेनकोट के बीच रविवार को करीब दो घंटे तक बातचीत हुई, लेकिन दोनों अपने मतभेद दूर नहीं कर सके. नेतन्याहू ने बारी-बारी से प्रधानमंत्री बनने की व्यवस्था में दूसरे नंबर पर रहने का प्रस्ताव दिया था. इसके बावजूद बैठक किसी समझौते तक नहीं पहुंच सकी.
+
+और पढ़ेंइजरायली मीडिया रिपोर्ट्स के मुताबिक, यह मुलाकात तेल अवीव के किरिया सैन्य मुख्यालय में हुई. शुरुआत में दोनों नेताओं को सुरक्षा से जुड़ी जानकारी दी गई, जिसके बाद सरकार बनाने पर चर्चा शुरू हुई. बातचीत में पूर्व स्ट्रेटेजिक अफेयर्स मिनिस्टर रॉन डर्मर भी शामिल हुए. बैठक के बाद लिकुड और याशर पार्टी ने साझा बयान जारी कर कहा कि चर्चा गंभीर रही.
+
+दोनों पक्ष अपने मतभेद दूर करने की कोशिश कर रहे थे, लेकिन कोई ठोस सहमति नहीं बन सकी.अपने सहयोगियों को छोड़ने के लिए तैयार नहीं आइजेनकोटसरकार गठन में सबसे बड़ी अड़चन आइजेनकोट का अपने मौजूदा सहयोगियों से अलग होने से इनकार करना है. 27 अक्टूबर को हुए चुनाव के बाद उनके गुट को संसद में बहुमत मिला था.
+
+आइजेनकोट ने नेतन्याहू से कहा कि वह अपने साथियों के साथ बने रहेंगे. हालांकि, उन्होंने यह भी संकेत दिया कि सरकार बनने के बाद लिकुड और उसके सहयोगी दल इसमें शामिल हो सकते हैं, बशर्ते वे सरकार के तय सिद्धांतों को मानें. Advertisement        यशर पार्टी से अगली सरकार की दिशा पूछे जाने पर आइजेनकोट के कार्यालय ने कहा, &amp;quot;हम यहूदी बहुमत के साथ रहेंगे.&amp;quot; इससे साफ है कि वह ऐसी सरकार चाहते हैं, जिसे संसद में यहूदी बहुमत का समर्थन हासिल हो.नेतन्याहू ने दिया था रोटेशन का प्रस्तावइस बैठक से एक दिन पहले नेतन्याहू ने सार्वजनिक तौर पर कहा था कि वह रोटेशन व्यवस्था के तहत दूसरे प्रधानमंत्री बनने को तैयार हैं.
+
+इस फॉर्मूले में आइजेनकोट पहले प्रधानमंत्री बनते. नेतन्याहू का यह प्रस्ताव आइजेनकोट को लिकुड के बिना वैकल्पिक सरकार बनाने से रोकने की कोशिश माना गया.दरअसल, आइजेनकोट ने नेतन्याहू को प्रस्ताव पर गंभीरता दिखाने के लिए 24 घंटे का समय दिया था. इसके बाद दोनों नेताओं की बैठक तय हुई. बातचीत पहले हर्जलिया में होनी थी, लेकिन बाद में इसे तेल अवीव स्थित किरिया सैन्य मुख्यालय में रखा गया.
+
+बैठक की शुरुआत सुरक्षा जानकारी से हुई, फिर सरकार गठन पर चर्चा चली. इसके बावजूद कोई रास्ता नहीं निकला.बेनेट के साथ बातचीत जारी, लेकिन कई चुनौतियांइसी दौरान यशर के प्रतिनिधियों और नफ्ताली बेनेट की पार्टी &#039;बियाचद&#039; के बीच भी बातचीत हुई. यह बैठक तीन घंटे से ज्यादा चली. दोनों पक्षों के बीच कुछ मुद्दों पर प्रगति की खबर है, लेकिन अल्ट्रा-ऑर्थोडॉक्स यहूदियों की सैन्य भर्ती का सवाल अब भी अटका हुआ है.
+
+बेनेट नेतन्याहू और लिकुड को एकता सरकार में शामिल करने के पक्ष में हैं. इसके उलट, यिसराइल बेयतेनु के एविगडोर लिबरमैन और डेमोक्रेट्स के याइर गोलान  पहले ही यशर के साथ गठबंधन समझौते कर चुके हैं. दोनों नेतन्याहू के साथ एकता सरकार बनाने के खिलाफ हैं. Advertisement        आइजेनकोट को 8 नवंबर को सरकार बनाने का जिम्मा मिला था.
+
+अब उनके पास तय समय का आखिरी सप्ताह बचा है. हालांकि, वह सरकार बनाने के लिए 14 दिन की अतिरिक्त मोहलत मांग सकते हैं. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/netanyahu-eisenkot-sraeli-unity-government-talks-fail-ntc-dhrj-dskc-2709919-2026-11-29)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक इजरायल में सरकार गठन पर पेच बरकरार, नेतन्याहू के ऑफर के बावजूद आइजेनकोट नहीं माने - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 304,
+    title: `East Bengal vs Mohun Bagan Highlights, ISL 2026-27: EBFC 0-1 MBSG; Maclaren scores for Mariners - Sportstar`,
+    slug: `east-bengal-vs-mohun-bagan-highlights-isl-2026-27-ebfc-0-1-mbsg-maclar-2026`,
+    original_title: `East Bengal vs Mohun Bagan Highlights, ISL 2026-27: EBFC 0-1 MBSG; Maclaren scores for Mariners - Sportstar`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:30Z`,
+    updated_at: `2026-11-29T21:53:30Z`,
+    source_name: `Sportstar`,
+    source_url: `https://sportstar.thehindu.com/football/indian-football/east-bengal-vs-mohun-bagan-live-score-isl-highlights-kolkata-derby-today/article71757591.ece`,
+    source_courtesy: `Source: Sportstar`,
+    image_url: `/images/articles/east-bengal-vs-mohun-bagan-highlights-isl-2026-27-ebfc-0-1-mbsg-maclar-2026.jpg`,
+    image_alt: `East Bengal vs Mohun Bagan Highlights, ISL 2026-27: EBFC 0-1 MBSG; Maclaren scores for Mariners - Sportstar`,
+    image_courtesy: `Image: Sportstar (External Source Attribution)`,
+    image_photographer: `Sportstar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `East Bengal vs Mohun Bagan Highlights, ISL 2026-27: EBFC 0-1 MBSG; Maclaren scores for Mariners Sportstar ISL 2026/27: Mohun Bagan beat East Bengal 1-0 in Kolkata derby; Kerala Blasters secure 3-2 win over FC Goa ESPN India Maclaren strikes`,
+    content: `### EBFC vs MBSG: Catch all the highlights from the Indian Super League 2026-27 Kolkata derby between East Bengal and Mohun Bagan Super Giant at the Salt Lake Stadium on Sunday.
+
+W elcome to Sportstar’s Highlights of the Indian Super League 2026-27 Kolkata derby between East Bengal and Mohun Bagan Super Giant at the Salt Lake Stadium on Sunday.
+
+### Maclaren goal helps Mohun Bagan beat East Bengal as Red and Gold Brigade continues wait for maiden ISL Kolkata Derby victory
+
+Jamie Maclaren’s second-half goal gave Mohun Bagan a 1-0 win over East Bengal in the 2026-27 Indian Super League at the Salt Lake Stadium in Kolkata on Sunday.
+
+That’s all from this derby! East Bengal’s wait for a maiden ISL Kolkata derby win continues as the Mohun Bagan dugout erupts in joy after the full-time whistle. Antonio Lopez Habas cuts a sorry figure in the Red and Gold dugout, with things not looking bright at all for the defending champion. It was a game of who will take the plenty of chances which fell their way, and it was Maclaren, who could have been offside by the barest of margins, who made the most of his chances. Mohun Bagan firmly on top of the standings, and questions to answer for East Bengal. Thanks for joining me for this match. See you around as the ISL season goes on.
+
+Liston Colaco asked for the freekick, but looks like Lee Erwin, who won it, will be taking it. Let’s see.
+
+At this point, Jay Gupta is another forward for East Bengal, constantly finding himself inside the box. He wins his side a corner. Meanwhile, Dani Ramirez comes off for Lukasz Zwolinksi.
+
+Apuia and Maclaren off for Lee Erwin and Deepak Tangri.
+
+East Bengal throwing the kitchen sink at the match now. David inside the box, he skips past a man, but he takes too much time to shoot. PV Vishnu, meanwhile, had come on for Loba a few minutes back.
+
+Bheke pulls a sprinting Ramirez and that’s a freekick for East Bengal in the middle of the park.
+
+Sri Lanka is en route a facile win over Pakistan in the Rising Stars Asian Cup 2026 final. Aditya Padinjat with the updates over there:
+
+### Sri Lanka A vs Pakistan A LIVE score, Asia Cup Rising Stars 2026 final: SL-A 136/2 (22); Madushka's fifty puts SL-A on course for victory
+
+SL-A vs PAK-A: Catch all live updates and scores from the Asia Cup Rising Stars 2026 final between Sri Lanka A and Pakistan A at the West End Park International Cricket Stadium in Doha on Sunday, November 29.
+
+JAMIE MACLAREN BREAKS THE DEADLOCK! Mehtab’s cross found Colaco at the edge of the box, who’s cushioned header released Maclaren. The forward then just had to pass it past Lachenpa. After scoring, the Australian goes to the corner flag with East Bengal’s emblem on it, picks it up, and mimics a golf shot while celebrating. And he picks up a yellow card for that.
+
+Colaco’s shot catches a deflection off the wall and changes direction. But Lachenpa is alert to the danger and pushes it away. But Chhangte was lurking to shoot the rebound, but Lachenpa made himself big to make a block.
+
+Loba fouls Apuia and Colaco likes himself from this range. Will we see another golazo?
+
+Ramirez ran past a few Mariners shirts for a cutback towards Loba, but he was just ahead of it. On the counter then, Colaco ran down the left and sent a grounded cross but Lachenpa dived in to collect the attempt.
+
+Manvir Singh and Dejan Drazic, come off for Liston Colaco and Samir Zeljkovic.
+
+Manvir tries his best (with his hand as well?) to get on the end of that Mehtab Singh cross but a toe-poke isn’t there for the Mariners forward.
+
+Liston Colaco and Samir Zeljkovic prepping to make their bow in this derby. Who’ll come off?
+
+Gupta curls one in and Bipin Singh just extends a leg but Subasish sends the ball behind for a corner. That set-piece comes to nothing. Mohun Bagan goes forward now.
+
+An anti-climactic shot from Rashid, sending it straight at the wall. The second chance from the rebound also fluffed.
+
+Loba’s shirt is pulled and that’s a lip-smacking freekick for East Bengal, right at the edge of the box.
+
+Jeakson was in prime position to head that in but Jamie Maclaren’s touch was important to deflect Rashid’s ball in from the corner.
+
+No changes for either side, yet. An important second 45 minutes, at least for the bragging rights.
+
+Mohun Bagan has had the larger pie of the ball, with 62 per cent of it. But East Benga has had a slightly more expected goals. East Bengal had nine shots with just one on target, with the Mariners having two on target from their eight attempts. Let’s see if either coach goes for any changes before second half.
+
+That’s the first period. Both teams will be thinking how it hasn’t got the lead yet. Multiple chances for both sides but none found the back of the net. For Mohun Bagan, Thapa’s close-range shot was its best chance. Meanwhile for East Bengal, that Jay Gupta effort which rattled the upright is something the Red and Golds will hope doesn’t come back to bite them later. See you on the other side.
+
+A bit of miscommunication and Gupta got the ball and passed to Loba. He, however, couldn’t get the ball under control. But the clearance fell to David, who took a shot. But that was seen all the way by Vishal Kaith.
+
+Don’t think I’ve ever watched a derby in my lifetime without a bit of pushing or a head butt. This time, Lalchungnunga pushes Subhasish and the Mariners skipper returns to square up against the East Bengal defender. Referee Kundu rushes in to separate the two.
+
+David comes in from behind in efforst to win the ball from Manvir but commits a foul.
+
+---
+
+**Original Source:** [Sportstar](https://sportstar.thehindu.com/football/indian-football/east-bengal-vs-mohun-bagan-live-score-isl-highlights-kolkata-derby-today/article71757591.ece)`,
+    title_en: `East Bengal vs Mohun Bagan Highlights, ISL 2026-27: EBFC 0-1 MBSG; Maclaren scores for Mariners - Sportstar`,
+    summary_en: `East Bengal vs Mohun Bagan Highlights, ISL 2026-27: EBFC 0-1 MBSG; Maclaren scores for Mariners Sportstar ISL 2026/27: Mohun Bagan beat East Bengal 1-0 in Kolkata derby; Kerala Blasters secure 3-2 win over FC Goa ESPN India Maclaren strikes`,
+    content_en: `### EBFC vs MBSG: Catch all the highlights from the Indian Super League 2026-27 Kolkata derby between East Bengal and Mohun Bagan Super Giant at the Salt Lake Stadium on Sunday.
+
+W elcome to Sportstar’s Highlights of the Indian Super League 2026-27 Kolkata derby between East Bengal and Mohun Bagan Super Giant at the Salt Lake Stadium on Sunday.
+
+### Maclaren goal helps Mohun Bagan beat East Bengal as Red and Gold Brigade continues wait for maiden ISL Kolkata Derby victory
+
+Jamie Maclaren’s second-half goal gave Mohun Bagan a 1-0 win over East Bengal in the 2026-27 Indian Super League at the Salt Lake Stadium in Kolkata on Sunday.
+
+That’s all from this derby! East Bengal’s wait for a maiden ISL Kolkata derby win continues as the Mohun Bagan dugout erupts in joy after the full-time whistle. Antonio Lopez Habas cuts a sorry figure in the Red and Gold dugout, with things not looking bright at all for the defending champion. It was a game of who will take the plenty of chances which fell their way, and it was Maclaren, who could have been offside by the barest of margins, who made the most of his chances. Mohun Bagan firmly on top of the standings, and questions to answer for East Bengal. Thanks for joining me for this match. See you around as the ISL season goes on.
+
+Liston Colaco asked for the freekick, but looks like Lee Erwin, who won it, will be taking it. Let’s see.
+
+At this point, Jay Gupta is another forward for East Bengal, constantly finding himself inside the box. He wins his side a corner. Meanwhile, Dani Ramirez comes off for Lukasz Zwolinksi.
+
+Apuia and Maclaren off for Lee Erwin and Deepak Tangri.
+
+East Bengal throwing the kitchen sink at the match now. David inside the box, he skips past a man, but he takes too much time to shoot. PV Vishnu, meanwhile, had come on for Loba a few minutes back.
+
+Bheke pulls a sprinting Ramirez and that’s a freekick for East Bengal in the middle of the park.
+
+Sri Lanka is en route a facile win over Pakistan in the Rising Stars Asian Cup 2026 final. Aditya Padinjat with the updates over there:
+
+### Sri Lanka A vs Pakistan A LIVE score, Asia Cup Rising Stars 2026 final: SL-A 136/2 (22); Madushka's fifty puts SL-A on course for victory
+
+SL-A vs PAK-A: Catch all live updates and scores from the Asia Cup Rising Stars 2026 final between Sri Lanka A and Pakistan A at the West End Park International Cricket Stadium in Doha on Sunday, November 29.
+
+JAMIE MACLAREN BREAKS THE DEADLOCK! Mehtab’s cross found Colaco at the edge of the box, who’s cushioned header released Maclaren. The forward then just had to pass it past Lachenpa. After scoring, the Australian goes to the corner flag with East Bengal’s emblem on it, picks it up, and mimics a golf shot while celebrating. And he picks up a yellow card for that.
+
+Colaco’s shot catches a deflection off the wall and changes direction. But Lachenpa is alert to the danger and pushes it away. But Chhangte was lurking to shoot the rebound, but Lachenpa made himself big to make a block.
+
+Loba fouls Apuia and Colaco likes himself from this range. Will we see another golazo?
+
+Ramirez ran past a few Mariners shirts for a cutback towards Loba, but he was just ahead of it. On the counter then, Colaco ran down the left and sent a grounded cross but Lachenpa dived in to collect the attempt.
+
+Manvir Singh and Dejan Drazic, come off for Liston Colaco and Samir Zeljkovic.
+
+Manvir tries his best (with his hand as well?) to get on the end of that Mehtab Singh cross but a toe-poke isn’t there for the Mariners forward.
+
+Liston Colaco and Samir Zeljkovic prepping to make their bow in this derby. Who’ll come off?
+
+Gupta curls one in and Bipin Singh just extends a leg but Subasish sends the ball behind for a corner. That set-piece comes to nothing. Mohun Bagan goes forward now.
+
+An anti-climactic shot from Rashid, sending it straight at the wall. The second chance from the rebound also fluffed.
+
+Loba’s shirt is pulled and that’s a lip-smacking freekick for East Bengal, right at the edge of the box.
+
+Jeakson was in prime position to head that in but Jamie Maclaren’s touch was important to deflect Rashid’s ball in from the corner.
+
+No changes for either side, yet. An important second 45 minutes, at least for the bragging rights.
+
+Mohun Bagan has had the larger pie of the ball, with 62 per cent of it. But East Benga has had a slightly more expected goals. East Bengal had nine shots with just one on target, with the Mariners having two on target from their eight attempts. Let’s see if either coach goes for any changes before second half.
+
+That’s the first period. Both teams will be thinking how it hasn’t got the lead yet. Multiple chances for both sides but none found the back of the net. For Mohun Bagan, Thapa’s close-range shot was its best chance. Meanwhile for East Bengal, that Jay Gupta effort which rattled the upright is something the Red and Golds will hope doesn’t come back to bite them later. See you on the other side.
+
+A bit of miscommunication and Gupta got the ball and passed to Loba. He, however, couldn’t get the ball under control. But the clearance fell to David, who took a shot. But that was seen all the way by Vishal Kaith.
+
+Don’t think I’ve ever watched a derby in my lifetime without a bit of pushing or a head butt. This time, Lalchungnunga pushes Subhasish and the Mariners skipper returns to square up against the East Bengal defender. Referee Kundu rushes in to separate the two.
+
+David comes in from behind in efforst to win the ball from Manvir but commits a foul.
+
+---
+
+**Original Source:** [Sportstar](https://sportstar.thehindu.com/football/indian-football/east-bengal-vs-mohun-bagan-live-score-isl-highlights-kolkata-derby-today/article71757591.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Sportstar.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for East Bengal vs Mohun Bagan Highlights, ISL 2026-27: EBFC 0-1 MBSG; Maclaren scores for Mariners - Sportstar.`,
+    primary_source: `Sportstar`,
+  },
+  {
+    id: 305,
+    title: `SL A vs PAK A Final Highlights: श्रीलंका-ए ने जीता राइंजिंग कप का खिताब, रोमांचक मैच में पाकिस्तान-ए को रौंदा - Navbharat Live`,
+    slug: `sl-a-vs-pak-a-final-highlights-navbharat-live-2026`,
+    original_title: `SL A vs PAK A Final Highlights: श्रीलंका-ए ने जीता राइंजिंग कप का खिताब, रोमांचक मैच में पाकिस्तान-ए को रौंदा - Navbharat Live`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:32Z`,
+    updated_at: `2026-11-29T21:53:32Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/sports/cricket/sri-lanka-a-vs-pakistan-a-final-live-score-asia-cup-rising-stars-2026-ars24`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/sl-a-vs-pak-a-final-highlights-navbharat-live-2026.jpg`,
+    image_alt: `SL A vs PAK A Final Highlights: श्रीलंका-ए ने जीता राइंजिंग कप का खिताब, रोमांचक मैच में पाकिस्तान-ए को रौंदा - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Pakistan A vs Sri Lanka A, Rising Stars Asia Cup Final Match Report: रोमांचक फाइनल मुकाबले में श्रीलंका ने पाकिस्तान को 1 विकेट से हराकर राइजिंग स्टार्स एशिया कप का खिताब अपने नाम कर लिया। पाकिस्तान से मिले 217 रन के लक्ष्य का पीछा करते हुए`,
+    content: `Pakistan A vs Sri Lanka A, Rising Stars Asia Cup Final Match Report: रोमांचक फाइनल मुकाबले में श्रीलंका ने पाकिस्तान को 1 विकेट से हराकर राइजिंग स्टार्स एशिया कप का खिताब अपने नाम कर लिया। पाकिस्तान से मिले 217 रन के लक्ष्य का पीछा करते हुए श्रीलंकाई टीम ने 198 रन के स्कोर पर 9 विकेट गंवा दिए थे।
+
+हालांकि, इसके बाद लाहिरू समराकून और गरुका संकेथ ने आखिरी विकेट के लिए 22 रन की नाबाद साझेदारी कर टीम को चैंपियन बना दिया।श्रीलंका-ए और पाकिस्तान-ए के बीच इस फाइनल मुकाबले से जुड़े सभी लाइव अपडेट, स्कोर और मैच की हर बड़ी जानकारी के लिए हमारे लाइव ब्लॉग से जुड़े रहें....एशिया कप राइजिंग स्टार्स के इतिहास में पाकिस्तान-ए सबसे सफल टीम है।
+
+उसने अब तक तीन बार (2019, 2023 और 2025) खिताब जीता है। पाकिस्तान की टीम मौजूदा चैंपियन भी है। दूसरी ओर, श्रीलंका-ए ने 2017 और 2018 में लगातार दो बार ट्रॉफी अपने नाम की थी। अब उसकी नजर तीसरी बार चैंपियन बनने पर होगी। पाकिस्तान अगर फाइनल जीतता है तो वह अपना खिताब बरकरार रखेगा। वहीं, श्रीलंका की जीत से दोनों टीमों के खिताब की संख्या तीन-तीन हो जाएगी।.पाकिस्तान A बनाम श्रीलंका A के बीच साल 2017 से कुल नौ मुकाबले (वनडे और टी-20) खेले गए हैं।
+
+पाकिस्तान ए की टीम ने पांच मुकाबले जीते हैं। श्रीलंका ए को दो बार जीत मिली है। वहीं दो मैच का नतीजा नहीं निकल सका है।.पाकिस्तान ए की प्लेइंग XI: शमाइल हुसैन, माज़ सदाकत, शाहज़ैब ख़ान, हसन नवाज़, अब्दुल समद (कप्तान), फरहान यूसुफ, रोहेल नाज़िर (विकेटकीपर), मुहम्मद इमरान रंधावा, अहमद दानियाल, सुफयान मोकीम, अली रज़ाश्रीलंका ए की प्लेइंग XI: लसिथ क्रूसपुल्ले, सिनेथ जयवर्धने, निशान मधुश्का (विकेटकीपर), पवन रत्नायके (कप्तान), निपुण धनंजय, जनिथ लियानागे, रविंदु फर्नांडो, विजयकांत वियास्कांत, लहिरू समराकून, वानुजा सहन, गरुका संकेथ.श्रीलंका-ए के खिलाफ एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान को पहला झटका लगा है।
+
+रविंदु फर्नांडो ने माज सदाकत को 5 रनों के निजी स्कोर पर पवेलियन भेज दिया है।&nbsp; 3 ओवर की समाप्ति तक पाकिस्तान का स्कोर 13/1 है। शमील हुसैन 8* और शाहजैब खान 0* पर खेल रहे हैं।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए के खिलाफ पाकिस्तान ने 10 ओवर में 50 रन पूरे कर लिए हैं।
+
+पाकिस्तान ने माज सदाकत का विकेट जल्दी गंवाया था। 10 ओवर के बाद पाकिस्तान-ए का स्कोर 52/1 है। शमील हुसैन 34* और शाहजैब खान 13* रन बनाकर मैदान पर हैं।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान को दूसरा बड़ा झटका लगा है। गरुका संकेत ने ओपनर शमील हुसैन को पवेलियन भेज दिया।
+
+शमील ने 40 रन बनाए और आउट हो गए। 14 ओवर के बाद पाकिस्तान-ए का स्कोर 65/2 है।.पाकिस्तान-ए ने श्रीलंका-ए के खिलाफ एशिया कप राइजिंग स्टार्स 2026 में तीसरा विकेट खो दिया। हसन नवाज बड़ी पारी नहीं खेल सके और वानुजा सहान ने उन्हें नौ रन पर आउट कर दिया। 21 ओवर के बाद पाकिस्तान का स्कोर 92/3 है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान ने 100 रन पूरे कर लिए हैं।
+
+पाकिस्तान-ए की टीम ने 24.1 ओवर में यह स्कोर हासिल किया है। 24.1 ओवर के बाद पाकिस्तान-ए का स्कोर 100/3 है। शाहजैब खान 42* और अब्दुल समद 2* रन बनाकर मैदान पर हैं।.श्रीलंका-ए के खिलाफ पाकिस्तान के कप्तान अब्दुल समद ने शाहजैब खान के साथ मिलकर टीम को संभालने की कोशिश की। लेकिन श्रीलंकाई गेंदबाजों ने जोरदार वापसी की और समद को आउट कर दिया।
+
+निपुण धनंजय ने समद को 33 रन पर पवेलियन भेजा। 34 ओवर के बाद पाकिस्तान-ए का स्कोर 151-4 है।.यहां पाकिस्तान का एक और विकेट गिर गया है। फरहान यूसुफ 11 गेंदों में 7 रन बनाकर पवेलियन लौट गए। रविंदु लगातार अनुशासित गेंदबाजी से प्रभावित कर रहे थे और आखिरकार उन्हें इसका इनाम मिल गया।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तानी बल्लेबाजों का प्रदर्शन बेहद खराब रहा।
+
+पूरे टूर्नामेंट में अजेय रहने वाली पाकिस्तानी टीम की बल्लेबाजी फाइनल में कमजोर साबित हुई और ताश के पत्तों की तरह बिखर गई। वानुजा सहान ने अहमद दानियाल को मात्र दो रन पर आउट कर पाकिस्तान को आठवां झटका दिया।.पाकिस्तान ए ने इस संस्करण में पहली बार 50 ओवर का पूरा खेल खेला और 9 विकेट के नुकसान पर 216 रन बनाए।
+
+पहले बल्लेबाजी करने का फैसला करने वाली टीम का प्रदर्शन मिला-जुला रहा। पांच बल्लेबाज दहाई का आंकड़ा पार करने में सफल रहे, लेकिन कोई भी अपनी शुरुआत को बड़ी पारी में नहीं बदल सका। शाहज़ैब खान ने 91 गेंदों पर 60 रन बनाकर पारी को संभाला। वहीं, शमिल हुसैन, अब्दुल समद और रोहेल नाज़िर ने भी अहम योगदान दिया और लगातार विकेट गंवाने के बावजूद स्कोरबोर्ड को आगे बढ़ाते रहे।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान-ए के खिलाफ श्रीलंका-ए ने अपनी पारी की शुरुआत कर दी है।
+
+श्रीलंकाई टीम को जीत के लिए 217 रनों का लक्ष्य मिला है। वे तीसरी बार खिताब जीतने की कोशिश में हैं। श्रीलंका के लिए लसिथ क्रूसपुले और सिनेथ जवर्धने सलामी बल्लेबाज के रूप में मैदान पर उतरे हैं।.पाकिस्तान ए को बड़ी कामयाबी मिली, ऑफ स्टंप के बाहर लेंथ गेंद पर सिनेत ने कवर के ऊपर से शॉट खेलने की कोशिश की, लेकिन वह चूक गए।
+
+सिनेत अंपायर के फैसले से हैरान थे और क्रीज छोड़ने को तैयार नहीं थे, लेकिन अंपायर का फैसला अंतिम था। उन्हें 20 रन बनाकर पवेलियन लौटना पड़ा।.अली रजा ने ऑफ स्टंप के बाहर शॉर्ट गेंद डाली। क्रूपुल्ले ने पुल शॉट खेलने की कोशिश की, लेकिन गेंद उनके बल्ले का टॉप एज लेकर हवा में चली गई। विकेटकीपर रोहैल नज़ीर कैच पकड़ने के लिए दौड़े और थर्ड मैन की दिशा में जाकर सुरक्षित कैच लपक लिया।
+
+10 ओवर की समाप्ति तक श्रीलंका-ए का स्कोर 60/2 है। निशान मदुश्का 12* और कप्तान पवन रत्नायके 0* पर खेल रहे हैं।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए की टीम ने मजबूत स्थिति बना ली है। हालांकि उन्होंने दो विकेट खो दिए हैं, लेकिन उनकी पकड़ मुकाबले पर बनी हुई है। 14 ओवर के बाद श्रीलंका-ए का स्कोर 98/2 है।
+
+निशान मदुश्का 36* और कप्तान पवन रत्नायके 13* रन बनाकर खेल रहे हैं।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए की टीम ने मजबूत स्थिति बना रखी है। हालांकि उन्होंने दो विकेट खो दिए हैं, लेकिन मैच पर उनकी पकड़ अभी भी मजबूत है। 20 ओवर पूरे होने तक श्रीलंका-ए का स्कोर 125/2 है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान-ए के खिलाफ श्रीलंका-ए की टीम मजबूत स्थिति में है।
+
+दो विकेट गिरने के बाद निशान मदुश्का और पवन रत्नायके ने पारी को संभाला। मदुश्का ने शानदार अर्धशतक लगाया है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए को चौथा झटका लगा। कप्तान पवन रत्नायके के आउट होने के बाद सुफियान मुकीम ने उसी ओवर में निपुण धनंजय को भी पवेलियन भेजा। निपुण धनंजय खाता खोलने में असफल रहे और शून्य पर आउट हो गए।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए ने 150 रन पूरे कर लिए हैं।
+
+यह आंकड़ा उन्होंने 26वें ओवर में पार किया। निशान मदुश्का अर्धशतक बनाकर क्रीज पर टिके हुए हैं। 28 ओवर के बाद श्रीलंका-ए का स्कोर 168-5 है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका को सातवां झटका लगा है। अहमद दानियाल ने निशान मदुश्का को आउट कर दिया है। मदुश्का ने 87 रन बनाए और पवेलियन लौट गए।
+
+इसके साथ ही पाकिस्तानी टीम ने मुकाबले में वापसी कर ली है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान-ए के खिलाफ श्रीलंका-ए ने 200 रन बना लिए हैं। श्रीलंकाई टीम ने 38वें ओवर में यह स्कोर हासिल किया।.श्रीलंका-ए ने रोमांचक मुकाबले में पाकिस्तान-ए को हराकर राइजिंग एशिया कप का खिताब जीता।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/sports/cricket/sri-lanka-a-vs-pakistan-a-final-live-score-asia-cup-rising-stars-2026-ars24)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `SL A vs PAK A Final Highlights: श्रीलंका-ए ने जीता राइंजिंग कप का खिताब, रोमांचक मैच में पाकिस्तान-ए को रौंदा - Navbharat Live`,
+    summary_hi: `Pakistan A vs Sri Lanka A, Rising Stars Asia Cup Final Match Report: रोमांचक फाइनल मुकाबले में श्रीलंका ने पाकिस्तान को 1 विकेट से हराकर राइजिंग स्टार्स एशिया कप का खिताब अपने नाम कर लिया। पाकिस्तान से मिले 217 रन के लक्ष्य का पीछा करते हुए`,
+    content_hi: `Pakistan A vs Sri Lanka A, Rising Stars Asia Cup Final Match Report: रोमांचक फाइनल मुकाबले में श्रीलंका ने पाकिस्तान को 1 विकेट से हराकर राइजिंग स्टार्स एशिया कप का खिताब अपने नाम कर लिया। पाकिस्तान से मिले 217 रन के लक्ष्य का पीछा करते हुए श्रीलंकाई टीम ने 198 रन के स्कोर पर 9 विकेट गंवा दिए थे।
+
+हालांकि, इसके बाद लाहिरू समराकून और गरुका संकेथ ने आखिरी विकेट के लिए 22 रन की नाबाद साझेदारी कर टीम को चैंपियन बना दिया।श्रीलंका-ए और पाकिस्तान-ए के बीच इस फाइनल मुकाबले से जुड़े सभी लाइव अपडेट, स्कोर और मैच की हर बड़ी जानकारी के लिए हमारे लाइव ब्लॉग से जुड़े रहें....एशिया कप राइजिंग स्टार्स के इतिहास में पाकिस्तान-ए सबसे सफल टीम है।
+
+उसने अब तक तीन बार (2019, 2023 और 2025) खिताब जीता है। पाकिस्तान की टीम मौजूदा चैंपियन भी है। दूसरी ओर, श्रीलंका-ए ने 2017 और 2018 में लगातार दो बार ट्रॉफी अपने नाम की थी। अब उसकी नजर तीसरी बार चैंपियन बनने पर होगी। पाकिस्तान अगर फाइनल जीतता है तो वह अपना खिताब बरकरार रखेगा। वहीं, श्रीलंका की जीत से दोनों टीमों के खिताब की संख्या तीन-तीन हो जाएगी।.पाकिस्तान A बनाम श्रीलंका A के बीच साल 2017 से कुल नौ मुकाबले (वनडे और टी-20) खेले गए हैं।
+
+पाकिस्तान ए की टीम ने पांच मुकाबले जीते हैं। श्रीलंका ए को दो बार जीत मिली है। वहीं दो मैच का नतीजा नहीं निकल सका है।.पाकिस्तान ए की प्लेइंग XI: शमाइल हुसैन, माज़ सदाकत, शाहज़ैब ख़ान, हसन नवाज़, अब्दुल समद (कप्तान), फरहान यूसुफ, रोहेल नाज़िर (विकेटकीपर), मुहम्मद इमरान रंधावा, अहमद दानियाल, सुफयान मोकीम, अली रज़ाश्रीलंका ए की प्लेइंग XI: लसिथ क्रूसपुल्ले, सिनेथ जयवर्धने, निशान मधुश्का (विकेटकीपर), पवन रत्नायके (कप्तान), निपुण धनंजय, जनिथ लियानागे, रविंदु फर्नांडो, विजयकांत वियास्कांत, लहिरू समराकून, वानुजा सहन, गरुका संकेथ.श्रीलंका-ए के खिलाफ एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान को पहला झटका लगा है।
+
+रविंदु फर्नांडो ने माज सदाकत को 5 रनों के निजी स्कोर पर पवेलियन भेज दिया है।&nbsp; 3 ओवर की समाप्ति तक पाकिस्तान का स्कोर 13/1 है। शमील हुसैन 8* और शाहजैब खान 0* पर खेल रहे हैं।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए के खिलाफ पाकिस्तान ने 10 ओवर में 50 रन पूरे कर लिए हैं।
+
+पाकिस्तान ने माज सदाकत का विकेट जल्दी गंवाया था। 10 ओवर के बाद पाकिस्तान-ए का स्कोर 52/1 है। शमील हुसैन 34* और शाहजैब खान 13* रन बनाकर मैदान पर हैं।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान को दूसरा बड़ा झटका लगा है। गरुका संकेत ने ओपनर शमील हुसैन को पवेलियन भेज दिया।
+
+शमील ने 40 रन बनाए और आउट हो गए। 14 ओवर के बाद पाकिस्तान-ए का स्कोर 65/2 है।.पाकिस्तान-ए ने श्रीलंका-ए के खिलाफ एशिया कप राइजिंग स्टार्स 2026 में तीसरा विकेट खो दिया। हसन नवाज बड़ी पारी नहीं खेल सके और वानुजा सहान ने उन्हें नौ रन पर आउट कर दिया। 21 ओवर के बाद पाकिस्तान का स्कोर 92/3 है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान ने 100 रन पूरे कर लिए हैं।
+
+पाकिस्तान-ए की टीम ने 24.1 ओवर में यह स्कोर हासिल किया है। 24.1 ओवर के बाद पाकिस्तान-ए का स्कोर 100/3 है। शाहजैब खान 42* और अब्दुल समद 2* रन बनाकर मैदान पर हैं।.श्रीलंका-ए के खिलाफ पाकिस्तान के कप्तान अब्दुल समद ने शाहजैब खान के साथ मिलकर टीम को संभालने की कोशिश की। लेकिन श्रीलंकाई गेंदबाजों ने जोरदार वापसी की और समद को आउट कर दिया।
+
+निपुण धनंजय ने समद को 33 रन पर पवेलियन भेजा। 34 ओवर के बाद पाकिस्तान-ए का स्कोर 151-4 है।.यहां पाकिस्तान का एक और विकेट गिर गया है। फरहान यूसुफ 11 गेंदों में 7 रन बनाकर पवेलियन लौट गए। रविंदु लगातार अनुशासित गेंदबाजी से प्रभावित कर रहे थे और आखिरकार उन्हें इसका इनाम मिल गया।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तानी बल्लेबाजों का प्रदर्शन बेहद खराब रहा।
+
+पूरे टूर्नामेंट में अजेय रहने वाली पाकिस्तानी टीम की बल्लेबाजी फाइनल में कमजोर साबित हुई और ताश के पत्तों की तरह बिखर गई। वानुजा सहान ने अहमद दानियाल को मात्र दो रन पर आउट कर पाकिस्तान को आठवां झटका दिया।.पाकिस्तान ए ने इस संस्करण में पहली बार 50 ओवर का पूरा खेल खेला और 9 विकेट के नुकसान पर 216 रन बनाए।
+
+पहले बल्लेबाजी करने का फैसला करने वाली टीम का प्रदर्शन मिला-जुला रहा। पांच बल्लेबाज दहाई का आंकड़ा पार करने में सफल रहे, लेकिन कोई भी अपनी शुरुआत को बड़ी पारी में नहीं बदल सका। शाहज़ैब खान ने 91 गेंदों पर 60 रन बनाकर पारी को संभाला। वहीं, शमिल हुसैन, अब्दुल समद और रोहेल नाज़िर ने भी अहम योगदान दिया और लगातार विकेट गंवाने के बावजूद स्कोरबोर्ड को आगे बढ़ाते रहे।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान-ए के खिलाफ श्रीलंका-ए ने अपनी पारी की शुरुआत कर दी है।
+
+श्रीलंकाई टीम को जीत के लिए 217 रनों का लक्ष्य मिला है। वे तीसरी बार खिताब जीतने की कोशिश में हैं। श्रीलंका के लिए लसिथ क्रूसपुले और सिनेथ जवर्धने सलामी बल्लेबाज के रूप में मैदान पर उतरे हैं।.पाकिस्तान ए को बड़ी कामयाबी मिली, ऑफ स्टंप के बाहर लेंथ गेंद पर सिनेत ने कवर के ऊपर से शॉट खेलने की कोशिश की, लेकिन वह चूक गए।
+
+सिनेत अंपायर के फैसले से हैरान थे और क्रीज छोड़ने को तैयार नहीं थे, लेकिन अंपायर का फैसला अंतिम था। उन्हें 20 रन बनाकर पवेलियन लौटना पड़ा।.अली रजा ने ऑफ स्टंप के बाहर शॉर्ट गेंद डाली। क्रूपुल्ले ने पुल शॉट खेलने की कोशिश की, लेकिन गेंद उनके बल्ले का टॉप एज लेकर हवा में चली गई। विकेटकीपर रोहैल नज़ीर कैच पकड़ने के लिए दौड़े और थर्ड मैन की दिशा में जाकर सुरक्षित कैच लपक लिया।
+
+10 ओवर की समाप्ति तक श्रीलंका-ए का स्कोर 60/2 है। निशान मदुश्का 12* और कप्तान पवन रत्नायके 0* पर खेल रहे हैं।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए की टीम ने मजबूत स्थिति बना ली है। हालांकि उन्होंने दो विकेट खो दिए हैं, लेकिन उनकी पकड़ मुकाबले पर बनी हुई है। 14 ओवर के बाद श्रीलंका-ए का स्कोर 98/2 है।
+
+निशान मदुश्का 36* और कप्तान पवन रत्नायके 13* रन बनाकर खेल रहे हैं।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए की टीम ने मजबूत स्थिति बना रखी है। हालांकि उन्होंने दो विकेट खो दिए हैं, लेकिन मैच पर उनकी पकड़ अभी भी मजबूत है। 20 ओवर पूरे होने तक श्रीलंका-ए का स्कोर 125/2 है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान-ए के खिलाफ श्रीलंका-ए की टीम मजबूत स्थिति में है।
+
+दो विकेट गिरने के बाद निशान मदुश्का और पवन रत्नायके ने पारी को संभाला। मदुश्का ने शानदार अर्धशतक लगाया है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए को चौथा झटका लगा। कप्तान पवन रत्नायके के आउट होने के बाद सुफियान मुकीम ने उसी ओवर में निपुण धनंजय को भी पवेलियन भेजा। निपुण धनंजय खाता खोलने में असफल रहे और शून्य पर आउट हो गए।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका-ए ने 150 रन पूरे कर लिए हैं।
+
+यह आंकड़ा उन्होंने 26वें ओवर में पार किया। निशान मदुश्का अर्धशतक बनाकर क्रीज पर टिके हुए हैं। 28 ओवर के बाद श्रीलंका-ए का स्कोर 168-5 है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में श्रीलंका को सातवां झटका लगा है। अहमद दानियाल ने निशान मदुश्का को आउट कर दिया है। मदुश्का ने 87 रन बनाए और पवेलियन लौट गए।
+
+इसके साथ ही पाकिस्तानी टीम ने मुकाबले में वापसी कर ली है।.एशिया कप राइजिंग स्टार्स 2026 के फाइनल में पाकिस्तान-ए के खिलाफ श्रीलंका-ए ने 200 रन बना लिए हैं। श्रीलंकाई टीम ने 38वें ओवर में यह स्कोर हासिल किया।.श्रीलंका-ए ने रोमांचक मुकाबले में पाकिस्तान-ए को हराकर राइजिंग एशिया कप का खिताब जीता।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/sports/cricket/sri-lanka-a-vs-pakistan-a-final-live-score-asia-cup-rising-stars-2026-ars24)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक SL A vs PAK A Final Highlights: श्रीलंका-ए ने जीता राइंजिंग कप का खिताब, रोमांचक मैच में पाकिस्तान-ए को रौंदा - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 306,
+    title: `Bigg Boss 20: Love Gill gets evicted from the reality show; host Salman Khan says, 'You should leave the`,
+    slug: `bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-2026`,
+    original_title: `Bigg Boss 20: Love Gill gets evicted from the reality show; host Salman Khan says, 'You should leave the`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:38Z`,
+    updated_at: `2026-11-29T21:53:38Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-khan-says-you-should-leave-the-show-with-dignity/articleshow/136273056.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-2026.jpg`,
+    image_alt: `Bigg Boss 20: Love Gill gets evicted from the reality show; host Salman Khan says, 'You should leave the`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `The latest episode of Bigg Boss 20 saw several dramatic moments, with Salman Khan schooling the contestants over their behaviour in the show this week. The Weekend Ka Vaar also witnessed several emotional moments after Salman Khan confronte`,
+    content: `The latest episode of Bigg Boss 20 saw several dramatic moments, with Salman Khan schooling the contestants over their behaviour in the show this week. The Weekend Ka Vaar also witnessed several emotional moments after Salman Khan confronted ScoutOP and Gullu over their conversation about Love Gill.
+
+The host also played a video in which the two were seen making several remarks against Love.One of the major highlights of the episode was Love Gill’s eviction, which came as a major surprise to the housemates. Salman Khan advised her not to say a single word, to put on a smile, and to leave the show with dignity.
+
+Love agreed with the host and followed his advice. Amrapali Dubey, on the other hand, who shared a close bond with her, got emotional as Love was evicted.Scout requested the host to let him put forward his point regarding the controversy with Love Gill. He mentioned that his intention was not to hurt anyone and that he was the closest to Love Gill in the house.
+
+However, he also apologised for his abusive language and the remarks he had made against Love.In the conversation played by Salman Khan, Scout was seen telling Gullu that he was angry with Love and felt he had wasted four weeks on their friendship. He also spoke about how he had shaved his head out of frustration and described the experience as traumatic.Scout recalled how Love would take care of him, remind him to eat, wake him up and even apply oil to his hair.
+
+He further alleged that she would often sit near him and stare at him, making him uncomfortable. Scout also made remarks suggesting that Love was trying to tempt him, which became a major point of discussion during Salman Khan’s confrontation with the contestants.Towards the end of the episode, Salman Khan confirmed that Gullu, Kanika and Love Gill were the unsafe contestants and that one of the three might go home.
+
+Later, the host confirmed that Love Gill had been evicted from the reality show.Get the latest TV News, TV Shows and more. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-khan-says-you-should-leave-the-show-with-dignity/articleshow/136273056.cms)`,
+    title_en: `Bigg Boss 20: Love Gill gets evicted from the reality show; host Salman Khan says, 'You should leave the`,
+    summary_en: `The latest episode of Bigg Boss 20 saw several dramatic moments, with Salman Khan schooling the contestants over their behaviour in the show this week. The Weekend Ka Vaar also witnessed several emotional moments after Salman Khan confronte`,
+    content_en: `The latest episode of Bigg Boss 20 saw several dramatic moments, with Salman Khan schooling the contestants over their behaviour in the show this week. The Weekend Ka Vaar also witnessed several emotional moments after Salman Khan confronted ScoutOP and Gullu over their conversation about Love Gill.
+
+The host also played a video in which the two were seen making several remarks against Love.One of the major highlights of the episode was Love Gill’s eviction, which came as a major surprise to the housemates. Salman Khan advised her not to say a single word, to put on a smile, and to leave the show with dignity.
+
+Love agreed with the host and followed his advice. Amrapali Dubey, on the other hand, who shared a close bond with her, got emotional as Love was evicted.Scout requested the host to let him put forward his point regarding the controversy with Love Gill. He mentioned that his intention was not to hurt anyone and that he was the closest to Love Gill in the house.
+
+However, he also apologised for his abusive language and the remarks he had made against Love.In the conversation played by Salman Khan, Scout was seen telling Gullu that he was angry with Love and felt he had wasted four weeks on their friendship. He also spoke about how he had shaved his head out of frustration and described the experience as traumatic.Scout recalled how Love would take care of him, remind him to eat, wake him up and even apply oil to his hair.
+
+He further alleged that she would often sit near him and stare at him, making him uncomfortable. Scout also made remarks suggesting that Love was trying to tempt him, which became a major point of discussion during Salman Khan’s confrontation with the contestants.Towards the end of the episode, Salman Khan confirmed that Gullu, Kanika and Love Gill were the unsafe contestants and that one of the three might go home.
+
+Later, the host confirmed that Love Gill had been evicted from the reality show.Get the latest TV News, TV Shows and more. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-khan-says-you-should-leave-the-show-with-dignity/articleshow/136273056.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Bigg Boss 20: Love Gill gets evicted from the reality show; host Salman Khan says, 'You should leave the.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 307,
+    title: `इमरान हाशमी की दूसरी हाईएस्ट ओपनिंग वीकेंड बनी गनमास्टर जी9, तोड़े 5 फिल्मों - ABP News`,
+    slug: `9-5-abp-news-2026`,
+    original_title: `इमरान हाशमी की दूसरी हाईएस्ट ओपनिंग वीकेंड बनी गनमास्टर जी9, तोड़े 5 फिल्मों - ABP News`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:40Z`,
+    updated_at: `2026-11-29T21:53:40Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/entertainment/bollywood/gunmaaster-g9-box-office-collection-becomes-emraan-hashmi-2nd-highest-opening-weekend-grosser-post-covid-3220984`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/9-5-abp-news-2026.jpg`,
+    image_alt: `इमरान हाशमी की दूसरी हाईएस्ट ओपनिंग वीकेंड बनी गनमास्टर जी9, तोड़े 5 फिल्मों - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `इमरान हाशमी और जेनेलिया देशमुख की जोड़ी इन दिनों फिल्म 'गनमास्टर जी9' की रिलीज को लेकर चर्चा में हैं. इस फिल्म के जरिए दोनों की जोड़ी को पहली बार पर्दे पर देखा गया और इसमें उनकी केमिस्ट्री को भी पसंद किया जा रहा है लेकिन ये 'रामायण' की तबाह`,
+    content: `इमरान हाशमी और जेनेलिया देशमुख की जोड़ी इन दिनों फिल्म 'गनमास्टर जी9' की रिलीज को लेकर चर्चा में हैं. इस फिल्म के जरिए दोनों की जोड़ी को पहली बार पर्दे पर देखा गया और इसमें उनकी केमिस्ट्री को भी पसंद किया जा रहा है लेकिन ये 'रामायण' की तबाही के बीच बॉक्स ऑफिस पर खास परफॉर्म नहीं कर पा रही है लेकिन इसके बावजूद भी इसने ओपनिंग वीकेंड में पोस्ट कोविड इमरान हाशमी के करियर का रिकॉर्ड बना दिया है.&nbsp;
+दरअसल, इमरान हाशमी की फिल्म 'गनमास्टर जी9' को इस फ्राइडे रिलीज किया गया और इसकी शुरुआत काफी धीमी रही.
+
+लेकिन शनिवार को उछाल आई और अब रविवार यानी की तीसरे दिन के कलेक्शन के बाद ये कोविड के बाद इमरान के करियर की दूसरी बिगेस्ट ओपनिंग वीकेंड फिल्म बन गई है. चलिए बताते हैं इसके पहले ओपनिंग वीकेंड के कलेक्शन के बारे में. 'गनमास्टर जी9' का डे-3 बॉक्स ऑफिस कलेक्शन
+'गनमास्टर जी9' की बॉक्स ऑफिस पर पहले दिन शुरुआत भले ही फीकी और सिंगल डिजिट में रही थी लेकिन ये पोस्ट कोविड इमरान हाशमी की दूसरी बिगेस्ट ओपनर फिल्म साबित हुई थी.
+
+इसी के बाद अब इसने ओपनिंग वीकेंड पर भी रिकॉर्ड बना दिया है.- सैकनिल्क के अनुसार, फिल्म ने पहले दिन 3.65 करोड़ का बिजनेस किया था.- जबकि फिल्म ने दूसरे दिन 19.2% की बंपर छलांग मारी और 4.35 करोड़ का कलेक्शन कर लिया.- फिल्म ने रविवार यानी कि तीसरे दिन 8.30 बजे तक 4.02 करोड़ का कारोबार किया.- इसके बाद फिल्म का इंडिया नेट कलेक्शन 12.02 करोड़ हो गया.
+
+'गनमास्टर जी9' बनी इमरान हाशमी की दूसरी हाईएस्ट ओपनिंग वीकेंड (पोस्ट कोविड)
+इसी के साथ ही इमरान हाशमी की फिल्म 'गनमास्टर जी9' ने ओपनिंग वीकेंड में इमरान हाशमी के लिए बड़ा रिकॉर्ड बना दिया है. ये पोस्ट कोविड उनकी दूसरी हाईएस्ट ओपनिंग वीकेंड फिल्म बन गई है. जबकि नंबर 1 पर इस साल रिलीज हुई फिल्म 'आवारापन 2' है.
+
+बॉलीवुड हंगामा के अनुसार, देखिए पोस्ट कोविड इमरान हाशमी की हाईएस्ट ओपनिंग वीकेंड फिल्में और उनकी कमाई...&nbsp;
+1. आवारापन 2- 81.50 करोड़2. गनमास्टर जी9- 12.02 करोड़ (8.30 बजे तक)3. मुंबई सागा- 8.74 करोड़4. सेल्फी- 10.30 करोड़5. हक- 8.95 करोड़6. ग्राउंड जीरो- 5 करोड़7. चेहरे- 1.70 करोड़
+इमरान हाशमी की ऑल टाइम हाईएस्ट ओपनिंग वीकेंड ग्रॉसर
+1.
+
+आवारापन 2- 81.89 करोड़2. बादशाहो- 43.30 करोड़3. राज 3- 36.02 करोड़4. द डर्टी पिक्चर- 32.70 करोड़5. जन्नत 2- 24.03 करोड़6. मर्डर 2- 22.35 करोड़7. घनचक्कर- 22.30 करोड़8. वन्स अपोन अ टाइम इन मुंबई- 22.01 करोड़9. अजहर- 20.8 करोड़10. राज रीबूट- 18.09 करोड़
+(नोट- इन फिल्मों के बॉक्स ऑफिस के आंकड़े बॉलीवुड हंगामा से लिए गए हैं.)
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/bollywood/gunmaaster-g9-box-office-collection-becomes-emraan-hashmi-2nd-highest-opening-weekend-grosser-post-covid-3220984)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `इमरान हाशमी की दूसरी हाईएस्ट ओपनिंग वीकेंड बनी गनमास्टर जी9, तोड़े 5 फिल्मों - ABP News`,
+    summary_hi: `इमरान हाशमी और जेनेलिया देशमुख की जोड़ी इन दिनों फिल्म 'गनमास्टर जी9' की रिलीज को लेकर चर्चा में हैं. इस फिल्म के जरिए दोनों की जोड़ी को पहली बार पर्दे पर देखा गया और इसमें उनकी केमिस्ट्री को भी पसंद किया जा रहा है लेकिन ये 'रामायण' की तबाह`,
+    content_hi: `इमरान हाशमी और जेनेलिया देशमुख की जोड़ी इन दिनों फिल्म 'गनमास्टर जी9' की रिलीज को लेकर चर्चा में हैं. इस फिल्म के जरिए दोनों की जोड़ी को पहली बार पर्दे पर देखा गया और इसमें उनकी केमिस्ट्री को भी पसंद किया जा रहा है लेकिन ये 'रामायण' की तबाही के बीच बॉक्स ऑफिस पर खास परफॉर्म नहीं कर पा रही है लेकिन इसके बावजूद भी इसने ओपनिंग वीकेंड में पोस्ट कोविड इमरान हाशमी के करियर का रिकॉर्ड बना दिया है.&nbsp;
+दरअसल, इमरान हाशमी की फिल्म 'गनमास्टर जी9' को इस फ्राइडे रिलीज किया गया और इसकी शुरुआत काफी धीमी रही.
+
+लेकिन शनिवार को उछाल आई और अब रविवार यानी की तीसरे दिन के कलेक्शन के बाद ये कोविड के बाद इमरान के करियर की दूसरी बिगेस्ट ओपनिंग वीकेंड फिल्म बन गई है. चलिए बताते हैं इसके पहले ओपनिंग वीकेंड के कलेक्शन के बारे में. 'गनमास्टर जी9' का डे-3 बॉक्स ऑफिस कलेक्शन
+'गनमास्टर जी9' की बॉक्स ऑफिस पर पहले दिन शुरुआत भले ही फीकी और सिंगल डिजिट में रही थी लेकिन ये पोस्ट कोविड इमरान हाशमी की दूसरी बिगेस्ट ओपनर फिल्म साबित हुई थी.
+
+इसी के बाद अब इसने ओपनिंग वीकेंड पर भी रिकॉर्ड बना दिया है.- सैकनिल्क के अनुसार, फिल्म ने पहले दिन 3.65 करोड़ का बिजनेस किया था.- जबकि फिल्म ने दूसरे दिन 19.2% की बंपर छलांग मारी और 4.35 करोड़ का कलेक्शन कर लिया.- फिल्म ने रविवार यानी कि तीसरे दिन 8.30 बजे तक 4.02 करोड़ का कारोबार किया.- इसके बाद फिल्म का इंडिया नेट कलेक्शन 12.02 करोड़ हो गया.
+
+'गनमास्टर जी9' बनी इमरान हाशमी की दूसरी हाईएस्ट ओपनिंग वीकेंड (पोस्ट कोविड)
+इसी के साथ ही इमरान हाशमी की फिल्म 'गनमास्टर जी9' ने ओपनिंग वीकेंड में इमरान हाशमी के लिए बड़ा रिकॉर्ड बना दिया है. ये पोस्ट कोविड उनकी दूसरी हाईएस्ट ओपनिंग वीकेंड फिल्म बन गई है. जबकि नंबर 1 पर इस साल रिलीज हुई फिल्म 'आवारापन 2' है.
+
+बॉलीवुड हंगामा के अनुसार, देखिए पोस्ट कोविड इमरान हाशमी की हाईएस्ट ओपनिंग वीकेंड फिल्में और उनकी कमाई...&nbsp;
+1. आवारापन 2- 81.50 करोड़2. गनमास्टर जी9- 12.02 करोड़ (8.30 बजे तक)3. मुंबई सागा- 8.74 करोड़4. सेल्फी- 10.30 करोड़5. हक- 8.95 करोड़6. ग्राउंड जीरो- 5 करोड़7. चेहरे- 1.70 करोड़
+इमरान हाशमी की ऑल टाइम हाईएस्ट ओपनिंग वीकेंड ग्रॉसर
+1.
+
+आवारापन 2- 81.89 करोड़2. बादशाहो- 43.30 करोड़3. राज 3- 36.02 करोड़4. द डर्टी पिक्चर- 32.70 करोड़5. जन्नत 2- 24.03 करोड़6. मर्डर 2- 22.35 करोड़7. घनचक्कर- 22.30 करोड़8. वन्स अपोन अ टाइम इन मुंबई- 22.01 करोड़9. अजहर- 20.8 करोड़10. राज रीबूट- 18.09 करोड़
+(नोट- इन फिल्मों के बॉक्स ऑफिस के आंकड़े बॉलीवुड हंगामा से लिए गए हैं.)
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/bollywood/gunmaaster-g9-box-office-collection-becomes-emraan-hashmi-2nd-highest-opening-weekend-grosser-post-covid-3220984)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक इमरान हाशमी की दूसरी हाईएस्ट ओपनिंग वीकेंड बनी गनमास्टर जी9, तोड़े 5 फिल्मों - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 308,
+    title: `Ramayana: Turning heritage into soft power - The Pioneer`,
+    slug: `ramayana-turning-heritage-into-soft-power-the-pioneer-2026`,
+    original_title: `Ramayana: Turning heritage into soft power - The Pioneer`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:44Z`,
+    updated_at: `2026-11-29T21:53:44Z`,
+    source_name: `The Pioneer`,
+    source_url: `https://dailypioneer.com/opinion/ramayana-turning-heritage-into-soft-power`,
+    source_courtesy: `Source: The Pioneer`,
+    image_url: `/images/articles/ramayana-turning-heritage-into-soft-power-the-pioneer-2026.jpg`,
+    image_alt: `Ramayana: Turning heritage into soft power - The Pioneer`,
+    image_courtesy: `Image: The Pioneer (External Source Attribution)`,
+    image_photographer: `The Pioneer`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `The cinematic retelling of the Ramayana has opened new possibilities for Indian cinema, combining mythology, technology and global collaboration. Its wider significance lies in transforming civilisational storytelling into an instrument of `,
+    content: `The cinematic retelling of the Ramayana has opened new possibilities for Indian cinema, combining mythology, technology and global collaboration. Its wider significance lies in transforming civilisational storytelling into an instrument of cultural diplomacy, strengthening India’s soft power and expanding its creative economy.There is an unprecedented buzz surrounding the release of Ramayana and its impact on the silver screen, audiences and storytelling in the cinematic space.
+
+While there have been innumerable discussions and narrations on stories in the past, this adaptation has given a new mantra of success at the box office. Ramayana has translated a legacy, civilizational story to a unique cinematic experience. The movie has reinforced India’s first standing on the platform of global cinema, and solidified the influence of cultural heritage and setting within the cinema ecosystem.The deadly combination of Nitesh Tiwari and Namit Malhotra has opened a new chapter in filmmaking.
+
+Ramayana has given wings to dream big, expand the contours of filmmaking with a new inspiration to win hearts and minds of audiences globally. It is a unique mix of thoughts, insights, woven with clarity and depth. A new Page of cinematic excellence through which has blossomed since the World Premier on 27th October at the Academy Museum of Motion Pictures (David Geffen Theatre) in Los Angeles, California and the release on 5th November.The movie has accelerated the pace of India’s soft power prowess.
+
+It has triggered a new perception combining tradition with various forms of diplomacy, including the importance of civilizational diplomacy.Ramayana the movie has broken barriers of movie making not only in box office numbers, it has weaved together stakeholders who now could dream of putting in place an Indian product with international standing.There are many key takeaways in the cinema space after the spectacle has reached theatres.
+
+To begin with there should be an earnest effort to establish India as a global cinematic brand through appropriate verticals, platforms and institutions. The global journey of the movie which is truly a cinematic spectacle needs to draw its lessons from such ventures undertaken in the past.
+
+The movie in itself has given audiences a new grammar defining the contours of cinema on one hand, a diverse but integrated cultural language on the other.Audiences globally have gone berserk in excitement with Lord of the Rings, a movie that interconnected mythology and literature perfectly.
+
+On the other side of the spectrum, cinephiles have relished the flavour of cinematic experience through the ‘Marvel’ set of movies. Different themes, stories and ideas that have created a unique brand cohesion or the group from Iron Man in 2008 and Avengers Doomsday in December this year.
+
+In the past, India too has given shades of global imprint through movies like Baahubali, RRR, Kalki etc. These films combined storytelling, fantasy, mythology and visual effects to cast a profoundly impact on international circuit, which proved “Yes We Can”.Ramayana has given audiences a new experience to visually feel the power of philosophy, tradition, folklore, exploration and experimentation.
+
+This is a movie that has spoken a global language to visually appeal to audiences through its segments.The challenge emerging from the Ramayana experience is the need to keep pace and consistency with a new kind of cinematic universe. A universe which will require a new thought process, addressing global audience needs and mixing content with technological innovation and grandeur.
+
+A new model and strategy would have to be created, that places a matrix combining cultural nuances and sensitivity with theatrical needs, accessibility, distribution linkages and a pathway for global outreach. It would also be critical to keep balance between emotional and character portrayal, technological push and new formats of storytelling.
+
+At same time the creative competition from other countries like Korea, China and Japan would be a good professional reference to understand global practices. Strategists of this new page of cinematic experience, will also have to rethink approach towards creating a “Global Cinema Conversation”, redesigning the approach and pathway of a sustainable and digital ecosystem.The Ministry of I&amp;B could definitely work on series of themes and projects which would showcase the creative instinct, talent and capability of the Indian film Industry.
+
+India as a hub of creative services, investment and ideation. This would ensure a dual success strategy. Enhancing the depth and perspective of soft power dynamics, leading to meaningful collaborations and strengthening the outreach and deep rooting India’s creative economy. In this context what is required is a blueprint of the important role “Intellectual property” plays in the filmmaking domain.
+
+This would be a cross-cultural approach, i.e animation, gaming, OTT, Music, AR/VR - the new avenues of revenue generation. The larger picture would reflect with the impact on employment, revenue, export growth and new opportunity for India’s creative economy.Ramayana’s success has also given many firsts to begin with the collaboration between A.R.
+
+Rahman and Hans Zimmer has proved that words, notes, lyrics, tunes combine thought processes through an unbelievable emotional connect. A rare jugalbandi of ideas, instruments and Sangeet. A perfect fusion of two styles of music; India’s classical orientation with the beats of an orchestral composition.
+
+The bringing together of sound design with indigenous instruments and curated music has given music a new template of brand positioning. Many more future projects would try to attract the “Sur, Shabad and Sangeet” masterpieces of Indian music. This will certainly bring about a cultural awaking and renaissance of musical content threads within the global musical ecosystem.A key takeaway of this film could be a rethink on our “Global Distribution Strategy”.
+
+Indian films on international global circuit, need a streamlined need based, audience-centric distribution network. The Sony Pictures success needs to be taken forward realistically to build a global brand and visibility. For Indian cinema beyond theatres: the network needs to be reworked and reimagined.
+
+Cinema has emerged as a vehicle of Collaboration, Cooperation, Cohesion, Coordination and Convergence- the 5Cs of cinema. On the global front, cinema breaks barriers, overcomes obstacles, and thrives on the creativity of both old and new players.At the 57th IFFI, a new collaboration has dawned, bringing together Ramayana, BRICS, and the International Film Festival of India (IFFI), unveiling a bold new chapter in India’s cultural diplomacy.
+
+On these three verticals-ancient civilisational heritage, emerging-market geopolitics, and global cinema-though they seem different and apart, yet, they share a powerful strategic thread: the ability of cinematic storytelling to bridge borders, deepen South-South cooperation, and project India’s soft power on the world stage.&nbsp; By positioning IFFI as the cornerstone of BRICS cinematic cooperation, the spotlight on Ramayana as a powerful example of cross-border storytelling adapts across cultures has set a new wave of creativity and enthusiasm.
+
+The importance of cinema in geopolitics has grown significantly over recent years, with governments increasingly funding film projects that reflect their national interests and cultural heritage. Many countries use their film industries as a powerful tool for soft power to shape their global impression.This is the trajectory that the success of Ramayana would perhaps entail for the Indian film industry globally in the years to come.Ramayana has given audiences a new experience to visually feel the power of philosophy, tradition, folklore, exploration and experimentation.
+
+The roots of culture through history and technology have been curated effortlessly. This is a movie that has spoken a global language to visually appeal to audiences through its segments.The author is a former Civil Servant. Writes on Geostrategic Communication, Branding &amp; Cinema, Media &amp; Entertainment Industry; Views presented are personal.
+
+---
+
+**Original Source:** [The Pioneer](https://dailypioneer.com/opinion/ramayana-turning-heritage-into-soft-power)`,
+    title_en: `Ramayana: Turning heritage into soft power - The Pioneer`,
+    summary_en: `The cinematic retelling of the Ramayana has opened new possibilities for Indian cinema, combining mythology, technology and global collaboration. Its wider significance lies in transforming civilisational storytelling into an instrument of `,
+    content_en: `The cinematic retelling of the Ramayana has opened new possibilities for Indian cinema, combining mythology, technology and global collaboration. Its wider significance lies in transforming civilisational storytelling into an instrument of cultural diplomacy, strengthening India’s soft power and expanding its creative economy.There is an unprecedented buzz surrounding the release of Ramayana and its impact on the silver screen, audiences and storytelling in the cinematic space.
+
+While there have been innumerable discussions and narrations on stories in the past, this adaptation has given a new mantra of success at the box office. Ramayana has translated a legacy, civilizational story to a unique cinematic experience. The movie has reinforced India’s first standing on the platform of global cinema, and solidified the influence of cultural heritage and setting within the cinema ecosystem.The deadly combination of Nitesh Tiwari and Namit Malhotra has opened a new chapter in filmmaking.
+
+Ramayana has given wings to dream big, expand the contours of filmmaking with a new inspiration to win hearts and minds of audiences globally. It is a unique mix of thoughts, insights, woven with clarity and depth. A new Page of cinematic excellence through which has blossomed since the World Premier on 27th October at the Academy Museum of Motion Pictures (David Geffen Theatre) in Los Angeles, California and the release on 5th November.The movie has accelerated the pace of India’s soft power prowess.
+
+It has triggered a new perception combining tradition with various forms of diplomacy, including the importance of civilizational diplomacy.Ramayana the movie has broken barriers of movie making not only in box office numbers, it has weaved together stakeholders who now could dream of putting in place an Indian product with international standing.There are many key takeaways in the cinema space after the spectacle has reached theatres.
+
+To begin with there should be an earnest effort to establish India as a global cinematic brand through appropriate verticals, platforms and institutions. The global journey of the movie which is truly a cinematic spectacle needs to draw its lessons from such ventures undertaken in the past.
+
+The movie in itself has given audiences a new grammar defining the contours of cinema on one hand, a diverse but integrated cultural language on the other.Audiences globally have gone berserk in excitement with Lord of the Rings, a movie that interconnected mythology and literature perfectly.
+
+On the other side of the spectrum, cinephiles have relished the flavour of cinematic experience through the ‘Marvel’ set of movies. Different themes, stories and ideas that have created a unique brand cohesion or the group from Iron Man in 2008 and Avengers Doomsday in December this year.
+
+In the past, India too has given shades of global imprint through movies like Baahubali, RRR, Kalki etc. These films combined storytelling, fantasy, mythology and visual effects to cast a profoundly impact on international circuit, which proved “Yes We Can”.Ramayana has given audiences a new experience to visually feel the power of philosophy, tradition, folklore, exploration and experimentation.
+
+This is a movie that has spoken a global language to visually appeal to audiences through its segments.The challenge emerging from the Ramayana experience is the need to keep pace and consistency with a new kind of cinematic universe. A universe which will require a new thought process, addressing global audience needs and mixing content with technological innovation and grandeur.
+
+A new model and strategy would have to be created, that places a matrix combining cultural nuances and sensitivity with theatrical needs, accessibility, distribution linkages and a pathway for global outreach. It would also be critical to keep balance between emotional and character portrayal, technological push and new formats of storytelling.
+
+At same time the creative competition from other countries like Korea, China and Japan would be a good professional reference to understand global practices. Strategists of this new page of cinematic experience, will also have to rethink approach towards creating a “Global Cinema Conversation”, redesigning the approach and pathway of a sustainable and digital ecosystem.The Ministry of I&amp;B could definitely work on series of themes and projects which would showcase the creative instinct, talent and capability of the Indian film Industry.
+
+India as a hub of creative services, investment and ideation. This would ensure a dual success strategy. Enhancing the depth and perspective of soft power dynamics, leading to meaningful collaborations and strengthening the outreach and deep rooting India’s creative economy. In this context what is required is a blueprint of the important role “Intellectual property” plays in the filmmaking domain.
+
+This would be a cross-cultural approach, i.e animation, gaming, OTT, Music, AR/VR - the new avenues of revenue generation. The larger picture would reflect with the impact on employment, revenue, export growth and new opportunity for India’s creative economy.Ramayana’s success has also given many firsts to begin with the collaboration between A.R.
+
+Rahman and Hans Zimmer has proved that words, notes, lyrics, tunes combine thought processes through an unbelievable emotional connect. A rare jugalbandi of ideas, instruments and Sangeet. A perfect fusion of two styles of music; India’s classical orientation with the beats of an orchestral composition.
+
+The bringing together of sound design with indigenous instruments and curated music has given music a new template of brand positioning. Many more future projects would try to attract the “Sur, Shabad and Sangeet” masterpieces of Indian music. This will certainly bring about a cultural awaking and renaissance of musical content threads within the global musical ecosystem.A key takeaway of this film could be a rethink on our “Global Distribution Strategy”.
+
+Indian films on international global circuit, need a streamlined need based, audience-centric distribution network. The Sony Pictures success needs to be taken forward realistically to build a global brand and visibility. For Indian cinema beyond theatres: the network needs to be reworked and reimagined.
+
+Cinema has emerged as a vehicle of Collaboration, Cooperation, Cohesion, Coordination and Convergence- the 5Cs of cinema. On the global front, cinema breaks barriers, overcomes obstacles, and thrives on the creativity of both old and new players.At the 57th IFFI, a new collaboration has dawned, bringing together Ramayana, BRICS, and the International Film Festival of India (IFFI), unveiling a bold new chapter in India’s cultural diplomacy.
+
+On these three verticals-ancient civilisational heritage, emerging-market geopolitics, and global cinema-though they seem different and apart, yet, they share a powerful strategic thread: the ability of cinematic storytelling to bridge borders, deepen South-South cooperation, and project India’s soft power on the world stage.&nbsp; By positioning IFFI as the cornerstone of BRICS cinematic cooperation, the spotlight on Ramayana as a powerful example of cross-border storytelling adapts across cultures has set a new wave of creativity and enthusiasm.
+
+The importance of cinema in geopolitics has grown significantly over recent years, with governments increasingly funding film projects that reflect their national interests and cultural heritage. Many countries use their film industries as a powerful tool for soft power to shape their global impression.This is the trajectory that the success of Ramayana would perhaps entail for the Indian film industry globally in the years to come.Ramayana has given audiences a new experience to visually feel the power of philosophy, tradition, folklore, exploration and experimentation.
+
+The roots of culture through history and technology have been curated effortlessly. This is a movie that has spoken a global language to visually appeal to audiences through its segments.The author is a former Civil Servant. Writes on Geostrategic Communication, Branding &amp; Cinema, Media &amp; Entertainment Industry; Views presented are personal.
+
+---
+
+**Original Source:** [The Pioneer](https://dailypioneer.com/opinion/ramayana-turning-heritage-into-soft-power)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Pioneer.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Ramayana: Turning heritage into soft power - The Pioneer.`,
+    primary_source: `The Pioneer`,
+  },
+  {
+    id: 309,
+    title: `अंडा गांव में 24 घंटे का अखंड रामायण पाठ: हवन-पूजन के बाद भंडारा होगा, सैकड़ों श्रद्धालुओं ने प्रसाद ग्रहण ... - Dainik Bhaskar`,
+    slug: `24-dainik-bhaskar-2026`,
+    original_title: `अंडा गांव में 24 घंटे का अखंड रामायण पाठ: हवन-पूजन के बाद भंडारा होगा, सैकड़ों श्रद्धालुओं ने प्रसाद ग्रहण ... - Dainik Bhaskar`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T21:53:51Z`,
+    updated_at: `2026-11-29T21:53:51Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/uttar-pradesh/jalaun/paniyara/news/anda-gaon-konch-akhand-ramayan-path-hanuman-mandir-bhandara-139836517.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/24-dainik-bhaskar-2026.jpg`,
+    image_alt: `अंडा गांव में 24 घंटे का अखंड रामायण पाठ: हवन-पूजन के बाद भंडारा होगा, सैकड़ों श्रद्धालुओं ने प्रसाद ग्रहण ... - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `कोंच तहसील की ग्राम पंचायत अंडा के हनुमान मंदिर में 24 घंटे का अखंड श्रीरामचरितमानस पाठ रविवार को पूजन के साथ प्रारम्भ हुआ। इसका आयोजन विश्व कल्याण और सुख-समृद्धि की कामना के लिए किया गया था।`,
+    content: `कोंच तहसील की ग्राम पंचायत अंडा के हनुमान मंदिर में 24 घंटे का अखंड श्रीरामचरितमानस पाठ रविवार को पूजन के साथ प्रारम्भ हुआ। इसका आयोजन विश्व कल्याण और सुख-समृद्धि की कामना के लिए किया गया था।
+
+पाठ की शुरुआत रविवार सुबह विधि-विधान और मंत्रोच्चार के साथ हुई। स्थानीय श्रद्धालुओं ने बारी-बारी से चौपाइयों का गायन किया। आयोजन के दौरान भजन-कीर्तन प्रारंभ हुआ रामायण आदिकवि महर्षि वाल्मीकि द्वारा रचित एक महान हिंदू महाकाव्य है, जिसे बाद में संत गोस्वामी तुलसीदास ने 'रामचरितमानस' के रूप में लोकभाषा अवधी में प्रस्तुत किया।
+
+यह कथा मर्यादा पुरुषोत्तम भगवान श्री राम के जीवन चरित्र, उनके आदर्शों, कर्तव्यपरायणता और धर्म की स्थापना पर आधारित है।
+
+कार्यक्रम के आयोजन में कुंदन सिंह, महेश कुमार, सुरेश कुमार, राम नरेश, अनिल, अमित सिंह सहित ग्रामवासियों और मोहल्लावासियों ने सहयोग किया।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/jalaun/paniyara/news/anda-gaon-konch-akhand-ramayan-path-hanuman-mandir-bhandara-139836517.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `अंडा गांव में 24 घंटे का अखंड रामायण पाठ: हवन-पूजन के बाद भंडारा होगा, सैकड़ों श्रद्धालुओं ने प्रसाद ग्रहण ... - Dainik Bhaskar`,
+    summary_hi: `कोंच तहसील की ग्राम पंचायत अंडा के हनुमान मंदिर में 24 घंटे का अखंड श्रीरामचरितमानस पाठ रविवार को पूजन के साथ प्रारम्भ हुआ। इसका आयोजन विश्व कल्याण और सुख-समृद्धि की कामना के लिए किया गया था।`,
+    content_hi: `कोंच तहसील की ग्राम पंचायत अंडा के हनुमान मंदिर में 24 घंटे का अखंड श्रीरामचरितमानस पाठ रविवार को पूजन के साथ प्रारम्भ हुआ। इसका आयोजन विश्व कल्याण और सुख-समृद्धि की कामना के लिए किया गया था।
+
+पाठ की शुरुआत रविवार सुबह विधि-विधान और मंत्रोच्चार के साथ हुई। स्थानीय श्रद्धालुओं ने बारी-बारी से चौपाइयों का गायन किया। आयोजन के दौरान भजन-कीर्तन प्रारंभ हुआ रामायण आदिकवि महर्षि वाल्मीकि द्वारा रचित एक महान हिंदू महाकाव्य है, जिसे बाद में संत गोस्वामी तुलसीदास ने 'रामचरितमानस' के रूप में लोकभाषा अवधी में प्रस्तुत किया।
+
+यह कथा मर्यादा पुरुषोत्तम भगवान श्री राम के जीवन चरित्र, उनके आदर्शों, कर्तव्यपरायणता और धर्म की स्थापना पर आधारित है।
+
+कार्यक्रम के आयोजन में कुंदन सिंह, महेश कुमार, सुरेश कुमार, राम नरेश, अनिल, अमित सिंह सहित ग्रामवासियों और मोहल्लावासियों ने सहयोग किया।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/jalaun/paniyara/news/anda-gaon-konch-akhand-ramayan-path-hanuman-mandir-bhandara-139836517.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक अंडा गांव में 24 घंटे का अखंड रामायण पाठ: हवन-पूजन के बाद भंडारा होगा, सैकड़ों श्रद्धालुओं ने प्रसाद ग्रहण ... - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+{
     id: 292,
     title: `'Still enough there' - discipline the key for quicks at Hagley Oval, says Jamieson`,
     slug: `still-enough-there-discipline-the-key-for-quicks-at-hagley-oval-s-2026`,
