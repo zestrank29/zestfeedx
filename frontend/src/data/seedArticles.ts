@@ -20,7 +20,1677 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 292,
+    title: `'Still enough there' - discipline the key for quicks at Hagley Oval, says Jamieson`,
+    slug: `still-enough-there-discipline-the-key-for-quicks-at-hagley-oval-s-2026`,
+    original_title: `'Still enough there' - discipline the key for quicks at Hagley Oval, says Jamieson`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:34Z`,
+    updated_at: `2026-11-29T13:39:34Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564620.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `'Still enough there' - discipline the key for quicks at Hagley Oval, says Jamieson`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `"You've just got to sort of play the game that's in front of you," Kyle Jamieson says about the possibility of rain on the last two days of the Christchurch Test`,
+    content: `"You've just got to sort of play the game that's in front of you," Kyle Jamieson says about the possibility of rain on the last two days of the Christchurch Test
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564620.html?ex_cid=OTC-RSS)`,
+    title_en: `'Still enough there' - discipline the key for quicks at Hagley Oval, says Jamieson`,
+    summary_en: `"You've just got to sort of play the game that's in front of you," Kyle Jamieson says about the possibility of rain on the last two days of the Christchurch Test`,
+    content_en: `"You've just got to sort of play the game that's in front of you," Kyle Jamieson says about the possibility of rain on the last two days of the Christchurch Test
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564620.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `ipl-2027-tournament-hub`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-29 19:09:34 IST`,
+    detected_at: `2026-11-29T13:39:34Z`,
+    verified_at: `2026-11-29T13:39:34Z`,
+    approved_at: `2026-11-29T13:39:34Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding 'Still enough there' - discipline the key for quicks at Hagley Oval, says Jamieson.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 293,
+    title: `India fight back but New Zealand build commanding lead`,
+    slug: `india-fight-back-but-new-zealand-build-commanding-lead-2026`,
+    original_title: `India fight back but New Zealand build commanding lead`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:34Z`,
+    updated_at: `2026-11-29T13:39:34Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564601.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `India fight back but New Zealand build commanding lead`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `New Zealand ended the third day 243 ahead with seven wickets in hand, not far from batting India out of the Test and the series`,
+    content: `New Zealand ended the third day 243 ahead with seven wickets in hand, not far from batting India out of the Test and the series
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564601.html?ex_cid=OTC-RSS)`,
+    title_en: `India fight back but New Zealand build commanding lead`,
+    summary_en: `New Zealand ended the third day 243 ahead with seven wickets in hand, not far from batting India out of the Test and the series`,
+    content_en: `New Zealand ended the third day 243 ahead with seven wickets in hand, not far from batting India out of the Test and the series
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564601.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-india-vs-new-zealand-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-29 19:09:34 IST`,
+    detected_at: `2026-11-29T13:39:34Z`,
+    verified_at: `2026-11-29T13:39:34Z`,
+    approved_at: `2026-11-29T13:39:34Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding India fight back but New Zealand build commanding lead.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 276,
+    title: `ICMR Survey Finds Widespread Vitamin B12 Deficiency in India - Voice of Healthcare`,
+    slug: `icmr-survey-finds-widespread-vitamin-b12-deficiency-in-india-voice-of-2026`,
+    original_title: `ICMR Survey Finds Widespread Vitamin B12 Deficiency in India - Voice of Healthcare`,
+    category: `health`,
+    topic: `nutrition`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:38:50Z`,
+    updated_at: `2026-11-29T13:38:50Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://vohnetwork.com/news/policy/icmr-survey-vitamin-b12-deficiency-india-2025`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/icmr-survey-finds-widespread-vitamin-b12-deficiency-in-india-voice-of-2026.webp`,
+    image_alt: `ICMR Survey Finds Widespread Vitamin B12 Deficiency in India - Voice of Healthcare`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `A national ICMR survey reveals widespread vitamin B12 deficiency across India, affecting teenagers, adults and pregnant women, while highlighting significant nutritional gaps across age groups.`,
+    content: `A national ICMR survey reveals widespread vitamin B12 deficiency across India, affecting teenagers, adults and pregnant women, while highlighting significant nutritional gaps across age groups.
+
+Editorial Note: This content has been prepared using information from official announcements, regulatory communications, scientific publications, conference presentations, or other verified sources. AI-assisted editorial tools may be used during content preparation. Every article is reviewed, edited, and verified by the VOH editorial team prior to publication. Unless explicitly identified as Sponsored Content or Brand Solutions, publication does not imply endorsement by VOH Network.
+
+Host or sponsor events that place your brand at the forefront of healthcare impact.
+
+Engage a wider audience with thought leadership shared across VOH's podcast channels.
+
+Take center stage at healthcare forums to spark conversations and share bold perspectives.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://vohnetwork.com/news/policy/icmr-survey-vitamin-b12-deficiency-india-2025)`,
+    title_en: `ICMR Survey Finds Widespread Vitamin B12 Deficiency in India - Voice of Healthcare`,
+    summary_en: `A national ICMR survey reveals widespread vitamin B12 deficiency across India, affecting teenagers, adults and pregnant women, while highlighting significant nutritional gaps across age groups.`,
+    content_en: `A national ICMR survey reveals widespread vitamin B12 deficiency across India, affecting teenagers, adults and pregnant women, while highlighting significant nutritional gaps across age groups.
+
+Editorial Note: This content has been prepared using information from official announcements, regulatory communications, scientific publications, conference presentations, or other verified sources. AI-assisted editorial tools may be used during content preparation. Every article is reviewed, edited, and verified by the VOH editorial team prior to publication. Unless explicitly identified as Sponsored Content or Brand Solutions, publication does not imply endorsement by VOH Network.
+
+Host or sponsor events that place your brand at the forefront of healthcare impact.
+
+Engage a wider audience with thought leadership shared across VOH's podcast channels.
+
+Take center stage at healthcare forums to spark conversations and share bold perspectives.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://vohnetwork.com/news/policy/icmr-survey-vitamin-b12-deficiency-india-2025)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR Survey Finds Widespread Vitamin B12 Deficiency in India - Voice of Healthcare.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 277,
+    title: `पुरुषों में टेस्टोस्टेरोन हार्मोन की कमी से बढ़ जाता है कैंसर से मौत का खतरा, जानिए क्या कहता है अध्ययन? - ETV Bharat`,
+    slug: `etv-bharat-2026`,
+    original_title: `पुरुषों में टेस्टोस्टेरोन हार्मोन की कमी से बढ़ जाता है कैंसर से मौत का खतरा, जानिए क्या कहता है अध्ययन? - ETV Bharat`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:38:53Z`,
+    updated_at: `2026-11-29T13:38:53Z`,
+    source_name: `ETV Bharat`,
+    source_url: `https://www.etvbharat.com/hi/health/low-testosterone-levels-in-men-increase-the-risk-of-death-from-cancer-what-does-the-study-say-hin26112504877`,
+    source_courtesy: `Source: ETV Bharat`,
+    image_url: `/images/articles/etv-bharat-2026.jpg`,
+    image_alt: `पुरुषों में टेस्टोस्टेरोन हार्मोन की कमी से बढ़ जाता है कैंसर से मौत का खतरा, जानिए क्या कहता है अध्ययन? - ETV Bharat`,
+    image_courtesy: `Image: ETV Bharat (External Source Attribution)`,
+    image_photographer: `ETV Bharat`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `टेस्टोस्टेरोन में कमी को अक्सर उम्र बढ़ने की एक सामान्य प्रक्रिया मानकर नजरअंदाज कर दिया जाता है. थकान, कामेच्छा में कमी, मांसपेशियों का नुकसान और मूड में बदलाव को अक्सर काम के तनाव या बढ़ती उम्र का नतीजा मान लिया जाता है. लेकिन नई रिसर्च ब`,
+    content: `टेस्टोस्टेरोन में कमी को अक्सर उम्र बढ़ने की एक सामान्य प्रक्रिया मानकर नजरअंदाज कर दिया जाता है. थकान, कामेच्छा में कमी, मांसपेशियों का नुकसान और मूड में बदलाव को अक्सर काम के तनाव या बढ़ती उम्र का नतीजा मान लिया जाता है. लेकिन नई रिसर्च बताती है कि टेस्टोस्टेरोन का कम लेवल किसी आदमी की लंबे समय की हेल्थ और कैंसर से मरने के उसके रिस्क के बारे में भी संकेत दे सकता है.कई देशों में की गई एक बड़ी स्टडी, जो 2026 में  द लैंसेट हेल्दी लॉन्गेविटी  (The Lancet Healthy Longevity) में प्रकाशित हुई थी, उसमें पाया गया कि जिन पुरुषों में टेस्टोस्टेरोन का स्तर कम था, उनमें सबसे अधिक टेस्टोस्टेरोन स्तर वाले पुरुषों की तुलना में कैंसर से मरने का खतरा 18 फीसदी अधिक था.
+
+मतलब, जिन पुरुषों में टेस्टोस्टेरोन का स्तर सबसे कम होता है, उनमें सबसे अधिक स्तर वाले पुरुषों की तुलना में कैंसर से मरने का सापेक्ष जोखिम 18 फीसदी अधिक होता है. ये नतीजे बताते हैं कि केवल अलग-अलग लक्षणों पर ध्यान देने के बजाय, शरीर के हार्मोनल स्वास्थ्य को समझना भी जरूरी है. यह रिसर्च इंटरनेशनल एंड्रोजन्स इन मेन स्टडी (AIMS) का हिस्सा थी, जिसमें ऑस्ट्रेलिया, यूनाइटेड स्टेट्स और यूरोप में 11 लॉन्ग-टर्म स्टडीज में हिस्सा लेने वाले 26,000 से ज्यादा पुरुषों के हेल्थ डेटा को देखा गया.
+
+रिसर्चर्स ने जीवन के शुरुआती दौर में मापे गए हार्मोन लेवल की तुलना बाद के वर्षों में सामने आए कैंसर के मामलों और मौतों से की.विश्लेषण से पता चला कि जिन पुरुषों में टेस्टोस्टेरोन का स्तर सबसे निचले 20 फीसदी (lowest one-fifth) में था, उनमें सबसे ऊंचे 20 फीसदी (highest one-fifth) वाले पुरुषों की तुलना में कैंसर से मरने की संभावना 18 फीसदी अधिक थी.
+
+यह संबंध तब और भी स्पष्ट हो गया जब टेस्टोस्टेरोन का स्तर 8.6 nmol/L से नीचे गिर गया.सेक्सुअल हेल्थ के अलावा टेस्टोस्टेरोन क्यों महत्वपूर्ण है?मुंबई के M.O.C कैंसर केयर में वरिष्ठ मेडिकल और पीडियाट्रिक हेमेटो-ऑन्कोलॉजिस्ट डॉ. आशीष जोशी का कहना है कि टेस्टोस्टेरोन पुरुषों में मुख्य सेक्स हार्मोन है.
+
+यह मसल्स बनाने, हड्डियों की मजबूती बनाए रखने, रेड ब्लड सेल्स बनाने, सेक्सुअल फंक्शन को सपोर्ट करने और पूरी मेटाबोलिक हेल्थ को बढ़ावा देने के लिए जरूरी है. कभी-कभी, टेस्टोस्टेरोन का लेवल बहुत कम हो सकता है, जो किसी अंदरूनी हेल्थ प्रॉब्लम का संकेत हो सकता है.डॉ. आशीष जोशी का कहना है कि टेस्टोस्टेरोन की कमी को केवल यौन क्षमता या उम्र बढ़ने से जुड़ी समस्या के रूप में नहीं देखना चाहिए.
+
+इसे पुरुष के संपूर्ण स्वास्थ्य के नजरिए से देखा जाना चाहिए.मूड खराब रहना, मांसपेशियों की ताकत कम होना, शरीर में फैट बढ़ना, लगातार थकान महसूस होना, यौन इच्छा में कमी और इरेक्टाइल डिस्फंक्शन (लिंग में तनाव न आना) टेस्टोस्टेरोन की कमी के लक्षण हैं. लेकिन ये लक्षण केवल हार्मोनल समस्याओं तक ही सीमित नहीं हैं.
+
+ये डायबिटीज, थायरॉइड की समस्या, मोटापा, नींद से जुड़ी दिक्कतों और अन्य स्वास्थ्य समस्याओं के कारण भी हो सकते हैं.भारतीय पुरुषों के लिए यह जानकारी क्यों है महत्वपूर्ण?डॉ. आशीष जोशी बताते हैं कि भारत में, जीवनशैली से जुड़ी समस्याएं (जैसे मोटापा, टाइप 2 डायबिटीज, शारीरिक रूप से निष्क्रिय रहना और पर्याप्त नींद न लेना) जनस्वास्थ्य के लिए एक बड़ी चुनौती हैं.
+
+ये फैक्टर्स टेस्टोस्टेरोन के स्तर को भी प्रभावित कर सकते हैं. डायबिटीज या मेटाबॉलिक विकारों वाले पुरुषों को (खासकर वे जिनका पेट का मोटापा ज्यादा है) लगातार दिखने वाले लक्षणों को सिर्फ  उम्र बढ़ने का एक सामान्य हिस्सा  मानकर नजरअंदाज नहीं करना चाहिए.यह ध्यान रखना महत्वपूर्ण है कि यह अध्ययन यह साबित नहीं करता कि टेस्टोस्टेरोन की कमी सीधे तौर पर कैंसर का कारण बनती है.
+
+बल्कि, यह बताता है कि टेस्टोस्टेरोन का कम स्तर अन्य छिपे हुए स्वास्थ्य जोखिमों का संकेत हो सकता है. इससे ऐसे पुरुषों की पहचान करने में मदद मिल सकती है, जिन्हें अधिक विस्तृत मेडिकल जांच की आवश्यकता हो सकती है.क्या इसका मतलब यह है कि पुरुषों को टेस्टोस्टेरोन सप्लीमेंट लेना चाहिए? डॉ.
+
+आशीष जोशी का कहना है कि हमेशा ऐसा नहीं है. शोधकर्ताओं ने स्पष्ट किया है कि इन नतीजों का यह मतलब नहीं निकाला जाना चाहिए कि टेस्टोस्टेरोन रिप्लेसमेंट थेरेपी से कैंसर को रोका जा सकता है. अध्ययन में टेस्टोस्टेरोन के प्राकृतिक स्तर और प्रोस्टेट कैंसर होने के जोखिम के बीच कोई स्पष्ट संबंध नहीं मिला है.जिन पुरुषों को ऐसे लक्षण दिखाई दें, उन्हें डॉक्टर से बात करनी चाहिए और अपनी उचित जांच करानी चाहिए.
+
+टेस्टोस्टेरोन के स्तर की जांच आमतौर पर ब्लड टेस्ट के जरिए की जाती है, और डॉक्टर अक्सर सही निदान (diagnosis) के लिए सुबह के समय एक से अधिक सैंपल लेते हैं. यदि इलाज की आवश्यकता होती है, तो यह समस्या के मूल कारण और व्यक्ति के स्वास्थ्य की पूरी जांच पर आधारित होना चाहिए. डॉ. आशीष जोशी के अनुसार, मुख्य बात यह है कि हार्मोनल स्वास्थ्य को  प्रिवेंटिव केयर  (बीमारी से बचाव के लिए की जाने वाली देखभाल) का हिस्सा होना चाहिए.
+
+खुद से सप्लीमेंट खरीदने या दवा लेने के बजाय, पुरुषों को नियमित हेल्थ चेक-अप कराने, शारीरिक रूप से सक्रिय रहने, स्वस्थ वजन बनाए रखने, पर्याप्त नींद लेने और जरूरत पड़ने पर डॉक्टर की सलाह लेने पर ध्यान देना चाहिए.रिसर्च सोर्स-https://www.sciencedaily.com/releases/2026/11/261104012301.htm(डिस्क्लेमर: यहां दी गई स्वास्थ्य संबंधी जानकारी और सुझाव केवल शैक्षिक उद्देश्यों के लिए हैं.
+
+हम यह जानकारी वैज्ञानिक शोध, अध्ययनों और चिकित्सा एवं स्वास्थ्य विशेषज्ञों की अनुशंसाओं के आधार पर प्रदान कर रहे हैं. इन सुझावों का पालन करने से पहले अपने डॉक्टर से परामर्श करना सर्वोत्तम होगा.)ये भी पढ़ें-दिल की बीमारी के 5 ऐसे संकेत जिन्हें आपको कभी नजरअंदाज नहीं करना चाहिएक्या उम्र बढ़ने के साथ बार-बार पेशाब आना सामान्य है, या प्रोस्टेट कैंसर का चेतावनी संकेत?
+
+जानिए क्या कहते हैं विशेषज्ञइंसानों के साथ जानवरों और पर्यावरण से भी जुड़ा है AMR का खतरा, कैसे हमारी छोटी आदतें बढ़ा सकती हैं समस्या? मितवा  गाने वाले मशहूर सिंगर शफकत अमानत अली ब्लड कैंसर से लड़ रहे जिंदगी और मौत की जंग, जानिए क्या होता है मल्टीपल मायलोमा और इसके लक्षणलगातार रहने वाली पेट की परेशानी को न करें नजरअंदाज, यह गैस्ट्रिक कैंसर का हो सकता है शुरुआती संकेतफेफड़ों की इस गंभीर बीमारी पर न केवल बुजुर्गों को, बल्कि युवाओं और गर्भवती महिलाओं को भी विशेष ध्यान देने की है आवश्यकताक्या सीढ़ियां चढ़ते समय फूलती है सांस?
+
+इसे बढ़ती उम्र या कमजोरी समझकर नजरअंदाज न करें, COPD हो सकता है कारण
+
+---
+
+**मूल स्रोत (Original Source):** [ETV Bharat](https://www.etvbharat.com/hi/health/low-testosterone-levels-in-men-increase-the-risk-of-death-from-cancer-what-does-the-study-say-hin26112504877)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पुरुषों में टेस्टोस्टेरोन हार्मोन की कमी से बढ़ जाता है कैंसर से मौत का खतरा, जानिए क्या कहता है अध्ययन? - ETV Bharat`,
+    summary_hi: `टेस्टोस्टेरोन में कमी को अक्सर उम्र बढ़ने की एक सामान्य प्रक्रिया मानकर नजरअंदाज कर दिया जाता है. थकान, कामेच्छा में कमी, मांसपेशियों का नुकसान और मूड में बदलाव को अक्सर काम के तनाव या बढ़ती उम्र का नतीजा मान लिया जाता है. लेकिन नई रिसर्च ब`,
+    content_hi: `टेस्टोस्टेरोन में कमी को अक्सर उम्र बढ़ने की एक सामान्य प्रक्रिया मानकर नजरअंदाज कर दिया जाता है. थकान, कामेच्छा में कमी, मांसपेशियों का नुकसान और मूड में बदलाव को अक्सर काम के तनाव या बढ़ती उम्र का नतीजा मान लिया जाता है. लेकिन नई रिसर्च बताती है कि टेस्टोस्टेरोन का कम लेवल किसी आदमी की लंबे समय की हेल्थ और कैंसर से मरने के उसके रिस्क के बारे में भी संकेत दे सकता है.कई देशों में की गई एक बड़ी स्टडी, जो 2026 में  द लैंसेट हेल्दी लॉन्गेविटी  (The Lancet Healthy Longevity) में प्रकाशित हुई थी, उसमें पाया गया कि जिन पुरुषों में टेस्टोस्टेरोन का स्तर कम था, उनमें सबसे अधिक टेस्टोस्टेरोन स्तर वाले पुरुषों की तुलना में कैंसर से मरने का खतरा 18 फीसदी अधिक था.
+
+मतलब, जिन पुरुषों में टेस्टोस्टेरोन का स्तर सबसे कम होता है, उनमें सबसे अधिक स्तर वाले पुरुषों की तुलना में कैंसर से मरने का सापेक्ष जोखिम 18 फीसदी अधिक होता है. ये नतीजे बताते हैं कि केवल अलग-अलग लक्षणों पर ध्यान देने के बजाय, शरीर के हार्मोनल स्वास्थ्य को समझना भी जरूरी है. यह रिसर्च इंटरनेशनल एंड्रोजन्स इन मेन स्टडी (AIMS) का हिस्सा थी, जिसमें ऑस्ट्रेलिया, यूनाइटेड स्टेट्स और यूरोप में 11 लॉन्ग-टर्म स्टडीज में हिस्सा लेने वाले 26,000 से ज्यादा पुरुषों के हेल्थ डेटा को देखा गया.
+
+रिसर्चर्स ने जीवन के शुरुआती दौर में मापे गए हार्मोन लेवल की तुलना बाद के वर्षों में सामने आए कैंसर के मामलों और मौतों से की.विश्लेषण से पता चला कि जिन पुरुषों में टेस्टोस्टेरोन का स्तर सबसे निचले 20 फीसदी (lowest one-fifth) में था, उनमें सबसे ऊंचे 20 फीसदी (highest one-fifth) वाले पुरुषों की तुलना में कैंसर से मरने की संभावना 18 फीसदी अधिक थी.
+
+यह संबंध तब और भी स्पष्ट हो गया जब टेस्टोस्टेरोन का स्तर 8.6 nmol/L से नीचे गिर गया.सेक्सुअल हेल्थ के अलावा टेस्टोस्टेरोन क्यों महत्वपूर्ण है?मुंबई के M.O.C कैंसर केयर में वरिष्ठ मेडिकल और पीडियाट्रिक हेमेटो-ऑन्कोलॉजिस्ट डॉ. आशीष जोशी का कहना है कि टेस्टोस्टेरोन पुरुषों में मुख्य सेक्स हार्मोन है.
+
+यह मसल्स बनाने, हड्डियों की मजबूती बनाए रखने, रेड ब्लड सेल्स बनाने, सेक्सुअल फंक्शन को सपोर्ट करने और पूरी मेटाबोलिक हेल्थ को बढ़ावा देने के लिए जरूरी है. कभी-कभी, टेस्टोस्टेरोन का लेवल बहुत कम हो सकता है, जो किसी अंदरूनी हेल्थ प्रॉब्लम का संकेत हो सकता है.डॉ. आशीष जोशी का कहना है कि टेस्टोस्टेरोन की कमी को केवल यौन क्षमता या उम्र बढ़ने से जुड़ी समस्या के रूप में नहीं देखना चाहिए.
+
+इसे पुरुष के संपूर्ण स्वास्थ्य के नजरिए से देखा जाना चाहिए.मूड खराब रहना, मांसपेशियों की ताकत कम होना, शरीर में फैट बढ़ना, लगातार थकान महसूस होना, यौन इच्छा में कमी और इरेक्टाइल डिस्फंक्शन (लिंग में तनाव न आना) टेस्टोस्टेरोन की कमी के लक्षण हैं. लेकिन ये लक्षण केवल हार्मोनल समस्याओं तक ही सीमित नहीं हैं.
+
+ये डायबिटीज, थायरॉइड की समस्या, मोटापा, नींद से जुड़ी दिक्कतों और अन्य स्वास्थ्य समस्याओं के कारण भी हो सकते हैं.भारतीय पुरुषों के लिए यह जानकारी क्यों है महत्वपूर्ण?डॉ. आशीष जोशी बताते हैं कि भारत में, जीवनशैली से जुड़ी समस्याएं (जैसे मोटापा, टाइप 2 डायबिटीज, शारीरिक रूप से निष्क्रिय रहना और पर्याप्त नींद न लेना) जनस्वास्थ्य के लिए एक बड़ी चुनौती हैं.
+
+ये फैक्टर्स टेस्टोस्टेरोन के स्तर को भी प्रभावित कर सकते हैं. डायबिटीज या मेटाबॉलिक विकारों वाले पुरुषों को (खासकर वे जिनका पेट का मोटापा ज्यादा है) लगातार दिखने वाले लक्षणों को सिर्फ  उम्र बढ़ने का एक सामान्य हिस्सा  मानकर नजरअंदाज नहीं करना चाहिए.यह ध्यान रखना महत्वपूर्ण है कि यह अध्ययन यह साबित नहीं करता कि टेस्टोस्टेरोन की कमी सीधे तौर पर कैंसर का कारण बनती है.
+
+बल्कि, यह बताता है कि टेस्टोस्टेरोन का कम स्तर अन्य छिपे हुए स्वास्थ्य जोखिमों का संकेत हो सकता है. इससे ऐसे पुरुषों की पहचान करने में मदद मिल सकती है, जिन्हें अधिक विस्तृत मेडिकल जांच की आवश्यकता हो सकती है.क्या इसका मतलब यह है कि पुरुषों को टेस्टोस्टेरोन सप्लीमेंट लेना चाहिए? डॉ.
+
+आशीष जोशी का कहना है कि हमेशा ऐसा नहीं है. शोधकर्ताओं ने स्पष्ट किया है कि इन नतीजों का यह मतलब नहीं निकाला जाना चाहिए कि टेस्टोस्टेरोन रिप्लेसमेंट थेरेपी से कैंसर को रोका जा सकता है. अध्ययन में टेस्टोस्टेरोन के प्राकृतिक स्तर और प्रोस्टेट कैंसर होने के जोखिम के बीच कोई स्पष्ट संबंध नहीं मिला है.जिन पुरुषों को ऐसे लक्षण दिखाई दें, उन्हें डॉक्टर से बात करनी चाहिए और अपनी उचित जांच करानी चाहिए.
+
+टेस्टोस्टेरोन के स्तर की जांच आमतौर पर ब्लड टेस्ट के जरिए की जाती है, और डॉक्टर अक्सर सही निदान (diagnosis) के लिए सुबह के समय एक से अधिक सैंपल लेते हैं. यदि इलाज की आवश्यकता होती है, तो यह समस्या के मूल कारण और व्यक्ति के स्वास्थ्य की पूरी जांच पर आधारित होना चाहिए. डॉ. आशीष जोशी के अनुसार, मुख्य बात यह है कि हार्मोनल स्वास्थ्य को  प्रिवेंटिव केयर  (बीमारी से बचाव के लिए की जाने वाली देखभाल) का हिस्सा होना चाहिए.
+
+खुद से सप्लीमेंट खरीदने या दवा लेने के बजाय, पुरुषों को नियमित हेल्थ चेक-अप कराने, शारीरिक रूप से सक्रिय रहने, स्वस्थ वजन बनाए रखने, पर्याप्त नींद लेने और जरूरत पड़ने पर डॉक्टर की सलाह लेने पर ध्यान देना चाहिए.रिसर्च सोर्स-https://www.sciencedaily.com/releases/2026/11/261104012301.htm(डिस्क्लेमर: यहां दी गई स्वास्थ्य संबंधी जानकारी और सुझाव केवल शैक्षिक उद्देश्यों के लिए हैं.
+
+हम यह जानकारी वैज्ञानिक शोध, अध्ययनों और चिकित्सा एवं स्वास्थ्य विशेषज्ञों की अनुशंसाओं के आधार पर प्रदान कर रहे हैं. इन सुझावों का पालन करने से पहले अपने डॉक्टर से परामर्श करना सर्वोत्तम होगा.)ये भी पढ़ें-दिल की बीमारी के 5 ऐसे संकेत जिन्हें आपको कभी नजरअंदाज नहीं करना चाहिएक्या उम्र बढ़ने के साथ बार-बार पेशाब आना सामान्य है, या प्रोस्टेट कैंसर का चेतावनी संकेत?
+
+जानिए क्या कहते हैं विशेषज्ञइंसानों के साथ जानवरों और पर्यावरण से भी जुड़ा है AMR का खतरा, कैसे हमारी छोटी आदतें बढ़ा सकती हैं समस्या? मितवा  गाने वाले मशहूर सिंगर शफकत अमानत अली ब्लड कैंसर से लड़ रहे जिंदगी और मौत की जंग, जानिए क्या होता है मल्टीपल मायलोमा और इसके लक्षणलगातार रहने वाली पेट की परेशानी को न करें नजरअंदाज, यह गैस्ट्रिक कैंसर का हो सकता है शुरुआती संकेतफेफड़ों की इस गंभीर बीमारी पर न केवल बुजुर्गों को, बल्कि युवाओं और गर्भवती महिलाओं को भी विशेष ध्यान देने की है आवश्यकताक्या सीढ़ियां चढ़ते समय फूलती है सांस?
+
+इसे बढ़ती उम्र या कमजोरी समझकर नजरअंदाज न करें, COPD हो सकता है कारण
+
+---
+
+**मूल स्रोत (Original Source):** [ETV Bharat](https://www.etvbharat.com/hi/health/low-testosterone-levels-in-men-increase-the-risk-of-death-from-cancer-what-does-the-study-say-hin26112504877)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट ETV Bharat के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पुरुषों में टेस्टोस्टेरोन हार्मोन की कमी से बढ़ जाता है कैंसर से मौत का खतरा, जानिए क्या कहता है अध्ययन? - ETV Bharat से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ETV Bharat`,
+  },
+  {
+    id: 278,
+    title: `Thiruparankundram Deepathoon: Does Supreme Court's One-Time Permission Satisfy Tests For Interim Relief? - Live Law`,
+    slug: `thiruparankundram-deepathoon-does-supreme-courts-one-time-permission-s-2026`,
+    original_title: `Thiruparankundram Deepathoon: Does Supreme Court's One-Time Permission Satisfy Tests For Interim Relief? - Live Law`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:38:54Z`,
+    updated_at: `2026-11-29T13:38:54Z`,
+    source_name: `Live Law`,
+    source_url: `https://www.livelaw.in/articles/thiruparankundram-deepathoon-does-supreme-courts-one-time-permission-satisfy-tests-for-interim-relief-560478`,
+    source_courtesy: `Source: Live Law`,
+    image_url: `/images/articles/thiruparankundram-deepathoon-does-supreme-courts-one-time-permission-s-2026.jpg`,
+    image_alt: `Thiruparankundram Deepathoon: Does Supreme Court's One-Time Permission Satisfy Tests For Interim Relief? - Live Law`,
+    image_courtesy: `Image: Live Law (External Source Attribution)`,
+    image_photographer: `Live Law`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `The Supreme Court's order permitting the lighting of the Karthigai Deepam at the Deepathoon pillar on the Thiruparankundram hill in Tamil Nadu as a one-time temporary arrangement without recognising any customary right raises pertinent ques`,
+    content: `The Supreme Court's order permitting the lighting of the Karthigai Deepam at the Deepathoon pillar on the Thiruparankundram hill in Tamil Nadu as a one-time temporary arrangement without recognising any customary right raises pertinent questions about the interim judicial intervention in matters involving competing religious claims.
+
+A closer examination of the facts and historical background can be deferred as the present analysis is limited to the Supreme Court's interim order, which has left the underlying questions open for adjudication.“Having considered the competing interests, and without pronouncing upon their respective merits, we are of the view that a limited, one-time arrangement, subject to stringent safeguards, would appropriately balance the interests involved pending further consideration," the bench comprising Justice Aravind Kumar and Justice Vipul Pancholi observed in the November 20 order.Upon giving a thoughtful read to the order, a question appears whether such an irreversible interim arrangement could have been permitted without adequately establishing a prima facie legal basis for the claim or explaining how the settled tests for interim relief were satisfied.
+
+.desktop-ad   { display: block; }  .mobile-ad  { display: none;  }      @media (max-width: 767px) {      .desktop-ad { display: none;  }      .mobile-ad  { display: block; }  }          .ad_unit_wrapper {      text-align: center;      margin-top: 10px;  }    .insidecontent-ad-img {      width: 728px;      height: 220px;      max-width: 100%;      object-fit: cover;      display: block;      margin: 0 auto;  }    @media only screen and (max-width: 768px) {      .insidecontent-ad-img {          width: 100%;          height: auto;      }  }  Despite acknowledging the pending Nine-Judge Constitution Bench Sabarimala reference regarding the extent of powers of judicial review being permissible in matters of religious practice, and leaving the disputed issues - including the issue whether the "Deepathoon" is a mere stone pillar or a place of ritualistic significance- open, the permission to hold the ceremony raises a question: if the Court was not expressing any opinion on the existence of an enforceable religious right, what prima facie right justified permitting the ceremony at the disputed location?
+
+A more significant concern is that the order does not adequately explain how the settled three-fold test for interim relief was satisfied. As held in Dalpat Kumar v. Prahlad Singh 1991 INSC 341, and Wander Ltd. v. Antox India (P) Ltd., being recently followed in Shruti Manav Sharma & Anr.
+
+v. Sunaina Singh & Ors. 2026 LiveLaw (SC) 798, a Court granting interim relief must satisfy the three-fold test i.e., whether there is a prima facie case, whether refusal would cause irreparable injury and whether the balance of convenience favours granting relief.The Court reasoned that the opportunity to perform the ceremony on November 24 could not be restored later, while a ceremony once permitted could not be undone.
+
+It therefore considered a one-time arrangement with safeguards appropriate to balance competing interests. However, the order does not clearly demonstrate how the three requirements were assessed. It does not identify the prima facie legal right supporting the claim, explain why denial of permission for this year's festival would cause irreparable legal injury, or sufficiently compare the prejudice caused by maintaining the existing arrangement of lighting the flame near the temple with the consequences of permitting the ceremony at a disputed site.Though the Court's view that the festival date cannot be restored later is relevant, it is distinct from establishing a legally enforceable right to perform a ritual at the particular location when the customary claims remained unproved.
+
+It is a different matter that on November 27, after the State officials failed to perform the ceremony on November 24, the Court directed the lighting of the lamp on November 28. So, it may not have been as irredeemable a deprivation as it was sought to be made out, and there was an opportunity to at least make a prima facie adjudication of the claim in the Kartigai month itself, before a hasty decision ahead of November 24.Another interesting facet of the order is that although the Court referred to the fact that both the Single Judge and the Division Bench of the High Court had directed the lighting of the lamp at the Deepathoon, it stayed those findings.
+
+Despite staying the High Court's findings - which formed the judicial basis for the relief- the Supreme Court allowed the ceremony. If the relevant findings had been stayed, what was the legal basis for permitting the ritual at the disputed location? Moreover, it is a settled principle of law that the interim relief is generally to preserve status quo while adjudication is pending, not to alter it to create a different or new right.
+
+(See State...
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/articles/thiruparankundram-deepathoon-does-supreme-courts-one-time-permission-satisfy-tests-for-interim-relief-560478)`,
+    title_en: `Thiruparankundram Deepathoon: Does Supreme Court's One-Time Permission Satisfy Tests For Interim Relief? - Live Law`,
+    summary_en: `The Supreme Court's order permitting the lighting of the Karthigai Deepam at the Deepathoon pillar on the Thiruparankundram hill in Tamil Nadu as a one-time temporary arrangement without recognising any customary right raises pertinent ques`,
+    content_en: `The Supreme Court's order permitting the lighting of the Karthigai Deepam at the Deepathoon pillar on the Thiruparankundram hill in Tamil Nadu as a one-time temporary arrangement without recognising any customary right raises pertinent questions about the interim judicial intervention in matters involving competing religious claims.
+
+A closer examination of the facts and historical background can be deferred as the present analysis is limited to the Supreme Court's interim order, which has left the underlying questions open for adjudication.“Having considered the competing interests, and without pronouncing upon their respective merits, we are of the view that a limited, one-time arrangement, subject to stringent safeguards, would appropriately balance the interests involved pending further consideration," the bench comprising Justice Aravind Kumar and Justice Vipul Pancholi observed in the November 20 order.Upon giving a thoughtful read to the order, a question appears whether such an irreversible interim arrangement could have been permitted without adequately establishing a prima facie legal basis for the claim or explaining how the settled tests for interim relief were satisfied.
+
+.desktop-ad   { display: block; }  .mobile-ad  { display: none;  }      @media (max-width: 767px) {      .desktop-ad { display: none;  }      .mobile-ad  { display: block; }  }          .ad_unit_wrapper {      text-align: center;      margin-top: 10px;  }    .insidecontent-ad-img {      width: 728px;      height: 220px;      max-width: 100%;      object-fit: cover;      display: block;      margin: 0 auto;  }    @media only screen and (max-width: 768px) {      .insidecontent-ad-img {          width: 100%;          height: auto;      }  }  Despite acknowledging the pending Nine-Judge Constitution Bench Sabarimala reference regarding the extent of powers of judicial review being permissible in matters of religious practice, and leaving the disputed issues - including the issue whether the "Deepathoon" is a mere stone pillar or a place of ritualistic significance- open, the permission to hold the ceremony raises a question: if the Court was not expressing any opinion on the existence of an enforceable religious right, what prima facie right justified permitting the ceremony at the disputed location?
+
+A more significant concern is that the order does not adequately explain how the settled three-fold test for interim relief was satisfied. As held in Dalpat Kumar v. Prahlad Singh 1991 INSC 341, and Wander Ltd. v. Antox India (P) Ltd., being recently followed in Shruti Manav Sharma & Anr.
+
+v. Sunaina Singh & Ors. 2026 LiveLaw (SC) 798, a Court granting interim relief must satisfy the three-fold test i.e., whether there is a prima facie case, whether refusal would cause irreparable injury and whether the balance of convenience favours granting relief.The Court reasoned that the opportunity to perform the ceremony on November 24 could not be restored later, while a ceremony once permitted could not be undone.
+
+It therefore considered a one-time arrangement with safeguards appropriate to balance competing interests. However, the order does not clearly demonstrate how the three requirements were assessed. It does not identify the prima facie legal right supporting the claim, explain why denial of permission for this year's festival would cause irreparable legal injury, or sufficiently compare the prejudice caused by maintaining the existing arrangement of lighting the flame near the temple with the consequences of permitting the ceremony at a disputed site.Though the Court's view that the festival date cannot be restored later is relevant, it is distinct from establishing a legally enforceable right to perform a ritual at the particular location when the customary claims remained unproved.
+
+It is a different matter that on November 27, after the State officials failed to perform the ceremony on November 24, the Court directed the lighting of the lamp on November 28. So, it may not have been as irredeemable a deprivation as it was sought to be made out, and there was an opportunity to at least make a prima facie adjudication of the claim in the Kartigai month itself, before a hasty decision ahead of November 24.Another interesting facet of the order is that although the Court referred to the fact that both the Single Judge and the Division Bench of the High Court had directed the lighting of the lamp at the Deepathoon, it stayed those findings.
+
+Despite staying the High Court's findings - which formed the judicial basis for the relief- the Supreme Court allowed the ceremony. If the relevant findings had been stayed, what was the legal basis for permitting the ritual at the disputed location? Moreover, it is a settled principle of law that the interim relief is generally to preserve status quo while adjudication is pending, not to alter it to create a different or new right.
+
+(See State...
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/articles/thiruparankundram-deepathoon-does-supreme-courts-one-time-permission-satisfy-tests-for-interim-relief-560478)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Live Law.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Thiruparankundram Deepathoon: Does Supreme Court's One-Time Permission Satisfy Tests For Interim Relief? - Live Law.`,
+    primary_source: `Live Law`,
+  },
+  {
+    id: 279,
+    title: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    slug: `politics-breaking-report-83232-279-2026`,
+    original_title: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:38:55Z`,
+    updated_at: `2026-11-29T13:38:55Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cq2d9n1032gdo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-83232-279-2026.jpg`,
+    image_alt: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.`,
+    content: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.
+
+संसदीय कार्य मंत्री किरण रिजिजू ने घोषणा की है कि संसद का विशेष सत्र 30 नवंबर से 3 दिसंबर के बीच आयोजित किया जाएगा. दूसरी ओर देश में राजनीतिक समीकरण तेज़ी से बदल रहे हैं.
+
+डीएमके, बीआरएस और एनसीपी (शरद पवार) ने ऐसे संकेत दिए हैं कि वे केंद्र द्वारा लाए जा रहे परिसीमन विधेयक का समर्थन करेंगे. जबकि स्टालिन और शरद पवार को माने में इंडिया के शीर्ष नेता जुट गए हैं.
+
+27 नवंबर को हुई केंद्रीय मंत्रिमंडल की बैठक में महत्वपूर्ण फैसले लिए गए. द हिंदू की रिपोर्ट के अनुसार, संविधान (132वां संशोधन) विधेयक, 2026 को मंज़ूरी दे दी गई है.
+
+राजनीतिक गलियारों में ऐसी चर्चा है कि संसद के विशेष सत्र में विधेयक पेश करने के उद्देश्य से ही केंद्रीय मंत्रिमंडल ने यह निर्णय लिया है.
+
+केंद्रीय मंत्रिमंडल द्वारा मंजूर किए गए 132वें संविधान संशोधन विधेयक-2026 के अनुसार, देश में लोकसभा सीटों की अधिकतम संख्या 850 और किसी राज्य की विधानसभा में सीटों की अधिकतम संख्या 650 से अधिक नहीं हो सकती.
+
+महिलाओं को विधानमंडलों में 33 प्रतिशत आरक्षण देने वाले विधेयक के अनुच्छेद 334 (ए) में संशोधन करने वाला विधेयक भी केंद्र ने प्रस्तावित किया है.
+
+केंद्रीय कानून मंत्री अर्जुन राम मेघवाल ने एक बयान में कहा कि विधेयक में राज्यों और केंद्र शासित प्रदेशों में लोकसभा और विधानसभा सीटों की संख्या में 50 प्रतिशत तक बढ़ोतरी का प्रस्ताव किया गया है.
+
+हैदराबाद सेंट्रल यूनिवर्सिटी में राजनीति विज्ञान के प्रोफेसर ई. वेंकटेशु ने बीबीसी से कहा कि केंद्र परिसीमन विधेयक को महिला आरक्षण से जोड़कर 2029 के आम चुनावों से ही इसे लागू करने के लिए रणनीतिक कदम उठा रहा है.
+
+उन्होंने कहा, "अगर महिलाओं के लिए 33 प्रतिशत सीटें आरक्षित करनी हैं, तो उन्हें मौजूदा 543 सीटों में ही देना होगा. ऐसा करने पर पुरुषों के अवसर कम हो जाएंगे. पहले से मौजूद कई सांसद अपनी मौजूदा सीटें खो सकते हैं. उनका प्रतिनिधित्व कम न हो, इसके लिए सीटों की संख्या बढ़ाने का विचार केंद्र का प्रतीत होता है."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+केंद्रीय मंत्री अर्जुन मेघवाल ने एक ट्वीट में बताया कि केंद्र सरकार के प्रस्ताव के अनुसार, राज्यों की मौजूदा सीटों में 50 प्रतिशत बढ़ोतरी होने पर लोकसभा निर्वाचन क्षेत्रों की संख्या बढ़कर 816 हो जाएगी.
+
+केंद्र सरकार 2026 के बाद होने वाली पहली जनगणना तक निर्वाचन क्षेत्रों के परिसीमन पर रोक लगाने वाले संविधान के अनुच्छेद 81(3)(i) में संशोधन करने जा रही है.
+
+नए विधेयक के जरिए 2051 के बाद होने वाली पहली जनगणना के आंकड़े प्रकाशित होने तक लोकसभा सीटों के परिसीमन पर 'फ्रीज़' लगाया जाएगा.
+
+साथ ही, राज्यों और केंद्र शासित प्रदेशों की विधानसभा सीटों के परिसीमन से संबंधित मौजूदा '2001 की जनगणना के आधार' वाले प्रावधान को बदलकर, 132वें संविधान संशोधन विधेयक के लागू होने के समय उपलब्ध जनगणना के आंकड़ों के आधार पर सीटों का परिसीमन करने की व्यवस्था भी इस विधेयक में की जाएगी.
+
+हालांकि, प्रोफे़सर ई. वेंकटेशु का कहना है कि 2051 तक सीटों को फ्रीज़ करना उचित निर्णय नहीं है.
+
+उन्होंने कहा, "संविधान के अनुच्छेद 81 और 82 के अनुसार हर जनगणना के बाद निर्वाचन क्षेत्रों का परिसीमन होना चाहिए. लेकिन पिछले 50 वर्षों से निर्वाचन क्षेत्रों का परिसीमन नहीं हुआ है. अब सीटें बढ़ाई भी जाती हैं, तो भी उन्हें अगले 25 वर्षों तक फ्रीज़ करने का प्रस्ताव दिखाई देता है. यह देश की राजनीतिक तस्वीर के लिए अच्छा नहीं है."
+
+### उत्तर भारत की तुलना में दक्षिण भारत में बढ़ोतरी इस तरह
+
+दक्षिण भारत के राज्यों में वर्तमान 129 सीटों की संख्या बढ़कर 195 हो जाएगी.
+
+केंद्र सरकार का कहना है कि मौजूदा सीटों के हिसाब से इनकी हिस्सेदारी 23.76 प्रतिशत है, जो सीटें बढ़ने के बाद 23.90 प्रतिशत हो जाएगी.
+
+उत्तर और मध्य भारत के दस राज्यों की सीटों की संख्या वर्तमान 231 से बढ़कर 349 हो जाएगी.
+
+उत्तर प्रदेश, मध्य प्रदेश, बिहार, राजस्थान, पंजाब, हरियाणा, झारखंड, छत्तीसगढ़, उत्तराखंड और हिमाचल प्रदेश, इन दस राज्यों में लोकसभा की कुल 231 सीटें हैं, जो बढ़कर 349 हो जाएंगी.
+
+वर्तमान में 543 लोकसभा सीटों में इन राज्यों की हिस्सेदारी 42.54 प्रतिशत है. यदि लोकसभा की कुल सीटें बढ़कर 816 हो जाती हैं और इन राज्यों की सीटें 349 तक पहुंचती हैं, तो संसद में इनकी हिस्सेदारी मामूली बढ़कर 42.77 प्रतिशत हो जाएगी.
+
+### दक्षिण भारत में सीटें इस तरह बदलेंगी
+
+दक्षिण भारत के राज्यों के रूप में पहचाने जाने वाले तमिलनाडु, कर्नाटक, आंध्र प्रदेश, केरल और तेलंगाना में वर्तमान में 129 लोकसभा सीटें हैं. इनमें 50 प्रतिशत की वृद्धि होने पर यह संख्या 195 तक पहुंच जाएगी. यानी लगभग 66 अतिरिक्त सीटें बढ़ सकती हैं.
+
+तेलुगु राज्यों की बात करें तो आंध्र प्रदेश में फिलहाल 25 लोकसभा सीटें हैं. इनमें 50 प्रतिशत वृद्धि होने पर 13 सीटें बढ़कर कुल संख्या 38 तक पहुंच सकती है.
+
+विधानसभा सीटों की बात करें तो आंध्र प्रदेश में 175 सीटें हैं. यदि इनकी संख्या 50 प्रतिशत बढ़ाई जाती है तो 88 सीटें बढ़कर कुल संख्या 263 तक पहुंच सकती है.
+
+तेलंगाना में 17 लोकसभा सीटें हैं. यहां 9 सीटें बढ़कर कुल संख्या 26 तक पहुंच सकती है. वहीं विधानसभा सीटों की बात करें तो यहां 119 सीटें हैं. 50 प्रतिशत वृद्धि होने पर इनकी संख्या 179 तक पहुंच सकती है.
+
+हालांकि, विधानसभा सीटों की संख्या को लेकर केंद्र की ओर से कोई आधिकारिक जानकारी नहीं दी गई है.
+
+ऐसे में अगर 2011 की जनगणना के आधार पर सीमाएं तय की जाती हैं, तो क्या परिसीमन पुराने संयुक्त ज़िलों के आधार पर होगा या नए ज़िलों के अनुसार किया जाएगा, इस पर अभी तस्वीर स्पष्ट नहीं है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cq2d9n1032gdo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    summary_hi: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.`,
+    content_hi: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.
+
+संसदीय कार्य मंत्री किरण रिजिजू ने घोषणा की है कि संसद का विशेष सत्र 30 नवंबर से 3 दिसंबर के बीच आयोजित किया जाएगा. दूसरी ओर देश में राजनीतिक समीकरण तेज़ी से बदल रहे हैं.
+
+डीएमके, बीआरएस और एनसीपी (शरद पवार) ने ऐसे संकेत दिए हैं कि वे केंद्र द्वारा लाए जा रहे परिसीमन विधेयक का समर्थन करेंगे. जबकि स्टालिन और शरद पवार को माने में इंडिया के शीर्ष नेता जुट गए हैं.
+
+27 नवंबर को हुई केंद्रीय मंत्रिमंडल की बैठक में महत्वपूर्ण फैसले लिए गए. द हिंदू की रिपोर्ट के अनुसार, संविधान (132वां संशोधन) विधेयक, 2026 को मंज़ूरी दे दी गई है.
+
+राजनीतिक गलियारों में ऐसी चर्चा है कि संसद के विशेष सत्र में विधेयक पेश करने के उद्देश्य से ही केंद्रीय मंत्रिमंडल ने यह निर्णय लिया है.
+
+केंद्रीय मंत्रिमंडल द्वारा मंजूर किए गए 132वें संविधान संशोधन विधेयक-2026 के अनुसार, देश में लोकसभा सीटों की अधिकतम संख्या 850 और किसी राज्य की विधानसभा में सीटों की अधिकतम संख्या 650 से अधिक नहीं हो सकती.
+
+महिलाओं को विधानमंडलों में 33 प्रतिशत आरक्षण देने वाले विधेयक के अनुच्छेद 334 (ए) में संशोधन करने वाला विधेयक भी केंद्र ने प्रस्तावित किया है.
+
+केंद्रीय कानून मंत्री अर्जुन राम मेघवाल ने एक बयान में कहा कि विधेयक में राज्यों और केंद्र शासित प्रदेशों में लोकसभा और विधानसभा सीटों की संख्या में 50 प्रतिशत तक बढ़ोतरी का प्रस्ताव किया गया है.
+
+हैदराबाद सेंट्रल यूनिवर्सिटी में राजनीति विज्ञान के प्रोफेसर ई. वेंकटेशु ने बीबीसी से कहा कि केंद्र परिसीमन विधेयक को महिला आरक्षण से जोड़कर 2029 के आम चुनावों से ही इसे लागू करने के लिए रणनीतिक कदम उठा रहा है.
+
+उन्होंने कहा, "अगर महिलाओं के लिए 33 प्रतिशत सीटें आरक्षित करनी हैं, तो उन्हें मौजूदा 543 सीटों में ही देना होगा. ऐसा करने पर पुरुषों के अवसर कम हो जाएंगे. पहले से मौजूद कई सांसद अपनी मौजूदा सीटें खो सकते हैं. उनका प्रतिनिधित्व कम न हो, इसके लिए सीटों की संख्या बढ़ाने का विचार केंद्र का प्रतीत होता है."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+केंद्रीय मंत्री अर्जुन मेघवाल ने एक ट्वीट में बताया कि केंद्र सरकार के प्रस्ताव के अनुसार, राज्यों की मौजूदा सीटों में 50 प्रतिशत बढ़ोतरी होने पर लोकसभा निर्वाचन क्षेत्रों की संख्या बढ़कर 816 हो जाएगी.
+
+केंद्र सरकार 2026 के बाद होने वाली पहली जनगणना तक निर्वाचन क्षेत्रों के परिसीमन पर रोक लगाने वाले संविधान के अनुच्छेद 81(3)(i) में संशोधन करने जा रही है.
+
+नए विधेयक के जरिए 2051 के बाद होने वाली पहली जनगणना के आंकड़े प्रकाशित होने तक लोकसभा सीटों के परिसीमन पर 'फ्रीज़' लगाया जाएगा.
+
+साथ ही, राज्यों और केंद्र शासित प्रदेशों की विधानसभा सीटों के परिसीमन से संबंधित मौजूदा '2001 की जनगणना के आधार' वाले प्रावधान को बदलकर, 132वें संविधान संशोधन विधेयक के लागू होने के समय उपलब्ध जनगणना के आंकड़ों के आधार पर सीटों का परिसीमन करने की व्यवस्था भी इस विधेयक में की जाएगी.
+
+हालांकि, प्रोफे़सर ई. वेंकटेशु का कहना है कि 2051 तक सीटों को फ्रीज़ करना उचित निर्णय नहीं है.
+
+उन्होंने कहा, "संविधान के अनुच्छेद 81 और 82 के अनुसार हर जनगणना के बाद निर्वाचन क्षेत्रों का परिसीमन होना चाहिए. लेकिन पिछले 50 वर्षों से निर्वाचन क्षेत्रों का परिसीमन नहीं हुआ है. अब सीटें बढ़ाई भी जाती हैं, तो भी उन्हें अगले 25 वर्षों तक फ्रीज़ करने का प्रस्ताव दिखाई देता है. यह देश की राजनीतिक तस्वीर के लिए अच्छा नहीं है."
+
+### उत्तर भारत की तुलना में दक्षिण भारत में बढ़ोतरी इस तरह
+
+दक्षिण भारत के राज्यों में वर्तमान 129 सीटों की संख्या बढ़कर 195 हो जाएगी.
+
+केंद्र सरकार का कहना है कि मौजूदा सीटों के हिसाब से इनकी हिस्सेदारी 23.76 प्रतिशत है, जो सीटें बढ़ने के बाद 23.90 प्रतिशत हो जाएगी.
+
+उत्तर और मध्य भारत के दस राज्यों की सीटों की संख्या वर्तमान 231 से बढ़कर 349 हो जाएगी.
+
+उत्तर प्रदेश, मध्य प्रदेश, बिहार, राजस्थान, पंजाब, हरियाणा, झारखंड, छत्तीसगढ़, उत्तराखंड और हिमाचल प्रदेश, इन दस राज्यों में लोकसभा की कुल 231 सीटें हैं, जो बढ़कर 349 हो जाएंगी.
+
+वर्तमान में 543 लोकसभा सीटों में इन राज्यों की हिस्सेदारी 42.54 प्रतिशत है. यदि लोकसभा की कुल सीटें बढ़कर 816 हो जाती हैं और इन राज्यों की सीटें 349 तक पहुंचती हैं, तो संसद में इनकी हिस्सेदारी मामूली बढ़कर 42.77 प्रतिशत हो जाएगी.
+
+### दक्षिण भारत में सीटें इस तरह बदलेंगी
+
+दक्षिण भारत के राज्यों के रूप में पहचाने जाने वाले तमिलनाडु, कर्नाटक, आंध्र प्रदेश, केरल और तेलंगाना में वर्तमान में 129 लोकसभा सीटें हैं. इनमें 50 प्रतिशत की वृद्धि होने पर यह संख्या 195 तक पहुंच जाएगी. यानी लगभग 66 अतिरिक्त सीटें बढ़ सकती हैं.
+
+तेलुगु राज्यों की बात करें तो आंध्र प्रदेश में फिलहाल 25 लोकसभा सीटें हैं. इनमें 50 प्रतिशत वृद्धि होने पर 13 सीटें बढ़कर कुल संख्या 38 तक पहुंच सकती है.
+
+विधानसभा सीटों की बात करें तो आंध्र प्रदेश में 175 सीटें हैं. यदि इनकी संख्या 50 प्रतिशत बढ़ाई जाती है तो 88 सीटें बढ़कर कुल संख्या 263 तक पहुंच सकती है.
+
+तेलंगाना में 17 लोकसभा सीटें हैं. यहां 9 सीटें बढ़कर कुल संख्या 26 तक पहुंच सकती है. वहीं विधानसभा सीटों की बात करें तो यहां 119 सीटें हैं. 50 प्रतिशत वृद्धि होने पर इनकी संख्या 179 तक पहुंच सकती है.
+
+हालांकि, विधानसभा सीटों की संख्या को लेकर केंद्र की ओर से कोई आधिकारिक जानकारी नहीं दी गई है.
+
+ऐसे में अगर 2011 की जनगणना के आधार पर सीमाएं तय की जाती हैं, तो क्या परिसीमन पुराने संयुक्त ज़िलों के आधार पर होगा या नए ज़िलों के अनुसार किया जाएगा, इस पर अभी तस्वीर स्पष्ट नहीं है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cq2d9n1032gdo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 280,
+    title: `Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter`,
+    slug: `tata-sons-nov-30-board-meeting-likely-to-be-a-cake-walk-as-noel-to-be-2026`,
+    original_title: `Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:38:56Z`,
+    updated_at: `2026-11-29T13:38:56Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/business/Industry/tata-sonsnov-30board-meeting-likely-to-be-a-cake-walk-as-noel-to-be-lone-dissenter/article71755318.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/tata-sons-nov-30-board-meeting-likely-to-be-a-cake-walk-as-noel-to-be-2026.jpg`,
+    image_alt: `Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `MUMBAI With Sir Dorabji Tata Trust (SDTT) and RD Tata Trust (RDTT) failing to secure interim relief from the Bombay High Court, the Tata Sons board, led by Executive Chairman N. Chandrasekaran, is expected to push through key resolutions, i`,
+    content: `MUMBAI With Sir Dorabji Tata Trust (SDTT) and RD Tata Trust (RDTT) failing to secure interim relief from the Bombay High Court, the Tata Sons board, led by Executive Chairman N. Chandrasekaran, is expected to push through key resolutions, including the proposed listing of the holding company, opposed by Tata Trusts Chairman Noel Tata.
+
+Although the board’s decisions will remain provisional pending the Bombay High Court’s ruling in January 2027, a formal move towards listing Tata Sons appears imminent. Tata Sons files caveats after Bombay HC refuses relief to Tata trusts’ plea Tata Sons files caveats after Bombay HC refuses relief to Tata trusts’ plea The two Tata trusts can move the courts in appeal, and the caveats will help Tata Sons present their side in the matter Tata Sons files caveats after Bombay HC refuses relief to Tata trusts’ plea storyline 1 With the boardroom confrontation spilling into the courts, Tata Sons has filed caveats in both the Bombay High Court and the Supreme Court in connection with the November 27, 2026, order, seeking to guard against any adverse ex-parte directions.
+
+The Reserve Bank of India (RBI), the government and a majority of the Tata Sons board are understood to favour listing. Two Tata Trusts trustees, Venu Srinivasan and Vijay Singh, have also backed the move. They have approached the Maharashtra Charity Commissioner seeking disciplinary action against SDTT, which holds around 28% in Tata Sons, and an investigation into its affairs.
+
+The dispute has intensified following regulatory action against Sir Ratan Tata Trust (SRTT), the second-largest trust under Tata Trusts, which holds approximately 23% in Tata Sons. The two trustees have also sought to restrain SDTT from interfering in the affairs of the holding company.
+
+Bombay High Court gives go-ahead for Tata Sons board meeting on November 30 Bombay High Court gives go-ahead for Tata Sons board meeting on November 30 The High Court says any outcome of the meeting would be subject to its final orders, declines any urgent relief on pleas challenging Chandrasekaran’s reappointment as executive chairman Bombay High Court gives go-ahead for Tata Sons board meeting on November 30 storyline 1 The proposed listing marks a significant departure from the position adopted by the late Ratan Tata, who had opposed a public listing and converted Tata Sons from a public limited company into a private limited company in 2017.
+
+The move was widely seen as an attempt to limit the influence of minority shareholder Shapoorji Pallonji (SP) Group, which owns over 18% of Tata Sons. The board meeting, originally scheduled earlier, was postponed to November 30, 2026, after Noel Tata objected to the absence of the mandatory seven-day notice.
+
+The High Court declined to stay the meeting or grant interim relief on Mr. Chandrasekaran’s reappointment. The six-member board includes Mr. Chandrasekaran, Mr. Noel Tata, Mr. Srinivasan, Mr. Saurabh Agrawal (executive director and CFO), and independent directors Mr. Harish Manwani and Ms.
+
+Anita George. Jimmy Tata backs Tata Sons listing, accuses Noel of ‘back-door takeover’ Jimmy Tata backs Tata Sons listing, accuses Noel of ‘back-door takeover’ He urged the RBI to enforce strict listing timelines and prevent any breakup of the group, while calling on the government and Charity Commissioner to safeguard the trusts’ founding objectives.
+
+Jimmy Tata backs Tata Sons listing, accuses Noel of ‘back-door takeover’ storyline 1 The agenda includes confirmation of the September 17 minutes approving Mr. Chandrasekaran’s reappointment, compliance with RBI directives, a vote on listing and consideration of restructuring proposals put forward by Tata Trusts as an alternative.
+
+The board is also expected to approve convening an extraordinary general meeting (EGM) to seek shareholder approval for the listing and reappointment. Meanwhile, the FY26 annual general meeting could not be held for want of quorum. The Registrar of Companies has extended the deadline to December 31, 2026.
+
+Other items include a proposal to provide liquidity to the SP Group and discussions concerning several unlisted subsidiaries.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/business/Industry/tata-sonsnov-30board-meeting-likely-to-be-a-cake-walk-as-noel-to-be-lone-dissenter/article71755318.ece)`,
+    title_en: `Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter`,
+    summary_en: `MUMBAI With Sir Dorabji Tata Trust (SDTT) and RD Tata Trust (RDTT) failing to secure interim relief from the Bombay High Court, the Tata Sons board, led by Executive Chairman N. Chandrasekaran, is expected to push through key resolutions, i`,
+    content_en: `MUMBAI With Sir Dorabji Tata Trust (SDTT) and RD Tata Trust (RDTT) failing to secure interim relief from the Bombay High Court, the Tata Sons board, led by Executive Chairman N. Chandrasekaran, is expected to push through key resolutions, including the proposed listing of the holding company, opposed by Tata Trusts Chairman Noel Tata.
+
+Although the board’s decisions will remain provisional pending the Bombay High Court’s ruling in January 2027, a formal move towards listing Tata Sons appears imminent. Tata Sons files caveats after Bombay HC refuses relief to Tata trusts’ plea Tata Sons files caveats after Bombay HC refuses relief to Tata trusts’ plea The two Tata trusts can move the courts in appeal, and the caveats will help Tata Sons present their side in the matter Tata Sons files caveats after Bombay HC refuses relief to Tata trusts’ plea storyline 1 With the boardroom confrontation spilling into the courts, Tata Sons has filed caveats in both the Bombay High Court and the Supreme Court in connection with the November 27, 2026, order, seeking to guard against any adverse ex-parte directions.
+
+The Reserve Bank of India (RBI), the government and a majority of the Tata Sons board are understood to favour listing. Two Tata Trusts trustees, Venu Srinivasan and Vijay Singh, have also backed the move. They have approached the Maharashtra Charity Commissioner seeking disciplinary action against SDTT, which holds around 28% in Tata Sons, and an investigation into its affairs.
+
+The dispute has intensified following regulatory action against Sir Ratan Tata Trust (SRTT), the second-largest trust under Tata Trusts, which holds approximately 23% in Tata Sons. The two trustees have also sought to restrain SDTT from interfering in the affairs of the holding company.
+
+Bombay High Court gives go-ahead for Tata Sons board meeting on November 30 Bombay High Court gives go-ahead for Tata Sons board meeting on November 30 The High Court says any outcome of the meeting would be subject to its final orders, declines any urgent relief on pleas challenging Chandrasekaran’s reappointment as executive chairman Bombay High Court gives go-ahead for Tata Sons board meeting on November 30 storyline 1 The proposed listing marks a significant departure from the position adopted by the late Ratan Tata, who had opposed a public listing and converted Tata Sons from a public limited company into a private limited company in 2017.
+
+The move was widely seen as an attempt to limit the influence of minority shareholder Shapoorji Pallonji (SP) Group, which owns over 18% of Tata Sons. The board meeting, originally scheduled earlier, was postponed to November 30, 2026, after Noel Tata objected to the absence of the mandatory seven-day notice.
+
+The High Court declined to stay the meeting or grant interim relief on Mr. Chandrasekaran’s reappointment. The six-member board includes Mr. Chandrasekaran, Mr. Noel Tata, Mr. Srinivasan, Mr. Saurabh Agrawal (executive director and CFO), and independent directors Mr. Harish Manwani and Ms.
+
+Anita George. Jimmy Tata backs Tata Sons listing, accuses Noel of ‘back-door takeover’ Jimmy Tata backs Tata Sons listing, accuses Noel of ‘back-door takeover’ He urged the RBI to enforce strict listing timelines and prevent any breakup of the group, while calling on the government and Charity Commissioner to safeguard the trusts’ founding objectives.
+
+Jimmy Tata backs Tata Sons listing, accuses Noel of ‘back-door takeover’ storyline 1 The agenda includes confirmation of the September 17 minutes approving Mr. Chandrasekaran’s reappointment, compliance with RBI directives, a vote on listing and consideration of restructuring proposals put forward by Tata Trusts as an alternative.
+
+The board is also expected to approve convening an extraordinary general meeting (EGM) to seek shareholder approval for the listing and reappointment. Meanwhile, the FY26 annual general meeting could not be held for want of quorum. The Registrar of Companies has extended the deadline to December 31, 2026.
+
+Other items include a proposal to provide liquidity to the SP Group and discussions concerning several unlisted subsidiaries.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/business/Industry/tata-sonsnov-30board-meeting-likely-to-be-a-cake-walk-as-noel-to-be-lone-dissenter/article71755318.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 281,
+    title: `Share Market Outlook: चार हफ्ते की तेजी के बाद किस करवट बैठेगा बाजार? इन 4 ट्रिगर्स पर टिकी बाजार की चाल - Moneycontrol Hindi`,
+    slug: `share-market-outlook-4-moneycontrol-hindi-2026`,
+    original_title: `Share Market Outlook: चार हफ्ते की तेजी के बाद किस करवट बैठेगा बाजार? इन 4 ट्रिगर्स पर टिकी बाजार की चाल - Moneycontrol Hindi`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:38:58Z`,
+    updated_at: `2026-11-29T13:38:58Z`,
+    source_name: `Moneycontrol Hindi`,
+    source_url: `https://hindi.moneycontrol.com/news/markets/stock-market-weekly-outlook-rbi-mpc-rate-decision-crude-oil-gdp-iip-pmi-fpi-inflows-sensex-nifty-2476615.html`,
+    source_courtesy: `Source: Moneycontrol Hindi`,
+    image_url: `/images/articles/share-market-outlook-4-moneycontrol-hindi-2026.jpg`,
+    image_alt: `Share Market Outlook: चार हफ्ते की तेजी के बाद किस करवट बैठेगा बाजार? इन 4 ट्रिगर्स पर टिकी बाजार की चाल - Moneycontrol Hindi`,
+    image_courtesy: `Image: Moneycontrol Hindi (External Source Attribution)`,
+    image_photographer: `Moneycontrol Hindi`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Stock Market Weekly Outlook: भारतीय शेयर बाजार इस हफ्ते विदेशी निवेशकों के रुख, कच्चे तेल की कीमतों में उतार-चढ़ाव, प्रमुख आर्थिक आंकड़ों और भारतीय रिजर्व बैंक के ब्याज दर संबंधी फैसले पर केंद्रित रह सकते हैं। निवेशक घरेलू और वैश्विक घटनाक्`,
+    content: `Stock Market Weekly Outlook: भारतीय शेयर बाजार इस हफ्ते विदेशी निवेशकों के रुख, कच्चे तेल की कीमतों में उतार-चढ़ाव, प्रमुख आर्थिक आंकड़ों और भारतीय रिजर्व बैंक के ब्याज दर संबंधी फैसले पर केंद्रित रह सकते हैं। निवेशक घरेलू और वैश्विक घटनाक्रमों को परखते हुए बाजार की अगली दिशा तय करेंगे।बैंकिंग शेयरों की कमजोरी, बढ़ते कच्चे तेल के दाम और RBI की मौद्रिक नीति से पहले निवेशकों की मुनाफावसूली के चलते पिछले हफ्ते भारतीय बाजारों की चार हफ्ते की तेजी का सिलसिला टूट गया।
+
+बीते हफ्ते सेंसेक्स 580.45 अंक (0.69%) फिसला, जबकि निफ्टी 193.4 अंक (0.74%) नीचे बंद हुआ।इस हफ्ते किन बड़े ट्रिगर्स पर रहेगी बाजार की नजर?HST Wealth के फाउंडर और सीईओ हरिसेल्वन राधाकृष्णन के मुताबिक, आने वाले हफ्ते में घरेलू मोर्चे पर ये अहम आर्थिक और नीतिगत आंकड़े बाजार की दिशा तय करेंगे: 1.
+
+RBI की मौद्रिक नीति समिति (MPC): घरेलू मोर्चे पर सबसे बड़ा घटनाक्रम 2 से 4 दिसंबर के बीच होने वाली RBI की MPC बैठक है, जिसके ब्याज दरों से जुड़े फैसले की घोषणा शुक्रवार, 4 दिसंबर को होगी। निवेशक महंगाई, रुपये पर दबाव और लिक्विडिटी की स्थिति को लेकर RBI के आकलन पर बारीकी से नजर रखेंगे।2.
+
+GDP और IIP के आंकड़े: 30 नवंबर को सितंबर तिमाही की GDP ग्रोथ और अक्टूबर के औद्योगिक उत्पादन (IIP) के आंकड़े जारी होने हैं, जिनसे आर्थिक रफ्तार का अहम संकेत मिलेगा।3. PMI के आंकड़े: 1 दिसंबर को नवंबर के मैन्युफैक्चरिंग PMI और 3 दिसंबर को सर्विसेज PMI के आंकड़े आएंगे, जो कारोबारी गतिविधियों की गति को दर्शाएंगे।4.
+
+कच्चा तेल, रुपया और भू-राजनीतिक घटनाक्रम: वैश्विक स्तर पर भू-राजनीतिक हलचल और उसका कच्चे तेल की कीमतों, रुपये तथा विदेशी संस्थागत निवेशकों के प्रवाह पर पड़ने वाला असर बाजार की धारणा तय करने में अहम भूमिका निभाएगा।FPIs का रिकॉर्ड निवेश और AI ट्रेड का असरविदेशी निवेशकों ने नवंबर 2026 में भारतीय शेयर बाजार में अब तक का सबसे बड़ा मासिक निवेश करते हुए ₹1.54 लाख करोड़ लगाए हैं।
+
+वैश्विक स्तर पर AI से जुड़े शेयरों में बिकवाली और घरेलू कंपनियों के मजबूत मुनाफे के दम पर यह जोरदार वापसी देखने को मिली है।यह ऐतिहासिक खरीदारी ऐसे समय में आई है जब इससे पहले विदेशी पोर्टफोलियो निवेशकों (FPIs) ने अक्टूबर में ₹34,843 करोड़ और सितंबर में ₹35,861 करोड़ की निकासी की थी।बाजार की अगली चाल के लिए क्या अहम?बाजार जानकारों के मुताबिक, हालिया तेजी में ठहराव के बाद बाजार अब प्रमुख सपोर्ट स्तरों को कितना मजबूती से थामे रखता है, इससे अगली दिशा तय होगी।
+
+इसके अलावा अमेरिकी टेक शेयरों की चाल, AI निवेश को लेकर बदलती रणनीति, अमेरिकी टैरिफ से जुड़े घटनाक्रम और अमेरिका के नॉन-फार्म पेरोल्स के आंकड़े भी वैश्विक संकेतों के तौर पर निवेशकों के रडार पर रहेंगे।Disclaimer: यहां मुहैया जानकारी सिर्फ सूचना के लिए दी जा रही है। शेयर बाजार में निवेश बाजार जोखिमों के अधीन है।
+
+पैसा लगाने से पहले हमेशा अपने वित्तीय सलाहकार या एक्सपर्ट से सलाह जरूर लें। मनीकंट्रोल की ओर से किसी को भी पैसा लगाने की कभी भी सलाह नहीं दी जाती है।
+
+---
+
+**मूल स्रोत (Original Source):** [Moneycontrol Hindi](https://hindi.moneycontrol.com/news/markets/stock-market-weekly-outlook-rbi-mpc-rate-decision-crude-oil-gdp-iip-pmi-fpi-inflows-sensex-nifty-2476615.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Share Market Outlook: चार हफ्ते की तेजी के बाद किस करवट बैठेगा बाजार? इन 4 ट्रिगर्स पर टिकी बाजार की चाल - Moneycontrol Hindi`,
+    summary_hi: `Stock Market Weekly Outlook: भारतीय शेयर बाजार इस हफ्ते विदेशी निवेशकों के रुख, कच्चे तेल की कीमतों में उतार-चढ़ाव, प्रमुख आर्थिक आंकड़ों और भारतीय रिजर्व बैंक के ब्याज दर संबंधी फैसले पर केंद्रित रह सकते हैं। निवेशक घरेलू और वैश्विक घटनाक्`,
+    content_hi: `Stock Market Weekly Outlook: भारतीय शेयर बाजार इस हफ्ते विदेशी निवेशकों के रुख, कच्चे तेल की कीमतों में उतार-चढ़ाव, प्रमुख आर्थिक आंकड़ों और भारतीय रिजर्व बैंक के ब्याज दर संबंधी फैसले पर केंद्रित रह सकते हैं। निवेशक घरेलू और वैश्विक घटनाक्रमों को परखते हुए बाजार की अगली दिशा तय करेंगे।बैंकिंग शेयरों की कमजोरी, बढ़ते कच्चे तेल के दाम और RBI की मौद्रिक नीति से पहले निवेशकों की मुनाफावसूली के चलते पिछले हफ्ते भारतीय बाजारों की चार हफ्ते की तेजी का सिलसिला टूट गया।
+
+बीते हफ्ते सेंसेक्स 580.45 अंक (0.69%) फिसला, जबकि निफ्टी 193.4 अंक (0.74%) नीचे बंद हुआ।इस हफ्ते किन बड़े ट्रिगर्स पर रहेगी बाजार की नजर?HST Wealth के फाउंडर और सीईओ हरिसेल्वन राधाकृष्णन के मुताबिक, आने वाले हफ्ते में घरेलू मोर्चे पर ये अहम आर्थिक और नीतिगत आंकड़े बाजार की दिशा तय करेंगे: 1.
+
+RBI की मौद्रिक नीति समिति (MPC): घरेलू मोर्चे पर सबसे बड़ा घटनाक्रम 2 से 4 दिसंबर के बीच होने वाली RBI की MPC बैठक है, जिसके ब्याज दरों से जुड़े फैसले की घोषणा शुक्रवार, 4 दिसंबर को होगी। निवेशक महंगाई, रुपये पर दबाव और लिक्विडिटी की स्थिति को लेकर RBI के आकलन पर बारीकी से नजर रखेंगे।2.
+
+GDP और IIP के आंकड़े: 30 नवंबर को सितंबर तिमाही की GDP ग्रोथ और अक्टूबर के औद्योगिक उत्पादन (IIP) के आंकड़े जारी होने हैं, जिनसे आर्थिक रफ्तार का अहम संकेत मिलेगा।3. PMI के आंकड़े: 1 दिसंबर को नवंबर के मैन्युफैक्चरिंग PMI और 3 दिसंबर को सर्विसेज PMI के आंकड़े आएंगे, जो कारोबारी गतिविधियों की गति को दर्शाएंगे।4.
+
+कच्चा तेल, रुपया और भू-राजनीतिक घटनाक्रम: वैश्विक स्तर पर भू-राजनीतिक हलचल और उसका कच्चे तेल की कीमतों, रुपये तथा विदेशी संस्थागत निवेशकों के प्रवाह पर पड़ने वाला असर बाजार की धारणा तय करने में अहम भूमिका निभाएगा।FPIs का रिकॉर्ड निवेश और AI ट्रेड का असरविदेशी निवेशकों ने नवंबर 2026 में भारतीय शेयर बाजार में अब तक का सबसे बड़ा मासिक निवेश करते हुए ₹1.54 लाख करोड़ लगाए हैं।
+
+वैश्विक स्तर पर AI से जुड़े शेयरों में बिकवाली और घरेलू कंपनियों के मजबूत मुनाफे के दम पर यह जोरदार वापसी देखने को मिली है।यह ऐतिहासिक खरीदारी ऐसे समय में आई है जब इससे पहले विदेशी पोर्टफोलियो निवेशकों (FPIs) ने अक्टूबर में ₹34,843 करोड़ और सितंबर में ₹35,861 करोड़ की निकासी की थी।बाजार की अगली चाल के लिए क्या अहम?बाजार जानकारों के मुताबिक, हालिया तेजी में ठहराव के बाद बाजार अब प्रमुख सपोर्ट स्तरों को कितना मजबूती से थामे रखता है, इससे अगली दिशा तय होगी।
+
+इसके अलावा अमेरिकी टेक शेयरों की चाल, AI निवेश को लेकर बदलती रणनीति, अमेरिकी टैरिफ से जुड़े घटनाक्रम और अमेरिका के नॉन-फार्म पेरोल्स के आंकड़े भी वैश्विक संकेतों के तौर पर निवेशकों के रडार पर रहेंगे।Disclaimer: यहां मुहैया जानकारी सिर्फ सूचना के लिए दी जा रही है। शेयर बाजार में निवेश बाजार जोखिमों के अधीन है।
+
+पैसा लगाने से पहले हमेशा अपने वित्तीय सलाहकार या एक्सपर्ट से सलाह जरूर लें। मनीकंट्रोल की ओर से किसी को भी पैसा लगाने की कभी भी सलाह नहीं दी जाती है।
+
+---
+
+**मूल स्रोत (Original Source):** [Moneycontrol Hindi](https://hindi.moneycontrol.com/news/markets/stock-market-weekly-outlook-rbi-mpc-rate-decision-crude-oil-gdp-iip-pmi-fpi-inflows-sensex-nifty-2476615.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Moneycontrol Hindi के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Share Market Outlook: चार हफ्ते की तेजी के बाद किस करवट बैठेगा बाजार? इन 4 ट्रिगर्स पर टिकी बाजार की चाल - Moneycontrol Hindi से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Moneycontrol Hindi`,
+  },
+  {
+    id: 282,
+    title: `Determinants of Interest Rates on P2P Lending Platforms in India - Economic and Political Weekly`,
+    slug: `determinants-of-interest-rates-on-p2p-lending-platforms-in-india-econo-2026`,
+    original_title: `Determinants of Interest Rates on P2P Lending Platforms in India - Economic and Political Weekly`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:17Z`,
+    updated_at: `2026-11-29T13:39:17Z`,
+    source_name: `Economic and Political Weekly`,
+    source_url: `https://www.epw.in/journal/2026/48/special-articles/determinants-interest-rates-p2p-lending-platforms.html`,
+    source_courtesy: `Source: Economic and Political Weekly`,
+    image_url: `https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Determinants of Interest Rates on P2P Lending Platforms in India - Economic and Political Weekly`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `The influence of loan-specific factors and borrowers’ financial and demographic characteristics on the interest rates charged by peer-to-peer lending platforms in India is examined using survey-based data. The results indicate that larger l`,
+    content: `The influence of loan-specific factors and borrowers’ financial and demographic characteristics on the interest rates charged by peer-to-peer lending platforms in India is examined using survey-based data. The results indicate that larger loans attract higher interest rates, while longer loan tenures and female borrowers are associated with lower rates. However, regional disparities persist, with borrowers in metropolitan areas facing higher interest rates. The findings also reveal variations in interest rate pricing across economic and demographic groups.
+
+The authors are grateful to M Ramaiah, adviser for his guidance and Jibin Jose for useful comments. The authors are also thankful for the suggestions received from anonymous referees.
+
+The views expressed in this paper are those of the authors and do not represent views of the Reserve Bank of India.
+
+The data supporting the findings of this paper were collected through a survey of entities regulated by the RBI in its capacity as the regulator and, therefore, cannot be made publicly available.
+
+Globally, financial technology (fintech), which uses technolo gy to provide financial services, has expanded rapidly in recent years. A distinguishing feature of fintech is the replacement of face-to-face interactions between lenders and borrowers with algorithm-driven processes and alterna tive data. Among fintech innovations, peer-to-peer (P2P) lending p latforms are online marketplaces that directly connect lenders with borrowers, reducing their dependence on traditional financial intermediaries. These platforms offer several advan tages: (i) greater convenience, as the entire process is conducted online; (ii) faster processing; (iii) lower costs than banks because of reduced operational expenses; and (iv) technology-enabled borrower screening, which can help reduce default rates (Balyuk 2019; Berg et al 2021).
+
+Explore our attractive subscription offers.
+
+To gain instant access to this article (download).
+
+---
+
+**Original Source:** [Economic and Political Weekly](https://www.epw.in/journal/2026/48/special-articles/determinants-interest-rates-p2p-lending-platforms.html)`,
+    title_en: `Determinants of Interest Rates on P2P Lending Platforms in India - Economic and Political Weekly`,
+    summary_en: `The influence of loan-specific factors and borrowers’ financial and demographic characteristics on the interest rates charged by peer-to-peer lending platforms in India is examined using survey-based data. The results indicate that larger l`,
+    content_en: `The influence of loan-specific factors and borrowers’ financial and demographic characteristics on the interest rates charged by peer-to-peer lending platforms in India is examined using survey-based data. The results indicate that larger loans attract higher interest rates, while longer loan tenures and female borrowers are associated with lower rates. However, regional disparities persist, with borrowers in metropolitan areas facing higher interest rates. The findings also reveal variations in interest rate pricing across economic and demographic groups.
+
+The authors are grateful to M Ramaiah, adviser for his guidance and Jibin Jose for useful comments. The authors are also thankful for the suggestions received from anonymous referees.
+
+The views expressed in this paper are those of the authors and do not represent views of the Reserve Bank of India.
+
+The data supporting the findings of this paper were collected through a survey of entities regulated by the RBI in its capacity as the regulator and, therefore, cannot be made publicly available.
+
+Globally, financial technology (fintech), which uses technolo gy to provide financial services, has expanded rapidly in recent years. A distinguishing feature of fintech is the replacement of face-to-face interactions between lenders and borrowers with algorithm-driven processes and alterna tive data. Among fintech innovations, peer-to-peer (P2P) lending p latforms are online marketplaces that directly connect lenders with borrowers, reducing their dependence on traditional financial intermediaries. These platforms offer several advan tages: (i) greater convenience, as the entire process is conducted online; (ii) faster processing; (iii) lower costs than banks because of reduced operational expenses; and (iv) technology-enabled borrower screening, which can help reduce default rates (Balyuk 2019; Berg et al 2021).
+
+Explore our attractive subscription offers.
+
+To gain instant access to this article (download).
+
+---
+
+**Original Source:** [Economic and Political Weekly](https://www.epw.in/journal/2026/48/special-articles/determinants-interest-rates-p2p-lending-platforms.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Economic and Political Weekly.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Determinants of Interest Rates on P2P Lending Platforms in India - Economic and Political Weekly.`,
+    primary_source: `Economic and Political Weekly`,
+  },
+  {
+    id: 283,
+    title: `9020 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, स्नैपड्रैगन प्रोसेसर और 144Hz डिस्प्ले भी - Jagran`,
+    slug: `9020-mah-vivo-5g-144hz-jagran-2026`,
+    original_title: `9020 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, स्नैपड्रैगन प्रोसेसर और 144Hz डिस्प्ले भी - Jagran`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:18Z`,
+    updated_at: `2026-11-29T13:39:18Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/technology/tech-news-vivo-t5-pro-5g-discount-offer-via-flipkart-9020-mah-battery-snapdragon-processor-phone-under-40000-40452064.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/9020-mah-vivo-5g-144hz-jagran-2026.webp`,
+    image_alt: `9020 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, स्नैपड्रैगन प्रोसेसर और 144Hz डिस्प्ले भी - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `फ्लिपकार्ट पर Vivo T5 Pro 5G स्मार्टफोन भारी छूट के साथ उपलब्ध है, जिसमें 9020mAh बैटरी और स्नैपड्रैगन प्रोसेसर जैसे दमदार फीचर्स हैं। ग्राहक इस 5G फोन को बैंक ऑफर्स और एक्सचेंज डील्स के साथ और भी कम कीमत में खरीद सकते हैं।`,
+    content: `फ्लिपकार्ट पर Vivo T5 Pro 5G स्मार्टफोन भारी छूट के साथ उपलब्ध है, जिसमें 9020mAh बैटरी और स्नैपड्रैगन प्रोसेसर जैसे दमदार फीचर्स हैं। ग्राहक इस 5G फोन को बैंक ऑफर्स और एक्सचेंज डील्स के साथ और भी कम कीमत में खरीद सकते हैं।
+
+9020 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, स्नैपड्रैगन प्रोसेसर और 144Hz डिस्प्ले भी
+
+जानिए मुख्य बातें और खबर का सार एक नजर में
+
+टेक्नोलॉजी डेस्क, नई दिल्ली। अगर आप भी इन दिनों दमदार बैटरी और शानदार परफॉर्मेंस वाला कोई 5G स्मार्टफोन खरीदने की सोच रहे हैं, तो Vivo का T5 Pro 5G फोन आपके लिए अच्छा ऑप्शन हो सकता है। इस डिवाइस पर इन दिनों Flipkart जबरदस्त डिस्काउंट दे रहा है, जिसके बाद इसे कम कीमत में खरीदने का मौका है। डिवाइस की सबसे बड़ी खासियत इसमें मिलने वाली 9020mAh की बैटरी है।
+
+इतना ही नहीं इस फोन में स्नैपड्रैगन प्रोसेसर है, जो गेमिंग और मल्टीटास्किंग के दौरान बेहतर परफॉर्मेंस देने में मदद करता है। डिवाइस में 144Hz रिफ्रेश रेट वाला डिस्प्ले भी मिलता है, जिससे स्क्रॉलिंग और गेमिंग का एक्सपीरियंस स्मूद हो जाता है।
+
+डिस्काउंट ऑफर की बात करें तो Flipkart पर Vivo T5 Pro 5G के 6GB RAM और 128GB स्टोरेज वेरिएंट की कीमत इस वक्त 36,999 रुपये हो गई है। जबकि फोन की MRP 49,999 रुपये है। ऐसे में इसे आप अभी 26% डिस्काउंट के साथ खरीद सकते हैं। फोन पर Flipkart Axis Bank क्रेडिट कार्ड से पेमेंट करने पर 3,750 रुपये की एक्स्ट्रा छूट भी मिल रही है, जिसके बाद इसकी प्रभावी कीमत 33,249 रुपये हो जाती है।
+
+HDFC Bank के क्रेडिट और डेबिट कार्ड पर 2,000 रुपये की छूट मिल रही है। वहीं अगर आपके पास पुराना स्मार्टफोन है, तो उसे एक्सचेंज करके आप 32,600 रुपये तक की एक्स्ट्रा छूट ले सकते हैं। Flipkart Axis Bank क्रेडिट कार्ड पर 6 महीने की नो-कॉस्ट EMI का ऑप्शन है, जिसमें 5,708 रुपये प्रति महीने की किस्त देनी होगी।
+
+स्पेसिफिकेशन्स की बात करें तो Vivo T5 Pro 5G में 6.83 इंच की 1.5K AMOLED डिस्प्ले है, जो 144Hz रिफ्रेश रेट और 5,000 निट्स पीक ब्राइटनेस ऑफर करती है। फोन में Snapdragon 7s Gen 4 प्रोसेसर और 12GB तक RAM है। फोटोग्राफी के लिए इसमें 50MP Sony IMX882 OIS कैमरा और 32MP फ्रंट कैमरा है। साथ ही इसमें 9,020mAh की बड़ी बैटरी के साथ 90W फास्ट चार्जिंग है।
+
+यह भी पढ़ें- 7,000 mAh बैटरी वाला Vivo का नया 5G फोन, Zeiss ट्यून्ड कैमरा और MediaTek प्रोसेसर भी
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/technology/tech-news-vivo-t5-pro-5g-discount-offer-via-flipkart-9020-mah-battery-snapdragon-processor-phone-under-40000-40452064.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `9020 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, स्नैपड्रैगन प्रोसेसर और 144Hz डिस्प्ले भी - Jagran`,
+    summary_hi: `फ्लिपकार्ट पर Vivo T5 Pro 5G स्मार्टफोन भारी छूट के साथ उपलब्ध है, जिसमें 9020mAh बैटरी और स्नैपड्रैगन प्रोसेसर जैसे दमदार फीचर्स हैं। ग्राहक इस 5G फोन को बैंक ऑफर्स और एक्सचेंज डील्स के साथ और भी कम कीमत में खरीद सकते हैं।`,
+    content_hi: `फ्लिपकार्ट पर Vivo T5 Pro 5G स्मार्टफोन भारी छूट के साथ उपलब्ध है, जिसमें 9020mAh बैटरी और स्नैपड्रैगन प्रोसेसर जैसे दमदार फीचर्स हैं। ग्राहक इस 5G फोन को बैंक ऑफर्स और एक्सचेंज डील्स के साथ और भी कम कीमत में खरीद सकते हैं।
+
+9020 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, स्नैपड्रैगन प्रोसेसर और 144Hz डिस्प्ले भी
+
+जानिए मुख्य बातें और खबर का सार एक नजर में
+
+टेक्नोलॉजी डेस्क, नई दिल्ली। अगर आप भी इन दिनों दमदार बैटरी और शानदार परफॉर्मेंस वाला कोई 5G स्मार्टफोन खरीदने की सोच रहे हैं, तो Vivo का T5 Pro 5G फोन आपके लिए अच्छा ऑप्शन हो सकता है। इस डिवाइस पर इन दिनों Flipkart जबरदस्त डिस्काउंट दे रहा है, जिसके बाद इसे कम कीमत में खरीदने का मौका है। डिवाइस की सबसे बड़ी खासियत इसमें मिलने वाली 9020mAh की बैटरी है।
+
+इतना ही नहीं इस फोन में स्नैपड्रैगन प्रोसेसर है, जो गेमिंग और मल्टीटास्किंग के दौरान बेहतर परफॉर्मेंस देने में मदद करता है। डिवाइस में 144Hz रिफ्रेश रेट वाला डिस्प्ले भी मिलता है, जिससे स्क्रॉलिंग और गेमिंग का एक्सपीरियंस स्मूद हो जाता है।
+
+डिस्काउंट ऑफर की बात करें तो Flipkart पर Vivo T5 Pro 5G के 6GB RAM और 128GB स्टोरेज वेरिएंट की कीमत इस वक्त 36,999 रुपये हो गई है। जबकि फोन की MRP 49,999 रुपये है। ऐसे में इसे आप अभी 26% डिस्काउंट के साथ खरीद सकते हैं। फोन पर Flipkart Axis Bank क्रेडिट कार्ड से पेमेंट करने पर 3,750 रुपये की एक्स्ट्रा छूट भी मिल रही है, जिसके बाद इसकी प्रभावी कीमत 33,249 रुपये हो जाती है।
+
+HDFC Bank के क्रेडिट और डेबिट कार्ड पर 2,000 रुपये की छूट मिल रही है। वहीं अगर आपके पास पुराना स्मार्टफोन है, तो उसे एक्सचेंज करके आप 32,600 रुपये तक की एक्स्ट्रा छूट ले सकते हैं। Flipkart Axis Bank क्रेडिट कार्ड पर 6 महीने की नो-कॉस्ट EMI का ऑप्शन है, जिसमें 5,708 रुपये प्रति महीने की किस्त देनी होगी।
+
+स्पेसिफिकेशन्स की बात करें तो Vivo T5 Pro 5G में 6.83 इंच की 1.5K AMOLED डिस्प्ले है, जो 144Hz रिफ्रेश रेट और 5,000 निट्स पीक ब्राइटनेस ऑफर करती है। फोन में Snapdragon 7s Gen 4 प्रोसेसर और 12GB तक RAM है। फोटोग्राफी के लिए इसमें 50MP Sony IMX882 OIS कैमरा और 32MP फ्रंट कैमरा है। साथ ही इसमें 9,020mAh की बड़ी बैटरी के साथ 90W फास्ट चार्जिंग है।
+
+यह भी पढ़ें- 7,000 mAh बैटरी वाला Vivo का नया 5G फोन, Zeiss ट्यून्ड कैमरा और MediaTek प्रोसेसर भी
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/technology/tech-news-vivo-t5-pro-5g-discount-offer-via-flipkart-9020-mah-battery-snapdragon-processor-phone-under-40000-40452064.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक 9020 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, स्नैपड्रैगन प्रोसेसर और 144Hz डिस्प्ले भी - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 284,
+    title: `Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms`,
+    slug: `netanyahu-eisenkot-to-meet-at-idf-hq-amid-dispute-over-power-sharing-t-2026`,
+    original_title: `Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:19Z`,
+    updated_at: `2026-11-29T13:39:19Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/world/middle-east/netanyahu-eisenkot-to-meet-at-idf-hq-amid-dispute-over-power-sharing-terms/articleshow/136262570.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/netanyahu-eisenkot-to-meet-at-idf-hq-amid-dispute-over-power-sharing-t-2026.jpg`,
+    image_alt: `Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Talks between Israeli caretaker prime minister Benjamin Netanyahu and Yashar party chairman Gadi Eisenkot will begin with a security briefing at the Israel Defence Forces (IDF) headquarters in Tel Aviv. The meeting comes amid a dispute over`,
+    content: `Talks between Israeli caretaker prime minister Benjamin Netanyahu and Yashar party chairman Gadi Eisenkot will begin with a security briefing at the Israel Defence Forces (IDF) headquarters in Tel Aviv. The meeting comes amid a dispute over the terms of a proposed prime ministerial rotation.Citing a statement from Eisenkot's party, The Times of Israel reported that the meeting will take place at the Kirya military headquarters rather than in Herzliya, where Eisenkot had initially invited Netanyahu and his team for negotiations.The development follows Netanyahu's announcement on Saturday that he was willing to serve as alternate prime minister under a unity government initially headed by Eisenkot.The offer marked a shift from Netanyahu's earlier position that the largest party should lead the government and was seen as an attempt to divide opposition parties seeking to form a coalition without his Likud party.However, the offer has been complicated by conditions reportedly attached by Netanyahu.
+
+Citing Israeli news outlet Ynet, The Times of Israel said that Netanyahu wants to remain prime minister for an unspecified period to handle a possible upcoming security incident involving Iran before handing over the post.Eisenkot has rejected the reported precondition, according to the report.On Saturday, Eisenkot gave Netanyahu and Likud 24 hours to demonstrate their willingness to negotiate, inviting them to hold talks at the Dan Accadia Hotel in Herzliya.In a post on X, Eisenkot said, "If Likud is ready for genuine unity, I am ready to assess the seriousness of its intentions over the next 24 hours, and I invite Netanyahu and his team, tonight, to the Dan Accadia Hotel in Herzliya, where I am staying with my negotiating team, to conduct genuine and accelerated negotiations on basic guidelines and policy issues--based on the detailed proposal to which Netanyahu has yet to respond."Eisenkot said his team had conveyed a detailed proposal to Netanyahu through a secret channel established at the prime minister's request, but had received no response."To this very moment, we have received no response on these issues," he said, adding that his team had sought genuine negotiations for around three weeks but faced "refusal and evasion."Netanyahu, meanwhile, called for immediate negotiations in his announcement on Saturday."Given the magnitude of the existential threat and the possibility that a government could be formed that lacks the ability to confront it, my responsibility as a leader requires me to set everything aside, including the principle that the largest party should lead, and agree that Gadi Eisenkot will serve first as prime minister, while I serve as alternate prime minister at the beginning of the term," he said.The talks are expected to test whether the two sides can bridge differences over the rotation arrangement and government policy.You use AI every day.
+
+Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/middle-east/netanyahu-eisenkot-to-meet-at-idf-hq-amid-dispute-over-power-sharing-terms/articleshow/136262570.cms)`,
+    title_en: `Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms`,
+    summary_en: `Talks between Israeli caretaker prime minister Benjamin Netanyahu and Yashar party chairman Gadi Eisenkot will begin with a security briefing at the Israel Defence Forces (IDF) headquarters in Tel Aviv. The meeting comes amid a dispute over`,
+    content_en: `Talks between Israeli caretaker prime minister Benjamin Netanyahu and Yashar party chairman Gadi Eisenkot will begin with a security briefing at the Israel Defence Forces (IDF) headquarters in Tel Aviv. The meeting comes amid a dispute over the terms of a proposed prime ministerial rotation.Citing a statement from Eisenkot's party, The Times of Israel reported that the meeting will take place at the Kirya military headquarters rather than in Herzliya, where Eisenkot had initially invited Netanyahu and his team for negotiations.The development follows Netanyahu's announcement on Saturday that he was willing to serve as alternate prime minister under a unity government initially headed by Eisenkot.The offer marked a shift from Netanyahu's earlier position that the largest party should lead the government and was seen as an attempt to divide opposition parties seeking to form a coalition without his Likud party.However, the offer has been complicated by conditions reportedly attached by Netanyahu.
+
+Citing Israeli news outlet Ynet, The Times of Israel said that Netanyahu wants to remain prime minister for an unspecified period to handle a possible upcoming security incident involving Iran before handing over the post.Eisenkot has rejected the reported precondition, according to the report.On Saturday, Eisenkot gave Netanyahu and Likud 24 hours to demonstrate their willingness to negotiate, inviting them to hold talks at the Dan Accadia Hotel in Herzliya.In a post on X, Eisenkot said, "If Likud is ready for genuine unity, I am ready to assess the seriousness of its intentions over the next 24 hours, and I invite Netanyahu and his team, tonight, to the Dan Accadia Hotel in Herzliya, where I am staying with my negotiating team, to conduct genuine and accelerated negotiations on basic guidelines and policy issues--based on the detailed proposal to which Netanyahu has yet to respond."Eisenkot said his team had conveyed a detailed proposal to Netanyahu through a secret channel established at the prime minister's request, but had received no response."To this very moment, we have received no response on these issues," he said, adding that his team had sought genuine negotiations for around three weeks but faced "refusal and evasion."Netanyahu, meanwhile, called for immediate negotiations in his announcement on Saturday."Given the magnitude of the existential threat and the possibility that a government could be formed that lacks the ability to confront it, my responsibility as a leader requires me to set everything aside, including the principle that the largest party should lead, and agree that Gadi Eisenkot will serve first as prime minister, while I serve as alternate prime minister at the beginning of the term," he said.The talks are expected to test whether the two sides can bridge differences over the rotation arrangement and government policy.You use AI every day.
+
+Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/middle-east/netanyahu-eisenkot-to-meet-at-idf-hq-amid-dispute-over-power-sharing-terms/articleshow/136262570.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 285,
+    title: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    slug: `world-breaking-report-99808-285-2026`,
+    original_title: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:22Z`,
+    updated_at: `2026-11-29T13:39:22Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cmg462vzpg1wo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-99808-285-2026.png`,
+    image_alt: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.`,
+    content: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.
+
+इसराइली मीडिया ने रिपोर्ट किया है कि उन्होंने विपक्षी नेता और प्रधानमंत्री पद के प्रबल दावेदार गादी आइज़नकोट को पीएम पद के लिए रोटेशन का प्रस्ताव दिया है.
+
+इसके तहत पहले दो साल आइज़नकोट और अगले दो साल नेतन्याहू प्रधानमंत्री रह सकते हैं. हालांकि, कुछ मुद्दे ऐसे हैं जिनकी वजह से नेतन्याहू और आइज़नकोट के बीच असहमतियां बरकरार हैं.
+
+लेकिन सवाल है कि जिस आइज़नकोट को चुनाव में नेतन्याहू के ख़िलाफ़ जनादेश मिलने की बात कही जा रही है, वह आख़िर उनके साथ सरकार बनाने पर विचार क्यों करेंगे?
+
+और क्या नेतन्याहू का यह प्रस्ताव वास्तव में सत्ता साझा करने की कोशिश है या फिर सरकार गठन की प्रक्रिया को लंबा खींचकर नए चुनाव का रास्ता तैयार करने की रणनीति?
+
+### नेतन्याहू के प्रस्ताव के पीछे क्या है रणनीति?
+
+टाइम्स ऑफ़ इसराइल ने बताया कि शुक्रवार रात आई एक रिपोर्ट के मुताबिक़, नेतन्याहू इस बात की घोषणा करने की तैयारी में हैं कि वह आइज़नकोट के साथ सत्ता साझा करने के लिए तैयार हैं.
+
+हालांकि, नेतन्याहू की पार्टी लिकुड के भीतर ही इस प्रस्ताव को लेकर मतभेद हैं.
+
+इसराइल के चैनल 13 की रिपोर्ट कहती है कि प्रधानमंत्री कार्यालय से जुड़े अधिकारियों के बीच भी इस कदम को लेकर अलग-अलग विचार हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कान पब्लिक ब्रॉडकास्टर के मुताबिक़, यह प्रस्ताव अनौपचारिक रूप से आइज़नकोट तक पहुंचाया गया है ताकि लिकुड (नेतन्याहू की पार्टी) सार्वजनिक तौर पर इसकी ज़िम्मेदारी लेने से बच सके.
+
+मिडिल ईस्ट मामलों के जानकार क़मर आग़ा का मानना है कि इसराइल में मौजूदा हालात को देखते हुए नेतन्याहू और आइज़नकोट के गठबंधन वाली सरकार बनने की संभावना अधिक है.
+
+बीबीसी न्यूज़ हिन्दी से बातचीत में क़मर आग़ा ने कहा, ''इसराइल में जब भी इस तरह का संकट आता है तो 'नेशनल यूनिटी' गवर्नमेंट बनाने की कोशिश होती है. आइज़नकोट हों या नेतन्याहू, फ़लीस्तीन, ग़ज़ा, लेबनान और सीरिया के मुद्दों पर उनकी नीतियों में बहुत बड़ा अंतर नहीं है.''
+
+इसराइल में नेशनल यूनिटी सरकार ऐसी सरकार होती है, जिसमें सत्ताधारी पार्टी और विपक्ष की प्रमुख पार्टियां मिलकर काम करती हैं. आमतौर पर ऐसी सरकार का गठन युद्ध, आर्थिक संकट या किसी बड़ी राष्ट्रीय आपात स्थिति के समय किया जाता है.
+
+इसके अलावा, जब चुनाव में किसी भी पार्टी या गठबंधन को स्पष्ट बहुमत नहीं मिलता और सरकार बनाने को लेकर राजनीतिक गतिरोध पैदा हो जाता है, तब भी ऐसी सरकार बनाने की कोशिश की जाती है, ताकि बार-बार चुनाव कराने की नौबत न आए.
+
+क़मर आग़ा के मुताबिक़, दोनों नेताओं के बीच असली मतभेद घरेलू राजनीति, आर्थिक स्थिति, अल्ट्रा-ऑर्थोडॉक्स यहूदी समुदाय के युवाओं की मिलिट्री सर्विस और युद्ध के बाद इसराइल की सुरक्षा व्यवस्था को लेकर हैं.
+
+वह कहते हैं, ''इसराइल मूल रूप से एक यहूदी राष्ट्र है. वहां की बड़ी आबादी नहीं चाहती कि अरब दलों की सरकार में कोई बड़ी भूमिका हो. अगर अरब पार्टियां समर्थन देती हैं तो उनकी कुछ शर्तें भी होंगी, जिन्हें स्वीकार करने के लिए आइज़नकोट तैयार नहीं दिखते.''
+
+हालांकि, नेतन्याहू के लिए भी यह गठबंधन केवल प्रधानमंत्री पद बचाने का मामला नहीं है.
+
+सत्ता से बाहर होने पर उन्हें 7 अक्तूबर के हमले के दौरान सुरक्षा व्यवस्था की नाकामी को लेकर गंभीर सवालों का सामना करना पड़ सकता है.
+
+इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमे भी उनकी स्थिति को प्रभावित कर सकते हैं.
+
+जामिया मिल्लिया इस्लामिया विश्वविद्यालय के राजनीति विज्ञान विभाग की प्रोफ़ेसर रेशमी काज़ी मानती हैं कि नेतन्याहू केवल प्रधानमंत्री की कुर्सी बचाने की कोशिश नहीं कर रहे, बल्कि लिकुड पार्टी के भीतर अपनी पकड़ और इसराइल की राजनीति में अपनी केंद्रीय भूमिका भी बनाए रखना चाहते हैं.
+
+प्रो. काज़ी ने बीबीसी न्यूज़ हिन्दी से कहा, "सत्ता से बाहर होने की स्थिति में लिकुड के भीतर उनके नेतृत्व को चुनौती मिल सकती है और पार्टी में नेतृत्व परिवर्तन की मांग उठ सकती है. इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमों और 7 अक्तूबर के हमले की जवाबदेही से जुड़े सवाल भी उनकी राजनीतिक मुश्किलें बढ़ा सकते हैं."
+
+नेतन्याहू सरकार स्वतंत्र जांच के बजाय ऐसी जांच के पक्ष में रही है, जिस पर सरकार का प्रभाव बना रह सके. विपक्ष का आरोप है कि स्वतंत्र जांच से नेतन्याहू और उनकी सरकार की भूमिका पर गंभीर सवाल खड़े हो सकते हैं.
+
+दरअसल, आइज़नकोट और नेतन्याहू के बीच समझौते की सबसे बड़ी मुश्किलों में से एक 7 अक्तूबर 2023 को हमास के हमले की जांच है.
+
+इस हमले में इसराइल की सुरक्षा व्यवस्था की गंभीर नाकामी सामने आई थी. आइज़नकोट चाहते हैं कि इस घटना और उससे पहले की ख़ुफ़िया और सुरक्षा संबंधी चूकों की जांच के लिए स्वतंत्र जांच आयोग बनाया जाए.
+
+आइज़नकोट ने शुक्रवार को सोशल मीडिया पर एक एक्स पोस्ट में कहा कि उनकी पार्टी और लिकुड (नेतन्याहू की पार्टी) के बीच पिछले दो सप्ताह में पांच बार बातचीत हुई है.
+
+उनके मुताबिक़, लिकुड ने इससे ज़्यादा बैठक करने की मांग को स्वीकार नहीं किया.
+
+उन्होंने आरोप लगाया कि लिकुड ने न तो 7 अक्तूबर के हमले की जांच के लिए स्वतंत्र आयोग बनाने पर सहमति दी और न ही सरकार से कट्टरपंथी तत्वों को हटाने या सभी नागरिकों के लिए मिलिट्री सर्विस अनिवार्य करने वाले क़ानून पर चर्चा करने की इच्छा दिखाई.
+
+आइज़नकोट ने लिखा, "लिकुड की ओर से एक ऐसी सरकार का प्रस्ताव रखा गया, जिसमें मौजूदा सरकार और उसके सहयोगी दल बने रहें, लेकिन कोई वास्तविक बदलाव न हो. मैं इस तरह की प्रक्रिया में शामिल नहीं हो सकता."
+
+### अरब दलों से समर्थन लेने में क्यों हिचकिचा रहे आइज़नकोट?
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmg462vzpg1wo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र`,
+    summary_hi: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.`,
+    content_hi: `इसराइल में नई सरकार के गठन को लेकर सियासी खींचतान अब और तेज़ हो गई है. चुनाव में बहुमत से दूर रहने के बावजूद प्रधानमंत्री बिन्यामिन नेतन्याहू सत्ता में बने रहने की कोशिशों में जुटे हैं.
+
+इसराइली मीडिया ने रिपोर्ट किया है कि उन्होंने विपक्षी नेता और प्रधानमंत्री पद के प्रबल दावेदार गादी आइज़नकोट को पीएम पद के लिए रोटेशन का प्रस्ताव दिया है.
+
+इसके तहत पहले दो साल आइज़नकोट और अगले दो साल नेतन्याहू प्रधानमंत्री रह सकते हैं. हालांकि, कुछ मुद्दे ऐसे हैं जिनकी वजह से नेतन्याहू और आइज़नकोट के बीच असहमतियां बरकरार हैं.
+
+लेकिन सवाल है कि जिस आइज़नकोट को चुनाव में नेतन्याहू के ख़िलाफ़ जनादेश मिलने की बात कही जा रही है, वह आख़िर उनके साथ सरकार बनाने पर विचार क्यों करेंगे?
+
+और क्या नेतन्याहू का यह प्रस्ताव वास्तव में सत्ता साझा करने की कोशिश है या फिर सरकार गठन की प्रक्रिया को लंबा खींचकर नए चुनाव का रास्ता तैयार करने की रणनीति?
+
+### नेतन्याहू के प्रस्ताव के पीछे क्या है रणनीति?
+
+टाइम्स ऑफ़ इसराइल ने बताया कि शुक्रवार रात आई एक रिपोर्ट के मुताबिक़, नेतन्याहू इस बात की घोषणा करने की तैयारी में हैं कि वह आइज़नकोट के साथ सत्ता साझा करने के लिए तैयार हैं.
+
+हालांकि, नेतन्याहू की पार्टी लिकुड के भीतर ही इस प्रस्ताव को लेकर मतभेद हैं.
+
+इसराइल के चैनल 13 की रिपोर्ट कहती है कि प्रधानमंत्री कार्यालय से जुड़े अधिकारियों के बीच भी इस कदम को लेकर अलग-अलग विचार हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कान पब्लिक ब्रॉडकास्टर के मुताबिक़, यह प्रस्ताव अनौपचारिक रूप से आइज़नकोट तक पहुंचाया गया है ताकि लिकुड (नेतन्याहू की पार्टी) सार्वजनिक तौर पर इसकी ज़िम्मेदारी लेने से बच सके.
+
+मिडिल ईस्ट मामलों के जानकार क़मर आग़ा का मानना है कि इसराइल में मौजूदा हालात को देखते हुए नेतन्याहू और आइज़नकोट के गठबंधन वाली सरकार बनने की संभावना अधिक है.
+
+बीबीसी न्यूज़ हिन्दी से बातचीत में क़मर आग़ा ने कहा, ''इसराइल में जब भी इस तरह का संकट आता है तो 'नेशनल यूनिटी' गवर्नमेंट बनाने की कोशिश होती है. आइज़नकोट हों या नेतन्याहू, फ़लीस्तीन, ग़ज़ा, लेबनान और सीरिया के मुद्दों पर उनकी नीतियों में बहुत बड़ा अंतर नहीं है.''
+
+इसराइल में नेशनल यूनिटी सरकार ऐसी सरकार होती है, जिसमें सत्ताधारी पार्टी और विपक्ष की प्रमुख पार्टियां मिलकर काम करती हैं. आमतौर पर ऐसी सरकार का गठन युद्ध, आर्थिक संकट या किसी बड़ी राष्ट्रीय आपात स्थिति के समय किया जाता है.
+
+इसके अलावा, जब चुनाव में किसी भी पार्टी या गठबंधन को स्पष्ट बहुमत नहीं मिलता और सरकार बनाने को लेकर राजनीतिक गतिरोध पैदा हो जाता है, तब भी ऐसी सरकार बनाने की कोशिश की जाती है, ताकि बार-बार चुनाव कराने की नौबत न आए.
+
+क़मर आग़ा के मुताबिक़, दोनों नेताओं के बीच असली मतभेद घरेलू राजनीति, आर्थिक स्थिति, अल्ट्रा-ऑर्थोडॉक्स यहूदी समुदाय के युवाओं की मिलिट्री सर्विस और युद्ध के बाद इसराइल की सुरक्षा व्यवस्था को लेकर हैं.
+
+वह कहते हैं, ''इसराइल मूल रूप से एक यहूदी राष्ट्र है. वहां की बड़ी आबादी नहीं चाहती कि अरब दलों की सरकार में कोई बड़ी भूमिका हो. अगर अरब पार्टियां समर्थन देती हैं तो उनकी कुछ शर्तें भी होंगी, जिन्हें स्वीकार करने के लिए आइज़नकोट तैयार नहीं दिखते.''
+
+हालांकि, नेतन्याहू के लिए भी यह गठबंधन केवल प्रधानमंत्री पद बचाने का मामला नहीं है.
+
+सत्ता से बाहर होने पर उन्हें 7 अक्तूबर के हमले के दौरान सुरक्षा व्यवस्था की नाकामी को लेकर गंभीर सवालों का सामना करना पड़ सकता है.
+
+इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमे भी उनकी स्थिति को प्रभावित कर सकते हैं.
+
+जामिया मिल्लिया इस्लामिया विश्वविद्यालय के राजनीति विज्ञान विभाग की प्रोफ़ेसर रेशमी काज़ी मानती हैं कि नेतन्याहू केवल प्रधानमंत्री की कुर्सी बचाने की कोशिश नहीं कर रहे, बल्कि लिकुड पार्टी के भीतर अपनी पकड़ और इसराइल की राजनीति में अपनी केंद्रीय भूमिका भी बनाए रखना चाहते हैं.
+
+प्रो. काज़ी ने बीबीसी न्यूज़ हिन्दी से कहा, "सत्ता से बाहर होने की स्थिति में लिकुड के भीतर उनके नेतृत्व को चुनौती मिल सकती है और पार्टी में नेतृत्व परिवर्तन की मांग उठ सकती है. इसके अलावा उनके ख़िलाफ़ चल रहे भ्रष्टाचार के मुकदमों और 7 अक्तूबर के हमले की जवाबदेही से जुड़े सवाल भी उनकी राजनीतिक मुश्किलें बढ़ा सकते हैं."
+
+नेतन्याहू सरकार स्वतंत्र जांच के बजाय ऐसी जांच के पक्ष में रही है, जिस पर सरकार का प्रभाव बना रह सके. विपक्ष का आरोप है कि स्वतंत्र जांच से नेतन्याहू और उनकी सरकार की भूमिका पर गंभीर सवाल खड़े हो सकते हैं.
+
+दरअसल, आइज़नकोट और नेतन्याहू के बीच समझौते की सबसे बड़ी मुश्किलों में से एक 7 अक्तूबर 2023 को हमास के हमले की जांच है.
+
+इस हमले में इसराइल की सुरक्षा व्यवस्था की गंभीर नाकामी सामने आई थी. आइज़नकोट चाहते हैं कि इस घटना और उससे पहले की ख़ुफ़िया और सुरक्षा संबंधी चूकों की जांच के लिए स्वतंत्र जांच आयोग बनाया जाए.
+
+आइज़नकोट ने शुक्रवार को सोशल मीडिया पर एक एक्स पोस्ट में कहा कि उनकी पार्टी और लिकुड (नेतन्याहू की पार्टी) के बीच पिछले दो सप्ताह में पांच बार बातचीत हुई है.
+
+उनके मुताबिक़, लिकुड ने इससे ज़्यादा बैठक करने की मांग को स्वीकार नहीं किया.
+
+उन्होंने आरोप लगाया कि लिकुड ने न तो 7 अक्तूबर के हमले की जांच के लिए स्वतंत्र आयोग बनाने पर सहमति दी और न ही सरकार से कट्टरपंथी तत्वों को हटाने या सभी नागरिकों के लिए मिलिट्री सर्विस अनिवार्य करने वाले क़ानून पर चर्चा करने की इच्छा दिखाई.
+
+आइज़नकोट ने लिखा, "लिकुड की ओर से एक ऐसी सरकार का प्रस्ताव रखा गया, जिसमें मौजूदा सरकार और उसके सहयोगी दल बने रहें, लेकिन कोई वास्तविक बदलाव न हो. मैं इस तरह की प्रक्रिया में शामिल नहीं हो सकता."
+
+### अरब दलों से समर्थन लेने में क्यों हिचकिचा रहे आइज़नकोट?
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmg462vzpg1wo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 286,
+    title: `Syed Modi: Merkle, Sharma Storm into Finals - BWF World Tour`,
+    slug: `syed-modi-merkle-sharma-storm-into-finals-bwf-world-tour-2026`,
+    original_title: `Syed Modi: Merkle, Sharma Storm into Finals - BWF World Tour`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:23Z`,
+    updated_at: `2026-11-29T13:39:23Z`,
+    source_name: `BWF World Tour`,
+    source_url: `https://bwfworldtour.bwfbadminton.com/news-single/2026/11/29/syed-modi-sharma-merkle-storm-into-finals`,
+    source_courtesy: `Source: BWF World Tour`,
+    image_url: `/images/articles/syed-modi-merkle-sharma-storm-into-finals-bwf-world-tour-2026.jpg`,
+    image_alt: `Syed Modi: Merkle, Sharma Storm into Finals - BWF World Tour`,
+    image_courtesy: `Image: BWF World Tour (External Source Attribution)`,
+    image_photographer: `BWF World Tour`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Syed Modi: Merkle, Sharma Storm into Finals BWF World Tour Syed Modi India International: Tanvi, Treesa-Gayatri duo in final The Hindu Tanvi Sharma and Gayatri-Jolly pair eye glory at Syed Modi India International badminton tournament The T`,
+    content: `### Syed Modi: Merkle, Sharma Storm into Finals
+
+Sunday, November 29, 2026 TEXT BY BWF STAFF | JNANESH SALIAN/BADMINTONPHOTO
+
+World No.51 Arnaud Merkle made his first final in a year as he reached the title round of the Syed Modi India International 2026 beating Wu Zhe Ying in straight games.
+
+The Frenchman, whose last final was at the Scottish Open last November, dominated his Chinese Taipei opponent through most of the 48-minute encounter, winning 21-13 21-16.
+
+In the final he takes on fast-rising Indonesian Richie Duta Richardo , who has won all three of his previous finals this year. Richardo too was relatively untroubled in his semifinal as he got past compatriot Prahdiska Bagas Shujiwo 21-17 21-15.
+
+Among the most awaited semifinals was the contest between India’s next-gen prospects Tanvi Sharma and Unnati Hooda .
+
+The side seemed to determine fortunes, with Hooda easily taking the opening game and Sharma dominating when they switched sides. However, the 17-year-old Sharma had a strong start early in the third, as she moved well and found the lines with her smashes. She closed out the match with plenty to spare, 11-21 21-10 21-13.
+
+In the final the Taipei Open champion takes on Thailand’s Supanida Katethong, who made her first final since the Swiss Open in March. Katethong overcame top seed Riko Gunji 21-16 20-22 21-10.
+
+» Apart from Sharma, home fans can look forward to cheering for Treesa Jolly/Gayatri Gopichand Pullela, who beat Polina Buhrova/Yevheniia Kantemeyr 13-21 21-10 21-12.
+
+» Raymond Indra/Nikolaus Joaquin made their first final since the Indonesia Open in June, and the world No.14 will be among four Indonesian title contenders on finals day.
+
+### Free, personalised updates direct to your inbox.
+
+---
+
+**Original Source:** [BWF World Tour](https://bwfworldtour.bwfbadminton.com/news-single/2026/11/29/syed-modi-sharma-merkle-storm-into-finals)`,
+    title_en: `Syed Modi: Merkle, Sharma Storm into Finals - BWF World Tour`,
+    summary_en: `Syed Modi: Merkle, Sharma Storm into Finals BWF World Tour Syed Modi India International: Tanvi, Treesa-Gayatri duo in final The Hindu Tanvi Sharma and Gayatri-Jolly pair eye glory at Syed Modi India International badminton tournament The T`,
+    content_en: `### Syed Modi: Merkle, Sharma Storm into Finals
+
+Sunday, November 29, 2026 TEXT BY BWF STAFF | JNANESH SALIAN/BADMINTONPHOTO
+
+World No.51 Arnaud Merkle made his first final in a year as he reached the title round of the Syed Modi India International 2026 beating Wu Zhe Ying in straight games.
+
+The Frenchman, whose last final was at the Scottish Open last November, dominated his Chinese Taipei opponent through most of the 48-minute encounter, winning 21-13 21-16.
+
+In the final he takes on fast-rising Indonesian Richie Duta Richardo , who has won all three of his previous finals this year. Richardo too was relatively untroubled in his semifinal as he got past compatriot Prahdiska Bagas Shujiwo 21-17 21-15.
+
+Among the most awaited semifinals was the contest between India’s next-gen prospects Tanvi Sharma and Unnati Hooda .
+
+The side seemed to determine fortunes, with Hooda easily taking the opening game and Sharma dominating when they switched sides. However, the 17-year-old Sharma had a strong start early in the third, as she moved well and found the lines with her smashes. She closed out the match with plenty to spare, 11-21 21-10 21-13.
+
+In the final the Taipei Open champion takes on Thailand’s Supanida Katethong, who made her first final since the Swiss Open in March. Katethong overcame top seed Riko Gunji 21-16 20-22 21-10.
+
+» Apart from Sharma, home fans can look forward to cheering for Treesa Jolly/Gayatri Gopichand Pullela, who beat Polina Buhrova/Yevheniia Kantemeyr 13-21 21-10 21-12.
+
+» Raymond Indra/Nikolaus Joaquin made their first final since the Indonesia Open in June, and the world No.14 will be among four Indonesian title contenders on finals day.
+
+### Free, personalised updates direct to your inbox.
+
+---
+
+**Original Source:** [BWF World Tour](https://bwfworldtour.bwfbadminton.com/news-single/2026/11/29/syed-modi-sharma-merkle-storm-into-finals)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BWF World Tour.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Syed Modi: Merkle, Sharma Storm into Finals - BWF World Tour.`,
+    primary_source: `BWF World Tour`,
+  },
+  {
+    id: 287,
+    title: `IND vs NZ: आकाशदीप बीच मैच से हुए बाहर, प्रसिद्ध कृष्णा को अचानक मिली प्लेइंग-11 में एंट्री - Jagran`,
+    slug: `ind-vs-nz-11-jagran-2026`,
+    original_title: `IND vs NZ: आकाशदीप बीच मैच से हुए बाहर, प्रसिद्ध कृष्णा को अचानक मिली प्लेइंग-11 में एंट्री - Jagran`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:25Z`,
+    updated_at: `2026-11-29T13:39:25Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/cricket/headlines-ind-vs-nz-prasidh-krishna-replace-akashdeep-as-concussion-substitute-40451917.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/ind-vs-nz-11-jagran-2026.webp`,
+    image_alt: `IND vs NZ: आकाशदीप बीच मैच से हुए बाहर, प्रसिद्ध कृष्णा को अचानक मिली प्लेइंग-11 में एंट्री - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय क्रिकेट टीम के तेज गेंदबाज आकाशदीप को दूसरे टेस्ट मैच में से अचानक बाहर किया गया है। उनकी जगह प्रसिद्ध कृष्णा को टीम में जगह मिली है।`,
+    content: `भारतीय क्रिकेट टीम के तेज गेंदबाज आकाशदीप को दूसरे टेस्ट मैच में से अचानक बाहर किया गया है। उनकी जगह प्रसिद्ध कृष्णा को टीम में जगह मिली है।
+
+भारतीय क्रिकेट टीम की प्लेइंग-11 में हुआ बदलाव
+
+आकाशदीप की जगह प्रसिद्ध कृष्णा को मिली जगह
+
+स्पोर्ट्स डेस्क, नई दिल्ली। न्यूजीलैंड के खिलाफ क्राइस्टचर्च में खेले जा रहे दूसरे टेस्ट मैच के तीसरे दिन टीम इंडिया की प्लेइंग-11 में अचानक बदलाव किया गया है। आकाशदीप को बाहर कर प्रसिद्ध कृष्णा की टीम में एंट्री हुई है। दूसरी पारी में कृष्णा आकाशदीप की जगह गेंदबाजी करेंगे।
+
+कृष्णा को बतौर कनकशन सब्स्टीट्यूट टीम में लाया गया है। आकाशदीप को बल्लेबाजी करते समय सिर में गेंद लग गई थी। इसके बाद उनका टेस्ट किया गया है और वह खेलने के लिए फिट नहीं पाए गए। ऐसे में कृष्णा को मौका मिला है।
+
+आकाशदीप जब तीसरे दिन के पहले सेशन में बल्लेबाजी कर रहे थे तब 53वें ओवर में काइल जेमिसन की गेंद दो बार उनके हेलमेट में लगी। इसके बाद फिजियो उन्हें देखने आए। हालांकि, उन्होंने बल्लेबाजी पूरी की और 59 गेंदों पर 29 रन बनाए जिसमें चार चौके शामिल रहे, लेकिन वह फिर बाकी मैच के लिए फिट नहीं पाए गए और इसी कारण उनको बाहर कर प्रसिद्ध कृष्णा को मौका दिया गया। बीसीसीआई ने बताया है कि मेडिकल टीम उनकी देखरेख कर रही है।
+
+𝗨𝗽𝗱𝗮𝘁𝗲 Akash Deep got hit on his helmet while batting on Day 3 of the second Test against New Zealand in Christchurch. Prasidh Krishna has replaced him as a concussion substitute. The BCCI Medical Team is monitoring him. #TeamIndia | #NZvIND
+
+आकाशदीप ने पहली पारी में पांच विकेट लिए थे। उनका न होना टीम के लिए नुकसानदायक है। कृष्णा पहला टेस्ट मैच खेले थे, लेकिन काफी महंगे साबित हुए थे। इसी वजह से उन्हें इस मैच में मौका नहीं मिला था और गुरनूर बराड़ को मौका दिया गया था।
+
+भारतीय टीम की बल्लेबाजी इस मैच में काफी निराशाजनक रही। हालांकि, ध्रुव जुरैल ने 88 रनों की शानदार पारी खेल टीम को संभाला और 246 के कुल स्कोर तक पहुंचाने में मदद की। जुरैल ने 170 गेंदों का सामना कर 14 चौके मारे। उनके अलावा भारत को कोई भी बल्लेबाज अर्धशतक तक नहीं जमा सका। न्यूजीलैंड ने पहली पारी में 356 रन बनाए थे। दूसरी पारी में वह 110 रनों की बढ़त के साथ उतरी है।
+
+यह भी पढ़ें- Ind vs NZ 2nd Test, Day 3 Live Score: आखिरकार जसप्रीत बुमराह को मिली पहली सफलता, कीवी कप्तान टॉम लैथम को भेजा पवेलियन
+
+यह भी पढ़ें- WTC इतिहास में सबसे ज्यादा छक्के लगाने वाले 7 बल्लेबाज, ऋषभ पंत नंबर-1; रिटायरमेंट के 18 महीने बाद भी टॉप-3 में रोहित शर्मा
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/cricket/headlines-ind-vs-nz-prasidh-krishna-replace-akashdeep-as-concussion-substitute-40451917.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `IND vs NZ: आकाशदीप बीच मैच से हुए बाहर, प्रसिद्ध कृष्णा को अचानक मिली प्लेइंग-11 में एंट्री - Jagran`,
+    summary_hi: `भारतीय क्रिकेट टीम के तेज गेंदबाज आकाशदीप को दूसरे टेस्ट मैच में से अचानक बाहर किया गया है। उनकी जगह प्रसिद्ध कृष्णा को टीम में जगह मिली है।`,
+    content_hi: `भारतीय क्रिकेट टीम के तेज गेंदबाज आकाशदीप को दूसरे टेस्ट मैच में से अचानक बाहर किया गया है। उनकी जगह प्रसिद्ध कृष्णा को टीम में जगह मिली है।
+
+भारतीय क्रिकेट टीम की प्लेइंग-11 में हुआ बदलाव
+
+आकाशदीप की जगह प्रसिद्ध कृष्णा को मिली जगह
+
+स्पोर्ट्स डेस्क, नई दिल्ली। न्यूजीलैंड के खिलाफ क्राइस्टचर्च में खेले जा रहे दूसरे टेस्ट मैच के तीसरे दिन टीम इंडिया की प्लेइंग-11 में अचानक बदलाव किया गया है। आकाशदीप को बाहर कर प्रसिद्ध कृष्णा की टीम में एंट्री हुई है। दूसरी पारी में कृष्णा आकाशदीप की जगह गेंदबाजी करेंगे।
+
+कृष्णा को बतौर कनकशन सब्स्टीट्यूट टीम में लाया गया है। आकाशदीप को बल्लेबाजी करते समय सिर में गेंद लग गई थी। इसके बाद उनका टेस्ट किया गया है और वह खेलने के लिए फिट नहीं पाए गए। ऐसे में कृष्णा को मौका मिला है।
+
+आकाशदीप जब तीसरे दिन के पहले सेशन में बल्लेबाजी कर रहे थे तब 53वें ओवर में काइल जेमिसन की गेंद दो बार उनके हेलमेट में लगी। इसके बाद फिजियो उन्हें देखने आए। हालांकि, उन्होंने बल्लेबाजी पूरी की और 59 गेंदों पर 29 रन बनाए जिसमें चार चौके शामिल रहे, लेकिन वह फिर बाकी मैच के लिए फिट नहीं पाए गए और इसी कारण उनको बाहर कर प्रसिद्ध कृष्णा को मौका दिया गया। बीसीसीआई ने बताया है कि मेडिकल टीम उनकी देखरेख कर रही है।
+
+𝗨𝗽𝗱𝗮𝘁𝗲 Akash Deep got hit on his helmet while batting on Day 3 of the second Test against New Zealand in Christchurch. Prasidh Krishna has replaced him as a concussion substitute. The BCCI Medical Team is monitoring him. #TeamIndia | #NZvIND
+
+आकाशदीप ने पहली पारी में पांच विकेट लिए थे। उनका न होना टीम के लिए नुकसानदायक है। कृष्णा पहला टेस्ट मैच खेले थे, लेकिन काफी महंगे साबित हुए थे। इसी वजह से उन्हें इस मैच में मौका नहीं मिला था और गुरनूर बराड़ को मौका दिया गया था।
+
+भारतीय टीम की बल्लेबाजी इस मैच में काफी निराशाजनक रही। हालांकि, ध्रुव जुरैल ने 88 रनों की शानदार पारी खेल टीम को संभाला और 246 के कुल स्कोर तक पहुंचाने में मदद की। जुरैल ने 170 गेंदों का सामना कर 14 चौके मारे। उनके अलावा भारत को कोई भी बल्लेबाज अर्धशतक तक नहीं जमा सका। न्यूजीलैंड ने पहली पारी में 356 रन बनाए थे। दूसरी पारी में वह 110 रनों की बढ़त के साथ उतरी है।
+
+यह भी पढ़ें- Ind vs NZ 2nd Test, Day 3 Live Score: आखिरकार जसप्रीत बुमराह को मिली पहली सफलता, कीवी कप्तान टॉम लैथम को भेजा पवेलियन
+
+यह भी पढ़ें- WTC इतिहास में सबसे ज्यादा छक्के लगाने वाले 7 बल्लेबाज, ऋषभ पंत नंबर-1; रिटायरमेंट के 18 महीने बाद भी टॉप-3 में रोहित शर्मा
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/cricket/headlines-ind-vs-nz-prasidh-krishna-replace-akashdeep-as-concussion-substitute-40451917.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक IND vs NZ: आकाशदीप बीच मैच से हुए बाहर, प्रसिद्ध कृष्णा को अचानक मिली प्लेइंग-11 में एंट्री - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 288,
+    title: `Yami Gautam celebrates 38th birthday with Aditya Dhar, says she's ‘grateful for this blessing’`,
+    slug: `yami-gautam-celebrates-38th-birthday-with-aditya-dhar-says-shes-gratef-2026`,
+    original_title: `Yami Gautam celebrates 38th birthday with Aditya Dhar, says she's ‘grateful for this blessing’`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:26Z`,
+    updated_at: `2026-11-29T13:39:26Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/yami-gautam-celebrates-38th-birthday-with-aditya-dhar-says-shes-grateful-for-this-blessing/articleshow/136260480.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/yami-gautam-celebrates-38th-birthday-with-aditya-dhar-says-shes-gratef-2026.jpg`,
+    image_alt: `Yami Gautam celebrates 38th birthday with Aditya Dhar, says she's ‘grateful for this blessing’`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Yami Gautam rang in her 38th birthday on November 28, spending the day with her husband, filmmaker Aditya Dhar. She shared glimpses of the low-key celebration on social media, saying she felt thankful for all the blessings in her life. When`,
+    content: `Yami Gautam rang in her 38th birthday on November 28, spending the day with her husband, filmmaker Aditya Dhar. She shared glimpses of the low-key celebration on social media, saying she felt thankful for all the blessings in her life. When Aditya described himself as a "Yami paglu" in his birthday wish for her, she playfully responded by asking him to marry her all over again.Yami Gautam's birthday pictures with AdityaThe actress shared snapshots from her low-key birthday celebration with Aditya.
+
+In the photos, she appears in a black long coat, with Aditya beside her in a blue suit. One frame captures him pulling her close for a pose, while another shows Yami surrounded by the many bouquets she received. Along with the pictures, the actor wrote, “Thank you so much for all the love & birthday wishes,” and added, “I am grateful for this blessing.”Aditya Dhar's heartfelt post for Yami GautamSharing vacation pictures of the couple, Aditya called Yami the most beautiful woman he has ever known.
+
+He captioned the post, “Your smile has a way of lighting up not just a room but my entire world. You are my home, my biggest strength, my fiercest supporter and the person who has pushed me to become the man I am today.” He went on to say, “The way you pour so much love into our family while giving your all to everything you do leaves me in awe every single day.”Aditya added, “I don’t know how you manage to do it all and still put up with me!” and signed off by calling himself a ‘Yami paglu’ in the caption.
+
+Yami responded in the comments, writing, “Pl marry me (puppy eyes, starry-eyed, heart and hugging emojis) Thank you sooo much for everything, my love!!!! Forever #adityapaglu.” She also reshared his birthday post on her Instagram Stories with the note, “My husband…my world. My Aditya.” The photos he posted show the couple shopping and taking in a view together at an undisclosed location.Yami Gautam and Aditya Dhar's journey from 'Uri' sets to parenthoodYami and Aditya's love story began on the sets of ‘Uri: The Surgical Strike’, the 2019 hit that brought them together.
+
+Two years later, in 2021, they got married in a traditional ceremony in Mandi, Himachal Pradesh, where only close family members were present, and the simplicity and beauty of the occasion won people over. The couple became parents in 2024 with the birth of their first child, a boy named Vedavid.
+
+On the work front, Yami appeared in ‘Nayyi Navelli’ this year, while Aditya has directed the successful ‘Dhurandhar’ films.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/yami-gautam-celebrates-38th-birthday-with-aditya-dhar-says-shes-grateful-for-this-blessing/articleshow/136260480.cms)`,
+    title_en: `Yami Gautam celebrates 38th birthday with Aditya Dhar, says she's ‘grateful for this blessing’`,
+    summary_en: `Yami Gautam rang in her 38th birthday on November 28, spending the day with her husband, filmmaker Aditya Dhar. She shared glimpses of the low-key celebration on social media, saying she felt thankful for all the blessings in her life. When`,
+    content_en: `Yami Gautam rang in her 38th birthday on November 28, spending the day with her husband, filmmaker Aditya Dhar. She shared glimpses of the low-key celebration on social media, saying she felt thankful for all the blessings in her life. When Aditya described himself as a "Yami paglu" in his birthday wish for her, she playfully responded by asking him to marry her all over again.Yami Gautam's birthday pictures with AdityaThe actress shared snapshots from her low-key birthday celebration with Aditya.
+
+In the photos, she appears in a black long coat, with Aditya beside her in a blue suit. One frame captures him pulling her close for a pose, while another shows Yami surrounded by the many bouquets she received. Along with the pictures, the actor wrote, “Thank you so much for all the love & birthday wishes,” and added, “I am grateful for this blessing.”Aditya Dhar's heartfelt post for Yami GautamSharing vacation pictures of the couple, Aditya called Yami the most beautiful woman he has ever known.
+
+He captioned the post, “Your smile has a way of lighting up not just a room but my entire world. You are my home, my biggest strength, my fiercest supporter and the person who has pushed me to become the man I am today.” He went on to say, “The way you pour so much love into our family while giving your all to everything you do leaves me in awe every single day.”Aditya added, “I don’t know how you manage to do it all and still put up with me!” and signed off by calling himself a ‘Yami paglu’ in the caption.
+
+Yami responded in the comments, writing, “Pl marry me (puppy eyes, starry-eyed, heart and hugging emojis) Thank you sooo much for everything, my love!!!! Forever #adityapaglu.” She also reshared his birthday post on her Instagram Stories with the note, “My husband…my world. My Aditya.” The photos he posted show the couple shopping and taking in a view together at an undisclosed location.Yami Gautam and Aditya Dhar's journey from 'Uri' sets to parenthoodYami and Aditya's love story began on the sets of ‘Uri: The Surgical Strike’, the 2019 hit that brought them together.
+
+Two years later, in 2021, they got married in a traditional ceremony in Mandi, Himachal Pradesh, where only close family members were present, and the simplicity and beauty of the occasion won people over. The couple became parents in 2024 with the birth of their first child, a boy named Vedavid.
+
+On the work front, Yami appeared in ‘Nayyi Navelli’ this year, while Aditya has directed the successful ‘Dhurandhar’ films.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/yami-gautam-celebrates-38th-birthday-with-aditya-dhar-says-shes-grateful-for-this-blessing/articleshow/136260480.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Yami Gautam celebrates 38th birthday with Aditya Dhar, says she's ‘grateful for this blessing’.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 289,
+    title: `फ़वाद और माहिरा ख़ान: पाकिस्तान के ये फ़िल्मी सितारे भारत में इतने पसंद क्यों किए जाते हैं`,
+    slug: `entertainment-breaking-report-92783-289-2026`,
+    original_title: `फ़वाद और माहिरा ख़ान: पाकिस्तान के ये फ़िल्मी सितारे भारत में इतने पसंद क्यों किए जाते हैं`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:28Z`,
+    updated_at: `2026-11-29T13:39:28Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/ck5y1381d8rwo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/entertainment-breaking-report-92783-289-2026.jpg`,
+    image_alt: `फ़वाद और माहिरा ख़ान: पाकिस्तान के ये फ़िल्मी सितारे भारत में इतने पसंद क्यों किए जाते हैं`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `भारत में पाकिस्तानी कलाकारों और वहां के कंटेंट को लेकर जारी बहस के बीच अभिनेता फ़वाद ख़ान और माहिरा ख़ान एक बार फिर चर्चा में हैं.`,
+    content: `भारत में पाकिस्तानी कलाकारों और वहां के कंटेंट को लेकर जारी बहस के बीच अभिनेता फ़वाद ख़ान और माहिरा ख़ान एक बार फिर चर्चा में हैं.
+
+दोनों पाकिस्तान की आने वाली नेटफ़्लिक्स सिरीज़ 'जो बचे है संग समेट लो' का हिस्सा हैं. चार दिसंबर को रिलीज़ होने वाली इस सिरीज़ को भारत में दिखाने पर फिल्म संगठनों ने आपत्ति जताई है.
+
+ऑल इंडिया सिने वर्कर्स एसोसिएशन यानी एआईसीडब्लूए ने प्रधानमंत्री नरेंद्र मोदी से सिरीज़ को भारत में रिलीज़ न करने की मांग की है.
+
+सूचना और प्रसारण मंत्रालय ने भी  नेटफ़्लिक्स को पाकिस्तान में बने कंटेंट को भारत में स्ट्रीम न करने संबंधी मई 2025 की एडवाइज़री की याद दिलाई है.
+
+इस विवाद के बीच फ़वाद और माहिरा की चर्चा सिर्फ़ उनकी नई सिरीज़ तक सीमित नहीं है. एक दौर में ये दोनों भारत में सबसे लोकप्रिय पाकिस्तानी कलाकारों में गिने जाते थे.
+
+उनकी लोकप्रियता की बड़ी वजह 2011 की पाकिस्तानी सिरीज़ 'हमसफ़र' रही, जिसने सरहद के दोनों ओर दर्शकों का ध्यान खींचा.
+
+### फ़वाद-माहिरा की लोकप्रियता की शुरुआत कहाँ से हुई?
+
+2011 में प्रसारित इस पाकिस्तानी सिरीज़ में दोनों ने अशर और ख़िरद का किरदार निभाया था.
+
+रिश्तों और गलतफहमियों पर आधारित यह शो पाकिस्तान में हिट रहा और बाद में ज़िंदगी चैनल के ज़रिए भारत भी पहुंचा.
+
+2014 में इंडियन एक्सप्रेस से बातचीत में माहिरा ख़ान ने कहा था कि हमसफ़र ने उन्हें पहचान दिलाई.
+
+उनके मुताबिक़, निर्देशक सरमद ख़ूसट को शुरुआत में उनकी और फ़वाद की ऑन-स्क्रीन केमिस्ट्री को लेकर संदेह था, लेकिन प्रसारण के बाद दर्शकों ने इस जोड़ी को खूब पसंद किया.
+
+दिलचस्प बात यह है कि फ़वाद ख़ान भी शुरुआत में हमसफ़र को लेकर उत्साहित नहीं थे.
+
+2024 में पिंकविला से बातचीत में उन्होंने कहा था कि उस समय वह संगीत पर ज़्यादा ध्यान दे रहे थे और आर्थिक जरूरत के चलते यह प्रोजेक्ट स्वीकार किया था.
+
+भारत में पाकिस्तानी सिरीज़ की लोकप्रियता सिर्फ़ हमसफ़र तक सीमित नहीं रही.
+
+हाल ही में पाकिस्तानी सिरीज़ दर-ए-निजात भी चर्चा में रही है, जिसके किरदार अबू बकर को लेकर सोशल मीडिया पर खासा उत्साह देखने को मिला.
+
+### पाकिस्तानी टीवी स्टार से बॉलीवुड अभिनेता तक का सफ़र
+
+फ़वाद ख़ान का अभिनय से पहले संगीत से गहरा नाता था.
+
+वह पाकिस्तानी रॉक बैंड एंटिटी पैराडाइम के सदस्य रहे, लेकिन 2007 की फ़िल्म खुदा के लिए ने उन्हें बड़े पर्दे पर पहचान दिलाई.
+
+इसके बाद दास्तान, हमसफ़र और ज़िंदगी गुलज़ार है जैसे लोकप्रिय टीवी शो ने उन्हें पाकिस्तान के सबसे चर्चित कलाकारों में शामिल कर दिया.
+
+'ज़िंदगी गुलज़ार है' में ज़ारून के किरदार को भी दर्शकों ने खूब पसंद किया.
+
+भारत में फ़वाद की लोकप्रियता पहले ही बन चुकी थी, लेकिन 2014 में उन्होंने सोनम कपूर के साथ फ़िल्म ख़ूबसूरत से बॉलीवुड में कदम रखा.
+
+इसके बाद वह 'कपूर एंड सन्स' और 'ऐ दिल है मुश्किल' जैसी फ़िल्मों में नज़र आए.
+
+फ़िल्म ख़ूबसूरत के लिए उन्हें फ़िल्मफ़ेयर का बेस्ट मेल डेब्यू अवॉर्ड भी मिला.
+
+बॉलीवुड में काम के दौरान फ़वाद ख़ान ने करण जौहर और कपूर परिवार के साथ भी अच्छे रिश्ते बनाए.
+
+उन्होंने अलग-अलग इंटरव्यू में  कई मौकों पर भारतीय फिल्म इंडस्ट्री के अपने दोस्तों और उनके साथ बिताए समय को गर्मजोशी से याद किया है.
+
+2016 में जम्मू-कश्मीर के उरी आतंकी हमले के बाद भारत और पाकिस्तान के रिश्तों में तनाव बढ़ा और भारत में पाकिस्तानी कलाकारों के काम करने को लेकर विरोध तेज़ हो गया.
+
+इसका असर फ़वाद ख़ान के बॉलीवुड करियर पर भी पड़ा.
+
+ऐ दिल है मुश्किल की रिलीज़ से पहले फ़िल्म में उनकी मौजूदगी का विरोध हुआ और निर्माताओं को दबाव का सामना करना पड़ा.
+
+अक्टूबर 2016 में फ़वाद ने एक फेसबुक पोस्ट में कहा था कि वह उस समय लाहौर में थे और अपने दूसरे बच्चे के जन्म का इंतज़ार कर रहे थे. उन्होंने क्षेत्र में शांति की कामना भी की थी.
+
+इसके बाद फ़वाद का काम पाकिस्तानी फ़िल्मों और सिरीज़ तक सीमित रहा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ck5y1381d8rwo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `फ़वाद और माहिरा ख़ान: पाकिस्तान के ये फ़िल्मी सितारे भारत में इतने पसंद क्यों किए जाते हैं`,
+    summary_hi: `भारत में पाकिस्तानी कलाकारों और वहां के कंटेंट को लेकर जारी बहस के बीच अभिनेता फ़वाद ख़ान और माहिरा ख़ान एक बार फिर चर्चा में हैं.`,
+    content_hi: `भारत में पाकिस्तानी कलाकारों और वहां के कंटेंट को लेकर जारी बहस के बीच अभिनेता फ़वाद ख़ान और माहिरा ख़ान एक बार फिर चर्चा में हैं.
+
+दोनों पाकिस्तान की आने वाली नेटफ़्लिक्स सिरीज़ 'जो बचे है संग समेट लो' का हिस्सा हैं. चार दिसंबर को रिलीज़ होने वाली इस सिरीज़ को भारत में दिखाने पर फिल्म संगठनों ने आपत्ति जताई है.
+
+ऑल इंडिया सिने वर्कर्स एसोसिएशन यानी एआईसीडब्लूए ने प्रधानमंत्री नरेंद्र मोदी से सिरीज़ को भारत में रिलीज़ न करने की मांग की है.
+
+सूचना और प्रसारण मंत्रालय ने भी  नेटफ़्लिक्स को पाकिस्तान में बने कंटेंट को भारत में स्ट्रीम न करने संबंधी मई 2025 की एडवाइज़री की याद दिलाई है.
+
+इस विवाद के बीच फ़वाद और माहिरा की चर्चा सिर्फ़ उनकी नई सिरीज़ तक सीमित नहीं है. एक दौर में ये दोनों भारत में सबसे लोकप्रिय पाकिस्तानी कलाकारों में गिने जाते थे.
+
+उनकी लोकप्रियता की बड़ी वजह 2011 की पाकिस्तानी सिरीज़ 'हमसफ़र' रही, जिसने सरहद के दोनों ओर दर्शकों का ध्यान खींचा.
+
+### फ़वाद-माहिरा की लोकप्रियता की शुरुआत कहाँ से हुई?
+
+2011 में प्रसारित इस पाकिस्तानी सिरीज़ में दोनों ने अशर और ख़िरद का किरदार निभाया था.
+
+रिश्तों और गलतफहमियों पर आधारित यह शो पाकिस्तान में हिट रहा और बाद में ज़िंदगी चैनल के ज़रिए भारत भी पहुंचा.
+
+2014 में इंडियन एक्सप्रेस से बातचीत में माहिरा ख़ान ने कहा था कि हमसफ़र ने उन्हें पहचान दिलाई.
+
+उनके मुताबिक़, निर्देशक सरमद ख़ूसट को शुरुआत में उनकी और फ़वाद की ऑन-स्क्रीन केमिस्ट्री को लेकर संदेह था, लेकिन प्रसारण के बाद दर्शकों ने इस जोड़ी को खूब पसंद किया.
+
+दिलचस्प बात यह है कि फ़वाद ख़ान भी शुरुआत में हमसफ़र को लेकर उत्साहित नहीं थे.
+
+2024 में पिंकविला से बातचीत में उन्होंने कहा था कि उस समय वह संगीत पर ज़्यादा ध्यान दे रहे थे और आर्थिक जरूरत के चलते यह प्रोजेक्ट स्वीकार किया था.
+
+भारत में पाकिस्तानी सिरीज़ की लोकप्रियता सिर्फ़ हमसफ़र तक सीमित नहीं रही.
+
+हाल ही में पाकिस्तानी सिरीज़ दर-ए-निजात भी चर्चा में रही है, जिसके किरदार अबू बकर को लेकर सोशल मीडिया पर खासा उत्साह देखने को मिला.
+
+### पाकिस्तानी टीवी स्टार से बॉलीवुड अभिनेता तक का सफ़र
+
+फ़वाद ख़ान का अभिनय से पहले संगीत से गहरा नाता था.
+
+वह पाकिस्तानी रॉक बैंड एंटिटी पैराडाइम के सदस्य रहे, लेकिन 2007 की फ़िल्म खुदा के लिए ने उन्हें बड़े पर्दे पर पहचान दिलाई.
+
+इसके बाद दास्तान, हमसफ़र और ज़िंदगी गुलज़ार है जैसे लोकप्रिय टीवी शो ने उन्हें पाकिस्तान के सबसे चर्चित कलाकारों में शामिल कर दिया.
+
+'ज़िंदगी गुलज़ार है' में ज़ारून के किरदार को भी दर्शकों ने खूब पसंद किया.
+
+भारत में फ़वाद की लोकप्रियता पहले ही बन चुकी थी, लेकिन 2014 में उन्होंने सोनम कपूर के साथ फ़िल्म ख़ूबसूरत से बॉलीवुड में कदम रखा.
+
+इसके बाद वह 'कपूर एंड सन्स' और 'ऐ दिल है मुश्किल' जैसी फ़िल्मों में नज़र आए.
+
+फ़िल्म ख़ूबसूरत के लिए उन्हें फ़िल्मफ़ेयर का बेस्ट मेल डेब्यू अवॉर्ड भी मिला.
+
+बॉलीवुड में काम के दौरान फ़वाद ख़ान ने करण जौहर और कपूर परिवार के साथ भी अच्छे रिश्ते बनाए.
+
+उन्होंने अलग-अलग इंटरव्यू में  कई मौकों पर भारतीय फिल्म इंडस्ट्री के अपने दोस्तों और उनके साथ बिताए समय को गर्मजोशी से याद किया है.
+
+2016 में जम्मू-कश्मीर के उरी आतंकी हमले के बाद भारत और पाकिस्तान के रिश्तों में तनाव बढ़ा और भारत में पाकिस्तानी कलाकारों के काम करने को लेकर विरोध तेज़ हो गया.
+
+इसका असर फ़वाद ख़ान के बॉलीवुड करियर पर भी पड़ा.
+
+ऐ दिल है मुश्किल की रिलीज़ से पहले फ़िल्म में उनकी मौजूदगी का विरोध हुआ और निर्माताओं को दबाव का सामना करना पड़ा.
+
+अक्टूबर 2016 में फ़वाद ने एक फेसबुक पोस्ट में कहा था कि वह उस समय लाहौर में थे और अपने दूसरे बच्चे के जन्म का इंतज़ार कर रहे थे. उन्होंने क्षेत्र में शांति की कामना भी की थी.
+
+इसके बाद फ़वाद का काम पाकिस्तानी फ़िल्मों और सिरीज़ तक सीमित रहा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ck5y1381d8rwo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक फ़वाद और माहिरा ख़ान: पाकिस्तान के ये फ़िल्मी सितारे भारत में इतने पसंद क्यों किए जाते हैं से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 290,
+    title: `From Ganga Jal to Kalamkari Ramayana: India's spiritual, artistic gifts to Nepal PM celebrate shared heritage`,
+    slug: `from-ganga-jal-to-kalamkari-ramayana-indias-spiritual-artistic-gifts-t-2026`,
+    original_title: `From Ganga Jal to Kalamkari Ramayana: India's spiritual, artistic gifts to Nepal PM celebrate shared heritage`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:31Z`,
+    updated_at: `2026-11-29T13:39:31Z`,
+    source_name: `ANI News`,
+    source_url: `https://www.aninews.in/news/world/asia/from-ganga-jal-to-kalamkari-ramayana-indias-spiritual-artistic-gifts-to-nepal-pm-celebrate-shared-heritage20261123200543`,
+    source_courtesy: `Source: ANI News`,
+    image_url: `/images/articles/from-ganga-jal-to-kalamkari-ramayana-indias-spiritual-artistic-gifts-t-2026.jpg`,
+    image_alt: `From Ganga Jal to Kalamkari Ramayana: India's spiritual, artistic gifts to Nepal PM celebrate shared heritage`,
+    image_courtesy: `Image: ANI News (External Source Attribution)`,
+    image_photographer: `ANI News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `ANI | Updated: Nov 23, 2026 20:05 IST`,
+    content: `ANI | Updated: Nov 23, 2026 20:05 IST
+
+New Delhi [India], November 23 (ANI): From the sacred waters of the Ganga in Kashi to an elaborate Kalamkari depiction of the Ramayana and a handwoven Banarasi silk stole, India's gifts to Nepal Prime Minister Balendra Shah during his two-day state visit offered a glimpse into the centuries-old religious, cultural and civilisational bonds between the two neighbouring countries. The carefully curated gifts, representing the spiritual traditions and artisanal heritage of different Indian regions, carried a message of friendship, shared faith and cultural unity as the rapper-turned-Prime Minister visited India for the first time since assuming office in March 2026. Among the offerings was sacred Ganga Jal from Kashi, presented in an intricately crafted brass urn. Originating from the holy Ganga near the revered Kashi Vishwanath Temple, the offering holds particular spiritual significance, symbolising the connection between Baba Vishwanath of Kashi and Lord Pashupatinath of Kathmandu, both revered manifestations of Lord Shiva. The gift reflects the deep-rooted religious ties between India and Nepal, with the sacred water symbolising purity, devotion and divine blessings. It also conveys wishes for peace, prosperity and spiritual unity while celebrating the enduring friendship between the two nations. Another gift showcased India's celebrated textile and woodworking traditions through a Banarasi brocade silk stole presented in an exquisite Sadeli box from Gujarat. The stole, originating from Varanasi, features intricate motifs and shimmering zari work crafted by skilled master weavers. Its presentation box, meanwhile, reflects Gujarat's traditional woodworking heritage, featuring intricate geometric inlay and craftsmanship. Together, the two creations bring the artisanal traditions of Varanasi and Gujarat into a single offering, celebrating generational craftsmanship and India's longstanding tradition of handmade excellence. A particularly significant gift was a monumental Kalamkari Sampoorna Ramayana painting from Andhra Pradesh, depicting major episodes from the life of Lord Rama, beginning with his birth and exile, followed by his victory over Ravana and eventual return to Ayodhya. Hand-painted on cotton in the traditional Srikalahasthi style, the artwork has been created using a bamboo pen, known as a kalam, and natural dyes. The painting reflects India's rich heritage of devotional storytelling and traditional craftsmanship. Beyond its artistic significance, the Ramayana artwork carries a special message for Nepal, connecting Ayodhya, the land associated with Lord Rama, with Janakpur, revered as the birthplace of Goddess Sita. The two destinations occupy an important place in the shared religious and cultural imagination of India and Nepal.
+
+The gifts assumed particular significance during Shah's visit, which saw both countries take steps to strengthen their bilateral relationship through diplomatic engagements, development cooperation and improved cross-border connectivity. During his two-day state visit, Shah held delegation-level talks with Prime Minister Narendra Modi at Hyderabad House, where the two sides exchanged eight Memorandums of Understanding (MoUs) covering space technology, security and forensic cooperation, civil service capacity building, healthcare, traditional medicine, sustainable urban development, and livestock and fisheries development. The two leaders also jointly flagged off the Saryu-Kamala Express, a new weekly train service connecting Ayodhya Cantt in Uttar Pradesh with Janakpur Dham in Nepal, further strengthening the cultural and religious links represented by the Ramayana painting. Highlighting the shared civilisational heritage, PM Modi said, "Friends, the relations between India and Nepal are woven with threads of shared history, faith, culture, and deep people-to-people ties. Lord Ram and Mother Sita are the symbols of our shared civilisation and faith. In 2018, on the sacred land of Janakpur, I had said: without Nepal, our dhams are incomplete; without Nepal, our Ram is also incomplete." The new railway service is expected to facilitate travel between the two important religious destinations, with stoppages at Gorakhpur, Basti, Raxaul, Sitamarhi, Madhubani and Jaynagar, improving connectivity for pilgrims, tourists, families and business travellers. Shah, in his remarks following the bilateral talks, also invoked the shared spiritual traditions of the two countries and expressed gratitude for the hospitality extended to him. "Carrying the blessings of Lord Pashupatinath , Mata Janaki, and compassionate Matsyendranath, along with the affection, warmth, and goodwill of the people of Nepal for India and its people, I extend my heartfelt gratitude to Prime Minister Shri Narendra Modi for this gracious invitation and warm hospitality," Shah said. Referring to the newly inaugurated railway connectivity, the Nepalese Prime Minister said, "Nepal and India have been bound by historical, cultural, and civilizational ties since the sacred era of Lord Ram and Mata Janaki. Today, we have inaugurated rail connectivity to make this bond even more vibrant." In another significant announcement during the visit, PM Modi unveiled a Development Cooperation Package of 24,000 crore Nepali rupees to support Nepal's post-flood reconstruction and long-term development, following the severe floods that struck the country in August. Shah also invited PM Modi to visit Nepal and encouraged Indian citizens to explore its religious and cultural destinations, including Muktinath, Pashupatinath , Janakpur, Kumari and Lumbini. As Shah concluded his two-day state visit and departed for Kathmandu on Monday, the gifts presented during the visit stood as cultural expressions of a relationship that extends beyond diplomatic engagements, reflecting the shared faith, artistic traditions and civilisational connections that continue to link India and Nepal. (ANI)
+
+---
+
+**Original Source:** [ANI News](https://www.aninews.in/news/world/asia/from-ganga-jal-to-kalamkari-ramayana-indias-spiritual-artistic-gifts-to-nepal-pm-celebrate-shared-heritage20261123200543)`,
+    title_en: `From Ganga Jal to Kalamkari Ramayana: India's spiritual, artistic gifts to Nepal PM celebrate shared heritage`,
+    summary_en: `ANI | Updated: Nov 23, 2026 20:05 IST`,
+    content_en: `ANI | Updated: Nov 23, 2026 20:05 IST
+
+New Delhi [India], November 23 (ANI): From the sacred waters of the Ganga in Kashi to an elaborate Kalamkari depiction of the Ramayana and a handwoven Banarasi silk stole, India's gifts to Nepal Prime Minister Balendra Shah during his two-day state visit offered a glimpse into the centuries-old religious, cultural and civilisational bonds between the two neighbouring countries. The carefully curated gifts, representing the spiritual traditions and artisanal heritage of different Indian regions, carried a message of friendship, shared faith and cultural unity as the rapper-turned-Prime Minister visited India for the first time since assuming office in March 2026. Among the offerings was sacred Ganga Jal from Kashi, presented in an intricately crafted brass urn. Originating from the holy Ganga near the revered Kashi Vishwanath Temple, the offering holds particular spiritual significance, symbolising the connection between Baba Vishwanath of Kashi and Lord Pashupatinath of Kathmandu, both revered manifestations of Lord Shiva. The gift reflects the deep-rooted religious ties between India and Nepal, with the sacred water symbolising purity, devotion and divine blessings. It also conveys wishes for peace, prosperity and spiritual unity while celebrating the enduring friendship between the two nations. Another gift showcased India's celebrated textile and woodworking traditions through a Banarasi brocade silk stole presented in an exquisite Sadeli box from Gujarat. The stole, originating from Varanasi, features intricate motifs and shimmering zari work crafted by skilled master weavers. Its presentation box, meanwhile, reflects Gujarat's traditional woodworking heritage, featuring intricate geometric inlay and craftsmanship. Together, the two creations bring the artisanal traditions of Varanasi and Gujarat into a single offering, celebrating generational craftsmanship and India's longstanding tradition of handmade excellence. A particularly significant gift was a monumental Kalamkari Sampoorna Ramayana painting from Andhra Pradesh, depicting major episodes from the life of Lord Rama, beginning with his birth and exile, followed by his victory over Ravana and eventual return to Ayodhya. Hand-painted on cotton in the traditional Srikalahasthi style, the artwork has been created using a bamboo pen, known as a kalam, and natural dyes. The painting reflects India's rich heritage of devotional storytelling and traditional craftsmanship. Beyond its artistic significance, the Ramayana artwork carries a special message for Nepal, connecting Ayodhya, the land associated with Lord Rama, with Janakpur, revered as the birthplace of Goddess Sita. The two destinations occupy an important place in the shared religious and cultural imagination of India and Nepal.
+
+The gifts assumed particular significance during Shah's visit, which saw both countries take steps to strengthen their bilateral relationship through diplomatic engagements, development cooperation and improved cross-border connectivity. During his two-day state visit, Shah held delegation-level talks with Prime Minister Narendra Modi at Hyderabad House, where the two sides exchanged eight Memorandums of Understanding (MoUs) covering space technology, security and forensic cooperation, civil service capacity building, healthcare, traditional medicine, sustainable urban development, and livestock and fisheries development. The two leaders also jointly flagged off the Saryu-Kamala Express, a new weekly train service connecting Ayodhya Cantt in Uttar Pradesh with Janakpur Dham in Nepal, further strengthening the cultural and religious links represented by the Ramayana painting. Highlighting the shared civilisational heritage, PM Modi said, "Friends, the relations between India and Nepal are woven with threads of shared history, faith, culture, and deep people-to-people ties. Lord Ram and Mother Sita are the symbols of our shared civilisation and faith. In 2018, on the sacred land of Janakpur, I had said: without Nepal, our dhams are incomplete; without Nepal, our Ram is also incomplete." The new railway service is expected to facilitate travel between the two important religious destinations, with stoppages at Gorakhpur, Basti, Raxaul, Sitamarhi, Madhubani and Jaynagar, improving connectivity for pilgrims, tourists, families and business travellers. Shah, in his remarks following the bilateral talks, also invoked the shared spiritual traditions of the two countries and expressed gratitude for the hospitality extended to him. "Carrying the blessings of Lord Pashupatinath , Mata Janaki, and compassionate Matsyendranath, along with the affection, warmth, and goodwill of the people of Nepal for India and its people, I extend my heartfelt gratitude to Prime Minister Shri Narendra Modi for this gracious invitation and warm hospitality," Shah said. Referring to the newly inaugurated railway connectivity, the Nepalese Prime Minister said, "Nepal and India have been bound by historical, cultural, and civilizational ties since the sacred era of Lord Ram and Mata Janaki. Today, we have inaugurated rail connectivity to make this bond even more vibrant." In another significant announcement during the visit, PM Modi unveiled a Development Cooperation Package of 24,000 crore Nepali rupees to support Nepal's post-flood reconstruction and long-term development, following the severe floods that struck the country in August. Shah also invited PM Modi to visit Nepal and encouraged Indian citizens to explore its religious and cultural destinations, including Muktinath, Pashupatinath , Janakpur, Kumari and Lumbini. As Shah concluded his two-day state visit and departed for Kathmandu on Monday, the gifts presented during the visit stood as cultural expressions of a relationship that extends beyond diplomatic engagements, reflecting the shared faith, artistic traditions and civilisational connections that continue to link India and Nepal. (ANI)
+
+---
+
+**Original Source:** [ANI News](https://www.aninews.in/news/world/asia/from-ganga-jal-to-kalamkari-ramayana-indias-spiritual-artistic-gifts-to-nepal-pm-celebrate-shared-heritage20261123200543)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to ANI News.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for From Ganga Jal to Kalamkari Ramayana: India's spiritual, artistic gifts to Nepal PM celebrate shared heritage.`,
+    primary_source: `ANI News`,
+  },
+  {
+    id: 291,
+    title: `Ramayana OTT Release: कब और किस प्लेटफॉर्म पर रिलीज होगी 'रामायण'? प्रोड्यूसर नमित मल्होत्रा ने तोड़ी चुप्पी - Jagran`,
+    slug: `ramayana-ott-release-jagran-2026`,
+    original_title: `Ramayana OTT Release: कब और किस प्लेटफॉर्म पर रिलीज होगी 'रामायण'? प्रोड्यूसर नमित मल्होत्रा ने तोड़ी चुप्पी - Jagran`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-29T13:39:33Z`,
+    updated_at: `2026-11-29T13:39:33Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/entertainment/web-series-review-ranbir-kapoor-ramayana-ott-release-update-producer-namit-malhotra-breaks-silence-on-digital-rights-40452187.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/ramayana-ott-release-jagran-2026.webp`,
+    image_alt: `Ramayana OTT Release: कब और किस प्लेटफॉर्म पर रिलीज होगी 'रामायण'? प्रोड्यूसर नमित मल्होत्रा ने तोड़ी चुप्पी - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `प्रोड्यूसर नमित मल्होत्रा ने रणबीर कपूर अभिनीत फिल्म 'रामायण' की ओटीटी रिलीज की अटकलों पर विराम लगाया है।`,
+    content: `प्रोड्यूसर नमित मल्होत्रा ने रणबीर कपूर अभिनीत फिल्म 'रामायण' की ओटीटी रिलीज की अटकलों पर विराम लगाया है।
+
+किस ओटीटी प्लेटफॉर्म पर रिलीज होगी रामायण?
+
+नमित ने रामायण की ओटीटी रिलीज पर बात की
+
+फिल्म के डिजिटल अधिकार अभी तक नहीं बेचे गए हैं
+
+किस ओटीटी प्लेटफॉर्म पर रिलीज होगी रामायण
+
+एंटरटेनमेंट डेस्क, नई दिल्ली। प्रोड्यूसर नमित मल्होत्रा ने 'रामायण' (Ramayana) की OTT रिलीज को लेकर चल रही चर्चाओं पर बात की है। इस फिल्म में रणबीर कपूर और साई पल्लवी मुख्य भूमिकाओं में हैं।
+
+जब नमित से सवाल किया गया कि रामायण ओटीटी पर कब आ रही है। इस पर उन्होंने साफ किया कि मेकर्स की फिलहाल इस फिल्म को किसी स्ट्रीमिंग प्लेटफॉर्म पर रिलीज करने की कोई योजना नहीं है।
+
+इससे पहले मीडिया में ऐसी खबरें आई थीं कि जियोहॉटस्टार ने 450 करोड़ रुपये की डील में इसके डिजिटल राइट्स खरीद लिए हैं, लेकिन नमित मल्होत्रा ने इन दावों को खारिज कर दिया है।
+
+हाल ही में डीडी न्यूज से बातचीत में मल्होत्रा ने खुलासा किया कि फिल्म अभी तक किसी भी स्ट्रीमिंग प्लेटफॉर्म को नहीं बेची गई है और इसके डिजिटल रिलीज की तत्काल कोई योजना नहीं है। उन्होंने दर्शकों से बड़े पर्दे पर फिल्म का अनुभव करने का भी आग्रह किया।
+
+Ramayana will not come on OTT anytime soon. Namit Malhotra confirmed that he has NOT signed any OTT Deal with anyone as of now, Neither he is doing that in near future, It will take months to come on OTT. Hinted about Pay Per View model. https://t.co/iS3YdBgMYs
+
+उन्होंने कहा, 'ओटीटी पर एक स्टैंडर्ड प्रोसेस में नहीं हम आज की डेट पर रिलीज नहीं कर रहे हैं। अभी बातचीत हो रही है क्योंकि मैं चाहता था कि ये पिक्चर बड़े पर्दे पर हो, म्यूजिक और पिक्चर को एक्सपीरियंस लीजिए। ओटीटी पर तो काफी महीनों के बाद आएगी, अभी तो कोई तत्काल प्लान है नहीं।'
+
+उन्होंने आगे स्पष्ट किया कि उन्होंने अब तक फिल्म के डिजिटल अधिकार किसी भी स्ट्रीमिंग सेवा को नहीं बेचे हैं। नमित ने कहा, 'मैंने आज तक किसी को ओटीटी राइट्स बेची नहीं है। मेरा ये मन है जब तक ये थिएटर में उसको एन्जॉय करो। जब ओटीटी पे आएगी, तब आएगी। लेकिन आज की डेट में मेरा कोई ऐसा प्लान है नहीं, ना मैंने किसी के साथ डील की है और ना कोई ऐसा मन है कि आज, कल परसो में किसी के साथ डील करूं।'
+
+रामायण का पहला पार्ट 5 नवंबर को सिनेमाघरों में रिलीज हुआ था, जो शुरू में दिवाली 2027 में रिलीज़ होने वाला था, उसे टाल दिया गया है। अब यह फिल्म दिवाली 2028 में सिनेमाघरों में आ सकती है।
+
+यह भी पढ़ें- 24वें दिन Ramayana पर हुई कुबेर कृपा, शनिवार को रणबीर कपूर की फिल्म ने दुनियाभर में लहराया परचम
+
+यह भी पढ़ें- शनि की कृपा ने Ramayana को किया मालामाल, 24वें दिन 1000 करोड़ से ज्यादा कमाकर रच दिया इतिहास
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/entertainment/web-series-review-ranbir-kapoor-ramayana-ott-release-update-producer-namit-malhotra-breaks-silence-on-digital-rights-40452187.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Ramayana OTT Release: कब और किस प्लेटफॉर्म पर रिलीज होगी 'रामायण'? प्रोड्यूसर नमित मल्होत्रा ने तोड़ी चुप्पी - Jagran`,
+    summary_hi: `प्रोड्यूसर नमित मल्होत्रा ने रणबीर कपूर अभिनीत फिल्म 'रामायण' की ओटीटी रिलीज की अटकलों पर विराम लगाया है।`,
+    content_hi: `प्रोड्यूसर नमित मल्होत्रा ने रणबीर कपूर अभिनीत फिल्म 'रामायण' की ओटीटी रिलीज की अटकलों पर विराम लगाया है।
+
+किस ओटीटी प्लेटफॉर्म पर रिलीज होगी रामायण?
+
+नमित ने रामायण की ओटीटी रिलीज पर बात की
+
+फिल्म के डिजिटल अधिकार अभी तक नहीं बेचे गए हैं
+
+किस ओटीटी प्लेटफॉर्म पर रिलीज होगी रामायण
+
+एंटरटेनमेंट डेस्क, नई दिल्ली। प्रोड्यूसर नमित मल्होत्रा ने 'रामायण' (Ramayana) की OTT रिलीज को लेकर चल रही चर्चाओं पर बात की है। इस फिल्म में रणबीर कपूर और साई पल्लवी मुख्य भूमिकाओं में हैं।
+
+जब नमित से सवाल किया गया कि रामायण ओटीटी पर कब आ रही है। इस पर उन्होंने साफ किया कि मेकर्स की फिलहाल इस फिल्म को किसी स्ट्रीमिंग प्लेटफॉर्म पर रिलीज करने की कोई योजना नहीं है।
+
+इससे पहले मीडिया में ऐसी खबरें आई थीं कि जियोहॉटस्टार ने 450 करोड़ रुपये की डील में इसके डिजिटल राइट्स खरीद लिए हैं, लेकिन नमित मल्होत्रा ने इन दावों को खारिज कर दिया है।
+
+हाल ही में डीडी न्यूज से बातचीत में मल्होत्रा ने खुलासा किया कि फिल्म अभी तक किसी भी स्ट्रीमिंग प्लेटफॉर्म को नहीं बेची गई है और इसके डिजिटल रिलीज की तत्काल कोई योजना नहीं है। उन्होंने दर्शकों से बड़े पर्दे पर फिल्म का अनुभव करने का भी आग्रह किया।
+
+Ramayana will not come on OTT anytime soon. Namit Malhotra confirmed that he has NOT signed any OTT Deal with anyone as of now, Neither he is doing that in near future, It will take months to come on OTT. Hinted about Pay Per View model. https://t.co/iS3YdBgMYs
+
+उन्होंने कहा, 'ओटीटी पर एक स्टैंडर्ड प्रोसेस में नहीं हम आज की डेट पर रिलीज नहीं कर रहे हैं। अभी बातचीत हो रही है क्योंकि मैं चाहता था कि ये पिक्चर बड़े पर्दे पर हो, म्यूजिक और पिक्चर को एक्सपीरियंस लीजिए। ओटीटी पर तो काफी महीनों के बाद आएगी, अभी तो कोई तत्काल प्लान है नहीं।'
+
+उन्होंने आगे स्पष्ट किया कि उन्होंने अब तक फिल्म के डिजिटल अधिकार किसी भी स्ट्रीमिंग सेवा को नहीं बेचे हैं। नमित ने कहा, 'मैंने आज तक किसी को ओटीटी राइट्स बेची नहीं है। मेरा ये मन है जब तक ये थिएटर में उसको एन्जॉय करो। जब ओटीटी पे आएगी, तब आएगी। लेकिन आज की डेट में मेरा कोई ऐसा प्लान है नहीं, ना मैंने किसी के साथ डील की है और ना कोई ऐसा मन है कि आज, कल परसो में किसी के साथ डील करूं।'
+
+रामायण का पहला पार्ट 5 नवंबर को सिनेमाघरों में रिलीज हुआ था, जो शुरू में दिवाली 2027 में रिलीज़ होने वाला था, उसे टाल दिया गया है। अब यह फिल्म दिवाली 2028 में सिनेमाघरों में आ सकती है।
+
+यह भी पढ़ें- 24वें दिन Ramayana पर हुई कुबेर कृपा, शनिवार को रणबीर कपूर की फिल्म ने दुनियाभर में लहराया परचम
+
+यह भी पढ़ें- शनि की कृपा ने Ramayana को किया मालामाल, 24वें दिन 1000 करोड़ से ज्यादा कमाकर रच दिया इतिहास
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/entertainment/web-series-review-ranbir-kapoor-ramayana-ott-release-update-producer-namit-malhotra-breaks-silence-on-digital-rights-40452187.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Ramayana OTT Release: कब और किस प्लेटफॉर्म पर रिलीज होगी 'रामायण'? प्रोड्यूसर नमित मल्होत्रा ने तोड़ी चुप्पी - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+{
     id: 274,
     title: `Prasidh comes in as concussion sub for Akash Deep in Christchurch`,
     slug: `prasidh-comes-in-as-concussion-sub-for-akash-deep-in-christchurch-2026`,
