@@ -90,7 +90,7 @@ export default function AdSlot({ format, className = "", slotId = "default" }: A
           </p>
         </div>
         <Link
-          href="/explainers"
+          href="/explainers/"
           className="mt-3 sm:mt-0 shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white text-xs font-bold transition-colors shadow-sm"
         >
           <span>Explore Explainers</span>

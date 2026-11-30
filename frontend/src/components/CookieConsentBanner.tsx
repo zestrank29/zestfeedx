@@ -55,7 +55,7 @@ export default function CookieConsentBanner() {
           </p>
           <div className="mt-3 flex items-center justify-between gap-3 text-xs">
             <Link
-              href="/privacy-policy"
+              href="/privacy-policy/"
               className="text-[#0E7C86] dark:text-[#14B8A6] font-semibold underline underline-offset-2 hover:text-[#FF5A1F]"
             >
               Privacy Policy

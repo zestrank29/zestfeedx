@@ -156,7 +156,7 @@ export default async function ArticlePage({ params }: Props) {
       relatedMap.set(a.slug, a);
     }
   });
-  const related = Array.from(relatedMap.values()).slice(0, 6);
+  const related = Array.from(relatedMap.values()).slice(0, 8);
 
   const hasSubstantiveUpdate =
     Boolean(article.updated_at) &&

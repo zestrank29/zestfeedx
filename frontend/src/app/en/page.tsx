@@ -16,14 +16,26 @@ export const metadata: Metadata = {
       "x-default": "https://zestfeedx.com/",
     },
   },
+  robots: {
+    index: false,
+    follow: true,
+  },
   openGraph: {
     title: "Latest News, Breaking News, India News & Top Headlines | ZestFeedX",
     description:
       "Read latest news, breaking news from India and world. Get live news updates, market insights, politics, tech, explainers & top headlines today on ZestFeedX.",
-    url: "https://zestfeedx.com/en/",
+    url: "https://zestfeedx.com/",
     siteName: "ZestFeedX",
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "https://zestfeedx.com/google-news/wide-logo-light.png",
+        width: 1200,
+        height: 630,
+        alt: "ZestFeedX",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",

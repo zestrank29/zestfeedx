@@ -410,6 +410,26 @@ def extract_source_content_and_image(url):
         pass
     return img_url, paragraphs[:30]
 
+def _compress_local_image(out_path):
+    try:
+        from PIL import Image as _PILImage
+        if os.path.getsize(out_path) > 150_000:
+            with _PILImage.open(out_path) as im:
+                if im.width > 1200:
+                    ratio = 1200 / float(im.width)
+                    im = im.resize((1200, int(im.height * ratio)), _PILImage.Resampling.LANCZOS)
+                ext = os.path.splitext(out_path)[1].lower()
+                if ext == ".webp":
+                    im.save(out_path, "WEBP", quality=78, method=4)
+                elif ext == ".png":
+                    im.save(out_path, "PNG", optimize=True)
+                else:
+                    if im.mode != "RGB":
+                        im = im.convert("RGB")
+                    im.save(out_path, "JPEG", quality=78, optimize=True, progressive=True)
+    except Exception:
+        pass
+
 def download_source_image_local(img_url, slug):
     if not img_url or not img_url.startswith("http"):
         return ""
@@ -425,8 +445,10 @@ def download_source_image_local(img_url, slug):
                 if len(data) >= 5000:
                     ext = ".webp" if "webp" in ctype else (".png" if "png" in ctype else ".jpg")
                     filename = f"{safe_slug}{ext}"
-                    with open(os.path.join(images_dir, filename), "wb") as f:
+                    out_p = os.path.join(images_dir, filename)
+                    with open(out_p, "wb") as f:
                         f.write(data)
+                    _compress_local_image(out_p)
                     return f"/images/articles/{filename}"
     except Exception:
         pass
@@ -442,6 +464,7 @@ def download_source_image_local(img_url, slug):
         if res.returncode == 0 and os.path.exists(out_path) and os.path.getsize(out_path) >= 5000:
             with open(out_path, "rb") as f:
                 if not f.read(16).lstrip().startswith(b"<"):
+                    _compress_local_image(out_path)
                     return f"/images/articles/{filename}"
         if os.path.exists(out_path):
             os.remove(out_path)

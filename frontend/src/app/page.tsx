@@ -134,7 +134,7 @@ export function HomePageContent({
   const [currentEdition, setCurrentEdition] = useState<"india" | "world">(initialEdition);
   const [searchQuery, setSearchQuery] = useState("");
   const [wireCategoryFilter, setWireCategoryFilter] = useState("all");
-  const [visibleWireCount, setVisibleWireCount] = useState(12);
+  const [visibleWireCount, setVisibleWireCount] = useState(24);
 
   const handleParams = React.useCallback(
     (lang: "en" | "hi" | null, edition: "india" | "world" | null) => {

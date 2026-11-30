@@ -93,7 +93,7 @@ export default function SidebarAd() {
           Veteran media professional with over 15 years of experience in investigative journalism and digital storytelling at <strong className="text-slate-900 dark:text-slate-200">ZestFeedX</strong>.
         </p>
         <Link
-          href="/about"
+          href="/about/"
           className="inline-block mt-2 text-[11px] font-bold text-[#d32f2f] dark:text-emerald-400 hover:underline"
         >
           View Author Profile →

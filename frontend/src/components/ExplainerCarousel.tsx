@@ -31,7 +31,7 @@ export default function ExplainerCarousel({ currentLanguage = "en" }: ExplainerC
           </div>
 
           <Link
-            href="/explainers"
+            href="/explainers/"
             className="text-xs font-semibold text-[#FF5A1F] hover:underline flex items-center gap-1"
           >
             <span>{isHindi ? "सभी विश्लेषण" : "All explainers"}</span>

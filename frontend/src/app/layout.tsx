@@ -68,6 +68,14 @@ export const metadata: Metadata = {
     siteName: "ZestFeedX",
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "https://zestfeedx.com/google-news/wide-logo-light.png",
+        width: 1200,
+        height: 630,
+        alt: "ZestFeedX — India & World News",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",

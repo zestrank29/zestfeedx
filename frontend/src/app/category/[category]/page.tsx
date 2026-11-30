@@ -97,25 +97,39 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     subtitle: "Verified investigative reporting and macro analysis.",
   };
   const canonicalUrl = `https://zestfeedx.com/category/${catKey}/`;
-  const seoTitle = `${info.title} | ZestFeedX`;
+  const rawTitle = `${info.title} | ZestFeedX`;
+  const seoTitle = rawTitle.length <= 60 ? rawTitle : `${info.title.slice(0, 47).trim()} | ZestFeedX`;
+  const seoDesc = info.subtitle.length >= 120 && info.subtitle.length <= 155
+    ? info.subtitle
+    : `${info.subtitle} Latest verified updates and analysis on ZestFeedX.`.slice(0, 155);
 
   return {
-    title: seoTitle,
-    description: info.subtitle,
+    title: {
+      absolute: seoTitle,
+    },
+    description: seoDesc,
     alternates: {
       canonical: canonicalUrl,
     },
     openGraph: {
       title: seoTitle,
-      description: info.subtitle,
+      description: seoDesc,
       url: canonicalUrl,
       siteName: "ZestFeedX",
       type: "website",
+      images: [
+        {
+          url: "https://zestfeedx.com/google-news/wide-logo-light.png",
+          width: 1200,
+          height: 630,
+          alt: seoTitle,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: seoTitle,
-      description: info.subtitle,
+      description: seoDesc,
     },
   };
 }
