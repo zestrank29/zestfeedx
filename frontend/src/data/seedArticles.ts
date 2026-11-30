@@ -28,7 +28,1537 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 362,
+    title: `Marco Jansen retires from IPL at the age of 26`,
+    slug: `marco-jansen-retires-from-ipl-at-the-age-of-26-2026`,
+    original_title: `Marco Jansen retires from IPL at the age of 26`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:55:22Z`,
+    updated_at: `2026-11-30T15:55:22Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564729.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Marco Jansen retires from IPL at the age of 26`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The Punjab Kings allrounder said the decision was so that he could manage his workloads, mental well-being, and time at home`,
+    content: `The Punjab Kings allrounder said the decision was so that he could manage his workloads, mental well-being, and time at home
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564729.html?ex_cid=OTC-RSS)`,
+    title_en: `Marco Jansen retires from IPL at the age of 26`,
+    summary_en: `The Punjab Kings allrounder said the decision was so that he could manage his workloads, mental well-being, and time at home`,
+    content_en: `The Punjab Kings allrounder said the decision was so that he could manage his workloads, mental well-being, and time at home
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564729.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `ipl-2027-tournament-hub`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-30 21:25:22 IST`,
+    detected_at: `2026-11-30T15:55:21Z`,
+    verified_at: `2026-11-30T15:55:22Z`,
+    approved_at: `2026-11-30T15:55:22Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Marco Jansen retires from IPL at the age of 26.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 363,
+    title: `Bangladesh look for repeat of 2022 to end winless streak`,
+    slug: `bangladesh-look-for-repeat-of-2022-to-end-winless-streak-2026`,
+    original_title: `Bangladesh look for repeat of 2022 to end winless streak`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:55:22Z`,
+    updated_at: `2026-11-30T15:55:22Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Bangladesh look for repeat of 2022 to end winless streak`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `South Africa are on a high after beating Australia in ODIs and Tests and putting it past Bangladesh 2-0 in the Test series preceding the ODIs`,
+    content: `South Africa are on a high after beating Australia in ODIs and Tests and putting it past Bangladesh 2-0 in the Test series preceding the ODIs
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS)`,
+    title_en: `Bangladesh look for repeat of 2022 to end winless streak`,
+    summary_en: `South Africa are on a high after beating Australia in ODIs and Tests and putting it past Bangladesh 2-0 in the Test series preceding the ODIs`,
+    content_en: `South Africa are on a high after beating Australia in ODIs and Tests and putting it past Bangladesh 2-0 in the Test series preceding the ODIs
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-australia-vs-south-africa-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-30 21:25:22 IST`,
+    detected_at: `2026-11-30T15:55:21Z`,
+    verified_at: `2026-11-30T15:55:22Z`,
+    approved_at: `2026-11-30T15:55:22Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Bangladesh look for repeat of 2022 to end winless streak.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 348,
+    title: `Cancer-Causing Flame Retardant Chemicals Used In Car Seats Found In Blood Samples Of 67% Drivers: ICMR Study - Health and Me`,
+    slug: `cancer-causing-flame-retardant-chemicals-used-in-car-seats-found-in-bl-2026`,
+    original_title: `Cancer-Causing Flame Retardant Chemicals Used In Car Seats Found In Blood Samples Of 67% Drivers: ICMR Study - Health and Me`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:54:35Z`,
+    updated_at: `2026-11-30T15:54:35Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://www.healthandme.com/health-news/cancer-causing-flame-retardant-chemicals-used-in-car-seats-found-in-blood-samples-of-67-drivers-icmr-study-article-156587839`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/cancer-causing-flame-retardant-chemicals-used-in-car-seats-found-in-bl-2026.webp`,
+    image_alt: `Cancer-Causing Flame Retardant Chemicals Used In Car Seats Found In Blood Samples Of 67% Drivers: ICMR Study - Health and Me`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `In a study titled Human biomonitoring of flame retardants among Indian professional drivers: A cross-sectional comparative study, the Indian Council of Medical Research found flame-retardant chemicals in the blood samples of Indian drivers.`,
+    content: `In a study titled Human biomonitoring of flame retardants among Indian professional drivers: A cross-sectional comparative study, the Indian Council of Medical Research found flame-retardant chemicals in the blood samples of Indian drivers.Flame-retardant chemicals are often used in vehicle interiors for fire safety reasons.
+
+Their detection in drivers’ blood samples has sparked concerns about long-term exposure among people who spend several hours inside cars every day. Flame Retardant Chemicals Found In Drivers’ BloodAlso read: ICMR Survey Finds Widespread Vitamin B12 Deficiency Among Indians: Symptoms, Causes And What To DoFlame-retardant chemicals used in vehicle interiors to meet fire-safety standards have been detected in blood samples from professional drivers in India, raising concerns about long-term exposure among people who spend several hours inside cars every day.
+
+Preliminary findings from the ICMR study have identified three such chemicals, two of which have been linked to cancer.The findings were submitted to the National Green Tribunal (NGT) as part of an ongoing investigation into health risks posed by flame retardants. The study is examining exposure among professional drivers across different climatic regions of India, including hot and arid, hot and humid, and cold.
+
+The study began in November 2025 and the final report expected by May 2027.The ICMR study analysed 40 blood samples collected from professional drivers in the hot and arid region, including 20 SUV drivers and 20 sedan drivers. Three organophosphate flame retardants were detected in the samples.
+
+The chemicals identified were:TCPP/TCIPP: Detected in 27 of the 40 blood samples, or 67.5% of participants.TDCPP/TDCIPP: Detected in eight samples, representing 20% of participants.TCEP: Detected in seven samples, or 17.5% of participants.TCPP/TCIPP concentrations ranged from 2.186 to 62.322 nanograms per millilitre (ng/mL).
+
+TDCPP/TDCIPP levels ranged from 1.067 to 9.065 ng/mL, while TCEP concentrations ranged from 1.182 to 52.083 ng/mL.Health Threats Posed By Flame Retardants Also read: Exclusive With WHO Scientist: Why Pregnant & Lactating Women Should Be Included In Clinical TrialsFlame retardants are chemicals added to materials like foam, plastics, textiles and electronics to prevent fire spread.
+
+In vehicles, they may be used in seat foam and other interior materials to meet fire safety standards.But some flame retardants can escape from these materials into the surrounding air and be inhaled through dust. Their release may increase with temperature, making exposure inside vehicles higher during hot weather.A 2024 study published in Environmental Science & Technology examined 101 vehicles and detected TCIPP in 99% of cabin air samples.
+
+Researchers also found that warmer temperatures could cause higher concentrations of flame retardants. The study also identified seat foam containing flame retardants as an important source of exposure.Some organophosphate flame retardants have raised concerns because of their carcinogenic, neurological, reproductive and developmental effects.
+
+These health effects depend on the chemical type, amount of exposure, duration and route of exposure. According to the International Agency for Research on Cancer, Tris (1-chloro-2-propyl) phosphate (TCPP/TCIPP) has been classified as a probable carcinogen while Tris (2-chloroethyl) Phosphate (TCEP) is not classified as a carcinogen but will be reevaluated.The IARC is yet to assign classification for Tris (1,3-dichloro-isopropyl) phosphate (TDCPP/TDCIPP) though it has been listed as a carcinogen according to law enacted by California, US.
+
+Next Phase Of The Study The current findings are based on only an interim analysis of samples collected in the hot and arid region. Further testing is expected to include drivers from hot and humid and cold climatic regions, as well as comparison groups who are not occupationally exposed to vehicle exposure.Researchers will also examine urine samples, compare exposure across vehicle categories and climatic conditions, and analyse the results alongside control samples.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://www.healthandme.com/health-news/cancer-causing-flame-retardant-chemicals-used-in-car-seats-found-in-blood-samples-of-67-drivers-icmr-study-article-156587839)`,
+    title_en: `Cancer-Causing Flame Retardant Chemicals Used In Car Seats Found In Blood Samples Of 67% Drivers: ICMR Study - Health and Me`,
+    summary_en: `In a study titled Human biomonitoring of flame retardants among Indian professional drivers: A cross-sectional comparative study, the Indian Council of Medical Research found flame-retardant chemicals in the blood samples of Indian drivers.`,
+    content_en: `In a study titled Human biomonitoring of flame retardants among Indian professional drivers: A cross-sectional comparative study, the Indian Council of Medical Research found flame-retardant chemicals in the blood samples of Indian drivers.Flame-retardant chemicals are often used in vehicle interiors for fire safety reasons.
+
+Their detection in drivers’ blood samples has sparked concerns about long-term exposure among people who spend several hours inside cars every day. Flame Retardant Chemicals Found In Drivers’ BloodAlso read: ICMR Survey Finds Widespread Vitamin B12 Deficiency Among Indians: Symptoms, Causes And What To DoFlame-retardant chemicals used in vehicle interiors to meet fire-safety standards have been detected in blood samples from professional drivers in India, raising concerns about long-term exposure among people who spend several hours inside cars every day.
+
+Preliminary findings from the ICMR study have identified three such chemicals, two of which have been linked to cancer.The findings were submitted to the National Green Tribunal (NGT) as part of an ongoing investigation into health risks posed by flame retardants. The study is examining exposure among professional drivers across different climatic regions of India, including hot and arid, hot and humid, and cold.
+
+The study began in November 2025 and the final report expected by May 2027.The ICMR study analysed 40 blood samples collected from professional drivers in the hot and arid region, including 20 SUV drivers and 20 sedan drivers. Three organophosphate flame retardants were detected in the samples.
+
+The chemicals identified were:TCPP/TCIPP: Detected in 27 of the 40 blood samples, or 67.5% of participants.TDCPP/TDCIPP: Detected in eight samples, representing 20% of participants.TCEP: Detected in seven samples, or 17.5% of participants.TCPP/TCIPP concentrations ranged from 2.186 to 62.322 nanograms per millilitre (ng/mL).
+
+TDCPP/TDCIPP levels ranged from 1.067 to 9.065 ng/mL, while TCEP concentrations ranged from 1.182 to 52.083 ng/mL.Health Threats Posed By Flame Retardants Also read: Exclusive With WHO Scientist: Why Pregnant & Lactating Women Should Be Included In Clinical TrialsFlame retardants are chemicals added to materials like foam, plastics, textiles and electronics to prevent fire spread.
+
+In vehicles, they may be used in seat foam and other interior materials to meet fire safety standards.But some flame retardants can escape from these materials into the surrounding air and be inhaled through dust. Their release may increase with temperature, making exposure inside vehicles higher during hot weather.A 2024 study published in Environmental Science & Technology examined 101 vehicles and detected TCIPP in 99% of cabin air samples.
+
+Researchers also found that warmer temperatures could cause higher concentrations of flame retardants. The study also identified seat foam containing flame retardants as an important source of exposure.Some organophosphate flame retardants have raised concerns because of their carcinogenic, neurological, reproductive and developmental effects.
+
+These health effects depend on the chemical type, amount of exposure, duration and route of exposure. According to the International Agency for Research on Cancer, Tris (1-chloro-2-propyl) phosphate (TCPP/TCIPP) has been classified as a probable carcinogen while Tris (2-chloroethyl) Phosphate (TCEP) is not classified as a carcinogen but will be reevaluated.The IARC is yet to assign classification for Tris (1,3-dichloro-isopropyl) phosphate (TDCPP/TDCIPP) though it has been listed as a carcinogen according to law enacted by California, US.
+
+Next Phase Of The Study The current findings are based on only an interim analysis of samples collected in the hot and arid region. Further testing is expected to include drivers from hot and humid and cold climatic regions, as well as comparison groups who are not occupationally exposed to vehicle exposure.Researchers will also examine urine samples, compare exposure across vehicle categories and climatic conditions, and analyse the results alongside control samples.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://www.healthandme.com/health-news/cancer-causing-flame-retardant-chemicals-used-in-car-seats-found-in-blood-samples-of-67-drivers-icmr-study-article-156587839)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Cancer-Causing Flame Retardant Chemicals Used In Car Seats Found In Blood Samples Of 67% Drivers: ICMR Study - Health and Me.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 349,
+    title: `ब्लड बैंक से लिया खून, 24 हो गए HIV पीड़ित; पढ़िए आगरा की सनसनीखेज रिपोर्ट - Jagran`,
+    slug: `24-hiv-jagran-2026`,
+    original_title: `ब्लड बैंक से लिया खून, 24 हो गए HIV पीड़ित; पढ़िए आगरा की सनसनीखेज रिपोर्ट - Jagran`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:54:37Z`,
+    updated_at: `2026-11-30T15:54:37Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/uttar-pradesh/agra-city-agra-blood-banks-24-infected-with-hiv-from-transfusions-40453645.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/24-hiv-jagran-2026.webp`,
+    image_alt: `ब्लड बैंक से लिया खून, 24 हो गए HIV पीड़ित; पढ़िए आगरा की सनसनीखेज रिपोर्ट - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `आगरा में ब्लड बैंकों की लापरवाही से 24 लोग संक्रमित खून चढ़ाने से एचआईवी पॉजिटिव हो गए हैं। सस्ते किट से जांच और समलैंगिक संबंध युवाओं में संक्रमण के प्रमुख कारण सामने आए हैं।`,
+    content: `आगरा में ब्लड बैंकों की लापरवाही से 24 लोग संक्रमित खून चढ़ाने से एचआईवी पॉजिटिव हो गए हैं। सस्ते किट से जांच और समलैंगिक संबंध युवाओं में संक्रमण के प्रमुख कारण सामने आए हैं।
+
+ब्लड बैंक में सस्ती किट से एचआईवी जांच।
+
+संक्रमित खून चढ़ाने से 24 लोग एचआईवी पॉजिटिव।
+
+जागरण संवाददाता, आगरा। ब्लड बैंकों में खून से कमाई के लिए जांच में लापरवाही एचआइवी का संक्रमण फैला रही है। रक्तदाताओं से मिलने वाले खून की एलिसा टेस्ट की जगह सस्ती किट से एचआइवी की जांच की जा रही है। किट की जांच से खून एचआइवी संक्रमित तो नहीं है यह पता नहीं चलता है। ब्लड बैंकों से मरीजों को चढ़ाने के लिए खून दे दिया जाता है।
+
+पिछले 11 महीने में संक्रमित खून चढ़ाने से 24 लोग एचआइवी संक्रमित मिले हैं, इनका एसएन मेडिकल कालेज एवं अस्पताल में एड्स का इलाज चल रहा है। वहीं, युवाओं में एचआइवी संक्रमण का कारण समलैंगिक संबंध (पुरुष के पुरुष से संबंध) सामने आ रहे हैं। इसमें इंजीनियर से लेकर मल्टीनेशनल कंपनी में काम करने वाले युवा हैं। मंगलवार को एड्स दिवस पर लोगों को बचाव और इलाज के लिए जागरूक किया जाएगा ।
+
+एसएन मेडिकल कालेज एवं अस्पताल में 2009 से एंटी रिट्रो वायरल थेरेपी (एआरटी) सेंटर संचालित है। सेंटर प्रभारी डा. अभिषेक राज ने बताया कि इस वर्ष 771 नए एचआइवी संक्रमित मरीजों का पंजीकरण किया गया है। एचआइवी संक्रमित मरीज की काउंसलिंग कर यह जानने की कोशिश की जाती है कि वह किस माध्यम से संक्रमित हुए हैं ।
+
+ह्यूमन इम्यूनोडेफिशिएंसी वायरस ( एचआइवी) से संक्रमित मरीज की प्रतिरक्षा प्रणाली (सीडी 4 काउंट ) कम होने लगते हैं। इलाज ना मिलने से प्रतिरक्षा प्रणाली इतनी कमजोर होने लगती है कि कई तरह के संक्रमण होने लगते हैं। यह एक्वायर्ड इम्यूनोडेफिशिएंसी सिंड्रोम (एड्स) होता है और एआरटी शुरू कर दी जाती है। इस वर्ष एचआइवी संक्रमित खून चढ़ाने से 24 मरीज संक्रमित हुए हैं।
+
+औषधि निरीक्षक आशुतोष मिश्रा ने बताया कि जिले में 26 ब्लड बैंक हैं, अक्टूबर में नौ ब्लड बैंक में छापे मारे गए। रक्तदाताओं से मिलने वाले खून की एचआइवी की जांच के लिए एलिसा जांच अनिवार्य है इससे एचआइवी की पुष्टि होती है।
+
+मगर, लैब में एलिसा जांच के बिना ही खून दिया जा रहा था इससे एचआइवी संक्रमित मरीज का खून भी स्वस्थ्य मरीज को चढ़ाए जाने की आशंका रहती है। दो ब्लड बैंक के संचालन पर रोक लगाई जा चुकी है, जबकि अन्य ब्लड बैंक की जांच चल रही है।
+
+उधर, एचआइवी संक्रमित मरीजों में समलैंगिक पुरुष की संख्या भी बढ़ी है। 124 नए मरीज का पंजीकरण हुआ है। इसमें 80 प्रतिशत युवा हैं, 5 प्रतिशत 60 वर्ष से अधिक आयु के भी हैं। वहीं, लिव इन में रह रहे युवक युवती सहित 461 ऐसे हैं जिन्होंने अपनी मर्जी से असुरक्षित यौन संबंध बनाए और एचआइवी से संक्रमित हो गए।
+
+93 मरीजों ने कोई कारण नहीं बताया। जागरूकता के चलते सेक्स वर्कर सुरक्षित यौन संबंध बना रहे हैं इस वर्ष कोई नया केस नहीं मिला है। ट्रक ड्राइवर की संख्या भी में भी कमी आई है। 10 नए मरीज मिले हैं।
+
+### एचआइवी संक्रमित दंपती के जन्म ले रहे निगेटिव बच्चे, खुशहाल जिंदगी
+
+एसएन में 2008 से इंटीग्रेटडेड काउंसिलिंग एंड टेस्टिंग (आइसीटीसी) सेंटर संचालित है। आइसीटीसी सेंटर प्रभारी, स्त्री रोग विभाग की विभागाध्यक्ष डा. शिखा सिंह ने सेंटर में एचआइवी संक्रमित दंपती और जिन दंपती में पति और पत्नी में से एक ही एचआइवी पाजिटिव है वे गर्भधारण के लिए सलाह ले रहे हैं। एचआइवी पाजिटिव महिलाओं की एंटी रिट्रो वायरल थेरेपी (एआरटी) शुरू कराने के बाद गर्भधारण करने की सलाह दी जाती है ।
+
+नौ महीने तक लगातार जांच की जाती हैं,प्रसव के तुरंत बाद नवजात को नेवरापिन सिरप की डोज शुरू कर दी जाती है, इसे तीन से छह महीने तक दिया जाता है। इन बच्चों की एचआइवी की चार जांच कराई जाती हैं, 18 महीने पर बच्चे की अंतिम जांच होती है। इसमें निगेटिव रिपोर्ट आने पर बच्चा निगेटिव माना जाता है।
+
+आइटीसीटी सेंटर पर 17 वर्ष में 510 एचआइवी पाजिटव के प्रसव हुए हैं। इनके 298 बच्चे एचआइवी निगेटिव हैं। ऐसे भी दंपती हैं जो एचआइवी संक्रमित थे उनका पहला बच्चा इलाज से एचआइवी निगेटिव है उन्होंने दूसरे बच्चे की प्लानिंग की और दूसरा बच्चा भी एचआइवी निगेटिव है।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/uttar-pradesh/agra-city-agra-blood-banks-24-infected-with-hiv-from-transfusions-40453645.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ब्लड बैंक से लिया खून, 24 हो गए HIV पीड़ित; पढ़िए आगरा की सनसनीखेज रिपोर्ट - Jagran`,
+    summary_hi: `आगरा में ब्लड बैंकों की लापरवाही से 24 लोग संक्रमित खून चढ़ाने से एचआईवी पॉजिटिव हो गए हैं। सस्ते किट से जांच और समलैंगिक संबंध युवाओं में संक्रमण के प्रमुख कारण सामने आए हैं।`,
+    content_hi: `आगरा में ब्लड बैंकों की लापरवाही से 24 लोग संक्रमित खून चढ़ाने से एचआईवी पॉजिटिव हो गए हैं। सस्ते किट से जांच और समलैंगिक संबंध युवाओं में संक्रमण के प्रमुख कारण सामने आए हैं।
+
+ब्लड बैंक में सस्ती किट से एचआईवी जांच।
+
+संक्रमित खून चढ़ाने से 24 लोग एचआईवी पॉजिटिव।
+
+जागरण संवाददाता, आगरा। ब्लड बैंकों में खून से कमाई के लिए जांच में लापरवाही एचआइवी का संक्रमण फैला रही है। रक्तदाताओं से मिलने वाले खून की एलिसा टेस्ट की जगह सस्ती किट से एचआइवी की जांच की जा रही है। किट की जांच से खून एचआइवी संक्रमित तो नहीं है यह पता नहीं चलता है। ब्लड बैंकों से मरीजों को चढ़ाने के लिए खून दे दिया जाता है।
+
+पिछले 11 महीने में संक्रमित खून चढ़ाने से 24 लोग एचआइवी संक्रमित मिले हैं, इनका एसएन मेडिकल कालेज एवं अस्पताल में एड्स का इलाज चल रहा है। वहीं, युवाओं में एचआइवी संक्रमण का कारण समलैंगिक संबंध (पुरुष के पुरुष से संबंध) सामने आ रहे हैं। इसमें इंजीनियर से लेकर मल्टीनेशनल कंपनी में काम करने वाले युवा हैं। मंगलवार को एड्स दिवस पर लोगों को बचाव और इलाज के लिए जागरूक किया जाएगा ।
+
+एसएन मेडिकल कालेज एवं अस्पताल में 2009 से एंटी रिट्रो वायरल थेरेपी (एआरटी) सेंटर संचालित है। सेंटर प्रभारी डा. अभिषेक राज ने बताया कि इस वर्ष 771 नए एचआइवी संक्रमित मरीजों का पंजीकरण किया गया है। एचआइवी संक्रमित मरीज की काउंसलिंग कर यह जानने की कोशिश की जाती है कि वह किस माध्यम से संक्रमित हुए हैं ।
+
+ह्यूमन इम्यूनोडेफिशिएंसी वायरस ( एचआइवी) से संक्रमित मरीज की प्रतिरक्षा प्रणाली (सीडी 4 काउंट ) कम होने लगते हैं। इलाज ना मिलने से प्रतिरक्षा प्रणाली इतनी कमजोर होने लगती है कि कई तरह के संक्रमण होने लगते हैं। यह एक्वायर्ड इम्यूनोडेफिशिएंसी सिंड्रोम (एड्स) होता है और एआरटी शुरू कर दी जाती है। इस वर्ष एचआइवी संक्रमित खून चढ़ाने से 24 मरीज संक्रमित हुए हैं।
+
+औषधि निरीक्षक आशुतोष मिश्रा ने बताया कि जिले में 26 ब्लड बैंक हैं, अक्टूबर में नौ ब्लड बैंक में छापे मारे गए। रक्तदाताओं से मिलने वाले खून की एचआइवी की जांच के लिए एलिसा जांच अनिवार्य है इससे एचआइवी की पुष्टि होती है।
+
+मगर, लैब में एलिसा जांच के बिना ही खून दिया जा रहा था इससे एचआइवी संक्रमित मरीज का खून भी स्वस्थ्य मरीज को चढ़ाए जाने की आशंका रहती है। दो ब्लड बैंक के संचालन पर रोक लगाई जा चुकी है, जबकि अन्य ब्लड बैंक की जांच चल रही है।
+
+उधर, एचआइवी संक्रमित मरीजों में समलैंगिक पुरुष की संख्या भी बढ़ी है। 124 नए मरीज का पंजीकरण हुआ है। इसमें 80 प्रतिशत युवा हैं, 5 प्रतिशत 60 वर्ष से अधिक आयु के भी हैं। वहीं, लिव इन में रह रहे युवक युवती सहित 461 ऐसे हैं जिन्होंने अपनी मर्जी से असुरक्षित यौन संबंध बनाए और एचआइवी से संक्रमित हो गए।
+
+93 मरीजों ने कोई कारण नहीं बताया। जागरूकता के चलते सेक्स वर्कर सुरक्षित यौन संबंध बना रहे हैं इस वर्ष कोई नया केस नहीं मिला है। ट्रक ड्राइवर की संख्या भी में भी कमी आई है। 10 नए मरीज मिले हैं।
+
+### एचआइवी संक्रमित दंपती के जन्म ले रहे निगेटिव बच्चे, खुशहाल जिंदगी
+
+एसएन में 2008 से इंटीग्रेटडेड काउंसिलिंग एंड टेस्टिंग (आइसीटीसी) सेंटर संचालित है। आइसीटीसी सेंटर प्रभारी, स्त्री रोग विभाग की विभागाध्यक्ष डा. शिखा सिंह ने सेंटर में एचआइवी संक्रमित दंपती और जिन दंपती में पति और पत्नी में से एक ही एचआइवी पाजिटिव है वे गर्भधारण के लिए सलाह ले रहे हैं। एचआइवी पाजिटिव महिलाओं की एंटी रिट्रो वायरल थेरेपी (एआरटी) शुरू कराने के बाद गर्भधारण करने की सलाह दी जाती है ।
+
+नौ महीने तक लगातार जांच की जाती हैं,प्रसव के तुरंत बाद नवजात को नेवरापिन सिरप की डोज शुरू कर दी जाती है, इसे तीन से छह महीने तक दिया जाता है। इन बच्चों की एचआइवी की चार जांच कराई जाती हैं, 18 महीने पर बच्चे की अंतिम जांच होती है। इसमें निगेटिव रिपोर्ट आने पर बच्चा निगेटिव माना जाता है।
+
+आइटीसीटी सेंटर पर 17 वर्ष में 510 एचआइवी पाजिटव के प्रसव हुए हैं। इनके 298 बच्चे एचआइवी निगेटिव हैं। ऐसे भी दंपती हैं जो एचआइवी संक्रमित थे उनका पहला बच्चा इलाज से एचआइवी निगेटिव है उन्होंने दूसरे बच्चे की प्लानिंग की और दूसरा बच्चा भी एचआइवी निगेटिव है।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/uttar-pradesh/agra-city-agra-blood-banks-24-infected-with-hiv-from-transfusions-40453645.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ब्लड बैंक से लिया खून, 24 हो गए HIV पीड़ित; पढ़िए आगरा की सनसनीखेज रिपोर्ट - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 350,
+    title: `Delimitation : Lok Sabha Special Session On Constitution Amendment Bill [Live Updates] - Live Law`,
+    slug: `delimitation-lok-sabha-special-session-on-constitution-amendment-bill-2026`,
+    original_title: `Delimitation : Lok Sabha Special Session On Constitution Amendment Bill [Live Updates] - Live Law`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `7 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:54:40Z`,
+    updated_at: `2026-11-30T15:54:40Z`,
+    source_name: `Live Law`,
+    source_url: `https://www.livelaw.in/top-stories/delimitation-lok-sabha-special-session-on-constitution-amendment-bill-live-updates-560544`,
+    source_courtesy: `Source: Live Law`,
+    image_url: `/images/articles/delimitation-lok-sabha-special-session-on-constitution-amendment-bill-2026.jpg`,
+    image_alt: `Delimitation : Lok Sabha Special Session On Constitution Amendment Bill [Live Updates] - Live Law`,
+    image_courtesy: `Image: Live Law (External Source Attribution)`,
+    image_photographer: `Live Law`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `The Centre will introduce the Constitution (132nd Amendment) Bill, 2026, in the Lok Sabha on Monday (November 30), proposing a 50% increase in the number of seats allocated to every State and Union Territory in the Lok Sabha and Legislative`,
+    content: `The Centre will introduce the Constitution (132nd Amendment) Bill, 2026, in the Lok Sabha on Monday (November 30), proposing a 50% increase in the number of seats allocated to every State and Union Territory in the Lok Sabha and Legislative Assemblies as part of a revised framework for implementing delimitation and women's reservation.
+
+The Bill, which seeks to facilitate the implementation of 33% reservation for women through a fresh delimitation exercise, is part of a three-Bill package that also includes the Delimitation (Second) Bill, 2026, and the Union Territories Laws (Amendment) Second Bill, 2026. Both these Bills are also scheduled to be introduced in the Lok Sabha tomorrow.
+
+As per the List of Business, Union Law Minister Arjun Ram Meghwal will introduce the 132nd Amendment Bill along with the Delimitation Second Bill 2026.
+
+Union Home Minister Amit Shah will be introducing the Union Territories Laws (Amendment) Second Bill, 2026.
+
+The fresh legislative package comes after the Centre's earlier attempt to bring about constitutional changes to facilitate delimitation and women's reservation suffered a setback in April, when the Constitution (131st Amendment) Bill, 2026, was defeated in the Lok Sabha for want of the requisite special majority.
+
+### “More representatives and less representation,” Shashi Tharoor. “Instead of multiplying parliamentarians, why don’t you multiply the capacities of parliamentarians”. “What safeguard does the government propose against the manipulation of electoral boundaries and gerrymandering?” he asks. A lower house four times larger than the upper house, by increasing the number of representatives in the Lok Sabha and limiting the number of Rajya Sabha members, would shock the founders of India’s democracy. If membership of the House increases by 50% without increasing sitting in hours and days, average opportunity available to each member will shrink even more.
+
+“More representatives and less representation,” Shashi Tharoor.
+
+“Instead of multiplying parliamentarians, why don’t you multiply the capacities of parliamentarians”.
+
+“What safeguard does the government propose against the manipulation of electoral boundaries and gerrymandering?” he asks.
+
+A lower house four times larger than the upper house, by increasing the number of representatives in the Lok Sabha and limiting the number of Rajya Sabha members, would shock the founders of India’s democracy.
+
+If membership of the House increases by 50% without increasing sitting in hours and days, average opportunity available to each member will shrink even more.
+
+### Shiv Sena (UBT)’s Arvind Ganpat Sawant refers to the Gokul Dairy board elections which happened in Kolhapur. "A panel backed by Congress MLC Satej Patil had defeated the Mahayuti combine in the elections to the Gokul Dairy board on October 18, 2026 winning 13 of the 25 seats against the ruling alliance’s 12. Mr. Patil later moved the Bombay High Court against a recently promulgated ordinance giving the State government the power to appoint five directors to its board, four of them with voting rights, and fundamentally altering the balance of power in the cooperative. “What happened in Kolhapur, is what the Govt wants to repeat with the Delimitation Bills,” he says.
+
+Shiv Sena (UBT)’s Arvind Ganpat Sawant refers to the Gokul Dairy board elections which happened in Kolhapur.
+
+"A panel backed by Congress MLC Satej Patil had defeated the Mahayuti combine in the elections to the Gokul Dairy board on October 18, 2026 winning 13 of the 25 seats against the ruling alliance’s 12. Mr. Patil later moved the Bombay High Court against a recently promulgated ordinance giving the State government the power to appoint five directors to its board, four of them with voting rights, and fundamentally altering the balance of power in the cooperative.
+
+“What happened in Kolhapur, is what the Govt wants to repeat with the Delimitation Bills,” he says.
+
+### “Unless you amend Article 81(2)(a), this bill will not hold up”, says Congress MP Manish Tewari. VIDEO | Lok Sabha proceedings: "Unless you amend Article 81(2)(a), this bill will not hold up", says Congress MP Manish Tewari during debate on delimitation bill.     Source: Third party https://t.co/MExanvcCqk — Press Trust of India (@PTI_News) November 30, 2026
+
+“Unless you amend Article 81(2)(a), this bill will not hold up”, says Congress MP Manish Tewari.
+
+VIDEO | Lok Sabha proceedings: "Unless you amend Article 81(2)(a), this bill will not hold up", says Congress MP Manish Tewari during debate on delimitation bill.     Source: Third party https://t.co/MExanvcCqk
+
+### TMC MP Saugata Ray in the Lok Sabha says, “We oppose the Delimitation Commission because Gyanesh Kumar is also a member of it. The way voters’ names were struck off across the country, the same thing will happen during the delimitation process. That is why we do not want Gyanesh Kumar to be involved.”
+
+### BJP’s is only concerned with elections, not the nation. BJP’s goal is delimitation, not women’s reservation. How many women candidates were fielded by the BJP? : Akhilesh Yadav. They are doing a great disservice to UP. If population is taken as the basis for delimitation, how many seats UP should be getting? “Uttar Pradesh should have gained many more seats. What face will the MPs from Uttar Pradesh show to its constituents now?,” Yadav asks. Delimitation is brought up as a political issue to divert attention from the Government's failures. Delimitation be de-linked from women's reservation, implement women's reservation right now. Why 33%, give 50% reservation to women.
+
+BJP’s is only concerned with elections, not the nation. BJP’s goal is delimitation, not women’s reservation. How many women candidates were fielded by the BJP? : Akhilesh Yadav.
+
+They are doing a great disservice to UP. If population is taken as the basis for delimitation, how many seats UP should be getting? “Uttar Pradesh should have gained many more seats. What face will the MPs from Uttar Pradesh show to its constituents now?,” Yadav asks.
+
+Delimitation is brought up as a political issue to divert attention from the Government's failures.
+
+Delimitation be de-linked from women's reservation, implement women's reservation right now. Why 33%, give 50% reservation to women.
+
+### Anurag Thakur from BJP says Congress betrayed DMK after the TN elections, and that is why they had to return empty handed from Chennai yesterday night. Thakur also says 50% increase was the demand of Congress last time, and when that is included, they are opposing the Bill. He says that under the previous Congress governments southern States lost seats.
+
+Anurag Thakur from BJP says Congress betrayed DMK after the TN elections, and that is why they had to return empty handed from Chennai yesterday night.
+
+Thakur also says 50% increase was the demand of Congress last time, and when that is included, they are opposing the Bill. He says that under the previous Congress governments southern States lost seats.
+
+### Replying to Gogoi, Amit Shah says it was KC Venugopal, Supriya Sule, and Kanimozhi who had demanded flat 50% increase in seats for States in April. When that demand is included in the Bill, Congress is opposing the Bill? What do you want exactly? asks Shah.
+
+### Gaurav Gogoi : Had the government waited for the 2027 Census data, there would not have been sufficient time to complete the delimitation exercise before the 2029 elections. This is why the government is now linking women's reservation with delimitation. Gogoi says delimitation was done in such a manner in Assam that many constituencies were divided in strange ways so as to be added to distant non-contiguous constituencies. This was done to suit the BJP. Gives examples of places such as Barpet in Assam. A new category of "population density" was applied in Assam districts. He says such instances of unfair delimitation will happen across the country. Every delimitation in the past has taken place after the Census. This is the first time in the country's history that delimitation is being done before the Census. The 50% increase is random. Can the Constitution be changed randomly? Constitution says the allocation be proportionate to population.
+
+Gaurav Gogoi : Had the government waited for the 2027 Census data, there would not have been sufficient time to complete the delimitation exercise before the 2029 elections. This is why the government is now linking women's reservation with delimitation.
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/top-stories/delimitation-lok-sabha-special-session-on-constitution-amendment-bill-live-updates-560544)`,
+    title_en: `Delimitation : Lok Sabha Special Session On Constitution Amendment Bill [Live Updates] - Live Law`,
+    summary_en: `The Centre will introduce the Constitution (132nd Amendment) Bill, 2026, in the Lok Sabha on Monday (November 30), proposing a 50% increase in the number of seats allocated to every State and Union Territory in the Lok Sabha and Legislative`,
+    content_en: `The Centre will introduce the Constitution (132nd Amendment) Bill, 2026, in the Lok Sabha on Monday (November 30), proposing a 50% increase in the number of seats allocated to every State and Union Territory in the Lok Sabha and Legislative Assemblies as part of a revised framework for implementing delimitation and women's reservation.
+
+The Bill, which seeks to facilitate the implementation of 33% reservation for women through a fresh delimitation exercise, is part of a three-Bill package that also includes the Delimitation (Second) Bill, 2026, and the Union Territories Laws (Amendment) Second Bill, 2026. Both these Bills are also scheduled to be introduced in the Lok Sabha tomorrow.
+
+As per the List of Business, Union Law Minister Arjun Ram Meghwal will introduce the 132nd Amendment Bill along with the Delimitation Second Bill 2026.
+
+Union Home Minister Amit Shah will be introducing the Union Territories Laws (Amendment) Second Bill, 2026.
+
+The fresh legislative package comes after the Centre's earlier attempt to bring about constitutional changes to facilitate delimitation and women's reservation suffered a setback in April, when the Constitution (131st Amendment) Bill, 2026, was defeated in the Lok Sabha for want of the requisite special majority.
+
+### “More representatives and less representation,” Shashi Tharoor. “Instead of multiplying parliamentarians, why don’t you multiply the capacities of parliamentarians”. “What safeguard does the government propose against the manipulation of electoral boundaries and gerrymandering?” he asks. A lower house four times larger than the upper house, by increasing the number of representatives in the Lok Sabha and limiting the number of Rajya Sabha members, would shock the founders of India’s democracy. If membership of the House increases by 50% without increasing sitting in hours and days, average opportunity available to each member will shrink even more.
+
+“More representatives and less representation,” Shashi Tharoor.
+
+“Instead of multiplying parliamentarians, why don’t you multiply the capacities of parliamentarians”.
+
+“What safeguard does the government propose against the manipulation of electoral boundaries and gerrymandering?” he asks.
+
+A lower house four times larger than the upper house, by increasing the number of representatives in the Lok Sabha and limiting the number of Rajya Sabha members, would shock the founders of India’s democracy.
+
+If membership of the House increases by 50% without increasing sitting in hours and days, average opportunity available to each member will shrink even more.
+
+### Shiv Sena (UBT)’s Arvind Ganpat Sawant refers to the Gokul Dairy board elections which happened in Kolhapur. "A panel backed by Congress MLC Satej Patil had defeated the Mahayuti combine in the elections to the Gokul Dairy board on October 18, 2026 winning 13 of the 25 seats against the ruling alliance’s 12. Mr. Patil later moved the Bombay High Court against a recently promulgated ordinance giving the State government the power to appoint five directors to its board, four of them with voting rights, and fundamentally altering the balance of power in the cooperative. “What happened in Kolhapur, is what the Govt wants to repeat with the Delimitation Bills,” he says.
+
+Shiv Sena (UBT)’s Arvind Ganpat Sawant refers to the Gokul Dairy board elections which happened in Kolhapur.
+
+"A panel backed by Congress MLC Satej Patil had defeated the Mahayuti combine in the elections to the Gokul Dairy board on October 18, 2026 winning 13 of the 25 seats against the ruling alliance’s 12. Mr. Patil later moved the Bombay High Court against a recently promulgated ordinance giving the State government the power to appoint five directors to its board, four of them with voting rights, and fundamentally altering the balance of power in the cooperative.
+
+“What happened in Kolhapur, is what the Govt wants to repeat with the Delimitation Bills,” he says.
+
+### “Unless you amend Article 81(2)(a), this bill will not hold up”, says Congress MP Manish Tewari. VIDEO | Lok Sabha proceedings: "Unless you amend Article 81(2)(a), this bill will not hold up", says Congress MP Manish Tewari during debate on delimitation bill.     Source: Third party https://t.co/MExanvcCqk — Press Trust of India (@PTI_News) November 30, 2026
+
+“Unless you amend Article 81(2)(a), this bill will not hold up”, says Congress MP Manish Tewari.
+
+VIDEO | Lok Sabha proceedings: "Unless you amend Article 81(2)(a), this bill will not hold up", says Congress MP Manish Tewari during debate on delimitation bill.     Source: Third party https://t.co/MExanvcCqk
+
+### TMC MP Saugata Ray in the Lok Sabha says, “We oppose the Delimitation Commission because Gyanesh Kumar is also a member of it. The way voters’ names were struck off across the country, the same thing will happen during the delimitation process. That is why we do not want Gyanesh Kumar to be involved.”
+
+### BJP’s is only concerned with elections, not the nation. BJP’s goal is delimitation, not women’s reservation. How many women candidates were fielded by the BJP? : Akhilesh Yadav. They are doing a great disservice to UP. If population is taken as the basis for delimitation, how many seats UP should be getting? “Uttar Pradesh should have gained many more seats. What face will the MPs from Uttar Pradesh show to its constituents now?,” Yadav asks. Delimitation is brought up as a political issue to divert attention from the Government's failures. Delimitation be de-linked from women's reservation, implement women's reservation right now. Why 33%, give 50% reservation to women.
+
+BJP’s is only concerned with elections, not the nation. BJP’s goal is delimitation, not women’s reservation. How many women candidates were fielded by the BJP? : Akhilesh Yadav.
+
+They are doing a great disservice to UP. If population is taken as the basis for delimitation, how many seats UP should be getting? “Uttar Pradesh should have gained many more seats. What face will the MPs from Uttar Pradesh show to its constituents now?,” Yadav asks.
+
+Delimitation is brought up as a political issue to divert attention from the Government's failures.
+
+Delimitation be de-linked from women's reservation, implement women's reservation right now. Why 33%, give 50% reservation to women.
+
+### Anurag Thakur from BJP says Congress betrayed DMK after the TN elections, and that is why they had to return empty handed from Chennai yesterday night. Thakur also says 50% increase was the demand of Congress last time, and when that is included, they are opposing the Bill. He says that under the previous Congress governments southern States lost seats.
+
+Anurag Thakur from BJP says Congress betrayed DMK after the TN elections, and that is why they had to return empty handed from Chennai yesterday night.
+
+Thakur also says 50% increase was the demand of Congress last time, and when that is included, they are opposing the Bill. He says that under the previous Congress governments southern States lost seats.
+
+### Replying to Gogoi, Amit Shah says it was KC Venugopal, Supriya Sule, and Kanimozhi who had demanded flat 50% increase in seats for States in April. When that demand is included in the Bill, Congress is opposing the Bill? What do you want exactly? asks Shah.
+
+### Gaurav Gogoi : Had the government waited for the 2027 Census data, there would not have been sufficient time to complete the delimitation exercise before the 2029 elections. This is why the government is now linking women's reservation with delimitation. Gogoi says delimitation was done in such a manner in Assam that many constituencies were divided in strange ways so as to be added to distant non-contiguous constituencies. This was done to suit the BJP. Gives examples of places such as Barpet in Assam. A new category of "population density" was applied in Assam districts. He says such instances of unfair delimitation will happen across the country. Every delimitation in the past has taken place after the Census. This is the first time in the country's history that delimitation is being done before the Census. The 50% increase is random. Can the Constitution be changed randomly? Constitution says the allocation be proportionate to population.
+
+Gaurav Gogoi : Had the government waited for the 2027 Census data, there would not have been sufficient time to complete the delimitation exercise before the 2029 elections. This is why the government is now linking women's reservation with delimitation.
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/top-stories/delimitation-lok-sabha-special-session-on-constitution-amendment-bill-live-updates-560544)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Live Law.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Delimitation : Lok Sabha Special Session On Constitution Amendment Bill [Live Updates] - Live Law.`,
+    primary_source: `Live Law`,
+  },
+  {
+    id: 351,
+    title: `परिसीमन: 7 महीने पहले बिल की कॉपी जलाने वाली डीएमके कैसे आई इसके सपोर्ट में`,
+    slug: `politics-breaking-report-97731-351-2026`,
+    original_title: `परिसीमन: 7 महीने पहले बिल की कॉपी जलाने वाली डीएमके कैसे आई इसके सपोर्ट में`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:54:42Z`,
+    updated_at: `2026-11-30T15:54:42Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/c6zjrp3wk4kmo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-97731-351-2026.jpg`,
+    image_alt: `परिसीमन: 7 महीने पहले बिल की कॉपी जलाने वाली डीएमके कैसे आई इसके सपोर्ट में`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `इंडिया गठबंधन का अहम हिस्सा रही डीएमके का रुख़ परिसीमन यानी डीलिमिटेशन बिल को लेकर विपक्ष के मंसूबों को बहुत बड़ा झटका दे सकती है.`,
+    content: `इंडिया गठबंधन का अहम हिस्सा रही डीएमके का रुख़ परिसीमन यानी डीलिमिटेशन बिल को लेकर विपक्ष के मंसूबों को बहुत बड़ा झटका दे सकती है.
+
+नरेंद्र मोदी सरकार ने सोमवार से लोकसभा का विशेष सत्र बुलाया है. इस विशेष सत्र में महिला आरक्षण और परिसीमन से जुड़े तीन विधेयक पेश किए जाएंगे. इसी साल अप्रैल में गिर चुके पुराने विधेयकों को सरकार नए सिरे से पेश कर रही है.
+
+सरकार के सामने बिल पास कराने के लिए एक-एक सांसद का वोट अहम है.
+
+मोदी सरकार को अगर डीएमके का साथ नहीं मिला होता तो उनके लिए सदन में दो-तिहाई बहुमत जुटा पाना नामुमकिन सा हो सकता था. डीएमके के पास फ़िलहाल लोकसभा में 22 सांसद हैं.
+
+सवाल यह भी उठता है कि जो डीएमके कांग्रेस की मज़बूत साझेदार रही है और तमिलनाडु में उनका वर्षों पुराना गठबंधन रहा है, उसके साथ रिश्ते में ऐसा क्या हुआ कि सोनिया गांधी, राहुल गांधी, मल्लिकार्जुन खड़गे और विपक्ष के अन्य वरिष्ठ नेता चेन्नई पहुंचकर भी स्टालिन को मनाने में नाकाम रहे.
+
+जबकि डीएमके ने ही राष्ट्रीय स्तर पर डीलिमिटेशन का सबसे ज़्यादा विरोध किया था.
+
+इसी साल 16 अप्रैल को स्टालिन (उस वक़्त तमिनलाडु के मुख्यमंत्री) समेत डीएमके के कई नेताओं ने काले झंडे फहराए और डीलिमिटेशन बिल की कॉपी जलाई थी.
+
+इसी साल अप्रैल में संसद का एक विशेष सत्र बुलाया गया था, जिसके दौरान डीलिमिटेशन बिल पेश किया गया था.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+उस वक़्त तमिलनाडु के तत्कालीन मुख्यमंत्री एमके स्टालिन ने कहा था, "जनसंख्या नियंत्रण में सुधार के लिए दक्षिणी राज्यों को दंडित करने और उत्तरी राज्यों को अधिक शक्ति देने के लिए सीटों की संख्या कम करना राज्य के अधिकारों पर सीधा हमला है."
+
+डीएमके के नेता कई मंचों पर और कई कार्यक्रमों में डीलिमिटेशन का विरोध कर रहे थे और इसी दक्षिण भारत के राज्यों के साथ अन्याय बता रहे थे. लेकिन अब उनका रुख़ इस मामले में पूरी तरह बदल गया है.
+
+रविवार को चेन्नई में विपक्षी नेताओं से मुलाक़ात के बाद पत्रकारों से बात करते हुए पूर्व मुख्यमंत्री और डीएमके नेता एमके स्टालिन ने कहा, "हमारे पास विधेयक का समर्थन करने के अलावा कोई दूसरा विकल्प नहीं है. बैठक में उपस्थित नेताओं के पास कोई वैकल्पिक योजना नहीं थी."
+
+डीएमके सांसद और पूर्व केंद्रीय मंत्री ए राजा ने पत्रकारों से कहा, "1971 में, डीएमके सहित सभी राजनीतिक दलों ने संयुक्त रूप से संसदीय सीटों की संख्या तय की थी. इसमें हर राज्य को एक ख़ास प्रतिनिधित्व दिया गया था, इसमें कोई बदलाव नहीं होना चाहिए. अब विधेयक में दो सीटें कम नहीं की गई हैं, बल्कि अतिरिक्त सीटें उपलब्ध होंगी."
+
+उन्होंने कहा, "पिछली बार जब डीलिमिटेशन हुआ था, तब तमिलनाडु का हिस्सा 7.18 फ़ीसदी था. निष्पक्ष सीमांकन का मतलब है कि यही हिस्सा बरकरार रहना चाहिए. कांग्रेस समेत सभी पार्टियों ने यही मांग की थी. और इसी आधार पर हमने एक ठोस फ़ैसला लिया है."
+
+डीएमके बीते दो दशक से कांग्रेस की अहम सहयोगी पार्टी रही है. मनमोहन सिंह के नेतृत्व वाली यूपीए सरकार में डीएमके भी शामिल रही और यूपीए की सरकार जाने के बाद भी यह दोस्ती बनी रही.
+
+डीएमके साल 2024 के लोकसभा चुनावों से पहले विपक्षी दलों के बनाए गए 'इंडिया ब्लॉक' का भी अहम हिस्सा रही.
+
+23 जून 2023 को पटना में विपक्षी दलों के गठबंधन की पहली बैठक में एमके स्टालिन (तमिलनाडु के तत्कालीन मुख्यमंत्री) भी शामिल हुए थे. उसके बाद भी डीएमके ने कई मौक़ों पर इंडिया ब्लॉक की मांगों का साथ दिया और उसके साथ खड़ी रही.
+
+इस दौरान केंद्र सरकार से डीएमके का सबसे बड़ा विरोध परिसीमन के मुद्दे पर ही देखने को मिला.
+
+मार्च 2025 में लोकसभा सीटों के परिसीमन के संबंध में चेन्नई में आयोजित बैठक में सात राज्यों- तमिलनाडु, केरल, तेलंगाना, आंध्र प्रदेश, कर्नाटक, पंजाब और ओडिशा के नेताओं ने भाग लिया.
+
+इस बैठक में तमिलनाडु के मुख्यमंत्री एमके स्टालिन, केरल के मुख्यमंत्री पिनाराई विजयन, तेलंगाना के मुख्यमंत्री रेवंत रेड्डी, पंजाब के मुख्यमंत्री भगवंत मान, कर्नाटक के उपमुख्यमंत्री डीके शिवकुमार और अन्य लोग शामिल हुए.
+
+कई बड़े नेताओं की चेन्नई में बैठक कर स्टालिन न केवल तमिलनाडु के हितों के बड़े नेता के तौर पर ख़ुद को स्थापित करने की कोशिश कर रहे थे, बल्कि राष्ट्रीय स्तर पर भी स्टालिन बीजेपी के ख़लाफ़ एक बड़े नेता के तौर पर उभर रहे थे.
+
+लेकिन एक चुनाव नतीजे ने इस दोस्ती में ऐसी दरार डाली जो विपक्ष के लिए बहुत बड़ा झटका साबित हो सकती है.
+
+### राहुल गांधी और स्टालिन के रिश्ते कैसे बिगड़े
+
+रविवार को स्टालिन से मुलाक़ात के पहले राहुल गांधी ने एक्स पर एक पोस्ट में उन्हें 'भाई' कहकर संबोधित किया और स्टालिन को तमिल विरोधी ताक़तों से लड़ने वाला नेता बताया.
+
+स्टालिन ने भी इसके जवाब में राहुल गांधी को 'भाई' कहा और लिखा, "संविधान और राज्यों के अधिकारों की रक्षा में डीएमके की ऐतिहासिक भूमिका को स्वीकार करने के लिए मैं अपने भाई राहुल गांधी का हार्दिक आभार व्यक्त करता हूं. हमने हमेशा हर फैसला तमिलनाडु और अपने तमिल लोगों के हितों को सर्वोपरि रखते हुए लिया है."
+
+लेकिन 'भाई-भाई' के इस रिश्ते में दरार इसी साल मई में आ गई थी, जब तमिलनाडु विधानसभा चुनाव के नतीजे आए थे. इन चुनावों में डीएमके और कांग्रेस एक साथ मिलकर लड़ी थी.
+
+इन नतीजों में 234 सीटों वाली विधानसभा में सरकार बनाने के लिए जरूरी 118 सीटों का बहुमत किसी पार्टी को नहीं मिला था.
+
+चुनाव में डीएमके के महज़ 59 सीटें मिलीं और वह बहुमत से काफ़ी दूर रह गई. जबकि फ़िल्मों से राजनीति में आए विजय की पार्टी टीवीके को 108 सीटों पर जीत मिली. ऐसे में कांग्रेस ने सरकार बनाने में टीवीके का समर्थन कर दिया और यहीं से उसकी डीएमके के साथ रिश्ते में दरार आ गई.
+
+टीवीके के समर्थन करने के कांग्रेस के फ़ैसले पर स्टालिन समेत डीएमके के अन्य नेताओं ने काफ़ी तल्ख़ टिप्पणी की.
+
+उस वक़्त डीएमके के प्रवक्ता सर्वनन अन्नादुरई ने कहा था, "कांग्रेस पार्टी ने टीवीके के साथ गठबंधन करने और उसे समर्थन देने का फ़ैसला किया है. मुझे लगता है कि उन्होंने पीठ में छुरा घोंपा है ."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c6zjrp3wk4kmo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन: 7 महीने पहले बिल की कॉपी जलाने वाली डीएमके कैसे आई इसके सपोर्ट में`,
+    summary_hi: `इंडिया गठबंधन का अहम हिस्सा रही डीएमके का रुख़ परिसीमन यानी डीलिमिटेशन बिल को लेकर विपक्ष के मंसूबों को बहुत बड़ा झटका दे सकती है.`,
+    content_hi: `इंडिया गठबंधन का अहम हिस्सा रही डीएमके का रुख़ परिसीमन यानी डीलिमिटेशन बिल को लेकर विपक्ष के मंसूबों को बहुत बड़ा झटका दे सकती है.
+
+नरेंद्र मोदी सरकार ने सोमवार से लोकसभा का विशेष सत्र बुलाया है. इस विशेष सत्र में महिला आरक्षण और परिसीमन से जुड़े तीन विधेयक पेश किए जाएंगे. इसी साल अप्रैल में गिर चुके पुराने विधेयकों को सरकार नए सिरे से पेश कर रही है.
+
+सरकार के सामने बिल पास कराने के लिए एक-एक सांसद का वोट अहम है.
+
+मोदी सरकार को अगर डीएमके का साथ नहीं मिला होता तो उनके लिए सदन में दो-तिहाई बहुमत जुटा पाना नामुमकिन सा हो सकता था. डीएमके के पास फ़िलहाल लोकसभा में 22 सांसद हैं.
+
+सवाल यह भी उठता है कि जो डीएमके कांग्रेस की मज़बूत साझेदार रही है और तमिलनाडु में उनका वर्षों पुराना गठबंधन रहा है, उसके साथ रिश्ते में ऐसा क्या हुआ कि सोनिया गांधी, राहुल गांधी, मल्लिकार्जुन खड़गे और विपक्ष के अन्य वरिष्ठ नेता चेन्नई पहुंचकर भी स्टालिन को मनाने में नाकाम रहे.
+
+जबकि डीएमके ने ही राष्ट्रीय स्तर पर डीलिमिटेशन का सबसे ज़्यादा विरोध किया था.
+
+इसी साल 16 अप्रैल को स्टालिन (उस वक़्त तमिनलाडु के मुख्यमंत्री) समेत डीएमके के कई नेताओं ने काले झंडे फहराए और डीलिमिटेशन बिल की कॉपी जलाई थी.
+
+इसी साल अप्रैल में संसद का एक विशेष सत्र बुलाया गया था, जिसके दौरान डीलिमिटेशन बिल पेश किया गया था.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+उस वक़्त तमिलनाडु के तत्कालीन मुख्यमंत्री एमके स्टालिन ने कहा था, "जनसंख्या नियंत्रण में सुधार के लिए दक्षिणी राज्यों को दंडित करने और उत्तरी राज्यों को अधिक शक्ति देने के लिए सीटों की संख्या कम करना राज्य के अधिकारों पर सीधा हमला है."
+
+डीएमके के नेता कई मंचों पर और कई कार्यक्रमों में डीलिमिटेशन का विरोध कर रहे थे और इसी दक्षिण भारत के राज्यों के साथ अन्याय बता रहे थे. लेकिन अब उनका रुख़ इस मामले में पूरी तरह बदल गया है.
+
+रविवार को चेन्नई में विपक्षी नेताओं से मुलाक़ात के बाद पत्रकारों से बात करते हुए पूर्व मुख्यमंत्री और डीएमके नेता एमके स्टालिन ने कहा, "हमारे पास विधेयक का समर्थन करने के अलावा कोई दूसरा विकल्प नहीं है. बैठक में उपस्थित नेताओं के पास कोई वैकल्पिक योजना नहीं थी."
+
+डीएमके सांसद और पूर्व केंद्रीय मंत्री ए राजा ने पत्रकारों से कहा, "1971 में, डीएमके सहित सभी राजनीतिक दलों ने संयुक्त रूप से संसदीय सीटों की संख्या तय की थी. इसमें हर राज्य को एक ख़ास प्रतिनिधित्व दिया गया था, इसमें कोई बदलाव नहीं होना चाहिए. अब विधेयक में दो सीटें कम नहीं की गई हैं, बल्कि अतिरिक्त सीटें उपलब्ध होंगी."
+
+उन्होंने कहा, "पिछली बार जब डीलिमिटेशन हुआ था, तब तमिलनाडु का हिस्सा 7.18 फ़ीसदी था. निष्पक्ष सीमांकन का मतलब है कि यही हिस्सा बरकरार रहना चाहिए. कांग्रेस समेत सभी पार्टियों ने यही मांग की थी. और इसी आधार पर हमने एक ठोस फ़ैसला लिया है."
+
+डीएमके बीते दो दशक से कांग्रेस की अहम सहयोगी पार्टी रही है. मनमोहन सिंह के नेतृत्व वाली यूपीए सरकार में डीएमके भी शामिल रही और यूपीए की सरकार जाने के बाद भी यह दोस्ती बनी रही.
+
+डीएमके साल 2024 के लोकसभा चुनावों से पहले विपक्षी दलों के बनाए गए 'इंडिया ब्लॉक' का भी अहम हिस्सा रही.
+
+23 जून 2023 को पटना में विपक्षी दलों के गठबंधन की पहली बैठक में एमके स्टालिन (तमिलनाडु के तत्कालीन मुख्यमंत्री) भी शामिल हुए थे. उसके बाद भी डीएमके ने कई मौक़ों पर इंडिया ब्लॉक की मांगों का साथ दिया और उसके साथ खड़ी रही.
+
+इस दौरान केंद्र सरकार से डीएमके का सबसे बड़ा विरोध परिसीमन के मुद्दे पर ही देखने को मिला.
+
+मार्च 2025 में लोकसभा सीटों के परिसीमन के संबंध में चेन्नई में आयोजित बैठक में सात राज्यों- तमिलनाडु, केरल, तेलंगाना, आंध्र प्रदेश, कर्नाटक, पंजाब और ओडिशा के नेताओं ने भाग लिया.
+
+इस बैठक में तमिलनाडु के मुख्यमंत्री एमके स्टालिन, केरल के मुख्यमंत्री पिनाराई विजयन, तेलंगाना के मुख्यमंत्री रेवंत रेड्डी, पंजाब के मुख्यमंत्री भगवंत मान, कर्नाटक के उपमुख्यमंत्री डीके शिवकुमार और अन्य लोग शामिल हुए.
+
+कई बड़े नेताओं की चेन्नई में बैठक कर स्टालिन न केवल तमिलनाडु के हितों के बड़े नेता के तौर पर ख़ुद को स्थापित करने की कोशिश कर रहे थे, बल्कि राष्ट्रीय स्तर पर भी स्टालिन बीजेपी के ख़लाफ़ एक बड़े नेता के तौर पर उभर रहे थे.
+
+लेकिन एक चुनाव नतीजे ने इस दोस्ती में ऐसी दरार डाली जो विपक्ष के लिए बहुत बड़ा झटका साबित हो सकती है.
+
+### राहुल गांधी और स्टालिन के रिश्ते कैसे बिगड़े
+
+रविवार को स्टालिन से मुलाक़ात के पहले राहुल गांधी ने एक्स पर एक पोस्ट में उन्हें 'भाई' कहकर संबोधित किया और स्टालिन को तमिल विरोधी ताक़तों से लड़ने वाला नेता बताया.
+
+स्टालिन ने भी इसके जवाब में राहुल गांधी को 'भाई' कहा और लिखा, "संविधान और राज्यों के अधिकारों की रक्षा में डीएमके की ऐतिहासिक भूमिका को स्वीकार करने के लिए मैं अपने भाई राहुल गांधी का हार्दिक आभार व्यक्त करता हूं. हमने हमेशा हर फैसला तमिलनाडु और अपने तमिल लोगों के हितों को सर्वोपरि रखते हुए लिया है."
+
+लेकिन 'भाई-भाई' के इस रिश्ते में दरार इसी साल मई में आ गई थी, जब तमिलनाडु विधानसभा चुनाव के नतीजे आए थे. इन चुनावों में डीएमके और कांग्रेस एक साथ मिलकर लड़ी थी.
+
+इन नतीजों में 234 सीटों वाली विधानसभा में सरकार बनाने के लिए जरूरी 118 सीटों का बहुमत किसी पार्टी को नहीं मिला था.
+
+चुनाव में डीएमके के महज़ 59 सीटें मिलीं और वह बहुमत से काफ़ी दूर रह गई. जबकि फ़िल्मों से राजनीति में आए विजय की पार्टी टीवीके को 108 सीटों पर जीत मिली. ऐसे में कांग्रेस ने सरकार बनाने में टीवीके का समर्थन कर दिया और यहीं से उसकी डीएमके के साथ रिश्ते में दरार आ गई.
+
+टीवीके के समर्थन करने के कांग्रेस के फ़ैसले पर स्टालिन समेत डीएमके के अन्य नेताओं ने काफ़ी तल्ख़ टिप्पणी की.
+
+उस वक़्त डीएमके के प्रवक्ता सर्वनन अन्नादुरई ने कहा था, "कांग्रेस पार्टी ने टीवीके के साथ गठबंधन करने और उसे समर्थन देने का फ़ैसला किया है. मुझे लगता है कि उन्होंने पीठ में छुरा घोंपा है ."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c6zjrp3wk4kmo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन: 7 महीने पहले बिल की कॉपी जलाने वाली डीएमके कैसे आई इसके सपोर्ट में से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 352,
+    title: `India’s economy expands 7.9%, making room for a central bank rate hike - CNBC`,
+    slug: `indias-economy-expands-79-making-room-for-a-central-bank-rate-hike-cnb-2026`,
+    original_title: `India’s economy expands 7.9%, making room for a central bank rate hike - CNBC`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:54:44Z`,
+    updated_at: `2026-11-30T15:54:44Z`,
+    source_name: `CNBC`,
+    source_url: `https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html`,
+    source_courtesy: `Source: CNBC`,
+    image_url: `/images/articles/indias-economy-expands-79-making-room-for-a-central-bank-rate-hike-cnb-2026.jpg`,
+    image_alt: `India’s economy expands 7.9%, making room for a central bank rate hike - CNBC`,
+    image_courtesy: `Image: CNBC (External Source Attribution)`,
+    image_photographer: `CNBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `India's economy grew 7.9% in the second quarter, giving the country's central bank room to hike interest rates as it battles inflation, which has been rising for 12 straight months.`,
+    content: `India's economy grew 7.9% in the second quarter, giving the country's central bank room to hike interest rates as it battles inflation, which has been rising for 12 straight months.
+
+The reading is above a Reuters poll of expectations for 7.6% growth and follows 7.8% growth in the previous quarter.
+
+The GDP growth was mainly driven by the financial, real estate, IT and professional services sectors, India's Ministry of Statistics and Program Implementation said in a release on Monday. It added that private final consumption expenditure, which accounts for the largest share in GDP, grew 7.1% on the back of steady demand.
+
+Exports reported "higher growth" in the July-September quarter, while government final consumption expenditure was "subdued."
+
+The high growth print gives the RBI the "comfort" to deal with inflationary pressures, Gaura Sengupta, chief economist at India's IDFC First Bank, told CNBC. She said that the next quarter "is off to a strong start with this year's festival season tracking better than last year."
+
+India's retail inflation rose to 6.09% ​in October , exceeding the Reserve Bank of India's 6% upper threshold as food and transport costs increased.
+
+While India's growth has remained intact so far, businesses are passing on increased costs to consumers , with signs of slowing demand now visible in the rural economy. That's expected to hurt urban consumption by early next year, experts told CNBC earlier this month.
+
+The Reserve Bank of India last month raised the benchmark repo rate by 25 basis points for the first time since 2023 in a bid to curtail accelerating inflation. The central bank changed its stance to "calibrated tightening" during the last policy meeting and is widely expected to announce another hike at the December meeting.
+
+In a report on Nov. 27, HSBC analysts said they expect inflation to stay close to 6% until mid-2027 and see the central bank raising rates by at least 50 basis points soon.
+
+Despite high energy prices, rising geopolitical risks and trade uncertainties, India's economy expanded at 7.8% in the June quarter, beating expectations, even as growth in several major economies cooled. This was supported by a 7.1% growth in private (household) consumption, which is now being squeezed by rising inflation.
+
+The International Monetary Fund also raised India's GDP forecast for 2026 to 7% in October from 6.4% in July, noting that the "upward revisions" reflect "growing evidence of stronger growth potential supported by favorable demographic dynamics, a large and expanding domestic market, and continued structural reforms."
+
+---
+
+**Original Source:** [CNBC](https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html)`,
+    title_en: `India’s economy expands 7.9%, making room for a central bank rate hike - CNBC`,
+    summary_en: `India's economy grew 7.9% in the second quarter, giving the country's central bank room to hike interest rates as it battles inflation, which has been rising for 12 straight months.`,
+    content_en: `India's economy grew 7.9% in the second quarter, giving the country's central bank room to hike interest rates as it battles inflation, which has been rising for 12 straight months.
+
+The reading is above a Reuters poll of expectations for 7.6% growth and follows 7.8% growth in the previous quarter.
+
+The GDP growth was mainly driven by the financial, real estate, IT and professional services sectors, India's Ministry of Statistics and Program Implementation said in a release on Monday. It added that private final consumption expenditure, which accounts for the largest share in GDP, grew 7.1% on the back of steady demand.
+
+Exports reported "higher growth" in the July-September quarter, while government final consumption expenditure was "subdued."
+
+The high growth print gives the RBI the "comfort" to deal with inflationary pressures, Gaura Sengupta, chief economist at India's IDFC First Bank, told CNBC. She said that the next quarter "is off to a strong start with this year's festival season tracking better than last year."
+
+India's retail inflation rose to 6.09% ​in October , exceeding the Reserve Bank of India's 6% upper threshold as food and transport costs increased.
+
+While India's growth has remained intact so far, businesses are passing on increased costs to consumers , with signs of slowing demand now visible in the rural economy. That's expected to hurt urban consumption by early next year, experts told CNBC earlier this month.
+
+The Reserve Bank of India last month raised the benchmark repo rate by 25 basis points for the first time since 2023 in a bid to curtail accelerating inflation. The central bank changed its stance to "calibrated tightening" during the last policy meeting and is widely expected to announce another hike at the December meeting.
+
+In a report on Nov. 27, HSBC analysts said they expect inflation to stay close to 6% until mid-2027 and see the central bank raising rates by at least 50 basis points soon.
+
+Despite high energy prices, rising geopolitical risks and trade uncertainties, India's economy expanded at 7.8% in the June quarter, beating expectations, even as growth in several major economies cooled. This was supported by a 7.1% growth in private (household) consumption, which is now being squeezed by rising inflation.
+
+The International Monetary Fund also raised India's GDP forecast for 2026 to 7% in October from 6.4% in July, noting that the "upward revisions" reflect "growing evidence of stronger growth potential supported by favorable demographic dynamics, a large and expanding domestic market, and continued structural reforms."
+
+---
+
+**Original Source:** [CNBC](https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to CNBC.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for India’s economy expands 7.9%, making room for a central bank rate hike - CNBC.`,
+    primary_source: `CNBC`,
+  },
+  {
+    id: 353,
+    title: `Gold-Silver Price: सोने-चांदी की कीमतों में फिर आया उछाल, जानिए 30 नवंबर को प्रमुख शहरों का भाव - Navbharat Live`,
+    slug: `gold-silver-price-30-navbharat-live-2026`,
+    original_title: `Gold-Silver Price: सोने-चांदी की कीमतों में फिर आया उछाल, जानिए 30 नवंबर को प्रमुख शहरों का भाव - Navbharat Live`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:54:46Z`,
+    updated_at: `2026-11-30T15:54:46Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/business/gold-silver-price-today-30-november-2026-city-wise-gold-silver-rates-ags10`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/gold-silver-price-30-navbharat-live-2026.jpg`,
+    image_alt: `Gold-Silver Price: सोने-चांदी की कीमतों में फिर आया उछाल, जानिए 30 नवंबर को प्रमुख शहरों का भाव - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Highlights:30 नवंबर को 24 कैरेट गोल्ड ₹1,27,940 प्रति ग्राम पर पहुंचा22 कैरेट सोने का भाव 1,16,893 रुपये प्रति ग्राम30 नवंबर को भारत में चांदी की कीमत  ₹1,56,170  प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोन`,
+    content: `Highlights:30 नवंबर को 24 कैरेट गोल्ड ₹1,27,940 प्रति ग्राम पर पहुंचा22 कैरेट सोने का भाव 1,16,893 रुपये प्रति ग्राम30 नवंबर को भारत में चांदी की कीमत  ₹1,56,170  प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोने-चांदी के भाव.Gold Silver Rate Today 30 November 2026:&nbsp;वैश्विक बाजार में बदलते आर्थिक समीकरणों और घरेलू मांग ने एक बार फिर सोने-चांदी की चमक बढ़ा दी है।
+
+कीमती धातुओं के बाजार में खरीदारी लौटने से दोनों के दामों को मजबूती मिल रही है। खास बात यह है कि इस तेजी में चांदी ने सोने को भी पीछे छोड़ दिया है। निवेशकों की दिलचस्पी बढ़ने के साथ भारत में शादी-विवाह के मौसम ने सोने की मांग को नया सहारा दिया है।30 नवंबर 2026 को शुरुआती कारोबार में घरेलू स्तर पर सोने और चांदी की कीमतों में थोड़ी तेजी आई।
+
+MCX पर सोने का वायदा भाव 0.33% बढ़कर ₹1,27,940 प्रति 10 ग्राम हो गया, जबकि चांदी का वायदा भाव 1.39% की बढ़त के साथ ₹1,58,340 प्रति किलोग्राम पर पहुंच गया। भारत के विभिन्न शहरों में सोने-चांदी के खुदरा भावों में स्थानीय करों और ज्वैलर्स एसोसिएशन के आधार पर थोड़ा अंतर देखने को मिलता है।.1 December Rule Changes: 1 तारीख से बदल रहे हैं आपकी जेब से जुड़े नियम, क्रेडिट कार्ड से NPS तक होगा सीधा असर.चांदी की छलांग ने सोने को छोड़ा पीछेघरेलू वायदा बाजार में शुक्रवार, 27 नवंबर को कारोबार के दौरान चांदी ने जबरदस्त तेजी दिखाई।
+
+मल्टी कमोडिटी एक्सचेंज (MCX) पर दिसंबर एक्सपायरी वाली चांदी 4.4 फीसदी उछलकर 1,52,322 रुपये प्रति किलोग्राम पर बंद हुई। इसके मुकाबले सोने में 2.4 फीसदी की बढ़त दर्ज की गई और दिसंबर वायदा भाव 1,25,198 रुपये प्रति 10 ग्राम तक पहुंच गया।अंतरराष्ट्रीय बाजार में भी तेजी का यही रुख देखने को मिला।
+
+पिछले सप्ताह 3 फीसदी से अधिक की बढ़त हासिल करने के बाद सोने की हाजिर कीमत में करीब 1 फीसदी का इजाफा हुआ। इसका भाव बढ़कर 3,690 डॉलर प्रति औंस हो गया। चांदी की कीमतों में भी लगभग 1 फीसदी की मजबूती दर्ज की गई।.देश के बड़े शहरों में 30 नवंबर को क्या है चांदी का भाव.24 कैरेट और 22 कैरेट सोने का भाव कितना?Bullion.co.in के उपलब्ध आंकड़ों के मुताबिक, भारतीय बाजार में 24 कैरेट सोने की कीमत 1,27,520 रुपये प्रति 10 ग्राम पर पहुंच गई है।
+
+वहीं, 22 कैरेट सोने का भाव 1,16,893 रुपये प्रति 10 ग्राम दर्ज किया गया।चांदी की कीमत 1,56,170 रुपये प्रति किलोग्राम रही। जबकि 925 स्टर्लिंग चांदी का भाव 1,44,457 रुपये प्रति किलोग्राम दर्ज किया गया।.देश के बड़े शहरों में 30 नवंबर को क्या है सोने का भाव.8th Pay Commission: अगर 8वें वेतन आयोग में हुई देरी, तो क्या घट जाएगा आपका एरियर?
+
+जानें क्या कहता है नियम.आगे किस दिशा में जाएंगे सोने-चांदी के दाम?सोने और चांदी की कीमतों में उतार-चढ़ाव आने वाले दिनों में बुलियन बाजार की चाल कई अहम संकेतकों पर निर्भर करेगी। अमेरिका के फेड की ब्याज दर नीति, डॉलर की मजबूती, ट्रेजरी यील्ड और चीन-भारत में खरीदारी का स्तर कीमतों को प्रभावित कर सकता है।
+
+शादी-विवाह के सीजन में भारतीय बाजार की मांग सोने को अतिरिक्त सहारा दे सकती है। वहीं, वैश्विक निवेशकों की खरीदारी और औद्योगिक मांग चांदी की दिशा तय करने में अहम होगी। ऐसे में निवेशकों और खरीदारों की नजर अब बाजार के अगले रुझान पर टिकी रहेगी।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-today-30-november-2026-city-wise-gold-silver-rates-ags10)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold-Silver Price: सोने-चांदी की कीमतों में फिर आया उछाल, जानिए 30 नवंबर को प्रमुख शहरों का भाव - Navbharat Live`,
+    summary_hi: `Highlights:30 नवंबर को 24 कैरेट गोल्ड ₹1,27,940 प्रति ग्राम पर पहुंचा22 कैरेट सोने का भाव 1,16,893 रुपये प्रति ग्राम30 नवंबर को भारत में चांदी की कीमत  ₹1,56,170  प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोन`,
+    content_hi: `Highlights:30 नवंबर को 24 कैरेट गोल्ड ₹1,27,940 प्रति ग्राम पर पहुंचा22 कैरेट सोने का भाव 1,16,893 रुपये प्रति ग्राम30 नवंबर को भारत में चांदी की कीमत  ₹1,56,170  प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोने-चांदी के भाव.Gold Silver Rate Today 30 November 2026:&nbsp;वैश्विक बाजार में बदलते आर्थिक समीकरणों और घरेलू मांग ने एक बार फिर सोने-चांदी की चमक बढ़ा दी है।
+
+कीमती धातुओं के बाजार में खरीदारी लौटने से दोनों के दामों को मजबूती मिल रही है। खास बात यह है कि इस तेजी में चांदी ने सोने को भी पीछे छोड़ दिया है। निवेशकों की दिलचस्पी बढ़ने के साथ भारत में शादी-विवाह के मौसम ने सोने की मांग को नया सहारा दिया है।30 नवंबर 2026 को शुरुआती कारोबार में घरेलू स्तर पर सोने और चांदी की कीमतों में थोड़ी तेजी आई।
+
+MCX पर सोने का वायदा भाव 0.33% बढ़कर ₹1,27,940 प्रति 10 ग्राम हो गया, जबकि चांदी का वायदा भाव 1.39% की बढ़त के साथ ₹1,58,340 प्रति किलोग्राम पर पहुंच गया। भारत के विभिन्न शहरों में सोने-चांदी के खुदरा भावों में स्थानीय करों और ज्वैलर्स एसोसिएशन के आधार पर थोड़ा अंतर देखने को मिलता है।.1 December Rule Changes: 1 तारीख से बदल रहे हैं आपकी जेब से जुड़े नियम, क्रेडिट कार्ड से NPS तक होगा सीधा असर.चांदी की छलांग ने सोने को छोड़ा पीछेघरेलू वायदा बाजार में शुक्रवार, 27 नवंबर को कारोबार के दौरान चांदी ने जबरदस्त तेजी दिखाई।
+
+मल्टी कमोडिटी एक्सचेंज (MCX) पर दिसंबर एक्सपायरी वाली चांदी 4.4 फीसदी उछलकर 1,52,322 रुपये प्रति किलोग्राम पर बंद हुई। इसके मुकाबले सोने में 2.4 फीसदी की बढ़त दर्ज की गई और दिसंबर वायदा भाव 1,25,198 रुपये प्रति 10 ग्राम तक पहुंच गया।अंतरराष्ट्रीय बाजार में भी तेजी का यही रुख देखने को मिला।
+
+पिछले सप्ताह 3 फीसदी से अधिक की बढ़त हासिल करने के बाद सोने की हाजिर कीमत में करीब 1 फीसदी का इजाफा हुआ। इसका भाव बढ़कर 3,690 डॉलर प्रति औंस हो गया। चांदी की कीमतों में भी लगभग 1 फीसदी की मजबूती दर्ज की गई।.देश के बड़े शहरों में 30 नवंबर को क्या है चांदी का भाव.24 कैरेट और 22 कैरेट सोने का भाव कितना?Bullion.co.in के उपलब्ध आंकड़ों के मुताबिक, भारतीय बाजार में 24 कैरेट सोने की कीमत 1,27,520 रुपये प्रति 10 ग्राम पर पहुंच गई है।
+
+वहीं, 22 कैरेट सोने का भाव 1,16,893 रुपये प्रति 10 ग्राम दर्ज किया गया।चांदी की कीमत 1,56,170 रुपये प्रति किलोग्राम रही। जबकि 925 स्टर्लिंग चांदी का भाव 1,44,457 रुपये प्रति किलोग्राम दर्ज किया गया।.देश के बड़े शहरों में 30 नवंबर को क्या है सोने का भाव.8th Pay Commission: अगर 8वें वेतन आयोग में हुई देरी, तो क्या घट जाएगा आपका एरियर?
+
+जानें क्या कहता है नियम.आगे किस दिशा में जाएंगे सोने-चांदी के दाम?सोने और चांदी की कीमतों में उतार-चढ़ाव आने वाले दिनों में बुलियन बाजार की चाल कई अहम संकेतकों पर निर्भर करेगी। अमेरिका के फेड की ब्याज दर नीति, डॉलर की मजबूती, ट्रेजरी यील्ड और चीन-भारत में खरीदारी का स्तर कीमतों को प्रभावित कर सकता है।
+
+शादी-विवाह के सीजन में भारतीय बाजार की मांग सोने को अतिरिक्त सहारा दे सकती है। वहीं, वैश्विक निवेशकों की खरीदारी और औद्योगिक मांग चांदी की दिशा तय करने में अहम होगी। ऐसे में निवेशकों और खरीदारों की नजर अब बाजार के अगले रुझान पर टिकी रहेगी।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-today-30-november-2026-city-wise-gold-silver-rates-ags10)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold-Silver Price: सोने-चांदी की कीमतों में फिर आया उछाल, जानिए 30 नवंबर को प्रमुख शहरों का भाव - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 354,
+    title: `The Best Cyber Monday Laptop Deals, According to Our Expert - WIRED`,
+    slug: `the-best-cyber-monday-laptop-deals-according-to-our-expert-wired-2026`,
+    original_title: `The Best Cyber Monday Laptop Deals, According to Our Expert - WIRED`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:54:48Z`,
+    updated_at: `2026-11-30T15:54:48Z`,
+    source_name: `WIRED`,
+    source_url: `https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/`,
+    source_courtesy: `Source: WIRED`,
+    image_url: `/images/articles/the-best-cyber-monday-laptop-deals-according-to-our-expert-wired-2026.webp`,
+    image_alt: `The Best Cyber Monday Laptop Deals, According to Our Expert - WIRED`,
+    image_courtesy: `Image: WIRED (External Source Attribution)`,
+    image_photographer: `WIRED`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Want more deals? Check out our guide to the Absolute Best Cyber Monday Deals, the Best Cyber Monday TV Deals, Best Cyber Monday MacBook Deals, and the Best Tech Deals. We're also running a Cyber Monday liveblog on the best deals we're findi`,
+    content: `Want more deals? Check out our guide to the Absolute Best Cyber Monday Deals, the Best Cyber Monday TV Deals, Best Cyber Monday MacBook Deals, and the Best Tech Deals. We're also running a Cyber Monday liveblog on the best deals we're finding as we transition into the week. Updated November 30, 2026: I've checked prices and removed dead deals.
+
+MacBook Air 13-Inch for $999 ($300 Off)
+Back in June, Apple raised the price of the MacBook Air to $1,299. It felt inevitable, but as a laptop reviewer, it still crushed my spirits. The M5 MacBook Air is the laptop most people should buy, but at $1,299, I knew it was a stretch for most budgets.
+
+That’s what makes this Amazon discount feel so impactful. It brings the MacBook Air down to $999, making it the first time it’s been close to its original price since June. MacBook Neo for $600 ($100 Off)
+The MacBook Neo is already cheap, so Apple has no incentive to cut the price—even though the laptop has been out for seven months.
+
+But finally, the MacBook Neo’s price has dropped by $100, bringing it down to $599. That’s a great deal, especially if you’re looking for an affordable laptop that feels premium, with a metal chassis and quality display. The 8 GB of RAM is limiting, but if your needs aren’t overly heavy, the MacBook Neo should do the trick—especially at this price.
+
+A Great 15-Inch Laptop for $600 ($300 Off)
+These days, you’ll be hard-pressed to find a laptop under $1,000 without major compromises. That’s even more uncommon for a laptop with a larger screen. But the IdeaPad Slim 5x is just that. It’s a 15-inch laptop with great performance, long-lasting battery life, lots of ports, a solid trackpad, and a high-resolution OLED screen.
+
+It even comes packed to the brim with 16 GB of RAM and 512 GB of storage. It’s not as thin as the 15-inch MacBook Air, but it’s hundreds of dollars cheaper. The even bigger deal is on Lenovo's base model. While it has a more basic display (with a 1920 x 1200 resolution), the specs are otherwise identical.
+
+The fact that you get 16 GB of RAM and 512 GB of storage at that price (without sacrificing the quality of the trackpad) makes this one of the very best deal in laptops for Cyber Monday. HP OmniBook 5 14 for $650 ($500 Off)
+With the MacBook Neo selling for $600, you might look at something like the HP OmniBook 5 with suspicion.
+
+Even on sale for $750, being $100 more than the MacBook Neo doesn’t seem like a great position for an entry-level Windows laptop. And while this laptop is often on sale, this is $50 cheaper than I’ve seen it over the past few weeks. Act fast, because this deal change, as I've already seen the price fluctuate over the past few days.
+
+But the HP OmniBook 5 is a special device, with its OLED display, very thin chassis, and 16 GB of RAM. It very much looks like a laptop that should cost hundreds more. Battery life is great, too, thanks to the Snapdragon X chip inside. The main downfall of the laptop is the touchpad, which feels clumsy to use.
+
+The 16 GB of RAM is still the main selling point here, though the Lenovo IdeaPad Slim 5x has a better touchpad and ultimately is the better deal right now. Microsoft Surface Laptop for $900 ($470 Off)
+It might be well over two years old, but I still recommend the 2024 Surface Laptop—when its at the right price.
+
+It's is down to $900 right now, which is a good deal for the specs, performance, and battery life you'll get. You’re limited to the blue color option (also known as Sapphire), but it’s the best price I’ve seen on this laptop so far this year. My favorite feature of the Surface Laptop will always be the 3:2 aspect ratio screen, which gives the display a taller shape for more vertical space to work with.
+
+There is a newer version that uses the Snapdragon X2 Plus/Elite chips, but I find it quite expensive. The IdeaPad Slim 5x listed above is the better option if you’re OK with a larger device, since it uses those next-generation Snapdragon chips and twice the storage. But if you’re sold on the Surface Laptop's more premium design, this is the one to get.
+
+MacBook Pro (M6) for $1,749 ($250 Off)
+The base 14-inch MacBook Pro has always sat awkwardly in the middle of the lineup. The MacBook Air is much cheaper despite having similar performance. It's true that the M6 chip hasn't come to the MacBook Air yet, it's not a large enough performance gap to be noticeable for what these laptops are designed for.
+
+On the other hand, if you really want Pro-level performance for running specific heavy applications, you should upgrade to the M5 Pro or M5 Max configurations anyways. However, when it's at the right price, it helps. Despite coming out just last month, the M6 MacBook Pro is already being discounted down to $1,749.
+
+And while I still think most people should opt for the MacBook Air, if you really want the brighter Mini-LED screen or extra ports, this is likely the best time to buy it. Unfortunately, the latest and greatest OLED MacBook Pros are not on sale for Cyber Monday. Microsoft Surface Laptop Ultra for $2,555 ($50 Off)
+$50 might not sound like much of a deal.
+
+But when it's the first discount on a brand new machine in a completely new class of Windows laptop, it feels worth mentioning. The Surface Laptop Ultra uses one of Nvidia's new RTX Spark chips, which gives it the power to rival the on-device AI performance of the MacBook Pro. Because it uses unified memory, the Surface Laptop Ultra is able to throw all that RAM toward the GPU when you need to speed up AI tasks.
+
+HP, Lenovo, and Dell also have their RTX Spark laptops, but Microsoft's is the cheapest (and arguably, the most attractive). Power up with unlimited access to WIRED. Get best-in-class reporting and exclusive subscriber content that’s too important to ignore. Subscribe Today.
+
+---
+
+**Original Source:** [WIRED](https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/)`,
+    title_en: `The Best Cyber Monday Laptop Deals, According to Our Expert - WIRED`,
+    summary_en: `Want more deals? Check out our guide to the Absolute Best Cyber Monday Deals, the Best Cyber Monday TV Deals, Best Cyber Monday MacBook Deals, and the Best Tech Deals. We're also running a Cyber Monday liveblog on the best deals we're findi`,
+    content_en: `Want more deals? Check out our guide to the Absolute Best Cyber Monday Deals, the Best Cyber Monday TV Deals, Best Cyber Monday MacBook Deals, and the Best Tech Deals. We're also running a Cyber Monday liveblog on the best deals we're finding as we transition into the week. Updated November 30, 2026: I've checked prices and removed dead deals.
+
+MacBook Air 13-Inch for $999 ($300 Off)
+Back in June, Apple raised the price of the MacBook Air to $1,299. It felt inevitable, but as a laptop reviewer, it still crushed my spirits. The M5 MacBook Air is the laptop most people should buy, but at $1,299, I knew it was a stretch for most budgets.
+
+That’s what makes this Amazon discount feel so impactful. It brings the MacBook Air down to $999, making it the first time it’s been close to its original price since June. MacBook Neo for $600 ($100 Off)
+The MacBook Neo is already cheap, so Apple has no incentive to cut the price—even though the laptop has been out for seven months.
+
+But finally, the MacBook Neo’s price has dropped by $100, bringing it down to $599. That’s a great deal, especially if you’re looking for an affordable laptop that feels premium, with a metal chassis and quality display. The 8 GB of RAM is limiting, but if your needs aren’t overly heavy, the MacBook Neo should do the trick—especially at this price.
+
+A Great 15-Inch Laptop for $600 ($300 Off)
+These days, you’ll be hard-pressed to find a laptop under $1,000 without major compromises. That’s even more uncommon for a laptop with a larger screen. But the IdeaPad Slim 5x is just that. It’s a 15-inch laptop with great performance, long-lasting battery life, lots of ports, a solid trackpad, and a high-resolution OLED screen.
+
+It even comes packed to the brim with 16 GB of RAM and 512 GB of storage. It’s not as thin as the 15-inch MacBook Air, but it’s hundreds of dollars cheaper. The even bigger deal is on Lenovo's base model. While it has a more basic display (with a 1920 x 1200 resolution), the specs are otherwise identical.
+
+The fact that you get 16 GB of RAM and 512 GB of storage at that price (without sacrificing the quality of the trackpad) makes this one of the very best deal in laptops for Cyber Monday. HP OmniBook 5 14 for $650 ($500 Off)
+With the MacBook Neo selling for $600, you might look at something like the HP OmniBook 5 with suspicion.
+
+Even on sale for $750, being $100 more than the MacBook Neo doesn’t seem like a great position for an entry-level Windows laptop. And while this laptop is often on sale, this is $50 cheaper than I’ve seen it over the past few weeks. Act fast, because this deal change, as I've already seen the price fluctuate over the past few days.
+
+But the HP OmniBook 5 is a special device, with its OLED display, very thin chassis, and 16 GB of RAM. It very much looks like a laptop that should cost hundreds more. Battery life is great, too, thanks to the Snapdragon X chip inside. The main downfall of the laptop is the touchpad, which feels clumsy to use.
+
+The 16 GB of RAM is still the main selling point here, though the Lenovo IdeaPad Slim 5x has a better touchpad and ultimately is the better deal right now. Microsoft Surface Laptop for $900 ($470 Off)
+It might be well over two years old, but I still recommend the 2024 Surface Laptop—when its at the right price.
+
+It's is down to $900 right now, which is a good deal for the specs, performance, and battery life you'll get. You’re limited to the blue color option (also known as Sapphire), but it’s the best price I’ve seen on this laptop so far this year. My favorite feature of the Surface Laptop will always be the 3:2 aspect ratio screen, which gives the display a taller shape for more vertical space to work with.
+
+There is a newer version that uses the Snapdragon X2 Plus/Elite chips, but I find it quite expensive. The IdeaPad Slim 5x listed above is the better option if you’re OK with a larger device, since it uses those next-generation Snapdragon chips and twice the storage. But if you’re sold on the Surface Laptop's more premium design, this is the one to get.
+
+MacBook Pro (M6) for $1,749 ($250 Off)
+The base 14-inch MacBook Pro has always sat awkwardly in the middle of the lineup. The MacBook Air is much cheaper despite having similar performance. It's true that the M6 chip hasn't come to the MacBook Air yet, it's not a large enough performance gap to be noticeable for what these laptops are designed for.
+
+On the other hand, if you really want Pro-level performance for running specific heavy applications, you should upgrade to the M5 Pro or M5 Max configurations anyways. However, when it's at the right price, it helps. Despite coming out just last month, the M6 MacBook Pro is already being discounted down to $1,749.
+
+And while I still think most people should opt for the MacBook Air, if you really want the brighter Mini-LED screen or extra ports, this is likely the best time to buy it. Unfortunately, the latest and greatest OLED MacBook Pros are not on sale for Cyber Monday. Microsoft Surface Laptop Ultra for $2,555 ($50 Off)
+$50 might not sound like much of a deal.
+
+But when it's the first discount on a brand new machine in a completely new class of Windows laptop, it feels worth mentioning. The Surface Laptop Ultra uses one of Nvidia's new RTX Spark chips, which gives it the power to rival the on-device AI performance of the MacBook Pro. Because it uses unified memory, the Surface Laptop Ultra is able to throw all that RAM toward the GPU when you need to speed up AI tasks.
+
+HP, Lenovo, and Dell also have their RTX Spark laptops, but Microsoft's is the cheapest (and arguably, the most attractive). Power up with unlimited access to WIRED. Get best-in-class reporting and exclusive subscriber content that’s too important to ignore. Subscribe Today.
+
+---
+
+**Original Source:** [WIRED](https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to WIRED.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for The Best Cyber Monday Laptop Deals, According to Our Expert - WIRED.`,
+    primary_source: `WIRED`,
+  },
+  {
+    id: 355,
+    title: `Apple ने लॉन्च किए 5 RED प्रोडक्ट, ₹7,500 से शुरू कीमत, खरीदने से HIV/AIDS के मरीजों को मिलेगी मदद - AajTak`,
+    slug: `apple-5-red-7500-hivaids-aajtak-2026`,
+    original_title: `Apple ने लॉन्च किए 5 RED प्रोडक्ट, ₹7,500 से शुरू कीमत, खरीदने से HIV/AIDS के मरीजों को मिलेगी मदद - AajTak`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:54:54Z`,
+    updated_at: `2026-11-30T15:54:54Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/technology/tech-news/story/apple-red-products-india-price-watch-airpods-homepod-ttecm-dskc-2710876-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0d8d2692a1c-apples-five-new-red-products-mark-20-years-of-its-partnership-with-aids-programmes-300054200.jpg`,
+    image_alt: `Apple ने लॉन्च किए 5 RED प्रोडक्ट, ₹7,500 से शुरू कीमत, खरीदने से HIV/AIDS के मरीजों को मिलेगी मदद - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Apple के प्रोडक्ट्स पसंद हैं और लाल रंग भी पसंद है तो कंपनी की नई RED सीरीज लॉन्च हो चुकी है. ऐपल ने भारत में पांच खास प्रोडक्ट लॉन्च किए हैं. इनमें Apple Watch, AirPods, AirTag और HomePod जैसे डिवाइस शामिल हैं. इनकी शुरुआती कीमत 7,500 रुपय`,
+    content: `Apple के प्रोडक्ट्स पसंद हैं और लाल रंग भी पसंद है तो कंपनी की नई RED सीरीज लॉन्च हो चुकी है. ऐपल ने भारत में पांच खास प्रोडक्ट लॉन्च किए हैं. इनमें Apple Watch, AirPods, AirTag और HomePod जैसे डिवाइस शामिल हैं. इनकी शुरुआती कीमत 7,500 रुपये है, जबकि सबसे महंगा प्रोडक्ट 99,900 रुपये का है.
+
+लेकिन RED सीरीज का मामला सिर्फ नए रंग और डिजाइन का नहीं है. इन प्रोडक्ट्स की बिक्री से मिलने वाली रकम का एक हिस्सा HIV/AIDS के खिलाफ चल रहे वैश्विक अभियान को दिया जाएगा. कंपनी काफी पहले से ऐसा करती आई है. हालांकि बीच में RED सीरीज के प्रोडक्ट्स लॉन्च नही हुए थे. और पढ़ेंयह लॉन्च ऐसे समय हुआ है जब Apple और (RED) की साझेदारी को 20 साल पूरे हो रहे हैं.
+
+कंपनी का दावा है कि 2006 से अब तक इस साझेदारी के जरिए 250 मिलियन डॉलर से ज्यादा की रकम जुटाई जा चुकी है. यह पैसा HIV की जांच, बचाव और इलाज से जुड़ी स्वास्थ्य सेवाओं पर खर्च किया गया है. ऐसे में ऐपल की नई RED सीरीज टेक्नोलॉजी और सामाजिक जिम्मेदारी को एक साथ जोड़ने की कोशिश है.Apple ने कौन से 5 RED प्रोडक्ट लॉन्च किए और कितनी है कीमत?Apple की नई RED सीरीज में पांच प्रोडक्ट शामिल हैं.
+
+खास बात यह है कि सभी डिवाइस पूरी तरह लाल रंग के नहीं हैं. कुछ में लाल रंग का इस्तेमाल डिजाइन के तौर पर किया गया है, जबकि कुछ के साथ खास RED एक्सेसरीज दी जा रही हैं. Advertisement        1. Apple AirTag RED: कीमत 7,500 रुपयेइस सीरीज का सबसे सस्ता प्रोडक्ट AirTag है. Apple ने इसके पीछे (RED) की खास नक्काशी दी है.
+
+इसके साथ लाल रंग की FineWoven Key Ring भी मिलती है. AirTag की मदद से यूजर अपनी चाबियां, बैग और दूसरी जरूरी चीजों को Apple के Find My नेटवर्क के जरिए ट्रैक कर सकते हैं.2. HomePod mini 2 RED: कीमत 18,900 रुपयेइस बार HomePod mini 2 को पूरी तरह लाल रंग के मेश फैब्रिक में पेश किया गया है.
+
+इसके साथ मैचिंग लाल पावर केबल भी मिलती है. यह Apple का स्मार्ट स्पीकर है, जिसका इस्तेमाल म्यूजिक सुनने और स्मार्ट होम कंट्रोल करने के लिए किया जा सकता है. इसमें Siri का सपोर्ट भी है. Apple के मुताबिक, इसके नए AI फीचर्स भविष्य के सॉफ्टवेयर अपडेट के जरिए उपलब्ध होंगे.3. AirPods Pro 3 RED: कीमत 29,900 रुपये से शुरूAirPods Pro 3 के इस खास वर्जन में चार्जिंग केस के पीछे RED की नक्काशी दी गई है.
+
+इसके साथ लाल रंग की Wrist Strap भी मिलती है. बाकी डिजाइन और फीचर्स सामान्य AirPods Pro 3 जैसे ही हैं. इनमें एक्टिव नॉइज कैंसिलेशन, हार्ट रेट सेंसर, Live Translation और Siri का सपोर्ट मिलता है. Advertisement        4. AirPods Max 2 RED: कीमत 74,900 रुपयेApple के प्रीमियम ओवर-ईयर हेडफोन AirPods Max 2 को इस बार सिल्वर फिनिश के साथ लाल रंग के एक्सेंट दिए गए हैं.
+
+यानी यह पूरी तरह लाल हेडफोन नहीं है. इसमें H2 चिप और एक्टिव नॉइज कैंसिलेशन जैसे फीचर्स मिलते हैं. कंपनी का फोकस इसके डिजाइन के साथ प्रीमियम ऑडियो अनुभव पर भी है.5. Apple Watch Series 12 RED: कीमत 99,900 रुपये से शुरूइस सीरीज का सबसे महंगा प्रोडक्ट Apple Watch Series 12 है. इसमें नेचुरल टाइटेनियम केस के साथ खास RED नक्काशी दी गई है.
+
+इसके साथ कस्टम लाल Sport Band मिलता है. यह वॉच 42mm और 46mm दोनों साइज में उपलब्ध है. इसमें S11 चिप और नया Health Sensing System दिया गया है. कंपनी के मुताबिक, इसमें हार्ट रेट और HRV ट्रैकिंग के साथ Readiness Score जैसे फीचर्स भी मिलते हैं.क्या RED प्रोडक्ट खरीदने से सच में किसी की मदद होगी?यही इस पूरी सीरीज की सबसे खास बात है.
+
+ऐपल की (RED) के साथ साझेदारी सिर्फ एक मार्केटिंग कैंपेन नहीं है. इसका मकसद प्रोडक्ट की बिक्री से मिलने वाली रकम के एक हिस्से को स्वास्थ्य सेवाओं के लिए इस्तेमाल करना है.ऐपल के मुताबिक, RED सीरीज के हर प्रोडक्ट की बिक्री से मिलने वाली रकम का एक हिस्सा ग्लोबल फंड को दिया जाएगा. यह संगठन दुनिया के उन इलाकों में स्वास्थ्य सेवाएं पहुंचाने का काम करता है, जहां HIV/AIDS की जांच और इलाज की सुविधाएं सीमित हैं.
+
+खासतौर पर अफ्रीका के सब-सहारा क्षेत्र में इसके कई कार्यक्रम चल रहे हैं. Advertisement        ऐपल का दावा है कि 2006 से अब तक उसके योगदान से 22.5 करोड़ लोगों को HIV टेस्टिंग सेवाओं तक पहुंच मिली है. इसके अलावा 4.6 करोड़ युवाओं को HIV से बचाव से जुड़ी सेवाएं मिली हैं. कंपनी का यह भी कहना है कि उसके सहयोग से HIV पॉजिटिव करीब 60 लाख माताओं को अपने बच्चों में संक्रमण पहुंचने से रोकने में मदद मिली है.हालांकि, ऐपल ने हर प्रोडक्ट की बिक्री पर दान की जाने वाली कोई तय रकम या प्रतिशत सार्वजनिक नहीं किया है.
+
+इसलिए यह कहना सही नहीं होगा कि हर खरीदारी से कितने रुपये सीधे इस अभियान में जाएंगे.World AIDS Day के लिए ऐपल ने बनाया खास प्लानApple ने इस अभियान को सिर्फ हार्डवेयर तक सीमित नहीं रखा है. World AIDS Day के मौके पर कंपनी अपने अलग-अलग प्लेटफॉर्म के जरिए भी लोगों को HIV/AIDS के बारे में जागरूक करने की तैयारी कर रही है.ऐपल म्यूजिक पर एल्टम जॉन के शो रॉकेट आवर का खास एपिसोड उपलब्ध कराया जा रहा है.
+
+इसमें World AIDS Day के महत्व और इस अभियान से जुड़ी बातचीत होगी. ऐपल टीवी पर भी ऐसे शो और फिल्में दिखाई जाएंगी जो HIV/AIDS के खिलाफ जागरूकता और लोगों के संघर्ष को सामने लाती हैं.कंपनी ने 30 नवंबर से 4 दिसंबर तक Apple Pay से की जाने वाली कुछ खरीदारी पर Global Fund को 5 डॉलर देने की भी घोषणा की है.
+
+यह ऑफर Apple.com, Apple Store ऐप और Apple Store पर खरीदारी करने वालों के लिए घोषित किया गया है. इसकी शर्तें और बाजार के हिसाब से उपलब्धता अलग हो सकती है. Advertisement        भारत में कब से खरीद पाएंगे ये RED प्रोडक्ट?ऐपल के मुताबिक, भारत में इन पांचों प्रोडक्ट की ऑनलाइन बुकिंग 30 नवंबर से Apple की वेबसाइट और Apple Store ऐप पर शुरू हो गई है.
+
+वहीं, 1 दिसंबर से ये ऐपल स्टोर और अधिकृत रिटेलर्स के यहां उपलब्ध होंगे.कीमत की बात करें तो 7,500 रुपये वाला AirTag इस सीरीज का सबसे किफायती विकल्प है. वहीं 99,900 रुपये की शुरुआती कीमत वाली Apple Watch Series 12 सबसे महंगी है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-news/story/apple-red-products-india-price-watch-airpods-homepod-ttecm-dskc-2710876-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Apple ने लॉन्च किए 5 RED प्रोडक्ट, ₹7,500 से शुरू कीमत, खरीदने से HIV/AIDS के मरीजों को मिलेगी मदद - AajTak`,
+    summary_hi: `Apple के प्रोडक्ट्स पसंद हैं और लाल रंग भी पसंद है तो कंपनी की नई RED सीरीज लॉन्च हो चुकी है. ऐपल ने भारत में पांच खास प्रोडक्ट लॉन्च किए हैं. इनमें Apple Watch, AirPods, AirTag और HomePod जैसे डिवाइस शामिल हैं. इनकी शुरुआती कीमत 7,500 रुपय`,
+    content_hi: `Apple के प्रोडक्ट्स पसंद हैं और लाल रंग भी पसंद है तो कंपनी की नई RED सीरीज लॉन्च हो चुकी है. ऐपल ने भारत में पांच खास प्रोडक्ट लॉन्च किए हैं. इनमें Apple Watch, AirPods, AirTag और HomePod जैसे डिवाइस शामिल हैं. इनकी शुरुआती कीमत 7,500 रुपये है, जबकि सबसे महंगा प्रोडक्ट 99,900 रुपये का है.
+
+लेकिन RED सीरीज का मामला सिर्फ नए रंग और डिजाइन का नहीं है. इन प्रोडक्ट्स की बिक्री से मिलने वाली रकम का एक हिस्सा HIV/AIDS के खिलाफ चल रहे वैश्विक अभियान को दिया जाएगा. कंपनी काफी पहले से ऐसा करती आई है. हालांकि बीच में RED सीरीज के प्रोडक्ट्स लॉन्च नही हुए थे. और पढ़ेंयह लॉन्च ऐसे समय हुआ है जब Apple और (RED) की साझेदारी को 20 साल पूरे हो रहे हैं.
+
+कंपनी का दावा है कि 2006 से अब तक इस साझेदारी के जरिए 250 मिलियन डॉलर से ज्यादा की रकम जुटाई जा चुकी है. यह पैसा HIV की जांच, बचाव और इलाज से जुड़ी स्वास्थ्य सेवाओं पर खर्च किया गया है. ऐसे में ऐपल की नई RED सीरीज टेक्नोलॉजी और सामाजिक जिम्मेदारी को एक साथ जोड़ने की कोशिश है.Apple ने कौन से 5 RED प्रोडक्ट लॉन्च किए और कितनी है कीमत?Apple की नई RED सीरीज में पांच प्रोडक्ट शामिल हैं.
+
+खास बात यह है कि सभी डिवाइस पूरी तरह लाल रंग के नहीं हैं. कुछ में लाल रंग का इस्तेमाल डिजाइन के तौर पर किया गया है, जबकि कुछ के साथ खास RED एक्सेसरीज दी जा रही हैं. Advertisement        1. Apple AirTag RED: कीमत 7,500 रुपयेइस सीरीज का सबसे सस्ता प्रोडक्ट AirTag है. Apple ने इसके पीछे (RED) की खास नक्काशी दी है.
+
+इसके साथ लाल रंग की FineWoven Key Ring भी मिलती है. AirTag की मदद से यूजर अपनी चाबियां, बैग और दूसरी जरूरी चीजों को Apple के Find My नेटवर्क के जरिए ट्रैक कर सकते हैं.2. HomePod mini 2 RED: कीमत 18,900 रुपयेइस बार HomePod mini 2 को पूरी तरह लाल रंग के मेश फैब्रिक में पेश किया गया है.
+
+इसके साथ मैचिंग लाल पावर केबल भी मिलती है. यह Apple का स्मार्ट स्पीकर है, जिसका इस्तेमाल म्यूजिक सुनने और स्मार्ट होम कंट्रोल करने के लिए किया जा सकता है. इसमें Siri का सपोर्ट भी है. Apple के मुताबिक, इसके नए AI फीचर्स भविष्य के सॉफ्टवेयर अपडेट के जरिए उपलब्ध होंगे.3. AirPods Pro 3 RED: कीमत 29,900 रुपये से शुरूAirPods Pro 3 के इस खास वर्जन में चार्जिंग केस के पीछे RED की नक्काशी दी गई है.
+
+इसके साथ लाल रंग की Wrist Strap भी मिलती है. बाकी डिजाइन और फीचर्स सामान्य AirPods Pro 3 जैसे ही हैं. इनमें एक्टिव नॉइज कैंसिलेशन, हार्ट रेट सेंसर, Live Translation और Siri का सपोर्ट मिलता है. Advertisement        4. AirPods Max 2 RED: कीमत 74,900 रुपयेApple के प्रीमियम ओवर-ईयर हेडफोन AirPods Max 2 को इस बार सिल्वर फिनिश के साथ लाल रंग के एक्सेंट दिए गए हैं.
+
+यानी यह पूरी तरह लाल हेडफोन नहीं है. इसमें H2 चिप और एक्टिव नॉइज कैंसिलेशन जैसे फीचर्स मिलते हैं. कंपनी का फोकस इसके डिजाइन के साथ प्रीमियम ऑडियो अनुभव पर भी है.5. Apple Watch Series 12 RED: कीमत 99,900 रुपये से शुरूइस सीरीज का सबसे महंगा प्रोडक्ट Apple Watch Series 12 है. इसमें नेचुरल टाइटेनियम केस के साथ खास RED नक्काशी दी गई है.
+
+इसके साथ कस्टम लाल Sport Band मिलता है. यह वॉच 42mm और 46mm दोनों साइज में उपलब्ध है. इसमें S11 चिप और नया Health Sensing System दिया गया है. कंपनी के मुताबिक, इसमें हार्ट रेट और HRV ट्रैकिंग के साथ Readiness Score जैसे फीचर्स भी मिलते हैं.क्या RED प्रोडक्ट खरीदने से सच में किसी की मदद होगी?यही इस पूरी सीरीज की सबसे खास बात है.
+
+ऐपल की (RED) के साथ साझेदारी सिर्फ एक मार्केटिंग कैंपेन नहीं है. इसका मकसद प्रोडक्ट की बिक्री से मिलने वाली रकम के एक हिस्से को स्वास्थ्य सेवाओं के लिए इस्तेमाल करना है.ऐपल के मुताबिक, RED सीरीज के हर प्रोडक्ट की बिक्री से मिलने वाली रकम का एक हिस्सा ग्लोबल फंड को दिया जाएगा. यह संगठन दुनिया के उन इलाकों में स्वास्थ्य सेवाएं पहुंचाने का काम करता है, जहां HIV/AIDS की जांच और इलाज की सुविधाएं सीमित हैं.
+
+खासतौर पर अफ्रीका के सब-सहारा क्षेत्र में इसके कई कार्यक्रम चल रहे हैं. Advertisement        ऐपल का दावा है कि 2006 से अब तक उसके योगदान से 22.5 करोड़ लोगों को HIV टेस्टिंग सेवाओं तक पहुंच मिली है. इसके अलावा 4.6 करोड़ युवाओं को HIV से बचाव से जुड़ी सेवाएं मिली हैं. कंपनी का यह भी कहना है कि उसके सहयोग से HIV पॉजिटिव करीब 60 लाख माताओं को अपने बच्चों में संक्रमण पहुंचने से रोकने में मदद मिली है.हालांकि, ऐपल ने हर प्रोडक्ट की बिक्री पर दान की जाने वाली कोई तय रकम या प्रतिशत सार्वजनिक नहीं किया है.
+
+इसलिए यह कहना सही नहीं होगा कि हर खरीदारी से कितने रुपये सीधे इस अभियान में जाएंगे.World AIDS Day के लिए ऐपल ने बनाया खास प्लानApple ने इस अभियान को सिर्फ हार्डवेयर तक सीमित नहीं रखा है. World AIDS Day के मौके पर कंपनी अपने अलग-अलग प्लेटफॉर्म के जरिए भी लोगों को HIV/AIDS के बारे में जागरूक करने की तैयारी कर रही है.ऐपल म्यूजिक पर एल्टम जॉन के शो रॉकेट आवर का खास एपिसोड उपलब्ध कराया जा रहा है.
+
+इसमें World AIDS Day के महत्व और इस अभियान से जुड़ी बातचीत होगी. ऐपल टीवी पर भी ऐसे शो और फिल्में दिखाई जाएंगी जो HIV/AIDS के खिलाफ जागरूकता और लोगों के संघर्ष को सामने लाती हैं.कंपनी ने 30 नवंबर से 4 दिसंबर तक Apple Pay से की जाने वाली कुछ खरीदारी पर Global Fund को 5 डॉलर देने की भी घोषणा की है.
+
+यह ऑफर Apple.com, Apple Store ऐप और Apple Store पर खरीदारी करने वालों के लिए घोषित किया गया है. इसकी शर्तें और बाजार के हिसाब से उपलब्धता अलग हो सकती है. Advertisement        भारत में कब से खरीद पाएंगे ये RED प्रोडक्ट?ऐपल के मुताबिक, भारत में इन पांचों प्रोडक्ट की ऑनलाइन बुकिंग 30 नवंबर से Apple की वेबसाइट और Apple Store ऐप पर शुरू हो गई है.
+
+वहीं, 1 दिसंबर से ये ऐपल स्टोर और अधिकृत रिटेलर्स के यहां उपलब्ध होंगे.कीमत की बात करें तो 7,500 रुपये वाला AirTag इस सीरीज का सबसे किफायती विकल्प है. वहीं 99,900 रुपये की शुरुआती कीमत वाली Apple Watch Series 12 सबसे महंगी है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-news/story/apple-red-products-india-price-watch-airpods-homepod-ttecm-dskc-2710876-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Apple ने लॉन्च किए 5 RED प्रोडक्ट, ₹7,500 से शुरू कीमत, खरीदने से HIV/AIDS के मरीजों को मिलेगी मदद - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 356,
+    title: `Ex-Philippine leader Duterte pleads not guilty at ICC trial - Al Jazeera`,
+    slug: `ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial-al-jazeera-2026`,
+    original_title: `Ex-Philippine leader Duterte pleads not guilty at ICC trial - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:54:55Z`,
+    updated_at: `2026-11-30T15:54:55Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial-al-jazeera-2026.webp`,
+    image_alt: `Ex-Philippine leader Duterte pleads not guilty at ICC trial - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `The former president is accused of orchestrating years-long ‘war on drugs’ that rights groups say killed 30,000 people.`,
+    content: `The former president is accused of orchestrating years-long ‘war on drugs’ that rights groups say killed 30,000 people.
+
+Former Philippine President Rodrigo Duterte has pleaded not guilty to three counts of murder or attempted murder as his trial begins at the International Criminal Court (ICC).
+
+Duterte, 81, appeared in The Hague courtroom on Monday, where he faces charges of crimes against humanity for the deadly “ war on drugs ” campaign that led to the killings of thousands.
+
+The ex-president is accused of creating, funding and arming death squads that targeted drug users and dealers. Rights groups estimate as many as 30,000 people were killed, while Philippine law enforcement agencies have acknowledged just 6,252 deaths.
+
+The ICC prosecutors are expected to outline charges relating to more than 80 alleged murders between 2013 and 2018, when Duterte was mayor of the southern city of Davao, and later as president from 2016 to 2022.
+
+Outside the court, crowds of both Duterte supporters and opponents from the Philippines gathered ahead of the hearings.
+
+One group chanted “bring him home”, while the other displayed a banner saying: “Hold Duterte accountable now!”
+
+Duterte has denied that there was an official campaign to kill addicts and dealers. But his public comments frequently called for violence against civilians, and he advised police to use lethal force if their lives were threatened.
+
+“If you know of any addicts, go ahead and kill them yourself, as getting their parents to do it would be too painful,” Duterte told residents of a Manila slum shortly after being sworn in as president in June 2016.
+
+He later compared the campaign with the Nazis’ mass murder of Jews, while enormously downplaying the number of people killed in the Holocaust.
+
+“Hitler massacred three million Jews,” he said. “Now there are three million drug addicts. I’d be happy to slaughter them.”
+
+Duterte was arrested and transferred to The Hague-based court in March 2025.
+
+The ICC ruled last month that he was mentally fit to stand trial after Duterte’s legal team tried to get the case thrown out on medical grounds.
+
+Duterte is the first Asian ex-leader to be arrested by the court, and only the second former national leader to appear before the ICC for crimes allegedly committed while in power, after Laurent Gbagbo of Ivory Coast, who was acquitted in 2019.
+
+“It’s the trial of a century for the ICC and for the victims in the Philippines who thought they’d never see the light of justice,” political analyst and Philippine Daily Inquirer columnist Richard Heydarian told Al Jazeera. “Now finally they have a shot at it.”
+
+Still, Duterte has continued to enjoy broad support at home: President Ferdinand Marcos Jr has not offered a “convincing narrative” over why he turned over Duterte to the ICC, Heydarian said, while online, pro-Duterte disinformation networks have portrayed him as the victim of kidnapping by the court.
+
+The case has also begun during a troubling time for the ICC. United States President Donald Trump’s administration sanctioned the court last month, a move that may imperil its ability to function.
+
+The Philippines withdrew from the court in 2019 under Duterte, but the ICC still has jurisdiction over alleged crimes before the withdrawal took effect.
+
+The trial is expected to last into next year, with a verdict from the three judges on the bench unlikely before 2028.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial)`,
+    title_en: `Ex-Philippine leader Duterte pleads not guilty at ICC trial - Al Jazeera`,
+    summary_en: `The former president is accused of orchestrating years-long ‘war on drugs’ that rights groups say killed 30,000 people.`,
+    content_en: `The former president is accused of orchestrating years-long ‘war on drugs’ that rights groups say killed 30,000 people.
+
+Former Philippine President Rodrigo Duterte has pleaded not guilty to three counts of murder or attempted murder as his trial begins at the International Criminal Court (ICC).
+
+Duterte, 81, appeared in The Hague courtroom on Monday, where he faces charges of crimes against humanity for the deadly “ war on drugs ” campaign that led to the killings of thousands.
+
+The ex-president is accused of creating, funding and arming death squads that targeted drug users and dealers. Rights groups estimate as many as 30,000 people were killed, while Philippine law enforcement agencies have acknowledged just 6,252 deaths.
+
+The ICC prosecutors are expected to outline charges relating to more than 80 alleged murders between 2013 and 2018, when Duterte was mayor of the southern city of Davao, and later as president from 2016 to 2022.
+
+Outside the court, crowds of both Duterte supporters and opponents from the Philippines gathered ahead of the hearings.
+
+One group chanted “bring him home”, while the other displayed a banner saying: “Hold Duterte accountable now!”
+
+Duterte has denied that there was an official campaign to kill addicts and dealers. But his public comments frequently called for violence against civilians, and he advised police to use lethal force if their lives were threatened.
+
+“If you know of any addicts, go ahead and kill them yourself, as getting their parents to do it would be too painful,” Duterte told residents of a Manila slum shortly after being sworn in as president in June 2016.
+
+He later compared the campaign with the Nazis’ mass murder of Jews, while enormously downplaying the number of people killed in the Holocaust.
+
+“Hitler massacred three million Jews,” he said. “Now there are three million drug addicts. I’d be happy to slaughter them.”
+
+Duterte was arrested and transferred to The Hague-based court in March 2025.
+
+The ICC ruled last month that he was mentally fit to stand trial after Duterte’s legal team tried to get the case thrown out on medical grounds.
+
+Duterte is the first Asian ex-leader to be arrested by the court, and only the second former national leader to appear before the ICC for crimes allegedly committed while in power, after Laurent Gbagbo of Ivory Coast, who was acquitted in 2019.
+
+“It’s the trial of a century for the ICC and for the victims in the Philippines who thought they’d never see the light of justice,” political analyst and Philippine Daily Inquirer columnist Richard Heydarian told Al Jazeera. “Now finally they have a shot at it.”
+
+Still, Duterte has continued to enjoy broad support at home: President Ferdinand Marcos Jr has not offered a “convincing narrative” over why he turned over Duterte to the ICC, Heydarian said, while online, pro-Duterte disinformation networks have portrayed him as the victim of kidnapping by the court.
+
+The case has also begun during a troubling time for the ICC. United States President Donald Trump’s administration sanctioned the court last month, a move that may imperil its ability to function.
+
+The Philippines withdrew from the court in 2019 under Duterte, but the ICC still has jurisdiction over alleged crimes before the withdrawal took effect.
+
+The trial is expected to last into next year, with a verdict from the three judges on the bench unlikely before 2028.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Ex-Philippine leader Duterte pleads not guilty at ICC trial - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 357,
+    title: `स्पेन चुनाव में सांचेज की हार से खुश हुए डोनाल्ड ट्रंप, बताया- यह अच्छी खबर है - AajTak`,
+    slug: `world-breaking-report-90526-357-2026`,
+    original_title: `स्पेन चुनाव में सांचेज की हार से खुश हुए डोनाल्ड ट्रंप, बताया- यह अच्छी खबर है - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:55:01Z`,
+    updated_at: `2026-11-30T15:55:01Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/world/story/spain-donald-trump-pm-pedro-sanchez-election-defeat-ntc-amkr-dskc-2710126-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0d041889b80-donald-trump-300526974.png`,
+    image_alt: `स्पेन चुनाव में सांचेज की हार से खुश हुए डोनाल्ड ट्रंप, बताया- यह अच्छी खबर है - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने रविवार 29 नवंबर को हुए चुनाव में स्पेन के प्रधानमंत्री पेड्रो सांचेज की हार पर खुशी जाहिर की है. उन्होंने सोशलिस्ट नेता की सत्ता से विदाई को &#039;अच्छी खबर&#039; बताया. और पढ़ेंव्हाइट हाउस में रिपोर्टर्स`,
+    content: `अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने रविवार 29 नवंबर को हुए चुनाव में स्पेन के प्रधानमंत्री पेड्रो सांचेज की हार पर खुशी जाहिर की है. उन्होंने सोशलिस्ट नेता की सत्ता से विदाई को &#039;अच्छी खबर&#039; बताया. और पढ़ेंव्हाइट हाउस में रिपोर्टर्स से बात करते हुए ट्रंप ने कहा, &#039;वह हार गए?
+
+यह एक अच्छी बात है, उन्होंने बहुत खराब काम किया, वह हारने के ही लायक हैं.&#039; सांचेज की सोशलिस्ट पार्टी को सेंटर-राइट पीपुल्स पार्टी से हार का सामना करना पड़ा है, जो अब हार्ड-राइट वॉक्स पार्टी के साथ मिलकर गठबंधन सरकार बना सकती है.बता दें, स्पेन ने ईरान पर हमलों में शामिल अमेरिकी विमानों के लिए अपना एयरस्पेस बंद कर दिया था.
+
+पेड्रो सांचेज ईरान पर अमेरिका और इजरायल की स्ट्राइक के सबसे बड़े आलोचकों में रहे हैं. उन्होंने इन हमलों को बेहद लापरवाही भरा और गैरकानूनी करार दिया था.अब पेड्रो सांचेज की हार पर ट्रंप ने तंज कसा है. उन्होंने इसे अच्छी खबर बताया है.पेड्रो सांचेज की हारस्पेन के प्रधानमंत्री पेड्रो सांचेज ने रविवार को हुए संसदीय चुनाव में हार स्वीकार कर ली.
+
+पीपुल्स पार्टी (PP) और वॉक्स (Vox) ने 350 सदस्यीय संसद में बहुमत हासिल कर लिया. इसके साथ ही करीब आठ साल से जारी सोशलिस्ट शासन के खत्म होने का रास्ता साफ हो गया है. Advertisement        बताया जा रहा है कि सांचेज ने पीपुल्स पार्टी के नेता अल्बर्टो नुनेज फेइजो को फोन पर जीत की बधाई दी.
+
+चुनाव नतीजों में PP और Vox ने निचले सदन में बहुमत के लिए जरूरी 176 सीटों का आंकड़ा आसानी से पार किया.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/spain-donald-trump-pm-pedro-sanchez-election-defeat-ntc-amkr-dskc-2710126-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `स्पेन चुनाव में सांचेज की हार से खुश हुए डोनाल्ड ट्रंप, बताया- यह अच्छी खबर है - AajTak`,
+    summary_hi: `अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने रविवार 29 नवंबर को हुए चुनाव में स्पेन के प्रधानमंत्री पेड्रो सांचेज की हार पर खुशी जाहिर की है. उन्होंने सोशलिस्ट नेता की सत्ता से विदाई को &#039;अच्छी खबर&#039; बताया. और पढ़ेंव्हाइट हाउस में रिपोर्टर्स`,
+    content_hi: `अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने रविवार 29 नवंबर को हुए चुनाव में स्पेन के प्रधानमंत्री पेड्रो सांचेज की हार पर खुशी जाहिर की है. उन्होंने सोशलिस्ट नेता की सत्ता से विदाई को &#039;अच्छी खबर&#039; बताया. और पढ़ेंव्हाइट हाउस में रिपोर्टर्स से बात करते हुए ट्रंप ने कहा, &#039;वह हार गए?
+
+यह एक अच्छी बात है, उन्होंने बहुत खराब काम किया, वह हारने के ही लायक हैं.&#039; सांचेज की सोशलिस्ट पार्टी को सेंटर-राइट पीपुल्स पार्टी से हार का सामना करना पड़ा है, जो अब हार्ड-राइट वॉक्स पार्टी के साथ मिलकर गठबंधन सरकार बना सकती है.बता दें, स्पेन ने ईरान पर हमलों में शामिल अमेरिकी विमानों के लिए अपना एयरस्पेस बंद कर दिया था.
+
+पेड्रो सांचेज ईरान पर अमेरिका और इजरायल की स्ट्राइक के सबसे बड़े आलोचकों में रहे हैं. उन्होंने इन हमलों को बेहद लापरवाही भरा और गैरकानूनी करार दिया था.अब पेड्रो सांचेज की हार पर ट्रंप ने तंज कसा है. उन्होंने इसे अच्छी खबर बताया है.पेड्रो सांचेज की हारस्पेन के प्रधानमंत्री पेड्रो सांचेज ने रविवार को हुए संसदीय चुनाव में हार स्वीकार कर ली.
+
+पीपुल्स पार्टी (PP) और वॉक्स (Vox) ने 350 सदस्यीय संसद में बहुमत हासिल कर लिया. इसके साथ ही करीब आठ साल से जारी सोशलिस्ट शासन के खत्म होने का रास्ता साफ हो गया है. Advertisement        बताया जा रहा है कि सांचेज ने पीपुल्स पार्टी के नेता अल्बर्टो नुनेज फेइजो को फोन पर जीत की बधाई दी.
+
+चुनाव नतीजों में PP और Vox ने निचले सदन में बहुमत के लिए जरूरी 176 सीटों का आंकड़ा आसानी से पार किया.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/spain-donald-trump-pm-pedro-sanchez-election-defeat-ntc-amkr-dskc-2710126-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक स्पेन चुनाव में सांचेज की हार से खुश हुए डोनाल्ड ट्रंप, बताया- यह अच्छी खबर है - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 358,
+    title: `How To Watch FIDE World Championship 2026 Game 6 - Chess.com`,
+    slug: `how-to-watch-fide-world-championship-2026-game-6-chesscom-2026`,
+    original_title: `How To Watch FIDE World Championship 2026 Game 6 - Chess.com`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:55:03Z`,
+    updated_at: `2026-11-30T15:55:03Z`,
+    source_name: `Chess.com`,
+    source_url: `https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6`,
+    source_courtesy: `Source: Chess.com`,
+    image_url: `/images/articles/how-to-watch-fide-world-championship-2026-game-6-chesscom-2026.png`,
+    image_alt: `How To Watch FIDE World Championship 2026 Game 6 - Chess.com`,
+    image_courtesy: `Image: Chess.com (External Source Attribution)`,
+    image_photographer: `Chess.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game six on Monday, November 30, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .`,
+    content: `The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game six on Monday, November 30, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .
+
+After suffering the first loss, Gukesh will start with the white pieces, and it is the last game before a rest day. Don't miss all the action!
+
+The Salesforce FIDE World Championship 2026 in Geneva, Switzerland decides the next world champion. Uzbek Challenger Javokhir Sindarov plays Indian Defending Champion Gukesh Dommaraju in a 14-game match, with the winner the first to 7.5 points. The players have two hours for 40 moves, then 30 minutes to the end of the game, with 30 seconds added each move from move 41 onward. The prize fund is $2,500,000, with $200,000 for a win and the remaining money split equally. If tied 7-7, a playoff will take place, starting with four games of 15+10 rapid chess.
+
+### Watch The Salesforce FIDE World Chess Championship On Twitch To Earn Exclusive Flairs
+
+### New Classic Games App In Beta, Play And Learn 10 Incredible Games!
+
+---
+
+**Original Source:** [Chess.com](https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6)`,
+    title_en: `How To Watch FIDE World Championship 2026 Game 6 - Chess.com`,
+    summary_en: `The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game six on Monday, November 30, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .`,
+    content_en: `The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game six on Monday, November 30, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .
+
+After suffering the first loss, Gukesh will start with the white pieces, and it is the last game before a rest day. Don't miss all the action!
+
+The Salesforce FIDE World Championship 2026 in Geneva, Switzerland decides the next world champion. Uzbek Challenger Javokhir Sindarov plays Indian Defending Champion Gukesh Dommaraju in a 14-game match, with the winner the first to 7.5 points. The players have two hours for 40 moves, then 30 minutes to the end of the game, with 30 seconds added each move from move 41 onward. The prize fund is $2,500,000, with $200,000 for a win and the remaining money split equally. If tied 7-7, a playoff will take place, starting with four games of 15+10 rapid chess.
+
+### Watch The Salesforce FIDE World Chess Championship On Twitch To Earn Exclusive Flairs
+
+### New Classic Games App In Beta, Play And Learn 10 Incredible Games!
+
+---
+
+**Original Source:** [Chess.com](https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Chess.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for How To Watch FIDE World Championship 2026 Game 6 - Chess.com.`,
+    primary_source: `Chess.com`,
+  },
+  {
+    id: 359,
+    title: `Marco Jansen IPL Retirement: प्रीति जिंटा की पंजाब किंग्स को जोर का झटका, स्टार ऑलराउंडर मार्को जानसेन ने IPL से अचानक लिया संन्यास - AajTak`,
+    slug: `marco-jansen-ipl-retirement-ipl-aajtak-2026`,
+    original_title: `Marco Jansen IPL Retirement: प्रीति जिंटा की पंजाब किंग्स को जोर का झटका, स्टार ऑलराउंडर मार्को जानसेन ने IPL से अचानक लिया संन्यास - AajTak`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:55:07Z`,
+    updated_at: `2026-11-30T15:55:07Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/sports/cricket/story/marco-jansen-retires-from-ipl-with-immediate-effect-big-blow-to-punjab-kings-ahead-of-ipl-2027-mental-health-tspoa-dskc-2710368-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `/images/articles/marco-jansen-ipl-retirement-ipl-aajtak-2026.jpg`,
+    image_alt: `Marco Jansen IPL Retirement: प्रीति जिंटा की पंजाब किंग्स को जोर का झटका, स्टार ऑलराउंडर मार्को जानसेन ने IPL से अचानक लिया संन्यास - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `साउथ अफ्रीका के स्टार ऑलराउंडर मार्को जानसेन ने IPL (इंडियन प्रीमियर लीग) से संन्यास लेने का फैसला किया है. 26 साल के जानसेन ने सोशल मीडिया पर इसकी जानकारी दी. उन्होंने अंतरराष्ट्रीय क्रिकेट के व्यस्त कार्यक्रम, मानसिक स्वास्थ्य और परिवार क`,
+    content: `साउथ अफ्रीका के स्टार ऑलराउंडर मार्को जानसेन ने IPL (इंडियन प्रीमियर लीग) से संन्यास लेने का फैसला किया है. 26 साल के जानसेन ने सोशल मीडिया पर इसकी जानकारी दी. उन्होंने अंतरराष्ट्रीय क्रिकेट के व्यस्त कार्यक्रम, मानसिक स्वास्थ्य और परिवार के साथ समय बिताने को इस फैसले की प्रमुख वजह बताया है.
+
+और पढ़ेंदिलचस्प बात यह है कि पंजाब किंग्स (PBKS) ने उन्हें आईपीएल 2027 के लिए 7 करोड़ रुपये में रिटेन किया था. मार्को जानसेन के इस फैसले से प्रीति जिंटा की सह-मालिकाना हक वाली पंजाब किंग्स को जोर का झटका लगा है. View this post on Instagram           A post shared by Marco Jansen (@marco7jansen)क्रिकइंफो के मुताबिक, मार्को जानसेन ने रविवार (29 नवंबर) को ही फ्रेंचाइजी को अपने फैसले की जानकारी दे दी थी.
+
+इसके बाद सोमवार (30 नवंबर) को उन्होंने सार्वजनिक रूप से इसकी घोषणा की. जानसेन ने अपने बयान में कहा कि आईपीएल उनके करियर का महत्वपूर्ण हिस्सा रहा है, लेकिन अंतरराष्ट्रीय क्रिकेट और लीग के कारण लंबे समय तक घर से दूर रहना चुनौतीपूर्ण होता जा रहा था.यह भी पढ़ें: सिराज को खिलाते क्यों नहीं, टीम में रखते क्यों हैं?
+
+बैटिंग कोच कोटक की दो टूक- हर बात नहीं बताएगा मैनेजमेंटउन्होंने कहा, &#039;यह फैसला लेना आसान नहीं था. पिछले छह वर्षों में आईपीएल ने मुझे कई अवसर, अनुभव और अच्छे रिश्ते दिए हैं. हालांकि, अंतरराष्ट्रीय क्रिकेट और आईपीएल की व्यस्तता के बीच घर से लंबे समय तक दूर रहना मुश्किल हो रहा था.
+
+इस समय मैं अपने मानसिक स्वास्थ्य, परिवार के साथ समय और करियर में जरूरी संतुलन को प्राथमिकता देना चाहता हूं.&#039; Advertisement        साउथ अफ्रीका के लिए खेलते रहेंगे जानसेनमार्को जानसेन ने यह भी साफ किया कि साउथ अफ्रीका के लिए खेलने की उनकी प्रतिबद्धता पहले जैसी ही रहेगी. वह तीनों फॉर्मेट में अपनी राष्ट्रीय टीम का प्रतिनिधित्व करने पर ध्यान देंगे.मार्को जानसेन ने आईपीएल के छह सीजन में कुल 48 मुकाबले खेले.
+
+इस दौरान वह मुंबई इंडियंस (MI), सनराइजर्स हैदराबाद (SRH) और पंजाब किंग्स की टीम्स का हिस्सा रहे. पंजाब किंग्स से जुड़ने के बाद उन्होंने 2025 के सीजन में कुल 14 मैचों में 16 विकेट लिए थे. उस सीजन पंजाब ने फाइनल तक जगह बनाई थी. वहीं, 2026 के सीजन में यानसन ने 12 मुकाबलों में नौ विकेट हासिल किए.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/marco-jansen-retires-from-ipl-with-immediate-effect-big-blow-to-punjab-kings-ahead-of-ipl-2027-mental-health-tspoa-dskc-2710368-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Marco Jansen IPL Retirement: प्रीति जिंटा की पंजाब किंग्स को जोर का झटका, स्टार ऑलराउंडर मार्को जानसेन ने IPL से अचानक लिया संन्यास - AajTak`,
+    summary_hi: `साउथ अफ्रीका के स्टार ऑलराउंडर मार्को जानसेन ने IPL (इंडियन प्रीमियर लीग) से संन्यास लेने का फैसला किया है. 26 साल के जानसेन ने सोशल मीडिया पर इसकी जानकारी दी. उन्होंने अंतरराष्ट्रीय क्रिकेट के व्यस्त कार्यक्रम, मानसिक स्वास्थ्य और परिवार क`,
+    content_hi: `साउथ अफ्रीका के स्टार ऑलराउंडर मार्को जानसेन ने IPL (इंडियन प्रीमियर लीग) से संन्यास लेने का फैसला किया है. 26 साल के जानसेन ने सोशल मीडिया पर इसकी जानकारी दी. उन्होंने अंतरराष्ट्रीय क्रिकेट के व्यस्त कार्यक्रम, मानसिक स्वास्थ्य और परिवार के साथ समय बिताने को इस फैसले की प्रमुख वजह बताया है.
+
+और पढ़ेंदिलचस्प बात यह है कि पंजाब किंग्स (PBKS) ने उन्हें आईपीएल 2027 के लिए 7 करोड़ रुपये में रिटेन किया था. मार्को जानसेन के इस फैसले से प्रीति जिंटा की सह-मालिकाना हक वाली पंजाब किंग्स को जोर का झटका लगा है. View this post on Instagram           A post shared by Marco Jansen (@marco7jansen)क्रिकइंफो के मुताबिक, मार्को जानसेन ने रविवार (29 नवंबर) को ही फ्रेंचाइजी को अपने फैसले की जानकारी दे दी थी.
+
+इसके बाद सोमवार (30 नवंबर) को उन्होंने सार्वजनिक रूप से इसकी घोषणा की. जानसेन ने अपने बयान में कहा कि आईपीएल उनके करियर का महत्वपूर्ण हिस्सा रहा है, लेकिन अंतरराष्ट्रीय क्रिकेट और लीग के कारण लंबे समय तक घर से दूर रहना चुनौतीपूर्ण होता जा रहा था.यह भी पढ़ें: सिराज को खिलाते क्यों नहीं, टीम में रखते क्यों हैं?
+
+बैटिंग कोच कोटक की दो टूक- हर बात नहीं बताएगा मैनेजमेंटउन्होंने कहा, &#039;यह फैसला लेना आसान नहीं था. पिछले छह वर्षों में आईपीएल ने मुझे कई अवसर, अनुभव और अच्छे रिश्ते दिए हैं. हालांकि, अंतरराष्ट्रीय क्रिकेट और आईपीएल की व्यस्तता के बीच घर से लंबे समय तक दूर रहना मुश्किल हो रहा था.
+
+इस समय मैं अपने मानसिक स्वास्थ्य, परिवार के साथ समय और करियर में जरूरी संतुलन को प्राथमिकता देना चाहता हूं.&#039; Advertisement        साउथ अफ्रीका के लिए खेलते रहेंगे जानसेनमार्को जानसेन ने यह भी साफ किया कि साउथ अफ्रीका के लिए खेलने की उनकी प्रतिबद्धता पहले जैसी ही रहेगी. वह तीनों फॉर्मेट में अपनी राष्ट्रीय टीम का प्रतिनिधित्व करने पर ध्यान देंगे.मार्को जानसेन ने आईपीएल के छह सीजन में कुल 48 मुकाबले खेले.
+
+इस दौरान वह मुंबई इंडियंस (MI), सनराइजर्स हैदराबाद (SRH) और पंजाब किंग्स की टीम्स का हिस्सा रहे. पंजाब किंग्स से जुड़ने के बाद उन्होंने 2025 के सीजन में कुल 14 मैचों में 16 विकेट लिए थे. उस सीजन पंजाब ने फाइनल तक जगह बनाई थी. वहीं, 2026 के सीजन में यानसन ने 12 मुकाबलों में नौ विकेट हासिल किए.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/marco-jansen-retires-from-ipl-with-immediate-effect-big-blow-to-punjab-kings-ahead-of-ipl-2027-mental-health-tspoa-dskc-2710368-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Marco Jansen IPL Retirement: प्रीति जिंटा की पंजाब किंग्स को जोर का झटका, स्टार ऑलराउंडर मार्को जानसेन ने IPL से अचानक लिया संन्यास - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 360,
+    title: `FIR against YouTuber Bhuvan Bam over alleged obscene act at Vadodara university event; actress Swara Bhas`,
+    slug: `fir-against-youtuber-bhuvan-bam-over-alleged-obscene-act-at-vadodara-u-2026`,
+    original_title: `FIR against YouTuber Bhuvan Bam over alleged obscene act at Vadodara university event; actress Swara Bhas`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:55:08Z`,
+    updated_at: `2026-11-30T15:55:08Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/fir-against-youtuber-bhuvan-bam-over-alleged-obscene-act-at-vadodara-university-event-actress-swara-bhasker-reacts-stop-pandering-to-the-egoes-of-famous-men/articleshow/136285856.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/fir-against-youtuber-bhuvan-bam-over-alleged-obscene-act-at-vadodara-u-2026.jpg`,
+    image_alt: `FIR against YouTuber Bhuvan Bam over alleged obscene act at Vadodara university event; actress Swara Bhas`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Bhuvan Bam, the comedian and YouTuber, is facing an FIR for allegedly making obscene remarks and carrying out objectionable acts at a comedy show held at Parul University in Gujarat's Vadodara district, police confirmed on Sunday. Waghodia `,
+    content: `Bhuvan Bam, the comedian and YouTuber, is facing an FIR for allegedly making obscene remarks and carrying out objectionable acts at a comedy show held at Parul University in Gujarat's Vadodara district, police confirmed on Sunday. Waghodia police station registered the case under Section 296 of the Bharatiya Nyaya Sanhita (BNS), which prescribes punishment for obscene acts and songs.Bhuvan Bam video from 'Lavari' show goes viralFootage that purportedly shows the obscene act went viral online, triggering widespread backlash.
+
+The complaint states that the incident took place on November 25, during a comedy show named 'Lavari' hosted by the private university at its campus in Limda village, Waghodia taluka. The programme, which ran between 5.30 pm and 7.30 pm, drew an audience of students and others.Swara Bhasker reacts to Bhuvan Bam controversySwara Bhasker reacted to the tweet on X, sending a pointed message to women.
+
+She wrote, "I just want to say to girls and myself because I’m sure I’ve done it too: WE DON’T NEED TO LAUGH & CLAP WHEN A FAMOUS MAN DEMEANS US IN PUBLIC JUST BECAUSE HE IS FAMOUS. We need to publicly in the moment tell men that they are not being funny, they are just being very very vulgar & demeaning us.
+
+But we have to stop pandering to the egoes of famous men just because they are famous. #IsaidWhatisaid”.Bhuvan Bam's water-bottle act and remark to Sanjeeda ShaikhMahendrapratap Singh, the university's security head, filed the complaint, alleging that Bam passed an objectionable remark while interacting with actor Sanjeeda Shaikh, who was also at the event.
+
+The FIR further claims that Bam used a water bottle to perform an obscene act, miming urination in front of the audience and other actors present at the venue.Parul University says it did not consent to Bhuvan Bam's actsAccording to the complainant, the university had approved the event on the condition that the dignity and discipline of the institution would be upheld.
+
+The FIR states that the university authorities were neither told about nor had agreed to the alleged remarks and acts. The complaint was lodged on Sunday. Vadodara rural superintendent of police Sushil Agrawal said, "We have registered an FIR against YouTuber Bhuvan Bam and started further investigation."Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/fir-against-youtuber-bhuvan-bam-over-alleged-obscene-act-at-vadodara-university-event-actress-swara-bhasker-reacts-stop-pandering-to-the-egoes-of-famous-men/articleshow/136285856.cms)`,
+    title_en: `FIR against YouTuber Bhuvan Bam over alleged obscene act at Vadodara university event; actress Swara Bhas`,
+    summary_en: `Bhuvan Bam, the comedian and YouTuber, is facing an FIR for allegedly making obscene remarks and carrying out objectionable acts at a comedy show held at Parul University in Gujarat's Vadodara district, police confirmed on Sunday. Waghodia `,
+    content_en: `Bhuvan Bam, the comedian and YouTuber, is facing an FIR for allegedly making obscene remarks and carrying out objectionable acts at a comedy show held at Parul University in Gujarat's Vadodara district, police confirmed on Sunday. Waghodia police station registered the case under Section 296 of the Bharatiya Nyaya Sanhita (BNS), which prescribes punishment for obscene acts and songs.Bhuvan Bam video from 'Lavari' show goes viralFootage that purportedly shows the obscene act went viral online, triggering widespread backlash.
+
+The complaint states that the incident took place on November 25, during a comedy show named 'Lavari' hosted by the private university at its campus in Limda village, Waghodia taluka. The programme, which ran between 5.30 pm and 7.30 pm, drew an audience of students and others.Swara Bhasker reacts to Bhuvan Bam controversySwara Bhasker reacted to the tweet on X, sending a pointed message to women.
+
+She wrote, "I just want to say to girls and myself because I’m sure I’ve done it too: WE DON’T NEED TO LAUGH & CLAP WHEN A FAMOUS MAN DEMEANS US IN PUBLIC JUST BECAUSE HE IS FAMOUS. We need to publicly in the moment tell men that they are not being funny, they are just being very very vulgar & demeaning us.
+
+But we have to stop pandering to the egoes of famous men just because they are famous. #IsaidWhatisaid”.Bhuvan Bam's water-bottle act and remark to Sanjeeda ShaikhMahendrapratap Singh, the university's security head, filed the complaint, alleging that Bam passed an objectionable remark while interacting with actor Sanjeeda Shaikh, who was also at the event.
+
+The FIR further claims that Bam used a water bottle to perform an obscene act, miming urination in front of the audience and other actors present at the venue.Parul University says it did not consent to Bhuvan Bam's actsAccording to the complainant, the university had approved the event on the condition that the dignity and discipline of the institution would be upheld.
+
+The FIR states that the university authorities were neither told about nor had agreed to the alleged remarks and acts. The complaint was lodged on Sunday. Vadodara rural superintendent of police Sushil Agrawal said, "We have registered an FIR against YouTuber Bhuvan Bam and started further investigation."Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/fir-against-youtuber-bhuvan-bam-over-alleged-obscene-act-at-vadodara-university-event-actress-swara-bhasker-reacts-stop-pandering-to-the-egoes-of-famous-men/articleshow/136285856.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for FIR against YouTuber Bhuvan Bam over alleged obscene act at Vadodara university event; actress Swara Bhas.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 361,
+    title: `Archana Puran Son Wedding: 6 साल बड़ी GF से शादी कर रहा अर्चना पूरन का छोटा बेटा, उम्र के फासले से ससुरालवालों को हुई दिक्कत? - AajTak`,
+    slug: `archana-puran-son-wedding-6-gf-aajtak-2026`,
+    original_title: `Archana Puran Son Wedding: 6 साल बड़ी GF से शादी कर रहा अर्चना पूरन का छोटा बेटा, उम्र के फासले से ससुरालवालों को हुई दिक्कत? - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:55:19Z`,
+    updated_at: `2026-11-30T15:55:19Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/television/photo/archana-puran-son-aayushmaan-sethi-soon-getting-married-longtime-girlfriend-6-years-age-gap-parents-reaction-emotional-tmovf-2710442-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202611/6b0d5745ef48c-archana-puran-singh-to-become-mother-in-law-300020882.jpg`,
+    image_alt: `Archana Puran Son Wedding: 6 साल बड़ी GF से शादी कर रहा अर्चना पूरन का छोटा बेटा, उम्र के फासले से ससुरालवालों को हुई दिक्कत? - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `अर्चना पूरन सिंह के छोटे बेटे आयुष्मान सेठी लंबे समय से समीक्षा शेट्टी को डेट कर रहे हैं. दोनों काफी समय से लिवइन रिलेशनशिप में हैं.`,
+    content: `अर्चना पूरन सिंह के छोटे बेटे आयुष्मान सेठी लंबे समय से समीक्षा शेट्टी को डेट कर रहे हैं. दोनों काफी समय से लिवइन रिलेशनशिप में हैं.
+
+आयुष्मान सेठी ने कुछ वक्त पहले हसीन वादियों में गर्लफ्रेंड समीक्षा शेट्टी को शादी के लिए प्रपोज किया था. उन्होंने समीक्षा को अंगूठी पहनाकर अपना बना लिया था.
+
+अब आयुष्मान ने अपने यूट्यूब चैनल पर वीडियो शेयर करके बताया है कि वो अब शादी का प्लान कर रहे हैं. उन्होंने ये भी बताया कि समीक्षा उम्र में उनसे बड़ी हैं. उम्र के फासले पर उन्होंने अपने परिवारों का रिएक्शन भी बताया. बता दें कि आयुष्मान गर्लफ्रेंड से उम्र में 6 साल छोटे हैं.
+
+आयुष्मान का कहना है कि घर में शादी की तैयारियां और बातचीत पहले ही शुरू हो चुकी है. आयुष्मान और समीक्षा ने बताया कि फिलहाल उनकी कुंडली मिलाई जा रही है और एक बड़ी फैमिली मीटिंग का अभी इंतजार है.
+
+वो इस बात को लेकर भी उलझन में हैं कि डेस्टिनेशन वेडिंग करें या फिर घर पर ही सेलिब्रेट करें. उन्होंने हिंट दिया कि वो अगले एक से डेढ़ साल के अंदर शादी कर सकते हैं.
+
+समीक्षा ने यह भी बताया कि उम्र में फासला होने पर उनका परिवार की शुरुआत में थोड़ा चिंतित था. उनकी फैमिली को लगता था कि क्या आयुष्मान किसी सीरियस रिश्ते को कमिटमेंट देने के लिए तैयार हैं या नहीं. हालांकि, रिश्ते की शुरुआत में ही ये चिंताएं दूर हो गई थीं.
+
+समीक्षा बोलीं- उन्हें बस यह चिंता थी कि कहीं वो सीरियस होने के लिए तैयार न हों तो? लेकिन मुझे लगता है कि उन्हें बहुत जल्दी एहसास हो गया था कि ऐसा बिल्कुल भी नहीं है, इसलिए यह मामला सुलझ गया. वो काफी खुश हैं. जब भी आयुष्मान मेरे घर आते हैं, तो हर कोई खुश हो जाता है.
+
+आयुष्मान ने कहा कि गर्लफ्रेंड समीक्षा संग उम्र का फासला होने पर उनके पेरेंट्स को कोई दिक्कत नहीं है. इस बारे में बात करते हुए आयुष्मान बोले- मेरे माता-पिता के बीच खुद सात साल का एज गैप है. तो भला वो क्या कह सकते हैं? मेरे पिता शायद कहेंगे, 'शाबाश, बेटे.
+
+आयुष्मान और समीक्षा की शादी का अब फैंस को भी बेताबी से इंतजार है. दोनों की जोड़ी और बॉन्ड फैंस को काफी पसंद आता है.
+
+(Photos: Instagram @ayushmaansethi)
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/photo/archana-puran-son-aayushmaan-sethi-soon-getting-married-longtime-girlfriend-6-years-age-gap-parents-reaction-emotional-tmovf-2710442-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Archana Puran Son Wedding: 6 साल बड़ी GF से शादी कर रहा अर्चना पूरन का छोटा बेटा, उम्र के फासले से ससुरालवालों को हुई दिक्कत? - AajTak`,
+    summary_hi: `अर्चना पूरन सिंह के छोटे बेटे आयुष्मान सेठी लंबे समय से समीक्षा शेट्टी को डेट कर रहे हैं. दोनों काफी समय से लिवइन रिलेशनशिप में हैं.`,
+    content_hi: `अर्चना पूरन सिंह के छोटे बेटे आयुष्मान सेठी लंबे समय से समीक्षा शेट्टी को डेट कर रहे हैं. दोनों काफी समय से लिवइन रिलेशनशिप में हैं.
+
+आयुष्मान सेठी ने कुछ वक्त पहले हसीन वादियों में गर्लफ्रेंड समीक्षा शेट्टी को शादी के लिए प्रपोज किया था. उन्होंने समीक्षा को अंगूठी पहनाकर अपना बना लिया था.
+
+अब आयुष्मान ने अपने यूट्यूब चैनल पर वीडियो शेयर करके बताया है कि वो अब शादी का प्लान कर रहे हैं. उन्होंने ये भी बताया कि समीक्षा उम्र में उनसे बड़ी हैं. उम्र के फासले पर उन्होंने अपने परिवारों का रिएक्शन भी बताया. बता दें कि आयुष्मान गर्लफ्रेंड से उम्र में 6 साल छोटे हैं.
+
+आयुष्मान का कहना है कि घर में शादी की तैयारियां और बातचीत पहले ही शुरू हो चुकी है. आयुष्मान और समीक्षा ने बताया कि फिलहाल उनकी कुंडली मिलाई जा रही है और एक बड़ी फैमिली मीटिंग का अभी इंतजार है.
+
+वो इस बात को लेकर भी उलझन में हैं कि डेस्टिनेशन वेडिंग करें या फिर घर पर ही सेलिब्रेट करें. उन्होंने हिंट दिया कि वो अगले एक से डेढ़ साल के अंदर शादी कर सकते हैं.
+
+समीक्षा ने यह भी बताया कि उम्र में फासला होने पर उनका परिवार की शुरुआत में थोड़ा चिंतित था. उनकी फैमिली को लगता था कि क्या आयुष्मान किसी सीरियस रिश्ते को कमिटमेंट देने के लिए तैयार हैं या नहीं. हालांकि, रिश्ते की शुरुआत में ही ये चिंताएं दूर हो गई थीं.
+
+समीक्षा बोलीं- उन्हें बस यह चिंता थी कि कहीं वो सीरियस होने के लिए तैयार न हों तो? लेकिन मुझे लगता है कि उन्हें बहुत जल्दी एहसास हो गया था कि ऐसा बिल्कुल भी नहीं है, इसलिए यह मामला सुलझ गया. वो काफी खुश हैं. जब भी आयुष्मान मेरे घर आते हैं, तो हर कोई खुश हो जाता है.
+
+आयुष्मान ने कहा कि गर्लफ्रेंड समीक्षा संग उम्र का फासला होने पर उनके पेरेंट्स को कोई दिक्कत नहीं है. इस बारे में बात करते हुए आयुष्मान बोले- मेरे माता-पिता के बीच खुद सात साल का एज गैप है. तो भला वो क्या कह सकते हैं? मेरे पिता शायद कहेंगे, 'शाबाश, बेटे.
+
+आयुष्मान और समीक्षा की शादी का अब फैंस को भी बेताबी से इंतजार है. दोनों की जोड़ी और बॉन्ड फैंस को काफी पसंद आता है.
+
+(Photos: Instagram @ayushmaansethi)
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/photo/archana-puran-son-aayushmaan-sethi-soon-getting-married-longtime-girlfriend-6-years-age-gap-parents-reaction-emotional-tmovf-2710442-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Archana Puran Son Wedding: 6 साल बड़ी GF से शादी कर रहा अर्चना पूरन का छोटा बेटा, उम्र के फासले से ससुरालवालों को हुई दिक्कत? - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+{
     id: 346,
     title: `New Zealand and India hope Test cricket is in a giving mood at Hagley Oval`,
     slug: `new-zealand-and-india-hope-test-cricket-is-in-a-giving-mood-at-ha-2026`,
