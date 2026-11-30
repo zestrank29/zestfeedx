@@ -26,7 +26,1839 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 346,
+    title: `New Zealand and India hope Test cricket is in a giving mood at Hagley Oval`,
+    slug: `new-zealand-and-india-hope-test-cricket-is-in-a-giving-mood-at-ha-2026`,
+    original_title: `New Zealand and India hope Test cricket is in a giving mood at Hagley Oval`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:25Z`,
+    updated_at: `2026-11-30T05:33:25Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564211.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `New Zealand and India hope Test cricket is in a giving mood at Hagley Oval`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `For New Zealand, it will be a toss up between Jacob Duffy and Matt Fisher, while India will have to find an answer to the questions around Ravindra Jadeja and Mohammed Siraj`,
+    content: `For New Zealand, it will be a toss up between Jacob Duffy and Matt Fisher, while India will have to find an answer to the questions around Ravindra Jadeja and Mohammed Siraj
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564211.html?ex_cid=OTC-RSS)`,
+    title_en: `New Zealand and India hope Test cricket is in a giving mood at Hagley Oval`,
+    summary_en: `For New Zealand, it will be a toss up between Jacob Duffy and Matt Fisher, while India will have to find an answer to the questions around Ravindra Jadeja and Mohammed Siraj`,
+    content_en: `For New Zealand, it will be a toss up between Jacob Duffy and Matt Fisher, while India will have to find an answer to the questions around Ravindra Jadeja and Mohammed Siraj
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564211.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-india-vs-new-zealand-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-30 11:03:25 IST`,
+    detected_at: `2026-11-30T05:33:24Z`,
+    verified_at: `2026-11-30T05:33:25Z`,
+    approved_at: `2026-11-30T05:33:25Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding New Zealand and India hope Test cricket is in a giving mood at Hagley Oval.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 347,
+    title: `T20 Blast features more double-headers - but no sponsor - for 2027`,
+    slug: `t20-blast-features-more-double-headers-but-no-sponsor-for-2027-2026`,
+    original_title: `T20 Blast features more double-headers - but no sponsor - for 2027`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:25Z`,
+    updated_at: `2026-11-30T05:33:25Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1563848.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `T20 Blast features more double-headers - but no sponsor - for 2027`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `PCA hails progress after back-to-back fixtures scrapped for 25th edition of domestic T20 comp`,
+    content: `PCA hails progress after back-to-back fixtures scrapped for 25th edition of domestic T20 comp
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1563848.html?ex_cid=OTC-RSS)`,
+    title_en: `T20 Blast features more double-headers - but no sponsor - for 2027`,
+    summary_en: `PCA hails progress after back-to-back fixtures scrapped for 25th edition of domestic T20 comp`,
+    content_en: `PCA hails progress after back-to-back fixtures scrapped for 25th edition of domestic T20 comp
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1563848.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-347`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-30 11:03:25 IST`,
+    detected_at: `2026-11-30T05:33:24Z`,
+    verified_at: `2026-11-30T05:33:25Z`,
+    approved_at: `2026-11-30T05:33:25Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding T20 Blast features more double-headers - but no sponsor - for 2027.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 330,
+    title: `Chhattisgarh Tops India in Anemia Among 5–9 Year Olds: ICMR-NIN Report - CGKhabar`,
+    slug: `chhattisgarh-tops-india-in-anemia-among-59-year-olds-icmr-nin-report-c-2026`,
+    original_title: `Chhattisgarh Tops India in Anemia Among 5–9 Year Olds: ICMR-NIN Report - CGKhabar`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:32:42Z`,
+    updated_at: `2026-11-30T05:32:42Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://cgkhabar.com/news/chhattisgarh-tops-india-in-anemia-among-5%E2%80%939-year-olds-icmr-nin-report-20261127`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/chhattisgarh-tops-india-in-anemia-among-59-year-olds-icmr-nin-report-c-2026.webp`,
+    image_alt: `Chhattisgarh Tops India in Anemia Among 5–9 Year Olds: ICMR-NIN Report - CGKhabar`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `New data from the ICMR-National Institute of Nutrition reveals an alarming public health crisis in Chhattisgarh, where 59.9% of children aged 5 to 9 and 71.5% of women of reproductive age suffer from anemia, contradicting official claims of`,
+    content: `New data from the ICMR-National Institute of Nutrition reveals an alarming public health crisis in Chhattisgarh, where 59.9% of children aged 5 to 9 and 71.5% of women of reproductive age suffer from anemia, contradicting official claims of improvement.
+
+27 नव. 2026, 12:29 PM 3 मिनट में पढ़ें 173
+
+Raipur: A new national survey by the Indian Council of Medical Research-National Institute of Nutrition (ICMR-NIN) has exposed a severe nutritional and public health crisis in Chhattisgarh, revealing that the state has the highest prevalence of anemia in India among children aged 5 to 9 years. According to the "Assessment of Markers of Population Health, Activity, Diet and Anthropometry" survey conducted between 2023-24 and 2025-26, 59.9% of boys and girls in the 5-9 age bracket in Chhattisgarh suffer from low hemoglobin levels or anemia. Gujarat ranks second in this category at 51.7%, followed by Meghalaya at 42.7%. These findings directly contradict recent claims by the state’s Health and Family Welfare Department and the National Health Mission (NHM) that the situation is under control. The crisis extends across almost all demographics in the state. Among younger children aged 12 to 59 months, Chhattisgarh ranks third nationally with an anemia rate of 55.6%, trailing only Andhra Pradesh (57.5%) and Gujarat (56.5%). This figure stands sharply above the national average of 41.8% and contrasts starkly with Kerala’s rate of just 7.1%. Adolescents and adults in Chhattisgarh are equally affected, with roughly seven out of ten adolescents struggling with low hemoglobin levels. The anemia rate among boys aged 10 to 19 stands at 31.7%—the fourth highest in the country after Gujarat (41.5%), Meghalaya (33.1%), and Punjab (32.5%). Among women of reproductive age (15 to 49 years), the prevalence has reached an alarming 71.5%, placing Chhattisgarh third in India behind West Bengal (72.4%) and Assam (71.9%). Meanwhile, 37.1% of men aged 20 to 59 are anemic, ranking the state third behind Assam (46.8%) and Meghalaya (38.9%), and nearly double the national average of 19.6%. The ICMR-NIN report places Chhattisgarh alongside Gujarat, Assam, Meghalaya, and Punjab as states bearing the highest overall burden of anemia across all age groups. The long-awaited data underscores that ongoing interventions by health authorities and partner organizations have largely failed to curb the crisis, leaving a vast section of the population deprived of adequate nutritious food. Reacting to the findings, Dr. Debajyoti Singhroy, a pathologist and associate professor at a Government Medical College, termed the data a serious warning. He noted that the statistics clearly indicate that a large number of children, adolescents, and women in the state are not receiving proper nutrition, leaving them vulnerable to anemia, low hemoglobin, and related blood disorders. On the other hand, Dr. Smriti Dewangan, Deputy Director of the Chhattisgarh Health and Family Welfare Department and in-charge of women and child health programs, stated that she had not yet read the report and declined to comment on the findings at this stage.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://cgkhabar.com/news/chhattisgarh-tops-india-in-anemia-among-5%E2%80%939-year-olds-icmr-nin-report-20261127)`,
+    title_en: `Chhattisgarh Tops India in Anemia Among 5–9 Year Olds: ICMR-NIN Report - CGKhabar`,
+    summary_en: `New data from the ICMR-National Institute of Nutrition reveals an alarming public health crisis in Chhattisgarh, where 59.9% of children aged 5 to 9 and 71.5% of women of reproductive age suffer from anemia, contradicting official claims of`,
+    content_en: `New data from the ICMR-National Institute of Nutrition reveals an alarming public health crisis in Chhattisgarh, where 59.9% of children aged 5 to 9 and 71.5% of women of reproductive age suffer from anemia, contradicting official claims of improvement.
+
+27 नव. 2026, 12:29 PM 3 मिनट में पढ़ें 173
+
+Raipur: A new national survey by the Indian Council of Medical Research-National Institute of Nutrition (ICMR-NIN) has exposed a severe nutritional and public health crisis in Chhattisgarh, revealing that the state has the highest prevalence of anemia in India among children aged 5 to 9 years. According to the "Assessment of Markers of Population Health, Activity, Diet and Anthropometry" survey conducted between 2023-24 and 2025-26, 59.9% of boys and girls in the 5-9 age bracket in Chhattisgarh suffer from low hemoglobin levels or anemia. Gujarat ranks second in this category at 51.7%, followed by Meghalaya at 42.7%. These findings directly contradict recent claims by the state’s Health and Family Welfare Department and the National Health Mission (NHM) that the situation is under control. The crisis extends across almost all demographics in the state. Among younger children aged 12 to 59 months, Chhattisgarh ranks third nationally with an anemia rate of 55.6%, trailing only Andhra Pradesh (57.5%) and Gujarat (56.5%). This figure stands sharply above the national average of 41.8% and contrasts starkly with Kerala’s rate of just 7.1%. Adolescents and adults in Chhattisgarh are equally affected, with roughly seven out of ten adolescents struggling with low hemoglobin levels. The anemia rate among boys aged 10 to 19 stands at 31.7%—the fourth highest in the country after Gujarat (41.5%), Meghalaya (33.1%), and Punjab (32.5%). Among women of reproductive age (15 to 49 years), the prevalence has reached an alarming 71.5%, placing Chhattisgarh third in India behind West Bengal (72.4%) and Assam (71.9%). Meanwhile, 37.1% of men aged 20 to 59 are anemic, ranking the state third behind Assam (46.8%) and Meghalaya (38.9%), and nearly double the national average of 19.6%. The ICMR-NIN report places Chhattisgarh alongside Gujarat, Assam, Meghalaya, and Punjab as states bearing the highest overall burden of anemia across all age groups. The long-awaited data underscores that ongoing interventions by health authorities and partner organizations have largely failed to curb the crisis, leaving a vast section of the population deprived of adequate nutritious food. Reacting to the findings, Dr. Debajyoti Singhroy, a pathologist and associate professor at a Government Medical College, termed the data a serious warning. He noted that the statistics clearly indicate that a large number of children, adolescents, and women in the state are not receiving proper nutrition, leaving them vulnerable to anemia, low hemoglobin, and related blood disorders. On the other hand, Dr. Smriti Dewangan, Deputy Director of the Chhattisgarh Health and Family Welfare Department and in-charge of women and child health programs, stated that she had not yet read the report and declined to comment on the findings at this stage.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://cgkhabar.com/news/chhattisgarh-tops-india-in-anemia-among-5%E2%80%939-year-olds-icmr-nin-report-20261127)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Chhattisgarh Tops India in Anemia Among 5–9 Year Olds: ICMR-NIN Report - CGKhabar.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 331,
+    title: `एड्स के खिलाफ जंग में जागरूकता ही सबसे बड़ा हथियार, डब्ल्यूएचओ ने बताए बचाव के तरीके - IANS LIVE`,
+    slug: `ians-live-2026`,
+    original_title: `एड्स के खिलाफ जंग में जागरूकता ही सबसे बड़ा हथियार, डब्ल्यूएचओ ने बताए बचाव के तरीके - IANS LIVE`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:32:44Z`,
+    updated_at: `2026-11-30T05:32:44Z`,
+    source_name: `IANS LIVE`,
+    source_url: `https://hindi.ianslive.in/aids-ke-khilaf-jang-mein-jagrukta-hi-hai-sabse-bada-hathiyar-who-ne-bataye-bachav-ke-tarike--20261130080431`,
+    source_courtesy: `Source: IANS LIVE`,
+    image_url: `/images/articles/ians-live-2026.jpg`,
+    image_alt: `एड्स के खिलाफ जंग में जागरूकता ही सबसे बड़ा हथियार, डब्ल्यूएचओ ने बताए बचाव के तरीके - IANS LIVE`,
+    image_courtesy: `Image: IANS LIVE (External Source Attribution)`,
+    image_photographer: `IANS LIVE`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `नई दिल्ली, 30 नवंबर (आईएएनएस)। एचआईवी और एड्स का नाम सुनते ही आज भी कई लोगों के मन में डर और कई तरह की गलतफहमियां पैदा हो जाती हैं। कुछ लोग इसे छूने, साथ बैठने या खाना खाने से फैलने वाली बीमारी समझते हैं, जबकि हकीकत इससे बिल्कुल अलग है। एचआ`,
+    content: `नई दिल्ली, 30 नवंबर (आईएएनएस)। एचआईवी और एड्स का नाम सुनते ही आज भी कई लोगों के मन में डर और कई तरह की गलतफहमियां पैदा हो जाती हैं। कुछ लोग इसे छूने, साथ बैठने या खाना खाने से फैलने वाली बीमारी समझते हैं, जबकि हकीकत इससे बिल्कुल अलग है। एचआईवी के बारे में सही जानकारी, समय पर जांच और बेहतर इलाज के जरिए इस संक्रमण से बचाव किया जा सकता है।
+
+इसी संदेश को आगे बढ़ाने के लिए हर साल 1 दिसंबर को विश्व एड्स दिवस मनाया जाता है। इस साल की थीम 'एंडिंग एड्स स्टार्ट्स विद एक्सेस' (एड्स का अंत सबकी पहुंच सुनिश्चित करने से शुरू होता है) है।
+
+विश्व स्वास्थ्य संगठन (डब्ल्यूएचओ) के मुताबिक, एड्स को 2030 तक सार्वजनिक स्वास्थ्य के लिए खतरा बनने से रोकने का लक्ष्य अभी भी चुनौती बना हुआ है। स्वास्थ्य सेवाओं तक असमान पहुंच, आर्थिक परेशानियां और जागरूकता की कमी इस दिशा में बड़ी बाधाएं हैं। संगठन का कहना है कि एचआईवी की रोकथाम, जांच, इलाज और देखभाल की सुविधाएं हर व्यक्ति तक पहुंचनी चाहिए। साल 2025 के आंकड़ों के अनुसार, दुनियाभर में करीब 4.1 करोड़ लोग एचआईवी के साथ जी रहे थे। इसी साल लगभग 5.7 लाख लोगों की एचआईवी से जुड़ी वजहों से मौत हुई, जबकि करीब 12 लाख लोग नए संक्रमण की चपेट में आए।
+
+हालांकि, एचआईवी और एड्स एक ही चीज नहीं हैं। एचआईवी वायरस है, जबकि एड्स इस संक्रमण की सबसे गंभीर अवस्था को कहा जाता है। एचआईवी शरीर की रोग प्रतिरोधक क्षमता पर हमला करता है। यह शरीर की सफेद रक्त कोशिकाओं को निशाना बनाता है, जिससे इम्यून सिस्टम धीरे-धीरे कमजोर होने लगता है। अगर समय पर इलाज न मिले, तो संक्रमण आगे चलकर एड्स की गंभीर अवस्था तक पहुंच सकता है।
+
+डब्ल्यूएचओ के अनुसार, एचआईवी संक्रमित व्यक्ति के खून, वीर्य, योनि के तरल पदार्थ और मां के दूध के संपर्क में आने से फैल सकता है। गर्भावस्था और प्रसव के दौरान मां से बच्चे में भी संक्रमण पहुंच सकता है। हालांकि, गले मिलने, हाथ मिलाने, साथ खाना खाने, एक ही बर्तन इस्तेमाल करने या सामान्य बातचीत करने से एचआईवी नहीं फैलता। इसलिए संक्रमित व्यक्ति से दूरी बनाने के बजाय उसे सहयोग और सम्मान देना जरूरी है।
+
+इस संक्रमण से बचाव के लिए यौन संबंध बनाते समय प्रोटेक्शन का इस्तेमाल करना, समय-समय पर एचआईवी और अन्य यौन संक्रमणों की जांच कराना और संक्रमित सुई या सिरिंज का इस्तेमाल न करना जरूरी है। डब्ल्यूएचओ प्री-एक्सपोजर प्रोफिलैक्सिस जैसी दवाओं को भी बचाव का एक विकल्प मानता है। वहीं, संभावित संक्रमण के संपर्क में आने के बाद पोस्ट-एक्सपोजर प्रोफिलैक्सिस के लिए जल्द से जल्द डॉक्टर से सलाह लेनी चाहिए।
+
+एचआईवी की पहचान के लिए रैपिड टेस्ट और अन्य जांच उपलब्ध हैं। हालांकि, एक ही जांच के आधार पर संक्रमण की पुष्टि नहीं की जाती। इसके लिए निर्धारित प्रक्रिया के तहत दोबारा और पुष्टि करने वाली जांच जरूरी होती है। संक्रमण का पता चलने पर इलाज में देरी नहीं करनी चाहिए।
+
+फिलहाल एचआईवी का कोई स्थायी इलाज नहीं है, लेकिन एंटीरेट्रोवायरल थेरेपी की मदद से इसे नियंत्रित किया जा सकता है। नियमित दवाएं लेने से शरीर में वायरस की मात्रा कम होती है और रोग प्रतिरोधक क्षमता बेहतर बनी रहती है।
+
+---
+
+**मूल स्रोत (Original Source):** [IANS LIVE](https://hindi.ianslive.in/aids-ke-khilaf-jang-mein-jagrukta-hi-hai-sabse-bada-hathiyar-who-ne-bataye-bachav-ke-tarike--20261130080431)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `एड्स के खिलाफ जंग में जागरूकता ही सबसे बड़ा हथियार, डब्ल्यूएचओ ने बताए बचाव के तरीके - IANS LIVE`,
+    summary_hi: `नई दिल्ली, 30 नवंबर (आईएएनएस)। एचआईवी और एड्स का नाम सुनते ही आज भी कई लोगों के मन में डर और कई तरह की गलतफहमियां पैदा हो जाती हैं। कुछ लोग इसे छूने, साथ बैठने या खाना खाने से फैलने वाली बीमारी समझते हैं, जबकि हकीकत इससे बिल्कुल अलग है। एचआ`,
+    content_hi: `नई दिल्ली, 30 नवंबर (आईएएनएस)। एचआईवी और एड्स का नाम सुनते ही आज भी कई लोगों के मन में डर और कई तरह की गलतफहमियां पैदा हो जाती हैं। कुछ लोग इसे छूने, साथ बैठने या खाना खाने से फैलने वाली बीमारी समझते हैं, जबकि हकीकत इससे बिल्कुल अलग है। एचआईवी के बारे में सही जानकारी, समय पर जांच और बेहतर इलाज के जरिए इस संक्रमण से बचाव किया जा सकता है।
+
+इसी संदेश को आगे बढ़ाने के लिए हर साल 1 दिसंबर को विश्व एड्स दिवस मनाया जाता है। इस साल की थीम 'एंडिंग एड्स स्टार्ट्स विद एक्सेस' (एड्स का अंत सबकी पहुंच सुनिश्चित करने से शुरू होता है) है।
+
+विश्व स्वास्थ्य संगठन (डब्ल्यूएचओ) के मुताबिक, एड्स को 2030 तक सार्वजनिक स्वास्थ्य के लिए खतरा बनने से रोकने का लक्ष्य अभी भी चुनौती बना हुआ है। स्वास्थ्य सेवाओं तक असमान पहुंच, आर्थिक परेशानियां और जागरूकता की कमी इस दिशा में बड़ी बाधाएं हैं। संगठन का कहना है कि एचआईवी की रोकथाम, जांच, इलाज और देखभाल की सुविधाएं हर व्यक्ति तक पहुंचनी चाहिए। साल 2025 के आंकड़ों के अनुसार, दुनियाभर में करीब 4.1 करोड़ लोग एचआईवी के साथ जी रहे थे। इसी साल लगभग 5.7 लाख लोगों की एचआईवी से जुड़ी वजहों से मौत हुई, जबकि करीब 12 लाख लोग नए संक्रमण की चपेट में आए।
+
+हालांकि, एचआईवी और एड्स एक ही चीज नहीं हैं। एचआईवी वायरस है, जबकि एड्स इस संक्रमण की सबसे गंभीर अवस्था को कहा जाता है। एचआईवी शरीर की रोग प्रतिरोधक क्षमता पर हमला करता है। यह शरीर की सफेद रक्त कोशिकाओं को निशाना बनाता है, जिससे इम्यून सिस्टम धीरे-धीरे कमजोर होने लगता है। अगर समय पर इलाज न मिले, तो संक्रमण आगे चलकर एड्स की गंभीर अवस्था तक पहुंच सकता है।
+
+डब्ल्यूएचओ के अनुसार, एचआईवी संक्रमित व्यक्ति के खून, वीर्य, योनि के तरल पदार्थ और मां के दूध के संपर्क में आने से फैल सकता है। गर्भावस्था और प्रसव के दौरान मां से बच्चे में भी संक्रमण पहुंच सकता है। हालांकि, गले मिलने, हाथ मिलाने, साथ खाना खाने, एक ही बर्तन इस्तेमाल करने या सामान्य बातचीत करने से एचआईवी नहीं फैलता। इसलिए संक्रमित व्यक्ति से दूरी बनाने के बजाय उसे सहयोग और सम्मान देना जरूरी है।
+
+इस संक्रमण से बचाव के लिए यौन संबंध बनाते समय प्रोटेक्शन का इस्तेमाल करना, समय-समय पर एचआईवी और अन्य यौन संक्रमणों की जांच कराना और संक्रमित सुई या सिरिंज का इस्तेमाल न करना जरूरी है। डब्ल्यूएचओ प्री-एक्सपोजर प्रोफिलैक्सिस जैसी दवाओं को भी बचाव का एक विकल्प मानता है। वहीं, संभावित संक्रमण के संपर्क में आने के बाद पोस्ट-एक्सपोजर प्रोफिलैक्सिस के लिए जल्द से जल्द डॉक्टर से सलाह लेनी चाहिए।
+
+एचआईवी की पहचान के लिए रैपिड टेस्ट और अन्य जांच उपलब्ध हैं। हालांकि, एक ही जांच के आधार पर संक्रमण की पुष्टि नहीं की जाती। इसके लिए निर्धारित प्रक्रिया के तहत दोबारा और पुष्टि करने वाली जांच जरूरी होती है। संक्रमण का पता चलने पर इलाज में देरी नहीं करनी चाहिए।
+
+फिलहाल एचआईवी का कोई स्थायी इलाज नहीं है, लेकिन एंटीरेट्रोवायरल थेरेपी की मदद से इसे नियंत्रित किया जा सकता है। नियमित दवाएं लेने से शरीर में वायरस की मात्रा कम होती है और रोग प्रतिरोधक क्षमता बेहतर बनी रहती है।
+
+---
+
+**मूल स्रोत (Original Source):** [IANS LIVE](https://hindi.ianslive.in/aids-ke-khilaf-jang-mein-jagrukta-hi-hai-sabse-bada-hathiyar-who-ne-bataye-bachav-ke-tarike--20261130080431)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट IANS LIVE के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक एड्स के खिलाफ जंग में जागरूकता ही सबसे बड़ा हथियार, डब्ल्यूएचओ ने बताए बचाव के तरीके - IANS LIVE से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `IANS LIVE`,
+  },
+  {
+    id: 332,
+    title: `Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation`,
+    slug: `special-parliamentary-session-on-delimitation-live-parliament-now-has-2026`,
+    original_title: `Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:32:45Z`,
+    updated_at: `2026-11-30T05:32:45Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/special-parliamentary-session-on-delimitation-live-parliament-now-has-2026.jpg`,
+    image_alt: `Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `You don’t have any Active Subscription.`,
+    content: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 30, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### Constitutional Amendment Bill likely to be tabled today, Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill
+
+Updated - November 30, 2026 11:01 am IST
+
+Prime Minister Narendra Modi interacts during a meeting with the BJP Parliamentary Party Executive Committee ahead of special Parliament session on delimitation, in New Delhi on Sunday, November 29.
+                                                  | Photo Credit:  
+                          ANI
+
+A special sitting of the Parliament is set to begin on Monday (November 30, 2026) to discuss three Constitution Amendment bills, including the one on delimitation, seeking to provide proportionate increase of 50% seats across all States and Union Territories. This ratio will continue for 25 years till it changes according to the population in the Census after 2051. The Women’s Reservation Bill will come into effect along with the increase in seats.
+
+The NDA government is optimistic that its effort will meet success after the DMK has pledged its support to the amended version of the Bill, even after INDIA bloc leaders made an unsuccessful attempt to pursue the Tamil Nadu-based party to reconsider its decision. In Mumbai, Sharad Pawar gave no commitment after Opposition leaders met him.
+
+### ‘Uneasy’ middle path between democracy, federalism
+
+The current delimitation proposal is an exercise to find a middle path, though political expediency, rather than nobility, is the driving force behind it
+
+Keralam Home Minister Ramesh Chennithala said the DMK’s decision to support the proposed Delimitation Bill, despite opposition from INDIA bloc constituents, was contrary to Tamil Nadu’s political tradition and would not be accepted by the state’s people.
+
+Responding to questions about former Tamil Nadu Chief Minister and DMK president M K Stalin’s stand, Mr. Chennithala said all the INDIA bloc MPs from Keralam would vote against the bill, which he described as “a threat to the country’s federal structure and democracy.”
+
+Union Home Minister Amit Shah said, “We are grateful for the support extended by Shri @ysjagan Garu, YSRCP for accepting Hon PM Shri @narendramodi Ji’s appeal to support the Constitutional Amendment Bill to ensure Women’s Reservation in Parliament & Assemblies.”
+
+Union Parliamentary Affairs Minister Kiren Rijiju says, “I appeal to the members of every political party to join in and be a part of this historic moment. There will be plenty of other occasions for political manoeuvring; however, this is not the time for such politics.”
+
+Union Parliamentary Affairs Minister Kiren Rijiju on Monday cited former president Pranab Mukherjee’s views on increasing the strength of the Lok Sabha, saying women’s reservation and an increase in the number of seats in Parliament and state assemblies are the “call of the nation”.
+
+In a post on X, Rijiju shared a video of Mukherjee and said, “Dear MP Colleagues, there are times to do politics and there are moments when we rise above party politics for larger cause.”
+
+“That’s why I’m quoting former President Pranab Mukherjee ji. Women reservation & increasing the numbers of MP & MLA seats are call of the nation,” he said.
+
+Andhra Pradesh Chief Minister N. Chandrababu Naidu on Monday (November 30, 2026) urged all political parties to support the Women’s Reservation and Delimitation Bills, describing them as an opportunity to fulfil a three-decade-old promise of one-third representation for women in legislatures, ahead of the special sitting of the Parliament on Monday (November 30, 2026) morning.
+
+In a post of X, Union Home Minister Amit Shah said, “We are grateful for the support extended by Shri K. Chandrashekar Rao Garu, BRS for accepting Hon PM Shri @narendramodi Ji’s appeal to support the Constitutional Amendment Bill to ensure Women’s Reservation in Parliament & Assemblies”
+
+Amid a dispute over the status of 20 Lok Sabha members who announced merger with the Nationalist Citizens Party of India (NCPI), Kakoli Ghosh Dastidar, who is part of the group, on Sunday (November 29, 2026) issued a three-line whip to Abhishek Banerjee, Trinamool Congress’s Lok Sabha leader, directing him to vote in favour of the Delimitation (Second) Bill, 2026. Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party Kakoli Ghosh Dastidar issues a three-line whip to Abhishek Banerjee to back the Delimitation Bill amid TMC-NCPI merger disputes.
+
+### Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece)`,
+    title_en: `Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation`,
+    summary_en: `You don’t have any Active Subscription.`,
+    content_en: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 30, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### Constitutional Amendment Bill likely to be tabled today, Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill
+
+Updated - November 30, 2026 11:01 am IST
+
+Prime Minister Narendra Modi interacts during a meeting with the BJP Parliamentary Party Executive Committee ahead of special Parliament session on delimitation, in New Delhi on Sunday, November 29.
+                                                  | Photo Credit:  
+                          ANI
+
+A special sitting of the Parliament is set to begin on Monday (November 30, 2026) to discuss three Constitution Amendment bills, including the one on delimitation, seeking to provide proportionate increase of 50% seats across all States and Union Territories. This ratio will continue for 25 years till it changes according to the population in the Census after 2051. The Women’s Reservation Bill will come into effect along with the increase in seats.
+
+The NDA government is optimistic that its effort will meet success after the DMK has pledged its support to the amended version of the Bill, even after INDIA bloc leaders made an unsuccessful attempt to pursue the Tamil Nadu-based party to reconsider its decision. In Mumbai, Sharad Pawar gave no commitment after Opposition leaders met him.
+
+### ‘Uneasy’ middle path between democracy, federalism
+
+The current delimitation proposal is an exercise to find a middle path, though political expediency, rather than nobility, is the driving force behind it
+
+Keralam Home Minister Ramesh Chennithala said the DMK’s decision to support the proposed Delimitation Bill, despite opposition from INDIA bloc constituents, was contrary to Tamil Nadu’s political tradition and would not be accepted by the state’s people.
+
+Responding to questions about former Tamil Nadu Chief Minister and DMK president M K Stalin’s stand, Mr. Chennithala said all the INDIA bloc MPs from Keralam would vote against the bill, which he described as “a threat to the country’s federal structure and democracy.”
+
+Union Home Minister Amit Shah said, “We are grateful for the support extended by Shri @ysjagan Garu, YSRCP for accepting Hon PM Shri @narendramodi Ji’s appeal to support the Constitutional Amendment Bill to ensure Women’s Reservation in Parliament & Assemblies.”
+
+Union Parliamentary Affairs Minister Kiren Rijiju says, “I appeal to the members of every political party to join in and be a part of this historic moment. There will be plenty of other occasions for political manoeuvring; however, this is not the time for such politics.”
+
+Union Parliamentary Affairs Minister Kiren Rijiju on Monday cited former president Pranab Mukherjee’s views on increasing the strength of the Lok Sabha, saying women’s reservation and an increase in the number of seats in Parliament and state assemblies are the “call of the nation”.
+
+In a post on X, Rijiju shared a video of Mukherjee and said, “Dear MP Colleagues, there are times to do politics and there are moments when we rise above party politics for larger cause.”
+
+“That’s why I’m quoting former President Pranab Mukherjee ji. Women reservation & increasing the numbers of MP & MLA seats are call of the nation,” he said.
+
+Andhra Pradesh Chief Minister N. Chandrababu Naidu on Monday (November 30, 2026) urged all political parties to support the Women’s Reservation and Delimitation Bills, describing them as an opportunity to fulfil a three-decade-old promise of one-third representation for women in legislatures, ahead of the special sitting of the Parliament on Monday (November 30, 2026) morning.
+
+In a post of X, Union Home Minister Amit Shah said, “We are grateful for the support extended by Shri K. Chandrashekar Rao Garu, BRS for accepting Hon PM Shri @narendramodi Ji’s appeal to support the Constitutional Amendment Bill to ensure Women’s Reservation in Parliament & Assemblies”
+
+Amid a dispute over the status of 20 Lok Sabha members who announced merger with the Nationalist Citizens Party of India (NCPI), Kakoli Ghosh Dastidar, who is part of the group, on Sunday (November 29, 2026) issued a three-line whip to Abhishek Banerjee, Trinamool Congress’s Lok Sabha leader, directing him to vote in favour of the Delimitation (Second) Bill, 2026. Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party Kakoli Ghosh Dastidar issues a three-line whip to Abhishek Banerjee to back the Delimitation Bill amid TMC-NCPI merger disputes.
+
+### Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Special Parliamentary session on Delimitation LIVE: Parliament now has another opportunity to take this mission forward, says PM Modi on women's reservation.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 333,
+    title: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    slug: `politics-breaking-report-89628-333-2026`,
+    original_title: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:32:47Z`,
+    updated_at: `2026-11-30T05:32:47Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cq2d9n1032gdo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-89628-333-2026.jpg`,
+    image_alt: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.`,
+    content: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.
+
+संसदीय कार्य मंत्री किरण रिजिजू ने घोषणा की है कि संसद का विशेष सत्र 30 नवंबर से 3 दिसंबर के बीच आयोजित किया जाएगा. दूसरी ओर देश में राजनीतिक समीकरण तेज़ी से बदल रहे हैं.
+
+डीएमके, बीआरएस और एनसीपी (शरद पवार) ने ऐसे संकेत दिए हैं कि वे केंद्र द्वारा लाए जा रहे परिसीमन विधेयक का समर्थन करेंगे. जबकि स्टालिन और शरद पवार को माने में इंडिया के शीर्ष नेता जुट गए हैं.
+
+27 नवंबर को हुई केंद्रीय मंत्रिमंडल की बैठक में महत्वपूर्ण फैसले लिए गए. द हिंदू की रिपोर्ट के अनुसार, संविधान (132वां संशोधन) विधेयक, 2026 को मंज़ूरी दे दी गई है.
+
+राजनीतिक गलियारों में ऐसी चर्चा है कि संसद के विशेष सत्र में विधेयक पेश करने के उद्देश्य से ही केंद्रीय मंत्रिमंडल ने यह निर्णय लिया है.
+
+केंद्रीय मंत्रिमंडल द्वारा मंजूर किए गए 132वें संविधान संशोधन विधेयक-2026 के अनुसार, देश में लोकसभा सीटों की अधिकतम संख्या 850 और किसी राज्य की विधानसभा में सीटों की अधिकतम संख्या 650 से अधिक नहीं हो सकती.
+
+महिलाओं को विधानमंडलों में 33 प्रतिशत आरक्षण देने वाले विधेयक के अनुच्छेद 334 (ए) में संशोधन करने वाला विधेयक भी केंद्र ने प्रस्तावित किया है.
+
+केंद्रीय कानून मंत्री अर्जुन राम मेघवाल ने एक बयान में कहा कि विधेयक में राज्यों और केंद्र शासित प्रदेशों में लोकसभा और विधानसभा सीटों की संख्या में 50 प्रतिशत तक बढ़ोतरी का प्रस्ताव किया गया है.
+
+हैदराबाद सेंट्रल यूनिवर्सिटी में राजनीति विज्ञान के प्रोफेसर ई. वेंकटेशु ने बीबीसी से कहा कि केंद्र परिसीमन विधेयक को महिला आरक्षण से जोड़कर 2029 के आम चुनावों से ही इसे लागू करने के लिए रणनीतिक कदम उठा रहा है.
+
+उन्होंने कहा, "अगर महिलाओं के लिए 33 प्रतिशत सीटें आरक्षित करनी हैं, तो उन्हें मौजूदा 543 सीटों में ही देना होगा. ऐसा करने पर पुरुषों के अवसर कम हो जाएंगे. पहले से मौजूद कई सांसद अपनी मौजूदा सीटें खो सकते हैं. उनका प्रतिनिधित्व कम न हो, इसके लिए सीटों की संख्या बढ़ाने का विचार केंद्र का प्रतीत होता है."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+केंद्रीय मंत्री अर्जुन मेघवाल ने एक ट्वीट में बताया कि केंद्र सरकार के प्रस्ताव के अनुसार, राज्यों की मौजूदा सीटों में 50 प्रतिशत बढ़ोतरी होने पर लोकसभा निर्वाचन क्षेत्रों की संख्या बढ़कर 816 हो जाएगी.
+
+केंद्र सरकार 2026 के बाद होने वाली पहली जनगणना तक निर्वाचन क्षेत्रों के परिसीमन पर रोक लगाने वाले संविधान के अनुच्छेद 81(3)(i) में संशोधन करने जा रही है.
+
+नए विधेयक के जरिए 2051 के बाद होने वाली पहली जनगणना के आंकड़े प्रकाशित होने तक लोकसभा सीटों के परिसीमन पर 'फ्रीज़' लगाया जाएगा.
+
+साथ ही, राज्यों और केंद्र शासित प्रदेशों की विधानसभा सीटों के परिसीमन से संबंधित मौजूदा '2001 की जनगणना के आधार' वाले प्रावधान को बदलकर, 132वें संविधान संशोधन विधेयक के लागू होने के समय उपलब्ध जनगणना के आंकड़ों के आधार पर सीटों का परिसीमन करने की व्यवस्था भी इस विधेयक में की जाएगी.
+
+हालांकि, प्रोफे़सर ई. वेंकटेशु का कहना है कि 2051 तक सीटों को फ्रीज़ करना उचित निर्णय नहीं है.
+
+उन्होंने कहा, "संविधान के अनुच्छेद 81 और 82 के अनुसार हर जनगणना के बाद निर्वाचन क्षेत्रों का परिसीमन होना चाहिए. लेकिन पिछले 50 वर्षों से निर्वाचन क्षेत्रों का परिसीमन नहीं हुआ है. अब सीटें बढ़ाई भी जाती हैं, तो भी उन्हें अगले 25 वर्षों तक फ्रीज़ करने का प्रस्ताव दिखाई देता है. यह देश की राजनीतिक तस्वीर के लिए अच्छा नहीं है."
+
+### उत्तर भारत की तुलना में दक्षिण भारत में बढ़ोतरी इस तरह
+
+दक्षिण भारत के राज्यों में वर्तमान 129 सीटों की संख्या बढ़कर 195 हो जाएगी.
+
+केंद्र सरकार का कहना है कि मौजूदा सीटों के हिसाब से इनकी हिस्सेदारी 23.76 प्रतिशत है, जो सीटें बढ़ने के बाद 23.90 प्रतिशत हो जाएगी.
+
+उत्तर और मध्य भारत के दस राज्यों की सीटों की संख्या वर्तमान 231 से बढ़कर 349 हो जाएगी.
+
+उत्तर प्रदेश, मध्य प्रदेश, बिहार, राजस्थान, पंजाब, हरियाणा, झारखंड, छत्तीसगढ़, उत्तराखंड और हिमाचल प्रदेश, इन दस राज्यों में लोकसभा की कुल 231 सीटें हैं, जो बढ़कर 349 हो जाएंगी.
+
+वर्तमान में 543 लोकसभा सीटों में इन राज्यों की हिस्सेदारी 42.54 प्रतिशत है. यदि लोकसभा की कुल सीटें बढ़कर 816 हो जाती हैं और इन राज्यों की सीटें 349 तक पहुंचती हैं, तो संसद में इनकी हिस्सेदारी मामूली बढ़कर 42.77 प्रतिशत हो जाएगी.
+
+### दक्षिण भारत में सीटें इस तरह बदलेंगी
+
+दक्षिण भारत के राज्यों के रूप में पहचाने जाने वाले तमिलनाडु, कर्नाटक, आंध्र प्रदेश, केरल और तेलंगाना में वर्तमान में 129 लोकसभा सीटें हैं. इनमें 50 प्रतिशत की वृद्धि होने पर यह संख्या 195 तक पहुंच जाएगी. यानी लगभग 66 अतिरिक्त सीटें बढ़ सकती हैं.
+
+तेलुगु राज्यों की बात करें तो आंध्र प्रदेश में फिलहाल 25 लोकसभा सीटें हैं. इनमें 50 प्रतिशत वृद्धि होने पर 13 सीटें बढ़कर कुल संख्या 38 तक पहुंच सकती है.
+
+विधानसभा सीटों की बात करें तो आंध्र प्रदेश में 175 सीटें हैं. यदि इनकी संख्या 50 प्रतिशत बढ़ाई जाती है तो 88 सीटें बढ़कर कुल संख्या 263 तक पहुंच सकती है.
+
+तेलंगाना में 17 लोकसभा सीटें हैं. यहां 9 सीटें बढ़कर कुल संख्या 26 तक पहुंच सकती है. वहीं विधानसभा सीटों की बात करें तो यहां 119 सीटें हैं. 50 प्रतिशत वृद्धि होने पर इनकी संख्या 179 तक पहुंच सकती है.
+
+हालांकि, विधानसभा सीटों की संख्या को लेकर केंद्र की ओर से कोई आधिकारिक जानकारी नहीं दी गई है.
+
+ऐसे में अगर 2011 की जनगणना के आधार पर सीमाएं तय की जाती हैं, तो क्या परिसीमन पुराने संयुक्त ज़िलों के आधार पर होगा या नए ज़िलों के अनुसार किया जाएगा, इस पर अभी तस्वीर स्पष्ट नहीं है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cq2d9n1032gdo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी?`,
+    summary_hi: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.`,
+    content_hi: `केंद्र सरकार लोकसभा और विधानसभा सीटों के डीलिमिटेशन (परिसीमन) के मक़सद से लाया जाने वाला परिसीमन (द्वितीय) विधेयक, 2026 संसद में पेश करने की तैयारी कर रही है.
+
+संसदीय कार्य मंत्री किरण रिजिजू ने घोषणा की है कि संसद का विशेष सत्र 30 नवंबर से 3 दिसंबर के बीच आयोजित किया जाएगा. दूसरी ओर देश में राजनीतिक समीकरण तेज़ी से बदल रहे हैं.
+
+डीएमके, बीआरएस और एनसीपी (शरद पवार) ने ऐसे संकेत दिए हैं कि वे केंद्र द्वारा लाए जा रहे परिसीमन विधेयक का समर्थन करेंगे. जबकि स्टालिन और शरद पवार को माने में इंडिया के शीर्ष नेता जुट गए हैं.
+
+27 नवंबर को हुई केंद्रीय मंत्रिमंडल की बैठक में महत्वपूर्ण फैसले लिए गए. द हिंदू की रिपोर्ट के अनुसार, संविधान (132वां संशोधन) विधेयक, 2026 को मंज़ूरी दे दी गई है.
+
+राजनीतिक गलियारों में ऐसी चर्चा है कि संसद के विशेष सत्र में विधेयक पेश करने के उद्देश्य से ही केंद्रीय मंत्रिमंडल ने यह निर्णय लिया है.
+
+केंद्रीय मंत्रिमंडल द्वारा मंजूर किए गए 132वें संविधान संशोधन विधेयक-2026 के अनुसार, देश में लोकसभा सीटों की अधिकतम संख्या 850 और किसी राज्य की विधानसभा में सीटों की अधिकतम संख्या 650 से अधिक नहीं हो सकती.
+
+महिलाओं को विधानमंडलों में 33 प्रतिशत आरक्षण देने वाले विधेयक के अनुच्छेद 334 (ए) में संशोधन करने वाला विधेयक भी केंद्र ने प्रस्तावित किया है.
+
+केंद्रीय कानून मंत्री अर्जुन राम मेघवाल ने एक बयान में कहा कि विधेयक में राज्यों और केंद्र शासित प्रदेशों में लोकसभा और विधानसभा सीटों की संख्या में 50 प्रतिशत तक बढ़ोतरी का प्रस्ताव किया गया है.
+
+हैदराबाद सेंट्रल यूनिवर्सिटी में राजनीति विज्ञान के प्रोफेसर ई. वेंकटेशु ने बीबीसी से कहा कि केंद्र परिसीमन विधेयक को महिला आरक्षण से जोड़कर 2029 के आम चुनावों से ही इसे लागू करने के लिए रणनीतिक कदम उठा रहा है.
+
+उन्होंने कहा, "अगर महिलाओं के लिए 33 प्रतिशत सीटें आरक्षित करनी हैं, तो उन्हें मौजूदा 543 सीटों में ही देना होगा. ऐसा करने पर पुरुषों के अवसर कम हो जाएंगे. पहले से मौजूद कई सांसद अपनी मौजूदा सीटें खो सकते हैं. उनका प्रतिनिधित्व कम न हो, इसके लिए सीटों की संख्या बढ़ाने का विचार केंद्र का प्रतीत होता है."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+केंद्रीय मंत्री अर्जुन मेघवाल ने एक ट्वीट में बताया कि केंद्र सरकार के प्रस्ताव के अनुसार, राज्यों की मौजूदा सीटों में 50 प्रतिशत बढ़ोतरी होने पर लोकसभा निर्वाचन क्षेत्रों की संख्या बढ़कर 816 हो जाएगी.
+
+केंद्र सरकार 2026 के बाद होने वाली पहली जनगणना तक निर्वाचन क्षेत्रों के परिसीमन पर रोक लगाने वाले संविधान के अनुच्छेद 81(3)(i) में संशोधन करने जा रही है.
+
+नए विधेयक के जरिए 2051 के बाद होने वाली पहली जनगणना के आंकड़े प्रकाशित होने तक लोकसभा सीटों के परिसीमन पर 'फ्रीज़' लगाया जाएगा.
+
+साथ ही, राज्यों और केंद्र शासित प्रदेशों की विधानसभा सीटों के परिसीमन से संबंधित मौजूदा '2001 की जनगणना के आधार' वाले प्रावधान को बदलकर, 132वें संविधान संशोधन विधेयक के लागू होने के समय उपलब्ध जनगणना के आंकड़ों के आधार पर सीटों का परिसीमन करने की व्यवस्था भी इस विधेयक में की जाएगी.
+
+हालांकि, प्रोफे़सर ई. वेंकटेशु का कहना है कि 2051 तक सीटों को फ्रीज़ करना उचित निर्णय नहीं है.
+
+उन्होंने कहा, "संविधान के अनुच्छेद 81 और 82 के अनुसार हर जनगणना के बाद निर्वाचन क्षेत्रों का परिसीमन होना चाहिए. लेकिन पिछले 50 वर्षों से निर्वाचन क्षेत्रों का परिसीमन नहीं हुआ है. अब सीटें बढ़ाई भी जाती हैं, तो भी उन्हें अगले 25 वर्षों तक फ्रीज़ करने का प्रस्ताव दिखाई देता है. यह देश की राजनीतिक तस्वीर के लिए अच्छा नहीं है."
+
+### उत्तर भारत की तुलना में दक्षिण भारत में बढ़ोतरी इस तरह
+
+दक्षिण भारत के राज्यों में वर्तमान 129 सीटों की संख्या बढ़कर 195 हो जाएगी.
+
+केंद्र सरकार का कहना है कि मौजूदा सीटों के हिसाब से इनकी हिस्सेदारी 23.76 प्रतिशत है, जो सीटें बढ़ने के बाद 23.90 प्रतिशत हो जाएगी.
+
+उत्तर और मध्य भारत के दस राज्यों की सीटों की संख्या वर्तमान 231 से बढ़कर 349 हो जाएगी.
+
+उत्तर प्रदेश, मध्य प्रदेश, बिहार, राजस्थान, पंजाब, हरियाणा, झारखंड, छत्तीसगढ़, उत्तराखंड और हिमाचल प्रदेश, इन दस राज्यों में लोकसभा की कुल 231 सीटें हैं, जो बढ़कर 349 हो जाएंगी.
+
+वर्तमान में 543 लोकसभा सीटों में इन राज्यों की हिस्सेदारी 42.54 प्रतिशत है. यदि लोकसभा की कुल सीटें बढ़कर 816 हो जाती हैं और इन राज्यों की सीटें 349 तक पहुंचती हैं, तो संसद में इनकी हिस्सेदारी मामूली बढ़कर 42.77 प्रतिशत हो जाएगी.
+
+### दक्षिण भारत में सीटें इस तरह बदलेंगी
+
+दक्षिण भारत के राज्यों के रूप में पहचाने जाने वाले तमिलनाडु, कर्नाटक, आंध्र प्रदेश, केरल और तेलंगाना में वर्तमान में 129 लोकसभा सीटें हैं. इनमें 50 प्रतिशत की वृद्धि होने पर यह संख्या 195 तक पहुंच जाएगी. यानी लगभग 66 अतिरिक्त सीटें बढ़ सकती हैं.
+
+तेलुगु राज्यों की बात करें तो आंध्र प्रदेश में फिलहाल 25 लोकसभा सीटें हैं. इनमें 50 प्रतिशत वृद्धि होने पर 13 सीटें बढ़कर कुल संख्या 38 तक पहुंच सकती है.
+
+विधानसभा सीटों की बात करें तो आंध्र प्रदेश में 175 सीटें हैं. यदि इनकी संख्या 50 प्रतिशत बढ़ाई जाती है तो 88 सीटें बढ़कर कुल संख्या 263 तक पहुंच सकती है.
+
+तेलंगाना में 17 लोकसभा सीटें हैं. यहां 9 सीटें बढ़कर कुल संख्या 26 तक पहुंच सकती है. वहीं विधानसभा सीटों की बात करें तो यहां 119 सीटें हैं. 50 प्रतिशत वृद्धि होने पर इनकी संख्या 179 तक पहुंच सकती है.
+
+हालांकि, विधानसभा सीटों की संख्या को लेकर केंद्र की ओर से कोई आधिकारिक जानकारी नहीं दी गई है.
+
+ऐसे में अगर 2011 की जनगणना के आधार पर सीमाएं तय की जाती हैं, तो क्या परिसीमन पुराने संयुक्त ज़िलों के आधार पर होगा या नए ज़िलों के अनुसार किया जाएगा, इस पर अभी तस्वीर स्पष्ट नहीं है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cq2d9n1032gdo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल में क्या है, दक्षिण भारत की ताक़त बढ़ेगी या घटेगी? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 334,
+    title: `GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds - Moneycontrol.com`,
+    slug: `gift-nifty-rises-150-pts-signals-firm-start-for-sensex-nifty-asian-mar-2026`,
+    original_title: `GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds - Moneycontrol.com`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:32:48Z`,
+    updated_at: `2026-11-30T05:32:48Z`,
+    source_name: `Moneycontrol.com`,
+    source_url: `https://www.moneycontrol.com/news/business/markets/gift-nifty-rises-150-pts-signals-firm-start-for-sensex-nifty-asian-markets-rally-wall-street-rebounds-14091376.html`,
+    source_courtesy: `Source: Moneycontrol.com`,
+    image_url: `/images/articles/gift-nifty-rises-150-pts-signals-firm-start-for-sensex-nifty-asian-mar-2026.jpg`,
+    image_alt: `GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds - Moneycontrol.com`,
+    image_courtesy: `Image: Moneycontrol.com (External Source Attribution)`,
+    image_photographer: `Moneycontrol.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Indian benchmark indices Sensex and Nifty are likely to open firm on Monday, with GIFT Nifty trading with gains amid a rally in Asian equities, a strong rebound on Wall Street and softer Brent crude prices. Sustained foreign institutional b`,
+    content: `Indian benchmark indices Sensex and Nifty are likely to open firm on Monday, with GIFT Nifty trading with gains amid a rally in Asian equities, a strong rebound on Wall Street and softer Brent crude prices. Sustained foreign institutional buying could lend further support to domestic equities as investors turn their attention to the Reserve Bank of India's (RBI) monetary policy decision and key US economic data later this week.
+
+GIFT Nifty was trading at 25,825 around 8 am, up 155 points, or 0.6 percent.
+
+Indian equities had ended sharply lower on Friday amid rising crude oil prices, a weakening rupee and selling pressure in IT, realty and financial stocks. The Sensex fell 989.3 points, or 1.2 percent, to 83,339.3, while the Nifty declined 277.3 points, or 1.1 percent, to 25,607.2. Foreign institutional investors (FIIs) continued their buying streak, purchasing equities worth Rs 1,634 crore, while domestic institutional investors (DIIs) turned net sellers, offloading shares worth Rs 556 crore.
+
+Asian markets rally; KOSPI jumps 2.7%, Nikkei gains 1.6%
+
+Asian equities advanced on Monday as investors returned to beaten-down stocks following a turbulent month marked by a sharp correction in artificial intelligence (AI) and semiconductor stocks.
+
+Share Markets Live Updates | Sensex, Nifty, GIFT Nifty Today
+
+South Korea's KOSPI surged 2.7 percent, while Japan's Nikkei 225 gained 1.6 percent. The MSCI index of Asia-Pacific shares outside Japan advanced 0.7 percent. Despite the recovery, Japanese equities remain on course for a steep monthly decline, with the Nikkei down 5.9 percent in November.
+
+US stock futures also traded higher during Asian trading hours, with S&P 500 futures gaining 0.5 percent and Nasdaq futures advancing 0.8 percent.
+
+Wall Street rebounds as Nasdaq surges over 2%
+
+US equities ended sharply higher on Friday as investors returned from the Thanksgiving holiday and renewed buying interest in hard-hit AI-linked stocks helped the major indices register weekly gains. The Nasdaq Composite surged 543.7 points, or 2.3 percent, to 24,129.5, while the S&P 500 gained 114.7 points, or 1.6 percent, to 7,297.5. The Dow Jones Industrial Average advanced 592 points, or 1.2 percent, to 50,774.9.
+
+Brent crude eases below $91 after OPEC+ meeting
+
+Crude oil prices traded mixed on Monday after the Organisation of the Petroleum Exporting Countries and its allies (OPEC+) failed to agree on new production quotas at Sunday's meeting, leaving uncertainty over the group's output policy for 2027.
+
+Brent crude futures for February delivery eased 0.2 percent to $90.70 a barrel, while US West Texas Intermediate crude futures gained 0.2 percent to $83.25 a barrel.
+
+RBI policy decision, US jobs data to guide markets
+
+Investors will closely monitor a series of US economic data releases this week, culminating in the November employment report on Friday, which could influence expectations over the Federal Reserve's monetary policy trajectory. Financial markets are pricing in a 99 percent probability of a US interest rate hike in December, with expectations of further monetary tightening next year.
+
+Ponmudi R, CEO of Enrich Money, said global cues had turned supportive following Friday's strong rebound on Wall Street, although the ability of domestic equities to sustain their opening gains would remain crucial.
+
+Institutional flows, crude oil prices, geopolitical developments in West Asia, global technology sentiment and investor positioning ahead of the RBI's monetary policy decision are likely to shape the market's direction through the session.
+
+Disclaimer: The views and investment tips expressed by experts on Moneycontrol are their own and not those of the website or its management. Moneycontrol advises users to check with certified experts before taking any investment decisions.
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/markets/gift-nifty-rises-150-pts-signals-firm-start-for-sensex-nifty-asian-markets-rally-wall-street-rebounds-14091376.html)`,
+    title_en: `GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds - Moneycontrol.com`,
+    summary_en: `Indian benchmark indices Sensex and Nifty are likely to open firm on Monday, with GIFT Nifty trading with gains amid a rally in Asian equities, a strong rebound on Wall Street and softer Brent crude prices. Sustained foreign institutional b`,
+    content_en: `Indian benchmark indices Sensex and Nifty are likely to open firm on Monday, with GIFT Nifty trading with gains amid a rally in Asian equities, a strong rebound on Wall Street and softer Brent crude prices. Sustained foreign institutional buying could lend further support to domestic equities as investors turn their attention to the Reserve Bank of India's (RBI) monetary policy decision and key US economic data later this week.
+
+GIFT Nifty was trading at 25,825 around 8 am, up 155 points, or 0.6 percent.
+
+Indian equities had ended sharply lower on Friday amid rising crude oil prices, a weakening rupee and selling pressure in IT, realty and financial stocks. The Sensex fell 989.3 points, or 1.2 percent, to 83,339.3, while the Nifty declined 277.3 points, or 1.1 percent, to 25,607.2. Foreign institutional investors (FIIs) continued their buying streak, purchasing equities worth Rs 1,634 crore, while domestic institutional investors (DIIs) turned net sellers, offloading shares worth Rs 556 crore.
+
+Asian markets rally; KOSPI jumps 2.7%, Nikkei gains 1.6%
+
+Asian equities advanced on Monday as investors returned to beaten-down stocks following a turbulent month marked by a sharp correction in artificial intelligence (AI) and semiconductor stocks.
+
+Share Markets Live Updates | Sensex, Nifty, GIFT Nifty Today
+
+South Korea's KOSPI surged 2.7 percent, while Japan's Nikkei 225 gained 1.6 percent. The MSCI index of Asia-Pacific shares outside Japan advanced 0.7 percent. Despite the recovery, Japanese equities remain on course for a steep monthly decline, with the Nikkei down 5.9 percent in November.
+
+US stock futures also traded higher during Asian trading hours, with S&P 500 futures gaining 0.5 percent and Nasdaq futures advancing 0.8 percent.
+
+Wall Street rebounds as Nasdaq surges over 2%
+
+US equities ended sharply higher on Friday as investors returned from the Thanksgiving holiday and renewed buying interest in hard-hit AI-linked stocks helped the major indices register weekly gains. The Nasdaq Composite surged 543.7 points, or 2.3 percent, to 24,129.5, while the S&P 500 gained 114.7 points, or 1.6 percent, to 7,297.5. The Dow Jones Industrial Average advanced 592 points, or 1.2 percent, to 50,774.9.
+
+Brent crude eases below $91 after OPEC+ meeting
+
+Crude oil prices traded mixed on Monday after the Organisation of the Petroleum Exporting Countries and its allies (OPEC+) failed to agree on new production quotas at Sunday's meeting, leaving uncertainty over the group's output policy for 2027.
+
+Brent crude futures for February delivery eased 0.2 percent to $90.70 a barrel, while US West Texas Intermediate crude futures gained 0.2 percent to $83.25 a barrel.
+
+RBI policy decision, US jobs data to guide markets
+
+Investors will closely monitor a series of US economic data releases this week, culminating in the November employment report on Friday, which could influence expectations over the Federal Reserve's monetary policy trajectory. Financial markets are pricing in a 99 percent probability of a US interest rate hike in December, with expectations of further monetary tightening next year.
+
+Ponmudi R, CEO of Enrich Money, said global cues had turned supportive following Friday's strong rebound on Wall Street, although the ability of domestic equities to sustain their opening gains would remain crucial.
+
+Institutional flows, crude oil prices, geopolitical developments in West Asia, global technology sentiment and investor positioning ahead of the RBI's monetary policy decision are likely to shape the market's direction through the session.
+
+Disclaimer: The views and investment tips expressed by experts on Moneycontrol are their own and not those of the website or its management. Moneycontrol advises users to check with certified experts before taking any investment decisions.
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/markets/gift-nifty-rises-150-pts-signals-firm-start-for-sensex-nifty-asian-markets-rally-wall-street-rebounds-14091376.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Moneycontrol.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds - Moneycontrol.com.`,
+    primary_source: `Moneycontrol.com`,
+  },
+  {
+    id: 335,
+    title: `गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak`,
+    slug: `markets-breaking-report-49113-335-2026`,
+    original_title: `गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:32:54Z`,
+    updated_at: `2026-11-30T05:32:54Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/opinion-analysis-/story/gold-price-fall-raises-risk-for-loan-sector-rbi-monitoring-ntc-dhrj-dskc-2709905-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0c4a368632b-gold-loan-borrowers-may-face-fresh-challenges-295221267.jpeg`,
+    image_alt: `गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं. दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखि`,
+    content: `सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं. दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखिम बढ़ जाता है. और पढ़ेंशादियों का सीजन है और सोने की कीमतों में गिरावट का भी.
+
+ऐसे में यह गिरावट उन परिवारों के लिए राहत की खबर हो सकती है, जिनके घरों में शादी की तैयारियां चल रही हैं. सबसे बड़ी बात कि हमारे देश में शादी-ब्याह के दौरान सोना खरीदना सिर्फ शौक या निवेश का मामला नहीं, बल्कि सामाजिक और पारिवारिक जरूरत भी मानी जाती है. ऐसे में सोने की कीमत घटने का सबसे सीधा फायदा उन लोगों के लिए है, जिन्हें गहने खरीदने हैं.जनवरी के बाद से ही सोने और चांदी की कीमतों में रिकॉर्डतोड़ गिरावट देखने को मिली है.
+
+मल्टी कमोडिटी एक्सचेंज (MCX) के मुताबिक, 10 महीने से ज्‍यादा वक्‍त में फ्यूचर सोना अपने हाई से करीब 72000 रुपये प्रति 10 ग्राम सस्‍ता हो चुका है. तकनीकी तौर पर देखें तो सोना शायद ही कभी इतनी तेजी से गिरा होगा. अमेरिकी और ग्लोबल मार्केट की गतिविधियों पर नजर रखने वाला चर्चित प्लेटफॉर्म द कोबेइसी लेटर (The Kobeissi Letter) के डाटा को मानें तो सोना ओवरसोल्‍ड हो चुका है यानी बहुत ज्‍यादा गिर चुका है.
+
+सोने की कीमत अपने 200 दिन के मूविंग एवरेज से 20% नीचे कारोबार कर रही है, जो जून 2013 के बाद से सबसे बड़ी गिरावट को दिखाता है. इसका मतलब है कि सोने में 13 साल की सबसे बड़ी गिरावट आई है. हाल के हफ्तों में यह गिरावट और तेज हुई है. इसकी एक वजह अमेरिकी फेडरल रिजर्व की ओर से ब्याज दरों को लेकर सख्त रुख अपनाने की आशंका है.
+
+Advertisement        आमतौर पर किसी भी चीज की कीमतों में गिरावट उपभोक्ताओं के लिए राहत की ही बात मानी जाती है. लेकिन सोना के मामले में जैसा दिख रहा है, वैसा है नहीं. इसका असर बैंकिंग सिस्टम से लेकर हमारी अर्थव्यवस्था पर देखने को मिल सकता है. मसला यह है कि सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं.
+
+दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखिम बढ़ जाता है.सोने की कीमत घटने का सीधा असर गोल्ड लोन लेने वालों पर भी पड़ सकता है. मान लीजिए किसी व्यक्ति ने 10 लाख रुपये का सोना गिरवी रखकर 8 लाख रुपये का कर्ज लिया.
+
+अगर सोने की कीमत काफी गिरती है, तो गिरवी रखे सोने का मूल्य कर्ज की तुलना में कम हो जाएगा. ऐसे में कर्ज देने वाले बैंक या वित्तीय कंपनियां अतिरिक्त सोना गिरवी रखने या कर्ज का कुछ हिस्सा चुकाने के लिए कह सकता है. अगर कीमतों में गिरावट लंबे समय तक जारी रहती है तो कर्ज की किस्तें चुकाने में चूक के मामले बढ़ सकते हैं.
+
+इससे वित्तीय कंपनियों को नुकसान उठाना पड़ सकता है. Advertisement        RBI क्या कदम उठा रहा हैदूसरी बड़ी बात यह कि बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFC) को गिरवी रखे सोने के मूल्य का अधिकतम 85 फीसदी तक कर्ज देने की इजाजत है. इस स्थिति को देखते हुए रिजर्व बैंक ऑफ इंडिया (RBI) ने गोल्ड लोन देने वाले बैंकों और वित्तीय कंपनियों की निगरानी बढ़ा दी है.
+
+आरबीआई यह जांच कर रहा है कि सोने की मौजूदा कीमत के मुकाबले कर्ज की रकम तय सीमा के भीतर है या नहीं. ब्लूमबर्ग की रिपोर्ट के मुताबिक, भारत का गोल्ड लोन बाजार करीब 23 लाख करोड़ रुपये का हो चुका है. हालांकि, सितंबर तक गोल्ड लोन का हिस्सा भारत के कुल बैंक कर्ज में करीब 2.5 फीसदी ही था.
+
+इसलिए फिलहाल इससे पूरी बैंकिंग व्यवस्था पर बड़े जोखिम की आशंका सीमित है. फिर भी आने वाली कुछ तिमाहियों तक गोल्ड लोन देने वाली कंपनियों के सामने भुगतान संबंधी दबाव बने रहने की आशंका है. ऐसे में रिजर्व बैंक ऑफ इंडिया ने एहतियातन पूरे मामले को रेगुलेट करने के लिए अपनी निगरानी बढ़ी दी है.सोने की कीमतों में आई ताजा गिरावट ने निवेशकों को भी चौंका दिया है.
+
+जनवरी 2026 में रिकॉर्ड ऊंचाई छूने के बाद सोना करीब 28 फीसदी तक टूट चुका है. सोने के इतिहास पर नजर डालें तो यह गिरावट कोई बिल्कुल नई घटना नहीं है. इससे पहले भी जब सोने की कीमतें तेजी से बढ़ी हैं, उसके बाद उनमें बड़ी गिरावट देखने को मिली है. यहां एक बात यह भी ध्यान देने वाली है कि इंटरनेशनल मार्केट में सोने की कीमतों में आई गिरावट का पूरा असर भारतीय खरीदारों तक नहीं पहुंचा है.
+
+इसकी पहली वजह यह है कि केंद्र सरकार ने इसी साल मई में सोने पर आयात शुल्क 6 फीसदी से बढ़ाकर 15 फीसदी कर दिया. इससे विदेश से आने वाला सोना महंगा हो गया. Advertisement        इंटरनेशनल मार्केट में कीमतें गिरने के बावजूद घरेलू बाजार में सोने की कीमतों को सहारा मिला. दूसरी वजह रुपये की कमजोरी रही.
+
+दरअसल, इंटरनेशनल मार्केट में सोने का कारोबार डॉलर में होता है. ऐसे में जब रुपया डॉलर के मुकाबले कमजोर होता है तो भारत के लिए सोने का आयात महंगा हो जाता है. इससे वैश्विक बाजार में सोने की कीमत घटने का पूरा फायदा भारतीय ग्राहकों को नहीं मिल पाता. इस पूरे मामले का लब्बोलुआब यह है कि कीमतों में आई गिरावट यह बताती है कि सोना हमेशा एकतरफा मुनाफा देने वाला निवेश नहीं है.
+
+इसमें भी तेजी के बाद बड़ी गिरावट आ सकती है. इसलिए सिर्फ कीमतों में तेजी देखकर निवेश करना जोखिम भरा हो सकता है. हालांकि, यह भी सच है कि कीमतों में गिरावट या उछाल भी स्थायी नहीं है. ठीक उसी तरह जैसे &#039;ग्रहण&#039; भी कुछ समय के लिए ही होता है. फिर सब सामान्य. गोल्ड के मामले में भी यही बात कही जा सकती है.
+
+---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/opinion-analysis-/story/gold-price-fall-raises-risk-for-loan-sector-rbi-monitoring-ntc-dhrj-dskc-2709905-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak`,
+    summary_hi: `सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं. दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखि`,
+    content_hi: `सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं. दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखिम बढ़ जाता है. और पढ़ेंशादियों का सीजन है और सोने की कीमतों में गिरावट का भी.
+
+ऐसे में यह गिरावट उन परिवारों के लिए राहत की खबर हो सकती है, जिनके घरों में शादी की तैयारियां चल रही हैं. सबसे बड़ी बात कि हमारे देश में शादी-ब्याह के दौरान सोना खरीदना सिर्फ शौक या निवेश का मामला नहीं, बल्कि सामाजिक और पारिवारिक जरूरत भी मानी जाती है. ऐसे में सोने की कीमत घटने का सबसे सीधा फायदा उन लोगों के लिए है, जिन्हें गहने खरीदने हैं.जनवरी के बाद से ही सोने और चांदी की कीमतों में रिकॉर्डतोड़ गिरावट देखने को मिली है.
+
+मल्टी कमोडिटी एक्सचेंज (MCX) के मुताबिक, 10 महीने से ज्‍यादा वक्‍त में फ्यूचर सोना अपने हाई से करीब 72000 रुपये प्रति 10 ग्राम सस्‍ता हो चुका है. तकनीकी तौर पर देखें तो सोना शायद ही कभी इतनी तेजी से गिरा होगा. अमेरिकी और ग्लोबल मार्केट की गतिविधियों पर नजर रखने वाला चर्चित प्लेटफॉर्म द कोबेइसी लेटर (The Kobeissi Letter) के डाटा को मानें तो सोना ओवरसोल्‍ड हो चुका है यानी बहुत ज्‍यादा गिर चुका है.
+
+सोने की कीमत अपने 200 दिन के मूविंग एवरेज से 20% नीचे कारोबार कर रही है, जो जून 2013 के बाद से सबसे बड़ी गिरावट को दिखाता है. इसका मतलब है कि सोने में 13 साल की सबसे बड़ी गिरावट आई है. हाल के हफ्तों में यह गिरावट और तेज हुई है. इसकी एक वजह अमेरिकी फेडरल रिजर्व की ओर से ब्याज दरों को लेकर सख्त रुख अपनाने की आशंका है.
+
+Advertisement        आमतौर पर किसी भी चीज की कीमतों में गिरावट उपभोक्ताओं के लिए राहत की ही बात मानी जाती है. लेकिन सोना के मामले में जैसा दिख रहा है, वैसा है नहीं. इसका असर बैंकिंग सिस्टम से लेकर हमारी अर्थव्यवस्था पर देखने को मिल सकता है. मसला यह है कि सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं.
+
+दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखिम बढ़ जाता है.सोने की कीमत घटने का सीधा असर गोल्ड लोन लेने वालों पर भी पड़ सकता है. मान लीजिए किसी व्यक्ति ने 10 लाख रुपये का सोना गिरवी रखकर 8 लाख रुपये का कर्ज लिया.
+
+अगर सोने की कीमत काफी गिरती है, तो गिरवी रखे सोने का मूल्य कर्ज की तुलना में कम हो जाएगा. ऐसे में कर्ज देने वाले बैंक या वित्तीय कंपनियां अतिरिक्त सोना गिरवी रखने या कर्ज का कुछ हिस्सा चुकाने के लिए कह सकता है. अगर कीमतों में गिरावट लंबे समय तक जारी रहती है तो कर्ज की किस्तें चुकाने में चूक के मामले बढ़ सकते हैं.
+
+इससे वित्तीय कंपनियों को नुकसान उठाना पड़ सकता है. Advertisement        RBI क्या कदम उठा रहा हैदूसरी बड़ी बात यह कि बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFC) को गिरवी रखे सोने के मूल्य का अधिकतम 85 फीसदी तक कर्ज देने की इजाजत है. इस स्थिति को देखते हुए रिजर्व बैंक ऑफ इंडिया (RBI) ने गोल्ड लोन देने वाले बैंकों और वित्तीय कंपनियों की निगरानी बढ़ा दी है.
+
+आरबीआई यह जांच कर रहा है कि सोने की मौजूदा कीमत के मुकाबले कर्ज की रकम तय सीमा के भीतर है या नहीं. ब्लूमबर्ग की रिपोर्ट के मुताबिक, भारत का गोल्ड लोन बाजार करीब 23 लाख करोड़ रुपये का हो चुका है. हालांकि, सितंबर तक गोल्ड लोन का हिस्सा भारत के कुल बैंक कर्ज में करीब 2.5 फीसदी ही था.
+
+इसलिए फिलहाल इससे पूरी बैंकिंग व्यवस्था पर बड़े जोखिम की आशंका सीमित है. फिर भी आने वाली कुछ तिमाहियों तक गोल्ड लोन देने वाली कंपनियों के सामने भुगतान संबंधी दबाव बने रहने की आशंका है. ऐसे में रिजर्व बैंक ऑफ इंडिया ने एहतियातन पूरे मामले को रेगुलेट करने के लिए अपनी निगरानी बढ़ी दी है.सोने की कीमतों में आई ताजा गिरावट ने निवेशकों को भी चौंका दिया है.
+
+जनवरी 2026 में रिकॉर्ड ऊंचाई छूने के बाद सोना करीब 28 फीसदी तक टूट चुका है. सोने के इतिहास पर नजर डालें तो यह गिरावट कोई बिल्कुल नई घटना नहीं है. इससे पहले भी जब सोने की कीमतें तेजी से बढ़ी हैं, उसके बाद उनमें बड़ी गिरावट देखने को मिली है. यहां एक बात यह भी ध्यान देने वाली है कि इंटरनेशनल मार्केट में सोने की कीमतों में आई गिरावट का पूरा असर भारतीय खरीदारों तक नहीं पहुंचा है.
+
+इसकी पहली वजह यह है कि केंद्र सरकार ने इसी साल मई में सोने पर आयात शुल्क 6 फीसदी से बढ़ाकर 15 फीसदी कर दिया. इससे विदेश से आने वाला सोना महंगा हो गया. Advertisement        इंटरनेशनल मार्केट में कीमतें गिरने के बावजूद घरेलू बाजार में सोने की कीमतों को सहारा मिला. दूसरी वजह रुपये की कमजोरी रही.
+
+दरअसल, इंटरनेशनल मार्केट में सोने का कारोबार डॉलर में होता है. ऐसे में जब रुपया डॉलर के मुकाबले कमजोर होता है तो भारत के लिए सोने का आयात महंगा हो जाता है. इससे वैश्विक बाजार में सोने की कीमत घटने का पूरा फायदा भारतीय ग्राहकों को नहीं मिल पाता. इस पूरे मामले का लब्बोलुआब यह है कि कीमतों में आई गिरावट यह बताती है कि सोना हमेशा एकतरफा मुनाफा देने वाला निवेश नहीं है.
+
+इसमें भी तेजी के बाद बड़ी गिरावट आ सकती है. इसलिए सिर्फ कीमतों में तेजी देखकर निवेश करना जोखिम भरा हो सकता है. हालांकि, यह भी सच है कि कीमतों में गिरावट या उछाल भी स्थायी नहीं है. ठीक उसी तरह जैसे &#039;ग्रहण&#039; भी कुछ समय के लिए ही होता है. फिर सब सामान्य. गोल्ड के मामले में भी यही बात कही जा सकती है.
+
+---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/opinion-analysis-/story/gold-price-fall-raises-risk-for-loan-sector-rbi-monitoring-ntc-dhrj-dskc-2709905-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 336,
+    title: `The Best Apple Cyber Monday Deals, All in One Place - WIRED`,
+    slug: `the-best-apple-cyber-monday-deals-all-in-one-place-wired-2026`,
+    original_title: `The Best Apple Cyber Monday Deals, All in One Place - WIRED`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `7 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:32:56Z`,
+    updated_at: `2026-11-30T05:32:56Z`,
+    source_name: `WIRED`,
+    source_url: `https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/`,
+    source_courtesy: `Source: WIRED`,
+    image_url: `/images/articles/the-best-apple-cyber-monday-deals-all-in-one-place-wired-2026.webp`,
+    image_alt: `The Best Apple Cyber Monday Deals, All in One Place - WIRED`,
+    image_courtesy: `Image: WIRED (External Source Attribution)`,
+    image_photographer: `WIRED`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `I've rounded up the best discounts on Apple products and accessories below. Everything you see has been hand-tested by a member of the WIRED Reviews team, and every price has been hand-checked ahead of publishing. We'll keep this story upda`,
+    content: `I've rounded up the best discounts on Apple products and accessories below. Everything you see has been hand-tested by a member of the WIRED Reviews team, and every price has been hand-checked ahead of publishing. We'll keep this story updated throughout the weekend and into next week.
+
+Be sure to check out our dedicated roundups of the Best iPad Deals, Best MacBook Deals, and Best AirPod Deals for more specific picks. Updated on November 29, 2026 at 8:00 pm PT: We've added deals on more Apple products, including the iPad Mini, Mac Mini, and Studio Display. We've also double-checked all the prices to ensure the deals are still live.
+
+AirPods Pro 3 are finally—actually—on sale. The best wireless earbuds for iPhone owners are usually slightly discounted, but this Cyber Monday price is a truly good deal worth considering if you're in the market for an earbud upgrade. They're comfortable, have great noise cancelation, and have never been this cheap before.
+
+For over-ear headphone enthusiasts looking to keep thing Apple, the AirPods Max 2 are the best option thanks to their clear sound and top-notch noise cancelation. They're also eye-wateringly expensive and basically never drop very far in price. If you've been hemming and hawing trying to figure out a smart time to buy, we think it's right now.
+
+We especially like these earbuds for working out. They fit around your ear so they'll stay in place while running—something AirPods definitely do not do (at least not for me). They have punchy sound and solid noise cancellation, plus dust and water resistance. We love this MacBook and think it's the best option for most people looking to buy a laptop of any kind.
+
+The only real drawback is its $1,299 price when it's not on sale. But at $250 off for Cyber Monday, now is a great time to buy. It strikes a balance between price and performance that WIRED editor Luke Larsen calls “unbeatable,” and it manages to do it in a sleek, high-quality build that inspires confidence.
+
+The inexpensive MacBook Neo doesn't drop in price very often, but Cyber Monday has given us its largest discount yet, bringing the price down to $599. We wish it had more RAM, but otherwise, the Neo is totally adequate for most basic use cases: think internet browsing, office software, video calls, and watching your favorite shows.
+
+The base iPad is the model we recommend most often, and while it is no stranger to sales, it's absolutely worth considering if you're thinking about getting someone an iPad as a gift. It isn't powerful enough to be a work machine, but for browsing, content streaming, and “games on your phone,” it'll do the trick.
+
+While we like to recommend the base iPad, the latest iPad Mini is a stunner. It sports an OLED screen, a newer A20 Pro chip inside, and even more memory (12 GB). My favorite upgrade is the new placement of the rear-facing camera, which is now found in the side bezel for landscape video calls.
+
+Your friends, family, and coworkers will thank you. And even though it came out just last month, it's already being discounted by $100. In my personal and professional opinion, the Apple AirTag doesn't get enough love. I became an AirTag enthusiast this year and now I have one on my keys, in my car, in my purse, and on my luggage.
+
+The four-pack price isn't as enticing as it could be, but picking up a single AirTag for under $20 is a steal. The batteries are replaceable and the Bluetooth tracker can play a loud chime if you're looking for it and can't find it. If you had to choose between the different Apple Watch models, make it the Series 12.
+
+It's the best Apple Watch you can buy because it has everything you would need in a wearable, including the latest health and fitness sensors. The battery lasts all day, and it supports fast charging, too. Unless you need the durability and advanced features of the Ultra, most people will be well-served by this Apple Watch.
+
+—Les Shu
+No iPad Pro or iPad Air is complete without the Apple Pencil Pro, especially for artists, designers, and notetakers. It's the best stylus you can buy because, well, Apple made sure of it. It offers superb pressure sensitivity, and there's no delay when the pen moves around the glass screen.
+
+The Apple Pencil USB-C is also on sale during Cyber Monday, but make sure you check the compatibility for both, since support is dependent on the iPad model. —Les Shu
+While they aren't laptop replacements, the iPad Air and iPad Pro come close, thanks to computing-like features Apple added to iPadOS.
+
+You will need a keyboard and mouse, and our favorite is Apple's Magic Keyboard. They are not cheap, but Cyber Monday takes the sting out a little bit. Besides beings a nice keyboard to travel with and to type on, it has a trackpad, so you don't need to carry a mouse. Other keyboard cases we like include the Logitech Combo Touch, which is also on sale.
+
+—Les Shu
+These days, the M6 Mac Mini is more than just a tiny desktop Mac for your home office. People have all kinds of different use cases for them, whether for building their own at-home servers or as a living room computer. It functions particularly well as an always-on AI box for running local agentic models right from your home, which is where much of the heightened demand for the Mac Mini has come from this year.
+
+The M6 adds a lot more performance over the previous M4 model, especially on the GPU front—and this $120 sale price makes it even more affordable. Apple's high-end external monitors rarely go on sale. The standard Studio Display released this year normally costs $1,600, but it's down $200 right now for Cyber Monday.
+
+Make no mistake: that's still a very expensive monitor. You can buy OLED displays for half the price these days. And yet, if you want the whole package, which includes a great webcam, booming speakers, and the gorgeous Apple polish, this is as good a price as you'll ever find on it.
+
+I should note that the Studio Display XDR, which uses Mini-LED rather than IPS, is not on sale right now. You can never have enough wall chargers. This option is tiny and comes in colors that match with many iPhones. It has folding prongs and a single USB-C port. I always keep one around for when my power bank inevitably dies.
+
+This MagSafe AirPods case is rugged and protective, with a magnetic closure that keeps your earbuds extra protected. The optional lanyard comes in handy if you don't have space to spare in your bag or pockets. These privacy protectors are dead simple to install, and we like that the edges of the glass are slightly rounded.
+
+Getting two for this price is a steal—both the clear version and the privacy version are discounted for Cyber Monday. This MagSafe wallet doubles as a tripod and is great to have around for emergency fit checks or group photos. I also like it for hands-free FaceTime calls. There's a version with Apple Find My compatibility that is also slightly discounted.
+
+MagSafe wallets can be tricky to use, but this one makes it easy to get your cards out. Simply press them in and the wallet's mechanism will pop them out for you to grab. The look isn't that special, but the functionality can't be beat. Think portable batteries are just for phones?
+
+Well, you haven't seen this one that's designed for phones and laptops. With a 25,000-mAh capacity, that's plenty to keep your devices juiced up when you can't get to an outlet. We love that it has an LCD that shows you the status and whether it needs to be recharged—nothing more devastating than a dead power bank.
+
+Don't worry about bringing a USB-C cable; there's one built in. —Les Shu
+
+Power up with unlimited access to WIRED. Get best-in-class reporting and exclusive subscriber content that's too important to ignore. Subscribe Today.
+
+---
+
+**Original Source:** [WIRED](https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/)`,
+    title_en: `The Best Apple Cyber Monday Deals, All in One Place - WIRED`,
+    summary_en: `I've rounded up the best discounts on Apple products and accessories below. Everything you see has been hand-tested by a member of the WIRED Reviews team, and every price has been hand-checked ahead of publishing. We'll keep this story upda`,
+    content_en: `I've rounded up the best discounts on Apple products and accessories below. Everything you see has been hand-tested by a member of the WIRED Reviews team, and every price has been hand-checked ahead of publishing. We'll keep this story updated throughout the weekend and into next week.
+
+Be sure to check out our dedicated roundups of the Best iPad Deals, Best MacBook Deals, and Best AirPod Deals for more specific picks. Updated on November 29, 2026 at 8:00 pm PT: We've added deals on more Apple products, including the iPad Mini, Mac Mini, and Studio Display. We've also double-checked all the prices to ensure the deals are still live.
+
+AirPods Pro 3 are finally—actually—on sale. The best wireless earbuds for iPhone owners are usually slightly discounted, but this Cyber Monday price is a truly good deal worth considering if you're in the market for an earbud upgrade. They're comfortable, have great noise cancelation, and have never been this cheap before.
+
+For over-ear headphone enthusiasts looking to keep thing Apple, the AirPods Max 2 are the best option thanks to their clear sound and top-notch noise cancelation. They're also eye-wateringly expensive and basically never drop very far in price. If you've been hemming and hawing trying to figure out a smart time to buy, we think it's right now.
+
+We especially like these earbuds for working out. They fit around your ear so they'll stay in place while running—something AirPods definitely do not do (at least not for me). They have punchy sound and solid noise cancellation, plus dust and water resistance. We love this MacBook and think it's the best option for most people looking to buy a laptop of any kind.
+
+The only real drawback is its $1,299 price when it's not on sale. But at $250 off for Cyber Monday, now is a great time to buy. It strikes a balance between price and performance that WIRED editor Luke Larsen calls “unbeatable,” and it manages to do it in a sleek, high-quality build that inspires confidence.
+
+The inexpensive MacBook Neo doesn't drop in price very often, but Cyber Monday has given us its largest discount yet, bringing the price down to $599. We wish it had more RAM, but otherwise, the Neo is totally adequate for most basic use cases: think internet browsing, office software, video calls, and watching your favorite shows.
+
+The base iPad is the model we recommend most often, and while it is no stranger to sales, it's absolutely worth considering if you're thinking about getting someone an iPad as a gift. It isn't powerful enough to be a work machine, but for browsing, content streaming, and “games on your phone,” it'll do the trick.
+
+While we like to recommend the base iPad, the latest iPad Mini is a stunner. It sports an OLED screen, a newer A20 Pro chip inside, and even more memory (12 GB). My favorite upgrade is the new placement of the rear-facing camera, which is now found in the side bezel for landscape video calls.
+
+Your friends, family, and coworkers will thank you. And even though it came out just last month, it's already being discounted by $100. In my personal and professional opinion, the Apple AirTag doesn't get enough love. I became an AirTag enthusiast this year and now I have one on my keys, in my car, in my purse, and on my luggage.
+
+The four-pack price isn't as enticing as it could be, but picking up a single AirTag for under $20 is a steal. The batteries are replaceable and the Bluetooth tracker can play a loud chime if you're looking for it and can't find it. If you had to choose between the different Apple Watch models, make it the Series 12.
+
+It's the best Apple Watch you can buy because it has everything you would need in a wearable, including the latest health and fitness sensors. The battery lasts all day, and it supports fast charging, too. Unless you need the durability and advanced features of the Ultra, most people will be well-served by this Apple Watch.
+
+—Les Shu
+No iPad Pro or iPad Air is complete without the Apple Pencil Pro, especially for artists, designers, and notetakers. It's the best stylus you can buy because, well, Apple made sure of it. It offers superb pressure sensitivity, and there's no delay when the pen moves around the glass screen.
+
+The Apple Pencil USB-C is also on sale during Cyber Monday, but make sure you check the compatibility for both, since support is dependent on the iPad model. —Les Shu
+While they aren't laptop replacements, the iPad Air and iPad Pro come close, thanks to computing-like features Apple added to iPadOS.
+
+You will need a keyboard and mouse, and our favorite is Apple's Magic Keyboard. They are not cheap, but Cyber Monday takes the sting out a little bit. Besides beings a nice keyboard to travel with and to type on, it has a trackpad, so you don't need to carry a mouse. Other keyboard cases we like include the Logitech Combo Touch, which is also on sale.
+
+—Les Shu
+These days, the M6 Mac Mini is more than just a tiny desktop Mac for your home office. People have all kinds of different use cases for them, whether for building their own at-home servers or as a living room computer. It functions particularly well as an always-on AI box for running local agentic models right from your home, which is where much of the heightened demand for the Mac Mini has come from this year.
+
+The M6 adds a lot more performance over the previous M4 model, especially on the GPU front—and this $120 sale price makes it even more affordable. Apple's high-end external monitors rarely go on sale. The standard Studio Display released this year normally costs $1,600, but it's down $200 right now for Cyber Monday.
+
+Make no mistake: that's still a very expensive monitor. You can buy OLED displays for half the price these days. And yet, if you want the whole package, which includes a great webcam, booming speakers, and the gorgeous Apple polish, this is as good a price as you'll ever find on it.
+
+I should note that the Studio Display XDR, which uses Mini-LED rather than IPS, is not on sale right now. You can never have enough wall chargers. This option is tiny and comes in colors that match with many iPhones. It has folding prongs and a single USB-C port. I always keep one around for when my power bank inevitably dies.
+
+This MagSafe AirPods case is rugged and protective, with a magnetic closure that keeps your earbuds extra protected. The optional lanyard comes in handy if you don't have space to spare in your bag or pockets. These privacy protectors are dead simple to install, and we like that the edges of the glass are slightly rounded.
+
+Getting two for this price is a steal—both the clear version and the privacy version are discounted for Cyber Monday. This MagSafe wallet doubles as a tripod and is great to have around for emergency fit checks or group photos. I also like it for hands-free FaceTime calls. There's a version with Apple Find My compatibility that is also slightly discounted.
+
+MagSafe wallets can be tricky to use, but this one makes it easy to get your cards out. Simply press them in and the wallet's mechanism will pop them out for you to grab. The look isn't that special, but the functionality can't be beat. Think portable batteries are just for phones?
+
+Well, you haven't seen this one that's designed for phones and laptops. With a 25,000-mAh capacity, that's plenty to keep your devices juiced up when you can't get to an outlet. We love that it has an LCD that shows you the status and whether it needs to be recharged—nothing more devastating than a dead power bank.
+
+Don't worry about bringing a USB-C cable; there's one built in. —Les Shu
+
+Power up with unlimited access to WIRED. Get best-in-class reporting and exclusive subscriber content that's too important to ignore. Subscribe Today.
+
+---
+
+**Original Source:** [WIRED](https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to WIRED.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for The Best Apple Cyber Monday Deals, All in One Place - WIRED.`,
+    primary_source: `WIRED`,
+  },
+  {
+    id: 337,
+    title: `Vivo S2 VS Motorola Edge 70 Fusion VS Nothing Phone 4a: डिजाइन, कैमरा, बैटरी, परफॉरमेंस, प्राइस और अन्य की तुलना - Digit`,
+    slug: `vivo-s2-vs-motorola-edge-70-fusion-vs-nothing-phone-4a-digit-2026`,
+    original_title: `Vivo S2 VS Motorola Edge 70 Fusion VS Nothing Phone 4a: डिजाइन, कैमरा, बैटरी, परफॉरमेंस, प्राइस और अन्य की तुलना - Digit`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:32:59Z`,
+    updated_at: `2026-11-30T05:32:59Z`,
+    source_name: `Digit`,
+    source_url: `https://www.digit.in/hi/features/mobile-phones/vivo-s2-vs-motorola-edge-70-fusion-vs-nothing-phone-4a-design-camera-battery-performance-price-and-other-compared.html`,
+    source_courtesy: `Source: Digit`,
+    image_url: `/images/articles/vivo-s2-vs-motorola-edge-70-fusion-vs-nothing-phone-4a-digit-2026.jpg`,
+    image_alt: `Vivo S2 VS Motorola Edge 70 Fusion VS Nothing Phone 4a: डिजाइन, कैमरा, बैटरी, परफॉरमेंस, प्राइस और अन्य की तुलना - Digit`,
+    image_courtesy: `Image: Digit (External Source Attribution)`,
+    image_photographer: `Digit`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Vivo S2 VS Motorola Edge 70 Fusion VS Nothing Phone 4a: डिजाइन, कैमरा, बैटरी, परफॉरमेंस, प्राइस और अन्य की तुलना Digit`,
+    content: `### Vivo S2 में 7050mAh और Motorola Edge 70 Fusion में 7000mAh बैटरी है।
+
+### Nothing Phone 4a में 5400mAh बैटरी मिलती है।
+
+### Motorola की शुरुआती लॉन्च कीमत 26,999 रुपये, Nothing की 31,999 रुपये और Vivo S2 की 39,999 रुपये है।
+
+करीब 30 से 40 हजार रुपये का स्मार्टफोन खरीदने की तैयारी है, तो बाजार में तीन ऐसे ऑप्शन मौजूद हैं, जो अलग-अलग खूबियों के साथ आते हैं। Vivo S2 बड़ी बैटरी और इसका प्रीमियम डिजाइन इसकी खासियत है। Motorola Edge 70 Fusion फास्ट चार्जिंग क्षमता के अलावा 144Hz डिस्प्ले के साथ आता है। वहीं, Nothing Phone 4a अपने ट्रांसपेरेंट डिजाइन और पेरिस्कोप कैमरे के कारण बाजार में आज भी उतना ही प्रासंगिक है, जितना यह अपने लॉन्च के समय लग रहा था। दिलचस्प बात यह है कि Vivo और Motorola की बैटरी क्षमता में महज 50mAh का अंतर है, लेकिन कीमत में 13,000 रुपये का फर्क है। ऐसे में समझना जरूरी है कि तीनों फोन आखिर किस मामले में एक दूसरे से ज्यादा बेहतर हैं और किस मामले में एक दूसरे को आमने सामने की टक्कर देते हैं।
+
+Vivo S2 में 6.83 इंच का 1.5K AMOLED डिस्प्ले है, जो 120Hz रिफ्रेश रेट और 3000 निट्स तक लोकल पीक ब्राइटनेस सपोर्ट करता है। फोन में कर्व्ड डिजाइन मिलता है। Motorola Edge 70 Fusion में 6.8 इंच की 1.5K Extreme AMOLED स्क्रीन है। यह 144Hz रिफ्रेश रेट और 5200 निट्स पीक ब्राइटनेस के साथ आती है। इसमें क्वाड-कर्व्ड डिजाइन और Gorilla Glass 7i प्रोटेक्शन भी है। दूसरी ओर, Nothing Phone 4a में 6.78 इंच का 1.5K AMOLED डिस्प्ले मिलता है, जिसका रिफ्रेश रेट 120Hz और पीक ब्राइटनेस 4500 निट्स है।
+
+Vivo S2 में 50MP Sony मेन कैमरा और 2MP सेकेंडरी कैमरा दिया गया है। सेल्फी के लिए 32MP फ्रंट कैमरा है। फोन में फ्रंट और रियर दोनों कैमरों से 4K वीडियो रिकॉर्डिंग का ऑप्शन मिल जाता है। Motorola Edge 70 Fusion में OIS सपोर्ट वाला 50MP Sony LYTIA 710 मेन कैमरा मिलता है और इस फोन में एक 13MP अल्ट्रावाइड कैमरा भी है। इसके अलावा फोन में एक 32MP का फ्रन्ट कैमरा भी दिया गया है। इसके अलावा Nothing Phone 4a में 50MP मेन कैमरा के अलावा एक 50MP पेरिस्कोप टेलीफोटो सेन्सर और एक 8MP अल्ट्रावाइड कैमरा भी है। सेल्फ़ी के लिए इस फोन में भी एक 32MP का फ्रन्ट कैमरा मिलता है।
+
+Vivo S2 में MediaTek Dimensity 7360-Turbo प्रोसेसर दिया गया है। यह 4nm चिपसेट है और इसके साथ 8GB LPDDR4X RAM तथा UFS 3.1 स्टोरेज मिलती है। वहीं, Motorola Edge 70 Fusion और Nothing Phone 4a दोनों में Snapdragon 7s Gen 4 प्रोसेसर है। यह भी 4nm तकनीक पर आधारित है।
+
+बैटरी को देखा जाए तो Vivo S2 सबसे आगे है। इसमें 7050mAh बैटरी मिलती है, जो 44W फास्ट चार्जिंग सपोर्ट करती है। इसके बाद Motorola Edge 70 Fusion आता है, इसमें एक 7000mAh बैटरी है। यानी Vivo से सिर्फ 50mAh कम। लेकिन Motorola में 68W TurboPower चार्जिंग मिलती है। वहीं, Nothing Phone 4a में इंडिया के बाजार में एक 5400mAh बैटरी और 50W फास्ट चार्जिंग मिलती है।
+
+तीनों स्मार्टफोन Android 16 पर आधारित सॉफ्टवेयर के साथ लॉन्च हुए थे। Vivo S2 में OriginOS 6 है। कंपनी तीन बड़े Android अपडेट और पांच साल के सिक्योरिटी अपडेट का वादा करती है। इसमें AI Captions, AI Erase और दूसरे AI टूल्स भी हैं। दूसरी ओर, Motorola Edge 70 Fusion में Hello UI मिलता है।
+
+इसमें moto AI, Google Gemini और Dolby Atmos वाले स्टीरियो स्पीकर हैं। फोन में IP68 और IP69 रेटिंग के साथ MIL-STD-810H ड्यूरेबिलिटी सर्टिफिकेशन भी है। इसके साथ साथ Nothing Phone 4a में Nothing OS 4.1 और Essential AI टूल्स मिलते हैं। कंपनी तीन बड़े OS अपडेट और छह साल के सिक्योरिटी अपडेट देने का वादा करती है। हालांकि, इसकी IP64 रेटिंग बाकी दोनों फोन से कम है।
+
+### भारत में तीनों फोन की कीमत और तुलना
+
+कीमत में Motorola सबसे सस्ता है। इसके 8GB+128GB वेरिएंट की लॉन्च कीमत 26,999 रुपये, 8GB+256GB की 29,999 रुपये और 12GB+256GB की 32,999 रुपये रखी गई थी। Nothing Phone 4a की शुरुआती कीमत 31,999 रुपये है। इसके 8GB+256GB मॉडल की कीमत 34,999 रुपये और 12GB+256GB की 37,999 रुपये है। वहीं, Vivo S2 का 8GB+128GB वेरिएंट 39,999 रुपये और 8GB+256GB मॉडल 44,999 रुपये में लॉन्च हुआ था। यहाँ बताए गए प्राइस तीनों ही फोन के लॉन्च प्राइस हैं। इस समय हो सकता है यह फोन आपको सस्ते में मिल जाएं।
+
+यह भी पढ़ें: Motorola Edge 70 Neo vs Samsung Galaxy A56 vs Nothing Phone 4a: स्पेक्स, कीमत और अन्य की तुलना
+
+Ashwani Kumar has been the heart of Digit Hindi for nearly nine years, now serving as Senior Editor and leading the Vernac team with passion. He’s known for making complex tech simple and relatable, helping millions discover gadgets, reviews, and news in their own language. Ashwani’s approachable writing and commitment have turned Digit Hindi into a trusted tech haven for regional readers across India, bridging the gap between technology and everyday life.
+
+Vivo X500 vs Vivo X300 Pro: डिस्प्ले, परफॉर्मेंस, कैमरा, कीमत और अन्य की पूरी तुलना
+
+Motorola Edge 70 Neo vs Samsung Galaxy A56 vs Nothing Phone 4a: स्पेक्स, कीमत और अन्य की तुलना
+
+200MP कैमरा, 8,400mAh बैटरी और दमदार प्रोसेसर! दिसंबर 2026 में लॉन्च हो सकते हैं ये 5 नए स्मार्टफोन
+
+Motorola Edge 70 Neo vs Motorola Edge 70 Pro: डिस्प्ले, परफॉर्मेंस, बैटरी, कीमत और अन्य की तुलना
+
+WhatsApp यूजर्स के लिए सरकार की बड़ी चेतावनी! Android और iPhone यूजर्स भूलकर भी न करें ये काम
+
+Mirzapur Season 4 OTT Release: कब देखने को मिलेगा कालीन भैया का भौकाल? जानें संभावित प्लॉट, कास्ट और स्ट्रीमिंग डिटेल्स
+
+WhatsApp का नया फीचर विदेश में बचाएगा रोमिंग का खर्च, ऐप से ही खरीद सकेंगे eSIM, फर्राटेदार चलेगा इंटरनेट?
+
+Jio Recharge Plan: 56 दिनों की वैलिडिटी, अनलिमिटेड डेटा-कॉलिंग के साथ मिल रहा सालभर के लिए ये खास फायदा
+
+Jio का 111 रुपये वाला धमाकेदार पैक! गेमिंग के साथ साथ मिलेंगे ये यूनीक फायदे.. देखें सम्पूर्ण बेनेफिट
+
+IMDb पर मिली 9 रेटिंग, 4 एपिसोड की ये सीरीज बार-बार देखते हैं लोग, शुरू करते ही भूल जाएंगे हर टेंशन, हंस-हंस कर होगा बुरा हाल
+
+---
+
+**मूल स्रोत (Original Source):** [Digit](https://www.digit.in/hi/features/mobile-phones/vivo-s2-vs-motorola-edge-70-fusion-vs-nothing-phone-4a-design-camera-battery-performance-price-and-other-compared.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Vivo S2 VS Motorola Edge 70 Fusion VS Nothing Phone 4a: डिजाइन, कैमरा, बैटरी, परफॉरमेंस, प्राइस और अन्य की तुलना - Digit`,
+    summary_hi: `Vivo S2 VS Motorola Edge 70 Fusion VS Nothing Phone 4a: डिजाइन, कैमरा, बैटरी, परफॉरमेंस, प्राइस और अन्य की तुलना Digit`,
+    content_hi: `### Vivo S2 में 7050mAh और Motorola Edge 70 Fusion में 7000mAh बैटरी है।
+
+### Nothing Phone 4a में 5400mAh बैटरी मिलती है।
+
+### Motorola की शुरुआती लॉन्च कीमत 26,999 रुपये, Nothing की 31,999 रुपये और Vivo S2 की 39,999 रुपये है।
+
+करीब 30 से 40 हजार रुपये का स्मार्टफोन खरीदने की तैयारी है, तो बाजार में तीन ऐसे ऑप्शन मौजूद हैं, जो अलग-अलग खूबियों के साथ आते हैं। Vivo S2 बड़ी बैटरी और इसका प्रीमियम डिजाइन इसकी खासियत है। Motorola Edge 70 Fusion फास्ट चार्जिंग क्षमता के अलावा 144Hz डिस्प्ले के साथ आता है। वहीं, Nothing Phone 4a अपने ट्रांसपेरेंट डिजाइन और पेरिस्कोप कैमरे के कारण बाजार में आज भी उतना ही प्रासंगिक है, जितना यह अपने लॉन्च के समय लग रहा था। दिलचस्प बात यह है कि Vivo और Motorola की बैटरी क्षमता में महज 50mAh का अंतर है, लेकिन कीमत में 13,000 रुपये का फर्क है। ऐसे में समझना जरूरी है कि तीनों फोन आखिर किस मामले में एक दूसरे से ज्यादा बेहतर हैं और किस मामले में एक दूसरे को आमने सामने की टक्कर देते हैं।
+
+Vivo S2 में 6.83 इंच का 1.5K AMOLED डिस्प्ले है, जो 120Hz रिफ्रेश रेट और 3000 निट्स तक लोकल पीक ब्राइटनेस सपोर्ट करता है। फोन में कर्व्ड डिजाइन मिलता है। Motorola Edge 70 Fusion में 6.8 इंच की 1.5K Extreme AMOLED स्क्रीन है। यह 144Hz रिफ्रेश रेट और 5200 निट्स पीक ब्राइटनेस के साथ आती है। इसमें क्वाड-कर्व्ड डिजाइन और Gorilla Glass 7i प्रोटेक्शन भी है। दूसरी ओर, Nothing Phone 4a में 6.78 इंच का 1.5K AMOLED डिस्प्ले मिलता है, जिसका रिफ्रेश रेट 120Hz और पीक ब्राइटनेस 4500 निट्स है।
+
+Vivo S2 में 50MP Sony मेन कैमरा और 2MP सेकेंडरी कैमरा दिया गया है। सेल्फी के लिए 32MP फ्रंट कैमरा है। फोन में फ्रंट और रियर दोनों कैमरों से 4K वीडियो रिकॉर्डिंग का ऑप्शन मिल जाता है। Motorola Edge 70 Fusion में OIS सपोर्ट वाला 50MP Sony LYTIA 710 मेन कैमरा मिलता है और इस फोन में एक 13MP अल्ट्रावाइड कैमरा भी है। इसके अलावा फोन में एक 32MP का फ्रन्ट कैमरा भी दिया गया है। इसके अलावा Nothing Phone 4a में 50MP मेन कैमरा के अलावा एक 50MP पेरिस्कोप टेलीफोटो सेन्सर और एक 8MP अल्ट्रावाइड कैमरा भी है। सेल्फ़ी के लिए इस फोन में भी एक 32MP का फ्रन्ट कैमरा मिलता है।
+
+Vivo S2 में MediaTek Dimensity 7360-Turbo प्रोसेसर दिया गया है। यह 4nm चिपसेट है और इसके साथ 8GB LPDDR4X RAM तथा UFS 3.1 स्टोरेज मिलती है। वहीं, Motorola Edge 70 Fusion और Nothing Phone 4a दोनों में Snapdragon 7s Gen 4 प्रोसेसर है। यह भी 4nm तकनीक पर आधारित है।
+
+बैटरी को देखा जाए तो Vivo S2 सबसे आगे है। इसमें 7050mAh बैटरी मिलती है, जो 44W फास्ट चार्जिंग सपोर्ट करती है। इसके बाद Motorola Edge 70 Fusion आता है, इसमें एक 7000mAh बैटरी है। यानी Vivo से सिर्फ 50mAh कम। लेकिन Motorola में 68W TurboPower चार्जिंग मिलती है। वहीं, Nothing Phone 4a में इंडिया के बाजार में एक 5400mAh बैटरी और 50W फास्ट चार्जिंग मिलती है।
+
+तीनों स्मार्टफोन Android 16 पर आधारित सॉफ्टवेयर के साथ लॉन्च हुए थे। Vivo S2 में OriginOS 6 है। कंपनी तीन बड़े Android अपडेट और पांच साल के सिक्योरिटी अपडेट का वादा करती है। इसमें AI Captions, AI Erase और दूसरे AI टूल्स भी हैं। दूसरी ओर, Motorola Edge 70 Fusion में Hello UI मिलता है।
+
+इसमें moto AI, Google Gemini और Dolby Atmos वाले स्टीरियो स्पीकर हैं। फोन में IP68 और IP69 रेटिंग के साथ MIL-STD-810H ड्यूरेबिलिटी सर्टिफिकेशन भी है। इसके साथ साथ Nothing Phone 4a में Nothing OS 4.1 और Essential AI टूल्स मिलते हैं। कंपनी तीन बड़े OS अपडेट और छह साल के सिक्योरिटी अपडेट देने का वादा करती है। हालांकि, इसकी IP64 रेटिंग बाकी दोनों फोन से कम है।
+
+### भारत में तीनों फोन की कीमत और तुलना
+
+कीमत में Motorola सबसे सस्ता है। इसके 8GB+128GB वेरिएंट की लॉन्च कीमत 26,999 रुपये, 8GB+256GB की 29,999 रुपये और 12GB+256GB की 32,999 रुपये रखी गई थी। Nothing Phone 4a की शुरुआती कीमत 31,999 रुपये है। इसके 8GB+256GB मॉडल की कीमत 34,999 रुपये और 12GB+256GB की 37,999 रुपये है। वहीं, Vivo S2 का 8GB+128GB वेरिएंट 39,999 रुपये और 8GB+256GB मॉडल 44,999 रुपये में लॉन्च हुआ था। यहाँ बताए गए प्राइस तीनों ही फोन के लॉन्च प्राइस हैं। इस समय हो सकता है यह फोन आपको सस्ते में मिल जाएं।
+
+यह भी पढ़ें: Motorola Edge 70 Neo vs Samsung Galaxy A56 vs Nothing Phone 4a: स्पेक्स, कीमत और अन्य की तुलना
+
+Ashwani Kumar has been the heart of Digit Hindi for nearly nine years, now serving as Senior Editor and leading the Vernac team with passion. He’s known for making complex tech simple and relatable, helping millions discover gadgets, reviews, and news in their own language. Ashwani’s approachable writing and commitment have turned Digit Hindi into a trusted tech haven for regional readers across India, bridging the gap between technology and everyday life.
+
+Vivo X500 vs Vivo X300 Pro: डिस्प्ले, परफॉर्मेंस, कैमरा, कीमत और अन्य की पूरी तुलना
+
+Motorola Edge 70 Neo vs Samsung Galaxy A56 vs Nothing Phone 4a: स्पेक्स, कीमत और अन्य की तुलना
+
+200MP कैमरा, 8,400mAh बैटरी और दमदार प्रोसेसर! दिसंबर 2026 में लॉन्च हो सकते हैं ये 5 नए स्मार्टफोन
+
+Motorola Edge 70 Neo vs Motorola Edge 70 Pro: डिस्प्ले, परफॉर्मेंस, बैटरी, कीमत और अन्य की तुलना
+
+WhatsApp यूजर्स के लिए सरकार की बड़ी चेतावनी! Android और iPhone यूजर्स भूलकर भी न करें ये काम
+
+Mirzapur Season 4 OTT Release: कब देखने को मिलेगा कालीन भैया का भौकाल? जानें संभावित प्लॉट, कास्ट और स्ट्रीमिंग डिटेल्स
+
+WhatsApp का नया फीचर विदेश में बचाएगा रोमिंग का खर्च, ऐप से ही खरीद सकेंगे eSIM, फर्राटेदार चलेगा इंटरनेट?
+
+Jio Recharge Plan: 56 दिनों की वैलिडिटी, अनलिमिटेड डेटा-कॉलिंग के साथ मिल रहा सालभर के लिए ये खास फायदा
+
+Jio का 111 रुपये वाला धमाकेदार पैक! गेमिंग के साथ साथ मिलेंगे ये यूनीक फायदे.. देखें सम्पूर्ण बेनेफिट
+
+IMDb पर मिली 9 रेटिंग, 4 एपिसोड की ये सीरीज बार-बार देखते हैं लोग, शुरू करते ही भूल जाएंगे हर टेंशन, हंस-हंस कर होगा बुरा हाल
+
+---
+
+**मूल स्रोत (Original Source):** [Digit](https://www.digit.in/hi/features/mobile-phones/vivo-s2-vs-motorola-edge-70-fusion-vs-nothing-phone-4a-design-camera-battery-performance-price-and-other-compared.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Digit के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Vivo S2 VS Motorola Edge 70 Fusion VS Nothing Phone 4a: डिजाइन, कैमरा, बैटरी, परफॉरमेंस, प्राइस और अन्य की तुलना - Digit से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Digit`,
+  },
+  {
+    id: 338,
+    title: `China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media`,
+    slug: `chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-2026`,
+    original_title: `China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:00Z`,
+    updated_at: `2026-11-30T05:33:00Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/sci-tech/science/chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-state-media/article71759342.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-2026.jpg`,
+    image_alt: `China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Beijing China's Shenzhou-23 spacecraft returned safely to Earth on Monday (November 30, 2026) with three astronauts, including a Pakistani national, from a mission to China's space station, the state news agency reported. The return capsule`,
+    content: `Beijing China's Shenzhou-23 spacecraft returned safely to Earth on Monday (November 30, 2026) with three astronauts, including a Pakistani national, from a mission to China's space station, the state news agency reported. The return capsule of the Shenzhou-23, carrying Chinese astronauts Zhang Zhiyuan and Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali, touched down at the Dongfeng landing site at the Inner Mongolia Autonomous Region in northern China, Xinhua reported.
+
+China launches crewed spaceship carrying first Pakistani astronaut to its space station China launches crewed spaceship carrying first Pakistani astronaut to its space station Using a Long March-2F rocket, the spacecraft took ‌off at 8:18 a.m. (0018 GMT) ‌from ⁠the Jiuquan Satellite Launch Centre ⁠in northwest China China launches crewed spaceship carrying first Pakistani astronaut to its space station storyline 1 The three astronauts exited the capsule and were in good physical condition, the report said, describing the mission as a "complete success." Mr.
+
+Ali, a Pakistan Air Force pilot and payload specialist, is the first foreign astronaut to fly on a Chinese space mission. The Shenzhou-24 crew, including Ali, had blasted off on Wednesday from the Jiuquan launch centre in northwestern China and docked at the Tiangong space station.
+
+Mr. Ali was returning with the Shenzhou-23 spaceship, which docked at the Tiangong space station in May. Pakistan and China are close diplomatic and strategic partners, and signed a deal in February 2025 setting up a Chinese government training programme for Pakistani astronauts.
+
+China has poured billions into its space programme as it aims to land astronauts on the Moon before 2030, a race in which the United States is also competing with its Artemis programme.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sci-tech/science/chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-state-media/article71759342.ece)`,
+    title_en: `China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media`,
+    summary_en: `Beijing China's Shenzhou-23 spacecraft returned safely to Earth on Monday (November 30, 2026) with three astronauts, including a Pakistani national, from a mission to China's space station, the state news agency reported. The return capsule`,
+    content_en: `Beijing China's Shenzhou-23 spacecraft returned safely to Earth on Monday (November 30, 2026) with three astronauts, including a Pakistani national, from a mission to China's space station, the state news agency reported. The return capsule of the Shenzhou-23, carrying Chinese astronauts Zhang Zhiyuan and Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali, touched down at the Dongfeng landing site at the Inner Mongolia Autonomous Region in northern China, Xinhua reported.
+
+China launches crewed spaceship carrying first Pakistani astronaut to its space station China launches crewed spaceship carrying first Pakistani astronaut to its space station Using a Long March-2F rocket, the spacecraft took ‌off at 8:18 a.m. (0018 GMT) ‌from ⁠the Jiuquan Satellite Launch Centre ⁠in northwest China China launches crewed spaceship carrying first Pakistani astronaut to its space station storyline 1 The three astronauts exited the capsule and were in good physical condition, the report said, describing the mission as a "complete success." Mr.
+
+Ali, a Pakistan Air Force pilot and payload specialist, is the first foreign astronaut to fly on a Chinese space mission. The Shenzhou-24 crew, including Ali, had blasted off on Wednesday from the Jiuquan launch centre in northwestern China and docked at the Tiangong space station.
+
+Mr. Ali was returning with the Shenzhou-23 spaceship, which docked at the Tiangong space station in May. Pakistan and China are close diplomatic and strategic partners, and signed a deal in February 2025 setting up a Chinese government training programme for Pakistani astronauts.
+
+China has poured billions into its space programme as it aims to land astronauts on the Moon before 2030, a race in which the United States is also competing with its Artemis programme.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sci-tech/science/chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-state-media/article71759342.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 339,
+    title: `ईरान के सस्ते तेल की जगह इराक़ का महंगा तेल क्यों ख़रीद रही हैं चीन की छोटी रिफ़ाइनरियां?`,
+    slug: `world-breaking-report-22488-339-2026`,
+    original_title: `ईरान के सस्ते तेल की जगह इराक़ का महंगा तेल क्यों ख़रीद रही हैं चीन की छोटी रिफ़ाइनरियां?`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `7 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:02Z`,
+    updated_at: `2026-11-30T05:33:02Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/ckvg206l3e48o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-22488-339-2026.jpg`,
+    image_alt: `ईरान के सस्ते तेल की जगह इराक़ का महंगा तेल क्यों ख़रीद रही हैं चीन की छोटी रिफ़ाइनरियां?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `सालों तक चीन की छोटी तेल रिफ़ाइनरियां ईरान के सबसे बड़े ख़रीदारों में थीं.`,
+    content: `सालों तक चीन की छोटी तेल रिफ़ाइनरियां ईरान के सबसे बड़े ख़रीदारों में थीं.
+
+अमेरिकी प्रतिबंधों की वजह से ईरान अपना तेल अच्छी-ख़ासी छूट पर बेचता था. इन रिफ़ाइनरियों को इस वजह से बाज़ार भाव से कम दाम पर तेल मिल जाता था.
+
+लेकिन अमेरिका की समुद्री नाकेबंदी की वजह से ईरान महीनों से पहले की तरह तेल नहीं भेज पा रहा है. चीन की इन रिफ़ाइनरियों को अब अपनी ज़रूरत का तेल दूसरे देशों से मंगाना पड़ रहा है.
+
+इन छोटी, स्वतंत्र रिफ़ाइनरियों को 'टीपॉट' यानी चायदानी कहा जाता है. इनमें से ज़्यादातर पूर्वी चीन के शानदोंग प्रांत में हैं. प्रतिबंधों के बावजूद ईरान अपना तेल बेचता रहा, तो उसमें इन रिफ़ाइनरियों की अहम भूमिका थी. चीन की बड़ी सरकारी कंपनियों के उलट, इनमें से कई अमेरिकी प्रतिबंधों के बावजूद ईरान से छूट पर तेल ख़रीदने को तैयार थीं.
+
+अब ईरानी तेल मिलना मुश्किल हुआ है, तो दूसरे देशों को इन रिफ़ाइनरियों को तेल बेचने का मौक़ा मिला है. कोलंबिया यूनिवर्सिटी के सेंटर ऑन ग्लोबल एनर्जी पॉलिसी की वरिष्ठ शोधकर्ता एरिका डाउंस ने बीबीसी फ़ारसी को बताया कि इराक़ का तेल अब इन रिफ़ाइनरियों के पसंदीदा विकल्पों में है. गुणवत्ता के मामले में यह ईरानी तेल जैसा है, लेकिन ईरान से छूट पर मिलने वाले तेल की अपेक्षा इराक़ का तेल महंगा पड़ता है.
+
+ईरान के लिए सवाल ये है कि जो ग्राहक अब दूसरे देशों से तेल ले रहे हैं, क्या नाकेबंदी हटने पर वे फिर उससे तेल ख़रीदेंगे?
+
+### चीन के सरकारी आंकड़ों में कितना ईरानी तेल दिखता था?
+
+तेल की खेपों और बाज़ार पर नज़र रखने वाली कंपनी केप्लर के मुताबिक़, 2025 में चीन को ईरान से हर दिन औसतन क़रीब 13 लाख 80 हज़ार बैरल कच्चा तेल और गैस कंडेन्सेट मिलता था. गैस कंडेन्सेट, तेल कुओं से निकलने वाला कम घनत्व वाला एक तरल हाइड्रोकार्बन मिश्रण है. कोलंबिया यूनिवर्सिटी के सेंटर ऑन ग्लोबल एनर्जी पॉलिसी के हिसाब से यह मात्रा चीन के कुल कच्चे तेल के आयात के क़रीब 12 फ़ीसदी के बराबर थी.
+
+इस तेल की मुख्य ख़रीदार चीन की स्वतंत्र रिफ़ाइनरियां थीं. साइनोपेक जैसी बड़ी सरकारी कंपनियों की तुलना में इनके पास कम पैसा है. विदेशों में अपना माल बेचने के साधन भी सीमित हैं. आम तौर पर ये कम मुनाफ़े पर काम करती हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+एरिका डाउंस कहती हैं कि मुनाफ़ा कम होने की वजह से ये रिफ़ाइनरियां हमेशा ऐसे मौक़ों की तलाश में रहती हैं, जहां उन्हें सबसे सस्ता तेल मिल सके.
+
+रॉयटर्स के मुताबिक़, 2026 की शुरुआत में कुछ मौक़ों पर ईरानी तेल ब्रेंट के भाव से 10 या 11 डॉलर प्रति बैरल तक सस्ता मिल रहा था. ब्रेंट वह मानक है जिससे तेल की क़ीमतों की तुलना की जाती है. ये रिफ़ाइनरियां अपना ज़्यादातर माल चीन में ही बेचती हैं, इसलिए उनके लिए यह छूट काफ़ी मायने रखती थी.
+
+पिछले कुछ सालों में ईरान का काफ़ी तेल बीच की कंपनियों के ज़रिए चीन पहुंचता था. रास्ते में, ख़ास तौर पर मलेशिया के पास समुद्र में, तेल एक टैंकर से दूसरे टैंकर में डाला जाता था. तेल की खेपों पर नज़र रखने वाली कंपनियों के मुताबिक़, इनमें से कुछ खेपें जब चीन पहुंचीं, तो काग़ज़ों में दर्ज था कि तेल मलेशिया या इंडोनेशिया से आया है.
+
+इसलिए चीन के सीमा शुल्क विभाग के आंकड़ों में ईरान से आए तेल का सिर्फ़ एक छोटा हिस्सा दिखता था. चीन ने आख़िरी बार 2022 में अपने सरकारी आंकड़ों में ईरान से कच्चा तेल मंगाने की बात दर्ज की थी. लेकिन टैंकरों की आवाजाही के आंकड़े बताते हैं कि इसके बाद भी चीन बड़े पैमाने पर ईरानी तेल ख़रीदता रहा.
+
+इस तरह ईरान अमेरिकी प्रतिबंधों के बावजूद अपना तेल बेच पा रहा था. लेकिन जुलाई में अमेरिका ने समुद्री नाकेबंदी फिर शुरू की, तो नई खेपें बहुत कम हो गईं.
+
+### समुद्र में जमा तेल से कुछ महीने काम चला
+
+चीन में ईरानी तेल की सप्लाई पर नाकेबंदी का असर कुछ महीने बाद दिखा. टैंकरों में नया तेल भरने पर रोक लगने से पहले ही ईरान ने अंतरराष्ट्रीय समुद्री क्षेत्र में मौजूद टैंकरों में काफ़ी तेल जमा कर रखा था. इनमें से कई टैंकर मलेशिया और सिंगापुर के पास थे. इसलिए चीन की रिफ़ाइनरियों को कुछ समय तक उस तेल से काम चलाने में मदद मिली, जो पहले ही ईरान से निकल चुका था.
+
+केप्लर का अनुमान है कि जुलाई के मध्य में अमेरिकी नाकेबंदी के दायरे से बाहर मौजूद टैंकरों में ईरान का क़रीब आठ करोड़ 90 लाख बैरल कच्चा तेल और गैस कंडेन्सेट था. सितंबर में भी चीन को हर दिन क़रीब पांच लाख 90 हज़ार बैरल ईरानी तेल मिल रहा था. उस महीने केप्लर ने ईरान में टैंकरों में कच्चा तेल भरने का कोई नया मामला दर्ज नहीं किया था.
+
+केप्लर ने 22 अक्तूबर की अपनी रिपोर्ट में कहा कि उसकी जानकारी में ईरान में टैंकरों में कच्चा तेल और गैस कंडेन्सेट आख़िरी बार 25 अगस्त को भरा गया था. नाकेबंदी के दायरे से बाहर मौजूद टैंकरों में जमा तेल भी अक्तूबर के मध्य तक ख़त्म हो गया था.
+
+जैसे-जैसे इन खेपों से तेल मिलना कम हुआ, चीन की स्वतंत्र रिफ़ाइनरियों ने दूसरे विक्रेताओं से ज़्यादा तेल ख़रीदना शुरू किया. उन्होंने इराक़ और दूसरे तेल उत्पादक देशों के विक्रेताओं के साथ नए सौदे किए.
+
+### इराक़ का तेल सबसे अहम विकल्प कैसे बना?
+
+रॉयटर्स की एक हालिया रिपोर्ट के मुताबिक़, चीन की स्वतंत्र रिफ़ाइनरियों ने सितंबर से अब तक इराक़ से तीन से चार करोड़ बैरल तेल ख़रीदा है. इसका ज़्यादातर हिस्सा बसरा का मध्यम और भारी क़िस्म का कच्चा तेल था.
+
+इन सौदों में तेल का कारोबार करने वाली बड़ी अंतरराष्ट्रीय कंपनियों की भूमिका बढ़ी है. ब्लूमबर्ग के मुताबिक़, स्विट्ज़रलैंड की कंपनी मर्क्यूरिया ने हाल के हफ़्तों में चीन की कम से कम आठ स्वतंत्र रिफ़ाइनरियों को दो करोड़ बैरल तक इराक़ी तेल बेचा है. कंपनी अपने और किराये के टैंकरों से कुछ खेपें सीधे उन बंदरगाहों तक पहुंचा रही है, जहां ये रिफ़ाइनरियां तेल मंगाती हैं.
+
+इराक़ का तेल ईरानी तेल जैसा है और बाज़ार में अच्छी-ख़ासी मात्रा में मिलता है. लेकिन बसरा के कुछ क़िस्म के तेल में सल्फ़र ज़्यादा होता है. ऐसे तेल को साफ़ करने के लिए क्या इंतज़ाम करने होंगे, यह हर रिफ़ाइनरी में लगे उपकरणों पर निर्भर करता है.
+
+रूस भी चीन को बड़ी मात्रा में तेल बेचता है. रूस के सुदूर पूर्व के बंदरगाहों से 'एस्पो' नाम का तेल भेजा जाता है. चीन की बड़ी कंपनियां इसे ज़्यादा ख़रीद रही हैं. इससे इसके दाम बढ़ गए हैं और छोटी रिफ़ाइनरियों के लिए इसे ख़रीदना मुश्किल हो गया है.
+
+रॉयटर्स के मुताबिक़, हाल के सौदों में एस्पो तेल का दाम ब्रेंट से क़रीब 22 डॉलर प्रति बैरल ज़्यादा था. वहीं, ढुलाई का ख़र्च घटने के बाद इराक़ के बसरा तेल की कुछ खेपें ब्रेंट से क़रीब छह डॉलर प्रति बैरल ही महंगी पड़ीं. इस तरह इराक़ी तेल चीन की स्वतंत्र रिफ़ाइनरियों के लिए रूसी तेल से सस्ता विकल्प बन गया.
+
+इन रिफ़ाइनरियों ने क़तर, अंगोला, कांगो, ब्राज़ील, कोलंबिया और कनाडा से भी तेल ख़रीदा है. लेकिन अफ़्रीका और दक्षिण अमेरिका से तेल लाने वाले टैंकरों को लंबा समुद्री रास्ता तय करना पड़ता है. इसलिए तेल पहुंचने में ज़्यादा वक़्त लगता है. जो रिफ़ाइनरियां पहले कम समय में तेल मंगा लेती थीं, उन्हें अब काफ़ी पहले ऑर्डर देना पड़ रहा है.
+
+इराक़ से बढ़ती ख़रीद के बीच यह सवाल भी उठा है कि कहीं ईरान का कुछ तेल काग़ज़ों में इराक़ का बताकर चीन तो नहीं भेजा जा रहा. प्रतिबंधों के दायरे में आने वाले तेल के कारोबार में ऐसा किए जाने की ख़बरें पहले भी आई हैं. लेकिन तेल किन रास्तों से जा रहा है, इसकी जांच के बाद केप्लर का कहना है कि बड़े पैमाने पर ऐसा होने की संभावना कम है.
+
+कंपनी के मुताबिक़, ईरान के पास ऐसी कोई चालू पाइपलाइन नहीं है, जिससे वह इराक़ में उन ठिकानों तक कच्चा तेल पहुंचा सके, जहां से उसे दूसरे देशों को भेजा जाता है. सड़क से इतनी बड़ी मात्रा में तेल भेजने के लिए हर दिन सैकड़ों ट्रकों की ज़रूरत होगी.
+
+### चीन की छोटी रिफ़ाइनरियों को कितना घाटा हो रहा है?
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ckvg206l3e48o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ईरान के सस्ते तेल की जगह इराक़ का महंगा तेल क्यों ख़रीद रही हैं चीन की छोटी रिफ़ाइनरियां?`,
+    summary_hi: `सालों तक चीन की छोटी तेल रिफ़ाइनरियां ईरान के सबसे बड़े ख़रीदारों में थीं.`,
+    content_hi: `सालों तक चीन की छोटी तेल रिफ़ाइनरियां ईरान के सबसे बड़े ख़रीदारों में थीं.
+
+अमेरिकी प्रतिबंधों की वजह से ईरान अपना तेल अच्छी-ख़ासी छूट पर बेचता था. इन रिफ़ाइनरियों को इस वजह से बाज़ार भाव से कम दाम पर तेल मिल जाता था.
+
+लेकिन अमेरिका की समुद्री नाकेबंदी की वजह से ईरान महीनों से पहले की तरह तेल नहीं भेज पा रहा है. चीन की इन रिफ़ाइनरियों को अब अपनी ज़रूरत का तेल दूसरे देशों से मंगाना पड़ रहा है.
+
+इन छोटी, स्वतंत्र रिफ़ाइनरियों को 'टीपॉट' यानी चायदानी कहा जाता है. इनमें से ज़्यादातर पूर्वी चीन के शानदोंग प्रांत में हैं. प्रतिबंधों के बावजूद ईरान अपना तेल बेचता रहा, तो उसमें इन रिफ़ाइनरियों की अहम भूमिका थी. चीन की बड़ी सरकारी कंपनियों के उलट, इनमें से कई अमेरिकी प्रतिबंधों के बावजूद ईरान से छूट पर तेल ख़रीदने को तैयार थीं.
+
+अब ईरानी तेल मिलना मुश्किल हुआ है, तो दूसरे देशों को इन रिफ़ाइनरियों को तेल बेचने का मौक़ा मिला है. कोलंबिया यूनिवर्सिटी के सेंटर ऑन ग्लोबल एनर्जी पॉलिसी की वरिष्ठ शोधकर्ता एरिका डाउंस ने बीबीसी फ़ारसी को बताया कि इराक़ का तेल अब इन रिफ़ाइनरियों के पसंदीदा विकल्पों में है. गुणवत्ता के मामले में यह ईरानी तेल जैसा है, लेकिन ईरान से छूट पर मिलने वाले तेल की अपेक्षा इराक़ का तेल महंगा पड़ता है.
+
+ईरान के लिए सवाल ये है कि जो ग्राहक अब दूसरे देशों से तेल ले रहे हैं, क्या नाकेबंदी हटने पर वे फिर उससे तेल ख़रीदेंगे?
+
+### चीन के सरकारी आंकड़ों में कितना ईरानी तेल दिखता था?
+
+तेल की खेपों और बाज़ार पर नज़र रखने वाली कंपनी केप्लर के मुताबिक़, 2025 में चीन को ईरान से हर दिन औसतन क़रीब 13 लाख 80 हज़ार बैरल कच्चा तेल और गैस कंडेन्सेट मिलता था. गैस कंडेन्सेट, तेल कुओं से निकलने वाला कम घनत्व वाला एक तरल हाइड्रोकार्बन मिश्रण है. कोलंबिया यूनिवर्सिटी के सेंटर ऑन ग्लोबल एनर्जी पॉलिसी के हिसाब से यह मात्रा चीन के कुल कच्चे तेल के आयात के क़रीब 12 फ़ीसदी के बराबर थी.
+
+इस तेल की मुख्य ख़रीदार चीन की स्वतंत्र रिफ़ाइनरियां थीं. साइनोपेक जैसी बड़ी सरकारी कंपनियों की तुलना में इनके पास कम पैसा है. विदेशों में अपना माल बेचने के साधन भी सीमित हैं. आम तौर पर ये कम मुनाफ़े पर काम करती हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+एरिका डाउंस कहती हैं कि मुनाफ़ा कम होने की वजह से ये रिफ़ाइनरियां हमेशा ऐसे मौक़ों की तलाश में रहती हैं, जहां उन्हें सबसे सस्ता तेल मिल सके.
+
+रॉयटर्स के मुताबिक़, 2026 की शुरुआत में कुछ मौक़ों पर ईरानी तेल ब्रेंट के भाव से 10 या 11 डॉलर प्रति बैरल तक सस्ता मिल रहा था. ब्रेंट वह मानक है जिससे तेल की क़ीमतों की तुलना की जाती है. ये रिफ़ाइनरियां अपना ज़्यादातर माल चीन में ही बेचती हैं, इसलिए उनके लिए यह छूट काफ़ी मायने रखती थी.
+
+पिछले कुछ सालों में ईरान का काफ़ी तेल बीच की कंपनियों के ज़रिए चीन पहुंचता था. रास्ते में, ख़ास तौर पर मलेशिया के पास समुद्र में, तेल एक टैंकर से दूसरे टैंकर में डाला जाता था. तेल की खेपों पर नज़र रखने वाली कंपनियों के मुताबिक़, इनमें से कुछ खेपें जब चीन पहुंचीं, तो काग़ज़ों में दर्ज था कि तेल मलेशिया या इंडोनेशिया से आया है.
+
+इसलिए चीन के सीमा शुल्क विभाग के आंकड़ों में ईरान से आए तेल का सिर्फ़ एक छोटा हिस्सा दिखता था. चीन ने आख़िरी बार 2022 में अपने सरकारी आंकड़ों में ईरान से कच्चा तेल मंगाने की बात दर्ज की थी. लेकिन टैंकरों की आवाजाही के आंकड़े बताते हैं कि इसके बाद भी चीन बड़े पैमाने पर ईरानी तेल ख़रीदता रहा.
+
+इस तरह ईरान अमेरिकी प्रतिबंधों के बावजूद अपना तेल बेच पा रहा था. लेकिन जुलाई में अमेरिका ने समुद्री नाकेबंदी फिर शुरू की, तो नई खेपें बहुत कम हो गईं.
+
+### समुद्र में जमा तेल से कुछ महीने काम चला
+
+चीन में ईरानी तेल की सप्लाई पर नाकेबंदी का असर कुछ महीने बाद दिखा. टैंकरों में नया तेल भरने पर रोक लगने से पहले ही ईरान ने अंतरराष्ट्रीय समुद्री क्षेत्र में मौजूद टैंकरों में काफ़ी तेल जमा कर रखा था. इनमें से कई टैंकर मलेशिया और सिंगापुर के पास थे. इसलिए चीन की रिफ़ाइनरियों को कुछ समय तक उस तेल से काम चलाने में मदद मिली, जो पहले ही ईरान से निकल चुका था.
+
+केप्लर का अनुमान है कि जुलाई के मध्य में अमेरिकी नाकेबंदी के दायरे से बाहर मौजूद टैंकरों में ईरान का क़रीब आठ करोड़ 90 लाख बैरल कच्चा तेल और गैस कंडेन्सेट था. सितंबर में भी चीन को हर दिन क़रीब पांच लाख 90 हज़ार बैरल ईरानी तेल मिल रहा था. उस महीने केप्लर ने ईरान में टैंकरों में कच्चा तेल भरने का कोई नया मामला दर्ज नहीं किया था.
+
+केप्लर ने 22 अक्तूबर की अपनी रिपोर्ट में कहा कि उसकी जानकारी में ईरान में टैंकरों में कच्चा तेल और गैस कंडेन्सेट आख़िरी बार 25 अगस्त को भरा गया था. नाकेबंदी के दायरे से बाहर मौजूद टैंकरों में जमा तेल भी अक्तूबर के मध्य तक ख़त्म हो गया था.
+
+जैसे-जैसे इन खेपों से तेल मिलना कम हुआ, चीन की स्वतंत्र रिफ़ाइनरियों ने दूसरे विक्रेताओं से ज़्यादा तेल ख़रीदना शुरू किया. उन्होंने इराक़ और दूसरे तेल उत्पादक देशों के विक्रेताओं के साथ नए सौदे किए.
+
+### इराक़ का तेल सबसे अहम विकल्प कैसे बना?
+
+रॉयटर्स की एक हालिया रिपोर्ट के मुताबिक़, चीन की स्वतंत्र रिफ़ाइनरियों ने सितंबर से अब तक इराक़ से तीन से चार करोड़ बैरल तेल ख़रीदा है. इसका ज़्यादातर हिस्सा बसरा का मध्यम और भारी क़िस्म का कच्चा तेल था.
+
+इन सौदों में तेल का कारोबार करने वाली बड़ी अंतरराष्ट्रीय कंपनियों की भूमिका बढ़ी है. ब्लूमबर्ग के मुताबिक़, स्विट्ज़रलैंड की कंपनी मर्क्यूरिया ने हाल के हफ़्तों में चीन की कम से कम आठ स्वतंत्र रिफ़ाइनरियों को दो करोड़ बैरल तक इराक़ी तेल बेचा है. कंपनी अपने और किराये के टैंकरों से कुछ खेपें सीधे उन बंदरगाहों तक पहुंचा रही है, जहां ये रिफ़ाइनरियां तेल मंगाती हैं.
+
+इराक़ का तेल ईरानी तेल जैसा है और बाज़ार में अच्छी-ख़ासी मात्रा में मिलता है. लेकिन बसरा के कुछ क़िस्म के तेल में सल्फ़र ज़्यादा होता है. ऐसे तेल को साफ़ करने के लिए क्या इंतज़ाम करने होंगे, यह हर रिफ़ाइनरी में लगे उपकरणों पर निर्भर करता है.
+
+रूस भी चीन को बड़ी मात्रा में तेल बेचता है. रूस के सुदूर पूर्व के बंदरगाहों से 'एस्पो' नाम का तेल भेजा जाता है. चीन की बड़ी कंपनियां इसे ज़्यादा ख़रीद रही हैं. इससे इसके दाम बढ़ गए हैं और छोटी रिफ़ाइनरियों के लिए इसे ख़रीदना मुश्किल हो गया है.
+
+रॉयटर्स के मुताबिक़, हाल के सौदों में एस्पो तेल का दाम ब्रेंट से क़रीब 22 डॉलर प्रति बैरल ज़्यादा था. वहीं, ढुलाई का ख़र्च घटने के बाद इराक़ के बसरा तेल की कुछ खेपें ब्रेंट से क़रीब छह डॉलर प्रति बैरल ही महंगी पड़ीं. इस तरह इराक़ी तेल चीन की स्वतंत्र रिफ़ाइनरियों के लिए रूसी तेल से सस्ता विकल्प बन गया.
+
+इन रिफ़ाइनरियों ने क़तर, अंगोला, कांगो, ब्राज़ील, कोलंबिया और कनाडा से भी तेल ख़रीदा है. लेकिन अफ़्रीका और दक्षिण अमेरिका से तेल लाने वाले टैंकरों को लंबा समुद्री रास्ता तय करना पड़ता है. इसलिए तेल पहुंचने में ज़्यादा वक़्त लगता है. जो रिफ़ाइनरियां पहले कम समय में तेल मंगा लेती थीं, उन्हें अब काफ़ी पहले ऑर्डर देना पड़ रहा है.
+
+इराक़ से बढ़ती ख़रीद के बीच यह सवाल भी उठा है कि कहीं ईरान का कुछ तेल काग़ज़ों में इराक़ का बताकर चीन तो नहीं भेजा जा रहा. प्रतिबंधों के दायरे में आने वाले तेल के कारोबार में ऐसा किए जाने की ख़बरें पहले भी आई हैं. लेकिन तेल किन रास्तों से जा रहा है, इसकी जांच के बाद केप्लर का कहना है कि बड़े पैमाने पर ऐसा होने की संभावना कम है.
+
+कंपनी के मुताबिक़, ईरान के पास ऐसी कोई चालू पाइपलाइन नहीं है, जिससे वह इराक़ में उन ठिकानों तक कच्चा तेल पहुंचा सके, जहां से उसे दूसरे देशों को भेजा जाता है. सड़क से इतनी बड़ी मात्रा में तेल भेजने के लिए हर दिन सैकड़ों ट्रकों की ज़रूरत होगी.
+
+### चीन की छोटी रिफ़ाइनरियों को कितना घाटा हो रहा है?
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ckvg206l3e48o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ईरान के सस्ते तेल की जगह इराक़ का महंगा तेल क्यों ख़रीद रही हैं चीन की छोटी रिफ़ाइनरियां? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 340,
+    title: `Big blow for India as wrestling, field hockey, badminton, cricket, table tennis removed from CWG 2026`,
+    slug: `big-blow-for-india-as-wrestling-field-hockey-badminton-cricket-table-t-2026`,
+    original_title: `Big blow for India as wrestling, field hockey, badminton, cricket, table tennis removed from CWG 2026`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:05Z`,
+    updated_at: `2026-11-30T05:33:05Z`,
+    source_name: `ANI News`,
+    source_url: `http://www.aninews.in/news/big-blow-for-india-as-wrestling-field-hockey-badminton-cricket-table-tennis-removed-from-cwg-202620241022145514/`,
+    source_courtesy: `Source: ANI News`,
+    image_url: `/images/articles/big-blow-for-india-as-wrestling-field-hockey-badminton-cricket-table-t-2026.jpg`,
+    image_alt: `Big blow for India as wrestling, field hockey, badminton, cricket, table tennis removed from CWG 2026`,
+    image_courtesy: `Image: ANI News (External Source Attribution)`,
+    image_photographer: `ANI News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `ANI | Updated: Oct 22, 2024 14:55 IST`,
+    content: `ANI | Updated: Oct 22, 2024 14:55 IST
+
+New Delhi [India], October 22 (ANI): In a massive blow to India's medal chances, cricket, field hockey, badminton, wrestling among others have been dropped from the programme for Commonwealth Games 2026 in Glasgow, which will be held from July 23 to August 2, 2026. The sporting event's return to the Scottish city after 12 events would not be as bright for the Indians as some of their best medal-scoring sports have been removed from the schedule. The CWG 2026 will be featuring only 10 sports across four venues placed within an eight-mile corridor, organisers Commonwealth Games Federation (CGF) announced on Tuesday, as per Olympics.com.
+
+The 10 Commonwealth sports that will compete across Glasgow in 2026 🤩 Which sport are you most looking forward to? #Glasgow2026 pic.twitter.com/Co8rOitq51
+
+More info on the #Glasgow2026 sports programme: https://t.co/1HwK4BcZzC
+
+The 10-sport itinerary for Glasgow 2026 includes athletics (track and field), swimming, 3x3 basketball, track cycling, weightlifting, lawn bowls, artistic gymnastics, netball, boxing and judo, The para variants of the first five will be part of the integrated para programme at the 2026 CWG. Four venues will be hosting the game, including Scotstoun Stadium, Tollcross International Swimming Centre, Emirates Arena - including the Sir Chris Hoy Velodrome, and the Scottish Event Campus (SEC). The list of sports for 2026 CWG is way more thinner than the 2022 edition in Birmingham, which had 20 sports. The sports excluded include hockey, cricket, badminton, wrestling, table tennis, diving, rugby sevens, beach volleyball, mountain biking, squash and rhythmic gymnastics. Shooting, which was earlier removed from the Birmingham 2022 CWG programme, is still not reinstated in the schedule. Shooting and wrestling have been dominant sports for India at CWG since its inception, having won 135 and 114 medals, including 63 and 49 gold medals respectively. In the last edition, India won 12 medals in wrestling, including six gold, a silver and five bronze medals. Field hockey's exclusion means the sport will be missing from the event for the first time since its CWG debut back in 1998. With a total of six medals shared between men's and women's team, including a gold, four silver and a bronze, India is the second-most successful field-hockey side in CWG behind Australia. India also has a stellar record in badminton, table tennis and squash at the CWG, having won 31 medals (including 10 gold), 28 medals (including 10 gold) and five medals (including a gold) across all editions of the competitions in which they were played. (ANI)
+
+---
+
+**Original Source:** [ANI News](http://www.aninews.in/news/big-blow-for-india-as-wrestling-field-hockey-badminton-cricket-table-tennis-removed-from-cwg-202620241022145514/)`,
+    title_en: `Big blow for India as wrestling, field hockey, badminton, cricket, table tennis removed from CWG 2026`,
+    summary_en: `ANI | Updated: Oct 22, 2024 14:55 IST`,
+    content_en: `ANI | Updated: Oct 22, 2024 14:55 IST
+
+New Delhi [India], October 22 (ANI): In a massive blow to India's medal chances, cricket, field hockey, badminton, wrestling among others have been dropped from the programme for Commonwealth Games 2026 in Glasgow, which will be held from July 23 to August 2, 2026. The sporting event's return to the Scottish city after 12 events would not be as bright for the Indians as some of their best medal-scoring sports have been removed from the schedule. The CWG 2026 will be featuring only 10 sports across four venues placed within an eight-mile corridor, organisers Commonwealth Games Federation (CGF) announced on Tuesday, as per Olympics.com.
+
+The 10 Commonwealth sports that will compete across Glasgow in 2026 🤩 Which sport are you most looking forward to? #Glasgow2026 pic.twitter.com/Co8rOitq51
+
+More info on the #Glasgow2026 sports programme: https://t.co/1HwK4BcZzC
+
+The 10-sport itinerary for Glasgow 2026 includes athletics (track and field), swimming, 3x3 basketball, track cycling, weightlifting, lawn bowls, artistic gymnastics, netball, boxing and judo, The para variants of the first five will be part of the integrated para programme at the 2026 CWG. Four venues will be hosting the game, including Scotstoun Stadium, Tollcross International Swimming Centre, Emirates Arena - including the Sir Chris Hoy Velodrome, and the Scottish Event Campus (SEC). The list of sports for 2026 CWG is way more thinner than the 2022 edition in Birmingham, which had 20 sports. The sports excluded include hockey, cricket, badminton, wrestling, table tennis, diving, rugby sevens, beach volleyball, mountain biking, squash and rhythmic gymnastics. Shooting, which was earlier removed from the Birmingham 2022 CWG programme, is still not reinstated in the schedule. Shooting and wrestling have been dominant sports for India at CWG since its inception, having won 135 and 114 medals, including 63 and 49 gold medals respectively. In the last edition, India won 12 medals in wrestling, including six gold, a silver and five bronze medals. Field hockey's exclusion means the sport will be missing from the event for the first time since its CWG debut back in 1998. With a total of six medals shared between men's and women's team, including a gold, four silver and a bronze, India is the second-most successful field-hockey side in CWG behind Australia. India also has a stellar record in badminton, table tennis and squash at the CWG, having won 31 medals (including 10 gold), 28 medals (including 10 gold) and five medals (including a gold) across all editions of the competitions in which they were played. (ANI)
+
+---
+
+**Original Source:** [ANI News](http://www.aninews.in/news/big-blow-for-india-as-wrestling-field-hockey-badminton-cricket-table-tennis-removed-from-cwg-202620241022145514/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to ANI News.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Big blow for India as wrestling, field hockey, badminton, cricket, table tennis removed from CWG 2026.`,
+    primary_source: `ANI News`,
+  },
+  {
+    id: 341,
+    title: `IND vs NZ 2nd Test Day 4 Live Score: भारतीय टीम को पहला झटका, यशस्वी जायसवाल सस्ते में आउट - AajTak`,
+    slug: `ind-vs-nz-2nd-test-day-4-live-score-aajtak-2026`,
+    original_title: `IND vs NZ 2nd Test Day 4 Live Score: भारतीय टीम को पहला झटका, यशस्वी जायसवाल सस्ते में आउट - AajTak`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:06Z`,
+    updated_at: `2026-11-30T05:33:06Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-4-match-updates-tspoa-dskc-2709442-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `/images/articles/ind-vs-nz-2nd-test-day-4-live-score-aajtak-2026.jpg`,
+    image_alt: `IND vs NZ 2nd Test Day 4 Live Score: भारतीय टीम को पहला झटका, यशस्वी जायसवाल सस्ते में आउट - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `India vs New Zealand 2nd Test Day 4 Live Updates: भारत और न्यूजीलैंड के बीच दो मैचों की टेस्ट सीरीज का आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में जारी है. आज (30 नवंबर) इस मुकाबले का चौथा दिन है. न्यूजीलैंड ने भारत को जीत के लिए 418 रनों क`,
+    content: `India vs New Zealand 2nd Test Day 4 Live Updates: भारत और न्यूजीलैंड के बीच दो मैचों की टेस्ट सीरीज का आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में जारी है. आज (30 नवंबर) इस मुकाबले का चौथा दिन है. न्यूजीलैंड ने भारत को जीत के लिए 418 रनों का टारगेट दिया है. अब भारत की दूसरी पारी में बैटिंग जारी है.
+
+मुकाबले में न्यूजीलैंड ने अपनी दूसरी पारी 307/5 के स्कोर पर घोषित कर दी. और पढ़ेंटीम इंडिया ने अपनी पहली पारी में 367 रन बनाए. पहली पारी के आधार पर मेजबान टीम को 110 रनों की लीड मिली. बता दें कि न्यूजीलैंड की पहली पारी 356 रनों पर सिमट गई थी. दोनों टीम्स के बीच सीरीज का पहला टेस्ट मैच वेलिंगटन के बेसिन रिजर्व में खेला गया था, जो ड्रॉ पर छूटा.
+
+भारत-न्यूजीलैंड मैच से जुड़े अपडेट्स के लिए इस पेज को रिफ्रेश करते रहिए...भारत की दूसरी पारी की हाइलाइट्सरनचेज में भारतीय टीम की शुरुआत संभली रही. यशस्वी जायसवाल और केएल राहुल ने पहले विकेट के लिए 43 रन जोड़े. नाथन स्मिथ ने यशस्वी को 22 रनों के निजी स्कोर पर आउट कर इस साझेदारी का अंत किया.भारत की दूसरी पारी का स्कोरकार्डबल्लेबाज			विकेट			रन		यशस्वी जायसवाल			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			22		केएल राहुल			नाबाद			 		देवदत्त पडिक्कल			नाबाद			 		विकेट पतन: 1-43 (यशस्वी जायसवाल, 17.5 ओवर) Advertisement        न्यूजीलैंड की दूसरी पारी: रवींद्र का शतकन्यूजीलैंड की दूसरी पारी में शुरुआत कुछ खास नहीं रही.
+
+कप्तान टॉम लैथम (9 रन) को जसप्रीत बुमराह ने पवेलियन भेजा. इसके बाद बुमराह ने हेनरी निकोल्स (22 रन) का विकेट लेकर कीवी टीम को दूसरा झटका दिया. डेवोन कॉन्वे ने छह चौकों की मदद से 97 बॉल पर 51 रन बनाए. वॉशिंगटन सुंदर ने कॉन्वे की इनिंग्स का अंत कर दिया. इसके बाद रचिन रवींद्र और डेरिल मिचेल ने मोर्चा संभाला.
+
+दोनों बल्लेबाजों ने तीसरे दिन का खेल खत्म होने तक न्यूजीलैंड को कोई और झटका नहीं लगने दिया.चौथे दिन के शुरुआती सेशन में कीवी बल्लेबाज भारतीय गेंदबाजों पर हावी नजर आए. रचिन रवींद्र ने शानदार शतक जड़ा, वहीं मिचेल ने भी जबरदस्त बैटिंग की. रवींद्र ने 14 चौके और 2 छक्के की मदद से 174 बॉल पर 120 रन बनाए.
+
+वहीं मिचेल ने 111 बॉल पर नाबाद 76 रनों का योगदान दिया, जिसमें 7 चौके और 2 छक्के शामिल रहे. मिचेल और रवींद्र के बीच चौथे विकेट के लिए 164 रनों की साझेदारी हुई. वॉशिंगटन सुंदर और जसप्रीत बुमराह ने दूसरी पारी में दो-दो विकेट झटके.न्यूजीलैंड की दूसरी पारी का स्कोरकार्ड: 307/5 d (75 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			बोल्ड जसप्रीत बुमराह			9		डेवोन कॉन्वे			कॉट यशस्वी जायसवाल बोल्ड वॉशिंगटन सुंदर			51		हेनरी निकोल्स			कॉट एंड बोल्ड जसप्रीत बुमराह			22		रचिन रवींद्र			कॉट शुभमन गिल बोल्ड अंशुल कम्बोज			120		डेरिल मिचेल			नाबाद			76		टॉम ब्लंडेल			कॉट केएल राहुल बोल्ड वॉशिंगटन सुंदर			14		ग्लेन फिलिप्स			नाबाद			10		विकेट पतन: 1-22 (टॉम लैथम, 6.1 ओवर), 2-63 (हेनरी निकोल्स, 17.3 ओवर), 3-93 (डेवोन कॉन्वे, 32.1 ओवर), 4-257 (रचिन रवींद्र, 71.3 ओवर), 5-276 (टॉम ब्लंडेल, 72.5 ओवर) Advertisement        भारत की पहली पारी: जुरेल का शानदार प्रदर्शनभारत की पहली पारी में ध्रुव जुरेल ने 170 गेंदों पर 88 रन बनाए, जिसमें 14 चौके शामिल रहे.
+
+वहीं केएल राहुल (25 रन), देवदत्त पडिक्कल (21 रन), ऋषभ पंत (23 रन) और आकाश दीप (29 रन) ने भी उपयोगी योगदान दिए. न्यूजीलैंड की ओर से तेज गेंदबाज मैट हेनरी ने सबसे ज्यादा 4 विकेट चटकाए. वहीं तेज गेंदबाजों नाथन स्मिथ, काइल जेमिसन और जैकब डफी को दो-दो सफलताएं हाथ लगीं.यह भी पढ़ें: 88 रन, आर्मी सैल्यूट और ऐतिहासिक रिकॉर्ड...
+
+क्राइस्टचर्च टेस्ट में छा गए ध्रुव जुरेलभारत की पहली पारी का स्कोरकार्ड: 246/10 (86.1 ओवर)बल्लेबाज			विकेट			रन		यशस्वी जायसवाल 			बोल्ड मैट हेनरी 			00		केएल राहुल 			कॉट डेवोन कॉन्वे बोल्ड जैकब डफी			25		देवदत्त पड‍िक्कल 			कॉट टॉम ब्लंडेल बोल्ड काइल जेमिसन 			21 		शुभमन ग‍िल 			कॉट टॉम लैथम बोल्ड काइल जेमिसन 			17		ऋषभ पंत 			कॉट काइल जेमिसन बोल्ड जैकब डफी			23		वॉशिंगटन सुंदर			कॉट टॉम लैथम बोल्ड नाथन स्मिथ			10		ध्रुव जुरेल			कॉट टॉम ब्लंडेल बोल्ड मैट हेनरी			88		अंशुल कम्बोज			कॉट हेनरी निकोल्स बोल्ड मैट हेनरी			00		आकाश दीप			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			29		गुरनूर बरार			बोल्ड काइल जेमिसन			10		जसप्रीत बुमराह			नाबाद			4		विकेट पतन: 1-0 (यशस्वी जायसवाल, 0.6 ओवर), 2-33 (देवदत्त पडिक्कल, 7.2 ओवर), 3-59 (शुभमन गिल, 14.4 ओवर), 4-96 (ऋषभ पंत, 26.6 ओवर), 5-104 (केएल राहुल, 30.5 ओवर), 6-116 (वॉशिंगटन सुंदर, 45.6 ओवर), 7-117 (अंशुल कम्बोज, 47.4 ओवर), 8-163 (आकाश दीप, 59.6 ओवर), 9-227 (गुरनूर बरार, 80.3 ओवर), 10-246 (ध्रुव जुरेल, 86.1 ओवर).न्यूजीलैंड की पहली पारी: आकाश दीप का &#039;पंजा&#039;टॉस हारकर पहले बैटिंग करने उतरी न्यूजीलैंड की टीम के लिए विकेटकीपर बल्लेबाज टॉम ब्लंडेल ने पहली पारी में 10 चौके की मदद से 211 गेंदों पर 89 रन बनाए.
+
+वहीं कीवी कप्तान टॉम लैथम ने 128 बॉल पर 59 रनों का योगदान दिया, जिसमें 6 चौके शामिल रहे. ग्लेन फिलिप्स (36 रन), डेरिल मिचेल (31 रन) और सलामी बल्लेबाज डेवोन कॉन्वे (31 रन) ने भी उपयोगी रन बनाए. भारतीय टीम की ओर से तेज गेंदबाज आकाश दीप ने सबसे ज्यादा 5 विकेट चटकाए. जबकिल अंशुल कम्बोज और गुरनूर बरार को दो-दो सफलताएं मिलीं.
+
+Advertisement        न्यूजीलैंड की पहली पारी का स्कोरकार्ड: 356-10 (116.3 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			कॉट ऋषभ पंत बोल्ड आकाश दीप			59		डेवोन कॉन्वे			LBW गुरनूर बरार			31		हेनरी निकोल्स			कॉट आकाश दीप बोल्ड अंशुल कम्बोज			16		रचिन रवींद्र			कॉट ऋषभ पंत बोल्ड आकाश दीप			00		डेरिल मिचेल			कॉट ध्रुव जुरेल बोल्ड वॉशिंगटन सुंदर			31		टॉम ब्लंडेल			कॉट आकाश दीप बोल्ड गुरनूर बरार			89		ग्लेन फिलिप्स			कॉट पंत बोल्ड अंशुल कम्बोज			36		नाथन स्मिथ			कॉट एंड बोल्ड आकाश दीप			26		काइल जेमिसन 			कॉट यशस्वी जायसवाल बोल्ड आकाश दीप			19		मैट हेनरी			कॉट ऋषभ पंत बोल्ड आकाश दीप 			19		जैकब डफी 			नाबाद			2		विकेट पतन: 1-77 (डेवोन कॉन्वे, 25.6 ओवर), 2-110 (टॉम लैथम, 41.3 ओवर), 3-110 (हेनरी निकोल्स, 42.1 ओवर), 4-110 (रचिन रवींद्र, 43.6 ओवर), 5-184 (डेरिल मिचेल, 64.4 ओवर), 6-247 (ग्लेन फिलिप्स, 86.2 ओवर), 7-291 (नाथन स्मिथ, 100.1 ओवर), 8-324 (काइल जेमीसन, 106.5 ओवर), 9-346 (टॉम ब्लंडेल, 115.4 ओवर), 10-356 (मैट हेनरी, 116.3 ओवर)भारत की प्लेइंग XI: केएल राहुल, यशस्वी जायसवाल, देवदत्त पडिक्कल, शुभमन गिल (कप्तान), ऋषभ पंत (विकेटकीपर), वॉशिंगटन सुंदर, ध्रुव जुरेल, अंशुल कम्बोज, आकाश दीप, जसप्रीत बुमराह और गुरनूर बरार.यह भी पढ़ें: मुश्किल वक्त में कांबली को मिला सहारा, इलाज का खर्च उठाएंगे एकनाथ शिंदे, बच्चों की पढ़ाई भी नहीं रुकेगीन्यूजीलैंड की प्लेइंग XI: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, काइल जेमिसन, मैट हेनरी और जैकब डफी.
+
+Advertisement        रेड बॉल क्रिकेट में भारत और न्यूजीलैंड के बीच अब तक 66 मुकाबले खेले गए हैं. इस दौरान टीम इंडिया ने 22 मैचों में जीत हासिल की. वहीं न्यूजीलैंड ने 16 टेस्ट मैच अपने नाम किए. जबकि 28 टेस्ट मैच ड्रॉ पर भी छूटे.भारत vs न्यूजीलैंड (H2H)कुल टेस्ट मैच: 66भारत ने जीते: 22न्यूजीलैंड ने जीते: 16ड्रॉ रहे: 28भारत का स्क्वॉड: शुभमन गिल (कप्तान), यशस्वी जायसवाल, केएल राहुल (उप-कप्तान), देवदत्त पडिक्कल, ऋषभ पंत (विकेटकीपर), ध्रुव जुरेल (विकेटकीपर), रवींद्र जडेजा, अंशुल कम्बोज, जसप्रीत बुमराह, आकाश दीप, साई सुदर्शन, नीतीश कुमार रेड्डी, प्रसिद्ध कृष्णा, वॉशिंगटन सुंदर, मोहम्मद सिराज और गुरनूर बरार.न्यूजीलैंड का स्क्वॉड: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, डीन फॉक्सक्रॉफ्ट, मैथ्यू फिशर, विल यंग, काइल जेमिसन, मैट हेनरी और जैकब डफी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-4-match-updates-tspoa-dskc-2709442-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `IND vs NZ 2nd Test Day 4 Live Score: भारतीय टीम को पहला झटका, यशस्वी जायसवाल सस्ते में आउट - AajTak`,
+    summary_hi: `India vs New Zealand 2nd Test Day 4 Live Updates: भारत और न्यूजीलैंड के बीच दो मैचों की टेस्ट सीरीज का आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में जारी है. आज (30 नवंबर) इस मुकाबले का चौथा दिन है. न्यूजीलैंड ने भारत को जीत के लिए 418 रनों क`,
+    content_hi: `India vs New Zealand 2nd Test Day 4 Live Updates: भारत और न्यूजीलैंड के बीच दो मैचों की टेस्ट सीरीज का आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में जारी है. आज (30 नवंबर) इस मुकाबले का चौथा दिन है. न्यूजीलैंड ने भारत को जीत के लिए 418 रनों का टारगेट दिया है. अब भारत की दूसरी पारी में बैटिंग जारी है.
+
+मुकाबले में न्यूजीलैंड ने अपनी दूसरी पारी 307/5 के स्कोर पर घोषित कर दी. और पढ़ेंटीम इंडिया ने अपनी पहली पारी में 367 रन बनाए. पहली पारी के आधार पर मेजबान टीम को 110 रनों की लीड मिली. बता दें कि न्यूजीलैंड की पहली पारी 356 रनों पर सिमट गई थी. दोनों टीम्स के बीच सीरीज का पहला टेस्ट मैच वेलिंगटन के बेसिन रिजर्व में खेला गया था, जो ड्रॉ पर छूटा.
+
+भारत-न्यूजीलैंड मैच से जुड़े अपडेट्स के लिए इस पेज को रिफ्रेश करते रहिए...भारत की दूसरी पारी की हाइलाइट्सरनचेज में भारतीय टीम की शुरुआत संभली रही. यशस्वी जायसवाल और केएल राहुल ने पहले विकेट के लिए 43 रन जोड़े. नाथन स्मिथ ने यशस्वी को 22 रनों के निजी स्कोर पर आउट कर इस साझेदारी का अंत किया.भारत की दूसरी पारी का स्कोरकार्डबल्लेबाज			विकेट			रन		यशस्वी जायसवाल			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			22		केएल राहुल			नाबाद			 		देवदत्त पडिक्कल			नाबाद			 		विकेट पतन: 1-43 (यशस्वी जायसवाल, 17.5 ओवर) Advertisement        न्यूजीलैंड की दूसरी पारी: रवींद्र का शतकन्यूजीलैंड की दूसरी पारी में शुरुआत कुछ खास नहीं रही.
+
+कप्तान टॉम लैथम (9 रन) को जसप्रीत बुमराह ने पवेलियन भेजा. इसके बाद बुमराह ने हेनरी निकोल्स (22 रन) का विकेट लेकर कीवी टीम को दूसरा झटका दिया. डेवोन कॉन्वे ने छह चौकों की मदद से 97 बॉल पर 51 रन बनाए. वॉशिंगटन सुंदर ने कॉन्वे की इनिंग्स का अंत कर दिया. इसके बाद रचिन रवींद्र और डेरिल मिचेल ने मोर्चा संभाला.
+
+दोनों बल्लेबाजों ने तीसरे दिन का खेल खत्म होने तक न्यूजीलैंड को कोई और झटका नहीं लगने दिया.चौथे दिन के शुरुआती सेशन में कीवी बल्लेबाज भारतीय गेंदबाजों पर हावी नजर आए. रचिन रवींद्र ने शानदार शतक जड़ा, वहीं मिचेल ने भी जबरदस्त बैटिंग की. रवींद्र ने 14 चौके और 2 छक्के की मदद से 174 बॉल पर 120 रन बनाए.
+
+वहीं मिचेल ने 111 बॉल पर नाबाद 76 रनों का योगदान दिया, जिसमें 7 चौके और 2 छक्के शामिल रहे. मिचेल और रवींद्र के बीच चौथे विकेट के लिए 164 रनों की साझेदारी हुई. वॉशिंगटन सुंदर और जसप्रीत बुमराह ने दूसरी पारी में दो-दो विकेट झटके.न्यूजीलैंड की दूसरी पारी का स्कोरकार्ड: 307/5 d (75 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			बोल्ड जसप्रीत बुमराह			9		डेवोन कॉन्वे			कॉट यशस्वी जायसवाल बोल्ड वॉशिंगटन सुंदर			51		हेनरी निकोल्स			कॉट एंड बोल्ड जसप्रीत बुमराह			22		रचिन रवींद्र			कॉट शुभमन गिल बोल्ड अंशुल कम्बोज			120		डेरिल मिचेल			नाबाद			76		टॉम ब्लंडेल			कॉट केएल राहुल बोल्ड वॉशिंगटन सुंदर			14		ग्लेन फिलिप्स			नाबाद			10		विकेट पतन: 1-22 (टॉम लैथम, 6.1 ओवर), 2-63 (हेनरी निकोल्स, 17.3 ओवर), 3-93 (डेवोन कॉन्वे, 32.1 ओवर), 4-257 (रचिन रवींद्र, 71.3 ओवर), 5-276 (टॉम ब्लंडेल, 72.5 ओवर) Advertisement        भारत की पहली पारी: जुरेल का शानदार प्रदर्शनभारत की पहली पारी में ध्रुव जुरेल ने 170 गेंदों पर 88 रन बनाए, जिसमें 14 चौके शामिल रहे.
+
+वहीं केएल राहुल (25 रन), देवदत्त पडिक्कल (21 रन), ऋषभ पंत (23 रन) और आकाश दीप (29 रन) ने भी उपयोगी योगदान दिए. न्यूजीलैंड की ओर से तेज गेंदबाज मैट हेनरी ने सबसे ज्यादा 4 विकेट चटकाए. वहीं तेज गेंदबाजों नाथन स्मिथ, काइल जेमिसन और जैकब डफी को दो-दो सफलताएं हाथ लगीं.यह भी पढ़ें: 88 रन, आर्मी सैल्यूट और ऐतिहासिक रिकॉर्ड...
+
+क्राइस्टचर्च टेस्ट में छा गए ध्रुव जुरेलभारत की पहली पारी का स्कोरकार्ड: 246/10 (86.1 ओवर)बल्लेबाज			विकेट			रन		यशस्वी जायसवाल 			बोल्ड मैट हेनरी 			00		केएल राहुल 			कॉट डेवोन कॉन्वे बोल्ड जैकब डफी			25		देवदत्त पड‍िक्कल 			कॉट टॉम ब्लंडेल बोल्ड काइल जेमिसन 			21 		शुभमन ग‍िल 			कॉट टॉम लैथम बोल्ड काइल जेमिसन 			17		ऋषभ पंत 			कॉट काइल जेमिसन बोल्ड जैकब डफी			23		वॉशिंगटन सुंदर			कॉट टॉम लैथम बोल्ड नाथन स्मिथ			10		ध्रुव जुरेल			कॉट टॉम ब्लंडेल बोल्ड मैट हेनरी			88		अंशुल कम्बोज			कॉट हेनरी निकोल्स बोल्ड मैट हेनरी			00		आकाश दीप			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			29		गुरनूर बरार			बोल्ड काइल जेमिसन			10		जसप्रीत बुमराह			नाबाद			4		विकेट पतन: 1-0 (यशस्वी जायसवाल, 0.6 ओवर), 2-33 (देवदत्त पडिक्कल, 7.2 ओवर), 3-59 (शुभमन गिल, 14.4 ओवर), 4-96 (ऋषभ पंत, 26.6 ओवर), 5-104 (केएल राहुल, 30.5 ओवर), 6-116 (वॉशिंगटन सुंदर, 45.6 ओवर), 7-117 (अंशुल कम्बोज, 47.4 ओवर), 8-163 (आकाश दीप, 59.6 ओवर), 9-227 (गुरनूर बरार, 80.3 ओवर), 10-246 (ध्रुव जुरेल, 86.1 ओवर).न्यूजीलैंड की पहली पारी: आकाश दीप का &#039;पंजा&#039;टॉस हारकर पहले बैटिंग करने उतरी न्यूजीलैंड की टीम के लिए विकेटकीपर बल्लेबाज टॉम ब्लंडेल ने पहली पारी में 10 चौके की मदद से 211 गेंदों पर 89 रन बनाए.
+
+वहीं कीवी कप्तान टॉम लैथम ने 128 बॉल पर 59 रनों का योगदान दिया, जिसमें 6 चौके शामिल रहे. ग्लेन फिलिप्स (36 रन), डेरिल मिचेल (31 रन) और सलामी बल्लेबाज डेवोन कॉन्वे (31 रन) ने भी उपयोगी रन बनाए. भारतीय टीम की ओर से तेज गेंदबाज आकाश दीप ने सबसे ज्यादा 5 विकेट चटकाए. जबकिल अंशुल कम्बोज और गुरनूर बरार को दो-दो सफलताएं मिलीं.
+
+Advertisement        न्यूजीलैंड की पहली पारी का स्कोरकार्ड: 356-10 (116.3 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			कॉट ऋषभ पंत बोल्ड आकाश दीप			59		डेवोन कॉन्वे			LBW गुरनूर बरार			31		हेनरी निकोल्स			कॉट आकाश दीप बोल्ड अंशुल कम्बोज			16		रचिन रवींद्र			कॉट ऋषभ पंत बोल्ड आकाश दीप			00		डेरिल मिचेल			कॉट ध्रुव जुरेल बोल्ड वॉशिंगटन सुंदर			31		टॉम ब्लंडेल			कॉट आकाश दीप बोल्ड गुरनूर बरार			89		ग्लेन फिलिप्स			कॉट पंत बोल्ड अंशुल कम्बोज			36		नाथन स्मिथ			कॉट एंड बोल्ड आकाश दीप			26		काइल जेमिसन 			कॉट यशस्वी जायसवाल बोल्ड आकाश दीप			19		मैट हेनरी			कॉट ऋषभ पंत बोल्ड आकाश दीप 			19		जैकब डफी 			नाबाद			2		विकेट पतन: 1-77 (डेवोन कॉन्वे, 25.6 ओवर), 2-110 (टॉम लैथम, 41.3 ओवर), 3-110 (हेनरी निकोल्स, 42.1 ओवर), 4-110 (रचिन रवींद्र, 43.6 ओवर), 5-184 (डेरिल मिचेल, 64.4 ओवर), 6-247 (ग्लेन फिलिप्स, 86.2 ओवर), 7-291 (नाथन स्मिथ, 100.1 ओवर), 8-324 (काइल जेमीसन, 106.5 ओवर), 9-346 (टॉम ब्लंडेल, 115.4 ओवर), 10-356 (मैट हेनरी, 116.3 ओवर)भारत की प्लेइंग XI: केएल राहुल, यशस्वी जायसवाल, देवदत्त पडिक्कल, शुभमन गिल (कप्तान), ऋषभ पंत (विकेटकीपर), वॉशिंगटन सुंदर, ध्रुव जुरेल, अंशुल कम्बोज, आकाश दीप, जसप्रीत बुमराह और गुरनूर बरार.यह भी पढ़ें: मुश्किल वक्त में कांबली को मिला सहारा, इलाज का खर्च उठाएंगे एकनाथ शिंदे, बच्चों की पढ़ाई भी नहीं रुकेगीन्यूजीलैंड की प्लेइंग XI: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, काइल जेमिसन, मैट हेनरी और जैकब डफी.
+
+Advertisement        रेड बॉल क्रिकेट में भारत और न्यूजीलैंड के बीच अब तक 66 मुकाबले खेले गए हैं. इस दौरान टीम इंडिया ने 22 मैचों में जीत हासिल की. वहीं न्यूजीलैंड ने 16 टेस्ट मैच अपने नाम किए. जबकि 28 टेस्ट मैच ड्रॉ पर भी छूटे.भारत vs न्यूजीलैंड (H2H)कुल टेस्ट मैच: 66भारत ने जीते: 22न्यूजीलैंड ने जीते: 16ड्रॉ रहे: 28भारत का स्क्वॉड: शुभमन गिल (कप्तान), यशस्वी जायसवाल, केएल राहुल (उप-कप्तान), देवदत्त पडिक्कल, ऋषभ पंत (विकेटकीपर), ध्रुव जुरेल (विकेटकीपर), रवींद्र जडेजा, अंशुल कम्बोज, जसप्रीत बुमराह, आकाश दीप, साई सुदर्शन, नीतीश कुमार रेड्डी, प्रसिद्ध कृष्णा, वॉशिंगटन सुंदर, मोहम्मद सिराज और गुरनूर बरार.न्यूजीलैंड का स्क्वॉड: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, डीन फॉक्सक्रॉफ्ट, मैथ्यू फिशर, विल यंग, काइल जेमिसन, मैट हेनरी और जैकब डफी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-4-match-updates-tspoa-dskc-2709442-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक IND vs NZ 2nd Test Day 4 Live Score: भारतीय टीम को पहला झटका, यशस्वी जायसवाल सस्ते में आउट - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 342,
+    title: `Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film maintains momentum, collects ₹14 crore in first weekend | Bollywood - Hindustan Times`,
+    slug: `yeh-prem-mol-liya-box-office-collection-day-3-ayushmann-khurrana-sharv-2026`,
+    original_title: `Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film maintains momentum, collects ₹14 crore in first weekend | Bollywood - Hindustan Times`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:08Z`,
+    updated_at: `2026-11-30T05:33:08Z`,
+    source_name: `Hindustan Times`,
+    source_url: `https://www.hindustantimes.com/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-3-ayushmann-khurrana-sharvaris-film-ends-first-weekend-on-decent-note-collects-14-crore-101795956266478.html`,
+    source_courtesy: `Source: Hindustan Times`,
+    image_url: `https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film maintains momentum, collects ₹14 crore in first weekend | Bollywood - Hindustan Times`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `The box office has witnessed an interesting clash this weekend, with two very different films competing for audience attention. While Emraan Hashmi and Genelia Deshmukh's action thriller Gunmaaster G9 arrived in theatres alongside Sooraj Ba`,
+    content: `The box office has witnessed an interesting clash this weekend, with two very different films competing for audience attention. While Emraan Hashmi and Genelia Deshmukh's action thriller Gunmaaster G9 arrived in theatres alongside Sooraj Barjatya's family entertainer Yeh Prem Mol Liya, it is the latter that has managed to stay ahead in the race.
+
+Starring Ayushmann Khurrana and Sharvari, Yeh Prem Mol Liya began its theatrical run on a slow note but witnessed a steady improvement in collections over the weekend, finishing its first three days with a decent total of over  ₹14 croreYeh Prem Mol Liya box office performanceAccording to Sacnilk, Sooraj Barjatya's film collected  ₹3.75 crore at the box office on its opening day.
+
+However, it witnessed a 40% jump in collections on its second day, which was also its first Saturday, earning  ₹5.25 crore. The film maintained momentum on its first Sunday, recording a collection of  ₹5.65 crore. With this, Yeh Prem Mol Liya wrapped up its first weekend with a net collection of  ₹14.65 crore in India.Yeh Prem Mol Liya is clearly leading the box-office clash against Emraan Hashmi's Gunmaaster G9, which ended its first weekend with a collection of  ₹11.21 crore.
+
+However, the family drama is still trailing behind Ayushmann Khurrana's previous release, Udta Teer, which had collected  ₹19.55 crore in its opening weekend. On the other hand, it has performed better than Sharvari's previous release, Main Vaapas Aaunga, which earned just  ₹5.5 crore in its first weekend before eventually proving to be a box-office success.About Yeh Prem Mol Liya Helmed by Sooraj Barjatya, the family drama tells the story of Prem (Ayushmann Khurrana), a struggling musician who falls in love with Purva (Sharvari), the sole breadwinner of her family.
+
+As Prem proposes marriage to Purva, she reveals her only condition: not moving out of her family, as Hindu traditions suggest. Prem quickly agrees and convinces his entire family to move in with Sharvari's family after marriage. The drama that unfolds forms the crux of the story.
+
+While some have praised the film for bringing back the old-school family entertainer genre, its traditional storytelling and lengthy runtime have also drawn criticism. After watching the entire film, Anupam Kher, who is an integral part of the film, heaped praise on Sooraj and shared in a video message, "It's such a progressive film.
+
+It's a film that every Indian and foreigner should watch. It's more progressive than any of the West films or European films. It educates you and entertains you, and it makes your eyes moist and makes you laugh. It's a magical film." The film also stars Seema Pahwa, Supriya Pathak, Saumya Tandon, Shaad Randhawa and Swanand Kirkire in key roles.
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-3-ayushmann-khurrana-sharvaris-film-ends-first-weekend-on-decent-note-collects-14-crore-101795956266478.html)`,
+    title_en: `Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film maintains momentum, collects ₹14 crore in first weekend | Bollywood - Hindustan Times`,
+    summary_en: `The box office has witnessed an interesting clash this weekend, with two very different films competing for audience attention. While Emraan Hashmi and Genelia Deshmukh's action thriller Gunmaaster G9 arrived in theatres alongside Sooraj Ba`,
+    content_en: `The box office has witnessed an interesting clash this weekend, with two very different films competing for audience attention. While Emraan Hashmi and Genelia Deshmukh's action thriller Gunmaaster G9 arrived in theatres alongside Sooraj Barjatya's family entertainer Yeh Prem Mol Liya, it is the latter that has managed to stay ahead in the race.
+
+Starring Ayushmann Khurrana and Sharvari, Yeh Prem Mol Liya began its theatrical run on a slow note but witnessed a steady improvement in collections over the weekend, finishing its first three days with a decent total of over  ₹14 croreYeh Prem Mol Liya box office performanceAccording to Sacnilk, Sooraj Barjatya's film collected  ₹3.75 crore at the box office on its opening day.
+
+However, it witnessed a 40% jump in collections on its second day, which was also its first Saturday, earning  ₹5.25 crore. The film maintained momentum on its first Sunday, recording a collection of  ₹5.65 crore. With this, Yeh Prem Mol Liya wrapped up its first weekend with a net collection of  ₹14.65 crore in India.Yeh Prem Mol Liya is clearly leading the box-office clash against Emraan Hashmi's Gunmaaster G9, which ended its first weekend with a collection of  ₹11.21 crore.
+
+However, the family drama is still trailing behind Ayushmann Khurrana's previous release, Udta Teer, which had collected  ₹19.55 crore in its opening weekend. On the other hand, it has performed better than Sharvari's previous release, Main Vaapas Aaunga, which earned just  ₹5.5 crore in its first weekend before eventually proving to be a box-office success.About Yeh Prem Mol Liya Helmed by Sooraj Barjatya, the family drama tells the story of Prem (Ayushmann Khurrana), a struggling musician who falls in love with Purva (Sharvari), the sole breadwinner of her family.
+
+As Prem proposes marriage to Purva, she reveals her only condition: not moving out of her family, as Hindu traditions suggest. Prem quickly agrees and convinces his entire family to move in with Sharvari's family after marriage. The drama that unfolds forms the crux of the story.
+
+While some have praised the film for bringing back the old-school family entertainer genre, its traditional storytelling and lengthy runtime have also drawn criticism. After watching the entire film, Anupam Kher, who is an integral part of the film, heaped praise on Sooraj and shared in a video message, "It's such a progressive film.
+
+It's a film that every Indian and foreigner should watch. It's more progressive than any of the West films or European films. It educates you and entertains you, and it makes your eyes moist and makes you laugh. It's a magical film." The film also stars Seema Pahwa, Supriya Pathak, Saumya Tandon, Shaad Randhawa and Swanand Kirkire in key roles.
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-3-ayushmann-khurrana-sharvaris-film-ends-first-weekend-on-decent-note-collects-14-crore-101795956266478.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Hindustan Times.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana, Sharvari's film maintains momentum, collects ₹14 crore in first weekend | Bollywood - Hindustan Times.`,
+    primary_source: `Hindustan Times`,
+  },
+  {
+    id: 343,
+    title: `Love Gill Elimination: बिग बॉस से बाहर हुईं लव गिल, स्काउट संग विवाद के बाद फूट-फूटकर रोईं, सलमान ने दिया सहारा - AajTak`,
+    slug: `love-gill-elimination-aajtak-2026`,
+    original_title: `Love Gill Elimination: बिग बॉस से बाहर हुईं लव गिल, स्काउट संग विवाद के बाद फूट-फूटकर रोईं, सलमान ने दिया सहारा - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:13Z`,
+    updated_at: `2026-11-30T05:33:13Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/television/story/love-gill-evicted-from-bigg-boss-20-salman-khan-announces-elimination-scout-op-gullu-controversy-tmovj-dskc-2709925-2026-11-29`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0c52892a08f-love-gill-eviction-292751704.jpg`,
+    image_alt: `Love Gill Elimination: बिग बॉस से बाहर हुईं लव गिल, स्काउट संग विवाद के बाद फूट-फूटकर रोईं, सलमान ने दिया सहारा - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `बिग बॉस 20 से लव गिल का सफर खत्म हो गया है. शो के लेटेस्ट एपिसोड में उनके एविक्शन का ऐलान कर दिया गया. लव के बाहर होने से उनके फैंस को बड़ा झटका लगा है. वहीं, इस हफ्ते शो में काफी ड्रामा भी देखने को मिला. सलमान खान ने वीकेंड का वार में स्का`,
+    content: `बिग बॉस 20 से लव गिल का सफर खत्म हो गया है. शो के लेटेस्ट एपिसोड में उनके एविक्शन का ऐलान कर दिया गया. लव के बाहर होने से उनके फैंस को बड़ा झटका लगा है. वहीं, इस हफ्ते शो में काफी ड्रामा भी देखने को मिला. सलमान खान ने वीकेंड का वार में स्काउटओपी की जमकर क्लास लगाई. उन्होंने स्काउट को लव के बारे में गलत बातें करने और उनका नाम खराब करने पर फटकार लगाई.
+
+इस दौरान लव भी काफी इमोशनल हो गईं और फूट-फूटकर रोने लगीं. और पढ़ेंलव के एविक्शन से फैंस को लगा झटकालव गिल का बिग बॉस के घर में सफर खत्म हो गया है. शो में उनके एविक्शन की खबर सामने आने के बाद सोशल मीडिया पर भी चर्चा शुरू हो गई है. लव की घर में स्काउटओपी के साथ दोस्ती काफी चर्चा में रही थी.
+
+दोनों के रिश्ते को लेकर कई बार सवाल उठे. ऐसे में अब लव के बाहर होने के बाद घर के अंदर समीकरण भी बदल सकते हैं.सलमान ने स्काउटओपी को लगाई फटकारदरअसल, शो के दौरान सलमान खान ने स्काउटओपी और गुल्लू उर्फ कुशाल तंवर की रात में हुई बातचीत दिखाई. इस बातचीत में दोनों लव गिल के बारे में बात कर रहे थे.
+
+क्लिप में स्काउट लव पर ही सारी गलती डालते नजर आए. उनका कहना था कि लव उन्हें अपनी तरफ खींचने की कोशिश कर रही थीं. Advertisement        यह सब देखने के बाद लव काफी इमोशनल हो गईं और रोते हुए बेडरूम के वॉशरूम में चली गईं. इसके बाद सलमान ने स्काउट से इस बातचीत को लेकर सवाल किए. उन्होंने कहा, &#039;आपने लव के बारे में क्या-क्या बोला है.
+
+आपने सारा इल्जाम लव पर डाल दिया. हमें नहीं पता कि इसके पीछे आपका क्या इरादा था. शायद आप लोगों की नजरों में खुद को सही दिखाना चाहते थे और सारा दोष लव पर डालना चाहते थे.&#039;&#039;इसे कैरेक्टर शेमिंग कहते हैं&#039;सलमान ने स्काउट को समझाया कि उनकी बातों से लव की इमेज खराब हुई है. उन्होंने कहा, &#039;जब मैंने यह देखा तो मैं हैरान रह गया.
+
+इसे कैरेक्टर शेमिंग कहते हैं.&#039;हालांकि, स्काउट अपनी गलती मानने को तैयार नहीं हुए. वह सलमान की बातों से सहमत नहीं दिखे और अपनी सफाई देने लगे. इस पर सलमान का गुस्सा और बढ़ गया. उन्होंने कहा, &#039;क्या ये बातचीत मैंने की थी? ये बातचीत आपने और गुल्लू ने की थी. उस लड़की का आप पर इतना असर हो गया है कि आपने अपना दिमाग ही खो दिया है.&#039;सलमान ने ये भी कहा कि उन्होंने अब तक वीकेंड का वार में किसी से इतनी ऊंची आवाज में बात नहीं की है.
+
+लेकिन इस मामले में अगर वह ऐसा नहीं करते, तो उन्हें खुद पर शर्म आनी चाहिए. Advertisement        &#039;मैंने इसे राखी बांधी थी&#039; कहकर रोने लगीं लवइस पूरे मामले के दौरान लव गिल काफी दुखी नजर आईं. वो कनिका मान और आम्रपाली दुबे के सामने रोती दिखीं. इस दौरान उन्होंने कहा, &#039;राखी बांधी थी मैंने इसे.&#039; लव की इस बात से साफ था कि वो स्काउट के साथ अपने रिश्ते को भाई-बहन जैसा मानती थीं.
+
+ऐसे में स्काउट की बातें सुनकर उन्हें काफी दुख पहुंचा.लव के एविक्शन के बाद अब देखना होगा कि उनके जाने से घर के अंदर बाकी कंटेस्टेंट्स के रिश्तों पर क्या असर पड़ता है. वहीं, स्काउटओपी और गुल्लू के साथ हुए इस विवाद के बाद घर का माहौल भी काफी बदला हुआ नजर आ सकता है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/story/love-gill-evicted-from-bigg-boss-20-salman-khan-announces-elimination-scout-op-gullu-controversy-tmovj-dskc-2709925-2026-11-29)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Love Gill Elimination: बिग बॉस से बाहर हुईं लव गिल, स्काउट संग विवाद के बाद फूट-फूटकर रोईं, सलमान ने दिया सहारा - AajTak`,
+    summary_hi: `बिग बॉस 20 से लव गिल का सफर खत्म हो गया है. शो के लेटेस्ट एपिसोड में उनके एविक्शन का ऐलान कर दिया गया. लव के बाहर होने से उनके फैंस को बड़ा झटका लगा है. वहीं, इस हफ्ते शो में काफी ड्रामा भी देखने को मिला. सलमान खान ने वीकेंड का वार में स्का`,
+    content_hi: `बिग बॉस 20 से लव गिल का सफर खत्म हो गया है. शो के लेटेस्ट एपिसोड में उनके एविक्शन का ऐलान कर दिया गया. लव के बाहर होने से उनके फैंस को बड़ा झटका लगा है. वहीं, इस हफ्ते शो में काफी ड्रामा भी देखने को मिला. सलमान खान ने वीकेंड का वार में स्काउटओपी की जमकर क्लास लगाई. उन्होंने स्काउट को लव के बारे में गलत बातें करने और उनका नाम खराब करने पर फटकार लगाई.
+
+इस दौरान लव भी काफी इमोशनल हो गईं और फूट-फूटकर रोने लगीं. और पढ़ेंलव के एविक्शन से फैंस को लगा झटकालव गिल का बिग बॉस के घर में सफर खत्म हो गया है. शो में उनके एविक्शन की खबर सामने आने के बाद सोशल मीडिया पर भी चर्चा शुरू हो गई है. लव की घर में स्काउटओपी के साथ दोस्ती काफी चर्चा में रही थी.
+
+दोनों के रिश्ते को लेकर कई बार सवाल उठे. ऐसे में अब लव के बाहर होने के बाद घर के अंदर समीकरण भी बदल सकते हैं.सलमान ने स्काउटओपी को लगाई फटकारदरअसल, शो के दौरान सलमान खान ने स्काउटओपी और गुल्लू उर्फ कुशाल तंवर की रात में हुई बातचीत दिखाई. इस बातचीत में दोनों लव गिल के बारे में बात कर रहे थे.
+
+क्लिप में स्काउट लव पर ही सारी गलती डालते नजर आए. उनका कहना था कि लव उन्हें अपनी तरफ खींचने की कोशिश कर रही थीं. Advertisement        यह सब देखने के बाद लव काफी इमोशनल हो गईं और रोते हुए बेडरूम के वॉशरूम में चली गईं. इसके बाद सलमान ने स्काउट से इस बातचीत को लेकर सवाल किए. उन्होंने कहा, &#039;आपने लव के बारे में क्या-क्या बोला है.
+
+आपने सारा इल्जाम लव पर डाल दिया. हमें नहीं पता कि इसके पीछे आपका क्या इरादा था. शायद आप लोगों की नजरों में खुद को सही दिखाना चाहते थे और सारा दोष लव पर डालना चाहते थे.&#039;&#039;इसे कैरेक्टर शेमिंग कहते हैं&#039;सलमान ने स्काउट को समझाया कि उनकी बातों से लव की इमेज खराब हुई है. उन्होंने कहा, &#039;जब मैंने यह देखा तो मैं हैरान रह गया.
+
+इसे कैरेक्टर शेमिंग कहते हैं.&#039;हालांकि, स्काउट अपनी गलती मानने को तैयार नहीं हुए. वह सलमान की बातों से सहमत नहीं दिखे और अपनी सफाई देने लगे. इस पर सलमान का गुस्सा और बढ़ गया. उन्होंने कहा, &#039;क्या ये बातचीत मैंने की थी? ये बातचीत आपने और गुल्लू ने की थी. उस लड़की का आप पर इतना असर हो गया है कि आपने अपना दिमाग ही खो दिया है.&#039;सलमान ने ये भी कहा कि उन्होंने अब तक वीकेंड का वार में किसी से इतनी ऊंची आवाज में बात नहीं की है.
+
+लेकिन इस मामले में अगर वह ऐसा नहीं करते, तो उन्हें खुद पर शर्म आनी चाहिए. Advertisement        &#039;मैंने इसे राखी बांधी थी&#039; कहकर रोने लगीं लवइस पूरे मामले के दौरान लव गिल काफी दुखी नजर आईं. वो कनिका मान और आम्रपाली दुबे के सामने रोती दिखीं. इस दौरान उन्होंने कहा, &#039;राखी बांधी थी मैंने इसे.&#039; लव की इस बात से साफ था कि वो स्काउट के साथ अपने रिश्ते को भाई-बहन जैसा मानती थीं.
+
+ऐसे में स्काउट की बातें सुनकर उन्हें काफी दुख पहुंचा.लव के एविक्शन के बाद अब देखना होगा कि उनके जाने से घर के अंदर बाकी कंटेस्टेंट्स के रिश्तों पर क्या असर पड़ता है. वहीं, स्काउटओपी और गुल्लू के साथ हुए इस विवाद के बाद घर का माहौल भी काफी बदला हुआ नजर आ सकता है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/story/love-gill-evicted-from-bigg-boss-20-salman-khan-announces-elimination-scout-op-gullu-controversy-tmovj-dskc-2709925-2026-11-29)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Love Gill Elimination: बिग बॉस से बाहर हुईं लव गिल, स्काउट संग विवाद के बाद फूट-फूटकर रोईं, सलमान ने दिया सहारा - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 344,
+    title: `PM Modi references Ramayana's appeal among youth at joint briefing with Nepal PM - India Today`,
+    slug: `pm-modi-references-ramayanas-appeal-among-youth-at-joint-briefing-with-2026`,
+    original_title: `PM Modi references Ramayana's appeal among youth at joint briefing with Nepal PM - India Today`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:18Z`,
+    updated_at: `2026-11-30T05:33:18Z`,
+    source_name: `India Today`,
+    source_url: `https://www.indiatoday.in/movies/bollywood/story/pm-modi-references-ramayanas-appeal-among-youth-at-joint-briefing-with-nepal-pm-ranbir-sai-pallavi-yash-3044946-2026-11-23`,
+    source_courtesy: `Source: India Today`,
+    image_url: `/images/articles/pm-modi-references-ramayanas-appeal-among-youth-at-joint-briefing-with-2026.webp`,
+    image_alt: `PM Modi references Ramayana's appeal among youth at joint briefing with Nepal PM - India Today`,
+    image_courtesy: `Image: India Today (External Source Attribution)`,
+    image_photographer: `India Today`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Prime Minister Narendra Modi on Monday made special reference to director Nitesh Tiwari&#039;s Ramayana: Rise of a Legend during his joint briefing with Nepal Prime Minister Balendra Shah in New Delhi. While speaking about Indo-Nepal cultur`,
+    content: `Prime Minister Narendra Modi on Monday made special reference to director Nitesh Tiwari&#039;s Ramayana: Rise of a Legend during his joint briefing with Nepal Prime Minister Balendra Shah in New Delhi. While speaking about Indo-Nepal cultural ties in connection to Lord Rama and Goddess Sita, PM Modi highlighted how the story of Ramayana is reaching the &quot;younger generation through films and technology.&quot;PM Modi, during his joint press conference with the Nepal PM said, &quot;The story of Ramayana is reaching the younger generation through films and technology.
+
+We want the young creators of India and Nepal to work together in order to represent their heritage globally with the help of new and advanced mediums. At the next WAVE summit, we will welcome a new delegation from Nepal.&quot;PM Modi also recalled his 2018 visit to Janakpur, where he had said that India&#039;s sacred pilgrimage sites and Lord Rama&#039;s story were incomplete without Nepal.&quot;India and Nepal&#039;s relationship is woven through threads of shared history, faith, culture and deep people-to-people ties.
+
+Lord Rama and Mata Sita are symbols of our shared civilisation and faith,&quot; he said.Ramayana: Rise of a Legend based on sage Valmiki&#039;s Ramayana recently released globally on November 5, 2026. The film features Ranbir Kapoor as Lord Rama, Sai Pallavi as Goddess Sita, Ravie Dubey as Lakshman and Yash as Ravana, Arun Govil as Dashrath, Lara Dutta as Queen Kaikeyi and Rakul Preet Singh as Supranakha.The epic drama is co-produced by Namit Malhotra and Yash.
+
+The film&#039;s sequel is scheduled to release in 2028.Meanwhile, recently Ramayana: Rise of a Legend was screened in Rome for Vatican Cardinal Peter Kodwo Turkson and invited Catholic officials. The Cardinal drew parallels between the Indian epic and Biblical narratives while praising its music and visuals.- EndsRead more |  Did Ramayana music for 3 years: AR Rahman on turning down 10-12 films for the epicMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/movies/bollywood/story/pm-modi-references-ramayanas-appeal-among-youth-at-joint-briefing-with-nepal-pm-ranbir-sai-pallavi-yash-3044946-2026-11-23)`,
+    title_en: `PM Modi references Ramayana's appeal among youth at joint briefing with Nepal PM - India Today`,
+    summary_en: `Prime Minister Narendra Modi on Monday made special reference to director Nitesh Tiwari&#039;s Ramayana: Rise of a Legend during his joint briefing with Nepal Prime Minister Balendra Shah in New Delhi. While speaking about Indo-Nepal cultur`,
+    content_en: `Prime Minister Narendra Modi on Monday made special reference to director Nitesh Tiwari&#039;s Ramayana: Rise of a Legend during his joint briefing with Nepal Prime Minister Balendra Shah in New Delhi. While speaking about Indo-Nepal cultural ties in connection to Lord Rama and Goddess Sita, PM Modi highlighted how the story of Ramayana is reaching the &quot;younger generation through films and technology.&quot;PM Modi, during his joint press conference with the Nepal PM said, &quot;The story of Ramayana is reaching the younger generation through films and technology.
+
+We want the young creators of India and Nepal to work together in order to represent their heritage globally with the help of new and advanced mediums. At the next WAVE summit, we will welcome a new delegation from Nepal.&quot;PM Modi also recalled his 2018 visit to Janakpur, where he had said that India&#039;s sacred pilgrimage sites and Lord Rama&#039;s story were incomplete without Nepal.&quot;India and Nepal&#039;s relationship is woven through threads of shared history, faith, culture and deep people-to-people ties.
+
+Lord Rama and Mata Sita are symbols of our shared civilisation and faith,&quot; he said.Ramayana: Rise of a Legend based on sage Valmiki&#039;s Ramayana recently released globally on November 5, 2026. The film features Ranbir Kapoor as Lord Rama, Sai Pallavi as Goddess Sita, Ravie Dubey as Lakshman and Yash as Ravana, Arun Govil as Dashrath, Lara Dutta as Queen Kaikeyi and Rakul Preet Singh as Supranakha.The epic drama is co-produced by Namit Malhotra and Yash.
+
+The film&#039;s sequel is scheduled to release in 2028.Meanwhile, recently Ramayana: Rise of a Legend was screened in Rome for Vatican Cardinal Peter Kodwo Turkson and invited Catholic officials. The Cardinal drew parallels between the Indian epic and Biblical narratives while praising its music and visuals.- EndsRead more |  Did Ramayana music for 3 years: AR Rahman on turning down 10-12 films for the epicMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/movies/bollywood/story/pm-modi-references-ramayanas-appeal-among-youth-at-joint-briefing-with-nepal-pm-ranbir-sai-pallavi-yash-3044946-2026-11-23)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to India Today.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for PM Modi references Ramayana's appeal among youth at joint briefing with Nepal PM - India Today.`,
+    primary_source: `India Today`,
+  },
+  {
+    id: 345,
+    title: `Amit Shah On Ramayana: पोती की जिद के आगे झुके अमित शाह! थिएटर में देखी रणबीर की 'रामायण', प्रोड्यूसर ने रिवील किया रिएक्शन - AajTak`,
+    slug: `amit-shah-on-ramayana-aajtak-2026`,
+    original_title: `Amit Shah On Ramayana: पोती की जिद के आगे झुके अमित शाह! थिएटर में देखी रणबीर की 'रामायण', प्रोड्यूसर ने रिवील किया रिएक्शन - AajTak`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T05:33:23Z`,
+    updated_at: `2026-11-30T05:33:23Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/amit-shah-watched-ranbir-kapoor-ramayana-granddaughter-insisted-producer-namit-malhotra-reveals-reaction-tmova-dskc-2710027-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0cebd7bb3ec-amit-shah-watched-ramayana-302158694.jpg`,
+    image_alt: `Amit Shah On Ramayana: पोती की जिद के आगे झुके अमित शाह! थिएटर में देखी रणबीर की 'रामायण', प्रोड्यूसर ने रिवील किया रिएक्शन - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Amit Shah On Ramayana: पोती की जिद के आगे झुके अमित शाह! थिएटर में देखी रणबीर की 'रामायण', प्रोड्यूसर ने रिवील किया रिएक्शन AajTak`,
+    content: `### अमित शाह ने अपनी पोती की जिद पर अहमदाबाद के थिएटर में रणबीर कपूर की फिल्म 'रामायण' देखी. प्रोड्यूसर नमित मल्होत्रा ने बताया कि फिल्म देखकर गृह मंत्री काफी खुश हुए और उन्हें इसका अनुभव बेहद पसंद आया.
+
+फिल्मी दुनिया में इन दिनों रणबीर कपूर की मचअवेटेड फिल्म 'रामायण' को लेकर जबरदस्त चर्चा है. फिल्म की भव्यता, दमदार स्टारकास्ट और शानदार विजुअल्स पहले ही सुर्खियां बटोर रहे हैं. लेकिन अब इस फिल्म से जुड़ा एक ऐसा किस्सा सामने आया है, जिसने हर किसी का ध्यान खींच लिया है. दरअसल, देश के केंद्रीय गृह मंत्री अमित शाह भी 'रामायण' का सिनेमाई जादू देख चुके हैं. वो भी किसी खास मेहमान के साथ नहीं, बल्कि अपनी पोती की जिद पर.
+
+फिल्म के निर्माता नमित मल्होत्रा ने एक एक्सक्लूसिव इंटरव्यू में यह दिलचस्प खुलासा किया है. टाइम्स नाउ से बातचीत के दौरान नमित ने बताया कि अमित शाह अहमदाबाद के एक थिएटर में जाकर फिल्म देख चुके हैं. खास बात यह है कि उन्हें फिल्म देखने के लिए उनकी पोती ने काफी जिद की थी.
+
+पोती की जिद के आगे मान गए अमित शाह!
+
+नमित मल्होत्रा ने अमित शाह के साथ हुई हालिया मुलाकात का जिक्र करते हुए बताया कि गृह मंत्री पहले ही बड़े पर्दे पर 'रामायण' देख चुके थे. फिल्म को लेकर उनका अनुभव भी काफी शानदार रहा.
+
+नमित के मुताबिक, अमित शाह ने बताया कि उनकी पोती फिल्म देखने के लिए लगातार जिद कर रही थी. आखिरकार उसकी बात मानकर उन्होंने अहमदाबाद के एक थिएटर में जाकर फिल्म देखी. फिल्म देखने के बाद अमित शाह काफी खुश नजर आए और उन्होंने इसकी तारीफ भी की. वह भी इस सिनेमाई अनुभव का लुत्फ उठाने से खुद को रोक नहीं पाए.
+
+अमित शाह से मिली 'रामायण' की पूरी टीम
+
+बता दें कि 25 नवंबर को 'रामायण' की पूरी टीम ने नई दिल्ली में केंद्रीय गृह मंत्री अमित शाह से मुलाकात की थी. इस खास मुलाकात में निर्माता नमित मल्होत्रा, निर्देशक नितेश तिवारी, रणबीर कपूर , साई पल्लवी और को-प्रोड्यूसर नीरज सांघई शामिल हुए थे.
+
+इस दौरान अमित शाह ने फिल्म की पूरी टीम को बधाई दी और भारतीय संस्कृति की सबसे प्रतिष्ठित महागाथाओं में से एक को बड़े पर्दे पर लाने के उनके प्रयास की सराहना की. बताया जा रहा है कि रामायण के इतिहास और उसके सांस्कृतिक महत्व को लेकर अमित शाह की गहरी जानकारी देखकर फिल्म की टीम भी काफी प्रभावित हुई.
+
+इस मुलाकात की तस्वीरें बाद में फिल्म की ऑफिशियल टीम ने सोशल मीडिया पर शेयर कीं. खास बात यह रही कि अमित शाह का किसी फिल्म की तारीफ करना भी चर्चा का विषय बन गया, क्योंकि वह आमतौर पर फिल्मों को लेकर इस तरह खुलकर अपनी राय कम ही जाहिर करते हैं.
+
+रणबीर बनें राम, साई पल्लवी होंगी सीता और यश का दिखा रावण अवतार
+
+अब बात फिल्म की करें तो 'रामायण' भारतीय महाकाव्य की ऐसी भव्य सिनेमाई पेशकश है, जिसे लेकर दर्शकों में जबरदस्त उत्साह है. फिल्म में रणबीर कपूर भगवान राम के किरदार में नजर आएंगे, जबकि साई पल्लवी माता सीता की भूमिका निभा रही हैं. वहीं, साउथ सुपरस्टार यश रावण के दमदार अवतार में दिखाई देंगे.
+
+फिल्म की सबसे बड़ी खासियत इसका विशाल स्केल, शानदार प्रोडक्शन डिजाइन और जबरदस्त विजुअल ट्रीटमेंट बताया जा रहा है. इतना ही नहीं, इसके म्यूजिक को खास बनाने के लिए हॉलीवुड के मशहूर कंपोजर हंस जिमर और भारत के दिग्गज संगीतकार एआर रहमान ने हाथ मिलाया है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/amit-shah-watched-ranbir-kapoor-ramayana-granddaughter-insisted-producer-namit-malhotra-reveals-reaction-tmova-dskc-2710027-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Amit Shah On Ramayana: पोती की जिद के आगे झुके अमित शाह! थिएटर में देखी रणबीर की 'रामायण', प्रोड्यूसर ने रिवील किया रिएक्शन - AajTak`,
+    summary_hi: `Amit Shah On Ramayana: पोती की जिद के आगे झुके अमित शाह! थिएटर में देखी रणबीर की 'रामायण', प्रोड्यूसर ने रिवील किया रिएक्शन AajTak`,
+    content_hi: `### अमित शाह ने अपनी पोती की जिद पर अहमदाबाद के थिएटर में रणबीर कपूर की फिल्म 'रामायण' देखी. प्रोड्यूसर नमित मल्होत्रा ने बताया कि फिल्म देखकर गृह मंत्री काफी खुश हुए और उन्हें इसका अनुभव बेहद पसंद आया.
+
+फिल्मी दुनिया में इन दिनों रणबीर कपूर की मचअवेटेड फिल्म 'रामायण' को लेकर जबरदस्त चर्चा है. फिल्म की भव्यता, दमदार स्टारकास्ट और शानदार विजुअल्स पहले ही सुर्खियां बटोर रहे हैं. लेकिन अब इस फिल्म से जुड़ा एक ऐसा किस्सा सामने आया है, जिसने हर किसी का ध्यान खींच लिया है. दरअसल, देश के केंद्रीय गृह मंत्री अमित शाह भी 'रामायण' का सिनेमाई जादू देख चुके हैं. वो भी किसी खास मेहमान के साथ नहीं, बल्कि अपनी पोती की जिद पर.
+
+फिल्म के निर्माता नमित मल्होत्रा ने एक एक्सक्लूसिव इंटरव्यू में यह दिलचस्प खुलासा किया है. टाइम्स नाउ से बातचीत के दौरान नमित ने बताया कि अमित शाह अहमदाबाद के एक थिएटर में जाकर फिल्म देख चुके हैं. खास बात यह है कि उन्हें फिल्म देखने के लिए उनकी पोती ने काफी जिद की थी.
+
+पोती की जिद के आगे मान गए अमित शाह!
+
+नमित मल्होत्रा ने अमित शाह के साथ हुई हालिया मुलाकात का जिक्र करते हुए बताया कि गृह मंत्री पहले ही बड़े पर्दे पर 'रामायण' देख चुके थे. फिल्म को लेकर उनका अनुभव भी काफी शानदार रहा.
+
+नमित के मुताबिक, अमित शाह ने बताया कि उनकी पोती फिल्म देखने के लिए लगातार जिद कर रही थी. आखिरकार उसकी बात मानकर उन्होंने अहमदाबाद के एक थिएटर में जाकर फिल्म देखी. फिल्म देखने के बाद अमित शाह काफी खुश नजर आए और उन्होंने इसकी तारीफ भी की. वह भी इस सिनेमाई अनुभव का लुत्फ उठाने से खुद को रोक नहीं पाए.
+
+अमित शाह से मिली 'रामायण' की पूरी टीम
+
+बता दें कि 25 नवंबर को 'रामायण' की पूरी टीम ने नई दिल्ली में केंद्रीय गृह मंत्री अमित शाह से मुलाकात की थी. इस खास मुलाकात में निर्माता नमित मल्होत्रा, निर्देशक नितेश तिवारी, रणबीर कपूर , साई पल्लवी और को-प्रोड्यूसर नीरज सांघई शामिल हुए थे.
+
+इस दौरान अमित शाह ने फिल्म की पूरी टीम को बधाई दी और भारतीय संस्कृति की सबसे प्रतिष्ठित महागाथाओं में से एक को बड़े पर्दे पर लाने के उनके प्रयास की सराहना की. बताया जा रहा है कि रामायण के इतिहास और उसके सांस्कृतिक महत्व को लेकर अमित शाह की गहरी जानकारी देखकर फिल्म की टीम भी काफी प्रभावित हुई.
+
+इस मुलाकात की तस्वीरें बाद में फिल्म की ऑफिशियल टीम ने सोशल मीडिया पर शेयर कीं. खास बात यह रही कि अमित शाह का किसी फिल्म की तारीफ करना भी चर्चा का विषय बन गया, क्योंकि वह आमतौर पर फिल्मों को लेकर इस तरह खुलकर अपनी राय कम ही जाहिर करते हैं.
+
+रणबीर बनें राम, साई पल्लवी होंगी सीता और यश का दिखा रावण अवतार
+
+अब बात फिल्म की करें तो 'रामायण' भारतीय महाकाव्य की ऐसी भव्य सिनेमाई पेशकश है, जिसे लेकर दर्शकों में जबरदस्त उत्साह है. फिल्म में रणबीर कपूर भगवान राम के किरदार में नजर आएंगे, जबकि साई पल्लवी माता सीता की भूमिका निभा रही हैं. वहीं, साउथ सुपरस्टार यश रावण के दमदार अवतार में दिखाई देंगे.
+
+फिल्म की सबसे बड़ी खासियत इसका विशाल स्केल, शानदार प्रोडक्शन डिजाइन और जबरदस्त विजुअल ट्रीटमेंट बताया जा रहा है. इतना ही नहीं, इसके म्यूजिक को खास बनाने के लिए हॉलीवुड के मशहूर कंपोजर हंस जिमर और भारत के दिग्गज संगीतकार एआर रहमान ने हाथ मिलाया है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/amit-shah-watched-ranbir-kapoor-ramayana-granddaughter-insisted-producer-namit-malhotra-reveals-reaction-tmova-dskc-2710027-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Amit Shah On Ramayana: पोती की जिद के आगे झुके अमित शाह! थिएटर में देखी रणबीर की 'रामायण', प्रोड्यूसर ने रिवील किया रिएक्शन - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+{
     id: 328,
     title: `Life after Lyon: Australia's spin bowling future`,
     slug: `life-after-lyon-australias-spin-bowling-future-2026`,
