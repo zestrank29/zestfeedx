@@ -24,7 +24,1615 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 328,
+    title: `Life after Lyon: Australia's spin bowling future`,
+    slug: `life-after-lyon-australias-spin-bowling-future-2026`,
+    original_title: `Life after Lyon: Australia's spin bowling future`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:38:16Z`,
+    updated_at: `2026-11-30T03:38:16Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564705.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Life after Lyon: Australia's spin bowling future`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Corey Rocchiccioli will get the first chance this season but a number of spinners will travel to India in January`,
+    content: `Corey Rocchiccioli will get the first chance this season but a number of spinners will travel to India in January
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564705.html?ex_cid=OTC-RSS)`,
+    title_en: `Life after Lyon: Australia's spin bowling future`,
+    summary_en: `Corey Rocchiccioli will get the first chance this season but a number of spinners will travel to India in January`,
+    content_en: `Corey Rocchiccioli will get the first chance this season but a number of spinners will travel to India in January
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564705.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-india-vs-australia-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-30 09:08:16 IST`,
+    detected_at: `2026-11-30T03:38:15Z`,
+    verified_at: `2026-11-30T03:38:16Z`,
+    approved_at: `2026-11-30T03:38:16Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Life after Lyon: Australia's spin bowling future.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 329,
+    title: `Hamilton and Redmayne give Heat hope of finals`,
+    slug: `hamilton-and-redmayne-give-heat-hope-of-finals-2026`,
+    original_title: `Hamilton and Redmayne give Heat hope of finals`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:38:16Z`,
+    updated_at: `2026-11-30T03:38:16Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564600.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Hamilton and Redmayne give Heat hope of finals`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Hamilton took 5 for 19 and Redmayne made 78 not out as Heat beat Scorchers by eight wickets`,
+    content: `Hamilton took 5 for 19 and Redmayne made 78 not out as Heat beat Scorchers by eight wickets
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564600.html?ex_cid=OTC-RSS)`,
+    title_en: `Hamilton and Redmayne give Heat hope of finals`,
+    summary_en: `Hamilton took 5 for 19 and Redmayne made 78 not out as Heat beat Scorchers by eight wickets`,
+    content_en: `Hamilton took 5 for 19 and Redmayne made 78 not out as Heat beat Scorchers by eight wickets
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564600.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-329`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-30 09:08:16 IST`,
+    detected_at: `2026-11-30T03:38:15Z`,
+    verified_at: `2026-11-30T03:38:16Z`,
+    approved_at: `2026-11-30T03:38:16Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Hamilton and Redmayne give Heat hope of finals.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 312,
+    title: `AMR: The Silent Pandemic India Can No Longer Afford to Ignore - Daily Excelsior`,
+    slug: `amr-the-silent-pandemic-india-can-no-longer-afford-to-ignore-daily-exc-2026`,
+    original_title: `AMR: The Silent Pandemic India Can No Longer Afford to Ignore - Daily Excelsior`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:34Z`,
+    updated_at: `2026-11-30T03:37:34Z`,
+    source_name: `Daily Excelsior`,
+    source_url: `https://www.dailyexcelsior.com/amr-the-silent-pandemic-india-can-no-longer-afford-to-ignore/amp`,
+    source_courtesy: `Source: Daily Excelsior`,
+    image_url: `/images/articles/amr-the-silent-pandemic-india-can-no-longer-afford-to-ignore-daily-exc-2026.jpg`,
+    image_alt: `AMR: The Silent Pandemic India Can No Longer Afford to Ignore - Daily Excelsior`,
+    image_courtesy: `Image: Daily Excelsior (External Source Attribution)`,
+    image_photographer: `Daily Excelsior`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Dr Sandeep Dogra and Dr Sheetal SharmaAntibiotics transformed modern medicine, turning once-fatal infections into treatable illnesses and making complex surgeries, cancer treatment and intensive care safer. Today, this extraordinary achieve`,
+    content: `Dr Sandeep Dogra and Dr Sheetal SharmaAntibiotics transformed modern medicine, turning once-fatal infections into treatable illnesses and making complex surgeries, cancer treatment and intensive care safer. Today, this extraordinary achievement is threatened by antimicrobial resistance (AMR), a silent and steadily escalating public-health crisis.
+
+AMR occurs when microorganisms develop the ability to survive medicines that were previously effective against them. It is the microorganisms, not the human body, that become resistant. Consequently, common infections are becoming increasingly difficult and expensive to treat, while the therapeutic options available to clinicians continue to narrow.
+
+The World Health Organization (WHO) recognises AMR as a major global health threat. Its consequences extend beyond individual patients, undermining healthcare systems, economic development, food security and global health security. AMR is not merely a future threat; it is already affecting patients in hospitals and communities across India.India's AMR challenge: India faces a substantial challenge from antimicrobial resistance, particularly among bacterial pathogens responsible for bloodstream infections, pneumonia, urinary tract infections and healthcare-associated infections.
+
+The Indian Council of Medical Research (ICMR) Antimicrobial Resistance Surveillance and Research Network (AMRSN) Annual Report documented meropenem resistance in approximately 85% of Acinetobacter baumannii isolates. This is particularly concerning because the organism is associated with serious infections among critically ill patients, including those requiring mechanical ventilation.The National Centre for Disease Control (NCDC) National AMR Surveillance Network (NARS-Net) Annual Report 2024, analysing 1,95,077 priority bacterial isolates, reported that approximately 81% of blood isolates of Escherichia coli and 84% of blood isolates of Klebsiella species were extended-spectrum beta-lactamase (ESBL) producers.
+
+Vancomycin resistance among blood isolates of Enterococcus was reported at 22%. These findings are a serious warning. Resistant infections can result in prolonged hospitalisation, expensive treatment, increased complications and death, particularly among critically ill and immunocompromised patients.
+
+The challenge is not simply to develop newer antibiotics. It is to preserve existing medicines, prevent infections and ensure that every patient receives appropriate antimicrobial treatment when needed.India has an important opportunity to translate its surveillance infrastructure and national policy into measurable improvements in patient care.
+
+The National Action Plan on Antimicrobial Resistance (NAP-AMR 2025-2029) provides a framework for coordinated action across human health, animal health, agriculture and the environment. It emphasises infection prevention, laboratory-based diagnosis, responsible antimicrobial use, awareness, research and multisectoral collaboration.India's participation in WHO's Global Antimicrobial Resistance and Use Surveillance System (GLASS), alongside NARS-Net and ICMR-AMRSN, strengthens the evidence base for identifying emerging resistance and informing treatment policies.
+
+The immediate priority is to translate these commitments into practical, adequately funded and accountable programmes at state, district and healthcare-facility levels.As we once again commemorate World AMR Awareness Week, we must move beyond awareness and reflect objectively on the progress achieved, the gaps that remain and the course corrections required to strengthen our national response.
+
+This is an opportune moment to review our achievements against the commitments made, assess the effectiveness of ongoing interventions and establish clear, measurable priorities for the future.In alignment with the WHO roadmap, the objectives of NARS-Net and ICMR-AMRSN, and the National Action Plan on Antimicrobial Resistance (NAP-AMR 2025-2029), India must adopt a coordinated, evidence-based and accountable approach that translates surveillance findings into meaningful improvements in patient care and public health.The following priorities warrant urgent and concerted action by all stakeholders at the national, state, district and healthcare-facility levels:Make AMR surveillance data useful at the bedside:Surveillance must extend beyond annual reports and reach the beds at a ICU of a hospital.
+
+Medical colleges and district hospitals must upscale their microbiology diagnostic services, ensure appropriate specimen collection before antibiotic treatment whenever feasible, and provide timely organism identification and antimicrobial susceptibility testing. Hospitals should prepare and regularly update institutional antibiograms using quality-assured laboratory data from NCDC/ICMR.
+
+These should guide empirical treatment according to local resistance patterns rather than relying exclusively on national averages. Emerging resistance patterns should trigger prompt investigation and appropriate clinical and public-health responses. Every reliable laboratory result should help clinicians make better treatment decisions.Make antimicrobial stewardship routine clinical practice:AMR is an evolving and dynamic process.
+
+So should be our AMR stewardship. Every medical college and district hospital should establish an active Antimicrobial Stewardship Committee involving clinicians, microbiologists, pharmacologists, pharmacists, nurses and hospital administrators. Institutional antibiotic policies should reflect national treatment guidelines, local antibiograms and patient needs.
+
+Broad-spectrum and reserve antibiotics should be used judiciously, with appropriate clinical justification and review. Culture-guided de-escalation, appropriate dose and duration, and rational surgical antimicrobial prophylaxis can reduce unnecessary antibiotic exposure without compromising patient care.Prevent infections before antibiotics become necessary:'Prevention is better than care' hold even more relevance today in the context of AMR.
+
+Preventing infections is the most effective ways to reduce antimicrobial consumption. Hospitals must strengthen hand hygiene, sterilisation, environmental cleaning, safe injection practices and infection prevention and control programmes. Surveillance of healthcare-associated infections should be progressively implemented, particularly for bloodstream infections, catheter-associated urinary tract infections and surgical site infections.
+
+Medical colleges can support district hospitals through training, laboratory referral networks and technical guidance. District hospitals should prioritise feasible interventions such as hand hygiene monitoring, safe catheter practices, appropriate isolation of patients with resistant infections and regular infection-control audits.Extend the 'One Health' response beyond hospitals:AMR cannot be controlled only by the health sector alone.
+
+Inappropriate antimicrobial use in animals and agriculture, poor sanitation, pharmaceutical waste and inadequately treated wastewater is contributing to AMR on unprecedented scale. Responsible antimicrobial use in animals, improved biosecurity, appropriate waste management and environmental surveillance should be incorporated into operational plans.
+
+Public education is equally important. Antibiotics should not be used for viral illnesses such as the common cold and influenza. Self-medication, sharing leftover medicines and obtaining antibiotics without appropriate medical advice should be discouraged.Jammu and Kashmir, too, must recognise antimicrobial resistance (AMR) as an urgent public-health priority.
+
+Addressing AMR is not merely a matter of responsible antibiotic prescribing; it is an essential investment in patient safety, healthcare sustainability and equitable access to effective treatment.Government medical colleges of the UT must lead this effort by supporting district hospitals through hub and spoke networked microbiology laboratories networks, technical hand holding, training and evidence-based antibiotic policies.
+
+A coordinated approach should bring together medical colleges, district hospitals, public-health authorities, microbiology laboratories and other relevant departments.World AMR Awareness Week 2026 must go beyond seminars, posters and public messages. Awareness is important, but it must lead to implementation.
+
+These proposed interventions are practical and feasible when integrated into existing healthcare systems and supported by sustained funding, training and leadership. The fight against AMR is not merely the responsibility of doctors or microbiologists. It is a shared responsibility of governments, healthcare institutions, veterinary professionals, farmers, environmental authorities, pharmaceutical stakeholders and citizens.The future of antibiotics and their effect on us depends on the actions we take today.(The authors are from PG Department of Microbiology, GMC Jammu)
+
+---
+
+**Original Source:** [Daily Excelsior](https://www.dailyexcelsior.com/amr-the-silent-pandemic-india-can-no-longer-afford-to-ignore/amp)`,
+    title_en: `AMR: The Silent Pandemic India Can No Longer Afford to Ignore - Daily Excelsior`,
+    summary_en: `Dr Sandeep Dogra and Dr Sheetal SharmaAntibiotics transformed modern medicine, turning once-fatal infections into treatable illnesses and making complex surgeries, cancer treatment and intensive care safer. Today, this extraordinary achieve`,
+    content_en: `Dr Sandeep Dogra and Dr Sheetal SharmaAntibiotics transformed modern medicine, turning once-fatal infections into treatable illnesses and making complex surgeries, cancer treatment and intensive care safer. Today, this extraordinary achievement is threatened by antimicrobial resistance (AMR), a silent and steadily escalating public-health crisis.
+
+AMR occurs when microorganisms develop the ability to survive medicines that were previously effective against them. It is the microorganisms, not the human body, that become resistant. Consequently, common infections are becoming increasingly difficult and expensive to treat, while the therapeutic options available to clinicians continue to narrow.
+
+The World Health Organization (WHO) recognises AMR as a major global health threat. Its consequences extend beyond individual patients, undermining healthcare systems, economic development, food security and global health security. AMR is not merely a future threat; it is already affecting patients in hospitals and communities across India.India's AMR challenge: India faces a substantial challenge from antimicrobial resistance, particularly among bacterial pathogens responsible for bloodstream infections, pneumonia, urinary tract infections and healthcare-associated infections.
+
+The Indian Council of Medical Research (ICMR) Antimicrobial Resistance Surveillance and Research Network (AMRSN) Annual Report documented meropenem resistance in approximately 85% of Acinetobacter baumannii isolates. This is particularly concerning because the organism is associated with serious infections among critically ill patients, including those requiring mechanical ventilation.The National Centre for Disease Control (NCDC) National AMR Surveillance Network (NARS-Net) Annual Report 2024, analysing 1,95,077 priority bacterial isolates, reported that approximately 81% of blood isolates of Escherichia coli and 84% of blood isolates of Klebsiella species were extended-spectrum beta-lactamase (ESBL) producers.
+
+Vancomycin resistance among blood isolates of Enterococcus was reported at 22%. These findings are a serious warning. Resistant infections can result in prolonged hospitalisation, expensive treatment, increased complications and death, particularly among critically ill and immunocompromised patients.
+
+The challenge is not simply to develop newer antibiotics. It is to preserve existing medicines, prevent infections and ensure that every patient receives appropriate antimicrobial treatment when needed.India has an important opportunity to translate its surveillance infrastructure and national policy into measurable improvements in patient care.
+
+The National Action Plan on Antimicrobial Resistance (NAP-AMR 2025-2029) provides a framework for coordinated action across human health, animal health, agriculture and the environment. It emphasises infection prevention, laboratory-based diagnosis, responsible antimicrobial use, awareness, research and multisectoral collaboration.India's participation in WHO's Global Antimicrobial Resistance and Use Surveillance System (GLASS), alongside NARS-Net and ICMR-AMRSN, strengthens the evidence base for identifying emerging resistance and informing treatment policies.
+
+The immediate priority is to translate these commitments into practical, adequately funded and accountable programmes at state, district and healthcare-facility levels.As we once again commemorate World AMR Awareness Week, we must move beyond awareness and reflect objectively on the progress achieved, the gaps that remain and the course corrections required to strengthen our national response.
+
+This is an opportune moment to review our achievements against the commitments made, assess the effectiveness of ongoing interventions and establish clear, measurable priorities for the future.In alignment with the WHO roadmap, the objectives of NARS-Net and ICMR-AMRSN, and the National Action Plan on Antimicrobial Resistance (NAP-AMR 2025-2029), India must adopt a coordinated, evidence-based and accountable approach that translates surveillance findings into meaningful improvements in patient care and public health.The following priorities warrant urgent and concerted action by all stakeholders at the national, state, district and healthcare-facility levels:Make AMR surveillance data useful at the bedside:Surveillance must extend beyond annual reports and reach the beds at a ICU of a hospital.
+
+Medical colleges and district hospitals must upscale their microbiology diagnostic services, ensure appropriate specimen collection before antibiotic treatment whenever feasible, and provide timely organism identification and antimicrobial susceptibility testing. Hospitals should prepare and regularly update institutional antibiograms using quality-assured laboratory data from NCDC/ICMR.
+
+These should guide empirical treatment according to local resistance patterns rather than relying exclusively on national averages. Emerging resistance patterns should trigger prompt investigation and appropriate clinical and public-health responses. Every reliable laboratory result should help clinicians make better treatment decisions.Make antimicrobial stewardship routine clinical practice:AMR is an evolving and dynamic process.
+
+So should be our AMR stewardship. Every medical college and district hospital should establish an active Antimicrobial Stewardship Committee involving clinicians, microbiologists, pharmacologists, pharmacists, nurses and hospital administrators. Institutional antibiotic policies should reflect national treatment guidelines, local antibiograms and patient needs.
+
+Broad-spectrum and reserve antibiotics should be used judiciously, with appropriate clinical justification and review. Culture-guided de-escalation, appropriate dose and duration, and rational surgical antimicrobial prophylaxis can reduce unnecessary antibiotic exposure without compromising patient care.Prevent infections before antibiotics become necessary:'Prevention is better than care' hold even more relevance today in the context of AMR.
+
+Preventing infections is the most effective ways to reduce antimicrobial consumption. Hospitals must strengthen hand hygiene, sterilisation, environmental cleaning, safe injection practices and infection prevention and control programmes. Surveillance of healthcare-associated infections should be progressively implemented, particularly for bloodstream infections, catheter-associated urinary tract infections and surgical site infections.
+
+Medical colleges can support district hospitals through training, laboratory referral networks and technical guidance. District hospitals should prioritise feasible interventions such as hand hygiene monitoring, safe catheter practices, appropriate isolation of patients with resistant infections and regular infection-control audits.Extend the 'One Health' response beyond hospitals:AMR cannot be controlled only by the health sector alone.
+
+Inappropriate antimicrobial use in animals and agriculture, poor sanitation, pharmaceutical waste and inadequately treated wastewater is contributing to AMR on unprecedented scale. Responsible antimicrobial use in animals, improved biosecurity, appropriate waste management and environmental surveillance should be incorporated into operational plans.
+
+Public education is equally important. Antibiotics should not be used for viral illnesses such as the common cold and influenza. Self-medication, sharing leftover medicines and obtaining antibiotics without appropriate medical advice should be discouraged.Jammu and Kashmir, too, must recognise antimicrobial resistance (AMR) as an urgent public-health priority.
+
+Addressing AMR is not merely a matter of responsible antibiotic prescribing; it is an essential investment in patient safety, healthcare sustainability and equitable access to effective treatment.Government medical colleges of the UT must lead this effort by supporting district hospitals through hub and spoke networked microbiology laboratories networks, technical hand holding, training and evidence-based antibiotic policies.
+
+A coordinated approach should bring together medical colleges, district hospitals, public-health authorities, microbiology laboratories and other relevant departments.World AMR Awareness Week 2026 must go beyond seminars, posters and public messages. Awareness is important, but it must lead to implementation.
+
+These proposed interventions are practical and feasible when integrated into existing healthcare systems and supported by sustained funding, training and leadership. The fight against AMR is not merely the responsibility of doctors or microbiologists. It is a shared responsibility of governments, healthcare institutions, veterinary professionals, farmers, environmental authorities, pharmaceutical stakeholders and citizens.The future of antibiotics and their effect on us depends on the actions we take today.(The authors are from PG Department of Microbiology, GMC Jammu)
+
+---
+
+**Original Source:** [Daily Excelsior](https://www.dailyexcelsior.com/amr-the-silent-pandemic-india-can-no-longer-afford-to-ignore/amp)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Daily Excelsior.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for AMR: The Silent Pandemic India Can No Longer Afford to Ignore - Daily Excelsior.`,
+    primary_source: `Daily Excelsior`,
+  },
+  {
+    id: 313,
+    title: `टीबी की दवा 6 की जगह 4 माह की: देश के 9 केंद्रों के साथ मिलकर रिम्स कर रहा चाइल्ड टीबी पर रिसर्च - Dainik Bhaskar`,
+    slug: `6-4-9-dainik-bhaskar-2026`,
+    original_title: `टीबी की दवा 6 की जगह 4 माह की: देश के 9 केंद्रों के साथ मिलकर रिम्स कर रहा चाइल्ड टीबी पर रिसर्च - Dainik Bhaskar`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:36Z`,
+    updated_at: `2026-11-30T03:37:36Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/jharkhand/ranchi/news/tb-medicine-for-4-months-instead-of-6-dbp-139840139.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/6-4-9-dainik-bhaskar-2026.jpg`,
+    image_alt: `टीबी की दवा 6 की जगह 4 माह की: देश के 9 केंद्रों के साथ मिलकर रिम्स कर रहा चाइल्ड टीबी पर रिसर्च - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `आईसीएमआर के 4एम किड्स ट्रायल में 9 केंद्रों पर 782 बच्चों पर होगा अध्ययन`,
+    content: `आईसीएमआर के 4एम किड्स ट्रायल में 9 केंद्रों पर 782 बच्चों पर होगा अध्ययन
+
+बच्चों और किशोरों को टीबी के लंबे इलाज से राहत दिलाने की दिशा में देशभर में महत्वपूर्ण शोध शुरू किया गया है। इसके तहत टीबी के इलाज की अवधि छह महीने से घटाकर चार महीने करने की प्रभावशीलता और सुरक्षा का अध्ययन किया जाएगा। इस राष्ट्रीय क्लिनिकल ट्रायल में झारखंड से रिम्स को भी शामिल किया गया है। भारतीय आयुर्विज्ञान अनुसंधान परिषद (आईसीएमआर) के नेशनल इंस्टीट्यूट फॉर रिसर्च इन ट्यूबरकुलोसिस चेन्नई के समन्वय में यह अध्ययन किया जाएगा। इस शोध का नाम ‘4एम किड्स ट्रायल’ रखा गया है। इसमें एक से 18 वर्ष से कम उम्र के 782 बच्चों और किशोरों को शामिल करने की योजना है।
+
+रिम्स में चार विभागों के विशेषज्ञ संभालेंगे शोध की जिम्मेदारी रिम्स में इस राष्ट्रीय परियोजना के लिए चार विभागों के विशेषज्ञों की टीम बनाई गई है। इसमें कम्युनिटी मेडिसिन विभाग से डॉ. अनित कुजूर, पीडियाट्रिक्स विभाग से डॉ. सुनंदा झा, चेस्ट एंड टीबी विभाग से डॉ. ब्रजेश मिश्रा और माइक्रोबायोलॉजी विभाग से डॉ. मनोज कुमार शामिल हैं। यह टीम बच्चों की पहचान, स्क्रीनिंग, चिकित्सकीय जांच, इलाज के दौरान निगरानी, परिजनों से संवाद और उपचार के बाद फॉलोअप की जिम्मेदारी निभाएगी। पूरे राष्ट्रीय क्लिनिकल ट्रायल का नेतृत्व आईसीएमआर-एनआईआरटी चेन्नई की साइंटिस्ट एफ डॉ. ऐश्वर्या वेंकटरमन कर रही हैं।
+
+रिम्स में डेंगू के टीके का भी ट्रायल शुरू, 10,335 लोगों पर होगा देशव्यापी अध्ययन डेंगू से बचाव के लिए स्वदेशी वैक्सीन विकसित करने की दिशा में चल रहे राष्ट्रीय शोध में रिम्स भी महत्वपूर्ण भूमिका निभा रहा है। संस्थान में डेंगू वैक्सीन कैंडिडेट ‘डेंगीऑल’ के तीसरे चरण का क्लिनिकल ट्रायल किया जा रहा है। यह परियोजना भारतीय आयुर्विज्ञान अनुसंधान परिषद नई दिल्ली और पनेशिया बायोटेक लिमिटेड की संयुक्त पहल है। इसका उद्देश्य एक ही डोज वाली वैक्सीन की प्रभावशीलता, सुरक्षा और शरीर में रोग प्रतिरोधक क्षमता विकसित करने की क्षमता का आकलन करना है। रिम्स में इस शोध के प्रिंसिपल इन्वेस्टिगेटर डॉ. मिथिलेश कुमार हैं, जबकि डॉ. देवेश कुमार इन्वेस्टिगेटर की भूमिका निभा रहे हैं। -शेष पेज 8 पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/jharkhand/ranchi/news/tb-medicine-for-4-months-instead-of-6-dbp-139840139.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `टीबी की दवा 6 की जगह 4 माह की: देश के 9 केंद्रों के साथ मिलकर रिम्स कर रहा चाइल्ड टीबी पर रिसर्च - Dainik Bhaskar`,
+    summary_hi: `आईसीएमआर के 4एम किड्स ट्रायल में 9 केंद्रों पर 782 बच्चों पर होगा अध्ययन`,
+    content_hi: `आईसीएमआर के 4एम किड्स ट्रायल में 9 केंद्रों पर 782 बच्चों पर होगा अध्ययन
+
+बच्चों और किशोरों को टीबी के लंबे इलाज से राहत दिलाने की दिशा में देशभर में महत्वपूर्ण शोध शुरू किया गया है। इसके तहत टीबी के इलाज की अवधि छह महीने से घटाकर चार महीने करने की प्रभावशीलता और सुरक्षा का अध्ययन किया जाएगा। इस राष्ट्रीय क्लिनिकल ट्रायल में झारखंड से रिम्स को भी शामिल किया गया है। भारतीय आयुर्विज्ञान अनुसंधान परिषद (आईसीएमआर) के नेशनल इंस्टीट्यूट फॉर रिसर्च इन ट्यूबरकुलोसिस चेन्नई के समन्वय में यह अध्ययन किया जाएगा। इस शोध का नाम ‘4एम किड्स ट्रायल’ रखा गया है। इसमें एक से 18 वर्ष से कम उम्र के 782 बच्चों और किशोरों को शामिल करने की योजना है।
+
+रिम्स में चार विभागों के विशेषज्ञ संभालेंगे शोध की जिम्मेदारी रिम्स में इस राष्ट्रीय परियोजना के लिए चार विभागों के विशेषज्ञों की टीम बनाई गई है। इसमें कम्युनिटी मेडिसिन विभाग से डॉ. अनित कुजूर, पीडियाट्रिक्स विभाग से डॉ. सुनंदा झा, चेस्ट एंड टीबी विभाग से डॉ. ब्रजेश मिश्रा और माइक्रोबायोलॉजी विभाग से डॉ. मनोज कुमार शामिल हैं। यह टीम बच्चों की पहचान, स्क्रीनिंग, चिकित्सकीय जांच, इलाज के दौरान निगरानी, परिजनों से संवाद और उपचार के बाद फॉलोअप की जिम्मेदारी निभाएगी। पूरे राष्ट्रीय क्लिनिकल ट्रायल का नेतृत्व आईसीएमआर-एनआईआरटी चेन्नई की साइंटिस्ट एफ डॉ. ऐश्वर्या वेंकटरमन कर रही हैं।
+
+रिम्स में डेंगू के टीके का भी ट्रायल शुरू, 10,335 लोगों पर होगा देशव्यापी अध्ययन डेंगू से बचाव के लिए स्वदेशी वैक्सीन विकसित करने की दिशा में चल रहे राष्ट्रीय शोध में रिम्स भी महत्वपूर्ण भूमिका निभा रहा है। संस्थान में डेंगू वैक्सीन कैंडिडेट ‘डेंगीऑल’ के तीसरे चरण का क्लिनिकल ट्रायल किया जा रहा है। यह परियोजना भारतीय आयुर्विज्ञान अनुसंधान परिषद नई दिल्ली और पनेशिया बायोटेक लिमिटेड की संयुक्त पहल है। इसका उद्देश्य एक ही डोज वाली वैक्सीन की प्रभावशीलता, सुरक्षा और शरीर में रोग प्रतिरोधक क्षमता विकसित करने की क्षमता का आकलन करना है। रिम्स में इस शोध के प्रिंसिपल इन्वेस्टिगेटर डॉ. मिथिलेश कुमार हैं, जबकि डॉ. देवेश कुमार इन्वेस्टिगेटर की भूमिका निभा रहे हैं। -शेष पेज 8 पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/jharkhand/ranchi/news/tb-medicine-for-4-months-instead-of-6-dbp-139840139.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक टीबी की दवा 6 की जगह 4 माह की: देश के 9 केंद्रों के साथ मिलकर रिम्स कर रहा चाइल्ड टीबी पर रिसर्च - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 314,
+    title: `Special Parliamentary session on Delimitation LIVE: Constitutional Amendment Bill likely to be tabled today`,
+    slug: `special-parliamentary-session-on-delimitation-live-constitutional-amen-2026`,
+    original_title: `Special Parliamentary session on Delimitation LIVE: Constitutional Amendment Bill likely to be tabled today`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:37Z`,
+    updated_at: `2026-11-30T03:37:37Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/special-parliamentary-session-on-delimitation-live-constitutional-amen-2026.jpg`,
+    image_alt: `Special Parliamentary session on Delimitation LIVE: Constitutional Amendment Bill likely to be tabled today`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `You don’t have any Active Subscription.`,
+    content: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 30, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### Constitutional Amendment Bill likely to be tabled today, Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill
+
+Updated - November 30, 2026 09:06 am IST
+
+Prime Minister Narendra Modi interacts during a meeting with the BJP Parliamentary Party Executive Committee ahead of special Parliament session on delimitation, in New Delhi on Sunday, November 29.
+                                                  | Photo Credit:  
+                          ANI
+
+T he Union Cabinet has approved Constitution Amendment Bill providing proportionate increase of 50% seats across all States. This ratio will continue for 25 years till it changes according to the population in the Census after 2051. The Women’s Reservation Bill will come into effect along with the increase in seats.
+
+The government has called for a special sitting of Parliament beginning Monday (November 30, 2026). The two Houses will meet on separate dates, Union Parliamentary Affairs Minister Kiren Rijiju announced on Thursday (November 26, 2026), which is the 104th day since the Monsoon Session adjourned indefinitely on August 13.
+
+Meanwhile, last-ditch efforts by the INDIA bloc to persuade key regional parties and allies to oppose the delimitation-linked Constitution Amendment Bills suffered a setback on Sunday (November 29, 2026), with Dravida Munnetra Kazhagam (DMK) President M.K. Stalin refusing to reconsider his support for the proposed legislation. In Mumbai, Sharad Pawar gave no commitment after Opposition leaders met him.
+
+### ‘Uneasy’ middle path between democracy, federalism
+
+The current delimitation proposal is an exercise to find a middle path, though political expediency, rather than nobility, is the driving force behind it
+
+Following INDIA bloc leaders’ meeting with DMK President M.K. Stalin at the latter’s residence in Alwarpet, Chennai, on Sunday (November 29, 2026), Mr. Stalin said DMK’s support to the Delimitation Bill proposed by the Centre remains the same .
+
+Read more INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill INDIA bloc’s outreach to DMK fails as Stalin pledges support for the Delimitation Bill, fearing Tamil Nadu losses and southern-state impact.
+
+### INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill
+
+INDIA bloc’s outreach to DMK fails as Stalin pledges support for the Delimitation Bill, fearing Tamil Nadu losses and southern-state impact.
+
+Southern states have long feared losing their share of Lok Sabha seats if seats were reallocated by population. The bill the Centre plans to bring when Parliament reconvenes on November 30 offers a different formula: a 50 per cent rise in seats for every state and Union territory, with shares frozen until 2051. Critics say the seat gap between large and small states would still widen.
+
+Ahead of Monday’s (November 30, 2026) tabling of a Constitution Amendment Bill, Prime Minister Narendra Modi met with the BJP’s parliamentary executive committee on Sunday. Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill.
+
+Read more Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill PM Modi hosts 30+ ministers and BJP MPs ahead of a fresh 50% seat-boost delimitation Bill in Lok Sabha.
+
+### Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill
+
+PM Modi hosts 30+ ministers and BJP MPs ahead of a fresh 50% seat-boost delimitation Bill in Lok Sabha.
+
+Read more Misusing women’s reservation for expansion, delimitation A sincere commitment to implement women’s reservation would drop both Bills and instead would focus on amending the deeply flawed 2023 Women’s Reservation Act
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece)`,
+    title_en: `Special Parliamentary session on Delimitation LIVE: Constitutional Amendment Bill likely to be tabled today`,
+    summary_en: `You don’t have any Active Subscription.`,
+    content_en: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News November 30, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### Constitutional Amendment Bill likely to be tabled today, Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill
+
+Updated - November 30, 2026 09:06 am IST
+
+Prime Minister Narendra Modi interacts during a meeting with the BJP Parliamentary Party Executive Committee ahead of special Parliament session on delimitation, in New Delhi on Sunday, November 29.
+                                                  | Photo Credit:  
+                          ANI
+
+T he Union Cabinet has approved Constitution Amendment Bill providing proportionate increase of 50% seats across all States. This ratio will continue for 25 years till it changes according to the population in the Census after 2051. The Women’s Reservation Bill will come into effect along with the increase in seats.
+
+The government has called for a special sitting of Parliament beginning Monday (November 30, 2026). The two Houses will meet on separate dates, Union Parliamentary Affairs Minister Kiren Rijiju announced on Thursday (November 26, 2026), which is the 104th day since the Monsoon Session adjourned indefinitely on August 13.
+
+Meanwhile, last-ditch efforts by the INDIA bloc to persuade key regional parties and allies to oppose the delimitation-linked Constitution Amendment Bills suffered a setback on Sunday (November 29, 2026), with Dravida Munnetra Kazhagam (DMK) President M.K. Stalin refusing to reconsider his support for the proposed legislation. In Mumbai, Sharad Pawar gave no commitment after Opposition leaders met him.
+
+### ‘Uneasy’ middle path between democracy, federalism
+
+The current delimitation proposal is an exercise to find a middle path, though political expediency, rather than nobility, is the driving force behind it
+
+Following INDIA bloc leaders’ meeting with DMK President M.K. Stalin at the latter’s residence in Alwarpet, Chennai, on Sunday (November 29, 2026), Mr. Stalin said DMK’s support to the Delimitation Bill proposed by the Centre remains the same .
+
+Read more INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill INDIA bloc’s outreach to DMK fails as Stalin pledges support for the Delimitation Bill, fearing Tamil Nadu losses and southern-state impact.
+
+### INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill
+
+INDIA bloc’s outreach to DMK fails as Stalin pledges support for the Delimitation Bill, fearing Tamil Nadu losses and southern-state impact.
+
+Southern states have long feared losing their share of Lok Sabha seats if seats were reallocated by population. The bill the Centre plans to bring when Parliament reconvenes on November 30 offers a different formula: a 50 per cent rise in seats for every state and Union territory, with shares frozen until 2051. Critics say the seat gap between large and small states would still widen.
+
+Ahead of Monday’s (November 30, 2026) tabling of a Constitution Amendment Bill, Prime Minister Narendra Modi met with the BJP’s parliamentary executive committee on Sunday. Government sources stated that the NDA is confident of securing 371 votes in favour of the Bill.
+
+Read more Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill PM Modi hosts 30+ ministers and BJP MPs ahead of a fresh 50% seat-boost delimitation Bill in Lok Sabha.
+
+### Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill
+
+PM Modi hosts 30+ ministers and BJP MPs ahead of a fresh 50% seat-boost delimitation Bill in Lok Sabha.
+
+Read more Misusing women’s reservation for expansion, delimitation A sincere commitment to implement women’s reservation would drop both Bills and instead would focus on amending the deeply flawed 2023 Women’s Reservation Act
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Special Parliamentary session on Delimitation LIVE: Constitutional Amendment Bill likely to be tabled today.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 315,
+    title: `परिसीमन बिल पर BJP ने जुटा लिया दो तिहाई से ज्यादा बहुमत! सामने आए चौंकाने वाले आंकड़े - ABP News`,
+    slug: `bjp-abp-news-2026`,
+    original_title: `परिसीमन बिल पर BJP ने जुटा लिया दो तिहाई से ज्यादा बहुमत! सामने आए चौंकाने वाले आंकड़े - ABP News`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:40Z`,
+    updated_at: `2026-11-30T03:37:40Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/news/india/delimitation-womens-reservation-bill-371-mps-support-according-to-officer-3221005`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/bjp-abp-news-2026.jpg`,
+    image_alt: `परिसीमन बिल पर BJP ने जुटा लिया दो तिहाई से ज्यादा बहुमत! सामने आए चौंकाने वाले आंकड़े - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `परिसीमन बिल पर जारी सियासी घमासान के बीच बीजेपी के दो-तिहाई से ज्यादा बहुमत जुटाने का दावा सामने आया है. PTI ने एक सीनियर सरकारी अधिकारी ने हवाले से बताया कि परिसीमन से जुड़े महिला आरक्षण विधेयक को पारित करने के लिए सरकार के पास 371 लोकसभा `,
+    content: `परिसीमन बिल पर जारी सियासी घमासान के बीच बीजेपी के दो-तिहाई से ज्यादा बहुमत जुटाने का दावा सामने आया है. PTI ने एक सीनियर सरकारी अधिकारी ने हवाले से बताया कि परिसीमन से जुड़े महिला आरक्षण विधेयक को पारित करने के लिए सरकार के पास 371 लोकसभा सांसदों का समर्थन है, जो पहले से 543 सदस्यीय सदन के जरूरी दो-तिहाई से ज्यादा है.
+
+रिपोर्ट के मुताबिक, मोदी सरकार सोमवार को लोकसभा में एक नया संवैधानिक संशोधन विधेयक पेश करने की तैयारी में है, सरकारी अधिकारी ने कहा कि विधेयक आने पर अनुसूचित जाति (SC) और अनुसूचित जनजाति (ST) के लिए आरक्षित सीटों में भी 50 प्रतिशत की वृद्धि की जाएगी.&nbsp;
+महिलाओं को 33 प्रतिशत आरक्षण प्रदान करने के लिए सीमाओं को फिर से बनाने और सीटों को अधिकतम 850 तक बढ़ाने का प्रस्ताव लागू हो गया है.
+
+आरक्षित एससी और एसटी निर्वाचन क्षेत्रों में भी महिलाओं के लिए कोटा होगा. पदाधिकारी ने कहा कि बिल को पारित करने के लिए हमारे पास 371 लोकसभा सांसदों का समर्थन है. उन्होंने इस बात का खुलासा नहीं किया कि सत्तारूढ़ एनडीए के घटक दलों के अलावा कौन-कौन इस बिल का समर्थन करने जा रहा है. पदाधिकारी ने कहा, महिला आरक्षण के मुद्दे को छोड़कर, परिसीमन विधेयक बिल्कुल 1957 के अधिनियम के समान है.
+
+परिसीमन आयोग में एक अध्यक्ष शामिल होगा
+पदाधिकारी ने कहा, "परिसीमन विधेयक समय की मांग है. अगर विधेयक अभी पारित हो जाता है तो हम 2029 के लोकसभा चुनावों में महिला आरक्षण को फिर से निर्धारित सीमाओं के साथ लागू कर सकते हैं. अन्यथा हमें 2034 तक इंतजार करना होगा." प्रस्तावित विधेयक के अनुसार, परिसीमन आयोग में एक अध्यक्ष शामिल होगा, जो केंद्र सरकार द्वारा नियुक्त सुप्रीम कोर्ट का न्यायाधीश या सेवानिवृत्त शीर्ष अदालत का न्यायाधीश होगा.
+
+मुख्य चुनाव आयुक्त या एक चुनाव आयुक्त सदस्य होंगे, जिन्हें सीईसी द्वारा नामित किया जाएगा. संबंधित राज्यों के लिए, उस राज्य के राज्य चुनाव आयुक्त भी परिसीमन आयोग के सदस्य होंगे. पांच लोकसभा सांसद और संबंधित राज्यों के पांच विधायक भी आयोग के सहयोगी सदस्य होंगे. परिसीमन आयोग की रिपोर्ट
+सांसदों को उस राज्य में प्रत्येक राजनीतिक दल की ताकत के आधार पर लोकसभा अध्यक्ष की तरफ नामित किया जाएगा.
+
+इसी तरह, राज्य विधानसभा अध्यक्ष उस राज्य में पार्टी की स्थिति के आधार पर 5 विधायकों को नामित करेंगे. सरकारी अधिकारी ने कहा कि परिसीमन आयोग की रिपोर्ट संसद में पेश की जाएगी, जिसे सदन द्वारा संशोधित या अस्वीकार भी किया जा सकता है.
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/news/india/delimitation-womens-reservation-bill-371-mps-support-according-to-officer-3221005)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल पर BJP ने जुटा लिया दो तिहाई से ज्यादा बहुमत! सामने आए चौंकाने वाले आंकड़े - ABP News`,
+    summary_hi: `परिसीमन बिल पर जारी सियासी घमासान के बीच बीजेपी के दो-तिहाई से ज्यादा बहुमत जुटाने का दावा सामने आया है. PTI ने एक सीनियर सरकारी अधिकारी ने हवाले से बताया कि परिसीमन से जुड़े महिला आरक्षण विधेयक को पारित करने के लिए सरकार के पास 371 लोकसभा `,
+    content_hi: `परिसीमन बिल पर जारी सियासी घमासान के बीच बीजेपी के दो-तिहाई से ज्यादा बहुमत जुटाने का दावा सामने आया है. PTI ने एक सीनियर सरकारी अधिकारी ने हवाले से बताया कि परिसीमन से जुड़े महिला आरक्षण विधेयक को पारित करने के लिए सरकार के पास 371 लोकसभा सांसदों का समर्थन है, जो पहले से 543 सदस्यीय सदन के जरूरी दो-तिहाई से ज्यादा है.
+
+रिपोर्ट के मुताबिक, मोदी सरकार सोमवार को लोकसभा में एक नया संवैधानिक संशोधन विधेयक पेश करने की तैयारी में है, सरकारी अधिकारी ने कहा कि विधेयक आने पर अनुसूचित जाति (SC) और अनुसूचित जनजाति (ST) के लिए आरक्षित सीटों में भी 50 प्रतिशत की वृद्धि की जाएगी.&nbsp;
+महिलाओं को 33 प्रतिशत आरक्षण प्रदान करने के लिए सीमाओं को फिर से बनाने और सीटों को अधिकतम 850 तक बढ़ाने का प्रस्ताव लागू हो गया है.
+
+आरक्षित एससी और एसटी निर्वाचन क्षेत्रों में भी महिलाओं के लिए कोटा होगा. पदाधिकारी ने कहा कि बिल को पारित करने के लिए हमारे पास 371 लोकसभा सांसदों का समर्थन है. उन्होंने इस बात का खुलासा नहीं किया कि सत्तारूढ़ एनडीए के घटक दलों के अलावा कौन-कौन इस बिल का समर्थन करने जा रहा है. पदाधिकारी ने कहा, महिला आरक्षण के मुद्दे को छोड़कर, परिसीमन विधेयक बिल्कुल 1957 के अधिनियम के समान है.
+
+परिसीमन आयोग में एक अध्यक्ष शामिल होगा
+पदाधिकारी ने कहा, "परिसीमन विधेयक समय की मांग है. अगर विधेयक अभी पारित हो जाता है तो हम 2029 के लोकसभा चुनावों में महिला आरक्षण को फिर से निर्धारित सीमाओं के साथ लागू कर सकते हैं. अन्यथा हमें 2034 तक इंतजार करना होगा." प्रस्तावित विधेयक के अनुसार, परिसीमन आयोग में एक अध्यक्ष शामिल होगा, जो केंद्र सरकार द्वारा नियुक्त सुप्रीम कोर्ट का न्यायाधीश या सेवानिवृत्त शीर्ष अदालत का न्यायाधीश होगा.
+
+मुख्य चुनाव आयुक्त या एक चुनाव आयुक्त सदस्य होंगे, जिन्हें सीईसी द्वारा नामित किया जाएगा. संबंधित राज्यों के लिए, उस राज्य के राज्य चुनाव आयुक्त भी परिसीमन आयोग के सदस्य होंगे. पांच लोकसभा सांसद और संबंधित राज्यों के पांच विधायक भी आयोग के सहयोगी सदस्य होंगे. परिसीमन आयोग की रिपोर्ट
+सांसदों को उस राज्य में प्रत्येक राजनीतिक दल की ताकत के आधार पर लोकसभा अध्यक्ष की तरफ नामित किया जाएगा.
+
+इसी तरह, राज्य विधानसभा अध्यक्ष उस राज्य में पार्टी की स्थिति के आधार पर 5 विधायकों को नामित करेंगे. सरकारी अधिकारी ने कहा कि परिसीमन आयोग की रिपोर्ट संसद में पेश की जाएगी, जिसे सदन द्वारा संशोधित या अस्वीकार भी किया जा सकता है.
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/news/india/delimitation-womens-reservation-bill-371-mps-support-according-to-officer-3221005)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल पर BJP ने जुटा लिया दो तिहाई से ज्यादा बहुमत! सामने आए चौंकाने वाले आंकड़े - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 316,
+    title: `TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details - Livemint`,
+    slug: `tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-impo-2026`,
+    original_title: `TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details - Livemint`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:42Z`,
+    updated_at: `2026-11-30T03:37:42Z`,
+    source_name: `Livemint`,
+    source_url: `https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html`,
+    source_courtesy: `Source: Livemint`,
+    image_url: `https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details - Livemint`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Tata Group stocks will remain in focus on Monday, November 30, as Tata Sons board will consider roadmap for market listing, re-appointment of N Chandrasekaran. Tata Sons board meeting details
+Tata Sons board is scheduled to meet on Monday t`,
+    content: `Tata Group stocks will remain in focus on Monday, November 30, as Tata Sons board will consider roadmap for market listing, re-appointment of N Chandrasekaran. Tata Sons board meeting details
+Tata Sons board is scheduled to meet on Monday to discuss key matters, including the proposed listing of the holding company of India's largest business conglomerate and the reappointment of Chairman N Chandrasekaran, amid continuing concerns raised by majority shareholder Tata Trusts Chairman Noel Tata.
+
+While Noel Tata is expected to maintain his opposition to key proposals, the Tata Sons management is likely to argue that statutory provisions require the company to inform the Reserve Bank of India (RBI) of its proposed course of action on listing within a three-month deadline. The board meeting comes three days after two charitable trusts chaired by Noel failed to secure immediate relief from the Bombay High Court on their pleas concerning Tata Trusts' affirmative voting rights on Tata Sons resolutions and the proposal to prevent the chairman from exercising a casting vote in the event of a tie.
+
+The court, however, observed that its final verdict in the matter would have a bearing on the decisions taken at the board meeting. Noel has managed to get the meeting agenda rearranged, with discussions on his restructuring proposal scheduled to take place first. The plan seeks to avoid a listing of Tata Sons Private Limited (TSPL) and arrange  ₹25,000 crore in funding for the liquidity-strapped Shapoorji Pallonji Group, which holds an 18% stake in the company and is its largest private shareholder.
+
+However, the most closely watched agenda items are expected to be the decision on convening an extraordinary general meeting (EGM) to consider an initial public offering (IPO), which would transform the 158-year-old company into a public limited entity, and the reappointment of Chairman N Chandrasekaran.
+
+Noel is unlikely to have the numbers in his favour and could emerge as the lone dissenting voice on the six-member board on these crucial matters, if the voting pattern at previous meetings is any indication. At the previous board meeting on September 11, the directors voted 4:1 in favour of Chandrasekaran's reappointment.
+
+They also decided to proceed with the listing process in compliance with an RBI communication received six days earlier. Venu Srinivasan, Vice Chairman of Tata Trusts and the second nominee director representing the trusts on the TSPL board, had broken ranks with Noel and voted in favour of the majority.
+
+It has now emerged that under the regulatory framework classifying TSPL as an upper-layer non-banking financial company (NBFC-UL), listing is mandatory. The guidelines also require the company to constitute a board to formulate an implementation roadmap for complying with the revised regulatory framework within three months of receiving the RBI's communication directing compliance.
+
+This effectively means that TSPL must decide on its compliance roadmap by December 11. The deadline was also discussed during the Bombay High Court proceedings, where senior counsel Harish Salve represented the Tata Sons management. However, Tata Trusts officials, who are opposed to the listing and have proposed restructuring TSPL into an operating company instead, maintain that the three-month compliance deadline does not apply to the company.
+
+(With inputs from PTI)
+Disclaimer: This story is for educational purposes only. Please consult with an investment advisor before making any investment decisions.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html)`,
+    title_en: `TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details - Livemint`,
+    summary_en: `Tata Group stocks will remain in focus on Monday, November 30, as Tata Sons board will consider roadmap for market listing, re-appointment of N Chandrasekaran. Tata Sons board meeting details
+Tata Sons board is scheduled to meet on Monday t`,
+    content_en: `Tata Group stocks will remain in focus on Monday, November 30, as Tata Sons board will consider roadmap for market listing, re-appointment of N Chandrasekaran. Tata Sons board meeting details
+Tata Sons board is scheduled to meet on Monday to discuss key matters, including the proposed listing of the holding company of India's largest business conglomerate and the reappointment of Chairman N Chandrasekaran, amid continuing concerns raised by majority shareholder Tata Trusts Chairman Noel Tata.
+
+While Noel Tata is expected to maintain his opposition to key proposals, the Tata Sons management is likely to argue that statutory provisions require the company to inform the Reserve Bank of India (RBI) of its proposed course of action on listing within a three-month deadline. The board meeting comes three days after two charitable trusts chaired by Noel failed to secure immediate relief from the Bombay High Court on their pleas concerning Tata Trusts' affirmative voting rights on Tata Sons resolutions and the proposal to prevent the chairman from exercising a casting vote in the event of a tie.
+
+The court, however, observed that its final verdict in the matter would have a bearing on the decisions taken at the board meeting. Noel has managed to get the meeting agenda rearranged, with discussions on his restructuring proposal scheduled to take place first. The plan seeks to avoid a listing of Tata Sons Private Limited (TSPL) and arrange  ₹25,000 crore in funding for the liquidity-strapped Shapoorji Pallonji Group, which holds an 18% stake in the company and is its largest private shareholder.
+
+However, the most closely watched agenda items are expected to be the decision on convening an extraordinary general meeting (EGM) to consider an initial public offering (IPO), which would transform the 158-year-old company into a public limited entity, and the reappointment of Chairman N Chandrasekaran.
+
+Noel is unlikely to have the numbers in his favour and could emerge as the lone dissenting voice on the six-member board on these crucial matters, if the voting pattern at previous meetings is any indication. At the previous board meeting on September 11, the directors voted 4:1 in favour of Chandrasekaran's reappointment.
+
+They also decided to proceed with the listing process in compliance with an RBI communication received six days earlier. Venu Srinivasan, Vice Chairman of Tata Trusts and the second nominee director representing the trusts on the TSPL board, had broken ranks with Noel and voted in favour of the majority.
+
+It has now emerged that under the regulatory framework classifying TSPL as an upper-layer non-banking financial company (NBFC-UL), listing is mandatory. The guidelines also require the company to constitute a board to formulate an implementation roadmap for complying with the revised regulatory framework within three months of receiving the RBI's communication directing compliance.
+
+This effectively means that TSPL must decide on its compliance roadmap by December 11. The deadline was also discussed during the Bombay High Court proceedings, where senior counsel Harish Salve represented the Tata Sons management. However, Tata Trusts officials, who are opposed to the listing and have proposed restructuring TSPL into an operating company instead, maintain that the three-month compliance deadline does not apply to the company.
+
+(With inputs from PTI)
+Disclaimer: This story is for educational purposes only. Please consult with an investment advisor before making any investment decisions.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Livemint.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details - Livemint.`,
+    primary_source: `Livemint`,
+  },
+  {
+    id: 317,
+    title: `Gold-Silver Price Today: सोने के भाव में गिरावट, चांदी ₹10 हजार सस्ती; जानें 10 शहरों के रेट - Navbharat Live`,
+    slug: `gold-silver-price-today-10-10-navbharat-live-2026`,
+    original_title: `Gold-Silver Price Today: सोने के भाव में गिरावट, चांदी ₹10 हजार सस्ती; जानें 10 शहरों के रेट - Navbharat Live`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:43Z`,
+    updated_at: `2026-11-30T03:37:43Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/business/gold-rate-today-29-november-2026-silver-price-city-wise-kns18`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/gold-silver-price-today-10-10-navbharat-live-2026.jpg`,
+    image_alt: `Gold-Silver Price Today: सोने के भाव में गिरावट, चांदी ₹10 हजार सस्ती; जानें 10 शहरों के रेट - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Highlights:पिछले 10 दिनों में 24 कैरेट सोना 2,830 रुपये और 22 कैरेट सोना 2,600 रुपये सस्ता हुआ।एक किलो चांदी की कीमत में 10 दिनों के दौरान 10 रुपये हजार की गिरावट आई।दिल्ली में 24 कैरेट सोना 1,28,010 रुपये और चांदी 1,70,000 रुपये प्रति किलो`,
+    content: `Highlights:पिछले 10 दिनों में 24 कैरेट सोना 2,830 रुपये और 22 कैरेट सोना 2,600 रुपये सस्ता हुआ।एक किलो चांदी की कीमत में 10 दिनों के दौरान 10 रुपये हजार की गिरावट आई।दिल्ली में 24 कैरेट सोना 1,28,010 रुपये और चांदी 1,70,000 रुपये प्रति किलो पर है।.Gold Rate Today: सोने और चांदी की कीमतों में इन दिनों लगातार उतार-चढ़ाव देखने को मिल रहा है।
+
+अमेरिकी फेडरल रिजर्व के अगले मौद्रिक फैसले से पहले कीमती धातुओं के बाजार में दबाव बना हुआ है। बता दें कि पिछले 10 दिनों में 24 कैरेट सोना प्रति 10 ग्राम 2,830 रुपये और 22 कैरेट सोना 2,600 रुपये सस्ता हो गया है। वहीं, चांदी की कीमत में भी प्रति किलो 10 रुपये हजार की गिरावट दर्ज की गई है।
+
+रविवार, 29 नवंबर को सोने के भाव में कोई बदलाव नहीं हुआ। आइए जानते हैं दिल्ली, मुंबई, चेन्नई, पटना और जयपुर समेत देश के 10 प्रमुख शहरों में आज सोने की कीमत कितनी है।.दिल्ली से मुंबई तक 24 कैरेट सोने का भावदेश के अलग-अलग शहरों में सोने की कीमतों में मामूली अंतर देखने को मिल रहा है।
+
+29 नवंबर को 10 ग्राम सोने के 24, 22 और 18 कैरेट के भाव इस प्रकार हैं:.दिए गए भावों के अनुसार, दिल्ली, लखनऊ और जयपुर में 24 कैरेट सोना सबसे महंगा है। वहीं मुंबई, कोलकाता, बेंगलुरु और हैदराबाद में इसकी कीमत समान है। ये कीमतें 10 ग्राम सोने के लिए हैं।.Gold Silver Price: एक हफ्ते में सोना 1.94% और चांदी 1.16% उछली, जानें तेजी की बड़ी वजह.10 दिनों में चांदी कितना सस्ती हुई जानें रेटसोने के साथ चांदी की कीमतों में भी नरमी आई है।
+
+पिछले 10 दिनों में एक किलो चांदी का भाव कुल 10 हजार नीचे आ गया है। इस दौरान केवल तीन दिन कीमतों में बदलाव दर्ज किया गया।20 नवंबर को चांदी 5,000 रुपये प्रति किलो सस्ती हुई।25 नवंबर को कीमत में 10,000 रुपये की गिरावट आई।27 नवंबर को भाव में 5,000 रुपये की बढ़ोतरी दर्ज की गई।हांलाकि, रादधानी दिल्ली में एक किलो चांदी की कीमत 1,70,000 रुपये है।
+
+मुंबई, चेन्नई और कोलकाता में भी चांदी इसी भाव पर बिक रही है। औद्योगिक मांग में सुस्ती को भी कीमतों में कमजोरी की एक वजह माना जा रहा है।.सोने की कीमतों पर क्या है एक्सपर्ट की राय?अमेरिकी फेडरल रिजर्व के फैसले से पहले सोने की कीमतों की दिशा को लेकर बाजार विशेषज्ञ सतर्क हैं। न्यूज एजेंसी रॉयटर्स से बातचीत में ऑडेसिटी कैपिटल के मार्केट एनालिस्ट जैन वावडा ने कहा कि अमेरिकी ब्याज दरें, ऊंची रियल यील्ड और डॉलर की मजबूती फिलहाल सोने की तेजी को सीमित कर सकती हैं।
+
+उनके मुताबिक, जब तक इन परिस्थितियों में बदलाव नहीं होता, तब तक सोने की कीमत 3,750 से 3,800 डॉलर प्रति औंस के दायरे में पहुंचने पर बिकवाली का दबाव आ सकता है।.Share Market Outlook: अगले हफ्ते कैसा रहा शेयर बाजार? ये अहम फैक्टर्स तय करेंगे मार्केट की चाल.2027 में कितना महंगा हो सकता है सोना?वहीं, जैन वावडा का मानना है कि सोने की कीमत भविष्य में 5,000 डॉलर प्रति औंस तक पहुंच सकती है, लेकिन 2027 की पहली छमाही में ऐसा होने की संभावना कम है।
+
+उनके अनुसार, अगर 2027 के मध्य तक अमेरिकी फेडरल रिजर्व ब्याज दरें बढ़ाना बंद कर देता है और डॉलर कमजोर होता है, तो सोने का भाव 4,500 डॉलर प्रति औंस तक पहुंच सकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-rate-today-29-november-2026-silver-price-city-wise-kns18)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold-Silver Price Today: सोने के भाव में गिरावट, चांदी ₹10 हजार सस्ती; जानें 10 शहरों के रेट - Navbharat Live`,
+    summary_hi: `Highlights:पिछले 10 दिनों में 24 कैरेट सोना 2,830 रुपये और 22 कैरेट सोना 2,600 रुपये सस्ता हुआ।एक किलो चांदी की कीमत में 10 दिनों के दौरान 10 रुपये हजार की गिरावट आई।दिल्ली में 24 कैरेट सोना 1,28,010 रुपये और चांदी 1,70,000 रुपये प्रति किलो`,
+    content_hi: `Highlights:पिछले 10 दिनों में 24 कैरेट सोना 2,830 रुपये और 22 कैरेट सोना 2,600 रुपये सस्ता हुआ।एक किलो चांदी की कीमत में 10 दिनों के दौरान 10 रुपये हजार की गिरावट आई।दिल्ली में 24 कैरेट सोना 1,28,010 रुपये और चांदी 1,70,000 रुपये प्रति किलो पर है।.Gold Rate Today: सोने और चांदी की कीमतों में इन दिनों लगातार उतार-चढ़ाव देखने को मिल रहा है।
+
+अमेरिकी फेडरल रिजर्व के अगले मौद्रिक फैसले से पहले कीमती धातुओं के बाजार में दबाव बना हुआ है। बता दें कि पिछले 10 दिनों में 24 कैरेट सोना प्रति 10 ग्राम 2,830 रुपये और 22 कैरेट सोना 2,600 रुपये सस्ता हो गया है। वहीं, चांदी की कीमत में भी प्रति किलो 10 रुपये हजार की गिरावट दर्ज की गई है।
+
+रविवार, 29 नवंबर को सोने के भाव में कोई बदलाव नहीं हुआ। आइए जानते हैं दिल्ली, मुंबई, चेन्नई, पटना और जयपुर समेत देश के 10 प्रमुख शहरों में आज सोने की कीमत कितनी है।.दिल्ली से मुंबई तक 24 कैरेट सोने का भावदेश के अलग-अलग शहरों में सोने की कीमतों में मामूली अंतर देखने को मिल रहा है।
+
+29 नवंबर को 10 ग्राम सोने के 24, 22 और 18 कैरेट के भाव इस प्रकार हैं:.दिए गए भावों के अनुसार, दिल्ली, लखनऊ और जयपुर में 24 कैरेट सोना सबसे महंगा है। वहीं मुंबई, कोलकाता, बेंगलुरु और हैदराबाद में इसकी कीमत समान है। ये कीमतें 10 ग्राम सोने के लिए हैं।.Gold Silver Price: एक हफ्ते में सोना 1.94% और चांदी 1.16% उछली, जानें तेजी की बड़ी वजह.10 दिनों में चांदी कितना सस्ती हुई जानें रेटसोने के साथ चांदी की कीमतों में भी नरमी आई है।
+
+पिछले 10 दिनों में एक किलो चांदी का भाव कुल 10 हजार नीचे आ गया है। इस दौरान केवल तीन दिन कीमतों में बदलाव दर्ज किया गया।20 नवंबर को चांदी 5,000 रुपये प्रति किलो सस्ती हुई।25 नवंबर को कीमत में 10,000 रुपये की गिरावट आई।27 नवंबर को भाव में 5,000 रुपये की बढ़ोतरी दर्ज की गई।हांलाकि, रादधानी दिल्ली में एक किलो चांदी की कीमत 1,70,000 रुपये है।
+
+मुंबई, चेन्नई और कोलकाता में भी चांदी इसी भाव पर बिक रही है। औद्योगिक मांग में सुस्ती को भी कीमतों में कमजोरी की एक वजह माना जा रहा है।.सोने की कीमतों पर क्या है एक्सपर्ट की राय?अमेरिकी फेडरल रिजर्व के फैसले से पहले सोने की कीमतों की दिशा को लेकर बाजार विशेषज्ञ सतर्क हैं। न्यूज एजेंसी रॉयटर्स से बातचीत में ऑडेसिटी कैपिटल के मार्केट एनालिस्ट जैन वावडा ने कहा कि अमेरिकी ब्याज दरें, ऊंची रियल यील्ड और डॉलर की मजबूती फिलहाल सोने की तेजी को सीमित कर सकती हैं।
+
+उनके मुताबिक, जब तक इन परिस्थितियों में बदलाव नहीं होता, तब तक सोने की कीमत 3,750 से 3,800 डॉलर प्रति औंस के दायरे में पहुंचने पर बिकवाली का दबाव आ सकता है।.Share Market Outlook: अगले हफ्ते कैसा रहा शेयर बाजार? ये अहम फैक्टर्स तय करेंगे मार्केट की चाल.2027 में कितना महंगा हो सकता है सोना?वहीं, जैन वावडा का मानना है कि सोने की कीमत भविष्य में 5,000 डॉलर प्रति औंस तक पहुंच सकती है, लेकिन 2027 की पहली छमाही में ऐसा होने की संभावना कम है।
+
+उनके अनुसार, अगर 2027 के मध्य तक अमेरिकी फेडरल रिजर्व ब्याज दरें बढ़ाना बंद कर देता है और डॉलर कमजोर होता है, तो सोने का भाव 4,500 डॉलर प्रति औंस तक पहुंच सकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-rate-today-29-november-2026-silver-price-city-wise-kns18)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold-Silver Price Today: सोने के भाव में गिरावट, चांदी ₹10 हजार सस्ती; जानें 10 शहरों के रेट - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 318,
+    title: `Today’s NYT Wordle Hints, Answer and Help for Monday, Nov. 30, #1990 - CNET`,
+    slug: `todays-nyt-wordle-hints-answer-and-help-for-monday-nov-30-1990-cnet-2026`,
+    original_title: `Today’s NYT Wordle Hints, Answer and Help for Monday, Nov. 30, #1990 - CNET`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:46Z`,
+    updated_at: `2026-11-30T03:37:46Z`,
+    source_name: `CNET`,
+    source_url: `https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-30-puzzle-1990/`,
+    source_courtesy: `Source: CNET`,
+    image_url: `/images/articles/todays-nyt-wordle-hints-answer-and-help-for-monday-nov-30-1990-cnet-2026.webp`,
+    image_alt: `Today’s NYT Wordle Hints, Answer and Help for Monday, Nov. 30, #1990 - CNET`,
+    image_courtesy: `Image: CNET (External Source Attribution)`,
+    image_photographer: `CNET`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 1,990 on Monday, Nov. 30, then the answer, plus yesterday's word.`,
+    content: `Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 1,990 on Monday, Nov. 30, then the answer, plus yesterday's word.
+
+Looking for today’s Wordle answer? We’ve got Wordle hints first, followed by today’s answer for NYT Wordle No. 1,990 for Monday, Nov. 30, 2026.
+
+Today’s Wordle answer is kind of tough, with an unusual first letter. If it’s time to rethink your starter word, check out our list of all the letters in the alphabet , ranked by frequency of use. Read on for hints and the answer.
+
+CNET publishes daily answers and hints for The New York Times Mini Crossword, Connections, Connections: Sports Edition and Strands puzzles.
+
+Before we show you today’s Wordle answer, we’ll give you some hints. If you don’t want a spoiler, look away now.
+
+Today’s Wordle answer has no repeated letters.
+
+Today’s Wordle answer has one vowel.
+
+Today’s Wordle answer begins with W.
+
+Today’s Wordle answer can refer to the price or financial value of an item.
+
+### Today’s NYT Strands Hints, Spangram and Answers for Monday, Nov. 30, #1002
+
+### Today’s NYT Connections Hints and Answers for Monday, Nov. 30, #1268
+
+### Today’s NYT Wordle Hints, Answer and Help for Wednesday, Nov. 25, #1985
+
+### Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Nov. 25, #997
+
+Yesterday’s Wordle answer, Nov. 29, No. 1,989, was PEONY.
+
+Live Most popular among CNET readers right now
+
+---
+
+**Original Source:** [CNET](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-30-puzzle-1990/)`,
+    title_en: `Today’s NYT Wordle Hints, Answer and Help for Monday, Nov. 30, #1990 - CNET`,
+    summary_en: `Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 1,990 on Monday, Nov. 30, then the answer, plus yesterday's word.`,
+    content_en: `Need a Wordle hint today? Get spoiler-free hints for NYT Wordle No. 1,990 on Monday, Nov. 30, then the answer, plus yesterday's word.
+
+Looking for today’s Wordle answer? We’ve got Wordle hints first, followed by today’s answer for NYT Wordle No. 1,990 for Monday, Nov. 30, 2026.
+
+Today’s Wordle answer is kind of tough, with an unusual first letter. If it’s time to rethink your starter word, check out our list of all the letters in the alphabet , ranked by frequency of use. Read on for hints and the answer.
+
+CNET publishes daily answers and hints for The New York Times Mini Crossword, Connections, Connections: Sports Edition and Strands puzzles.
+
+Before we show you today’s Wordle answer, we’ll give you some hints. If you don’t want a spoiler, look away now.
+
+Today’s Wordle answer has no repeated letters.
+
+Today’s Wordle answer has one vowel.
+
+Today’s Wordle answer begins with W.
+
+Today’s Wordle answer can refer to the price or financial value of an item.
+
+### Today’s NYT Strands Hints, Spangram and Answers for Monday, Nov. 30, #1002
+
+### Today’s NYT Connections Hints and Answers for Monday, Nov. 30, #1268
+
+### Today’s NYT Wordle Hints, Answer and Help for Wednesday, Nov. 25, #1985
+
+### Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Nov. 25, #997
+
+Yesterday’s Wordle answer, Nov. 29, No. 1,989, was PEONY.
+
+Live Most popular among CNET readers right now
+
+---
+
+**Original Source:** [CNET](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-30-puzzle-1990/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to CNET.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Today’s NYT Wordle Hints, Answer and Help for Monday, Nov. 30, #1990 - CNET.`,
+    primary_source: `CNET`,
+  },
+  {
+    id: 319,
+    title: `Xiaomi iPad Mini को टक्कर देने के लिए 9 इंच से कम साइज का OLED टैबलेट विकसित कर रहा है, जिसके 2027 में लॉन्च होने की उम्मीद है। - Vietnam.vn`,
+    slug: `xiaomi-ipad-mini-9-oled-2027-vietnamvn-2026`,
+    original_title: `Xiaomi iPad Mini को टक्कर देने के लिए 9 इंच से कम साइज का OLED टैबलेट विकसित कर रहा है, जिसके 2027 में लॉन्च होने की उम्मीद है। - Vietnam.vn`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:49Z`,
+    updated_at: `2026-11-30T03:37:49Z`,
+    source_name: `Vietnam.vn`,
+    source_url: `https://www.vietnam.vn/hi/xiaomi-phat-trien-may-tinh-bang-oled-duoi-9-inch-canh-tranh-ipad-mini-du-kien-ra-mat-nam-2027`,
+    source_courtesy: `Source: Vietnam.vn`,
+    image_url: `/images/articles/xiaomi-ipad-mini-9-oled-2027-vietnamvn-2026.webp`,
+    image_alt: `Xiaomi iPad Mini को टक्कर देने के लिए 9 इंच से कम साइज का OLED टैबलेट विकसित कर रहा है, जिसके 2027 में लॉन्च होने की उम्मीद है। - Vietnam.vn`,
+    image_courtesy: `Image: Vietnam.vn (External Source Attribution)`,
+    image_photographer: `Vietnam.vn`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `लीक करने वाले स्मार्ट पिकाचू के अनुसार, Xiaomi एक कॉम्पैक्ट, केवल वाई-फाई वाला OLED टैबलेट विकसित करने पर काम कर रहा है, जिसका लक्ष्य iPad Mini और OPPO Pad Mini को टक्कर देना है, और इसके 2027 की पहली छमाही में लॉन्च होने की उम्मीद है।`,
+    content: `लीक करने वाले स्मार्ट पिकाचू के अनुसार, Xiaomi एक कॉम्पैक्ट, केवल वाई-फाई वाला OLED टैबलेट विकसित करने पर काम कर रहा है, जिसका लक्ष्य iPad Mini और OPPO Pad Mini को टक्कर देना है, और इसके 2027 की पहली छमाही में लॉन्च होने की उम्मीद है।
+
+खबरों के मुताबिक, Xiaomi एक कॉम्पैक्ट OLED टैबलेट विकसित कर रहा है जिसकी स्क्रीन 9 इंच से छोटी होगी और यह सीधे Apple के iPad Mini को टक्कर देगा। उम्मीद है कि यह डिवाइस 2027 के पहले छमाही में लॉन्च होगा। यह जानकारी फिलहाल केवल लीक से मिली है और कंपनी द्वारा इसकी पुष्टि नहीं की गई है।
+
+पैड 9 सीरीज़ के लॉन्च के बाद, Xiaomi अपने मोबाइल डिवाइस पोर्टफोलियो का विस्तार जारी रखे हुए है। लीक करने वाले स्मार्ट पिकाचू के अनुसार, कंपनी OLED डिस्प्ले वाला एक हाई-एंड, कॉम्पैक्ट टैबलेट विकसित कर रही है।
+
+### पैड मिनी का डिज़ाइन और स्क्रीन का आकार 9 इंच से कम है।
+
+लीक करने वाले स्मार्ट पिकाचू के अनुसार, नया टैबलेट पिछली पीढ़ी के Xiaomi Pad Mini के डिज़ाइन से प्रेरित होगा। सटीक आयामों की पुष्टि नहीं हुई है। हालांकि, उम्मीद है कि डिवाइस में 9 इंच से छोटी स्क्रीन होगी, जो पोर्टेबिलिटी के लिए अनुकूलित होगी।
+
+### एलसीडी की जगह ओएलईडी ने ले ली है: यह सबसे उल्लेखनीय बदलाव है।
+
+इस उत्पाद की सबसे बड़ी खासियत इसकी प्रीमियम OLED स्क्रीन है। पिछले साल लॉन्च हुए Pad 7 Ultra के बाद Xiaomi का यह दूसरा टैबलेट है जिसमें इस पैनल तकनीक का इस्तेमाल किया गया है।
+
+इससे पहले वाले मॉडल में 8.8 इंच की एलसीडी स्क्रीन का इस्तेमाल किया गया था। ओएलईडी स्क्रीन के आने से बेहतर कंट्रास्ट और अधिक जीवंत रंगों का वादा किया गया है।
+
+### आईपैड मिनी और ओप्पो पैड मिनी के बीच मुकाबला
+
+पैड 7 अल्ट्रा की तरह अल्ट्रा-प्रीमियम सेगमेंट में न होने के बावजूद, यह कॉम्पैक्ट OLED टैबलेट Xiaomi की उत्पाद श्रृंखला में एक महत्वपूर्ण स्थान रखता है। यह डिवाइस OPPO पैड मिनी और Apple iPad मिनी को सीधे टक्कर देने के लिए बनाया गया है।
+
+### केवल वाई-फाई: लागत अनुकूलन के लिए एक समझौता।
+
+कनेक्टिविटी के संबंध में, लीक हुई जानकारी से पता चलता है कि डिवाइस का केवल वाई-फाई संस्करण ही उपलब्ध होगा, जिसमें सेलुलर नेटवर्क कनेक्टिविटी नहीं होगी। इस कदम से Xiaomi लागत को कम करने पर ध्यान केंद्रित कर सकेगी और साथ ही उपयोगकर्ताओं को बेहतर डिस्प्ले तकनीक भी प्रदान कर सकेगी।
+
+अगली पीढ़ी के Xiaomi Pad Mini के 2027 में, विशेष रूप से वर्ष की पहली छमाही में लॉन्च होने की उम्मीद है।
+
+### यह जानकारी अभी भी लीक हुई है और इसकी पुष्टि की आवश्यकता है।
+
+कुल मिलाकर, OLED पैनल का उपयोग करके एक कॉम्पैक्ट टैबलेट का विकास Xiaomi द्वारा अपने उत्पाद रेंज में विविधता लाने के प्रयासों को दर्शाता है। यह डिवाइस उच्च गुणवत्ता वाले मोबाइल मनोरंजन उपकरण की आवश्यकता वाले उपयोगकर्ताओं के लिए एक आकर्षक विकल्प साबित होगा।
+
+हालांकि, ये स्पेसिफिकेशन फिलहाल सिर्फ लीकर स्मार्ट पिकाचू से लीक हुए हैं। यूजर्स को कॉन्फ़िगरेशन और कीमत के बारे में Xiaomi की आधिकारिक पुष्टि का इंतजार करना होगा। स्रोत: गिज़मोचाइना।
+
+### दा नांग सीईओ बिजनेस फुटबॉल टूर्नामेंट (7-ए-साइड) में आठ टीमों ने भाग लिया।
+
+### एसएचबी दा नांग ने बाक निन्ह के साथ अंक साझा किए।
+
+### कैम ले एक पारिस्थितिक और रहने योग्य शहर के रूप में विकसित हो रहा है - भाग 1: प्राकृतिक लाभों से लेकर शहरी हरित क्षेत्रों तक।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/xiaomi-phat-trien-may-tinh-bang-oled-duoi-9-inch-canh-tranh-ipad-mini-du-kien-ra-mat-nam-2027)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Xiaomi iPad Mini को टक्कर देने के लिए 9 इंच से कम साइज का OLED टैबलेट विकसित कर रहा है, जिसके 2027 में लॉन्च होने की उम्मीद है। - Vietnam.vn`,
+    summary_hi: `लीक करने वाले स्मार्ट पिकाचू के अनुसार, Xiaomi एक कॉम्पैक्ट, केवल वाई-फाई वाला OLED टैबलेट विकसित करने पर काम कर रहा है, जिसका लक्ष्य iPad Mini और OPPO Pad Mini को टक्कर देना है, और इसके 2027 की पहली छमाही में लॉन्च होने की उम्मीद है।`,
+    content_hi: `लीक करने वाले स्मार्ट पिकाचू के अनुसार, Xiaomi एक कॉम्पैक्ट, केवल वाई-फाई वाला OLED टैबलेट विकसित करने पर काम कर रहा है, जिसका लक्ष्य iPad Mini और OPPO Pad Mini को टक्कर देना है, और इसके 2027 की पहली छमाही में लॉन्च होने की उम्मीद है।
+
+खबरों के मुताबिक, Xiaomi एक कॉम्पैक्ट OLED टैबलेट विकसित कर रहा है जिसकी स्क्रीन 9 इंच से छोटी होगी और यह सीधे Apple के iPad Mini को टक्कर देगा। उम्मीद है कि यह डिवाइस 2027 के पहले छमाही में लॉन्च होगा। यह जानकारी फिलहाल केवल लीक से मिली है और कंपनी द्वारा इसकी पुष्टि नहीं की गई है।
+
+पैड 9 सीरीज़ के लॉन्च के बाद, Xiaomi अपने मोबाइल डिवाइस पोर्टफोलियो का विस्तार जारी रखे हुए है। लीक करने वाले स्मार्ट पिकाचू के अनुसार, कंपनी OLED डिस्प्ले वाला एक हाई-एंड, कॉम्पैक्ट टैबलेट विकसित कर रही है।
+
+### पैड मिनी का डिज़ाइन और स्क्रीन का आकार 9 इंच से कम है।
+
+लीक करने वाले स्मार्ट पिकाचू के अनुसार, नया टैबलेट पिछली पीढ़ी के Xiaomi Pad Mini के डिज़ाइन से प्रेरित होगा। सटीक आयामों की पुष्टि नहीं हुई है। हालांकि, उम्मीद है कि डिवाइस में 9 इंच से छोटी स्क्रीन होगी, जो पोर्टेबिलिटी के लिए अनुकूलित होगी।
+
+### एलसीडी की जगह ओएलईडी ने ले ली है: यह सबसे उल्लेखनीय बदलाव है।
+
+इस उत्पाद की सबसे बड़ी खासियत इसकी प्रीमियम OLED स्क्रीन है। पिछले साल लॉन्च हुए Pad 7 Ultra के बाद Xiaomi का यह दूसरा टैबलेट है जिसमें इस पैनल तकनीक का इस्तेमाल किया गया है।
+
+इससे पहले वाले मॉडल में 8.8 इंच की एलसीडी स्क्रीन का इस्तेमाल किया गया था। ओएलईडी स्क्रीन के आने से बेहतर कंट्रास्ट और अधिक जीवंत रंगों का वादा किया गया है।
+
+### आईपैड मिनी और ओप्पो पैड मिनी के बीच मुकाबला
+
+पैड 7 अल्ट्रा की तरह अल्ट्रा-प्रीमियम सेगमेंट में न होने के बावजूद, यह कॉम्पैक्ट OLED टैबलेट Xiaomi की उत्पाद श्रृंखला में एक महत्वपूर्ण स्थान रखता है। यह डिवाइस OPPO पैड मिनी और Apple iPad मिनी को सीधे टक्कर देने के लिए बनाया गया है।
+
+### केवल वाई-फाई: लागत अनुकूलन के लिए एक समझौता।
+
+कनेक्टिविटी के संबंध में, लीक हुई जानकारी से पता चलता है कि डिवाइस का केवल वाई-फाई संस्करण ही उपलब्ध होगा, जिसमें सेलुलर नेटवर्क कनेक्टिविटी नहीं होगी। इस कदम से Xiaomi लागत को कम करने पर ध्यान केंद्रित कर सकेगी और साथ ही उपयोगकर्ताओं को बेहतर डिस्प्ले तकनीक भी प्रदान कर सकेगी।
+
+अगली पीढ़ी के Xiaomi Pad Mini के 2027 में, विशेष रूप से वर्ष की पहली छमाही में लॉन्च होने की उम्मीद है।
+
+### यह जानकारी अभी भी लीक हुई है और इसकी पुष्टि की आवश्यकता है।
+
+कुल मिलाकर, OLED पैनल का उपयोग करके एक कॉम्पैक्ट टैबलेट का विकास Xiaomi द्वारा अपने उत्पाद रेंज में विविधता लाने के प्रयासों को दर्शाता है। यह डिवाइस उच्च गुणवत्ता वाले मोबाइल मनोरंजन उपकरण की आवश्यकता वाले उपयोगकर्ताओं के लिए एक आकर्षक विकल्प साबित होगा।
+
+हालांकि, ये स्पेसिफिकेशन फिलहाल सिर्फ लीकर स्मार्ट पिकाचू से लीक हुए हैं। यूजर्स को कॉन्फ़िगरेशन और कीमत के बारे में Xiaomi की आधिकारिक पुष्टि का इंतजार करना होगा। स्रोत: गिज़मोचाइना।
+
+### दा नांग सीईओ बिजनेस फुटबॉल टूर्नामेंट (7-ए-साइड) में आठ टीमों ने भाग लिया।
+
+### एसएचबी दा नांग ने बाक निन्ह के साथ अंक साझा किए।
+
+### कैम ले एक पारिस्थितिक और रहने योग्य शहर के रूप में विकसित हो रहा है - भाग 1: प्राकृतिक लाभों से लेकर शहरी हरित क्षेत्रों तक।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/xiaomi-phat-trien-may-tinh-bang-oled-duoi-9-inch-canh-tranh-ipad-mini-du-kien-ra-mat-nam-2027)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Vietnam.vn के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Xiaomi iPad Mini को टक्कर देने के लिए 9 इंच से कम साइज का OLED टैबलेट विकसित कर रहा है, जिसके 2027 में लॉन्च होने की उम्मीद है। - Vietnam.vn से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Vietnam.vn`,
+  },
+  {
+    id: 320,
+    title: `Spain election 2026: Pedro Sanchez defeated; Europe loses its loudest left-wing leader`,
+    slug: `spain-election-2026-pedro-sanchez-defeated-europe-loses-its-loudest-le-2026`,
+    original_title: `Spain election 2026: Pedro Sanchez defeated; Europe loses its loudest left-wing leader`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:50Z`,
+    updated_at: `2026-11-30T03:37:50Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/spain-election-2026-pedro-sanchez-defeated-europe-loses-its-loudest-le-2026.jpg`,
+    image_alt: `Spain election 2026: Pedro Sanchez defeated; Europe loses its loudest left-wing leader`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Pedro Sanchez’s loss in Spain’s election removes from power the ​last centre-left leader of a major euro zone economy and a champion of progressive policies in the EU who clashed with Donald Trump and became one of Europe’s most vocal ‌crit`,
+    content: `Pedro Sanchez’s loss in Spain’s election removes from power the ​last centre-left leader of a major euro zone economy and a champion of progressive policies in the EU who clashed with Donald Trump and became one of Europe’s most vocal ‌critics of Israel’s war in Gaza. Mr. Sanchez’s Socialists lost on Sunday (November 29, 2206) to the People’s Party (PP), which is expected to form ​a coalition with Vox.
+
+The two right-wing parties have pledged sharply different approaches on many of the issues Sanchez championed, from migration to ⁠housing policy. Spain vote in an election dominated by housing issues and potential far-right gains Spain vote in an election dominated by housing issues and potential far-right gains Turnout reached 68.1% ‌by 6 p.m.
+
+(1700 GMT), up from ‌53.1% recorded at the same time during ‌the previous ‌national ⁠ballot in July ⁠2023 Spain vote in an election dominated by housing issues and potential far-right gains storyline 1 Mr. Sanchez, a fluent English speaker who worked in Brussels during the early part of his career, was one of Spain’s most internationally prominent leaders, pushing causes such as a more liberal approach to immigration, the recognition of a Palestinian state and action on climate change.
+
+He enraged Mr. Trump over his refusal to let U.S. military aircraft use Spanish bases for the ‌war in Iran and over Spain’s opt-out of NATO spending targets. Spanish foreign policy used to be “very much a case of following the crowd and not sticking your neck out, but in the last few years it’s been a total turnaround”, said Carla Hobbs, head of the ‌Madrid office at think-tank the European Council on Foreign Relations.
+
+“Suddenly you have Spain with this international profile and being the frontrunner on issues,” she said, ‌adding ⁠that his likely successor, Alberto Nuñez Feijoo, was expected to be more insular. Playing the counterweight But Mr. Sanchez found himself increasingly isolated in the European ⁠Union, where hardline stances on migration and calls for a slower pace of climate transition are increasingly gaining traction across the continent.
+
+At home, Mr. Sanchez promoted immigration as beneficial for Spain’s economy and essential for maintaining its welfare system. He was a lone voice in Europe, where even Denmark, led by Social Democrat Mette Frederiksen, has pushed for policies that allow for sending illegal immigrants to third ​countries.
+
+PM Sanchez sidesteps Spain-U.S. dispute at NATO, brushing off reported Pentagon email PM Sanchez sidesteps Spain-U.S. dispute at NATO, brushing off reported Pentagon email Pentagon is reported to be mulling whether to suspend Spain from NATO, according to an unidentified U.S. official referring to a U.S.
+
+Defence Department email PM Sanchez sidesteps Spain-U.S. dispute at NATO, brushing off reported Pentagon email storyline 1 With no requirement for unanimity in European Council votes, Mr. Sanchez was ‌unable to block migration policy he opposed. But his presence still made a difference, said one EU diplomat.
+
+He was “the guardian of checks and balances” whose exit would allow advocates of a harder line to “move more freely” on migration proposals, the diplomat said. The amnesty policy he promoted at home was seen as having a pull factor that attracted more immigrants to Europe, said another diplomat.
+
+Pedro Sanchez | Europe’s only anti-war Prime Minister  https://www.thehindu.com/news/international/pedro-sanchez-europes-only-anti-war-prime-minister/article70797237.ece Happy to see the back of him Many anti-immigration advocates in Brussels will ‌be happy to see the back of him, said Nic Lawley, special adviser to the director of London-based think-tank Chatham House.
+
+“It’s such a ​bold stance that I think it will cause some relief,” he said. His efforts to push for a two-state solution in the Israeli-Palestinian conflict had more success, Mr. Lawley said. Mr. Sanchez, who described Israel’s offensive in Gaza as genocide, led a small group of pro-Palestine countries ⁠pushing for more sanctions against Israel.
+
+Spain, along with Norway and Ireland, was in 2024 one of the first in Western Europe to recognise Palestinian statehood, a move they said they hoped would spur other European countries to follow to push for a two-state solution. France and Britain followed a year later. But with a pro-Israel coalition set ‌to take power, momentum for more pressure on Israel might slow, a Belgian diplomat told Reuters.
+
+“Spain is the largest country in that group. As it becomes smaller, the group of countries has less leverage at EU level,” the person said. Mr. Sanchez also angered Mr. Trump through his criticism of U.S. tech firms, whose owners he described as “tech oligarchs” and held personally responsible for what he said were lies spread about Spain on their platforms.
+
+A right-wing government would seek to repair the relationship that deteriorated under Sanchez and Trump, said ECFR’s Hobbs. Mr, Sanchez was one of Europe’s most vocal promoters of the European Green Deal, which aims to make the EU carbon neutral by 2050. He lobbied for the appointment of his former environment minister, Teresa Ribera, as executive vice-president of the European Commission with responsibilities over a clean transition.
+
+Mr. Feijoo has advocated for ‌a slower pace that does not harm business. Spanish Prime Minister Sanchez fends off blistering criticism within the EU over Ceuta crisis Spanish Prime Minister Sanchez fends off blistering criticism within the EU over Ceuta crisis Many blamed the incident on his government's progressive policies and publicly rallied for new border checks at sea, air and land ports of entry Spanish Prime Minister Sanchez fends off blistering criticism within the EU over Ceuta crisis storyline 1 Someone who could make a difference “Sanchez is someone who could make a difference.
+
+He has been a backbone of this. Losing him would have ​a negative impact on the Green Deal,” one diplomat said, adding that he expected the Green Deal to be watered down now Mr. Sanchez had left. With Mr, Sanchez gone, there are only three centre-left EU heads of government remaining: Denmark’s Frederiksen, Lithuania’s Mindaugas Sinkevicius and Malta’s Robert ⁠Abela.
+
+Who would take Mr. Sanchez’s place leading the centre-left is unclear, given that Ms. Frederiksen, who has the highest profile, has drawn criticism from Social Democrats elsewhere in the ⁠EU for her stance on migration and plans to send rejected asylum seekers to a deportation hub in Rwanda.
+
+As for Mr. Sanchez, he has not said what he plans to do next. He could seek a job in an international institution, or opt to remain as leader of the ‌opposition with a party that is down but not out and wait for his opportunity to return – even if it blocks new leaders from emerging – said Lorenzo Bernaldo de Quiros, head of Freemarket Corporate Intelligence consultants.
+
+“The Socialist Party, unlike other European socialist parties, is set to be one of the few ​to survive with any real strength. Sanchez is both a driving force behind the PSOE’s survival and an obstacle to its renewal,” he said.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece)`,
+    title_en: `Spain election 2026: Pedro Sanchez defeated; Europe loses its loudest left-wing leader`,
+    summary_en: `Pedro Sanchez’s loss in Spain’s election removes from power the ​last centre-left leader of a major euro zone economy and a champion of progressive policies in the EU who clashed with Donald Trump and became one of Europe’s most vocal ‌crit`,
+    content_en: `Pedro Sanchez’s loss in Spain’s election removes from power the ​last centre-left leader of a major euro zone economy and a champion of progressive policies in the EU who clashed with Donald Trump and became one of Europe’s most vocal ‌critics of Israel’s war in Gaza. Mr. Sanchez’s Socialists lost on Sunday (November 29, 2206) to the People’s Party (PP), which is expected to form ​a coalition with Vox.
+
+The two right-wing parties have pledged sharply different approaches on many of the issues Sanchez championed, from migration to ⁠housing policy. Spain vote in an election dominated by housing issues and potential far-right gains Spain vote in an election dominated by housing issues and potential far-right gains Turnout reached 68.1% ‌by 6 p.m.
+
+(1700 GMT), up from ‌53.1% recorded at the same time during ‌the previous ‌national ⁠ballot in July ⁠2023 Spain vote in an election dominated by housing issues and potential far-right gains storyline 1 Mr. Sanchez, a fluent English speaker who worked in Brussels during the early part of his career, was one of Spain’s most internationally prominent leaders, pushing causes such as a more liberal approach to immigration, the recognition of a Palestinian state and action on climate change.
+
+He enraged Mr. Trump over his refusal to let U.S. military aircraft use Spanish bases for the ‌war in Iran and over Spain’s opt-out of NATO spending targets. Spanish foreign policy used to be “very much a case of following the crowd and not sticking your neck out, but in the last few years it’s been a total turnaround”, said Carla Hobbs, head of the ‌Madrid office at think-tank the European Council on Foreign Relations.
+
+“Suddenly you have Spain with this international profile and being the frontrunner on issues,” she said, ‌adding ⁠that his likely successor, Alberto Nuñez Feijoo, was expected to be more insular. Playing the counterweight But Mr. Sanchez found himself increasingly isolated in the European ⁠Union, where hardline stances on migration and calls for a slower pace of climate transition are increasingly gaining traction across the continent.
+
+At home, Mr. Sanchez promoted immigration as beneficial for Spain’s economy and essential for maintaining its welfare system. He was a lone voice in Europe, where even Denmark, led by Social Democrat Mette Frederiksen, has pushed for policies that allow for sending illegal immigrants to third ​countries.
+
+PM Sanchez sidesteps Spain-U.S. dispute at NATO, brushing off reported Pentagon email PM Sanchez sidesteps Spain-U.S. dispute at NATO, brushing off reported Pentagon email Pentagon is reported to be mulling whether to suspend Spain from NATO, according to an unidentified U.S. official referring to a U.S.
+
+Defence Department email PM Sanchez sidesteps Spain-U.S. dispute at NATO, brushing off reported Pentagon email storyline 1 With no requirement for unanimity in European Council votes, Mr. Sanchez was ‌unable to block migration policy he opposed. But his presence still made a difference, said one EU diplomat.
+
+He was “the guardian of checks and balances” whose exit would allow advocates of a harder line to “move more freely” on migration proposals, the diplomat said. The amnesty policy he promoted at home was seen as having a pull factor that attracted more immigrants to Europe, said another diplomat.
+
+Pedro Sanchez | Europe’s only anti-war Prime Minister  https://www.thehindu.com/news/international/pedro-sanchez-europes-only-anti-war-prime-minister/article70797237.ece Happy to see the back of him Many anti-immigration advocates in Brussels will ‌be happy to see the back of him, said Nic Lawley, special adviser to the director of London-based think-tank Chatham House.
+
+“It’s such a ​bold stance that I think it will cause some relief,” he said. His efforts to push for a two-state solution in the Israeli-Palestinian conflict had more success, Mr. Lawley said. Mr. Sanchez, who described Israel’s offensive in Gaza as genocide, led a small group of pro-Palestine countries ⁠pushing for more sanctions against Israel.
+
+Spain, along with Norway and Ireland, was in 2024 one of the first in Western Europe to recognise Palestinian statehood, a move they said they hoped would spur other European countries to follow to push for a two-state solution. France and Britain followed a year later. But with a pro-Israel coalition set ‌to take power, momentum for more pressure on Israel might slow, a Belgian diplomat told Reuters.
+
+“Spain is the largest country in that group. As it becomes smaller, the group of countries has less leverage at EU level,” the person said. Mr. Sanchez also angered Mr. Trump through his criticism of U.S. tech firms, whose owners he described as “tech oligarchs” and held personally responsible for what he said were lies spread about Spain on their platforms.
+
+A right-wing government would seek to repair the relationship that deteriorated under Sanchez and Trump, said ECFR’s Hobbs. Mr, Sanchez was one of Europe’s most vocal promoters of the European Green Deal, which aims to make the EU carbon neutral by 2050. He lobbied for the appointment of his former environment minister, Teresa Ribera, as executive vice-president of the European Commission with responsibilities over a clean transition.
+
+Mr. Feijoo has advocated for ‌a slower pace that does not harm business. Spanish Prime Minister Sanchez fends off blistering criticism within the EU over Ceuta crisis Spanish Prime Minister Sanchez fends off blistering criticism within the EU over Ceuta crisis Many blamed the incident on his government's progressive policies and publicly rallied for new border checks at sea, air and land ports of entry Spanish Prime Minister Sanchez fends off blistering criticism within the EU over Ceuta crisis storyline 1 Someone who could make a difference “Sanchez is someone who could make a difference.
+
+He has been a backbone of this. Losing him would have ​a negative impact on the Green Deal,” one diplomat said, adding that he expected the Green Deal to be watered down now Mr. Sanchez had left. With Mr, Sanchez gone, there are only three centre-left EU heads of government remaining: Denmark’s Frederiksen, Lithuania’s Mindaugas Sinkevicius and Malta’s Robert ⁠Abela.
+
+Who would take Mr. Sanchez’s place leading the centre-left is unclear, given that Ms. Frederiksen, who has the highest profile, has drawn criticism from Social Democrats elsewhere in the ⁠EU for her stance on migration and plans to send rejected asylum seekers to a deportation hub in Rwanda.
+
+As for Mr. Sanchez, he has not said what he plans to do next. He could seek a job in an international institution, or opt to remain as leader of the ‌opposition with a party that is down but not out and wait for his opportunity to return – even if it blocks new leaders from emerging – said Lorenzo Bernaldo de Quiros, head of Freemarket Corporate Intelligence consultants.
+
+“The Socialist Party, unlike other European socialist parties, is set to be one of the few ​to survive with any real strength. Sanchez is both a driving force behind the PSOE’s survival and an obstacle to its renewal,” he said.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Spain election 2026: Pedro Sanchez defeated; Europe loses its loudest left-wing leader.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 321,
+    title: `स्पेन चुनाव में बड़ा उलटफेर, पीएम पेड्रो सांचेज ने स्वीकार की हार, दक्षिणपंथी गठबंधन को मिला स्पष्ट बहुमत - AajTak`,
+    slug: `world-breaking-report-9778-321-2026`,
+    original_title: `स्पेन चुनाव में बड़ा उलटफेर, पीएम पेड्रो सांचेज ने स्वीकार की हार, दक्षिणपंथी गठबंधन को मिला स्पष्ट बहुमत - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:37:56Z`,
+    updated_at: `2026-11-30T03:37:56Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/world/story/spain-general-election-2026-results-pm-pedro-sanchez-concedes-defeat-pp-vox-win-majority-ntc-apdy-dskc-2709964-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0caf4c993cf-spanish-prime-minister-pedro-sanchez-290339627.png`,
+    image_alt: `स्पेन चुनाव में बड़ा उलटफेर, पीएम पेड्रो सांचेज ने स्वीकार की हार, दक्षिणपंथी गठबंधन को मिला स्पष्ट बहुमत - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `स्पेन के प्रधानमंत्री पेड्रो सांचेज ने रविवार को हुए संसदीय चुनाव में हार स्वीकार कर ली. कंजरवेटिव पीपुल्स पार्टी (PP) और दक्षिणपंथी पार्टी वॉक्स (Vox) ने 350 सदस्यीय संसद में बहुमत हासिल कर लिया. इसके साथ ही करीब आठ साल से जारी सोशलिस्ट शा`,
+    content: `स्पेन के प्रधानमंत्री पेड्रो सांचेज ने रविवार को हुए संसदीय चुनाव में हार स्वीकार कर ली. कंजरवेटिव पीपुल्स पार्टी (PP) और दक्षिणपंथी पार्टी वॉक्स (Vox) ने 350 सदस्यीय संसद में बहुमत हासिल कर लिया. इसके साथ ही करीब आठ साल से जारी सोशलिस्ट शासन के खत्म होने का रास्ता साफ हो गया है.
+
+और पढ़ेंरॉयटर्स के मुताबिक, सांचेज ने पीपुल्स पार्टी के नेता अल्बर्टो नुनेज फेइजो को फोन कर उन्हें जीत की बधाई दी. चुनाव नतीजों में PP और Vox ने निचले सदन में बहुमत के लिए जरूरी 176 सीटों का आंकड़ा आसानी से पार कर लिया.खबर लिखे जाने तक करीब 92 फीसदी वोटों की गिनती हो चुकी थी. PP 134 सीटों के साथ सबसे बड़ी पार्टी बनकर उभरी, जबकि सांचेज की स्पेनिश सोशलिस्ट वर्कर्स पार्टी (PSOE) को 115 सीटें मिलीं.
+
+वहीं, सैंटियागो अबास्कल के नेतृत्व वाली Vox ने 53 सीटों पर जीत दर्ज की. 2023 के चुनाव में उसे 33 सीटें मिली थीं.दोनों दलों ने हासिल की स्पष्ट बहुमतPP और Vox के पास कुल 187 सीटें हो गई हैं, जिससे दोनों दलों को स्पष्ट बहुमत मिल गया है. ऐसे में दोनों पार्टियां अगली सरकार बनाने की स्थिति में हैं.
+
+हालांकि PP सबसे बड़ी पार्टी है, लेकिन Vox की सीटों में बड़ी बढ़ोतरी हुई है. ऐसे में अल्बर्टो नुनेज फेइजो के नेतृत्व में बनने वाली सरकार के लिए Vox का समर्थन अहम होगा. Advertisement        यह नतीजा पेड्रो सांचेज के लिए बड़ा राजनीतिक झटका है. वह 2018 से स्पेन की सरकार का नेतृत्व कर रहे हैं.
+
+चुनाव नतीजों के बाद देश की राजनीति में बड़े बदलाव की संभावना बढ़ गई है. साथ ही, 1975 में फ्रांसिस्को फ्रांको की तानाशाही खत्म होने के बाद पहली बार दक्षिणपंथी ताकतों के राष्ट्रीय सरकार में शामिल होने का रास्ता साफ होता दिख रहा है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/spain-general-election-2026-results-pm-pedro-sanchez-concedes-defeat-pp-vox-win-majority-ntc-apdy-dskc-2709964-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `स्पेन चुनाव में बड़ा उलटफेर, पीएम पेड्रो सांचेज ने स्वीकार की हार, दक्षिणपंथी गठबंधन को मिला स्पष्ट बहुमत - AajTak`,
+    summary_hi: `स्पेन के प्रधानमंत्री पेड्रो सांचेज ने रविवार को हुए संसदीय चुनाव में हार स्वीकार कर ली. कंजरवेटिव पीपुल्स पार्टी (PP) और दक्षिणपंथी पार्टी वॉक्स (Vox) ने 350 सदस्यीय संसद में बहुमत हासिल कर लिया. इसके साथ ही करीब आठ साल से जारी सोशलिस्ट शा`,
+    content_hi: `स्पेन के प्रधानमंत्री पेड्रो सांचेज ने रविवार को हुए संसदीय चुनाव में हार स्वीकार कर ली. कंजरवेटिव पीपुल्स पार्टी (PP) और दक्षिणपंथी पार्टी वॉक्स (Vox) ने 350 सदस्यीय संसद में बहुमत हासिल कर लिया. इसके साथ ही करीब आठ साल से जारी सोशलिस्ट शासन के खत्म होने का रास्ता साफ हो गया है.
+
+और पढ़ेंरॉयटर्स के मुताबिक, सांचेज ने पीपुल्स पार्टी के नेता अल्बर्टो नुनेज फेइजो को फोन कर उन्हें जीत की बधाई दी. चुनाव नतीजों में PP और Vox ने निचले सदन में बहुमत के लिए जरूरी 176 सीटों का आंकड़ा आसानी से पार कर लिया.खबर लिखे जाने तक करीब 92 फीसदी वोटों की गिनती हो चुकी थी. PP 134 सीटों के साथ सबसे बड़ी पार्टी बनकर उभरी, जबकि सांचेज की स्पेनिश सोशलिस्ट वर्कर्स पार्टी (PSOE) को 115 सीटें मिलीं.
+
+वहीं, सैंटियागो अबास्कल के नेतृत्व वाली Vox ने 53 सीटों पर जीत दर्ज की. 2023 के चुनाव में उसे 33 सीटें मिली थीं.दोनों दलों ने हासिल की स्पष्ट बहुमतPP और Vox के पास कुल 187 सीटें हो गई हैं, जिससे दोनों दलों को स्पष्ट बहुमत मिल गया है. ऐसे में दोनों पार्टियां अगली सरकार बनाने की स्थिति में हैं.
+
+हालांकि PP सबसे बड़ी पार्टी है, लेकिन Vox की सीटों में बड़ी बढ़ोतरी हुई है. ऐसे में अल्बर्टो नुनेज फेइजो के नेतृत्व में बनने वाली सरकार के लिए Vox का समर्थन अहम होगा. Advertisement        यह नतीजा पेड्रो सांचेज के लिए बड़ा राजनीतिक झटका है. वह 2018 से स्पेन की सरकार का नेतृत्व कर रहे हैं.
+
+चुनाव नतीजों के बाद देश की राजनीति में बड़े बदलाव की संभावना बढ़ गई है. साथ ही, 1975 में फ्रांसिस्को फ्रांको की तानाशाही खत्म होने के बाद पहली बार दक्षिणपंथी ताकतों के राष्ट्रीय सरकार में शामिल होने का रास्ता साफ होता दिख रहा है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/spain-general-election-2026-results-pm-pedro-sanchez-concedes-defeat-pp-vox-win-majority-ntc-apdy-dskc-2709964-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक स्पेन चुनाव में बड़ा उलटफेर, पीएम पेड्रो सांचेज ने स्वीकार की हार, दक्षिणपंथी गठबंधन को मिला स्पष्ट बहुमत - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 322,
+    title: `Look what he's done to his hair!': Richard Hadlee meets Sunil Gavaskar in blast from the past at Hagley`,
+    slug: `look-what-hes-done-to-his-hair-richard-hadlee-meets-sunil-gavaskar-in-2026`,
+    original_title: `Look what he's done to his hair!': Richard Hadlee meets Sunil Gavaskar in blast from the past at Hagley`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:38:00Z`,
+    updated_at: `2026-11-30T03:38:00Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/look-what-hes-done-to-his-hair-richard-hadlee-meets-sunil-gavaskar-in-blast-from-the-past-at-hagley-oval/articleshow/136279185.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/look-what-hes-done-to-his-hair-richard-hadlee-meets-sunil-gavaskar-in-2026.jpg`,
+    image_alt: `Look what he's done to his hair!': Richard Hadlee meets Sunil Gavaskar in blast from the past at Hagley`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Christchurch: Word spread early in the morning that Sir Richard Hadlee would be gracing the pavilion named after him at Hagley Oval. The former New Zealand all-rounder was in the city where he grew up playing the game. After finishing his o`,
+    content: `Christchurch: Word spread early in the morning that Sir Richard Hadlee would be gracing the pavilion named after him at Hagley Oval. The former New Zealand all-rounder was in the city where he grew up playing the game. After finishing his other commitments over the weekend, he came over to watch the ongoing India-New Zealand match on Day 4.
+
+Former India captain Sunil Gavaskar was expecting the great all-rounder and was among the first few to greet him when he took the staircase to the hospitality section of the pavilion.The two exchanged greetings and sat comfortably in a corner before they were joined by another familiar face: John Wright.
+
+It was a frame for the ages, featuring three legendary cricketers discussing cricket, life and more. While Gavaskar and Wright have been regulars in the series, Hadlee's appearance generated significant interest.Onlookers captured the moment before the two went down memory lane, discussing Gavaskar's Test century against New Zealand.
+
+Hadlee remembered the fine details, including a reference to Gundappa Viswanath, before Gavaskar pulled out a few caps bearing the New Zealander's initials. The conversations continued, and Hadlee later revealed how happy he was in retirement, taking it slow, relaxing and enjoying life after cricket."I'm retired now.
+
+At the moment I'm just doing couple of Q & A sessions over in Australia, leading into the New Zealand-Australia Test series coming up in December. But other than that, I wake up in the morning, I look outside and there's a beautiful lake and I'm on holiday. I don't need to do anything at all.
+
+So my life is very quiet, very relaxed and very enjoyable at the moment," Hadlee told reporters after the meeting with Gavaskar.It was a message from Gavaskar that set up the meeting between the two legends. The former teammates struck an immediate chord, and Hadlee even poked fun at Gavaskar's hairstyle.I think the one thing I remember is you (Richard Hadlee) were at deep fine leg in Chennai and you just collapsed.
+
+Remember you had a little bit of a sunstroke"I was over in Australia when I got a text message from Sunny. I was at a function and he asked whether I was going to the cricket here at Hagley and I said, look, I'm in Australia. I'll be back on Friday night and we've made time. It's just mutual respect for a wonderful batsman, a very hard man to get out was Sunny.
+
+It's good to catch up with old rivals and I mean, he's a bit older than me. Two years older than me, he's an old fella. And look what he's done to his hair," said Hadlee.The two have shared many memorable moments on the field, but for Gavaskar, the invitation to play in a testimonial game sometime in the 1990s still tops the list."What I recall very fondly is Richard inviting me to play in his testimonial games here in New Zealand way back in 1990.
+
+I flew in over there and it was great fun, you know, to play in the matches. Richard was as always still trying to get you out," said Gavaskar.Apart from that invitation, Gavaskar still vividly remembers Hadlee falling sick during the India-New Zealand Test in Chennai back in 1976."I think the one thing I remember is you were at deep fine leg in Chennai and you just collapsed.
+
+Remember you had a little bit of a sunstroke or something like that," said Gavaskar, before Hadlee clarified: "I was rather sick. I was sort of bedridden for days. It was pretty scary".It was a throwback to an era gone by before the two posed for more pictures and then went to the broadcaster's box for a chat during the lunch break.
+
+Hadlee continues to sport his trademark moustache, even though it isn't the menacing black of the 1970s. For the former all-rounder, however, it isn't the moustache but Gavaskar's hair colour that will continue to hog all the limelight now.Get the latest Sports News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/look-what-hes-done-to-his-hair-richard-hadlee-meets-sunil-gavaskar-in-blast-from-the-past-at-hagley-oval/articleshow/136279185.cms)`,
+    title_en: `Look what he's done to his hair!': Richard Hadlee meets Sunil Gavaskar in blast from the past at Hagley`,
+    summary_en: `Christchurch: Word spread early in the morning that Sir Richard Hadlee would be gracing the pavilion named after him at Hagley Oval. The former New Zealand all-rounder was in the city where he grew up playing the game. After finishing his o`,
+    content_en: `Christchurch: Word spread early in the morning that Sir Richard Hadlee would be gracing the pavilion named after him at Hagley Oval. The former New Zealand all-rounder was in the city where he grew up playing the game. After finishing his other commitments over the weekend, he came over to watch the ongoing India-New Zealand match on Day 4.
+
+Former India captain Sunil Gavaskar was expecting the great all-rounder and was among the first few to greet him when he took the staircase to the hospitality section of the pavilion.The two exchanged greetings and sat comfortably in a corner before they were joined by another familiar face: John Wright.
+
+It was a frame for the ages, featuring three legendary cricketers discussing cricket, life and more. While Gavaskar and Wright have been regulars in the series, Hadlee's appearance generated significant interest.Onlookers captured the moment before the two went down memory lane, discussing Gavaskar's Test century against New Zealand.
+
+Hadlee remembered the fine details, including a reference to Gundappa Viswanath, before Gavaskar pulled out a few caps bearing the New Zealander's initials. The conversations continued, and Hadlee later revealed how happy he was in retirement, taking it slow, relaxing and enjoying life after cricket."I'm retired now.
+
+At the moment I'm just doing couple of Q & A sessions over in Australia, leading into the New Zealand-Australia Test series coming up in December. But other than that, I wake up in the morning, I look outside and there's a beautiful lake and I'm on holiday. I don't need to do anything at all.
+
+So my life is very quiet, very relaxed and very enjoyable at the moment," Hadlee told reporters after the meeting with Gavaskar.It was a message from Gavaskar that set up the meeting between the two legends. The former teammates struck an immediate chord, and Hadlee even poked fun at Gavaskar's hairstyle.I think the one thing I remember is you (Richard Hadlee) were at deep fine leg in Chennai and you just collapsed.
+
+Remember you had a little bit of a sunstroke"I was over in Australia when I got a text message from Sunny. I was at a function and he asked whether I was going to the cricket here at Hagley and I said, look, I'm in Australia. I'll be back on Friday night and we've made time. It's just mutual respect for a wonderful batsman, a very hard man to get out was Sunny.
+
+It's good to catch up with old rivals and I mean, he's a bit older than me. Two years older than me, he's an old fella. And look what he's done to his hair," said Hadlee.The two have shared many memorable moments on the field, but for Gavaskar, the invitation to play in a testimonial game sometime in the 1990s still tops the list."What I recall very fondly is Richard inviting me to play in his testimonial games here in New Zealand way back in 1990.
+
+I flew in over there and it was great fun, you know, to play in the matches. Richard was as always still trying to get you out," said Gavaskar.Apart from that invitation, Gavaskar still vividly remembers Hadlee falling sick during the India-New Zealand Test in Chennai back in 1976."I think the one thing I remember is you were at deep fine leg in Chennai and you just collapsed.
+
+Remember you had a little bit of a sunstroke or something like that," said Gavaskar, before Hadlee clarified: "I was rather sick. I was sort of bedridden for days. It was pretty scary".It was a throwback to an era gone by before the two posed for more pictures and then went to the broadcaster's box for a chat during the lunch break.
+
+Hadlee continues to sport his trademark moustache, even though it isn't the menacing black of the 1970s. For the former all-rounder, however, it isn't the moustache but Gavaskar's hair colour that will continue to hog all the limelight now.Get the latest Sports News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/look-what-hes-done-to-his-hair-richard-hadlee-meets-sunil-gavaskar-in-blast-from-the-past-at-hagley-oval/articleshow/136279185.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Look what he's done to his hair!': Richard Hadlee meets Sunil Gavaskar in blast from the past at Hagley.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 323,
+    title: `IND vs NZ 2nd Test Day 4 Live Score: टीम इंडिया की संभली शुरुआत, न्यूजीलैंड ने दिया है 418 रनों का टारगेट - AajTak`,
+    slug: `ind-vs-nz-2nd-test-day-4-live-score-418-aajtak-2026`,
+    original_title: `IND vs NZ 2nd Test Day 4 Live Score: टीम इंडिया की संभली शुरुआत, न्यूजीलैंड ने दिया है 418 रनों का टारगेट - AajTak`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:38:01Z`,
+    updated_at: `2026-11-30T03:38:01Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-4-match-updates-tspoa-dskc-2709442-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `/images/articles/ind-vs-nz-2nd-test-day-4-live-score-418-aajtak-2026.jpg`,
+    image_alt: `IND vs NZ 2nd Test Day 4 Live Score: टीम इंडिया की संभली शुरुआत, न्यूजीलैंड ने दिया है 418 रनों का टारगेट - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `India vs New Zealand 2nd Test Day 4 Live Updates: भारत और न्यूजीलैंड के बीच दो मैचों की टेस्ट सीरीज का आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में जारी है. आज (30 नवंबर) इस मुकाबले का चौथा दिन है. न्यूजीलैंड ने भारत को जीत के लिए 418 रनों क`,
+    content: `India vs New Zealand 2nd Test Day 4 Live Updates: भारत और न्यूजीलैंड के बीच दो मैचों की टेस्ट सीरीज का आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में जारी है. आज (30 नवंबर) इस मुकाबले का चौथा दिन है. न्यूजीलैंड ने भारत को जीत के लिए 418 रनों का टारगेट दिया है. अब भारत की दूसरी पारी में बैटिंग जारी है.
+
+मुकाबले में न्यूजीलैंड ने अपनी दूसरी पारी 307/5 के स्कोर पर घोषित कर दी. और पढ़ेंटीम इंडिया ने अपनी पहली पारी में 367 रन बनाए. पहली पारी के आधार पर मेजबान टीम को 110 रनों की लीड मिली. बता दें कि न्यूजीलैंड की पहली पारी 356 रनों पर सिमट गई थी. दोनों टीम्स के बीच सीरीज का पहला टेस्ट मैच वेलिंगटन के बेसिन रिजर्व में खेला गया था, जो ड्रॉ पर छूटा.
+
+भारत-न्यूजीलैंड मैच से जुड़े अपडेट्स के लिए इस पेज को रिफ्रेश करते रहिए...भारत की दूसरी पारी की हाइलाइट्सरनचेज में भारतीय टीम की शुरुआत संभली रही. यशस्वी जायसवाल और केएल राहुल ने पहले विकेट के लिए 43 रन जोड़े. नाथन स्मिथ ने यशस्वी को 22 रनों के निजी स्कोर पर आउट कर इस साझेदारी का अंत किया.भारत की दूसरी पारी का स्कोरकार्डबल्लेबाज			विकेट			रन		यशस्वी जायसवाल			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			22		केएल राहुल			नाबाद			 		देवदत्त पडिक्कल			नाबाद			 		विकेट पतन: 1-43 (यशस्वी जायसवाल, 17.5 ओवर) Advertisement        न्यूजीलैंड की दूसरी पारी: रवींद्र का शतकन्यूजीलैंड की दूसरी पारी में शुरुआत कुछ खास नहीं रही.
+
+कप्तान टॉम लैथम (9 रन) को जसप्रीत बुमराह ने पवेलियन भेजा. इसके बाद बुमराह ने हेनरी निकोल्स (22 रन) का विकेट लेकर कीवी टीम को दूसरा झटका दिया. डेवोन कॉन्वे ने छह चौकों की मदद से 97 बॉल पर 51 रन बनाए. वॉशिंगटन सुंदर ने कॉन्वे की इनिंग्स का अंत कर दिया. इसके बाद रचिन रवींद्र और डेरिल मिचेल ने मोर्चा संभाला.
+
+दोनों बल्लेबाजों ने तीसरे दिन का खेल खत्म होने तक न्यूजीलैंड को कोई और झटका नहीं लगने दिया.चौथे दिन के शुरुआती सेशन में कीवी बल्लेबाज भारतीय गेंदबाजों पर हावी नजर आए. रचिन रवींद्र ने शानदार शतक जड़ा, वहीं मिचेल ने भी जबरदस्त बैटिंग की. रवींद्र ने 14 चौके और 2 छक्के की मदद से 174 बॉल पर 120 रन बनाए.
+
+वहीं मिचेल ने 111 बॉल पर नाबाद 76 रनों का योगदान दिया, जिसमें 7 चौके और 2 छक्के शामिल रहे. मिचेल और रवींद्र के बीच चौथे विकेट के लिए 164 रनों की साझेदारी हुई. वॉशिंगटन सुंदर और जसप्रीत बुमराह ने दूसरी पारी में दो-दो विकेट झटके.न्यूजीलैंड की दूसरी पारी का स्कोरकार्ड: 307/5 d (75 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			बोल्ड जसप्रीत बुमराह			9		डेवोन कॉन्वे			कॉट यशस्वी जायसवाल बोल्ड वॉशिंगटन सुंदर			51		हेनरी निकोल्स			कॉट एंड बोल्ड जसप्रीत बुमराह			22		रचिन रवींद्र			कॉट शुभमन गिल बोल्ड अंशुल कम्बोज			120		डेरिल मिचेल			नाबाद			76		टॉम ब्लंडेल			कॉट केएल राहुल बोल्ड वॉशिंगटन सुंदर			14		ग्लेन फिलिप्स			नाबाद			10		विकेट पतन: 1-22 (टॉम लैथम, 6.1 ओवर), 2-63 (हेनरी निकोल्स, 17.3 ओवर), 3-93 (डेवोन कॉन्वे, 32.1 ओवर), 4-257 (रचिन रवींद्र, 71.3 ओवर), 5-276 (टॉम ब्लंडेल, 72.5 ओवर) Advertisement        भारत की पहली पारी: जुरेल का शानदार प्रदर्शनभारत की पहली पारी में ध्रुव जुरेल ने 170 गेंदों पर 88 रन बनाए, जिसमें 14 चौके शामिल रहे.
+
+वहीं केएल राहुल (25 रन), देवदत्त पडिक्कल (21 रन), ऋषभ पंत (23 रन) और आकाश दीप (29 रन) ने भी उपयोगी योगदान दिए. न्यूजीलैंड की ओर से तेज गेंदबाज मैट हेनरी ने सबसे ज्यादा 4 विकेट चटकाए. वहीं तेज गेंदबाजों नाथन स्मिथ, काइल जेमिसन और जैकब डफी को दो-दो सफलताएं हाथ लगीं.यह भी पढ़ें: 88 रन, आर्मी सैल्यूट और ऐतिहासिक रिकॉर्ड...
+
+क्राइस्टचर्च टेस्ट में छा गए ध्रुव जुरेलभारत की पहली पारी का स्कोरकार्ड: 246/10 (86.1 ओवर)बल्लेबाज			विकेट			रन		यशस्वी जायसवाल 			बोल्ड मैट हेनरी 			00		केएल राहुल 			कॉट डेवोन कॉन्वे बोल्ड जैकब डफी			25		देवदत्त पड‍िक्कल 			कॉट टॉम ब्लंडेल बोल्ड काइल जेमिसन 			21 		शुभमन ग‍िल 			कॉट टॉम लैथम बोल्ड काइल जेमिसन 			17		ऋषभ पंत 			कॉट काइल जेमिसन बोल्ड जैकब डफी			23		वॉशिंगटन सुंदर			कॉट टॉम लैथम बोल्ड नाथन स्मिथ			10		ध्रुव जुरेल			कॉट टॉम ब्लंडेल बोल्ड मैट हेनरी			88		अंशुल कम्बोज			कॉट हेनरी निकोल्स बोल्ड मैट हेनरी			00		आकाश दीप			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			29		गुरनूर बरार			बोल्ड काइल जेमिसन			10		जसप्रीत बुमराह			नाबाद			4		विकेट पतन: 1-0 (यशस्वी जायसवाल, 0.6 ओवर), 2-33 (देवदत्त पडिक्कल, 7.2 ओवर), 3-59 (शुभमन गिल, 14.4 ओवर), 4-96 (ऋषभ पंत, 26.6 ओवर), 5-104 (केएल राहुल, 30.5 ओवर), 6-116 (वॉशिंगटन सुंदर, 45.6 ओवर), 7-117 (अंशुल कम्बोज, 47.4 ओवर), 8-163 (आकाश दीप, 59.6 ओवर), 9-227 (गुरनूर बरार, 80.3 ओवर), 10-246 (ध्रुव जुरेल, 86.1 ओवर).न्यूजीलैंड की पहली पारी: आकाश दीप का &#039;पंजा&#039;टॉस हारकर पहले बैटिंग करने उतरी न्यूजीलैंड की टीम के लिए विकेटकीपर बल्लेबाज टॉम ब्लंडेल ने पहली पारी में 10 चौके की मदद से 211 गेंदों पर 89 रन बनाए.
+
+वहीं कीवी कप्तान टॉम लैथम ने 128 बॉल पर 59 रनों का योगदान दिया, जिसमें 6 चौके शामिल रहे. ग्लेन फिलिप्स (36 रन), डेरिल मिचेल (31 रन) और सलामी बल्लेबाज डेवोन कॉन्वे (31 रन) ने भी उपयोगी रन बनाए. भारतीय टीम की ओर से तेज गेंदबाज आकाश दीप ने सबसे ज्यादा 5 विकेट चटकाए. जबकिल अंशुल कम्बोज और गुरनूर बरार को दो-दो सफलताएं मिलीं.
+
+Advertisement        न्यूजीलैंड की पहली पारी का स्कोरकार्ड: 356-10 (116.3 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			कॉट ऋषभ पंत बोल्ड आकाश दीप			59		डेवोन कॉन्वे			LBW गुरनूर बरार			31		हेनरी निकोल्स			कॉट आकाश दीप बोल्ड अंशुल कम्बोज			16		रचिन रवींद्र			कॉट ऋषभ पंत बोल्ड आकाश दीप			00		डेरिल मिचेल			कॉट ध्रुव जुरेल बोल्ड वॉशिंगटन सुंदर			31		टॉम ब्लंडेल			कॉट आकाश दीप बोल्ड गुरनूर बरार			89		ग्लेन फिलिप्स			कॉट पंत बोल्ड अंशुल कम्बोज			36		नाथन स्मिथ			कॉट एंड बोल्ड आकाश दीप			26		काइल जेमिसन 			कॉट यशस्वी जायसवाल बोल्ड आकाश दीप			19		मैट हेनरी			कॉट ऋषभ पंत बोल्ड आकाश दीप 			19		जैकब डफी 			नाबाद			2		विकेट पतन: 1-77 (डेवोन कॉन्वे, 25.6 ओवर), 2-110 (टॉम लैथम, 41.3 ओवर), 3-110 (हेनरी निकोल्स, 42.1 ओवर), 4-110 (रचिन रवींद्र, 43.6 ओवर), 5-184 (डेरिल मिचेल, 64.4 ओवर), 6-247 (ग्लेन फिलिप्स, 86.2 ओवर), 7-291 (नाथन स्मिथ, 100.1 ओवर), 8-324 (काइल जेमीसन, 106.5 ओवर), 9-346 (टॉम ब्लंडेल, 115.4 ओवर), 10-356 (मैट हेनरी, 116.3 ओवर)भारत की प्लेइंग XI: केएल राहुल, यशस्वी जायसवाल, देवदत्त पडिक्कल, शुभमन गिल (कप्तान), ऋषभ पंत (विकेटकीपर), वॉशिंगटन सुंदर, ध्रुव जुरेल, अंशुल कम्बोज, आकाश दीप, जसप्रीत बुमराह और गुरनूर बरार.यह भी पढ़ें: मुश्किल वक्त में कांबली को मिला सहारा, इलाज का खर्च उठाएंगे एकनाथ शिंदे, बच्चों की पढ़ाई भी नहीं रुकेगीन्यूजीलैंड की प्लेइंग XI: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, काइल जेमिसन, मैट हेनरी और जैकब डफी.
+
+Advertisement        रेड बॉल क्रिकेट में भारत और न्यूजीलैंड के बीच अब तक 66 मुकाबले खेले गए हैं. इस दौरान टीम इंडिया ने 22 मैचों में जीत हासिल की. वहीं न्यूजीलैंड ने 16 टेस्ट मैच अपने नाम किए. जबकि 28 टेस्ट मैच ड्रॉ पर भी छूटे.भारत vs न्यूजीलैंड (H2H)कुल टेस्ट मैच: 66भारत ने जीते: 22न्यूजीलैंड ने जीते: 16ड्रॉ रहे: 28भारत का स्क्वॉड: शुभमन गिल (कप्तान), यशस्वी जायसवाल, केएल राहुल (उप-कप्तान), देवदत्त पडिक्कल, ऋषभ पंत (विकेटकीपर), ध्रुव जुरेल (विकेटकीपर), रवींद्र जडेजा, अंशुल कम्बोज, जसप्रीत बुमराह, आकाश दीप, साई सुदर्शन, नीतीश कुमार रेड्डी, प्रसिद्ध कृष्णा, वॉशिंगटन सुंदर, मोहम्मद सिराज और गुरनूर बरार.न्यूजीलैंड का स्क्वॉड: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, डीन फॉक्सक्रॉफ्ट, मैथ्यू फिशर, विल यंग, काइल जेमिसन, मैट हेनरी और जैकब डफी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-4-match-updates-tspoa-dskc-2709442-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `IND vs NZ 2nd Test Day 4 Live Score: टीम इंडिया की संभली शुरुआत, न्यूजीलैंड ने दिया है 418 रनों का टारगेट - AajTak`,
+    summary_hi: `India vs New Zealand 2nd Test Day 4 Live Updates: भारत और न्यूजीलैंड के बीच दो मैचों की टेस्ट सीरीज का आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में जारी है. आज (30 नवंबर) इस मुकाबले का चौथा दिन है. न्यूजीलैंड ने भारत को जीत के लिए 418 रनों क`,
+    content_hi: `India vs New Zealand 2nd Test Day 4 Live Updates: भारत और न्यूजीलैंड के बीच दो मैचों की टेस्ट सीरीज का आखिरी मुकाबला क्राइस्टचर्च के हेगले ओवल में जारी है. आज (30 नवंबर) इस मुकाबले का चौथा दिन है. न्यूजीलैंड ने भारत को जीत के लिए 418 रनों का टारगेट दिया है. अब भारत की दूसरी पारी में बैटिंग जारी है.
+
+मुकाबले में न्यूजीलैंड ने अपनी दूसरी पारी 307/5 के स्कोर पर घोषित कर दी. और पढ़ेंटीम इंडिया ने अपनी पहली पारी में 367 रन बनाए. पहली पारी के आधार पर मेजबान टीम को 110 रनों की लीड मिली. बता दें कि न्यूजीलैंड की पहली पारी 356 रनों पर सिमट गई थी. दोनों टीम्स के बीच सीरीज का पहला टेस्ट मैच वेलिंगटन के बेसिन रिजर्व में खेला गया था, जो ड्रॉ पर छूटा.
+
+भारत-न्यूजीलैंड मैच से जुड़े अपडेट्स के लिए इस पेज को रिफ्रेश करते रहिए...भारत की दूसरी पारी की हाइलाइट्सरनचेज में भारतीय टीम की शुरुआत संभली रही. यशस्वी जायसवाल और केएल राहुल ने पहले विकेट के लिए 43 रन जोड़े. नाथन स्मिथ ने यशस्वी को 22 रनों के निजी स्कोर पर आउट कर इस साझेदारी का अंत किया.भारत की दूसरी पारी का स्कोरकार्डबल्लेबाज			विकेट			रन		यशस्वी जायसवाल			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			22		केएल राहुल			नाबाद			 		देवदत्त पडिक्कल			नाबाद			 		विकेट पतन: 1-43 (यशस्वी जायसवाल, 17.5 ओवर) Advertisement        न्यूजीलैंड की दूसरी पारी: रवींद्र का शतकन्यूजीलैंड की दूसरी पारी में शुरुआत कुछ खास नहीं रही.
+
+कप्तान टॉम लैथम (9 रन) को जसप्रीत बुमराह ने पवेलियन भेजा. इसके बाद बुमराह ने हेनरी निकोल्स (22 रन) का विकेट लेकर कीवी टीम को दूसरा झटका दिया. डेवोन कॉन्वे ने छह चौकों की मदद से 97 बॉल पर 51 रन बनाए. वॉशिंगटन सुंदर ने कॉन्वे की इनिंग्स का अंत कर दिया. इसके बाद रचिन रवींद्र और डेरिल मिचेल ने मोर्चा संभाला.
+
+दोनों बल्लेबाजों ने तीसरे दिन का खेल खत्म होने तक न्यूजीलैंड को कोई और झटका नहीं लगने दिया.चौथे दिन के शुरुआती सेशन में कीवी बल्लेबाज भारतीय गेंदबाजों पर हावी नजर आए. रचिन रवींद्र ने शानदार शतक जड़ा, वहीं मिचेल ने भी जबरदस्त बैटिंग की. रवींद्र ने 14 चौके और 2 छक्के की मदद से 174 बॉल पर 120 रन बनाए.
+
+वहीं मिचेल ने 111 बॉल पर नाबाद 76 रनों का योगदान दिया, जिसमें 7 चौके और 2 छक्के शामिल रहे. मिचेल और रवींद्र के बीच चौथे विकेट के लिए 164 रनों की साझेदारी हुई. वॉशिंगटन सुंदर और जसप्रीत बुमराह ने दूसरी पारी में दो-दो विकेट झटके.न्यूजीलैंड की दूसरी पारी का स्कोरकार्ड: 307/5 d (75 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			बोल्ड जसप्रीत बुमराह			9		डेवोन कॉन्वे			कॉट यशस्वी जायसवाल बोल्ड वॉशिंगटन सुंदर			51		हेनरी निकोल्स			कॉट एंड बोल्ड जसप्रीत बुमराह			22		रचिन रवींद्र			कॉट शुभमन गिल बोल्ड अंशुल कम्बोज			120		डेरिल मिचेल			नाबाद			76		टॉम ब्लंडेल			कॉट केएल राहुल बोल्ड वॉशिंगटन सुंदर			14		ग्लेन फिलिप्स			नाबाद			10		विकेट पतन: 1-22 (टॉम लैथम, 6.1 ओवर), 2-63 (हेनरी निकोल्स, 17.3 ओवर), 3-93 (डेवोन कॉन्वे, 32.1 ओवर), 4-257 (रचिन रवींद्र, 71.3 ओवर), 5-276 (टॉम ब्लंडेल, 72.5 ओवर) Advertisement        भारत की पहली पारी: जुरेल का शानदार प्रदर्शनभारत की पहली पारी में ध्रुव जुरेल ने 170 गेंदों पर 88 रन बनाए, जिसमें 14 चौके शामिल रहे.
+
+वहीं केएल राहुल (25 रन), देवदत्त पडिक्कल (21 रन), ऋषभ पंत (23 रन) और आकाश दीप (29 रन) ने भी उपयोगी योगदान दिए. न्यूजीलैंड की ओर से तेज गेंदबाज मैट हेनरी ने सबसे ज्यादा 4 विकेट चटकाए. वहीं तेज गेंदबाजों नाथन स्मिथ, काइल जेमिसन और जैकब डफी को दो-दो सफलताएं हाथ लगीं.यह भी पढ़ें: 88 रन, आर्मी सैल्यूट और ऐतिहासिक रिकॉर्ड...
+
+क्राइस्टचर्च टेस्ट में छा गए ध्रुव जुरेलभारत की पहली पारी का स्कोरकार्ड: 246/10 (86.1 ओवर)बल्लेबाज			विकेट			रन		यशस्वी जायसवाल 			बोल्ड मैट हेनरी 			00		केएल राहुल 			कॉट डेवोन कॉन्वे बोल्ड जैकब डफी			25		देवदत्त पड‍िक्कल 			कॉट टॉम ब्लंडेल बोल्ड काइल जेमिसन 			21 		शुभमन ग‍िल 			कॉट टॉम लैथम बोल्ड काइल जेमिसन 			17		ऋषभ पंत 			कॉट काइल जेमिसन बोल्ड जैकब डफी			23		वॉशिंगटन सुंदर			कॉट टॉम लैथम बोल्ड नाथन स्मिथ			10		ध्रुव जुरेल			कॉट टॉम ब्लंडेल बोल्ड मैट हेनरी			88		अंशुल कम्बोज			कॉट हेनरी निकोल्स बोल्ड मैट हेनरी			00		आकाश दीप			कॉट टॉम ब्लंडेल बोल्ड नाथन स्मिथ			29		गुरनूर बरार			बोल्ड काइल जेमिसन			10		जसप्रीत बुमराह			नाबाद			4		विकेट पतन: 1-0 (यशस्वी जायसवाल, 0.6 ओवर), 2-33 (देवदत्त पडिक्कल, 7.2 ओवर), 3-59 (शुभमन गिल, 14.4 ओवर), 4-96 (ऋषभ पंत, 26.6 ओवर), 5-104 (केएल राहुल, 30.5 ओवर), 6-116 (वॉशिंगटन सुंदर, 45.6 ओवर), 7-117 (अंशुल कम्बोज, 47.4 ओवर), 8-163 (आकाश दीप, 59.6 ओवर), 9-227 (गुरनूर बरार, 80.3 ओवर), 10-246 (ध्रुव जुरेल, 86.1 ओवर).न्यूजीलैंड की पहली पारी: आकाश दीप का &#039;पंजा&#039;टॉस हारकर पहले बैटिंग करने उतरी न्यूजीलैंड की टीम के लिए विकेटकीपर बल्लेबाज टॉम ब्लंडेल ने पहली पारी में 10 चौके की मदद से 211 गेंदों पर 89 रन बनाए.
+
+वहीं कीवी कप्तान टॉम लैथम ने 128 बॉल पर 59 रनों का योगदान दिया, जिसमें 6 चौके शामिल रहे. ग्लेन फिलिप्स (36 रन), डेरिल मिचेल (31 रन) और सलामी बल्लेबाज डेवोन कॉन्वे (31 रन) ने भी उपयोगी रन बनाए. भारतीय टीम की ओर से तेज गेंदबाज आकाश दीप ने सबसे ज्यादा 5 विकेट चटकाए. जबकिल अंशुल कम्बोज और गुरनूर बरार को दो-दो सफलताएं मिलीं.
+
+Advertisement        न्यूजीलैंड की पहली पारी का स्कोरकार्ड: 356-10 (116.3 ओवर)बल्लेबाज			विकेट			रन		टॉम लैथम			कॉट ऋषभ पंत बोल्ड आकाश दीप			59		डेवोन कॉन्वे			LBW गुरनूर बरार			31		हेनरी निकोल्स			कॉट आकाश दीप बोल्ड अंशुल कम्बोज			16		रचिन रवींद्र			कॉट ऋषभ पंत बोल्ड आकाश दीप			00		डेरिल मिचेल			कॉट ध्रुव जुरेल बोल्ड वॉशिंगटन सुंदर			31		टॉम ब्लंडेल			कॉट आकाश दीप बोल्ड गुरनूर बरार			89		ग्लेन फिलिप्स			कॉट पंत बोल्ड अंशुल कम्बोज			36		नाथन स्मिथ			कॉट एंड बोल्ड आकाश दीप			26		काइल जेमिसन 			कॉट यशस्वी जायसवाल बोल्ड आकाश दीप			19		मैट हेनरी			कॉट ऋषभ पंत बोल्ड आकाश दीप 			19		जैकब डफी 			नाबाद			2		विकेट पतन: 1-77 (डेवोन कॉन्वे, 25.6 ओवर), 2-110 (टॉम लैथम, 41.3 ओवर), 3-110 (हेनरी निकोल्स, 42.1 ओवर), 4-110 (रचिन रवींद्र, 43.6 ओवर), 5-184 (डेरिल मिचेल, 64.4 ओवर), 6-247 (ग्लेन फिलिप्स, 86.2 ओवर), 7-291 (नाथन स्मिथ, 100.1 ओवर), 8-324 (काइल जेमीसन, 106.5 ओवर), 9-346 (टॉम ब्लंडेल, 115.4 ओवर), 10-356 (मैट हेनरी, 116.3 ओवर)भारत की प्लेइंग XI: केएल राहुल, यशस्वी जायसवाल, देवदत्त पडिक्कल, शुभमन गिल (कप्तान), ऋषभ पंत (विकेटकीपर), वॉशिंगटन सुंदर, ध्रुव जुरेल, अंशुल कम्बोज, आकाश दीप, जसप्रीत बुमराह और गुरनूर बरार.यह भी पढ़ें: मुश्किल वक्त में कांबली को मिला सहारा, इलाज का खर्च उठाएंगे एकनाथ शिंदे, बच्चों की पढ़ाई भी नहीं रुकेगीन्यूजीलैंड की प्लेइंग XI: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, काइल जेमिसन, मैट हेनरी और जैकब डफी.
+
+Advertisement        रेड बॉल क्रिकेट में भारत और न्यूजीलैंड के बीच अब तक 66 मुकाबले खेले गए हैं. इस दौरान टीम इंडिया ने 22 मैचों में जीत हासिल की. वहीं न्यूजीलैंड ने 16 टेस्ट मैच अपने नाम किए. जबकि 28 टेस्ट मैच ड्रॉ पर भी छूटे.भारत vs न्यूजीलैंड (H2H)कुल टेस्ट मैच: 66भारत ने जीते: 22न्यूजीलैंड ने जीते: 16ड्रॉ रहे: 28भारत का स्क्वॉड: शुभमन गिल (कप्तान), यशस्वी जायसवाल, केएल राहुल (उप-कप्तान), देवदत्त पडिक्कल, ऋषभ पंत (विकेटकीपर), ध्रुव जुरेल (विकेटकीपर), रवींद्र जडेजा, अंशुल कम्बोज, जसप्रीत बुमराह, आकाश दीप, साई सुदर्शन, नीतीश कुमार रेड्डी, प्रसिद्ध कृष्णा, वॉशिंगटन सुंदर, मोहम्मद सिराज और गुरनूर बरार.न्यूजीलैंड का स्क्वॉड: टॉम लैथम (कप्तान), डेवोन कॉन्वे, हेनरी निकोल्स, रचिन रवींद्र, डेरिल मिचेल, टॉम ब्लंडेल (विकेटकीपर), ग्लेन फिलिप्स, नाथन स्मिथ, डीन फॉक्सक्रॉफ्ट, मैथ्यू फिशर, विल यंग, काइल जेमिसन, मैट हेनरी और जैकब डफी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/india-vs-new-zealand-2nd-test-live-cricket-score-ind-vs-nz-day-4-match-updates-tspoa-dskc-2709442-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक IND vs NZ 2nd Test Day 4 Live Score: टीम इंडिया की संभली शुरुआत, न्यूजीलैंड ने दिया है 418 रनों का टारगेट - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 324,
+    title: `PM Modi takes swipe at ‘naraz fufa’ ahead of Parliament debate on delimitation, invokes Bhupen-da’s songs`,
+    slug: `pm-modi-takes-swipe-at-naraz-fufa-ahead-of-parliament-debate-on-delimi-2026`,
+    original_title: `PM Modi takes swipe at ‘naraz fufa’ ahead of Parliament debate on delimitation, invokes Bhupen-da’s songs`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:38:03Z`,
+    updated_at: `2026-11-30T03:38:03Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/pm-modi-takes-swipe-at-naraz-fufa-ahead-of-parliament-debate-on-delimitation-invokes-bhupen-das-songs/article71758629.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/pm-modi-takes-swipe-at-naraz-fufa-ahead-of-parliament-debate-on-delimi-2026.jpg`,
+    image_alt: `PM Modi takes swipe at ‘naraz fufa’ ahead of Parliament debate on delimitation, invokes Bhupen-da’s songs`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `New Delhi A day before Parliament takes up the delimitation and Constitution amendment Bills to operationalise women’s reservation law, Prime Minister Narendra Modi on Sunday (November 29, 2026) took a swipe at the Opposition, saying those `,
+    content: `New Delhi A day before Parliament takes up the delimitation and Constitution amendment Bills to operationalise women’s reservation law, Prime Minister Narendra Modi on Sunday (November 29, 2026) took a swipe at the Opposition, saying those “naraz fufas” (”sulking uncles”) unhappy with India’s achievements should listen to the songs of Bhupen Hazarika, so that “perhaps good sense will prevail upon them”.
+
+He was speaking at the closing ceremony of the birth centenary celebrations of the legendary Assamese icon in New Delhi’s Bharat Mandapam, where renowned singer Usha Mangeshkar was honoured with the first Bhupen Hazarika award. Delimitation Bill - key highlights https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece Though Mr.
+
+Modi did not name anyone, his remarks came amid a political tussle over the government’s proposed expansion of the Lok Sabha to up to 850 seats. Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill Government sources say they have an assurance of at least 371 votes in favour of the bill and are confident of its passage Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill storyline 1 He said despite their differences in language, cuisine and lifestyles, Indians share the resolve to build a Viksit Bharat or developed India.
+
+“Such things do not appeal to those who dream of power through discord, who view India in fragments, and who roam around like a sulking ‘naraz fufa’ over the nation’s achievements. I would say that such ‘naraz fufa’ should listen to Bhupen-da’s songs repeatedly; perhaps good sense will prevail upon them,” he said.
+
+The Prime Minister also cited a World Bank report to claim that 50 crore Indians had emerged from extreme poverty over the past five decades. INDIA bloc’s outreach fails, Stalin says DMK has no option but to support Delimitation Bill INDIA bloc’s outreach fails, Stalin says DMK has no option but to support Delimitation Bill The support of the DMK’s 22 Lok Sabha MPs and eight Rajya Sabha members, is crucial for the passage of the Bill INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill storyline 1 His remarks followed Congress leader Rahul Gandhi’s press conference on Saturday (November 28, 2026), where he accused the government of seeking a “blank cheque” to “rig the election” through the proposed delimitation exercise.
+
+Remembering Hazarika, who died in 2011 and was posthumously awarded the Bharat Ratna in 2019, Mr Modi said he was not only a great son of Assam but also a son-in-law of Gujarat, referring to the Gujarati origins of the late singer.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/pm-modi-takes-swipe-at-naraz-fufa-ahead-of-parliament-debate-on-delimitation-invokes-bhupen-das-songs/article71758629.ece)`,
+    title_en: `PM Modi takes swipe at ‘naraz fufa’ ahead of Parliament debate on delimitation, invokes Bhupen-da’s songs`,
+    summary_en: `New Delhi A day before Parliament takes up the delimitation and Constitution amendment Bills to operationalise women’s reservation law, Prime Minister Narendra Modi on Sunday (November 29, 2026) took a swipe at the Opposition, saying those `,
+    content_en: `New Delhi A day before Parliament takes up the delimitation and Constitution amendment Bills to operationalise women’s reservation law, Prime Minister Narendra Modi on Sunday (November 29, 2026) took a swipe at the Opposition, saying those “naraz fufas” (”sulking uncles”) unhappy with India’s achievements should listen to the songs of Bhupen Hazarika, so that “perhaps good sense will prevail upon them”.
+
+He was speaking at the closing ceremony of the birth centenary celebrations of the legendary Assamese icon in New Delhi’s Bharat Mandapam, where renowned singer Usha Mangeshkar was honoured with the first Bhupen Hazarika award. Delimitation Bill - key highlights https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece Though Mr.
+
+Modi did not name anyone, his remarks came amid a political tussle over the government’s proposed expansion of the Lok Sabha to up to 850 seats. Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill Government sources say they have an assurance of at least 371 votes in favour of the bill and are confident of its passage Modi meets BJP parliamentary panel ahead of tabling of Delimitation Bill storyline 1 He said despite their differences in language, cuisine and lifestyles, Indians share the resolve to build a Viksit Bharat or developed India.
+
+“Such things do not appeal to those who dream of power through discord, who view India in fragments, and who roam around like a sulking ‘naraz fufa’ over the nation’s achievements. I would say that such ‘naraz fufa’ should listen to Bhupen-da’s songs repeatedly; perhaps good sense will prevail upon them,” he said.
+
+The Prime Minister also cited a World Bank report to claim that 50 crore Indians had emerged from extreme poverty over the past five decades. INDIA bloc’s outreach fails, Stalin says DMK has no option but to support Delimitation Bill INDIA bloc’s outreach fails, Stalin says DMK has no option but to support Delimitation Bill The support of the DMK’s 22 Lok Sabha MPs and eight Rajya Sabha members, is crucial for the passage of the Bill INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill storyline 1 His remarks followed Congress leader Rahul Gandhi’s press conference on Saturday (November 28, 2026), where he accused the government of seeking a “blank cheque” to “rig the election” through the proposed delimitation exercise.
+
+Remembering Hazarika, who died in 2011 and was posthumously awarded the Bharat Ratna in 2019, Mr Modi said he was not only a great son of Assam but also a son-in-law of Gujarat, referring to the Gujarati origins of the late singer.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/pm-modi-takes-swipe-at-naraz-fufa-ahead-of-parliament-debate-on-delimitation-invokes-bhupen-das-songs/article71758629.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for PM Modi takes swipe at ‘naraz fufa’ ahead of Parliament debate on delimitation, invokes Bhupen-da’s songs.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 325,
+    title: `Amit Shah Watches Ramayana: अमित शाह को भी पसंद आई रामायण, पोती के साथ थिएटर में देखी फिल्म - AajTak`,
+    slug: `amit-shah-watches-ramayana-aajtak-2026`,
+    original_title: `Amit Shah Watches Ramayana: अमित शाह को भी पसंद आई रामायण, पोती के साथ थिएटर में देखी फिल्म - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:38:08Z`,
+    updated_at: `2026-11-30T03:38:08Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/home-minister-amit-shah-watches-ramayana-movie-in-ahmedabad-namit-malhotra-reveals-tmovj-dskc-2709846-2026-11-29`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0c244ab8daa-amit-shah-watches-ramayana-291033670.jpg`,
+    image_alt: `Amit Shah Watches Ramayana: अमित शाह को भी पसंद आई रामायण, पोती के साथ थिएटर में देखी फिल्म - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `फिल्म रामायण ग्लोबल बॉक्स ऑफिस पर इतिहास रच चुकी है. ये भारत की पहली फिल्म बनी, जिसने बिना चीन में रिलीज हुए  विदेशों में सबसे ज्यादा कमाई की. रामायण भारत की दूसरी सबसे कमाऊ फिल्म भी बन गई है. दंगल के बाद, इसका कलेक्शन 1800 करोड़ पार पहुंच `,
+    content: `फिल्म रामायण ग्लोबल बॉक्स ऑफिस पर इतिहास रच चुकी है. ये भारत की पहली फिल्म बनी, जिसने बिना चीन में रिलीज हुए  विदेशों में सबसे ज्यादा कमाई की. रामायण भारत की दूसरी सबसे कमाऊ फिल्म भी बन गई है. दंगल के बाद, इसका कलेक्शन 1800 करोड़ पार पहुंच चुका है और इसने धुरंधर 2-बाहुबली 2 को भी पीछे छोड़ा है.
+
+और पढ़ेंकैसे रामायण देखने पहुंचे अमित शाह?रामायण के प्रोड्यूसर नमित मल्होत्रा अपनी फिल्म की सफलता के बीच हाल ही में गृह मंत्री अमित शाह से भी मिले थे. इस मुलाकात ने कई लोगों का ध्यान अपनी ओर भी खींचा था. हाल ही में टाइम्स नाउ को दिए इंटरव्यू में प्रोड्यूसर ने अमित शाह के साथ हुई मुलाकात के बारे में बात की.
+
+इस दौरान उन्होंने बताया कि गृह मंत्री पहले ही थिएटर में फिल्म देख चुके थे. नमित ने बताया कि अमित शाह ने उनसे कहा कि उनकी पोती ने फिल्म देखने की काफी जिद की थी. इसी वजह से वो अहमदाबाद के एक थिएटर में फिल्म देखने पहुंचे थे.नमित ने अमित शाह के रिएक्शन के बारे में बताते हुए कहा- वो काफी खुश थे.
+
+उन्होंने फिल्म खुद थिएटर में देखी थी. उन्होंने बताया कि उनकी पोती ने फिल्म देखने की बहुत जिद की थी. इसी वजह से उन्होंने अहमदाबाद के थिएटर में जाकर फिल्म देखी. उन्हें फिल्म बहुत पसंद आई और उन्होंने इसे देखने का पूरा मजा लिया. Advertisement        कुछ दिन पहले मुलाकात पर क्या बोले थे अमित शाह?बता दें कि 26 नवंबर को रामायण की टीम ने दिल्ली में गृह मंत्री अमित शाह से मुलाकात की थी.
+
+इस दौरान प्रोड्यूसर नमित मल्होत्रा, डायरेक्टर नितेश तिवारी, एक्ट्रेस साई पल्लवी और एक्टर रणबीर कपूर मौजूद थे. टीम ने इस मुलाकात का वीडियो भी सोशल मीडिया पर शेयर किया था. इसके साथ उन्होंने लिखा था- रामायण की टीम के लिए गृह मंत्री श्री अमित शाह से मिलना सम्मान की बात है. फिल्म को देशभर और दुनिया के सिनेमाघरों में खूब प्यार मिल रहा है.&#039;रामायण&#039; फ़िल्म की टीम से नई दिल्ली में भेंट की।
+
+मर्यादा पुरुषोत्तम प्रभु श्री राम ने अपने जीवन से कर्तव्यपालन, त्याग व सत्यनिष्ठा के जो आदर्श स्थापित किए, उन्हें सिनेमा की आधुनिक तकनीक के माध्यम से नई पीढ़ी तक पहुँचाने के इस अभिनव प्रयास के लिए पूरी टीम को बधाई। https://t.co/I8pJTuzWm1— Amit Shah (@AmitShah) November 26, 2026वहीं, अमित शाह ने भी इस मुलाकात की तस्वीरें शेयर की थीं.
+
+उन्होंने फिल्म की पूरी टीम को बधाई देते हुए लिखा था- आज नई दिल्ली में फिल्म रामायण की टीम से मुलाकात हुई. भगवान राम ने अपने जीवन के जरिए कर्तव्य, त्याग और ईमानदारी की जो सीख दी, उसे आज की पीढ़ी तक आधुनिक सिनेमा के जरिए पहुंचाने की यह एक अच्छी कोशिश है. इस नए प्रयास के लिए पूरी टीम को बधाई.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/home-minister-amit-shah-watches-ramayana-movie-in-ahmedabad-namit-malhotra-reveals-tmovj-dskc-2709846-2026-11-29)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Amit Shah Watches Ramayana: अमित शाह को भी पसंद आई रामायण, पोती के साथ थिएटर में देखी फिल्म - AajTak`,
+    summary_hi: `फिल्म रामायण ग्लोबल बॉक्स ऑफिस पर इतिहास रच चुकी है. ये भारत की पहली फिल्म बनी, जिसने बिना चीन में रिलीज हुए  विदेशों में सबसे ज्यादा कमाई की. रामायण भारत की दूसरी सबसे कमाऊ फिल्म भी बन गई है. दंगल के बाद, इसका कलेक्शन 1800 करोड़ पार पहुंच `,
+    content_hi: `फिल्म रामायण ग्लोबल बॉक्स ऑफिस पर इतिहास रच चुकी है. ये भारत की पहली फिल्म बनी, जिसने बिना चीन में रिलीज हुए  विदेशों में सबसे ज्यादा कमाई की. रामायण भारत की दूसरी सबसे कमाऊ फिल्म भी बन गई है. दंगल के बाद, इसका कलेक्शन 1800 करोड़ पार पहुंच चुका है और इसने धुरंधर 2-बाहुबली 2 को भी पीछे छोड़ा है.
+
+और पढ़ेंकैसे रामायण देखने पहुंचे अमित शाह?रामायण के प्रोड्यूसर नमित मल्होत्रा अपनी फिल्म की सफलता के बीच हाल ही में गृह मंत्री अमित शाह से भी मिले थे. इस मुलाकात ने कई लोगों का ध्यान अपनी ओर भी खींचा था. हाल ही में टाइम्स नाउ को दिए इंटरव्यू में प्रोड्यूसर ने अमित शाह के साथ हुई मुलाकात के बारे में बात की.
+
+इस दौरान उन्होंने बताया कि गृह मंत्री पहले ही थिएटर में फिल्म देख चुके थे. नमित ने बताया कि अमित शाह ने उनसे कहा कि उनकी पोती ने फिल्म देखने की काफी जिद की थी. इसी वजह से वो अहमदाबाद के एक थिएटर में फिल्म देखने पहुंचे थे.नमित ने अमित शाह के रिएक्शन के बारे में बताते हुए कहा- वो काफी खुश थे.
+
+उन्होंने फिल्म खुद थिएटर में देखी थी. उन्होंने बताया कि उनकी पोती ने फिल्म देखने की बहुत जिद की थी. इसी वजह से उन्होंने अहमदाबाद के थिएटर में जाकर फिल्म देखी. उन्हें फिल्म बहुत पसंद आई और उन्होंने इसे देखने का पूरा मजा लिया. Advertisement        कुछ दिन पहले मुलाकात पर क्या बोले थे अमित शाह?बता दें कि 26 नवंबर को रामायण की टीम ने दिल्ली में गृह मंत्री अमित शाह से मुलाकात की थी.
+
+इस दौरान प्रोड्यूसर नमित मल्होत्रा, डायरेक्टर नितेश तिवारी, एक्ट्रेस साई पल्लवी और एक्टर रणबीर कपूर मौजूद थे. टीम ने इस मुलाकात का वीडियो भी सोशल मीडिया पर शेयर किया था. इसके साथ उन्होंने लिखा था- रामायण की टीम के लिए गृह मंत्री श्री अमित शाह से मिलना सम्मान की बात है. फिल्म को देशभर और दुनिया के सिनेमाघरों में खूब प्यार मिल रहा है.&#039;रामायण&#039; फ़िल्म की टीम से नई दिल्ली में भेंट की।
+
+मर्यादा पुरुषोत्तम प्रभु श्री राम ने अपने जीवन से कर्तव्यपालन, त्याग व सत्यनिष्ठा के जो आदर्श स्थापित किए, उन्हें सिनेमा की आधुनिक तकनीक के माध्यम से नई पीढ़ी तक पहुँचाने के इस अभिनव प्रयास के लिए पूरी टीम को बधाई। https://t.co/I8pJTuzWm1— Amit Shah (@AmitShah) November 26, 2026वहीं, अमित शाह ने भी इस मुलाकात की तस्वीरें शेयर की थीं.
+
+उन्होंने फिल्म की पूरी टीम को बधाई देते हुए लिखा था- आज नई दिल्ली में फिल्म रामायण की टीम से मुलाकात हुई. भगवान राम ने अपने जीवन के जरिए कर्तव्य, त्याग और ईमानदारी की जो सीख दी, उसे आज की पीढ़ी तक आधुनिक सिनेमा के जरिए पहुंचाने की यह एक अच्छी कोशिश है. इस नए प्रयास के लिए पूरी टीम को बधाई.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/home-minister-amit-shah-watches-ramayana-movie-in-ahmedabad-namit-malhotra-reveals-tmovj-dskc-2709846-2026-11-29)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Amit Shah Watches Ramayana: अमित शाह को भी पसंद आई रामायण, पोती के साथ थिएटर में देखी फिल्म - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 326,
+    title: `Amit Shah Meets 'Ramayana' Team to Celebrate Film's Global Impact - India News Network`,
+    slug: `amit-shah-meets-ramayana-team-to-celebrate-films-global-impact-india-n-2026`,
+    original_title: `Amit Shah Meets 'Ramayana' Team to Celebrate Film's Global Impact - India News Network`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:38:12Z`,
+    updated_at: `2026-11-30T03:38:12Z`,
+    source_name: `India News Network`,
+    source_url: `https://www.indianewsnetwork.com/en/amit-shah-meets-ramayana-team-celebrate-film-global-impact-20261126`,
+    source_courtesy: `Source: India News Network`,
+    image_url: `/images/articles/amit-shah-meets-ramayana-team-to-celebrate-films-global-impact-india-n-2026.webp`,
+    image_alt: `Amit Shah Meets 'Ramayana' Team to Celebrate Film's Global Impact - India News Network`,
+    image_courtesy: `Image: India News Network (External Source Attribution)`,
+    image_photographer: `India News Network`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Indian Home Minister Amit Shah recently held a meeting with the creators of the animated film 'Ramayana', applauding their efforts in achieving significant international recognition. The film, rooted in the ancient Indian epic, has garnered`,
+    content: `Indian Home Minister Amit Shah recently held a meeting with the creators of the animated film 'Ramayana', applauding their efforts in achieving significant international recognition. The film, rooted in the ancient Indian epic, has garnered attention not only within India but also on global platforms.
+
+During the meeting, Amit Shah expressed pride in the film's success and reiterated the importance of cultural narratives in strengthening connections across diverse audiences. He highlighted how such cinematic efforts contribute to promoting India's rich heritage and storytelling legacy on an international scale.
+
+The 'Ramayana', representing a pivotal aspect of Indian folklore, has resonated with audiences worldwide, showcasing universal themes of duty, righteousness, and virtue. The film's production team shared insights regarding the creative process and the challenges faced while bringing this iconic story to life.
+
+Amit Shah encouraged the team to continue their efforts in creating engaging content that encapsulates the spirit of Indian culture. His remarks underscored the government's support for initiatives that seek to amplify Indian stories on various platforms, thus fostering a greater understanding of India's cultural diversity.
+
+The reception of 'Ramayana' has sparked discussions about the potential for further cultural exchanges in the film industry, paving the way for future projects that could further enhance India's presence in global cinema. This meeting emphasizes the ongoing trend of Indian filmmakers exploring narratives that appeal to international audiences while remaining true to their roots.
+
+---
+
+**Original Source:** [India News Network](https://www.indianewsnetwork.com/en/amit-shah-meets-ramayana-team-celebrate-film-global-impact-20261126)`,
+    title_en: `Amit Shah Meets 'Ramayana' Team to Celebrate Film's Global Impact - India News Network`,
+    summary_en: `Indian Home Minister Amit Shah recently held a meeting with the creators of the animated film 'Ramayana', applauding their efforts in achieving significant international recognition. The film, rooted in the ancient Indian epic, has garnered`,
+    content_en: `Indian Home Minister Amit Shah recently held a meeting with the creators of the animated film 'Ramayana', applauding their efforts in achieving significant international recognition. The film, rooted in the ancient Indian epic, has garnered attention not only within India but also on global platforms.
+
+During the meeting, Amit Shah expressed pride in the film's success and reiterated the importance of cultural narratives in strengthening connections across diverse audiences. He highlighted how such cinematic efforts contribute to promoting India's rich heritage and storytelling legacy on an international scale.
+
+The 'Ramayana', representing a pivotal aspect of Indian folklore, has resonated with audiences worldwide, showcasing universal themes of duty, righteousness, and virtue. The film's production team shared insights regarding the creative process and the challenges faced while bringing this iconic story to life.
+
+Amit Shah encouraged the team to continue their efforts in creating engaging content that encapsulates the spirit of Indian culture. His remarks underscored the government's support for initiatives that seek to amplify Indian stories on various platforms, thus fostering a greater understanding of India's cultural diversity.
+
+The reception of 'Ramayana' has sparked discussions about the potential for further cultural exchanges in the film industry, paving the way for future projects that could further enhance India's presence in global cinema. This meeting emphasizes the ongoing trend of Indian filmmakers exploring narratives that appeal to international audiences while remaining true to their roots.
+
+---
+
+**Original Source:** [India News Network](https://www.indianewsnetwork.com/en/amit-shah-meets-ramayana-team-celebrate-film-global-impact-20261126)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to India News Network.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Amit Shah Meets 'Ramayana' Team to Celebrate Film's Global Impact - India News Network.`,
+    primary_source: `India News Network`,
+  },
+  {
+    id: 327,
+    title: `रामायण ने 25वें दिन दिखाया दम, चौथे रविवार कमाई में बनाया नया रिकॉर्ड, धुरंधर 2 और स्त्री 2 को दी मात - Navbharat Live`,
+    slug: `25-2-2-navbharat-live-2026`,
+    original_title: `रामायण ने 25वें दिन दिखाया दम, चौथे रविवार कमाई में बनाया नया रिकॉर्ड, धुरंधर 2 और स्त्री 2 को दी मात - Navbharat Live`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T03:38:14Z`,
+    updated_at: `2026-11-30T03:38:14Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/entertainment/ramayana-day-25-box-office-collection-fourthd-sunday-dhurandhar-2-suj05`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/25-2-2-navbharat-live-2026.jpg`,
+    image_alt: `रामायण ने 25वें दिन दिखाया दम, चौथे रविवार कमाई में बनाया नया रिकॉर्ड, धुरंधर 2 और स्त्री 2 को दी मात - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Highlights'रामायण' ने 25वें दिन रात 10:30 बजे तक 17.70 करोड़ रुपये की कमाई की।चौथे रविवार की कमाई में 'रामायण' ने 'धुरंधर 2' और 'पुष्पा 2' को पीछे छोड़ दिया।फिल्म ने 24 दिनों में दुनियाभर में 1,814.55 करोड़ रुपये का कारोबार किया।.Ramayana B`,
+    content: `Highlights'रामायण' ने 25वें दिन रात 10:30 बजे तक 17.70 करोड़ रुपये की कमाई की।चौथे रविवार की कमाई में 'रामायण' ने 'धुरंधर 2' और 'पुष्पा 2' को पीछे छोड़ दिया।फिल्म ने 24 दिनों में दुनियाभर में 1,814.55 करोड़ रुपये का कारोबार किया।.Ramayana Box Office Collection Day 25: रणबीर कपूर और साई पल्लवी स्टारर फिल्म 'रामायण' बॉक्स ऑफिस पर लगातार शानदार प्रदर्शन कर रही है।
+
+रिलीज के 25 दिन बाद भी फिल्म की कमाई की रफ्तार थमने का नाम नहीं ले रही है। भारत से लेकर नॉर्थ अमेरिका और दुनियाभर में फिल्म को दर्शकों का जबरदस्त रिस्पॉन्स मिल रहा है। यही वजह है कि फिल्म एक के बाद एक नए रिकॉर्ड अपने नाम कर रही है। फिल्म रामायण ने चौथे रविवार की कमाई के मामले में भी बड़ी उपलब्धि हासिल कर ली है।
+
+फिल्म ने इस दिन डबल डिजिट में कारोबार करते हुए कई बड़ी फिल्मों को पीछे छोड़ दिया है। सैकनिल्क के मुताबिक, 'रामायण' ने रिलीज के 25वें दिन यानी चौथे रविवार को रात 10:30 बजे तक 17.70 करोड़ रुपये का कारोबार कर लिया है। इस दौरान फिल्म की ऑक्यूपेंसी 42 प्रतिशत दर्ज की गई। फिल्म का कुल इंडिया नेट कलेक्शन 1,032.90 करोड़ रुपये तक पहुंच गया है।.रामायण की कमाई रणबीर कपूर की रामायण ने चौथे शनिवार को भी शानदार उछाल दर्ज किया था।
+
+सैकनिल्क के अनुसार, 24वें दिन फिल्म की कमाई में 73.4 प्रतिशत की बढ़ोतरी हुई और इसने 14.65 करोड़ रुपये कमाए। वहीं, चौथे शुक्रवार यानी 23वें दिन फिल्म का कलेक्शन 8.45 करोड़ रुपये रहा था। ऐसे में रविवार को एक बार फिर फिल्म की कमाई में जबरदस्त बढ़ोतरी देखने को मिली।.Bigg Boss 20 Latest Episode: लव गिल हुईं घर से बेघर, स्काउट की घटिया बातों पर सलमान खान ने लगाई जमकर क्लास.चौथे रविवार की कमाई में इन फिल्मों को छोड़ा पीछे'रामायण' ने चौथे रविवार को 17.70 करोड़ रुपये कमाकर कई बड़ी फिल्मों के रिकॉर्ड पीछे छोड़ दिए हैं।
+
+इस लिस्ट में धुरंधर 2, पुष्पा 2 और स्त्री 2 जैसी फिल्मों के नाम शामिल हैं। चौथे रविवार के कलेक्शन के मामले में धुरंधर 2 ने 14 करोड़ रुपये, पुष्पा 2 ने 12.25 करोड़ रुपये और स्त्री 2 ने 11 करोड़ रुपये की कमाई की थी। वहीं, धुरंधर ने 10.50 करोड़, जवान ने 9.12 करोड़, केजीएफ 2 ने 6.25 करोड़ और हनुमान अंश ने 5.50 करोड़ रुपये का कारोबार किया था।.वर्ल्डवाइड कमाई में भी बनाया बड़ा रिकॉर्डभारत में शानदार कमाई के साथ 'रामायण' ने दुनियाभर में भी अपनी मजबूत पकड़ बनाई है।
+
+सैकनिल्क के मुताबिक, फिल्म ने 24 दिनों में वर्ल्डवाइड 1,814.55 करोड़ रुपये का कारोबार किया था। इसके साथ ही फिल्म दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है। इसने 'धुरंधर 2' के 1,813 करोड़ रुपये के वर्ल्डवाइड कलेक्शन को पीछे छोड़ दिया है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ramayana-day-25-box-office-collection-fourthd-sunday-dhurandhar-2-suj05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `रामायण ने 25वें दिन दिखाया दम, चौथे रविवार कमाई में बनाया नया रिकॉर्ड, धुरंधर 2 और स्त्री 2 को दी मात - Navbharat Live`,
+    summary_hi: `Highlights'रामायण' ने 25वें दिन रात 10:30 बजे तक 17.70 करोड़ रुपये की कमाई की।चौथे रविवार की कमाई में 'रामायण' ने 'धुरंधर 2' और 'पुष्पा 2' को पीछे छोड़ दिया।फिल्म ने 24 दिनों में दुनियाभर में 1,814.55 करोड़ रुपये का कारोबार किया।.Ramayana B`,
+    content_hi: `Highlights'रामायण' ने 25वें दिन रात 10:30 बजे तक 17.70 करोड़ रुपये की कमाई की।चौथे रविवार की कमाई में 'रामायण' ने 'धुरंधर 2' और 'पुष्पा 2' को पीछे छोड़ दिया।फिल्म ने 24 दिनों में दुनियाभर में 1,814.55 करोड़ रुपये का कारोबार किया।.Ramayana Box Office Collection Day 25: रणबीर कपूर और साई पल्लवी स्टारर फिल्म 'रामायण' बॉक्स ऑफिस पर लगातार शानदार प्रदर्शन कर रही है।
+
+रिलीज के 25 दिन बाद भी फिल्म की कमाई की रफ्तार थमने का नाम नहीं ले रही है। भारत से लेकर नॉर्थ अमेरिका और दुनियाभर में फिल्म को दर्शकों का जबरदस्त रिस्पॉन्स मिल रहा है। यही वजह है कि फिल्म एक के बाद एक नए रिकॉर्ड अपने नाम कर रही है। फिल्म रामायण ने चौथे रविवार की कमाई के मामले में भी बड़ी उपलब्धि हासिल कर ली है।
+
+फिल्म ने इस दिन डबल डिजिट में कारोबार करते हुए कई बड़ी फिल्मों को पीछे छोड़ दिया है। सैकनिल्क के मुताबिक, 'रामायण' ने रिलीज के 25वें दिन यानी चौथे रविवार को रात 10:30 बजे तक 17.70 करोड़ रुपये का कारोबार कर लिया है। इस दौरान फिल्म की ऑक्यूपेंसी 42 प्रतिशत दर्ज की गई। फिल्म का कुल इंडिया नेट कलेक्शन 1,032.90 करोड़ रुपये तक पहुंच गया है।.रामायण की कमाई रणबीर कपूर की रामायण ने चौथे शनिवार को भी शानदार उछाल दर्ज किया था।
+
+सैकनिल्क के अनुसार, 24वें दिन फिल्म की कमाई में 73.4 प्रतिशत की बढ़ोतरी हुई और इसने 14.65 करोड़ रुपये कमाए। वहीं, चौथे शुक्रवार यानी 23वें दिन फिल्म का कलेक्शन 8.45 करोड़ रुपये रहा था। ऐसे में रविवार को एक बार फिर फिल्म की कमाई में जबरदस्त बढ़ोतरी देखने को मिली।.Bigg Boss 20 Latest Episode: लव गिल हुईं घर से बेघर, स्काउट की घटिया बातों पर सलमान खान ने लगाई जमकर क्लास.चौथे रविवार की कमाई में इन फिल्मों को छोड़ा पीछे'रामायण' ने चौथे रविवार को 17.70 करोड़ रुपये कमाकर कई बड़ी फिल्मों के रिकॉर्ड पीछे छोड़ दिए हैं।
+
+इस लिस्ट में धुरंधर 2, पुष्पा 2 और स्त्री 2 जैसी फिल्मों के नाम शामिल हैं। चौथे रविवार के कलेक्शन के मामले में धुरंधर 2 ने 14 करोड़ रुपये, पुष्पा 2 ने 12.25 करोड़ रुपये और स्त्री 2 ने 11 करोड़ रुपये की कमाई की थी। वहीं, धुरंधर ने 10.50 करोड़, जवान ने 9.12 करोड़, केजीएफ 2 ने 6.25 करोड़ और हनुमान अंश ने 5.50 करोड़ रुपये का कारोबार किया था।.वर्ल्डवाइड कमाई में भी बनाया बड़ा रिकॉर्डभारत में शानदार कमाई के साथ 'रामायण' ने दुनियाभर में भी अपनी मजबूत पकड़ बनाई है।
+
+सैकनिल्क के मुताबिक, फिल्म ने 24 दिनों में वर्ल्डवाइड 1,814.55 करोड़ रुपये का कारोबार किया था। इसके साथ ही फिल्म दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है। इसने 'धुरंधर 2' के 1,813 करोड़ रुपये के वर्ल्डवाइड कलेक्शन को पीछे छोड़ दिया है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ramayana-day-25-box-office-collection-fourthd-sunday-dhurandhar-2-suj05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक रामायण ने 25वें दिन दिखाया दम, चौथे रविवार कमाई में बनाया नया रिकॉर्ड, धुरंधर 2 और स्त्री 2 को दी मात - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+{
     id: 310,
     title: `Madushka and last-wicket pair hand Sri Lanka A title after see-saw final`,
     slug: `madushka-and-last-wicket-pair-hand-sri-lanka-a-title-after-see-sa-2026`,
