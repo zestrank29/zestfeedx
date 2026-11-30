@@ -30,7 +30,1767 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 380,
+    title: `Rahul, Padikkal lead India's fight to keep win alive`,
+    slug: `rahul-padikkal-lead-indias-fight-to-keep-win-alive-2026`,
+    original_title: `Rahul, Padikkal lead India's fight to keep win alive`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:20Z`,
+    updated_at: `2026-11-30T15:57:20Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564722.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Rahul, Padikkal lead India's fight to keep win alive`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Going into the final day, New Zealand need nine wickets for a series win, India 303 runs in 90 overs`,
+    content: `Going into the final day, New Zealand need nine wickets for a series win, India 303 runs in 90 overs
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564722.html?ex_cid=OTC-RSS)`,
+    title_en: `Rahul, Padikkal lead India's fight to keep win alive`,
+    summary_en: `Going into the final day, New Zealand need nine wickets for a series win, India 303 runs in 90 overs`,
+    content_en: `Going into the final day, New Zealand need nine wickets for a series win, India 303 runs in 90 overs
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564722.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-india-vs-new-zealand-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-11-30 21:27:20 IST`,
+    detected_at: `2026-11-30T15:57:20Z`,
+    verified_at: `2026-11-30T15:57:20Z`,
+    approved_at: `2026-11-30T15:57:20Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Rahul, Padikkal lead India's fight to keep win alive.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 381,
+    title: `Dottin returns to West Indies squad for Pakistan series`,
+    slug: `dottin-returns-to-west-indies-squad-for-pakistan-series-2026`,
+    original_title: `Dottin returns to West Indies squad for Pakistan series`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:20Z`,
+    updated_at: `2026-11-30T15:57:20Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564154.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Dottin returns to West Indies squad for Pakistan series`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Dottin's inclusion and the absence of Ashmini Munisar because of injury was the only change to the ODI and T20I side`,
+    content: `Dottin's inclusion and the absence of Ashmini Munisar because of injury was the only change to the ODI and T20I side
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564154.html?ex_cid=OTC-RSS)`,
+    title_en: `Dottin returns to West Indies squad for Pakistan series`,
+    summary_en: `Dottin's inclusion and the absence of Ashmini Munisar because of injury was the only change to the ODI and T20I side`,
+    content_en: `Dottin's inclusion and the absence of Ashmini Munisar because of injury was the only change to the ODI and T20I side
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564154.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-pakistan-vs-west-indies-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Official Squad Announcement`,
+    score_verified_at: `2026-11-30 21:27:20 IST`,
+    detected_at: `2026-11-30T15:57:20Z`,
+    verified_at: `2026-11-30T15:57:20Z`,
+    approved_at: `2026-11-30T15:57:20Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Dottin returns to West Indies squad for Pakistan series.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 364,
+    title: `ICMR develops test to detect lesser-known type of HIV - The Indian Express`,
+    slug: `icmr-develops-test-to-detect-lesser-known-type-of-hiv-the-indian-expre-2026`,
+    original_title: `ICMR develops test to detect lesser-known type of HIV - The Indian Express`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:56:43Z`,
+    updated_at: `2026-11-30T15:56:43Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://indianexpress.com/article/health-wellness/icmr-nitvar-develops-affordable-dna-pcr-test-hiv-2-diagnosis-10984857/`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/icmr-develops-test-to-detect-lesser-known-type-of-hiv-the-indian-expre-2026.webp`,
+    image_alt: `ICMR develops test to detect lesser-known type of HIV - The Indian Express`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Although HIV-1 is responsible for most AIDS (Acquired Immunodeficiency Syndrome) cases worldwide, HIV-2 remains an important cause of infection. First identified in West Africa, HIV-2 has since spread to other regions of Africa, Europe, Ind`,
+    content: `Although HIV-1 is responsible for most AIDS (Acquired Immunodeficiency Syndrome) cases worldwide, HIV-2 remains an important cause of infection. First identified in West Africa, HIV-2 has since spread to other regions of Africa, Europe, India and the United States. However, tests designed for HIV-1 can miss out on detecting HIV-2.
+
+Accurate diagnosis of HIV-2 is important especially in persons at risk of infection or those with unclear HIV test results. To address this diagnostic gap, the Pune-headquartered ICMR (Indian Council of Medical Research-NITVAR (National Institute of Translational Virology and AIDS) has developed a specific DNA-based PCR test for the diagnosis of HIV-2.
+
+On the occasion of World AIDS Day (December 1) Dr Sheela Godbole, Director, ICMR-NITVAR told The Indian Express that this test uses a simple whole blood sample and offers high sensitivity and specificity, without cross-reacting with HIV-1. The technology has been transferred to two Indian biotechnology firms for further development and wider availability.
+
+“High sensitivity is very important for HIV-2 diagnosis because the amount of virus in the blood is often very low and undetectable and can lead to false-negative results,” Dr Godbole explained. “This cost-effective innovation offers an affordable alternative to expensive commercial Western Blot testing.
+
+Simple, reliable and scalable, this technology has the potential to strengthen routine HIV-2 diagnosis and support India's National AIDS Control Programme,” Dr Godbole added. An estimated 1–2 million individuals worldwide are believed to be living with HIV-2 infection, with the majority of cases concentrated in West Africa.
+
+However, according to Dr Godbole, the true global burden remains poorly defined, largely owing to the lack of dedicated HIV-2 epidemiological surveillance and systematic reporting mechanisms. In India, while HIV-1 is the predominant type, HIV-2 infections, though less common, remain an important diagnostic concern.
+
+The actual burden of HIV-2 is not well established because the national surveillance system does not report the total number of confirmed HIV-2 cases separately from HIV-1. There are sporadic cases of HIV-2 infections in different parts of India, but epidemiological information remains limited.
+
+Regional studies in India have reported the HIV-2 seropositivity ranging from 0.03 % to 0.35%. However, because these studies have small sample sizes and are regional, the findings cannot be extrapolated to the national population. India has established a national HIV-2 testing and referral network under the National AIDS Control Programme.
+
+But several challenges persist, including diagnosis of dual infections, molecular confirmation, availability of standardized HIV-2-specific viral load assays for monitoring of treatment response. The test, developed by Dr Swarali Kurle, senior scientist at ICMR-NITVAR, will be particularly useful for people suspected of having HIV-2, especially when existing HIV test results are unclear or when a person may be infected with both HIV-1 and HIV-2.
+
+It can also help doctors identify HIV-2 infection in people living with HIV who are unwell or whose condition is not improving despite taking medicines, even when tests show very low or undetectable levels of HIV-1 in their blood. “The test is meant for specific cases where HIV-2 infection is suspected, and not as a routine screening test for all people at high risk of HIV,” said Dr Ashwini Shete, scientist at ICMR-NITVAR.
+
+Dr Godbole said transferring the technology to biotechnology companies would help make the test more widely available across India. At present, 14 referral laboratories under the National AIDS Control Programme facilitate HIV-2 testing. The new test is expected to strengthen their ability to detect the infection.
+
+“Our next step will be to develop a test that can measure the amount of virus in the blood and help doctors understand how well medicines are working,” she said.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://indianexpress.com/article/health-wellness/icmr-nitvar-develops-affordable-dna-pcr-test-hiv-2-diagnosis-10984857/)`,
+    title_en: `ICMR develops test to detect lesser-known type of HIV - The Indian Express`,
+    summary_en: `Although HIV-1 is responsible for most AIDS (Acquired Immunodeficiency Syndrome) cases worldwide, HIV-2 remains an important cause of infection. First identified in West Africa, HIV-2 has since spread to other regions of Africa, Europe, Ind`,
+    content_en: `Although HIV-1 is responsible for most AIDS (Acquired Immunodeficiency Syndrome) cases worldwide, HIV-2 remains an important cause of infection. First identified in West Africa, HIV-2 has since spread to other regions of Africa, Europe, India and the United States. However, tests designed for HIV-1 can miss out on detecting HIV-2.
+
+Accurate diagnosis of HIV-2 is important especially in persons at risk of infection or those with unclear HIV test results. To address this diagnostic gap, the Pune-headquartered ICMR (Indian Council of Medical Research-NITVAR (National Institute of Translational Virology and AIDS) has developed a specific DNA-based PCR test for the diagnosis of HIV-2.
+
+On the occasion of World AIDS Day (December 1) Dr Sheela Godbole, Director, ICMR-NITVAR told The Indian Express that this test uses a simple whole blood sample and offers high sensitivity and specificity, without cross-reacting with HIV-1. The technology has been transferred to two Indian biotechnology firms for further development and wider availability.
+
+“High sensitivity is very important for HIV-2 diagnosis because the amount of virus in the blood is often very low and undetectable and can lead to false-negative results,” Dr Godbole explained. “This cost-effective innovation offers an affordable alternative to expensive commercial Western Blot testing.
+
+Simple, reliable and scalable, this technology has the potential to strengthen routine HIV-2 diagnosis and support India's National AIDS Control Programme,” Dr Godbole added. An estimated 1–2 million individuals worldwide are believed to be living with HIV-2 infection, with the majority of cases concentrated in West Africa.
+
+However, according to Dr Godbole, the true global burden remains poorly defined, largely owing to the lack of dedicated HIV-2 epidemiological surveillance and systematic reporting mechanisms. In India, while HIV-1 is the predominant type, HIV-2 infections, though less common, remain an important diagnostic concern.
+
+The actual burden of HIV-2 is not well established because the national surveillance system does not report the total number of confirmed HIV-2 cases separately from HIV-1. There are sporadic cases of HIV-2 infections in different parts of India, but epidemiological information remains limited.
+
+Regional studies in India have reported the HIV-2 seropositivity ranging from 0.03 % to 0.35%. However, because these studies have small sample sizes and are regional, the findings cannot be extrapolated to the national population. India has established a national HIV-2 testing and referral network under the National AIDS Control Programme.
+
+But several challenges persist, including diagnosis of dual infections, molecular confirmation, availability of standardized HIV-2-specific viral load assays for monitoring of treatment response. The test, developed by Dr Swarali Kurle, senior scientist at ICMR-NITVAR, will be particularly useful for people suspected of having HIV-2, especially when existing HIV test results are unclear or when a person may be infected with both HIV-1 and HIV-2.
+
+It can also help doctors identify HIV-2 infection in people living with HIV who are unwell or whose condition is not improving despite taking medicines, even when tests show very low or undetectable levels of HIV-1 in their blood. “The test is meant for specific cases where HIV-2 infection is suspected, and not as a routine screening test for all people at high risk of HIV,” said Dr Ashwini Shete, scientist at ICMR-NITVAR.
+
+Dr Godbole said transferring the technology to biotechnology companies would help make the test more widely available across India. At present, 14 referral laboratories under the National AIDS Control Programme facilitate HIV-2 testing. The new test is expected to strengthen their ability to detect the infection.
+
+“Our next step will be to develop a test that can measure the amount of virus in the blood and help doctors understand how well medicines are working,” she said.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://indianexpress.com/article/health-wellness/icmr-nitvar-develops-affordable-dna-pcr-test-hiv-2-diagnosis-10984857/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR develops test to detect lesser-known type of HIV - The Indian Express.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 365,
+    title: `World AIDS Day 2026: क्या HIV मरीज सेक्स कर सकते हैं? जानें डॉक्टर से जरूरी सावधानियां - Onlymyhealth`,
+    slug: `world-aids-day-2026-hiv-onlymyhealth-2026`,
+    original_title: `World AIDS Day 2026: क्या HIV मरीज सेक्स कर सकते हैं? जानें डॉक्टर से जरूरी सावधानियां - Onlymyhealth`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:56:46Z`,
+    updated_at: `2026-11-30T15:56:46Z`,
+    source_name: `Onlymyhealth`,
+    source_url: `https://www.onlymyhealth.com/hindi/can-hiv-patients-have-safe-sex-expert-advice-and-precautions-12977852219`,
+    source_courtesy: `Source: Onlymyhealth`,
+    image_url: `/images/articles/world-aids-day-2026-hiv-onlymyhealth-2026.webp`,
+    image_alt: `World AIDS Day 2026: क्या HIV मरीज सेक्स कर सकते हैं? जानें डॉक्टर से जरूरी सावधानियां - Onlymyhealth`,
+    image_courtesy: `Image: Onlymyhealth (External Source Attribution)`,
+    image_photographer: `Onlymyhealth`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `HIV एक गंभीर स्वास्थ्य समस्या है। इसमें इम्यूनिटी इतनी कमजोर हो जाती है कि जरा सी बीमारी भी HIV के मरीज के लिए जानलेवा हो सकती है। हालांकि, डाॅक्टर बार-बार यह सलाह देते हैं कि प्राॅपर ट्रीटमेंट और अच्छी जीवनशैली की मदद से HIV के मरीज स्वस्थ`,
+    content: `HIV एक गंभीर स्वास्थ्य समस्या है। इसमें इम्यूनिटी इतनी कमजोर हो जाती है कि जरा सी बीमारी भी HIV के मरीज के लिए जानलेवा हो सकती है। हालांकि, डाॅक्टर बार-बार यह सलाह देते हैं कि प्राॅपर ट्रीटमेंट और अच्छी जीवनशैली की मदद से HIV के मरीज स्वस्थ और लंबी जिदंगी जा सकते हैं। बहरहाल, HIV मरीजों के मन में अक्सर यह सवाल भी उठता है कि क्या वे यौन संबंध बना सकते हैं? ज्यादातर लोगों का यही मानना है कि HIV मरीज सेक्शुअल रिलेशनशिप नहीं बना सकते हैं।
+
+इस संबंध में नवी मुंबई स्थित मेडिकवर अस्पताल के यूरोलॉजिस्ट, एंड्रोलॉजिस्ट और सेक्सोलॉजिस्ट डॉ. विजय दहिफले कहते हैं, "HIV मरीज सुरक्षित और संतुष्ट सेक्स लाइफ जी सकते हैं। प्रभावी HIV लेने से जब शरीर में वायरस अनडिटेक्टेबल स्तर पर आ जाता है, तो ऐसे में यौन संबंध के जरिए पार्टनर तक यह वायरस नहीं फैलता है। हालांकि, HIV मरीजों को अन्य एसटीआई और अनचाही प्रेग्नेंसी से बचाव के लिए सावधानी पूर्वक यौन संबंध बनाना चाहिए।"
+
+### क्या HIV मरीज के लिए सेक्स करना सेफ है?
+
+2012 में The Pan African Medical Journal में प्रकाशित अध्ययन ऐसे लोगों पर किया गया था, जिन्हें HIV था। इस अध्ययन के जरिए जाना गया कि क्या वे स्वस्थ यौन संबंध बना सकते हैं? अध्ययन के निष्कर्ष के अनुसार, 61.5% ऐसे प्रतिभागी रहे, जो कंडोम के उपयोग के साथ अपने पार्टनर के साथ नियमित रूप सेक्स करते थे और उनकी सेक्शुअल लाइफ भी संतुष्ट थी। हालांकि, स्वस्थ पार्टनर की यह जिम्मेदारी हो जाती है कि अपने HIV पार्टनर के साथ जब भी यौन संबंध बनाएं, हमेशा कंडोम का उपयोग करें। इससे अन्य यौन संचारित रोगों से बचने की संभावना बढ़ जाती है।
+
+इसे भी पढ़ें: HIV और AIDS में क्या अंतर है? डॉक्टर से समझें इनके बीच मुख्य अंतर
+
+### सेक्स करने से पहले बरतें जरूरी सावधानी
+
+CDC की मानें, तो अगर कोई HIV से संक्रमित किसी व्यक्ति के साथ बिना सुरक्षा यानी कंडोम या HIV से बचाव की दवा के एनल या वजाइनल सेक्स करता है, तो इससे स्वस्थ व्यक्ति को HIV हो सकता है। इसका मतलब है कि स्वस्थ पार्टनर को बिना सेफ्टी और सावधानी के HIV ग्रसित पार्टनर से यौन संबंध नहीं बनाना चाहिए। इस संबंध में डॉ. विजय दहिफले सलाह देते हैं, "बिना कंडोम के HIV मरीजों को सेक्स नहीं करना चाहिए। यह उनके निजी स्वास्थ्य के लिए भी हानिकारक हो सकता है।"
+
+इसे भी पढ़ें: 7 किस्म के सेक्शुअली ट्रांसमिटेड इंफेक्शन से जुड़े मिथक जिन पर लोग आज भी करते हैं यकीन, डॉक्टर से जानें इनकी सच्चाई
+
+ऐसा नहीं है कि HIV मरीज स्वस्थ और संतुष्टि प्राप्त करने वाला सेक्स नहीं कर सकते हैं। हालांकि, इस संबंध में सावधानी बरतना बहुत जरूरी है। इसके साथ ही, मरीज को समय-समय अपर अपनी जांच करानी चाहिए और अपने स्वस्थ सेक्शुअल पार्टनर को भी इसके लिए प्रेरित करना चाहिए। हां, अगर इस संबंध में कोई विशेष जानकारी चाहिए हो, तो सीधे डाॅक्टर से मिलें और समस्या बताएं।
+
+### क्या ओरल सेक्स (Oral Sex) के जरिए भी HIV फैलने का खतरा रहता है?
+
+### क्या HIV पॉजिटिव दंपत्ति सुरक्षित रूप से संतान पैदा कर सकते हैं?
+
+इस जानकारी की सटीकता, समयबद्धता और वास्तविकता सुनिश्चित करने का हर सम्भव प्रयास किया गया है हालांकि इसकी नैतिक जि़म्मेदारी ओन्लीमायहेल्थ डॉट कॉम की नहीं है। हमारा आपसे विनम्र निवेदन है कि किसी भी उपाय को आजमाने से पहले अपने चिकित्सक से अवश्य संपर्क करें। हमारा उद्देश्य आपको जानकारी मुहैया कराना मात्र है।
+
+मीरा टैगोर 2009 से पत्रकारिता में सक्रिय हैं और पिछले 5 वर्षों से विशेष रूप से हेल्थ जर्नलिज्म पर काम कर रही हैं। फिलहाल वह OnlyMyHealthमें सीनियर सब एडिटर के तौर पर कार्यरत हैं।
+वह महिला स्वास्थ्य और यौन स्वास्थ्य जैसे संवेदनशील विषयों पर लिखती हैं और इनसे जुड़ी जानकारी को प्रमाणित स्रोतों और रिसर्च के आधार पर सटीक और सरल भाषा में पाठकों तक पहुंचाने की कोशिश करती हैं। जिन विषयों में मेडिकल पुष्टि जरूरी होती है, उन्हें प्रकाशित होने से पहले डॉक्टरों द्वारा रिव्यू किया जाता है।
+उन्होंने अपने करियर की शुरुआत प्रिंट मीडिया से की थी और OnlyMyHealth से पहले Image Reflection Centre, Haribhoomi और MyUpchar के साथ काम कर चुकी हैं।
+
+### How we keep this article up to date:
+
+We work with experts and keep a close eye on the latest in health and wellness. Whenever there is a new research or helpful information, we update our articles with accurate and useful advice.
+
+---
+
+**मूल स्रोत (Original Source):** [Onlymyhealth](https://www.onlymyhealth.com/hindi/can-hiv-patients-have-safe-sex-expert-advice-and-precautions-12977852219)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `World AIDS Day 2026: क्या HIV मरीज सेक्स कर सकते हैं? जानें डॉक्टर से जरूरी सावधानियां - Onlymyhealth`,
+    summary_hi: `HIV एक गंभीर स्वास्थ्य समस्या है। इसमें इम्यूनिटी इतनी कमजोर हो जाती है कि जरा सी बीमारी भी HIV के मरीज के लिए जानलेवा हो सकती है। हालांकि, डाॅक्टर बार-बार यह सलाह देते हैं कि प्राॅपर ट्रीटमेंट और अच्छी जीवनशैली की मदद से HIV के मरीज स्वस्थ`,
+    content_hi: `HIV एक गंभीर स्वास्थ्य समस्या है। इसमें इम्यूनिटी इतनी कमजोर हो जाती है कि जरा सी बीमारी भी HIV के मरीज के लिए जानलेवा हो सकती है। हालांकि, डाॅक्टर बार-बार यह सलाह देते हैं कि प्राॅपर ट्रीटमेंट और अच्छी जीवनशैली की मदद से HIV के मरीज स्वस्थ और लंबी जिदंगी जा सकते हैं। बहरहाल, HIV मरीजों के मन में अक्सर यह सवाल भी उठता है कि क्या वे यौन संबंध बना सकते हैं? ज्यादातर लोगों का यही मानना है कि HIV मरीज सेक्शुअल रिलेशनशिप नहीं बना सकते हैं।
+
+इस संबंध में नवी मुंबई स्थित मेडिकवर अस्पताल के यूरोलॉजिस्ट, एंड्रोलॉजिस्ट और सेक्सोलॉजिस्ट डॉ. विजय दहिफले कहते हैं, "HIV मरीज सुरक्षित और संतुष्ट सेक्स लाइफ जी सकते हैं। प्रभावी HIV लेने से जब शरीर में वायरस अनडिटेक्टेबल स्तर पर आ जाता है, तो ऐसे में यौन संबंध के जरिए पार्टनर तक यह वायरस नहीं फैलता है। हालांकि, HIV मरीजों को अन्य एसटीआई और अनचाही प्रेग्नेंसी से बचाव के लिए सावधानी पूर्वक यौन संबंध बनाना चाहिए।"
+
+### क्या HIV मरीज के लिए सेक्स करना सेफ है?
+
+2012 में The Pan African Medical Journal में प्रकाशित अध्ययन ऐसे लोगों पर किया गया था, जिन्हें HIV था। इस अध्ययन के जरिए जाना गया कि क्या वे स्वस्थ यौन संबंध बना सकते हैं? अध्ययन के निष्कर्ष के अनुसार, 61.5% ऐसे प्रतिभागी रहे, जो कंडोम के उपयोग के साथ अपने पार्टनर के साथ नियमित रूप सेक्स करते थे और उनकी सेक्शुअल लाइफ भी संतुष्ट थी। हालांकि, स्वस्थ पार्टनर की यह जिम्मेदारी हो जाती है कि अपने HIV पार्टनर के साथ जब भी यौन संबंध बनाएं, हमेशा कंडोम का उपयोग करें। इससे अन्य यौन संचारित रोगों से बचने की संभावना बढ़ जाती है।
+
+इसे भी पढ़ें: HIV और AIDS में क्या अंतर है? डॉक्टर से समझें इनके बीच मुख्य अंतर
+
+### सेक्स करने से पहले बरतें जरूरी सावधानी
+
+CDC की मानें, तो अगर कोई HIV से संक्रमित किसी व्यक्ति के साथ बिना सुरक्षा यानी कंडोम या HIV से बचाव की दवा के एनल या वजाइनल सेक्स करता है, तो इससे स्वस्थ व्यक्ति को HIV हो सकता है। इसका मतलब है कि स्वस्थ पार्टनर को बिना सेफ्टी और सावधानी के HIV ग्रसित पार्टनर से यौन संबंध नहीं बनाना चाहिए। इस संबंध में डॉ. विजय दहिफले सलाह देते हैं, "बिना कंडोम के HIV मरीजों को सेक्स नहीं करना चाहिए। यह उनके निजी स्वास्थ्य के लिए भी हानिकारक हो सकता है।"
+
+इसे भी पढ़ें: 7 किस्म के सेक्शुअली ट्रांसमिटेड इंफेक्शन से जुड़े मिथक जिन पर लोग आज भी करते हैं यकीन, डॉक्टर से जानें इनकी सच्चाई
+
+ऐसा नहीं है कि HIV मरीज स्वस्थ और संतुष्टि प्राप्त करने वाला सेक्स नहीं कर सकते हैं। हालांकि, इस संबंध में सावधानी बरतना बहुत जरूरी है। इसके साथ ही, मरीज को समय-समय अपर अपनी जांच करानी चाहिए और अपने स्वस्थ सेक्शुअल पार्टनर को भी इसके लिए प्रेरित करना चाहिए। हां, अगर इस संबंध में कोई विशेष जानकारी चाहिए हो, तो सीधे डाॅक्टर से मिलें और समस्या बताएं।
+
+### क्या ओरल सेक्स (Oral Sex) के जरिए भी HIV फैलने का खतरा रहता है?
+
+### क्या HIV पॉजिटिव दंपत्ति सुरक्षित रूप से संतान पैदा कर सकते हैं?
+
+इस जानकारी की सटीकता, समयबद्धता और वास्तविकता सुनिश्चित करने का हर सम्भव प्रयास किया गया है हालांकि इसकी नैतिक जि़म्मेदारी ओन्लीमायहेल्थ डॉट कॉम की नहीं है। हमारा आपसे विनम्र निवेदन है कि किसी भी उपाय को आजमाने से पहले अपने चिकित्सक से अवश्य संपर्क करें। हमारा उद्देश्य आपको जानकारी मुहैया कराना मात्र है।
+
+मीरा टैगोर 2009 से पत्रकारिता में सक्रिय हैं और पिछले 5 वर्षों से विशेष रूप से हेल्थ जर्नलिज्म पर काम कर रही हैं। फिलहाल वह OnlyMyHealthमें सीनियर सब एडिटर के तौर पर कार्यरत हैं।
+वह महिला स्वास्थ्य और यौन स्वास्थ्य जैसे संवेदनशील विषयों पर लिखती हैं और इनसे जुड़ी जानकारी को प्रमाणित स्रोतों और रिसर्च के आधार पर सटीक और सरल भाषा में पाठकों तक पहुंचाने की कोशिश करती हैं। जिन विषयों में मेडिकल पुष्टि जरूरी होती है, उन्हें प्रकाशित होने से पहले डॉक्टरों द्वारा रिव्यू किया जाता है।
+उन्होंने अपने करियर की शुरुआत प्रिंट मीडिया से की थी और OnlyMyHealth से पहले Image Reflection Centre, Haribhoomi और MyUpchar के साथ काम कर चुकी हैं।
+
+### How we keep this article up to date:
+
+We work with experts and keep a close eye on the latest in health and wellness. Whenever there is a new research or helpful information, we update our articles with accurate and useful advice.
+
+---
+
+**मूल स्रोत (Original Source):** [Onlymyhealth](https://www.onlymyhealth.com/hindi/can-hiv-patients-have-safe-sex-expert-advice-and-precautions-12977852219)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Onlymyhealth के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक World AIDS Day 2026: क्या HIV मरीज सेक्स कर सकते हैं? जानें डॉक्टर से जरूरी सावधानियां - Onlymyhealth से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Onlymyhealth`,
+  },
+  {
+    id: 366,
+    title: `INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills`,
+    slug: `india-blocs-outreach-fails-to-convince-stalin-pawar-against-delimitati-2026`,
+    original_title: `INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `8 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:56:47Z`,
+    updated_at: `2026-11-30T15:56:47Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/india-blocs-outreach-fails-to-convince-stalin-pawar-against-delimitati-2026.jpg`,
+    image_alt: `INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Chennai/ Mumbai/ New Delhi A day ahead of the special session of Parliament beginning on Monday (November 30, 2026), last-ditch efforts by the INDIA bloc to persuade key regional parties and allies to oppose the delimitation-linked Constitu`,
+    content: `Chennai/ Mumbai/ New Delhi A day ahead of the special session of Parliament beginning on Monday (November 30, 2026), last-ditch efforts by the INDIA bloc to persuade key regional parties and allies to oppose the delimitation-linked Constitution Amendment Bills suffered a setback on Sunday (November 29, 2026), with Dravida Munnetra Kazhagam (DMK) President M.K.
+
+Stalin refusing to reconsider his support for the proposed legislation. In Mumbai, Sharad Pawar gave no commitment after Opposition leaders met him. A leader present at the 40-minute meeting in Breach Candy Hospital, where the 85-year-old Mr. Pawar is recuperating after suffering from dehydration, told The Hindu: “He (Mr.
+
+Pawar) listened to all the INDIA bloc leaders intently and said he will speak with his party MPs.” The Nationalist Congress Party (Sharadchandra Pawar) has eight Lok Sabha members and is expected to support the legislation. Delimitation Bill 2026: Who’s backing the Bill and who isn’t?
+
+Delimitation Bill 2026: Who’s backing the Bill and who isn’t? Centre introduces three Constitution Amendment bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t. Delimitation Bill 2026: Who’s backing the Bill and who isn’t?
+
+storyline 1 Congress leader Rahul Gandhi made a cryptic comment after the meeting, saying, “It’s all good”, even as Karnataka Chief Minister D.K. Shivakumar said he hoped that Mr. Pawar would “support the nation” and “help the INDIA bloc”. In the meeting, Mr. Gandhi said the delimitation Bill will polarise the country and cause chaos in the new constituencies.
+
+Supriya Sule, Mr. Pawar’s daughter, was not present and updated her WhatsApp status to ‘Delhi’ after the meet. Delimitation Bill - key highlights https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece The Opposition outreach, led by Congress Parliamentary Party chairperson Sonia Gandhi, began in Chennai, where the leaders met Mr.
+
+Stalin to convince the DMK to change its position. Ms. Gandhi did not travel to Mumbai. INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill The support of the DMK’s 22 Lok Sabha MPs and eight Rajya Sabha members, is crucial for the passage of the Bill INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill storyline 1 The government is scheduled to introduce the Constitution (132nd Amendment) Bill and the related delimitation legislation on Monday (November 20, 2026).
+
+The meeting with Mr. Stalin, which lasted over an hour, was marked by considerable personal warmth, with the DMK chief setting aside months of political differences with the Congress. He received the leaders at his doorstep, hugged Mr. Gandhi, and saw off the delegation after the meeting.
+
+But the bonhomie did not extend to political reasoning, with Mr. Stalin making it clear that the DMK would not withdraw its support for the Bills. He argued that the proposed legislation incorporated safeguards the party had been seeking and that defeating it could leave Tamil Nadu and other southern States without even the “minimum protection” they had secured.
+
+“If the Bill is defeated, Tamil Nadu will lose the minimum protection it has secured. Southern States, including Tamil Nadu, will be betrayed by the Delimitation Commission to be constituted in January 2027. No one can prevent it, and it will become inevitable. It is a constitutional provision.
+
+We do not have the political strength or a two-thirds majority in Parliament to change it,” he said. Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K.
+
+Stalin fail Congress leaders Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi, and others arrived at DMK leader M.K. Stalin’s residence in Chennai on November 29 to seek support against the Delimitation Bill Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K.
+
+Stalin fail storyline 1 Mr. Stalin maintained that a delimitation exercise based on a Census conducted after 1971 would severely affect Tamil Nadu and reduce its share of seats in the Lok Sabha. The DMK had secured a commitment that the State’s existing 7.18% share would not be reduced and that the proportion of parliamentary representation among States based on the 1971 Census would be maintained.
+
+“It will not only reduce Tamil Nadu’s political importance and strength but will affect all southern States. It is a do-or-die situation for regional parties, particularly those in the southern States. We have no option but to support the Bill to prevent this,” he said, adding that the INDIA bloc leaders had not offered an alternative.
+
+Mr. Stalin maintained that the DMK, founded by C.N. Annadurai and led by M. Karunanidhi and himself, would continue to fight for the rights of Tamil Nadu and other States. Asked about the implications for political alliances, he said the party’s position was “Tamil Nadu first”. Mr.
+
+Gandhi had made a direct appeal to the DMK chief to stand up for Tamil Nadu and oppose what he described as the BJP-RSS’s attempt to redraw the country’s electoral map through the proposed expansion of the Lok Sabha to 850 seats. He alleged that the RSS was an “anti-Tamil force” that hated the Tamil civilisation, language and culture, and wanted to control them.
+
+Comment | ‘Uneasy’ middle path between democracy, federalism  https://www.thehindu.com/opinion/lead/uneasy-middle-path-between-democracy-federalism/article71758124.ece “Once the BJP reshapes the 850 seats, democracy in India is finished. A full-scale attack on Tamil culture and language will begin,” Mr.
+
+Gandhi said, warning that the exercise would undermine the Indian Union and particularly hurt the southern States. He also cited the delimitation exercises in Assam and Jammu & Kashmir as precedents for what he alleged was the BJP’s larger design. The delegation included Ms. Gandhi, Congress president Mallikarjun Kharge, Trinamool Chief Mamata Banerjee, CPI(M) general secretary M.A.
+
+Baby, Congress general secretary K C Venugopal, former Union Minister Kapil Sibal, Karnataka Chief Minister D.K. Shivakumar, his counterparts from Telangana A. Revanth Reddy and Kerala’s V.D. Satheesan among other INDIA bloc leaders. They travelled to Chennai in two special aircraft before proceeding to Mumbai.
+
+Shiv Sena (UBT) leader Aaditya Thackeray and State Congress leaders received the delegation at the airport. Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills Opposition leaders meet on the morning of November 30 to assess numbers, finalise strategy and mount a 'credible fight' against the Constitution (132nd Amendment) Bill, 2026 Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills storyline 1 Ms.
+
+Sule, the NCP (SP) working president, has indicated on multiple occasions that she is not averse to supporting the Bill. Her nephew and party MLA Rohit Pawar, however,  has written an open letter urging her to reconsider the position. Too late, says Fadnavis When asked about the INDIA bloc leaders meeting Mr.
+
+Pawar, Maharashtra Chief Minister Devendra Fadnavis said it was too late. He said that Sharad Pawar’s party will support the delimitation Bill. “Those opposing the Bill are fraudsters. They don’t want to see women’s reservation,” he said. But NCP(SP) Member of Parliament Bajrang Sonawane said that the party had not yet taken any formal decision so far.
+
+“We will discuss the draft of the Bill once it is made available to us on Monday morning. The party’s decision will be taken thereafter,” said Mr. Amol Kolhe, another NCP(SP) MP. The proposed constitutional amendment seeks to operationalise women’s reservation by increasing the strength of the Lok Sabha and State legislative Assemblies by 50%, with the revised allocation of seats and boundaries to remain frozen until 2051.
+
+The BJP-led Centre is within striking distance of the two-thirds majority required to pass the constitutional amendment in the Lok Sabha. The threshold is 359 votes if all 538 members, excluding Speaker Om Birla and suspended Trinamool Congress MP Kalyan Banerjee, participate in the voting.
+
+With the backing of the 22 DMK MPs, 20 Trinamool Congress rebels, four YSR Congress Party members and the lone Shiromani Akali Dal MP, besides the six Shiv Sena (UBT) MPs who have defected to the Eknath Shinde-led faction, the NDA’s potential tally could reach 345. The support of Mr.
+
+Pawar’s eight MPs would raise it to 353, leaving the government six votes short of the required majority. The government, however, has claimed the support of 371 Lok Sabha members, putting it comfortably above the two-thirds threshold. Delimitation Bill 2026: How is it different from the April Bill?
+
+Delimitation Bill 2026: How is it different from the April Bill? Parliament is set to consider a new Delimitation Bill, 228 days after the previous constitutional amendment on the issue was defeated in the Lok Sabha. This is the government’s second attempt at legislating delimitation this year.
+
+The previous Constitution (131st Amendment) Bill, introduced in April, failed to secure the two-thirds majority required in the Lok Sabha. But the new Bill marks a significant departure from the government’s earlier proposal. What has changed?Delimitation Bill 2026: How is it different from the April Bill?
+
+Delimitation Bill 2026: How is it different from the April Bill? video 1
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece)`,
+    title_en: `INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills`,
+    summary_en: `Chennai/ Mumbai/ New Delhi A day ahead of the special session of Parliament beginning on Monday (November 30, 2026), last-ditch efforts by the INDIA bloc to persuade key regional parties and allies to oppose the delimitation-linked Constitu`,
+    content_en: `Chennai/ Mumbai/ New Delhi A day ahead of the special session of Parliament beginning on Monday (November 30, 2026), last-ditch efforts by the INDIA bloc to persuade key regional parties and allies to oppose the delimitation-linked Constitution Amendment Bills suffered a setback on Sunday (November 29, 2026), with Dravida Munnetra Kazhagam (DMK) President M.K.
+
+Stalin refusing to reconsider his support for the proposed legislation. In Mumbai, Sharad Pawar gave no commitment after Opposition leaders met him. A leader present at the 40-minute meeting in Breach Candy Hospital, where the 85-year-old Mr. Pawar is recuperating after suffering from dehydration, told The Hindu: “He (Mr.
+
+Pawar) listened to all the INDIA bloc leaders intently and said he will speak with his party MPs.” The Nationalist Congress Party (Sharadchandra Pawar) has eight Lok Sabha members and is expected to support the legislation. Delimitation Bill 2026: Who’s backing the Bill and who isn’t?
+
+Delimitation Bill 2026: Who’s backing the Bill and who isn’t? Centre introduces three Constitution Amendment bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t. Delimitation Bill 2026: Who’s backing the Bill and who isn’t?
+
+storyline 1 Congress leader Rahul Gandhi made a cryptic comment after the meeting, saying, “It’s all good”, even as Karnataka Chief Minister D.K. Shivakumar said he hoped that Mr. Pawar would “support the nation” and “help the INDIA bloc”. In the meeting, Mr. Gandhi said the delimitation Bill will polarise the country and cause chaos in the new constituencies.
+
+Supriya Sule, Mr. Pawar’s daughter, was not present and updated her WhatsApp status to ‘Delhi’ after the meet. Delimitation Bill - key highlights https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece The Opposition outreach, led by Congress Parliamentary Party chairperson Sonia Gandhi, began in Chennai, where the leaders met Mr.
+
+Stalin to convince the DMK to change its position. Ms. Gandhi did not travel to Mumbai. INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill The support of the DMK’s 22 Lok Sabha MPs and eight Rajya Sabha members, is crucial for the passage of the Bill INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill storyline 1 The government is scheduled to introduce the Constitution (132nd Amendment) Bill and the related delimitation legislation on Monday (November 20, 2026).
+
+The meeting with Mr. Stalin, which lasted over an hour, was marked by considerable personal warmth, with the DMK chief setting aside months of political differences with the Congress. He received the leaders at his doorstep, hugged Mr. Gandhi, and saw off the delegation after the meeting.
+
+But the bonhomie did not extend to political reasoning, with Mr. Stalin making it clear that the DMK would not withdraw its support for the Bills. He argued that the proposed legislation incorporated safeguards the party had been seeking and that defeating it could leave Tamil Nadu and other southern States without even the “minimum protection” they had secured.
+
+“If the Bill is defeated, Tamil Nadu will lose the minimum protection it has secured. Southern States, including Tamil Nadu, will be betrayed by the Delimitation Commission to be constituted in January 2027. No one can prevent it, and it will become inevitable. It is a constitutional provision.
+
+We do not have the political strength or a two-thirds majority in Parliament to change it,” he said. Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K.
+
+Stalin fail Congress leaders Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi, and others arrived at DMK leader M.K. Stalin’s residence in Chennai on November 29 to seek support against the Delimitation Bill Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K.
+
+Stalin fail storyline 1 Mr. Stalin maintained that a delimitation exercise based on a Census conducted after 1971 would severely affect Tamil Nadu and reduce its share of seats in the Lok Sabha. The DMK had secured a commitment that the State’s existing 7.18% share would not be reduced and that the proportion of parliamentary representation among States based on the 1971 Census would be maintained.
+
+“It will not only reduce Tamil Nadu’s political importance and strength but will affect all southern States. It is a do-or-die situation for regional parties, particularly those in the southern States. We have no option but to support the Bill to prevent this,” he said, adding that the INDIA bloc leaders had not offered an alternative.
+
+Mr. Stalin maintained that the DMK, founded by C.N. Annadurai and led by M. Karunanidhi and himself, would continue to fight for the rights of Tamil Nadu and other States. Asked about the implications for political alliances, he said the party’s position was “Tamil Nadu first”. Mr.
+
+Gandhi had made a direct appeal to the DMK chief to stand up for Tamil Nadu and oppose what he described as the BJP-RSS’s attempt to redraw the country’s electoral map through the proposed expansion of the Lok Sabha to 850 seats. He alleged that the RSS was an “anti-Tamil force” that hated the Tamil civilisation, language and culture, and wanted to control them.
+
+Comment | ‘Uneasy’ middle path between democracy, federalism  https://www.thehindu.com/opinion/lead/uneasy-middle-path-between-democracy-federalism/article71758124.ece “Once the BJP reshapes the 850 seats, democracy in India is finished. A full-scale attack on Tamil culture and language will begin,” Mr.
+
+Gandhi said, warning that the exercise would undermine the Indian Union and particularly hurt the southern States. He also cited the delimitation exercises in Assam and Jammu & Kashmir as precedents for what he alleged was the BJP’s larger design. The delegation included Ms. Gandhi, Congress president Mallikarjun Kharge, Trinamool Chief Mamata Banerjee, CPI(M) general secretary M.A.
+
+Baby, Congress general secretary K C Venugopal, former Union Minister Kapil Sibal, Karnataka Chief Minister D.K. Shivakumar, his counterparts from Telangana A. Revanth Reddy and Kerala’s V.D. Satheesan among other INDIA bloc leaders. They travelled to Chennai in two special aircraft before proceeding to Mumbai.
+
+Shiv Sena (UBT) leader Aaditya Thackeray and State Congress leaders received the delegation at the airport. Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills Opposition leaders meet on the morning of November 30 to assess numbers, finalise strategy and mount a 'credible fight' against the Constitution (132nd Amendment) Bill, 2026 Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills storyline 1 Ms.
+
+Sule, the NCP (SP) working president, has indicated on multiple occasions that she is not averse to supporting the Bill. Her nephew and party MLA Rohit Pawar, however,  has written an open letter urging her to reconsider the position. Too late, says Fadnavis When asked about the INDIA bloc leaders meeting Mr.
+
+Pawar, Maharashtra Chief Minister Devendra Fadnavis said it was too late. He said that Sharad Pawar’s party will support the delimitation Bill. “Those opposing the Bill are fraudsters. They don’t want to see women’s reservation,” he said. But NCP(SP) Member of Parliament Bajrang Sonawane said that the party had not yet taken any formal decision so far.
+
+“We will discuss the draft of the Bill once it is made available to us on Monday morning. The party’s decision will be taken thereafter,” said Mr. Amol Kolhe, another NCP(SP) MP. The proposed constitutional amendment seeks to operationalise women’s reservation by increasing the strength of the Lok Sabha and State legislative Assemblies by 50%, with the revised allocation of seats and boundaries to remain frozen until 2051.
+
+The BJP-led Centre is within striking distance of the two-thirds majority required to pass the constitutional amendment in the Lok Sabha. The threshold is 359 votes if all 538 members, excluding Speaker Om Birla and suspended Trinamool Congress MP Kalyan Banerjee, participate in the voting.
+
+With the backing of the 22 DMK MPs, 20 Trinamool Congress rebels, four YSR Congress Party members and the lone Shiromani Akali Dal MP, besides the six Shiv Sena (UBT) MPs who have defected to the Eknath Shinde-led faction, the NDA’s potential tally could reach 345. The support of Mr.
+
+Pawar’s eight MPs would raise it to 353, leaving the government six votes short of the required majority. The government, however, has claimed the support of 371 Lok Sabha members, putting it comfortably above the two-thirds threshold. Delimitation Bill 2026: How is it different from the April Bill?
+
+Delimitation Bill 2026: How is it different from the April Bill? Parliament is set to consider a new Delimitation Bill, 228 days after the previous constitutional amendment on the issue was defeated in the Lok Sabha. This is the government’s second attempt at legislating delimitation this year.
+
+The previous Constitution (131st Amendment) Bill, introduced in April, failed to secure the two-thirds majority required in the Lok Sabha. But the new Bill marks a significant departure from the government’s earlier proposal. What has changed?Delimitation Bill 2026: How is it different from the April Bill?
+
+Delimitation Bill 2026: How is it different from the April Bill? video 1
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 367,
+    title: `शरद पवार की पार्टी के 3-4 सांसद कांग्रेस के संपर्क में, परिसीमन बिल का नहीं करेंगे समर्थन? - सूत्र - India TV Hindi`,
+    slug: `3-4-india-tv-hindi-2026`,
+    original_title: `शरद पवार की पार्टी के 3-4 सांसद कांग्रेस के संपर्क में, परिसीमन बिल का नहीं करेंगे समर्थन? - सूत्र - India TV Hindi`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:56:48Z`,
+    updated_at: `2026-11-30T15:56:48Z`,
+    source_name: `India TV Hindi`,
+    source_url: `https://www.indiatv.in/maharashtra/3-to-4-mps-from-sharad-pawar-ncp-party-touch-with-the-congress-will-vote-against-delimitation-bill-sources-2026-11-30-1257190`,
+    source_courtesy: `Source: India TV Hindi`,
+    image_url: `/images/articles/3-4-india-tv-hindi-2026.jpg`,
+    image_alt: `शरद पवार की पार्टी के 3-4 सांसद कांग्रेस के संपर्क में, परिसीमन बिल का नहीं करेंगे समर्थन? - सूत्र - India TV Hindi`,
+    image_courtesy: `Image: India TV Hindi (External Source Attribution)`,
+    image_photographer: `India TV Hindi`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `परिसीमन बिल को लेकर संसद में जारी सियासी घमासान के बीच राष्ट्रवादी कांग्रेस पार्टी (शरदचंद्र पवार) के सांसदों को लेकर बड़ा दावा सामने आया है। सूत्रों के मुताबिक, एनसीपी (SP) के 3 से 4 सांसद कांग्रेस के संपर्क में हैं। बताया जा रहा है कि इन `,
+    content: `परिसीमन बिल को लेकर संसद में जारी सियासी घमासान के बीच राष्ट्रवादी कांग्रेस पार्टी (शरदचंद्र पवार) के सांसदों को लेकर बड़ा दावा सामने आया है। सूत्रों के मुताबिक, एनसीपी (SP) के 3 से 4 सांसद कांग्रेस के संपर्क में हैं। बताया जा रहा है कि इन सांसदों की आज सुबह तड़के कांग्रेस के एक सीनियर नेता के साथ बैठक भी हुई है।
+
+इस मुलाकात के बाद इन सांसदों ने परिसीमन बिल का समर्थन नहीं करने की बात कही है। परिसीमन बिल को लेकर पार्टी के भीतर नहीं एकजुटता इस बीच, एनसीपी (एसपी) के वर्धा से सांसद अमर काले भी परिसीमन बिल के विरोध में खुलकर सामने आए हैं। शरद पवार की पार्टी एनसीपी (SP) के भीतर इस विधेयक को लेकर एकजुटता नजर नहीं आ रही है।
+
+सूत्रों के मुताबिक, पार्टी के सभी सांसद परिसीमन बिल के समर्थन में एकमत नहीं हैं। हालांकि, सांसदों की कांग्रेस के साथ बैठक और बिल के विरोध को लेकर पार्टी की ओर से अभी तक कोई आधिकारिक बयान सामने नहीं आया है। दो सांसदों ने किया विरोध शरद पवार एनसीपी पार्टी के सांसदों की सुप्रिया सुले के घर थोड़े देर पहले मीटिंग हुई है।
+
+इस मीटिंग में वर्धा से सांसद अमर काले और माढ़ा के सांसद धैर्यशील पाटिल ने परिसीमन बिल का विरोध किया। इन सांसदों का कहना है की वे कांग्रेस और यूबीटी शिवसेना के वोट से चुनकर आए दोनों पार्टी बिल के खिलाफ हैं। साथ ही उनके चुनाव क्षेत्र में भी जनभावना बिल के खिलाफ है। वर्धा से NCP (SP) सांसद ने परिसीमन बिल को बताया गलत अमर काले वर्धा से NCP (SP) के सांसद हैं।
+
+अमर काले ने शरद पवार की भूमिका से इतर परिसीमन बिल को गलत बताया है। अमर काले का कहना है कि पार्टी मीटिंग में वह अपनी बात रखेंगे। इस पर एनसीपी (एसपी) के नेता व विधायक रोहित पवार की प्रतिक्रिया आई है। परिसीमन बिल को लेकर पार्टी के रुख को लेकर रोहित पवार ने सुप्रिया सुले को एक पत्र भी लिखा है।
+
+रोहित पवार ने कहा- ये हैं विदर्भ के शेर रोहित पवार ने सोशल मीडिया प्लेटफॉर्म एक्स पर लिखा, "विदर्भ के शेर, सांसद अमर जी काले साहब ने संविधान के पक्ष में खड़े होकर महाराष्ट्र की वास्तविक भावना को सामने रखा है। उनका यह रुख सिर्फ गर्व की बात नहीं है, बल्कि दिल्ली की सत्ता के सामने नहीं झुकने वाले महाराष्ट्र के स्वाभिमान को भी दर्शाता है।
+
+उम्मीद है कि पार्टी के बाकी सातों सांसद भी इसी मराठी स्वाभिमान को कायम रखते हुए दिल्ली के सामने मजबूती से अपनी बात रखेंगे।" मतदाताओं की उम्मीदों को नहीं पहुंचेगी ठेस रोहित पवार ने कहा, "मतदाताओं की उम्मीदों को ठेस नहीं पहुंचेगी और आदरणीय पवार साहब के 60 सालों के लंबे संघर्ष और तपस्या का सम्मान बरकरार रहेगा।
+
+इसे सुनिश्चित करने की जिम्मेदारी सभी सांसद निभाएंगे, यही महाराष्ट्र की अपेक्षा है।" इसके साथ ही उन्होंने लिखा पूरा महाराष्ट्र इस घटनाक्रम पर बेहद बारीकी से नजर रखे हुए है। ये भी पढ़ें:  डिलिमिटेशन और महिला आरक्षण पर अखिलेश यादव का क्या है टेक, कर दिया क्लियर
+
+---
+
+**मूल स्रोत (Original Source):** [India TV Hindi](https://www.indiatv.in/maharashtra/3-to-4-mps-from-sharad-pawar-ncp-party-touch-with-the-congress-will-vote-against-delimitation-bill-sources-2026-11-30-1257190)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `शरद पवार की पार्टी के 3-4 सांसद कांग्रेस के संपर्क में, परिसीमन बिल का नहीं करेंगे समर्थन? - सूत्र - India TV Hindi`,
+    summary_hi: `परिसीमन बिल को लेकर संसद में जारी सियासी घमासान के बीच राष्ट्रवादी कांग्रेस पार्टी (शरदचंद्र पवार) के सांसदों को लेकर बड़ा दावा सामने आया है। सूत्रों के मुताबिक, एनसीपी (SP) के 3 से 4 सांसद कांग्रेस के संपर्क में हैं। बताया जा रहा है कि इन `,
+    content_hi: `परिसीमन बिल को लेकर संसद में जारी सियासी घमासान के बीच राष्ट्रवादी कांग्रेस पार्टी (शरदचंद्र पवार) के सांसदों को लेकर बड़ा दावा सामने आया है। सूत्रों के मुताबिक, एनसीपी (SP) के 3 से 4 सांसद कांग्रेस के संपर्क में हैं। बताया जा रहा है कि इन सांसदों की आज सुबह तड़के कांग्रेस के एक सीनियर नेता के साथ बैठक भी हुई है।
+
+इस मुलाकात के बाद इन सांसदों ने परिसीमन बिल का समर्थन नहीं करने की बात कही है। परिसीमन बिल को लेकर पार्टी के भीतर नहीं एकजुटता इस बीच, एनसीपी (एसपी) के वर्धा से सांसद अमर काले भी परिसीमन बिल के विरोध में खुलकर सामने आए हैं। शरद पवार की पार्टी एनसीपी (SP) के भीतर इस विधेयक को लेकर एकजुटता नजर नहीं आ रही है।
+
+सूत्रों के मुताबिक, पार्टी के सभी सांसद परिसीमन बिल के समर्थन में एकमत नहीं हैं। हालांकि, सांसदों की कांग्रेस के साथ बैठक और बिल के विरोध को लेकर पार्टी की ओर से अभी तक कोई आधिकारिक बयान सामने नहीं आया है। दो सांसदों ने किया विरोध शरद पवार एनसीपी पार्टी के सांसदों की सुप्रिया सुले के घर थोड़े देर पहले मीटिंग हुई है।
+
+इस मीटिंग में वर्धा से सांसद अमर काले और माढ़ा के सांसद धैर्यशील पाटिल ने परिसीमन बिल का विरोध किया। इन सांसदों का कहना है की वे कांग्रेस और यूबीटी शिवसेना के वोट से चुनकर आए दोनों पार्टी बिल के खिलाफ हैं। साथ ही उनके चुनाव क्षेत्र में भी जनभावना बिल के खिलाफ है। वर्धा से NCP (SP) सांसद ने परिसीमन बिल को बताया गलत अमर काले वर्धा से NCP (SP) के सांसद हैं।
+
+अमर काले ने शरद पवार की भूमिका से इतर परिसीमन बिल को गलत बताया है। अमर काले का कहना है कि पार्टी मीटिंग में वह अपनी बात रखेंगे। इस पर एनसीपी (एसपी) के नेता व विधायक रोहित पवार की प्रतिक्रिया आई है। परिसीमन बिल को लेकर पार्टी के रुख को लेकर रोहित पवार ने सुप्रिया सुले को एक पत्र भी लिखा है।
+
+रोहित पवार ने कहा- ये हैं विदर्भ के शेर रोहित पवार ने सोशल मीडिया प्लेटफॉर्म एक्स पर लिखा, "विदर्भ के शेर, सांसद अमर जी काले साहब ने संविधान के पक्ष में खड़े होकर महाराष्ट्र की वास्तविक भावना को सामने रखा है। उनका यह रुख सिर्फ गर्व की बात नहीं है, बल्कि दिल्ली की सत्ता के सामने नहीं झुकने वाले महाराष्ट्र के स्वाभिमान को भी दर्शाता है।
+
+उम्मीद है कि पार्टी के बाकी सातों सांसद भी इसी मराठी स्वाभिमान को कायम रखते हुए दिल्ली के सामने मजबूती से अपनी बात रखेंगे।" मतदाताओं की उम्मीदों को नहीं पहुंचेगी ठेस रोहित पवार ने कहा, "मतदाताओं की उम्मीदों को ठेस नहीं पहुंचेगी और आदरणीय पवार साहब के 60 सालों के लंबे संघर्ष और तपस्या का सम्मान बरकरार रहेगा।
+
+इसे सुनिश्चित करने की जिम्मेदारी सभी सांसद निभाएंगे, यही महाराष्ट्र की अपेक्षा है।" इसके साथ ही उन्होंने लिखा पूरा महाराष्ट्र इस घटनाक्रम पर बेहद बारीकी से नजर रखे हुए है। ये भी पढ़ें:  डिलिमिटेशन और महिला आरक्षण पर अखिलेश यादव का क्या है टेक, कर दिया क्लियर
+
+---
+
+**मूल स्रोत (Original Source):** [India TV Hindi](https://www.indiatv.in/maharashtra/3-to-4-mps-from-sharad-pawar-ncp-party-touch-with-the-congress-will-vote-against-delimitation-bill-sources-2026-11-30-1257190)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट India TV Hindi के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक शरद पवार की पार्टी के 3-4 सांसद कांग्रेस के संपर्क में, परिसीमन बिल का नहीं करेंगे समर्थन? - सूत्र - India TV Hindi से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `India TV Hindi`,
+  },
+  {
+    id: 368,
+    title: `Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks - BusinessLine`,
+    slug: `stock-market-today-highlights-nov-30-sensex-rallies-1200-pts-nifty-up-2026`,
+    original_title: `Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks - BusinessLine`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:56:50Z`,
+    updated_at: `2026-11-30T15:56:50Z`,
+    source_name: `BusinessLine`,
+    source_url: `https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-november-2026/article71757997.ece`,
+    source_courtesy: `Source: BusinessLine`,
+    image_url: `/images/articles/stock-market-today-highlights-nov-30-sensex-rallies-1200-pts-nifty-up-2026.webp`,
+    image_alt: `Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks - BusinessLine`,
+    image_courtesy: `Image: BusinessLine (External Source Attribution)`,
+    image_photographer: `BusinessLine`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks BusinessLine Stock Market Highlights, Sensex Today: Sensex Closes 1,600 Points Higher, Tata Shares Advance NDTV Stock markets rally in ea`,
+    content: `### Sensex, Nifty, Share Prices Highlights: Sensex soars 1,681 pts, Nifty jumps 543 pts to close at 26,150 as IT, banks, metals lead broad-based rally
+
+S ensex Today, Nifty 50 | Stock Market Highlights: Find here all the updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 30th November 2026.
+
+Nifty 50 registered its biggest monthly gains in over six years on Monday and turned positive for 2026, ‌as a reversal in the global AI trade, robust quarterly earnings and softer oil prices attracted ⁠a deluge of foreign fund flows.
+
+The Nifty 50 gained 2.12% to 26,150.55, while the Sensex rose 2.02% to 85,021.02 on Monday.
+
+For November, the ‌benchmarks added 13.4% and 14.2%, respectively, making India one of the world’s best-performing major markets.
+
+Nifty 50 is now ‌up 0.1% for 2026, while Sensex is down ‌0.2%.
+
+All 16 major sectors advanced during the month. Small-caps and mid-caps gained 6.5% and 9.9%, respectively. Financials, banks, private ⁠lenders and state-owned banks led gains, climbing between 17.4% and 18.5%.
+
+The most ⁠heavily weighted stocks in the benchmarks - HDFC Bank and ICICI Bank - surged 26.2% and 20.5%, respectively. SBI rose ‌21.1%.
+
+Automakers Mahindra & Mahindra and Maruti Suzuki jumped 23.2% and 21.8%, respectively, on easing commodity prices and strong festival sales.
+
+### AceVector: Snapdeal Plans to Onboard over 1 Lakh Creators to expand its Creator Ecosystem SlayClan
+
+### Sensex settled 1681.76 pts or 2.02% higher at 85,021.02, and Nifty 50 closed 543.35 pts or 2.12% positive at 26,150.55, the highest level since January 2026.
+
+### Foodlink F&B Holdings IPO sees strong demand on closing day
+
+### Market Quote by Vikram Kasat - Chief Business Officer – Advisory and Dealing at PL Capital
+
+“Indian equities ended November on a strong note, with benchmark indices registering broad-based gains, led by banking, financial services and telecom stocks. The rebound reflected improved global risk appetite, sustained foreign investor interest and optimism around domestic growth prospects. However, the sustainability of this rally will depend on earnings delivery and macroeconomic stability, particularly as currency movements and crude oil prices continue to influence inflation expectations and corporate margins. The Q2 FY27 GDP announcement is a key domestic indicator, with growth expectations around 7.6%, against 7.8% in the previous quarter. A resilient reading would reinforce India’s growth outlook, although it could also influence expectations ahead of the RBI’s December monetary policy decision. Meanwhile, proposed US tariffs remain a concern for export-oriented sectors. Going into December, investors should track the RBI’s policy stance, inflation, crude prices and global trade developments, while maintaining a selective approach towards fundamentally strong businesses.”
+
+### GST registration cancellation to go automatic from Dec 1, refund streamlined
+
+GST regime auto-cancels GST registrations from Dec 1 after dues/returns, plus streamlined refunds with upfront data validation and tighter compliance.
+
+### Premier Energies to acquire 10% stake in Germany-based RCT Space GmbH
+
+Premier Energies to acquire 10% of Germany’s RCT Space, enabling space-grade solar cells and a joint India-RCT R&D hub.
+
+### BSE fines Gujarat State Financial Corp ₹9.77 lakh
+
+Gujarat State Financial Corporation: BSE Ltd imposed fine of Rs 9.77 lakh on the Corporation for non-compliance with Corporate Governance requirements
+
+### Maninder Singh Seehra resigns from G N A Axles
+
+G N A Axles: Maninder Singh Seehra has tendered his resignation from the position of Wholetime Director & Director of the Company with effect from closure of business hours on 30” November, 2026.
+
+### Zaggle Prepaid Ocean Services Limited (Zaggle) has entered into an agreement with ICICI Bank.
+
+### BAT sells remaining 6.28% stake in ITC Hotels via block trade for ₹2,340 crore
+
+After completion of the block trades, ITC Hotels shares surged 7.04 per cent at ₹197.55 apiece on BSE at 2:30 p.m.
+
+By 3 pm, Sensex traded 1250.86 pts or 1.50% higher at 84,590.12. Nifty 50 traded 336.70 pts or 1.31% positive at 25,943.90.
+
+### RBI MPC: Stable Interest Rates and Affordable Credit Crucial for Sustaining Infrastructure Growth: Sanjay Kumar Sinha, Founder & Managing Director, Chaitanya Projects Consultancy
+
+The development of infrastructure depends not only on state funds, but also on the availability of financing at all stages of project planning and implementation. For companies involved in infrastructure consultancy and project management, the cost and availability of credit impact investment decisions, project viability and the speed at which infrastructure projects move from planning to implementation. The upcoming monetary policy decision of the RBI will be crucial in shaping the overall financing environment. A stable and predictable interest rate regime can help sustain investor confidence, support long-term infrastructure planning and encourage sustained investment in the sector. As India expands its highway, railway, urban transport and other critical infrastructure networks, ongoing policy support and access to affordable credit will remain important to make projects financially viable and ensuring timely execution.
+
+### NeoLiv eyes ₹600 cr revenue from new housing project at Khopoli in Maharashtra
+
+NeoLiv forecasts over ₹600 crore revenue from 400+ residential plots in NeoLiv Grand Forest, Khopoli, Maharashtra, amid Mumbai-Pune growth corridor expansion.
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-november-2026/article71757997.ece)`,
+    title_en: `Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks - BusinessLine`,
+    summary_en: `Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks BusinessLine Stock Market Highlights, Sensex Today: Sensex Closes 1,600 Points Higher, Tata Shares Advance NDTV Stock markets rally in ea`,
+    content_en: `### Sensex, Nifty, Share Prices Highlights: Sensex soars 1,681 pts, Nifty jumps 543 pts to close at 26,150 as IT, banks, metals lead broad-based rally
+
+S ensex Today, Nifty 50 | Stock Market Highlights: Find here all the updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 30th November 2026.
+
+Nifty 50 registered its biggest monthly gains in over six years on Monday and turned positive for 2026, ‌as a reversal in the global AI trade, robust quarterly earnings and softer oil prices attracted ⁠a deluge of foreign fund flows.
+
+The Nifty 50 gained 2.12% to 26,150.55, while the Sensex rose 2.02% to 85,021.02 on Monday.
+
+For November, the ‌benchmarks added 13.4% and 14.2%, respectively, making India one of the world’s best-performing major markets.
+
+Nifty 50 is now ‌up 0.1% for 2026, while Sensex is down ‌0.2%.
+
+All 16 major sectors advanced during the month. Small-caps and mid-caps gained 6.5% and 9.9%, respectively. Financials, banks, private ⁠lenders and state-owned banks led gains, climbing between 17.4% and 18.5%.
+
+The most ⁠heavily weighted stocks in the benchmarks - HDFC Bank and ICICI Bank - surged 26.2% and 20.5%, respectively. SBI rose ‌21.1%.
+
+Automakers Mahindra & Mahindra and Maruti Suzuki jumped 23.2% and 21.8%, respectively, on easing commodity prices and strong festival sales.
+
+### AceVector: Snapdeal Plans to Onboard over 1 Lakh Creators to expand its Creator Ecosystem SlayClan
+
+### Sensex settled 1681.76 pts or 2.02% higher at 85,021.02, and Nifty 50 closed 543.35 pts or 2.12% positive at 26,150.55, the highest level since January 2026.
+
+### Foodlink F&B Holdings IPO sees strong demand on closing day
+
+### Market Quote by Vikram Kasat - Chief Business Officer – Advisory and Dealing at PL Capital
+
+“Indian equities ended November on a strong note, with benchmark indices registering broad-based gains, led by banking, financial services and telecom stocks. The rebound reflected improved global risk appetite, sustained foreign investor interest and optimism around domestic growth prospects. However, the sustainability of this rally will depend on earnings delivery and macroeconomic stability, particularly as currency movements and crude oil prices continue to influence inflation expectations and corporate margins. The Q2 FY27 GDP announcement is a key domestic indicator, with growth expectations around 7.6%, against 7.8% in the previous quarter. A resilient reading would reinforce India’s growth outlook, although it could also influence expectations ahead of the RBI’s December monetary policy decision. Meanwhile, proposed US tariffs remain a concern for export-oriented sectors. Going into December, investors should track the RBI’s policy stance, inflation, crude prices and global trade developments, while maintaining a selective approach towards fundamentally strong businesses.”
+
+### GST registration cancellation to go automatic from Dec 1, refund streamlined
+
+GST regime auto-cancels GST registrations from Dec 1 after dues/returns, plus streamlined refunds with upfront data validation and tighter compliance.
+
+### Premier Energies to acquire 10% stake in Germany-based RCT Space GmbH
+
+Premier Energies to acquire 10% of Germany’s RCT Space, enabling space-grade solar cells and a joint India-RCT R&D hub.
+
+### BSE fines Gujarat State Financial Corp ₹9.77 lakh
+
+Gujarat State Financial Corporation: BSE Ltd imposed fine of Rs 9.77 lakh on the Corporation for non-compliance with Corporate Governance requirements
+
+### Maninder Singh Seehra resigns from G N A Axles
+
+G N A Axles: Maninder Singh Seehra has tendered his resignation from the position of Wholetime Director & Director of the Company with effect from closure of business hours on 30” November, 2026.
+
+### Zaggle Prepaid Ocean Services Limited (Zaggle) has entered into an agreement with ICICI Bank.
+
+### BAT sells remaining 6.28% stake in ITC Hotels via block trade for ₹2,340 crore
+
+After completion of the block trades, ITC Hotels shares surged 7.04 per cent at ₹197.55 apiece on BSE at 2:30 p.m.
+
+By 3 pm, Sensex traded 1250.86 pts or 1.50% higher at 84,590.12. Nifty 50 traded 336.70 pts or 1.31% positive at 25,943.90.
+
+### RBI MPC: Stable Interest Rates and Affordable Credit Crucial for Sustaining Infrastructure Growth: Sanjay Kumar Sinha, Founder & Managing Director, Chaitanya Projects Consultancy
+
+The development of infrastructure depends not only on state funds, but also on the availability of financing at all stages of project planning and implementation. For companies involved in infrastructure consultancy and project management, the cost and availability of credit impact investment decisions, project viability and the speed at which infrastructure projects move from planning to implementation. The upcoming monetary policy decision of the RBI will be crucial in shaping the overall financing environment. A stable and predictable interest rate regime can help sustain investor confidence, support long-term infrastructure planning and encourage sustained investment in the sector. As India expands its highway, railway, urban transport and other critical infrastructure networks, ongoing policy support and access to affordable credit will remain important to make projects financially viable and ensuring timely execution.
+
+### NeoLiv eyes ₹600 cr revenue from new housing project at Khopoli in Maharashtra
+
+NeoLiv forecasts over ₹600 crore revenue from 400+ residential plots in NeoLiv Grand Forest, Khopoli, Maharashtra, amid Mumbai-Pune growth corridor expansion.
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-november-2026/article71757997.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BusinessLine.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks - BusinessLine.`,
+    primary_source: `BusinessLine`,
+  },
+  {
+    id: 369,
+    title: `Good News For Economy: फिर आई गुड न्यूज, भारत रुकने वाला नहीं... 8% तक रहेगी इकोनॉमी की रफ्तार! - AajTak`,
+    slug: `good-news-for-economy-8-aajtak-2026`,
+    original_title: `Good News For Economy: फिर आई गुड न्यूज, भारत रुकने वाला नहीं... 8% तक रहेगी इकोनॉमी की रफ्तार! - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:56:55Z`,
+    updated_at: `2026-11-30T15:56:55Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/business/news/story/good-news-indian-economy-pm-modi-govt-gdp-8pc-grow-again-amid-repo-rate-hike-ahead-tutc-dskc-2710056-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0cea972c3d3-good-news-for-india-180839593.jpg`,
+    image_alt: `Good News For Economy: फिर आई गुड न्यूज, भारत रुकने वाला नहीं... 8% तक रहेगी इकोनॉमी की रफ्तार! - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Good News For Economy: फिर आई गुड न्यूज, भारत रुकने वाला नहीं... 8% तक रहेगी इकोनॉमी की रफ्तार! AajTak भारत की अर्थव्यवस्था को मिली नई रफ्तार, जुलाई-सितंबर में 7.9% रही GDP ग्रोथ; अनुमान से बेहतर रहे आंकड़े India TV Hindi ‘ब्राइट स्पॉट बना `,
+    content: `### Good News For Indian Economy: भारतीय अर्थव्यवस्था तेज रफ्तार से दौड़ रही है और इसमें तेजी आगे भी जारी रहने वाली है. कई अर्थशास्त्रियों ने दूसरी तिमाही में GDP Growth 8% रहने का अनुमान जाहिर किया है.
+
+भारत रुकने वाला नहीं है, ग्लोबल चुनौतियां हों या फिर महंगाई का बढ़ता जोखिम, जीडीपी की रफ्तार तेज बनी रह सकती है. आईएमएफ से लेकर वर्ल्ड बैंक समेत मूडीज, जेफरीज जैसी ग्लोबल एजेंसियों ने इंडियन इकोनॉमी का लोहा माना है और अब कई एक्सपर्ट्स ने जुलाई-सितंबर जीडीपी ग्रोथ रेट 8% रहने का अनुमान लगाया है, जो तमाम अनुमानों से कहीं ज्यादा बेहतर है. हालांकि, इस गुड न्यूज के साथ ही अर्थशास्त्रियों ने देश में बढ़ती ब्याज दर और महंगाई को लेकर चिंता जरूर जाहिर की है.
+
+इस रफ्तार से भागेगी देश की इकोनॉमी ब्लूमबर्ग की रिपोर्ट के मुताबिक, इंडियन इकोनॉमी लगातार दूसरी तिमाही में लगभग 8% की वृद्धि दर्ज करने के लिए तैयार है, जिससे मजबूत ग्रोथ का सिलसिला जारी रहेगा. अर्थव्यवस्था की मजबूती का संकेत हाल के आंकड़ों और अनुमानों से भी मिल रहा है. जुलाई से सितंबर तिमाही में भारत की GDP ग्रोथ करीब 7.6% रहने का अनुमान लगाया गया है, जबकि कुछ अनुमानों में यह 8% के आसपास भी पहुंच सकती है.
+
+पहली तिमाही में भी थी जोरदार जहां दूसरी तिमाही में देश की ग्रोथ रेट में ताबड़तोड़ उछाल और इसके 8 फीसदी रहने का अनुमान जताया जा रहा है, तो बता दें कि पहली तिमाही में भी India GDP Growth Rate उम्मीद से बेहतर रही थी. अप्रैल-जून तिमाही में अर्थव्यवस्था 7.8% की दर से आगे बढ़ी थी. इस नए बढ़े हुए अनुमान के पीछे कई आधार शामिल किए गए हैं. रिपोर्ट में कहा गया है कि मजबूत घरेलू मांग, खपत में तेजी और निवेश में सुधार के दम पर देश की आर्थिक विकास दर करीब 8% रहने का अनुमान है.
+
+आज सरकार जारी करेगी आंकड़े बता दें कि देश की जीडीपी ग्रोथ की रफ्तार अनुमानों से अनुसार रहती है या फिर इससे बेहतर, सोमवार को पता चल जाएगा, जब सरकार GDP Growth Data जारी करेगी. जहां कुछ इकोनॉमिस्ट में 8% ग्रोथ रेट की उम्मीद जताई है, तो वहीं ब्लूमबर्ग ब्लूमबर्ग सर्वे का औसत अनुमान सितंबर तक की तीन महीनों में सकल घरेलू उत्पाद में पिछले वर्ष की तुलना में संभवतः 7.7% की वृद्धि का है. यह पिछली तिमाही की तुलना में थोड़ी कम होगी, लेकिन दूसरी ओर भारतीय रिजर्व बैंक यानी RBI के ग्रोथ रेट पूर्वानुमान 7.2% से अधिक होगी.
+
+रेपो रेट -महंगाई बन रही चुनौती अर्थशास्त्रियों ने इंडियन इकोनॉमी की तेज रफ्तार को लेकर जाहिए किए गए नए अनुमानों के बीच महंगाई की चुनौती के बढ़ने का भी जिक्र किया है और इसके चलते रिजर्व बैंक (RBI) ब्याज दरों यानी रेपो रेट में आगे भी बढ़ोतरी कर सकता है. रिपोर्ट की मानें, तो आर्थिक गतिविधियां मजबूत रहने के साथ महंगाई का दबाव भी बढ़ रहा है.
+
+खासतौर पर खाद्य पदार्थों की कीमतों, मौसम की अनिश्चितता, अल नीनो के प्रभाव और शादी-त्योहारों के दौरान मांग बढ़ने से महंगाई ऊपर जा सकती है. इस बीच तमाम रिपोर्ट्स में ऐसी आशंका भी जताई गई हैं, कि RBI दिसंबर की एमपीसी मीट में रेपो रेट को 0.25% बढ़ाकर 5.75% कर सकता है. इसके बाद फरवरी 2027 में एक और बढ़ोतरी की संभावना जताई जा रही है, जिससे रेपो रेट 6% तक पहुंच सकता है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/news/story/good-news-indian-economy-pm-modi-govt-gdp-8pc-grow-again-amid-repo-rate-hike-ahead-tutc-dskc-2710056-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Good News For Economy: फिर आई गुड न्यूज, भारत रुकने वाला नहीं... 8% तक रहेगी इकोनॉमी की रफ्तार! - AajTak`,
+    summary_hi: `Good News For Economy: फिर आई गुड न्यूज, भारत रुकने वाला नहीं... 8% तक रहेगी इकोनॉमी की रफ्तार! AajTak भारत की अर्थव्यवस्था को मिली नई रफ्तार, जुलाई-सितंबर में 7.9% रही GDP ग्रोथ; अनुमान से बेहतर रहे आंकड़े India TV Hindi ‘ब्राइट स्पॉट बना `,
+    content_hi: `### Good News For Indian Economy: भारतीय अर्थव्यवस्था तेज रफ्तार से दौड़ रही है और इसमें तेजी आगे भी जारी रहने वाली है. कई अर्थशास्त्रियों ने दूसरी तिमाही में GDP Growth 8% रहने का अनुमान जाहिर किया है.
+
+भारत रुकने वाला नहीं है, ग्लोबल चुनौतियां हों या फिर महंगाई का बढ़ता जोखिम, जीडीपी की रफ्तार तेज बनी रह सकती है. आईएमएफ से लेकर वर्ल्ड बैंक समेत मूडीज, जेफरीज जैसी ग्लोबल एजेंसियों ने इंडियन इकोनॉमी का लोहा माना है और अब कई एक्सपर्ट्स ने जुलाई-सितंबर जीडीपी ग्रोथ रेट 8% रहने का अनुमान लगाया है, जो तमाम अनुमानों से कहीं ज्यादा बेहतर है. हालांकि, इस गुड न्यूज के साथ ही अर्थशास्त्रियों ने देश में बढ़ती ब्याज दर और महंगाई को लेकर चिंता जरूर जाहिर की है.
+
+इस रफ्तार से भागेगी देश की इकोनॉमी ब्लूमबर्ग की रिपोर्ट के मुताबिक, इंडियन इकोनॉमी लगातार दूसरी तिमाही में लगभग 8% की वृद्धि दर्ज करने के लिए तैयार है, जिससे मजबूत ग्रोथ का सिलसिला जारी रहेगा. अर्थव्यवस्था की मजबूती का संकेत हाल के आंकड़ों और अनुमानों से भी मिल रहा है. जुलाई से सितंबर तिमाही में भारत की GDP ग्रोथ करीब 7.6% रहने का अनुमान लगाया गया है, जबकि कुछ अनुमानों में यह 8% के आसपास भी पहुंच सकती है.
+
+पहली तिमाही में भी थी जोरदार जहां दूसरी तिमाही में देश की ग्रोथ रेट में ताबड़तोड़ उछाल और इसके 8 फीसदी रहने का अनुमान जताया जा रहा है, तो बता दें कि पहली तिमाही में भी India GDP Growth Rate उम्मीद से बेहतर रही थी. अप्रैल-जून तिमाही में अर्थव्यवस्था 7.8% की दर से आगे बढ़ी थी. इस नए बढ़े हुए अनुमान के पीछे कई आधार शामिल किए गए हैं. रिपोर्ट में कहा गया है कि मजबूत घरेलू मांग, खपत में तेजी और निवेश में सुधार के दम पर देश की आर्थिक विकास दर करीब 8% रहने का अनुमान है.
+
+आज सरकार जारी करेगी आंकड़े बता दें कि देश की जीडीपी ग्रोथ की रफ्तार अनुमानों से अनुसार रहती है या फिर इससे बेहतर, सोमवार को पता चल जाएगा, जब सरकार GDP Growth Data जारी करेगी. जहां कुछ इकोनॉमिस्ट में 8% ग्रोथ रेट की उम्मीद जताई है, तो वहीं ब्लूमबर्ग ब्लूमबर्ग सर्वे का औसत अनुमान सितंबर तक की तीन महीनों में सकल घरेलू उत्पाद में पिछले वर्ष की तुलना में संभवतः 7.7% की वृद्धि का है. यह पिछली तिमाही की तुलना में थोड़ी कम होगी, लेकिन दूसरी ओर भारतीय रिजर्व बैंक यानी RBI के ग्रोथ रेट पूर्वानुमान 7.2% से अधिक होगी.
+
+रेपो रेट -महंगाई बन रही चुनौती अर्थशास्त्रियों ने इंडियन इकोनॉमी की तेज रफ्तार को लेकर जाहिए किए गए नए अनुमानों के बीच महंगाई की चुनौती के बढ़ने का भी जिक्र किया है और इसके चलते रिजर्व बैंक (RBI) ब्याज दरों यानी रेपो रेट में आगे भी बढ़ोतरी कर सकता है. रिपोर्ट की मानें, तो आर्थिक गतिविधियां मजबूत रहने के साथ महंगाई का दबाव भी बढ़ रहा है.
+
+खासतौर पर खाद्य पदार्थों की कीमतों, मौसम की अनिश्चितता, अल नीनो के प्रभाव और शादी-त्योहारों के दौरान मांग बढ़ने से महंगाई ऊपर जा सकती है. इस बीच तमाम रिपोर्ट्स में ऐसी आशंका भी जताई गई हैं, कि RBI दिसंबर की एमपीसी मीट में रेपो रेट को 0.25% बढ़ाकर 5.75% कर सकता है. इसके बाद फरवरी 2027 में एक और बढ़ोतरी की संभावना जताई जा रही है, जिससे रेपो रेट 6% तक पहुंच सकता है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/news/story/good-news-indian-economy-pm-modi-govt-gdp-8pc-grow-again-amid-repo-rate-hike-ahead-tutc-dskc-2710056-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Good News For Economy: फिर आई गुड न्यूज, भारत रुकने वाला नहीं... 8% तक रहेगी इकोनॉमी की रफ्तार! - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 370,
+    title: `Gigabyte Control Center update reportedly fixes Nvidia GPU game stuttering - Mezha.net`,
+    slug: `gigabyte-control-center-update-reportedly-fixes-nvidia-gpu-game-stutte-2026`,
+    original_title: `Gigabyte Control Center update reportedly fixes Nvidia GPU game stuttering - Mezha.net`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:56:56Z`,
+    updated_at: `2026-11-30T15:56:56Z`,
+    source_name: `Mezha.net`,
+    source_url: `https://mezha.net/eng/news/mezha-0983b68f4f9fa88f9a77067b_gigabyte_control_center/`,
+    source_courtesy: `Source: Mezha.net`,
+    image_url: `/images/articles/gigabyte-control-center-update-reportedly-fixes-nvidia-gpu-game-stutte-2026.jpg`,
+    image_alt: `Gigabyte Control Center update reportedly fixes Nvidia GPU game stuttering - Mezha.net`,
+    image_courtesy: `Image: Mezha.net (External Source Attribution)`,
+    image_photographer: `Mezha.net`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `A clash between Nvidia driver version 595.71 and Gigabyte Control Center was linked to game stuttering on PCs with Gigabyte Nvidia graphics cards. The hub’s latest version is reported to resolve the issue, although Gigabyte has not official`,
+    content: `A clash between Nvidia driver version 595.71 and Gigabyte Control Center was linked to game stuttering on PCs with Gigabyte Nvidia graphics cards. The hub’s latest version is reported to resolve the issue, although Gigabyte has not officially acknowledged it.
+
+Gigabyte Control Center manages the company’s motherboards, graphics cards and other products. It includes controls for fan speeds and RGB lighting. Uniko's Hardware, citing VideoCardz, reports that the stuttering was connected to the app’s lighting functions.
+
+A user on the Chinese forum Bilibili, known as Bilibili 51972, investigated stuttering that was initially thought to involve an AMD CPU. The user found a clash between Nvidia driver version 595.71 and Gigabyte Control Center instead. The timing of the stutters corresponded with the RGB lighting pattern, and the user used AI-assisted reverse engineering to develop a workaround.
+
+Gigabyte’s latest Control Center version reportedly fixes the clash, so users experiencing the issue can update the software. However, Gigabyte has not officially acknowledged the problem or documented a fix in the update notes; Uniko's Hardware says the update resolves the stuttering.
+
+The issue also raises the question of whether to use broad hardware management hubs. They provide one place to adjust settings such as fan speeds, lighting and power, but some PC gamers warn about bloatware and point out that similar controls are available elsewhere.
+
+SignalRGB and OpenRGB are commonly recommended for lighting, though both also have detractors. Windows 11 includes a basic RGB hub. Using alternatives may mean giving up automatic update alerts from software such as Gigabyte Control Center, requiring users to check for motherboard updates themselves and install major releases with important security fixes when needed.
+
+Reports that Gigabyte fired the team responsible for Control Center after the issue remain unverified. Other rumors claim that any staff changes at the company happened before the incident.
+
+---
+
+**Original Source:** [Mezha.net](https://mezha.net/eng/news/mezha-0983b68f4f9fa88f9a77067b_gigabyte_control_center/)`,
+    title_en: `Gigabyte Control Center update reportedly fixes Nvidia GPU game stuttering - Mezha.net`,
+    summary_en: `A clash between Nvidia driver version 595.71 and Gigabyte Control Center was linked to game stuttering on PCs with Gigabyte Nvidia graphics cards. The hub’s latest version is reported to resolve the issue, although Gigabyte has not official`,
+    content_en: `A clash between Nvidia driver version 595.71 and Gigabyte Control Center was linked to game stuttering on PCs with Gigabyte Nvidia graphics cards. The hub’s latest version is reported to resolve the issue, although Gigabyte has not officially acknowledged it.
+
+Gigabyte Control Center manages the company’s motherboards, graphics cards and other products. It includes controls for fan speeds and RGB lighting. Uniko's Hardware, citing VideoCardz, reports that the stuttering was connected to the app’s lighting functions.
+
+A user on the Chinese forum Bilibili, known as Bilibili 51972, investigated stuttering that was initially thought to involve an AMD CPU. The user found a clash between Nvidia driver version 595.71 and Gigabyte Control Center instead. The timing of the stutters corresponded with the RGB lighting pattern, and the user used AI-assisted reverse engineering to develop a workaround.
+
+Gigabyte’s latest Control Center version reportedly fixes the clash, so users experiencing the issue can update the software. However, Gigabyte has not officially acknowledged the problem or documented a fix in the update notes; Uniko's Hardware says the update resolves the stuttering.
+
+The issue also raises the question of whether to use broad hardware management hubs. They provide one place to adjust settings such as fan speeds, lighting and power, but some PC gamers warn about bloatware and point out that similar controls are available elsewhere.
+
+SignalRGB and OpenRGB are commonly recommended for lighting, though both also have detractors. Windows 11 includes a basic RGB hub. Using alternatives may mean giving up automatic update alerts from software such as Gigabyte Control Center, requiring users to check for motherboard updates themselves and install major releases with important security fixes when needed.
+
+Reports that Gigabyte fired the team responsible for Control Center after the issue remain unverified. Other rumors claim that any staff changes at the company happened before the incident.
+
+---
+
+**Original Source:** [Mezha.net](https://mezha.net/eng/news/mezha-0983b68f4f9fa88f9a77067b_gigabyte_control_center/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Mezha.net.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Gigabyte Control Center update reportedly fixes Nvidia GPU game stuttering - Mezha.net.`,
+    primary_source: `Mezha.net`,
+  },
+  {
+    id: 371,
+    title: `Samsung Galaxy S27 सीरीज होगी खास, चारों कैमरों से एक साथ कर पाएंगे वीडियो रिकॉर्डिंग - India TV Hindi`,
+    slug: `samsung-galaxy-s27-india-tv-hindi-2026`,
+    original_title: `Samsung Galaxy S27 सीरीज होगी खास, चारों कैमरों से एक साथ कर पाएंगे वीडियो रिकॉर्डिंग - India TV Hindi`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:56:58Z`,
+    updated_at: `2026-11-30T15:56:58Z`,
+    source_name: `India TV Hindi`,
+    source_url: `https://www.indiatv.in/tech/tech-news/samsung-galaxy-s27-series-to-support-video-recording-from-all-cameras-2026-11-30-1257275`,
+    source_courtesy: `Source: India TV Hindi`,
+    image_url: `/images/articles/samsung-galaxy-s27-india-tv-hindi-2026.jpg`,
+    image_alt: `Samsung Galaxy S27 सीरीज होगी खास, चारों कैमरों से एक साथ कर पाएंगे वीडियो रिकॉर्डिंग - India TV Hindi`,
+    image_courtesy: `Image: India TV Hindi (External Source Attribution)`,
+    image_photographer: `India TV Hindi`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Samsung Galaxy S27 सीरीज के बारे में लगातार नई जानकारियां सामने आई हैं। सैमसंग की यह फ्लैगशिप सीरीज 2027 की शुरुआत में भारत समेत ग्लोबली लॉन्च की जाएगी। इस सीरीज में कंपनी इस बार चार डिवाइसेज Galaxy S27, Galaxy S27+, Galaxy S27 Pro और Galax`,
+    content: `Samsung Galaxy S27 सीरीज के बारे में लगातार नई जानकारियां सामने आई हैं। सैमसंग की यह फ्लैगशिप सीरीज 2027 की शुरुआत में भारत समेत ग्लोबली लॉन्च की जाएगी। इस सीरीज में कंपनी इस बार चार डिवाइसेज Galaxy S27, Galaxy S27+, Galaxy S27 Pro और Galaxy S27 Ultra लॉन्च कर सकती है। इन सभी डिवाइसेज के कैमरा मॉड्यूल में बड़ा अपग्रेड देखने को मिल सकता है।
+
+चारों कैमरे से एक साथ वीडियो रिकॉर्डिंग अपकमिंग Galaxy S27 सीरीज से जुड़ी एक नई जानकारी सामने आई है। Ice Universe ने दावा किया है कि सैमसंग इस अपकमिंग सीरीज में ओपन गेट वीडियो रिकॉर्डिंग फीचर जोड़ सकता है, जिसकी मदद से फोन के सभी कैमरों से एक साथ वीडियो रिकॉर्डिंग की जा सकती है। टिप्स्टर के मुताबिक, Samsung के लेटेस्ट OneUI 9.5 कैमरा ऐप की कोडिंग से यह पता चला है।
+
+अपकमिंग डिवाइस में मेन के साथ-साथ अल्ट्रा वाइड और टेलीफोटो के अलावा फ्रंट कैमरे से भी एक साथ वीडियो रिकॉर्डिंग करने की सुविधा मिलेगी। Ice Universe ने ये भी दावा किया है कि यह फीचर केवल Samsung Galaxy S27 Ultra तक की सीमित नहीं रहेगा, बल्कि इसको Galaxy S27 सीरीज के अन्य मॉडल में भी दिया जा सकता है।
+
+ओपन गेड रिकॉर्डिंग में फोन के कैमरा सेंसर के फुल इमेजिंग एरिया को कवर किया जाता है, जिसकी वजह से यूजर्स को फुटेज एडिट करते समय पूरी कवरेज मिलती है और वो अलग-अलग एंगल से वीडियो शूट करने की बजाय एक बार में ही सभी कैमरों से वीडियो रिकॉर्डिंग कर सकता है। 16MP का सेल्फी कैमरा रिपोर्ट के मुताबिक, सैमसंग की अपकमिंग सीरीज के प्रो और अल्ट्रा मॉडल में 16MP का सेल्फी कैमरा मिल सकता है।
+
+वहीं, अन्य मॉडल्स में 12MP का फ्रंट कैमरा दिया जा सकता है। कैमरा ऐप के जरिए 4640 x 3480 पिक्सल रेजलूशन के साथ वीडियो रिकॉर्डिंग की जा सकेगी। पिछले दिनों Galaxy S27 Ultra की दो तस्वीरें चीनी सोशल मीडिया प्लेटफॉर्म Weibo पर लीक हुई है। डमी यूनिट्स में सैमसंग के अपकमिंग फोन का कैमरा मॉड्यूल पिछले Galaxy S26 Ultra से अलग दिख रहा है।
+
+इसमें दो बड़े कैमरा रिंग ऊपर और नीचे वर्टिकली अलाइंड हैं। वहीं, इसके नीचे की तरफ S-Pen का स्लॉट देखा जा सकता है। Ice Universe की रिपोर्ट के मुताबिक, यह फोन चार बेस कलर ऑप्शन- Black, Blue, Light Pink और White में पेश किया जाएगा। Galaxy S27 Ultra के डमी यूनिट्स के बैक में चार कट आउट्स देखे जा सकते हैं।
+
+हालांकि, इसमें यह कहना मुश्किल होगा कि सभी कैमरा सेंसर के लिए हैं या इनमें से किसी में LED फ्लैश दिया जाएगा। अपकमिंग फोन के बारे में पहले आई लीक रिपोर्ट्स के मुताबिक, इसमें ट्रिपल कैमरा सेटअप मिलेगा, जिसमें 200MP का मेन यानी प्राइमरी कैमरा दिया जाएगा। इसके साथ 50MP का अल्ट्रा वाइड और 50MP का पेरीस्कोप टेलीफोटो कैमरा मिलेगा।
+
+यह फोन 5x ऑप्टिकल जूम को सपोर्ट कर सकता है। यह भी पढ़ें - 200Mbps की स्पीड, 5000GB डेटा, 25 से ज्यादा OTT, BSNL का तगड़ा WiFi प्लान
+
+---
+
+**मूल स्रोत (Original Source):** [India TV Hindi](https://www.indiatv.in/tech/tech-news/samsung-galaxy-s27-series-to-support-video-recording-from-all-cameras-2026-11-30-1257275)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Samsung Galaxy S27 सीरीज होगी खास, चारों कैमरों से एक साथ कर पाएंगे वीडियो रिकॉर्डिंग - India TV Hindi`,
+    summary_hi: `Samsung Galaxy S27 सीरीज के बारे में लगातार नई जानकारियां सामने आई हैं। सैमसंग की यह फ्लैगशिप सीरीज 2027 की शुरुआत में भारत समेत ग्लोबली लॉन्च की जाएगी। इस सीरीज में कंपनी इस बार चार डिवाइसेज Galaxy S27, Galaxy S27+, Galaxy S27 Pro और Galax`,
+    content_hi: `Samsung Galaxy S27 सीरीज के बारे में लगातार नई जानकारियां सामने आई हैं। सैमसंग की यह फ्लैगशिप सीरीज 2027 की शुरुआत में भारत समेत ग्लोबली लॉन्च की जाएगी। इस सीरीज में कंपनी इस बार चार डिवाइसेज Galaxy S27, Galaxy S27+, Galaxy S27 Pro और Galaxy S27 Ultra लॉन्च कर सकती है। इन सभी डिवाइसेज के कैमरा मॉड्यूल में बड़ा अपग्रेड देखने को मिल सकता है।
+
+चारों कैमरे से एक साथ वीडियो रिकॉर्डिंग अपकमिंग Galaxy S27 सीरीज से जुड़ी एक नई जानकारी सामने आई है। Ice Universe ने दावा किया है कि सैमसंग इस अपकमिंग सीरीज में ओपन गेट वीडियो रिकॉर्डिंग फीचर जोड़ सकता है, जिसकी मदद से फोन के सभी कैमरों से एक साथ वीडियो रिकॉर्डिंग की जा सकती है। टिप्स्टर के मुताबिक, Samsung के लेटेस्ट OneUI 9.5 कैमरा ऐप की कोडिंग से यह पता चला है।
+
+अपकमिंग डिवाइस में मेन के साथ-साथ अल्ट्रा वाइड और टेलीफोटो के अलावा फ्रंट कैमरे से भी एक साथ वीडियो रिकॉर्डिंग करने की सुविधा मिलेगी। Ice Universe ने ये भी दावा किया है कि यह फीचर केवल Samsung Galaxy S27 Ultra तक की सीमित नहीं रहेगा, बल्कि इसको Galaxy S27 सीरीज के अन्य मॉडल में भी दिया जा सकता है।
+
+ओपन गेड रिकॉर्डिंग में फोन के कैमरा सेंसर के फुल इमेजिंग एरिया को कवर किया जाता है, जिसकी वजह से यूजर्स को फुटेज एडिट करते समय पूरी कवरेज मिलती है और वो अलग-अलग एंगल से वीडियो शूट करने की बजाय एक बार में ही सभी कैमरों से वीडियो रिकॉर्डिंग कर सकता है। 16MP का सेल्फी कैमरा रिपोर्ट के मुताबिक, सैमसंग की अपकमिंग सीरीज के प्रो और अल्ट्रा मॉडल में 16MP का सेल्फी कैमरा मिल सकता है।
+
+वहीं, अन्य मॉडल्स में 12MP का फ्रंट कैमरा दिया जा सकता है। कैमरा ऐप के जरिए 4640 x 3480 पिक्सल रेजलूशन के साथ वीडियो रिकॉर्डिंग की जा सकेगी। पिछले दिनों Galaxy S27 Ultra की दो तस्वीरें चीनी सोशल मीडिया प्लेटफॉर्म Weibo पर लीक हुई है। डमी यूनिट्स में सैमसंग के अपकमिंग फोन का कैमरा मॉड्यूल पिछले Galaxy S26 Ultra से अलग दिख रहा है।
+
+इसमें दो बड़े कैमरा रिंग ऊपर और नीचे वर्टिकली अलाइंड हैं। वहीं, इसके नीचे की तरफ S-Pen का स्लॉट देखा जा सकता है। Ice Universe की रिपोर्ट के मुताबिक, यह फोन चार बेस कलर ऑप्शन- Black, Blue, Light Pink और White में पेश किया जाएगा। Galaxy S27 Ultra के डमी यूनिट्स के बैक में चार कट आउट्स देखे जा सकते हैं।
+
+हालांकि, इसमें यह कहना मुश्किल होगा कि सभी कैमरा सेंसर के लिए हैं या इनमें से किसी में LED फ्लैश दिया जाएगा। अपकमिंग फोन के बारे में पहले आई लीक रिपोर्ट्स के मुताबिक, इसमें ट्रिपल कैमरा सेटअप मिलेगा, जिसमें 200MP का मेन यानी प्राइमरी कैमरा दिया जाएगा। इसके साथ 50MP का अल्ट्रा वाइड और 50MP का पेरीस्कोप टेलीफोटो कैमरा मिलेगा।
+
+यह फोन 5x ऑप्टिकल जूम को सपोर्ट कर सकता है। यह भी पढ़ें - 200Mbps की स्पीड, 5000GB डेटा, 25 से ज्यादा OTT, BSNL का तगड़ा WiFi प्लान
+
+---
+
+**मूल स्रोत (Original Source):** [India TV Hindi](https://www.indiatv.in/tech/tech-news/samsung-galaxy-s27-series-to-support-video-recording-from-all-cameras-2026-11-30-1257275)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट India TV Hindi के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Samsung Galaxy S27 सीरीज होगी खास, चारों कैमरों से एक साथ कर पाएंगे वीडियो रिकॉर्डिंग - India TV Hindi से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `India TV Hindi`,
+  },
+  {
+    id: 372,
+    title: `UPSC CURRENT AFFAIRS – 30 NOVEMBER 2026 - INSIGHTS IAS`,
+    slug: `upsc-current-affairs-30-november-2026-insights-ias-2026`,
+    original_title: `UPSC CURRENT AFFAIRS – 30 NOVEMBER 2026 - INSIGHTS IAS`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:01Z`,
+    updated_at: `2026-11-30T15:57:01Z`,
+    source_name: `INSIGHTS IAS`,
+    source_url: `https://www.insightsonindia.com/2026/11/30/upsc-current-affairs-30-november-2026/`,
+    source_courtesy: `Source: INSIGHTS IAS`,
+    image_url: `https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `UPSC CURRENT AFFAIRS – 30 NOVEMBER 2026 - INSIGHTS IAS`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Today’s Daily Current Affairs covers the revival of South Asian regionalism, focusing on SAARC’s prolonged dormancy, low intra-regional trade and the need for flexible cooperation through BIMSTEC, BBIN and renewed multilateral engagement. G`,
+    content: `Today’s Daily Current Affairs covers the revival of South Asian regionalism, focusing on SAARC’s prolonged dormancy, low intra-regional trade and the need for flexible cooperation through BIMSTEC, BBIN and renewed multilateral engagement. GS Paper 3 highlights the growing threat of cybercrime and deepfake abuse against women, including cyberstalking, sextortion and non-consensual synthetic imagery, alongside legal and technological responses. CME covers the India International Trade Fair (IITF) 2026 and its role in trade promotion and citizen-centric services. Prelims topics include Dr. Bhupen Hazarika, the Kalpasar Project, Bassi Nuclear Power Project, Hampi’s Stone Chariot, ICCAT and contempt of court. Mapping focuses on Spain.
+
+Context: Renewed calls by Bangladesh and Maldives to revive SAARC , whose last summit was held in 2014, have reignited the debate on South Asian regional integration.
+
+About Reviving South Asian Regionalism :
+
+State of Regional Integration in South Asia:
+
+Challenges to South Asian Regionalism:
+
+E.g., SAARC’s unanimity charter rule letting bilateral tensions stall summit-level cooperation for over a decade.
+
+E.g., domestic “India Out” or sovereignty-centric campaigns in the Maldives, Bangladesh, and Nepal constraining overtly pro-India initiatives.
+
+Significance of Regional Cooperation in South Asia:
+
+E.g., coordinating regional supply chains to ease inflation and joblessness in Pakistan [~11% inflation in August 2026], Bangladesh [>8% inflation and ~8 million pushed into poverty over four years], and Sri Lanka.
+
+India’s Role in Advancing South Asian Regionalism
+
+Home to a quarter of humanity, South Asia can no longer afford the economic and ecological costs of fragmentation amid rising youth aspirations and climate shocks. Reviving regionalism requires New Delhi to blend its Neighbourhood First vision with non-reciprocal multilateral leadership, while neighbours commit to sovereign regional cooperation free from external manipulation—restarting incremental dialogue and trade to turn shared cultural bonds into shared prosperity.
+
+“SAARC’s stagnation exposes the gap between India’s regional leadership aspirations and regional realities”. Discuss.
+
+### Cybercrime & Deepfake Abuse Against Women
+
+Context: Online crimes against women in India more than doubled between 2020 and 2024, according to NCRP data, raising concerns over cyberstalking, deepfake abuse and platform accountability .
+
+About Cybercrime & Deepfake Abuse Against Women :
+
+Causes Behind the Rise in Cybercrime Against Women
+
+E.g., a 17-year-old Delhi girl whose face was morphed onto explicit videos and uploaded across 28 adult and file-hosting links.
+
+E.g., known offenders—92% men in Meri Trustline cases—leaking private photos for revenge.
+
+E.g., unknown actors creating backup profiles immediately after being blocked to continue threats.
+
+Initiatives Taken to Counter Cybercrime & Deepfake Abuse
+
+Challenges Associated with Tackling Online Abuse:
+
+E.g., search thumbnails and traces in the Delhi minor’s case persisting even after 28 links were deleted and fingerprinted.
+
+E.g., offshore servers routed via VPNs and encrypted file-sharing links.
+
+The surge in cyberstalking, sextortion, and AI deepfakes shows that digital spaces are increasingly weaponized against women’s privacy, dignity, and bodily autonomy. While India’s 2026 Intermediary Rules and the NCRP provide essential guardrails, persistent re-uploads, offshore anonymity, and social stigma continue to obstruct justice. Combining strict platform liability and automated hash-filtering with survivor-centric policing and digital literacy is vital to securing a safe cyberspace for women.
+
+Examine the major cyber threats facing India, including cyber terrorism and cyber warfare. Analyse the challenges in attribution and deterrence. Outline measures to enhance national cyber security.
+
+### The India International Trade Fair (IITF) 2026
+
+Context: The Employees’ Provident Fund Organisation (EPFO) pavilion won the Bronze Medal for Public Communication and Outreach at the 45th India International Trade Fair (IITF) 2026, held at Bharat Mandapam, New Delhi.
+
+About The India International Trade Fair (IITF) 2026 :
+
+Organisation: India Trade Promotion Organisation (ITPO), under the Department of Commerce, Ministry of Commerce and Industry.
+
+Context: Prime Minister of India is participating in the Closing Ceremony of the Birth Centenary Celebrations of Bharat Ratna Dr. Bhupen Hazarika at Bharat Mandapam, New Delhi.
+
+---
+
+**Original Source:** [INSIGHTS IAS](https://www.insightsonindia.com/2026/11/30/upsc-current-affairs-30-november-2026/)`,
+    title_en: `UPSC CURRENT AFFAIRS – 30 NOVEMBER 2026 - INSIGHTS IAS`,
+    summary_en: `Today’s Daily Current Affairs covers the revival of South Asian regionalism, focusing on SAARC’s prolonged dormancy, low intra-regional trade and the need for flexible cooperation through BIMSTEC, BBIN and renewed multilateral engagement. G`,
+    content_en: `Today’s Daily Current Affairs covers the revival of South Asian regionalism, focusing on SAARC’s prolonged dormancy, low intra-regional trade and the need for flexible cooperation through BIMSTEC, BBIN and renewed multilateral engagement. GS Paper 3 highlights the growing threat of cybercrime and deepfake abuse against women, including cyberstalking, sextortion and non-consensual synthetic imagery, alongside legal and technological responses. CME covers the India International Trade Fair (IITF) 2026 and its role in trade promotion and citizen-centric services. Prelims topics include Dr. Bhupen Hazarika, the Kalpasar Project, Bassi Nuclear Power Project, Hampi’s Stone Chariot, ICCAT and contempt of court. Mapping focuses on Spain.
+
+Context: Renewed calls by Bangladesh and Maldives to revive SAARC , whose last summit was held in 2014, have reignited the debate on South Asian regional integration.
+
+About Reviving South Asian Regionalism :
+
+State of Regional Integration in South Asia:
+
+Challenges to South Asian Regionalism:
+
+E.g., SAARC’s unanimity charter rule letting bilateral tensions stall summit-level cooperation for over a decade.
+
+E.g., domestic “India Out” or sovereignty-centric campaigns in the Maldives, Bangladesh, and Nepal constraining overtly pro-India initiatives.
+
+Significance of Regional Cooperation in South Asia:
+
+E.g., coordinating regional supply chains to ease inflation and joblessness in Pakistan [~11% inflation in August 2026], Bangladesh [>8% inflation and ~8 million pushed into poverty over four years], and Sri Lanka.
+
+India’s Role in Advancing South Asian Regionalism
+
+Home to a quarter of humanity, South Asia can no longer afford the economic and ecological costs of fragmentation amid rising youth aspirations and climate shocks. Reviving regionalism requires New Delhi to blend its Neighbourhood First vision with non-reciprocal multilateral leadership, while neighbours commit to sovereign regional cooperation free from external manipulation—restarting incremental dialogue and trade to turn shared cultural bonds into shared prosperity.
+
+“SAARC’s stagnation exposes the gap between India’s regional leadership aspirations and regional realities”. Discuss.
+
+### Cybercrime & Deepfake Abuse Against Women
+
+Context: Online crimes against women in India more than doubled between 2020 and 2024, according to NCRP data, raising concerns over cyberstalking, deepfake abuse and platform accountability .
+
+About Cybercrime & Deepfake Abuse Against Women :
+
+Causes Behind the Rise in Cybercrime Against Women
+
+E.g., a 17-year-old Delhi girl whose face was morphed onto explicit videos and uploaded across 28 adult and file-hosting links.
+
+E.g., known offenders—92% men in Meri Trustline cases—leaking private photos for revenge.
+
+E.g., unknown actors creating backup profiles immediately after being blocked to continue threats.
+
+Initiatives Taken to Counter Cybercrime & Deepfake Abuse
+
+Challenges Associated with Tackling Online Abuse:
+
+E.g., search thumbnails and traces in the Delhi minor’s case persisting even after 28 links were deleted and fingerprinted.
+
+E.g., offshore servers routed via VPNs and encrypted file-sharing links.
+
+The surge in cyberstalking, sextortion, and AI deepfakes shows that digital spaces are increasingly weaponized against women’s privacy, dignity, and bodily autonomy. While India’s 2026 Intermediary Rules and the NCRP provide essential guardrails, persistent re-uploads, offshore anonymity, and social stigma continue to obstruct justice. Combining strict platform liability and automated hash-filtering with survivor-centric policing and digital literacy is vital to securing a safe cyberspace for women.
+
+Examine the major cyber threats facing India, including cyber terrorism and cyber warfare. Analyse the challenges in attribution and deterrence. Outline measures to enhance national cyber security.
+
+### The India International Trade Fair (IITF) 2026
+
+Context: The Employees’ Provident Fund Organisation (EPFO) pavilion won the Bronze Medal for Public Communication and Outreach at the 45th India International Trade Fair (IITF) 2026, held at Bharat Mandapam, New Delhi.
+
+About The India International Trade Fair (IITF) 2026 :
+
+Organisation: India Trade Promotion Organisation (ITPO), under the Department of Commerce, Ministry of Commerce and Industry.
+
+Context: Prime Minister of India is participating in the Closing Ceremony of the Birth Centenary Celebrations of Bharat Ratna Dr. Bhupen Hazarika at Bharat Mandapam, New Delhi.
+
+---
+
+**Original Source:** [INSIGHTS IAS](https://www.insightsonindia.com/2026/11/30/upsc-current-affairs-30-november-2026/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to INSIGHTS IAS.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for UPSC CURRENT AFFAIRS – 30 NOVEMBER 2026 - INSIGHTS IAS.`,
+    primary_source: `INSIGHTS IAS`,
+  },
+  {
+    id: 373,
+    title: `पाकिस्तानी अंतरिक्ष यात्री चीन के स्पेस स्टेशन से धरती पर लौटे - AajTak`,
+    slug: `world-breaking-report-38226-373-2026`,
+    original_title: `पाकिस्तानी अंतरिक्ष यात्री चीन के स्पेस स्टेशन से धरती पर लौटे - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:06Z`,
+    updated_at: `2026-11-30T15:57:06Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/science/story/pakistani-astronaut-returned-from-chinese-space-station-after-historic-trip-dskc-2710225-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0d16ced497b-pakistani-astronaut--zeeshan-ali-302517700.jpg`,
+    image_alt: `पाकिस्तानी अंतरिक्ष यात्री चीन के स्पेस स्टेशन से धरती पर लौटे - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `पाकिस्तान के पहले अंतरिक्ष यात्री जीशान अली सोमवार सुबह चीन के शेनझोउ-23 अंतरिक्ष यान से धरती पर सुरक्षित उतरे. उन्होंने चीन के तियांगोंग स्पेस स्टेशन पर पांच दिन बिताए. 40 वर्षीय पायलट ने पेलोड विशेषज्ञ के रूप में काम किया. लैंडिंग डोंगफें`,
+    content: `पाकिस्तान के पहले अंतरिक्ष यात्री जीशान अली सोमवार सुबह चीन के शेनझोउ-23 अंतरिक्ष यान से धरती पर सुरक्षित उतरे. उन्होंने चीन के तियांगोंग स्पेस स्टेशन पर पांच दिन बिताए. 40 वर्षीय पायलट ने पेलोड विशेषज्ञ के रूप में काम किया. लैंडिंग डोंगफेंग साइट पर हुई. जीशान ने कहा कि यह अनुभव शब्दों में बयान नहीं किया जा सकता.
+
+उन्होंने चीन और पाकिस्तान दोनों सरकारों का आभार जताया और दोनों देशों की दोस्ती को अंतरिक्ष से भी व्यापक बताया. और पढ़ेंयह यात्रा पाकिस्तान के विज्ञान क्षेत्र के लिए बड़ा कदम है. प्रधानमंत्री शहबाज शरीफ ने इसे सराहा. चीन के लिए भी यह स्पेस डिप्लोमेसी का महत्वपूर्ण प्रयास रहा. तियांगोंग स्टेशन को अंतरराष्ट्रीय सहयोग का केंद्र बनाने की कोशिश जारी है.
+
+नासा के अंतरराष्ट्रीय स्पेस स्टेशन के 2030 तक रिटायर होने की संभावना के बीच चीन अपना स्टेशन खोल रहा है. जीशान अली पहले विदेशी यात्री बने जो तियांगोंग पर गए. उन्होंने चार प्रयोगों में मदद की.Watch the moments taikonauts Zhang Zhiyuan and Li Jiaying, along with Pakistani astronaut Muhammad Zeeshan Ali, exited the Shenzhou-23 return capsule, after a historic trip to space.
+
+#SpaceChina https://t.co/Cf88LXMKx7— CGTN (@CGTNOfficial) November 29, 2026पुरानी साझेदारी की नई मंजिलचीन-पाकिस्तान अंतरिक्ष सहयोग 1990 के दशक से शुरू हुआ. चीन ने पाकिस्तानी उपग्रह प्रक्षेपित किए हैं. 2028 के आसपास एक पाकिस्तानी रोवर चीनी चंद्र मिशन पर जाने वाला है. यह मिशन उसी सहयोग की अगली कड़ी है.
+
+जीशान के साथ शेनझोउ-23 के कमांडर झांग झियुआन और हांगकांग की पहली अंतरिक्ष यात्री लाई का-यिंग भी लौटे. तीनों की सेहत अच्छी बताई गई. झांग ने कहा कि दुनिया के सभी देशों का स्वागत है ताकि अंतरिक्ष उपलब्धियां साझा की जा सकें. यह घटना सिर्फ वैज्ञानिक उपलब्धि नहीं बल्कि राजनयिक संदेश भी है.
+
+पाकिस्तान अपने युवाओं में विज्ञान की रुचि बढ़ाने का मौका देख रहा है. चीन अंतरराष्ट्रीय मंच पर अपनी स्पेस क्षमता दिखा रहा है. दोनों देश अब और गहन सहयोग की दिशा में बढ़ सकते हैं. जीशान अली का सफर साबित करता है कि साझा प्रयास से बड़े लक्ष्य हासिल किए जा सकते हैं. तियांगोंग अब सिर्फ चीनी स्टेशन नहीं बल्कि सहयोग का प्रतीक बन रहा है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/science/story/pakistani-astronaut-returned-from-chinese-space-station-after-historic-trip-dskc-2710225-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पाकिस्तानी अंतरिक्ष यात्री चीन के स्पेस स्टेशन से धरती पर लौटे - AajTak`,
+    summary_hi: `पाकिस्तान के पहले अंतरिक्ष यात्री जीशान अली सोमवार सुबह चीन के शेनझोउ-23 अंतरिक्ष यान से धरती पर सुरक्षित उतरे. उन्होंने चीन के तियांगोंग स्पेस स्टेशन पर पांच दिन बिताए. 40 वर्षीय पायलट ने पेलोड विशेषज्ञ के रूप में काम किया. लैंडिंग डोंगफें`,
+    content_hi: `पाकिस्तान के पहले अंतरिक्ष यात्री जीशान अली सोमवार सुबह चीन के शेनझोउ-23 अंतरिक्ष यान से धरती पर सुरक्षित उतरे. उन्होंने चीन के तियांगोंग स्पेस स्टेशन पर पांच दिन बिताए. 40 वर्षीय पायलट ने पेलोड विशेषज्ञ के रूप में काम किया. लैंडिंग डोंगफेंग साइट पर हुई. जीशान ने कहा कि यह अनुभव शब्दों में बयान नहीं किया जा सकता.
+
+उन्होंने चीन और पाकिस्तान दोनों सरकारों का आभार जताया और दोनों देशों की दोस्ती को अंतरिक्ष से भी व्यापक बताया. और पढ़ेंयह यात्रा पाकिस्तान के विज्ञान क्षेत्र के लिए बड़ा कदम है. प्रधानमंत्री शहबाज शरीफ ने इसे सराहा. चीन के लिए भी यह स्पेस डिप्लोमेसी का महत्वपूर्ण प्रयास रहा. तियांगोंग स्टेशन को अंतरराष्ट्रीय सहयोग का केंद्र बनाने की कोशिश जारी है.
+
+नासा के अंतरराष्ट्रीय स्पेस स्टेशन के 2030 तक रिटायर होने की संभावना के बीच चीन अपना स्टेशन खोल रहा है. जीशान अली पहले विदेशी यात्री बने जो तियांगोंग पर गए. उन्होंने चार प्रयोगों में मदद की.Watch the moments taikonauts Zhang Zhiyuan and Li Jiaying, along with Pakistani astronaut Muhammad Zeeshan Ali, exited the Shenzhou-23 return capsule, after a historic trip to space.
+
+#SpaceChina https://t.co/Cf88LXMKx7— CGTN (@CGTNOfficial) November 29, 2026पुरानी साझेदारी की नई मंजिलचीन-पाकिस्तान अंतरिक्ष सहयोग 1990 के दशक से शुरू हुआ. चीन ने पाकिस्तानी उपग्रह प्रक्षेपित किए हैं. 2028 के आसपास एक पाकिस्तानी रोवर चीनी चंद्र मिशन पर जाने वाला है. यह मिशन उसी सहयोग की अगली कड़ी है.
+
+जीशान के साथ शेनझोउ-23 के कमांडर झांग झियुआन और हांगकांग की पहली अंतरिक्ष यात्री लाई का-यिंग भी लौटे. तीनों की सेहत अच्छी बताई गई. झांग ने कहा कि दुनिया के सभी देशों का स्वागत है ताकि अंतरिक्ष उपलब्धियां साझा की जा सकें. यह घटना सिर्फ वैज्ञानिक उपलब्धि नहीं बल्कि राजनयिक संदेश भी है.
+
+पाकिस्तान अपने युवाओं में विज्ञान की रुचि बढ़ाने का मौका देख रहा है. चीन अंतरराष्ट्रीय मंच पर अपनी स्पेस क्षमता दिखा रहा है. दोनों देश अब और गहन सहयोग की दिशा में बढ़ सकते हैं. जीशान अली का सफर साबित करता है कि साझा प्रयास से बड़े लक्ष्य हासिल किए जा सकते हैं. तियांगोंग अब सिर्फ चीनी स्टेशन नहीं बल्कि सहयोग का प्रतीक बन रहा है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/science/story/pakistani-astronaut-returned-from-chinese-space-station-after-historic-trip-dskc-2710225-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पाकिस्तानी अंतरिक्ष यात्री चीन के स्पेस स्टेशन से धरती पर लौटे - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 374,
+    title: `India vs New Zealand, 2nd Test: Rahul, Padikkal keep visitors afloat in chase of 418`,
+    slug: `india-vs-new-zealand-2nd-test-rahul-padikkal-keep-visitors-afloat-in-c-2026`,
+    original_title: `India vs New Zealand, 2nd Test: Rahul, Padikkal keep visitors afloat in chase of 418`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `8 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:07Z`,
+    updated_at: `2026-11-30T15:57:07Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-in-christchurch-day-4-updates/article71759554.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/india-vs-new-zealand-2nd-test-rahul-padikkal-keep-visitors-afloat-in-c-2026.jpg`,
+    image_alt: `India vs New Zealand, 2nd Test: Rahul, Padikkal keep visitors afloat in chase of 418`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `CHRISTCHURCH K.L. Rahul and Devdutt Padikkal gave India a fighting chance of pulling off an improbable chase, or at least saving the second Test, with a resolute partnership against New Zealand on the penultimate day at Hagley Oval on Monda`,
+    content: `CHRISTCHURCH K.L. Rahul and Devdutt Padikkal gave India a fighting chance of pulling off an improbable chase, or at least saving the second Test, with a resolute partnership against New Zealand on the penultimate day at Hagley Oval on Monday (November 30 2026). Set 418 to win the series-deciding Test, India finished the fourth day at 115 for one, still 303 runs adrift.
+
+Rahul (50 n.o., 145b, 3x4) and Padikkal (36 n.o., 114b, 3x4) had added 72 for the second wicket, laying a solid foundation after Yashasvi Jaiswal’s dismissal had briefly threatened to derail the chase. If the weather permits a full day’s play on Tuesday, New Zealand will need nine wickets to seal the match and the series.
+
+IND vs NZ Test series: Relishing his childhood dreams of playing in SENA countries, Jurel enjoys every moment IND vs NZ Test series: Relishing his childhood dreams of playing in SENA countries, Jurel enjoys every moment Jurel struck his second consecutive half-century of the series against New Zealand, scoring a fluent 88 in India’s first innings of the second Test at Hagley Oval IND vs NZ Test series: Relishing his childhood dreams of playing in SENA countries, Jurel enjoys every moment storyline 1 The day had begun with New Zealand tightening its grip on the contest.
+
+Rachin Ravindra’s sixth Test century (120, 174b, 14x4, 2x6) and his 164-run fourth-wicket partnership with Daryl Mitchell (76 n.o., 111b, 7x4, 2x6) had taken the host to 257 for four at lunch, a lead of 367. Ravindra, who resumed on 46, reached his hundred in emphatic fashion, moving from fifty to three figures in just 71 deliveries.
+
+The left-hander took a particular liking to Gurnoor Brar’s short-ball ploy, pulling one behind square to reach the milestone before following it with another boundary and a six over backward square-leg. He eventually miscued an audacious drive off  Anshul Kamboj with three balls left in the session, and Shubman Gill took a straightforward catch at cover.
+
+India’s Test selection: consistently inconsistent? https://www.thehindu.com/sport/cricket/indias-test-selection-consistently-inconsistent/article71750131.ece Mitchell, content to rotate the strike during Ravindra’s assault, was unbeaten on 51 at the break. A chance to dismiss him had gone abegging earlier when Kamboj induced an edge that flew between Rishabh Pant and Rahul in the slips.
+
+Neither went for the catch, and the ball raced to the boundary. New Zealand accelerated after lunch, adding 50 runs in 3.3 overs before declaring at 307 for four. Mitchell went after Washington’s off-spin, and the declaration left India with a daunting target. The conditions, meanwhile, had changed significantly.
+
+A sunny morning gave way to gusty winds before the breeze eased and the skies turned overcast. With the light fading, the floodlights were switched on even before Kyle Jamieson and Matt Henry had completed their opening bursts. Rahul and Jaiswal were cautious, looking to play straight and negotiate the new ball.
+
+Rahul had a few anxious moments, with the ball taking the outside edge three times, but his soft hands ensured it fell short of the slip cordon. Jaiswal survived a DRS review off Jamieson, the on-field decision standing on umpire’s call. Ewen Chatfield: The story of Richard Hadlee’s bowling partner, the 1987 World Cup hat-trick and life after cricket Ewen Chatfield: The story of Richard Hadlee’s bowling partner, the 1987 World Cup hat-trick and life after cricket Ewen Chatfield has a pavilion named after him at the Basin Reserve, the spiritual home of New Zealand cricket Ewen Chatfield: The story of Richard Hadlee’s bowling partner, the 1987 World Cup hat-trick and life after cricket storyline 1 Having batted for 83 minutes, Jaiswal, however, undid much of his good work seven minutes before tea.
+
+Nathan Smith induced an unnecessary horizontal-bat shot, and wicketkeeper Tom Blundell safely pouched the edge. India went into the interval at 46 for one, the chase already looking a formidable proposition. Rahul, though, looked assured from the outset. He continued to play close to his body after the break, while Padikkal gradually grew in confidence at the other end.
+
+The left-hander had to negotiate a barrage of short deliveries from Jamieson and was involved in a verbal exchange with the New Zealand pacer, but did not allow the confrontation to distract him. The pair resisted the temptation to chase the target in a hurry, concentrating instead on building a partnership and seeing off the final session.
+
+Rahul brought up his half-century with a pulled single to fine-leg off Jacob Duffy in the penultimate over, a fitting reward for an innings built on discipline and sound judgement. Rishabh Pant overtakes Stokes to become the highest six-hitter in WTC history Rishabh Pant overtakes Stokes to become the highest six-hitter in WTC history Indian batters dominate the list of top five six-hitters in the WTC Rishabh Pant overtakes Stokes to become the highest six-hitter in WTC history storyline 1 With rain forecast for Tuesday, India’s task remains poised between the possible and the probable.
+
+Rahul and Padikkal’s stand has given the visitor a chance, but it will need far more of the same, and favourable weather, to deny New Zealand a series victory. K.L. Rahul and Devdutt Padikkal gave India a fighting chance of pulling off an improbable chase, or at least saving the second Test, with a resolute partnership on the penultimate day against New Zealand at Hagley Oval on Monday.
+
+With 418 to win the series-deciding Test, India finished the fourth day at 115 for one, still 303 runs adrift. Rahul (50 n.o., 144b, 3x4) and Padikkal (36 n.o., 114b, 3x4) had added 72 for the second wicket, laying a solid foundation after Yashasvi Jaiswal’s dismissal had briefly threatened to derail the chase.
+
+If the weather permits a full day’s play on Tuesday, India will need 303 runs while New Zealand requires nine wickets to seal the match and the series. The day had begun with New Zealand tightening its grip on the contest. Rachin Ravindra’s (120, 174b, 14x4, 2x6) sixth Test century and his 164-run partnership with Daryl Mitchell for the fourth wicket had taken the hosts to 257 for four at lunch, with a lead of 367.
+
+Ravindra, who resumed on 46, reached his hundred in emphatic fashion, moving from fifty to three figures in just 71 deliveries. The left-hander took particular liking to Gurnoor Brar’s short-ball ploy, pulling one behind square to reach the milestone before following it with another boundary and a six over backward square-leg.
+
+He eventually miscued an audacious drive off Washington Sundar with three balls left in the session. Shubman Gill took a straightforward catch at cover. Mitchell (76 n.o., 111b, 7x4, 2x6), who had been content to rotate the strike during Ravindra’s assault, remained unbeaten on 51.
+
+An opportunity to dismiss him had gone abegging earlier when Anshul Kamboj induced an edge that flew between Rishabh Pant and KL Rahul in the slips. Neither went for the catch, and the ball raced to the boundary. New Zealand accelerated after lunch, adding 50 runs in four overs before declaring at 307 for four.
+
+Mitchell went after Washington’s off-spin, while the declaration left India with a daunting target of 418. The conditions, meanwhile, had undergone a significant change. A sunny morning gave way to gusty winds before the breeze eased and the skies turned overcast. With the light fading, the floodlights were switched on even before Kyle Jamieson and Matt Henry had completed their opening burst.
+
+Rahul and Jaiswal adopted a cautious approach, looking to play straight and negotiate the new ball. Rahul had a few anxious moments, with the ball taking the outside edge on three occasions, but his soft hands ensured the edges fell short of the slip cordon. Jaiswal survived a DRS appeal against Jamieson, with the decision staying with the on-field umpire on umpire’s call.
+
+Having batted for 83 minutes, Jaiswal, however, undid much of his good work seven minutes before tea. Nathan Smith induced an unnecessary horizontal-bat shot, and wicketkeeper Tom Blundell safely pouched the edge. India went into the interval at 46 for one, with the chase already looking a formidable proposition.
+
+Rahul, though, looked assured from the outset. He continued to play close to his body after the break, while Padikkal gradually grew in confidence at the other end. The left-hander had to negotiate a barrage of short deliveries from Jamieson and was involved in a verbal exchange with the New Zealand pacer, but did not allow the confrontation to distract him from the task.
+
+The pair resisted the temptation to chase the target in a hurry, concentrating instead on building a partnership and seeing off the last session. Rahul brought up his half-century with a single off a pull to fine-leg against Jacob Duffy in the penultimate over, a fitting reward for an innings built on discipline and sound judgement.
+
+With rain forecast for Tuesday, the equation remains finely poised between possibility and probability. India has given itself a chance through Rahul and Padikkal’s stand, but the visitors will need far more of the same — and favourable weather — if it is to deny New Zealand a series victory.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-in-christchurch-day-4-updates/article71759554.ece)`,
+    title_en: `India vs New Zealand, 2nd Test: Rahul, Padikkal keep visitors afloat in chase of 418`,
+    summary_en: `CHRISTCHURCH K.L. Rahul and Devdutt Padikkal gave India a fighting chance of pulling off an improbable chase, or at least saving the second Test, with a resolute partnership against New Zealand on the penultimate day at Hagley Oval on Monda`,
+    content_en: `CHRISTCHURCH K.L. Rahul and Devdutt Padikkal gave India a fighting chance of pulling off an improbable chase, or at least saving the second Test, with a resolute partnership against New Zealand on the penultimate day at Hagley Oval on Monday (November 30 2026). Set 418 to win the series-deciding Test, India finished the fourth day at 115 for one, still 303 runs adrift.
+
+Rahul (50 n.o., 145b, 3x4) and Padikkal (36 n.o., 114b, 3x4) had added 72 for the second wicket, laying a solid foundation after Yashasvi Jaiswal’s dismissal had briefly threatened to derail the chase. If the weather permits a full day’s play on Tuesday, New Zealand will need nine wickets to seal the match and the series.
+
+IND vs NZ Test series: Relishing his childhood dreams of playing in SENA countries, Jurel enjoys every moment IND vs NZ Test series: Relishing his childhood dreams of playing in SENA countries, Jurel enjoys every moment Jurel struck his second consecutive half-century of the series against New Zealand, scoring a fluent 88 in India’s first innings of the second Test at Hagley Oval IND vs NZ Test series: Relishing his childhood dreams of playing in SENA countries, Jurel enjoys every moment storyline 1 The day had begun with New Zealand tightening its grip on the contest.
+
+Rachin Ravindra’s sixth Test century (120, 174b, 14x4, 2x6) and his 164-run fourth-wicket partnership with Daryl Mitchell (76 n.o., 111b, 7x4, 2x6) had taken the host to 257 for four at lunch, a lead of 367. Ravindra, who resumed on 46, reached his hundred in emphatic fashion, moving from fifty to three figures in just 71 deliveries.
+
+The left-hander took a particular liking to Gurnoor Brar’s short-ball ploy, pulling one behind square to reach the milestone before following it with another boundary and a six over backward square-leg. He eventually miscued an audacious drive off  Anshul Kamboj with three balls left in the session, and Shubman Gill took a straightforward catch at cover.
+
+India’s Test selection: consistently inconsistent? https://www.thehindu.com/sport/cricket/indias-test-selection-consistently-inconsistent/article71750131.ece Mitchell, content to rotate the strike during Ravindra’s assault, was unbeaten on 51 at the break. A chance to dismiss him had gone abegging earlier when Kamboj induced an edge that flew between Rishabh Pant and Rahul in the slips.
+
+Neither went for the catch, and the ball raced to the boundary. New Zealand accelerated after lunch, adding 50 runs in 3.3 overs before declaring at 307 for four. Mitchell went after Washington’s off-spin, and the declaration left India with a daunting target. The conditions, meanwhile, had changed significantly.
+
+A sunny morning gave way to gusty winds before the breeze eased and the skies turned overcast. With the light fading, the floodlights were switched on even before Kyle Jamieson and Matt Henry had completed their opening bursts. Rahul and Jaiswal were cautious, looking to play straight and negotiate the new ball.
+
+Rahul had a few anxious moments, with the ball taking the outside edge three times, but his soft hands ensured it fell short of the slip cordon. Jaiswal survived a DRS review off Jamieson, the on-field decision standing on umpire’s call. Ewen Chatfield: The story of Richard Hadlee’s bowling partner, the 1987 World Cup hat-trick and life after cricket Ewen Chatfield: The story of Richard Hadlee’s bowling partner, the 1987 World Cup hat-trick and life after cricket Ewen Chatfield has a pavilion named after him at the Basin Reserve, the spiritual home of New Zealand cricket Ewen Chatfield: The story of Richard Hadlee’s bowling partner, the 1987 World Cup hat-trick and life after cricket storyline 1 Having batted for 83 minutes, Jaiswal, however, undid much of his good work seven minutes before tea.
+
+Nathan Smith induced an unnecessary horizontal-bat shot, and wicketkeeper Tom Blundell safely pouched the edge. India went into the interval at 46 for one, the chase already looking a formidable proposition. Rahul, though, looked assured from the outset. He continued to play close to his body after the break, while Padikkal gradually grew in confidence at the other end.
+
+The left-hander had to negotiate a barrage of short deliveries from Jamieson and was involved in a verbal exchange with the New Zealand pacer, but did not allow the confrontation to distract him. The pair resisted the temptation to chase the target in a hurry, concentrating instead on building a partnership and seeing off the final session.
+
+Rahul brought up his half-century with a pulled single to fine-leg off Jacob Duffy in the penultimate over, a fitting reward for an innings built on discipline and sound judgement. Rishabh Pant overtakes Stokes to become the highest six-hitter in WTC history Rishabh Pant overtakes Stokes to become the highest six-hitter in WTC history Indian batters dominate the list of top five six-hitters in the WTC Rishabh Pant overtakes Stokes to become the highest six-hitter in WTC history storyline 1 With rain forecast for Tuesday, India’s task remains poised between the possible and the probable.
+
+Rahul and Padikkal’s stand has given the visitor a chance, but it will need far more of the same, and favourable weather, to deny New Zealand a series victory. K.L. Rahul and Devdutt Padikkal gave India a fighting chance of pulling off an improbable chase, or at least saving the second Test, with a resolute partnership on the penultimate day against New Zealand at Hagley Oval on Monday.
+
+With 418 to win the series-deciding Test, India finished the fourth day at 115 for one, still 303 runs adrift. Rahul (50 n.o., 144b, 3x4) and Padikkal (36 n.o., 114b, 3x4) had added 72 for the second wicket, laying a solid foundation after Yashasvi Jaiswal’s dismissal had briefly threatened to derail the chase.
+
+If the weather permits a full day’s play on Tuesday, India will need 303 runs while New Zealand requires nine wickets to seal the match and the series. The day had begun with New Zealand tightening its grip on the contest. Rachin Ravindra’s (120, 174b, 14x4, 2x6) sixth Test century and his 164-run partnership with Daryl Mitchell for the fourth wicket had taken the hosts to 257 for four at lunch, with a lead of 367.
+
+Ravindra, who resumed on 46, reached his hundred in emphatic fashion, moving from fifty to three figures in just 71 deliveries. The left-hander took particular liking to Gurnoor Brar’s short-ball ploy, pulling one behind square to reach the milestone before following it with another boundary and a six over backward square-leg.
+
+He eventually miscued an audacious drive off Washington Sundar with three balls left in the session. Shubman Gill took a straightforward catch at cover. Mitchell (76 n.o., 111b, 7x4, 2x6), who had been content to rotate the strike during Ravindra’s assault, remained unbeaten on 51.
+
+An opportunity to dismiss him had gone abegging earlier when Anshul Kamboj induced an edge that flew between Rishabh Pant and KL Rahul in the slips. Neither went for the catch, and the ball raced to the boundary. New Zealand accelerated after lunch, adding 50 runs in four overs before declaring at 307 for four.
+
+Mitchell went after Washington’s off-spin, while the declaration left India with a daunting target of 418. The conditions, meanwhile, had undergone a significant change. A sunny morning gave way to gusty winds before the breeze eased and the skies turned overcast. With the light fading, the floodlights were switched on even before Kyle Jamieson and Matt Henry had completed their opening burst.
+
+Rahul and Jaiswal adopted a cautious approach, looking to play straight and negotiate the new ball. Rahul had a few anxious moments, with the ball taking the outside edge on three occasions, but his soft hands ensured the edges fell short of the slip cordon. Jaiswal survived a DRS appeal against Jamieson, with the decision staying with the on-field umpire on umpire’s call.
+
+Having batted for 83 minutes, Jaiswal, however, undid much of his good work seven minutes before tea. Nathan Smith induced an unnecessary horizontal-bat shot, and wicketkeeper Tom Blundell safely pouched the edge. India went into the interval at 46 for one, with the chase already looking a formidable proposition.
+
+Rahul, though, looked assured from the outset. He continued to play close to his body after the break, while Padikkal gradually grew in confidence at the other end. The left-hander had to negotiate a barrage of short deliveries from Jamieson and was involved in a verbal exchange with the New Zealand pacer, but did not allow the confrontation to distract him from the task.
+
+The pair resisted the temptation to chase the target in a hurry, concentrating instead on building a partnership and seeing off the last session. Rahul brought up his half-century with a single off a pull to fine-leg against Jacob Duffy in the penultimate over, a fitting reward for an innings built on discipline and sound judgement.
+
+With rain forecast for Tuesday, the equation remains finely poised between possibility and probability. India has given itself a chance through Rahul and Padikkal’s stand, but the visitors will need far more of the same — and favourable weather — if it is to deny New Zealand a series victory.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-in-christchurch-day-4-updates/article71759554.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for India vs New Zealand, 2nd Test: Rahul, Padikkal keep visitors afloat in chase of 418.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 375,
+    title: `केएल राहुल ने SENA कंट्रीज में रच दिया इतिहास, ऐसा करने वाले दूसरे भारतीय ओपनर, वीरेंद्र सहवाग-गौतम गंभीर काफी पीछे - AajTak`,
+    slug: `sena-aajtak-2026`,
+    original_title: `केएल राहुल ने SENA कंट्रीज में रच दिया इतिहास, ऐसा करने वाले दूसरे भारतीय ओपनर, वीरेंद्र सहवाग-गौतम गंभीर काफी पीछे - AajTak`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:08Z`,
+    updated_at: `2026-11-30T15:57:08Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/sports/cricket/story/kl-rahul-completes-2000-test-runs-in-sena-countries-as-opener-joins-sunil-gavaskar-ind-vs-nz-2nd-test-christchurch-tspoa-dskc-2710316-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `/images/articles/sena-aajtak-2026.jpg`,
+    image_alt: `केएल राहुल ने SENA कंट्रीज में रच दिया इतिहास, ऐसा करने वाले दूसरे भारतीय ओपनर, वीरेंद्र सहवाग-गौतम गंभीर काफी पीछे - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `केएल राहुल ने न्यूजीलैंड के खिलाफ क्राइस्टचर्च टेस्ट के दौरान भारत की दूसरी दूसरी पारी में एक खास उपलब्धि हासिल की. राहुल ने SENA देशों (साउथ अफ्रीका, इंग्लैंड, न्यूजीलैंड और ऑस्ट्रेलिया) में बतौर अपने 2000 हजार टेस्ट रन पूरे किए. राहुल ऐसा`,
+    content: `केएल राहुल ने न्यूजीलैंड के खिलाफ क्राइस्टचर्च टेस्ट के दौरान भारत की दूसरी दूसरी पारी में एक खास उपलब्धि हासिल की. राहुल ने SENA देशों (साउथ अफ्रीका, इंग्लैंड, न्यूजीलैंड और ऑस्ट्रेलिया) में बतौर अपने 2000 हजार टेस्ट रन पूरे किए. राहुल ऐसा करने वाले केवल दूसरे भारतीय सलामी बल्लेबाज हैं.
+
+और पढ़ेंकेएल राहुल से पहले यह मुकाम सिर्फ सुनील गावस्कर ने हासिल किया था. राहुल ने काइल जेमिसन के 35वें ओवर की पांचवीं गेंद पर तीन रन लेकर यह आंकड़ा छुआ. इस उपलब्धि के लिए उन्हें 35 रनों की जरूरत थी. वीरेंद्र सहवाग और गौतम गंभीर जैसे दिग्गज इस मामले में राहुल से काफी पीछे हैं.यह भी पढ़ें: IND Vs NZ: 303 रन बाकी, भारत की जीत मुमकिन...
+
+लेकिन क्राइस्टचर्च का मौसम बनेगा विलेन?सुनील गावस्कर ने 1971 से 1986 के बीच इन चार देशों में बतौर ओपनर 32 टेस्ट मैचों में 2464 रन बनाए थे. उनका औसत 44.80 रहा, जबकि उनके बल्ले से आठ शतक और 11 अर्धशतक निकले. केएल राहुल ने 28वें टेस्ट की 53वीं पारी में 2,000 रन पूरे किए. SENA देशों में बतौर भारतीय ओपनर उनके नाम पर टेस्ट क्रिकेट में सात शतक और छह अर्धशतक दर्ज हैं.
+
+उनका सर्वोच्च स्कोर 149 रन और बल्लेबाजी औसत 39.5 रहा है. Advertisement        SENA कंट्रीज में सर्वाधिक टेस्ट रन (भारतीय ओपनर)सुनील गावस्कर-  32  टेस्ट, 2464 रन,  8  शतककेएल राहुल- 28 टेस्ट, 2015 रन, 8 शतकवीरेंद्र सहवाग- 27 टेस्ट, 1574 रन, 3   शतकमुरली विजय- 21 टेस्ट, 1285 रन,   2  शतकगौतम गंभीर- 13  टेस्ट, 960 रन, 2  शतकयशस्वी जायसवाल- 14 टेस्ट, 959  रन, 3 शतकयह उपलब्धि केएलराहुल ने न्यूजीलैंड के खिलाफ मुश्किल रनचेज के दौरान हासिल की.
+
+मेजबान टीम ने दूसरी पारी 307/5 पर घोषित कर भारत के सामने 418 रनों का लक्ष्य रखा था.न्यूजीलैंड की ओर से रचिन रविंद्र ने 120 रन बनाए, जबकि डेरिल मिचेल 76 रन बनाकर नाबाद रहे. दोनों के बीच चौथे विकेट के लिए 164 रनों की साझेदारी हुई, जिसने न्यूजीलैंड की कुल बढ़त 417 रन तक पहुंचा दी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/kl-rahul-completes-2000-test-runs-in-sena-countries-as-opener-joins-sunil-gavaskar-ind-vs-nz-2nd-test-christchurch-tspoa-dskc-2710316-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `केएल राहुल ने SENA कंट्रीज में रच दिया इतिहास, ऐसा करने वाले दूसरे भारतीय ओपनर, वीरेंद्र सहवाग-गौतम गंभीर काफी पीछे - AajTak`,
+    summary_hi: `केएल राहुल ने न्यूजीलैंड के खिलाफ क्राइस्टचर्च टेस्ट के दौरान भारत की दूसरी दूसरी पारी में एक खास उपलब्धि हासिल की. राहुल ने SENA देशों (साउथ अफ्रीका, इंग्लैंड, न्यूजीलैंड और ऑस्ट्रेलिया) में बतौर अपने 2000 हजार टेस्ट रन पूरे किए. राहुल ऐसा`,
+    content_hi: `केएल राहुल ने न्यूजीलैंड के खिलाफ क्राइस्टचर्च टेस्ट के दौरान भारत की दूसरी दूसरी पारी में एक खास उपलब्धि हासिल की. राहुल ने SENA देशों (साउथ अफ्रीका, इंग्लैंड, न्यूजीलैंड और ऑस्ट्रेलिया) में बतौर अपने 2000 हजार टेस्ट रन पूरे किए. राहुल ऐसा करने वाले केवल दूसरे भारतीय सलामी बल्लेबाज हैं.
+
+और पढ़ेंकेएल राहुल से पहले यह मुकाम सिर्फ सुनील गावस्कर ने हासिल किया था. राहुल ने काइल जेमिसन के 35वें ओवर की पांचवीं गेंद पर तीन रन लेकर यह आंकड़ा छुआ. इस उपलब्धि के लिए उन्हें 35 रनों की जरूरत थी. वीरेंद्र सहवाग और गौतम गंभीर जैसे दिग्गज इस मामले में राहुल से काफी पीछे हैं.यह भी पढ़ें: IND Vs NZ: 303 रन बाकी, भारत की जीत मुमकिन...
+
+लेकिन क्राइस्टचर्च का मौसम बनेगा विलेन?सुनील गावस्कर ने 1971 से 1986 के बीच इन चार देशों में बतौर ओपनर 32 टेस्ट मैचों में 2464 रन बनाए थे. उनका औसत 44.80 रहा, जबकि उनके बल्ले से आठ शतक और 11 अर्धशतक निकले. केएल राहुल ने 28वें टेस्ट की 53वीं पारी में 2,000 रन पूरे किए. SENA देशों में बतौर भारतीय ओपनर उनके नाम पर टेस्ट क्रिकेट में सात शतक और छह अर्धशतक दर्ज हैं.
+
+उनका सर्वोच्च स्कोर 149 रन और बल्लेबाजी औसत 39.5 रहा है. Advertisement        SENA कंट्रीज में सर्वाधिक टेस्ट रन (भारतीय ओपनर)सुनील गावस्कर-  32  टेस्ट, 2464 रन,  8  शतककेएल राहुल- 28 टेस्ट, 2015 रन, 8 शतकवीरेंद्र सहवाग- 27 टेस्ट, 1574 रन, 3   शतकमुरली विजय- 21 टेस्ट, 1285 रन,   2  शतकगौतम गंभीर- 13  टेस्ट, 960 रन, 2  शतकयशस्वी जायसवाल- 14 टेस्ट, 959  रन, 3 शतकयह उपलब्धि केएलराहुल ने न्यूजीलैंड के खिलाफ मुश्किल रनचेज के दौरान हासिल की.
+
+मेजबान टीम ने दूसरी पारी 307/5 पर घोषित कर भारत के सामने 418 रनों का लक्ष्य रखा था.न्यूजीलैंड की ओर से रचिन रविंद्र ने 120 रन बनाए, जबकि डेरिल मिचेल 76 रन बनाकर नाबाद रहे. दोनों के बीच चौथे विकेट के लिए 164 रनों की साझेदारी हुई, जिसने न्यूजीलैंड की कुल बढ़त 417 रन तक पहुंचा दी.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/kl-rahul-completes-2000-test-runs-in-sena-countries-as-opener-joins-sunil-gavaskar-ind-vs-nz-2nd-test-christchurch-tspoa-dskc-2710316-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक केएल राहुल ने SENA कंट्रीज में रच दिया इतिहास, ऐसा करने वाले दूसरे भारतीय ओपनर, वीरेंद्र सहवाग-गौतम गंभीर काफी पीछे - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 376,
+    title: `From alleged link-up controversy with Gurpreet Ghuggi to featuring in Karan Aujla's music video: Times when Bigg Boss 20's Love Gill made headlines`,
+    slug: `from-alleged-link-up-controversy-with-gurpreet-ghuggi-to-featuring-in-2026`,
+    original_title: `From alleged link-up controversy with Gurpreet Ghuggi to featuring in Karan Aujla's music video: Times when Bigg Boss 20's Love Gill made headlines`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:11Z`,
+    updated_at: `2026-11-30T15:57:11Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/tv/news/hindi/from-alleged-link-up-controversy-with-gurpreet-ghuggi-to-featuring-in-karan-aujlas-music-video-times-when-bigg-boss-20s-love-gill-made-headlines/photostory/136285787.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/from-alleged-link-up-controversy-with-gurpreet-ghuggi-to-featuring-in-2026.jpg`,
+    image_alt: `From alleged link-up controversy with Gurpreet Ghuggi to featuring in Karan Aujla's music video: Times when Bigg Boss 20's Love Gill made headlines`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Love Gill has been making headlines ever since her eviction from Bigg Boss 20 during the latest Weekend Ka Vaar episode. She received much media attention for her friendship with ScoutOP and her disputes with other contestants. This include`,
+    content: `Love Gill has been making headlines ever since her eviction from Bigg Boss 20 during the latest Weekend Ka Vaar episode. She received much media attention for her friendship with ScoutOP and her disputes with other contestants. This includes her involvement in a music video by Karan Aujla, her Punjabi film work and even issues relating to her name.
+
+Here's a look at some lesser known facts about her: Besides her television career, Love Gill has also been a model and has taken part in Punjabi music videos. Her work on Karan Aujla’s 2019 music video, "Facts," was one of her first high-profile roles and helped her develop her presence within Punjabi media.
+
+She then transitioned into acting and has since become well known within Punjabi media.Love, whose full name is Lovepreet Kaur Gill, made her television debut with the Punjabi show Tu Patang Main Dor in 2020. She portrayed Zarina in the show, which continued until 2022. She subsequently made her Punjabi film debut with Kuriyan Jawan Bapu Pareshaan in 2021, playing the character Sandy Sharma.
+
+Over the years, she has appeared in several Punjabi projects, including Haterz, Kulche Chole, Gadar 1947: Ikk Vichhoda, Vekhi Ja Chhedi Na and Furlow.Love Gill hails from Tarn Taran Sahib in Punjab and was born on December 20, 1996. She completed her graduation from Guru Nanak Dev University in Amritsar.
+
+According to her earlier interviews and profiles, acting was something she had been interested in since childhood. She initially started working as a model before exploring opportunities in music videos, television and Punjabi cinema.The actress made headlines when a YouTuber reportedly claimed they were involved in a relationship and further alleged that Love had become pregnant.
+
+The claims also included an allegation about a Rs 5 crore settlement to keep the matter private. However, neither the alleged relationship nor the settlement claims have been independently established. Both Love and Gurpreet dismissed the allegations. Gurpreet later addressed the matter publicly, calling the claims baseless and fabricated and indicating that legal action would follow.
+
+The controversy resurfaced during Love’s Bigg Boss journey when she indirectly referred to a difficult experience from her past while speaking to ScoutOP.Love’s equation with fellow contestant and gamer ScoutOP became one of the biggest talking points of Bigg Boss 20. The two shared a close bond inside the house, but their physical closeness, including instances of Scout massaging Love’s hands, feet and neck, attracted criticism.
+
+Both maintained that they shared a sibling-like relationship. However, the matter escalated when Scout’s girlfriend, Kaashvi Hiranandani, entered the discussion and questioned their equation. Filmmaker Rohit Shetty had also questioned their interactions, asking them to consider how their behaviour appeared to viewers.
+
+Their bond continued to attract attention, with conversations about their equation becoming a recurring subject on the show.The controversy surrounding Love and Scout reached another level during the November 28-29 Weekend Ka Vaar episodes. Salman Khan confronted Scout after footage of his conversation with Gullu about Love was shown.
+
+Salman Khan strongly reprimanded him, while Love became emotional after watching the conversation. She also expressed her disappointment over how her character was being discussed. The incident became one of the most emotional moments of her journey, shortly before her eviction from the reality show on November 29.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/tv/news/hindi/from-alleged-link-up-controversy-with-gurpreet-ghuggi-to-featuring-in-karan-aujlas-music-video-times-when-bigg-boss-20s-love-gill-made-headlines/photostory/136285787.cms)`,
+    title_en: `From alleged link-up controversy with Gurpreet Ghuggi to featuring in Karan Aujla's music video: Times when Bigg Boss 20's Love Gill made headlines`,
+    summary_en: `Love Gill has been making headlines ever since her eviction from Bigg Boss 20 during the latest Weekend Ka Vaar episode. She received much media attention for her friendship with ScoutOP and her disputes with other contestants. This include`,
+    content_en: `Love Gill has been making headlines ever since her eviction from Bigg Boss 20 during the latest Weekend Ka Vaar episode. She received much media attention for her friendship with ScoutOP and her disputes with other contestants. This includes her involvement in a music video by Karan Aujla, her Punjabi film work and even issues relating to her name.
+
+Here's a look at some lesser known facts about her: Besides her television career, Love Gill has also been a model and has taken part in Punjabi music videos. Her work on Karan Aujla’s 2019 music video, "Facts," was one of her first high-profile roles and helped her develop her presence within Punjabi media.
+
+She then transitioned into acting and has since become well known within Punjabi media.Love, whose full name is Lovepreet Kaur Gill, made her television debut with the Punjabi show Tu Patang Main Dor in 2020. She portrayed Zarina in the show, which continued until 2022. She subsequently made her Punjabi film debut with Kuriyan Jawan Bapu Pareshaan in 2021, playing the character Sandy Sharma.
+
+Over the years, she has appeared in several Punjabi projects, including Haterz, Kulche Chole, Gadar 1947: Ikk Vichhoda, Vekhi Ja Chhedi Na and Furlow.Love Gill hails from Tarn Taran Sahib in Punjab and was born on December 20, 1996. She completed her graduation from Guru Nanak Dev University in Amritsar.
+
+According to her earlier interviews and profiles, acting was something she had been interested in since childhood. She initially started working as a model before exploring opportunities in music videos, television and Punjabi cinema.The actress made headlines when a YouTuber reportedly claimed they were involved in a relationship and further alleged that Love had become pregnant.
+
+The claims also included an allegation about a Rs 5 crore settlement to keep the matter private. However, neither the alleged relationship nor the settlement claims have been independently established. Both Love and Gurpreet dismissed the allegations. Gurpreet later addressed the matter publicly, calling the claims baseless and fabricated and indicating that legal action would follow.
+
+The controversy resurfaced during Love’s Bigg Boss journey when she indirectly referred to a difficult experience from her past while speaking to ScoutOP.Love’s equation with fellow contestant and gamer ScoutOP became one of the biggest talking points of Bigg Boss 20. The two shared a close bond inside the house, but their physical closeness, including instances of Scout massaging Love’s hands, feet and neck, attracted criticism.
+
+Both maintained that they shared a sibling-like relationship. However, the matter escalated when Scout’s girlfriend, Kaashvi Hiranandani, entered the discussion and questioned their equation. Filmmaker Rohit Shetty had also questioned their interactions, asking them to consider how their behaviour appeared to viewers.
+
+Their bond continued to attract attention, with conversations about their equation becoming a recurring subject on the show.The controversy surrounding Love and Scout reached another level during the November 28-29 Weekend Ka Vaar episodes. Salman Khan confronted Scout after footage of his conversation with Gullu about Love was shown.
+
+Salman Khan strongly reprimanded him, while Love became emotional after watching the conversation. She also expressed her disappointment over how her character was being discussed. The incident became one of the most emotional moments of her journey, shortly before her eviction from the reality show on November 29.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/tv/news/hindi/from-alleged-link-up-controversy-with-gurpreet-ghuggi-to-featuring-in-karan-aujlas-music-video-times-when-bigg-boss-20s-love-gill-made-headlines/photostory/136285787.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for From alleged link-up controversy with Gurpreet Ghuggi to featuring in Karan Aujla's music video: Times when Bigg Boss 20's Love Gill made headlines.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 377,
+    title: `Eetha Cast Fees: 140 करोड़ के बजट में बनी 'ईठा'? श्रद्धा कपूर ने वसूली इतनी मोटी फीस, सलमान की फिल्म से होगा क्लैश - AajTak`,
+    slug: `eetha-cast-fees-140-aajtak-2026`,
+    original_title: `Eetha Cast Fees: 140 करोड़ के बजट में बनी 'ईठा'? श्रद्धा कपूर ने वसूली इतनी मोटी फीस, सलमान की फिल्म से होगा क्लैश - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:16Z`,
+    updated_at: `2026-11-30T15:57:16Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/shraddha-kapoor-akshara-singh-eetha-starcast-fees-salman-khan-maatrubhumi-box-office-clash-tmovf-dskc-2710789-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0d6d912d94e-eetha-movie-starcast-fees-303527970.jpg`,
+    image_alt: `Eetha Cast Fees: 140 करोड़ के बजट में बनी 'ईठा'? श्रद्धा कपूर ने वसूली इतनी मोटी फीस, सलमान की फिल्म से होगा क्लैश - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `बॉलीवुड एक्ट्रेस श्रद्धा कपूर इन दिनों अपनी अपकमिंग म्यूजिकल बायोपिक &#039;ईठा&#039; को लेकर चर्चा में हैं. एक्ट्रेस महाराष्ट्र की मशहूर लावणी कलाकार विठाबाई नारायणगांवकर की कहानी से प्रेरित फिल्म पर्दे पर दिखाएंगी. 4 दिसंबर को रिलीज हो रही`,
+    content: `बॉलीवुड एक्ट्रेस श्रद्धा कपूर इन दिनों अपनी अपकमिंग म्यूजिकल बायोपिक &#039;ईठा&#039; को लेकर चर्चा में हैं. एक्ट्रेस महाराष्ट्र की मशहूर लावणी कलाकार विठाबाई नारायणगांवकर की कहानी से प्रेरित फिल्म पर्दे पर दिखाएंगी. 4 दिसंबर को रिलीज हो रही इस फिल्म के बजट, स्टारकास्ट की फीस और बॉक्स ऑफिस क्लैश से जुड़ी कई बड़ी जानकारी सामने आई हैं.
+
+और पढ़ेंकिसने ली कितनी फीस?रिपोर्ट्स के मुताबिक, &#039;ईठा&#039; लगभग 120 से 140 करोड़ रुपये के बजट में तैयार की गई है. बताया जा रहा है कि श्रद्धा कपूर इस फिल्म की सबसे महंगी स्टार हैं और उन्होंने अपने किरदार के लिए 15 करोड़ रुपये की मोटी फीस वसूली है. चर्चा है कि यह उनके करियर की अब तक की सबसे बड़ी फीस है.विठाबाई के एक युवा लड़की से मशहूर लावणी कलाकार बनने के सफर को पर्दे पर जीवंत करने के लिए श्रद्धा ने अपने लुक और अपीयरेंस में कई बदलाव किए हैं.
+
+वो अपने किरदार को पूरी सच्चाई के सात उतारना चाहती हैं. रणदीप हुड्डा फिल्म में व्यापारी का किरदार निभा रहे रणदीप हुड्डा दूसरे सबसे ज्यादा फीस लेने वाले स्टार बताए जा रहे हैं. रिपोर्ट्स के अनुसार, उन्होंने इस रोल के लिए 3.5 करोड़ रुपये चार्ज किए हैं. Advertisement        नाना पाटेकरदिवंगत अभिनेता नाना पाटेकर को फिल्म में उनके किरदार के लिए 2 करोड़ से 3 करोड़ रुपये के बीच फीस मिली थी.
+
+फिल्म के बाकी स्टार्स में शुमार मोहम्मद जीशान अय्यूब को 80 लाख से 1 करोड़ रुपये के बीच फीस मिली हैं. वहीं, सिद्धार्थ जाधव को 60 लाख रुपये दिए गए. अनंत वी जोशी ने 40 लाख और उल्का गुप्ता को 30 लाख रुपये चार्ज किए हैं. हालांकि, हम फिल्म के सितारों की फीस की पुष्टि नहीं करते हैं, क्योंकि मेकर्स की तरफ से ऑफिशियल जानकारी नहीं दी गई है.
+
+&#039;ईठा&#039; को सेंसर सर्टिफिकेट मिल चुका है और इसका रनटाइम 2 घंटे 52 मिनट और 14 सेकंड तय हुआ है. इसी के साथ यह श्रद्धा कपूर के करियर की अब तक की सबसे लंबी फिल्म बन गई है.सलमान खान की &#039;मातृभूमि&#039; से बॉक्स ऑफिस टक्करबॉक्स ऑफिस पर &#039;ईठा&#039; का सीधा मुकाबला सलमान खान की फिल्म &#039;मातृभूमि&#039; से होने जा रहा है, जो 4 दिसंबर को ही सिनेमाघरों में दस्तक दे रही है.
+
+जहां &#039;ईठा&#039; विठाबाई नारायणगांवकर के जीवन पर आधारित है, वहीं &#039;मातृभूमि&#039; भारतीय सेना से जुड़े एक वास्तविक युद्ध की कहानी पर बनी है. अब 4 दिसंबर को दर्शकों का रुझान किस ओर जाता है और बॉक्स ऑफिस पर किस फिल्म का पलड़ा भारी रहता है, यह देखना दिलचस्प होगा. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/shraddha-kapoor-akshara-singh-eetha-starcast-fees-salman-khan-maatrubhumi-box-office-clash-tmovf-dskc-2710789-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Eetha Cast Fees: 140 करोड़ के बजट में बनी 'ईठा'? श्रद्धा कपूर ने वसूली इतनी मोटी फीस, सलमान की फिल्म से होगा क्लैश - AajTak`,
+    summary_hi: `बॉलीवुड एक्ट्रेस श्रद्धा कपूर इन दिनों अपनी अपकमिंग म्यूजिकल बायोपिक &#039;ईठा&#039; को लेकर चर्चा में हैं. एक्ट्रेस महाराष्ट्र की मशहूर लावणी कलाकार विठाबाई नारायणगांवकर की कहानी से प्रेरित फिल्म पर्दे पर दिखाएंगी. 4 दिसंबर को रिलीज हो रही`,
+    content_hi: `बॉलीवुड एक्ट्रेस श्रद्धा कपूर इन दिनों अपनी अपकमिंग म्यूजिकल बायोपिक &#039;ईठा&#039; को लेकर चर्चा में हैं. एक्ट्रेस महाराष्ट्र की मशहूर लावणी कलाकार विठाबाई नारायणगांवकर की कहानी से प्रेरित फिल्म पर्दे पर दिखाएंगी. 4 दिसंबर को रिलीज हो रही इस फिल्म के बजट, स्टारकास्ट की फीस और बॉक्स ऑफिस क्लैश से जुड़ी कई बड़ी जानकारी सामने आई हैं.
+
+और पढ़ेंकिसने ली कितनी फीस?रिपोर्ट्स के मुताबिक, &#039;ईठा&#039; लगभग 120 से 140 करोड़ रुपये के बजट में तैयार की गई है. बताया जा रहा है कि श्रद्धा कपूर इस फिल्म की सबसे महंगी स्टार हैं और उन्होंने अपने किरदार के लिए 15 करोड़ रुपये की मोटी फीस वसूली है. चर्चा है कि यह उनके करियर की अब तक की सबसे बड़ी फीस है.विठाबाई के एक युवा लड़की से मशहूर लावणी कलाकार बनने के सफर को पर्दे पर जीवंत करने के लिए श्रद्धा ने अपने लुक और अपीयरेंस में कई बदलाव किए हैं.
+
+वो अपने किरदार को पूरी सच्चाई के सात उतारना चाहती हैं. रणदीप हुड्डा फिल्म में व्यापारी का किरदार निभा रहे रणदीप हुड्डा दूसरे सबसे ज्यादा फीस लेने वाले स्टार बताए जा रहे हैं. रिपोर्ट्स के अनुसार, उन्होंने इस रोल के लिए 3.5 करोड़ रुपये चार्ज किए हैं. Advertisement        नाना पाटेकरदिवंगत अभिनेता नाना पाटेकर को फिल्म में उनके किरदार के लिए 2 करोड़ से 3 करोड़ रुपये के बीच फीस मिली थी.
+
+फिल्म के बाकी स्टार्स में शुमार मोहम्मद जीशान अय्यूब को 80 लाख से 1 करोड़ रुपये के बीच फीस मिली हैं. वहीं, सिद्धार्थ जाधव को 60 लाख रुपये दिए गए. अनंत वी जोशी ने 40 लाख और उल्का गुप्ता को 30 लाख रुपये चार्ज किए हैं. हालांकि, हम फिल्म के सितारों की फीस की पुष्टि नहीं करते हैं, क्योंकि मेकर्स की तरफ से ऑफिशियल जानकारी नहीं दी गई है.
+
+&#039;ईठा&#039; को सेंसर सर्टिफिकेट मिल चुका है और इसका रनटाइम 2 घंटे 52 मिनट और 14 सेकंड तय हुआ है. इसी के साथ यह श्रद्धा कपूर के करियर की अब तक की सबसे लंबी फिल्म बन गई है.सलमान खान की &#039;मातृभूमि&#039; से बॉक्स ऑफिस टक्करबॉक्स ऑफिस पर &#039;ईठा&#039; का सीधा मुकाबला सलमान खान की फिल्म &#039;मातृभूमि&#039; से होने जा रहा है, जो 4 दिसंबर को ही सिनेमाघरों में दस्तक दे रही है.
+
+जहां &#039;ईठा&#039; विठाबाई नारायणगांवकर के जीवन पर आधारित है, वहीं &#039;मातृभूमि&#039; भारतीय सेना से जुड़े एक वास्तविक युद्ध की कहानी पर बनी है. अब 4 दिसंबर को दर्शकों का रुझान किस ओर जाता है और बॉक्स ऑफिस पर किस फिल्म का पलड़ा भारी रहता है, यह देखना दिलचस्प होगा. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/shraddha-kapoor-akshara-singh-eetha-starcast-fees-salman-khan-maatrubhumi-box-office-clash-tmovf-dskc-2710789-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Eetha Cast Fees: 140 करोड़ के बजट में बनी 'ईठा'? श्रद्धा कपूर ने वसूली इतनी मोटी फीस, सलमान की फिल्म से होगा क्लैश - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 378,
+    title: `India’s Ramayana epic is being retold in new film. What’s the verdict? - South China Morning Post`,
+    slug: `indias-ramayana-epic-is-being-retold-in-new-film-whats-the-verdict-sou-2026`,
+    original_title: `India’s Ramayana epic is being retold in new film. What’s the verdict? - South China Morning Post`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:17Z`,
+    updated_at: `2026-11-30T15:57:17Z`,
+    source_name: `South China Morning Post`,
+    source_url: `https://www.scmp.com/lifestyle/entertainment/article/3375823/indias-ramayana-epic-being-retold-new-film-critics-and-viewers-weigh`,
+    source_courtesy: `Source: South China Morning Post`,
+    image_url: `/images/articles/indias-ramayana-epic-is-being-retold-in-new-film-whats-the-verdict-sou-2026.webp`,
+    image_alt: `India’s Ramayana epic is being retold in new film. What’s the verdict? - South China Morning Post`,
+    image_courtesy: `Image: South China Morning Post (External Source Attribution)`,
+    image_photographer: `South China Morning Post`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `For many, the Ramayana is not just an epic with gods and superhumans shooting arrows, battling demons and zipping around in flying chariots. Rather, it is one of Hinduism’s foundational texts – its stories, songs and prayers are a part of b`,
+    content: `For many, the Ramayana is not just an epic with gods and superhumans shooting arrows, battling demons and zipping around in flying chariots. Rather, it is one of Hinduism’s foundational texts – its stories, songs and prayers are a part of birth hymns, funeral rites and everything in between.
+
+The Ramayana’s retellings over millennia have transcended genre as well as national, religious, linguistic and cultural boundaries. It has also inspired religious and political movements, including the campaign for a grand temple honouring the epic’s protagonist, Rama, in Ayodhya in northern India, which helped propel Indian Prime Minister Narendra Modi’s Bharatiya Janata Party into power.
+
+Now, the epic tale – telling the story of Lord Rama defeating the demon king Ravana to rescue his wife Sita – is the subject of Ramayana: Rise of a Legend, released earlier this month to coincide with Diwali. Directed by filmmaker Nitesh Tiwari and the most expensive Indian film ever made, it synthesises the star power of Bollywood, two Oscar-winning music composers and Hollywood visual effects in an ambitious attempt to bring one of India’s most revered stories to a global audience.
+
+The film, whose second part is scheduled to be released in 2028, has sparked a global debate about its authenticity and faithfulness to traditional versions of the story. In India, it has prompted a debate over how one of Hinduism’s most sacred stories – originally composed by the poet Valmiki – should be retold for modern audiences.
+
+For some, the film’s scale and jaw-dropping visual effects have helped introduce this epic to the world in truly dramatic fashion. But others say its creative liberties have distorted a religious narrative that has been handed down over generations. Ashish Agarwal, a 29-year-old New Delhi-based IT professional, watched the film twice and was blown away by the production, especially the world-class visual effects “on par with Marvel movies”.
+
+“It was also wonderful to see our culture being showcased on the big screen,” he says, adding that it has introduced younger Indians to their own heritage while helping international audiences learn more about Indian culture. But others such as Shweta Gehlot, a 46-year-old teacher, found glaring misrepresentations of the scripture with which she had grown up.
+
+She says she particularly objected to Ravana being portrayed as a just ruler while traditional versions cast him as an evil, arrogant, lustful demon, or rakshasa, who persecuted sages. “The filmmakers should have remained more true to the source material,” she says. While the debate around the film has not yet escalated into a major controversy in India, a Hindu group has called for its boycott and threatened nationwide protests if similar alleged distortions appeared in its second instalment.
+
+The criticism has also revived comparisons with Ramanand Sagar’s celebrated 1980s television adaptation, Ramayan, which enthralled millions, turning a weekly Sunday morning broadcast into a collective ritual. Streets emptied, shops closed, traffic stopped and some churches even moved services so members could watch the show.
+
+For several US academics and experts who have studied the text, the modern iterations of the epic are not shocking or incongruous. Shubha Pathak, associate professor of philosophy and religion at American University in Washington, enjoyed the film’s depiction of Sita with martial arts skills.
+
+“They allowed Sita to have more agency where she was not just sitting around wondering if her husband is going to rescue her,” she says. “She fights people off, but I don’t think it goes too far.”
+
+These changes, coupled with the advanced special effects, help make the film more appealing to new audiences, Pathak says.
+
+“It’s creating a new visual language, updating it for the benefit of those who are hungering for a new version of these characters,” she says. “We don’t expect the story to stay static. We need it to speak to our times.”
+Sohini Sarah Pillai, assistant professor of religion and director of film and media studies at Kalamazoo College in the US state of Michigan, says the Ramayana, while rooted in Hinduism, is not just a part of Hindu cultural traditions.
+
+Across South and Southeast Asia, the Ramayana has been reimagined through diverse lenses over centuries, including Buddhist Jatakas that emphasise compassion; the Jain epics that uphold non-violence; and the Muslim and Sufi retellings that explore devotion to the divine. There were also Adivasi (tribal and indigenous peoples) and Dalit (untouchables) versions of the Ramayana that presented indigenous heroes as a way of pushing back against dominant sociopolitical hierarchies.
+
+In the Indian Parsi community – descendants of Persian refugees who practise Zoroastrianism – theatrical productions of the Ramayana in the late 19th and 20th centuries blended European stagecraft with Urdu poetry to appeal to urban audiences. In that sense, the film is “part of this rich tradition of retelling the Ramayana”, Pillai says.
+
+She points to the depiction of Ravana’s sister, Surpanakha, as a beautiful woman and a widow who is attracted to Rama, which upset some viewers. While that is a departure from Valmiki’s portrayal of the demoness, it is still in keeping with other depictions. The 12th century Tamil poet Kamban, for example, portrayed Surpanakha with far greater psychological depth, poetic beauty and tragic complexity than Valmiki’s version.
+
+Pillai does take issue with the film’s tagline: “Our truth. Our history.”
+“It gives the impression that the Ramayana is just this one version,” she says. “I would hope that viewers not familiar with South Asia or Hinduism would know that there are many, many Ramayanas.”
+Robert Goldman, lead translator of an authoritative seven-volume edition of the Valmiki Ramayana, says it is not just an adventurous tale that lends itself to CGI – flying monkeys, airborne chariots and 300-foot demons notwithstanding.
+
+“It’s also considered a shastra, a book on how to be in the world,” he says. “It posits rules for moral and ethical behaviour. But the film does play to the youth audience. And if it gets them interested in the Ramayana, why not?”
+
+---
+
+**Original Source:** [South China Morning Post](https://www.scmp.com/lifestyle/entertainment/article/3375823/indias-ramayana-epic-being-retold-new-film-critics-and-viewers-weigh)`,
+    title_en: `India’s Ramayana epic is being retold in new film. What’s the verdict? - South China Morning Post`,
+    summary_en: `For many, the Ramayana is not just an epic with gods and superhumans shooting arrows, battling demons and zipping around in flying chariots. Rather, it is one of Hinduism’s foundational texts – its stories, songs and prayers are a part of b`,
+    content_en: `For many, the Ramayana is not just an epic with gods and superhumans shooting arrows, battling demons and zipping around in flying chariots. Rather, it is one of Hinduism’s foundational texts – its stories, songs and prayers are a part of birth hymns, funeral rites and everything in between.
+
+The Ramayana’s retellings over millennia have transcended genre as well as national, religious, linguistic and cultural boundaries. It has also inspired religious and political movements, including the campaign for a grand temple honouring the epic’s protagonist, Rama, in Ayodhya in northern India, which helped propel Indian Prime Minister Narendra Modi’s Bharatiya Janata Party into power.
+
+Now, the epic tale – telling the story of Lord Rama defeating the demon king Ravana to rescue his wife Sita – is the subject of Ramayana: Rise of a Legend, released earlier this month to coincide with Diwali. Directed by filmmaker Nitesh Tiwari and the most expensive Indian film ever made, it synthesises the star power of Bollywood, two Oscar-winning music composers and Hollywood visual effects in an ambitious attempt to bring one of India’s most revered stories to a global audience.
+
+The film, whose second part is scheduled to be released in 2028, has sparked a global debate about its authenticity and faithfulness to traditional versions of the story. In India, it has prompted a debate over how one of Hinduism’s most sacred stories – originally composed by the poet Valmiki – should be retold for modern audiences.
+
+For some, the film’s scale and jaw-dropping visual effects have helped introduce this epic to the world in truly dramatic fashion. But others say its creative liberties have distorted a religious narrative that has been handed down over generations. Ashish Agarwal, a 29-year-old New Delhi-based IT professional, watched the film twice and was blown away by the production, especially the world-class visual effects “on par with Marvel movies”.
+
+“It was also wonderful to see our culture being showcased on the big screen,” he says, adding that it has introduced younger Indians to their own heritage while helping international audiences learn more about Indian culture. But others such as Shweta Gehlot, a 46-year-old teacher, found glaring misrepresentations of the scripture with which she had grown up.
+
+She says she particularly objected to Ravana being portrayed as a just ruler while traditional versions cast him as an evil, arrogant, lustful demon, or rakshasa, who persecuted sages. “The filmmakers should have remained more true to the source material,” she says. While the debate around the film has not yet escalated into a major controversy in India, a Hindu group has called for its boycott and threatened nationwide protests if similar alleged distortions appeared in its second instalment.
+
+The criticism has also revived comparisons with Ramanand Sagar’s celebrated 1980s television adaptation, Ramayan, which enthralled millions, turning a weekly Sunday morning broadcast into a collective ritual. Streets emptied, shops closed, traffic stopped and some churches even moved services so members could watch the show.
+
+For several US academics and experts who have studied the text, the modern iterations of the epic are not shocking or incongruous. Shubha Pathak, associate professor of philosophy and religion at American University in Washington, enjoyed the film’s depiction of Sita with martial arts skills.
+
+“They allowed Sita to have more agency where she was not just sitting around wondering if her husband is going to rescue her,” she says. “She fights people off, but I don’t think it goes too far.”
+
+These changes, coupled with the advanced special effects, help make the film more appealing to new audiences, Pathak says.
+
+“It’s creating a new visual language, updating it for the benefit of those who are hungering for a new version of these characters,” she says. “We don’t expect the story to stay static. We need it to speak to our times.”
+Sohini Sarah Pillai, assistant professor of religion and director of film and media studies at Kalamazoo College in the US state of Michigan, says the Ramayana, while rooted in Hinduism, is not just a part of Hindu cultural traditions.
+
+Across South and Southeast Asia, the Ramayana has been reimagined through diverse lenses over centuries, including Buddhist Jatakas that emphasise compassion; the Jain epics that uphold non-violence; and the Muslim and Sufi retellings that explore devotion to the divine. There were also Adivasi (tribal and indigenous peoples) and Dalit (untouchables) versions of the Ramayana that presented indigenous heroes as a way of pushing back against dominant sociopolitical hierarchies.
+
+In the Indian Parsi community – descendants of Persian refugees who practise Zoroastrianism – theatrical productions of the Ramayana in the late 19th and 20th centuries blended European stagecraft with Urdu poetry to appeal to urban audiences. In that sense, the film is “part of this rich tradition of retelling the Ramayana”, Pillai says.
+
+She points to the depiction of Ravana’s sister, Surpanakha, as a beautiful woman and a widow who is attracted to Rama, which upset some viewers. While that is a departure from Valmiki’s portrayal of the demoness, it is still in keeping with other depictions. The 12th century Tamil poet Kamban, for example, portrayed Surpanakha with far greater psychological depth, poetic beauty and tragic complexity than Valmiki’s version.
+
+Pillai does take issue with the film’s tagline: “Our truth. Our history.”
+“It gives the impression that the Ramayana is just this one version,” she says. “I would hope that viewers not familiar with South Asia or Hinduism would know that there are many, many Ramayanas.”
+Robert Goldman, lead translator of an authoritative seven-volume edition of the Valmiki Ramayana, says it is not just an adventurous tale that lends itself to CGI – flying monkeys, airborne chariots and 300-foot demons notwithstanding.
+
+“It’s also considered a shastra, a book on how to be in the world,” he says. “It posits rules for moral and ethical behaviour. But the film does play to the youth audience. And if it gets them interested in the Ramayana, why not?”
+
+---
+
+**Original Source:** [South China Morning Post](https://www.scmp.com/lifestyle/entertainment/article/3375823/indias-ramayana-epic-being-retold-new-film-critics-and-viewers-weigh)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to South China Morning Post.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for India’s Ramayana epic is being retold in new film. What’s the verdict? - South China Morning Post.`,
+    primary_source: `South China Morning Post`,
+  },
+  {
+    id: 379,
+    title: `रामायण' ने 'धुरंधर 2' को पछाड़ा, बनी 'दंगल' के बाद दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म - India TV Hindi`,
+    slug: `2-india-tv-hindi-2026`,
+    original_title: `रामायण' ने 'धुरंधर 2' को पछाड़ा, बनी 'दंगल' के बाद दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म - India TV Hindi`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-11-30T15:57:19Z`,
+    updated_at: `2026-11-30T15:57:19Z`,
+    source_name: `India TV Hindi`,
+    source_url: `https://www.indiatv.in/entertainment/bollywood/ramayana-beats-dhurandhar-2-becomes-second-highest-grossing-indian-film-after-dangal-2026-11-29-1257118`,
+    source_courtesy: `Source: India TV Hindi`,
+    image_url: `/images/articles/2-india-tv-hindi-2026.jpg`,
+    image_alt: `रामायण' ने 'धुरंधर 2' को पछाड़ा, बनी 'दंगल' के बाद दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म - India TV Hindi`,
+    image_courtesy: `Image: India TV Hindi (External Source Attribution)`,
+    image_photographer: `India TV Hindi`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `बॉलीवुड एक्टर रणबीर कपूर की 'रामायण: पार्ट 1' ने बॉक्स ऑफिस पर एक और बड़ा रिकॉर्ड अपने नाम कर लिया है। यह पौराणिक फिल्म रणवीर सिंह की 'धुरंधर 2' को पीछे छोड़कर दुनिया भर में अब तक की दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है। स`,
+    content: `बॉलीवुड एक्टर रणबीर कपूर की 'रामायण: पार्ट 1' ने बॉक्स ऑफिस पर एक और बड़ा रिकॉर्ड अपने नाम कर लिया है। यह पौराणिक फिल्म रणवीर सिंह की 'धुरंधर 2' को पीछे छोड़कर दुनिया भर में अब तक की दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है। सैकनिल्क के अनुसार इस फिल्म ने सिनेमाघरों में अपने रिलीज के 24 दिनों में दुनियाभर में 1,814.55 करोड़ रुपये की कमाई की है, जो 'धुरंधर 2' की कुल लाइफटाइम कमाई 1,813.39 करोड़ रुपये से अधिक है।
+
+हालांकि, इन दोनों फिल्मों के बीच केवल 1.16 करोड़ रुपये का अंतर है। इसके साथ ही 'रामायण' ने 'पुष्पा 2: द रूल' और 'बाहुबली 2: द कन्क्लूजन' जैसी दो बड़ी भारतीय ब्लॉकबस्टर फिल्मों को पीछे छोड़ते हुए एक नई उपलब्धि अपने नाम कर ली है। दुनियाभर में इस सूची में रणबीर कपूर की फिल्म ने दूसरा स्थान हासिल किया है और अब उससे आगे केवल आमिर खान की 'दंगल' है।24 दिनों के बाद 'रामायण' का वर्ल्डवाइड बॉक्स ऑफिस कलेक्शनसैकनिल्क के ताजा आंकड़ों के अनुसार 'रामायण' ने अब तक भारत में 1,015.20 करोड़ रुपये का नेट कलेक्शन किया है।
+
+इसका घरेलू ग्रॉस कलेक्शन 1,212.55 करोड़ रुपये है, जबकि विदेशी बाजारों से फिल्म ने 602 करोड़ रुपये की कमाई की है। सिनेमाघरों में अपने 24वें दिन यानी शनिवार 28 नवंबर को फिल्म की कमाई में काफी उछाल देखने को मिला। इस दिन फिल्म ने भारत में 14.65 करोड़ रुपये का शानदार नेट कलेक्शन किया, जो शुक्रवार की 8.45 करोड़ रुपये की कमाई से 73.4 प्रतिशत ज्यादा है।'रामायण' ने तोड़ा 'धुरंधर 2' का रिकॉर्डशनिवार को इसका ओवरसीज कलेक्शन लगभग 7 करोड़ रुपये रहा।
+
+इन नए आंकड़ों के साथ इसका वर्ल्डवाइड ग्रॉस कलेक्शन 1,814.55 करोड़ रुपये तक पहुंच गया है। इसने 'धुरंधर 2' को पीछे छोड़ दिया है, जिसका थियेट्रिकल रन काफी लंबा चला था और इसका कुल वर्ल्डवाइड कलेक्शन 1,813.39 करोड़ रुपये रहा था। ध्यान दें कि ये आंकड़े फिल्म की रिलीज के 24वें दिन तक के हैं।
+
+सैकनिल्क के 29 नवंबर के अपडेट के अनुसार 25वें दिन की कमाई के आंकड़े अभी सामने नहीं आए थे।'पुष्पा 2' और 'बाहुबली 2' पर भारी पड़ी 'रामायण'इस नई उपलब्धि के साथ 'रामायण' वर्ल्डवाइड बॉक्स ऑफिस चार्ट पर तीन बड़ी भारतीय ब्लॉकबस्टर फिल्मों से आगे निकल गई है। अल्लू अर्जुन की 'पुष्पा 2: द रूल' ने वर्ल्डवाइड 1,742.10 करोड़ रुपये की कमाई की थी, जबकि एसएस राजामौली की 'बाहुबली 2: द कन्क्लूजन' ने 1,788.06 करोड़ रुपये कमाए थे।
+
+रणवीर सिंह की 'धुरंधर 2' का थियेट्रिकल रन 1,813.39 करोड़ रुपये की कमाई के साथ खत्म हुआ था।दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म 'रामायण'अब 'रामायण' इन तीनों फिल्मों को पीछे छोड़कर दूसरे स्थान पर आ गई है। इसके आगे केवल नितेश तिवारी की ही फिल्म 'दंगल' है, जिसमें आमिर खान मुख्य भूमिका में थे।
+
+'दंगल' 2,070.30 करोड़ रुपये के वर्ल्डवाइड कलेक्शन के साथ रिकॉर्ड बनाए हुए है। रणबीर कपूर स्टारर इस फिल्म को 'दंगल' से आगे निकलने और दुनिया भर में सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बनने के लिए अभी 255.75 करोड़ रुपये और कमाने होंगे। इस फिल्म को इंडिया टीवी ने 5 में से 4 दिए हैं।रामायण: भाग 2 कब होगा रिलीजनितेश तिवारी द्वारा निर्देशित 'रामायण: भाग 1' में रणबीर कपूर भगवान राम के रूप में, साई पल्लवी सीता के रूप में और यश रावण के रूप में नजर आए हैं।
+
+फिल्म की स्टार कास्ट में सनी देओल, रवि दुबे, लारा दत्ता, अरुण गोविल, शोभना, काजल अग्रवाल और विवेक ओबेरॉय जैसे कई अन्य कलाकार भी शामिल हैं। फिल्म के पहले भाग में राम के बचपन से लेकर सीता के साथ उनके विवाह, उनके वनवास और रावण द्वारा सीता के अपहरण तक की कहानी दिखाई गई है। फिल्म का अंत राम द्वारा सीता को बचाने की तैयारियों के साथ होता है, जो दूसरे भाग के लिए आधार तैयार करता है।
+
+'रामायण: भाग 2' दिवाली 2028 में रिलीज होने वाली है।ये भी पढ़ें - बॉक्स ऑफिस पर दूसरे दिन 'ये प्रेम मोल लिया' और 'गनमास्टर G9' किस फिल्म का रहा दबदबा? 'रामायण' ने भी छापे करोड़ों
+
+---
+
+**मूल स्रोत (Original Source):** [India TV Hindi](https://www.indiatv.in/entertainment/bollywood/ramayana-beats-dhurandhar-2-becomes-second-highest-grossing-indian-film-after-dangal-2026-11-29-1257118)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `रामायण' ने 'धुरंधर 2' को पछाड़ा, बनी 'दंगल' के बाद दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म - India TV Hindi`,
+    summary_hi: `बॉलीवुड एक्टर रणबीर कपूर की 'रामायण: पार्ट 1' ने बॉक्स ऑफिस पर एक और बड़ा रिकॉर्ड अपने नाम कर लिया है। यह पौराणिक फिल्म रणवीर सिंह की 'धुरंधर 2' को पीछे छोड़कर दुनिया भर में अब तक की दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है। स`,
+    content_hi: `बॉलीवुड एक्टर रणबीर कपूर की 'रामायण: पार्ट 1' ने बॉक्स ऑफिस पर एक और बड़ा रिकॉर्ड अपने नाम कर लिया है। यह पौराणिक फिल्म रणवीर सिंह की 'धुरंधर 2' को पीछे छोड़कर दुनिया भर में अब तक की दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है। सैकनिल्क के अनुसार इस फिल्म ने सिनेमाघरों में अपने रिलीज के 24 दिनों में दुनियाभर में 1,814.55 करोड़ रुपये की कमाई की है, जो 'धुरंधर 2' की कुल लाइफटाइम कमाई 1,813.39 करोड़ रुपये से अधिक है।
+
+हालांकि, इन दोनों फिल्मों के बीच केवल 1.16 करोड़ रुपये का अंतर है। इसके साथ ही 'रामायण' ने 'पुष्पा 2: द रूल' और 'बाहुबली 2: द कन्क्लूजन' जैसी दो बड़ी भारतीय ब्लॉकबस्टर फिल्मों को पीछे छोड़ते हुए एक नई उपलब्धि अपने नाम कर ली है। दुनियाभर में इस सूची में रणबीर कपूर की फिल्म ने दूसरा स्थान हासिल किया है और अब उससे आगे केवल आमिर खान की 'दंगल' है।24 दिनों के बाद 'रामायण' का वर्ल्डवाइड बॉक्स ऑफिस कलेक्शनसैकनिल्क के ताजा आंकड़ों के अनुसार 'रामायण' ने अब तक भारत में 1,015.20 करोड़ रुपये का नेट कलेक्शन किया है।
+
+इसका घरेलू ग्रॉस कलेक्शन 1,212.55 करोड़ रुपये है, जबकि विदेशी बाजारों से फिल्म ने 602 करोड़ रुपये की कमाई की है। सिनेमाघरों में अपने 24वें दिन यानी शनिवार 28 नवंबर को फिल्म की कमाई में काफी उछाल देखने को मिला। इस दिन फिल्म ने भारत में 14.65 करोड़ रुपये का शानदार नेट कलेक्शन किया, जो शुक्रवार की 8.45 करोड़ रुपये की कमाई से 73.4 प्रतिशत ज्यादा है।'रामायण' ने तोड़ा 'धुरंधर 2' का रिकॉर्डशनिवार को इसका ओवरसीज कलेक्शन लगभग 7 करोड़ रुपये रहा।
+
+इन नए आंकड़ों के साथ इसका वर्ल्डवाइड ग्रॉस कलेक्शन 1,814.55 करोड़ रुपये तक पहुंच गया है। इसने 'धुरंधर 2' को पीछे छोड़ दिया है, जिसका थियेट्रिकल रन काफी लंबा चला था और इसका कुल वर्ल्डवाइड कलेक्शन 1,813.39 करोड़ रुपये रहा था। ध्यान दें कि ये आंकड़े फिल्म की रिलीज के 24वें दिन तक के हैं।
+
+सैकनिल्क के 29 नवंबर के अपडेट के अनुसार 25वें दिन की कमाई के आंकड़े अभी सामने नहीं आए थे।'पुष्पा 2' और 'बाहुबली 2' पर भारी पड़ी 'रामायण'इस नई उपलब्धि के साथ 'रामायण' वर्ल्डवाइड बॉक्स ऑफिस चार्ट पर तीन बड़ी भारतीय ब्लॉकबस्टर फिल्मों से आगे निकल गई है। अल्लू अर्जुन की 'पुष्पा 2: द रूल' ने वर्ल्डवाइड 1,742.10 करोड़ रुपये की कमाई की थी, जबकि एसएस राजामौली की 'बाहुबली 2: द कन्क्लूजन' ने 1,788.06 करोड़ रुपये कमाए थे।
+
+रणवीर सिंह की 'धुरंधर 2' का थियेट्रिकल रन 1,813.39 करोड़ रुपये की कमाई के साथ खत्म हुआ था।दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म 'रामायण'अब 'रामायण' इन तीनों फिल्मों को पीछे छोड़कर दूसरे स्थान पर आ गई है। इसके आगे केवल नितेश तिवारी की ही फिल्म 'दंगल' है, जिसमें आमिर खान मुख्य भूमिका में थे।
+
+'दंगल' 2,070.30 करोड़ रुपये के वर्ल्डवाइड कलेक्शन के साथ रिकॉर्ड बनाए हुए है। रणबीर कपूर स्टारर इस फिल्म को 'दंगल' से आगे निकलने और दुनिया भर में सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बनने के लिए अभी 255.75 करोड़ रुपये और कमाने होंगे। इस फिल्म को इंडिया टीवी ने 5 में से 4 दिए हैं।रामायण: भाग 2 कब होगा रिलीजनितेश तिवारी द्वारा निर्देशित 'रामायण: भाग 1' में रणबीर कपूर भगवान राम के रूप में, साई पल्लवी सीता के रूप में और यश रावण के रूप में नजर आए हैं।
+
+फिल्म की स्टार कास्ट में सनी देओल, रवि दुबे, लारा दत्ता, अरुण गोविल, शोभना, काजल अग्रवाल और विवेक ओबेरॉय जैसे कई अन्य कलाकार भी शामिल हैं। फिल्म के पहले भाग में राम के बचपन से लेकर सीता के साथ उनके विवाह, उनके वनवास और रावण द्वारा सीता के अपहरण तक की कहानी दिखाई गई है। फिल्म का अंत राम द्वारा सीता को बचाने की तैयारियों के साथ होता है, जो दूसरे भाग के लिए आधार तैयार करता है।
+
+'रामायण: भाग 2' दिवाली 2028 में रिलीज होने वाली है।ये भी पढ़ें - बॉक्स ऑफिस पर दूसरे दिन 'ये प्रेम मोल लिया' और 'गनमास्टर G9' किस फिल्म का रहा दबदबा? 'रामायण' ने भी छापे करोड़ों
+
+---
+
+**मूल स्रोत (Original Source):** [India TV Hindi](https://www.indiatv.in/entertainment/bollywood/ramayana-beats-dhurandhar-2-becomes-second-highest-grossing-indian-film-after-dangal-2026-11-29-1257118)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट India TV Hindi के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक रामायण' ने 'धुरंधर 2' को पछाड़ा, बनी 'दंगल' के बाद दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म - India TV Hindi से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `India TV Hindi`,
+  },
+{
     id: 362,
     title: `Marco Jansen retires from IPL at the age of 26`,
     slug: `marco-jansen-retires-from-ipl-at-the-age-of-26-2026`,
