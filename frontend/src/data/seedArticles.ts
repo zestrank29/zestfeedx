@@ -36,7 +36,1747 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 434,
+    title: `Pakistan players to feature in ILT20 after PCB, Emirates agree strategic partnership`,
+    slug: `pakistan-players-to-feature-in-ilt20-after-pcb-emirates-agree-str-2026`,
+    original_title: `Pakistan players to feature in ILT20 after PCB, Emirates agree strategic partnership`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:49Z`,
+    updated_at: `2026-12-01T22:56:49Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565308.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Pakistan players to feature in ILT20 after PCB, Emirates agree strategic partnership`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Pakistan ensure participation of players in exchange for access to UAE training and playing facilities`,
+    content: `Pakistan ensure participation of players in exchange for access to UAE training and playing facilities
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565308.html?ex_cid=OTC-RSS)`,
+    title_en: `Pakistan players to feature in ILT20 after PCB, Emirates agree strategic partnership`,
+    summary_en: `Pakistan ensure participation of players in exchange for access to UAE training and playing facilities`,
+    content_en: `Pakistan ensure participation of players in exchange for access to UAE training and playing facilities
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565308.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-434`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-02 04:26:49 IST`,
+    detected_at: `2026-12-01T22:56:48Z`,
+    verified_at: `2026-12-01T22:56:49Z`,
+    approved_at: `2026-12-01T22:56:49Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Pakistan players to feature in ILT20 after PCB, Emirates agree strategic partnership.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 435,
+    title: `Bangladesh hand Ariful Islam maiden call-up for South Africa T20Is`,
+    slug: `bangladesh-hand-ariful-islam-maiden-call-up-for-south-africa-t20i-2026`,
+    original_title: `Bangladesh hand Ariful Islam maiden call-up for South Africa T20Is`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:49Z`,
+    updated_at: `2026-12-01T22:56:49Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565302.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Bangladesh hand Ariful Islam maiden call-up for South Africa T20Is`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Shamim, Taskin and Mondol made it back, with Bangladesh making four changes to the side from their previous assignment`,
+    content: `Shamim, Taskin and Mondol made it back, with Bangladesh making four changes to the side from their previous assignment
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565302.html?ex_cid=OTC-RSS)`,
+    title_en: `Bangladesh hand Ariful Islam maiden call-up for South Africa T20Is`,
+    summary_en: `Shamim, Taskin and Mondol made it back, with Bangladesh making four changes to the side from their previous assignment`,
+    content_en: `Shamim, Taskin and Mondol made it back, with Bangladesh making four changes to the side from their previous assignment
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565302.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-south-africa-vs-bangladesh-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-02 04:26:49 IST`,
+    detected_at: `2026-12-01T22:56:48Z`,
+    verified_at: `2026-12-01T22:56:49Z`,
+    approved_at: `2026-12-01T22:56:49Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Bangladesh hand Ariful Islam maiden call-up for South Africa T20Is.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 418,
+    title: `ICMR’s AI-powered mental healthcare platform wins gold at National e-Governance Awards 2026`,
+    slug: `icmrs-ai-powered-mental-healthcare-platform-wins-gold-at-national-e-go-2026`,
+    original_title: `ICMR’s AI-powered mental healthcare platform wins gold at National e-Governance Awards 2026`,
+    category: `health`,
+    topic: `mental-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:55:59Z`,
+    updated_at: `2026-12-01T22:55:59Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://ddnews.gov.in/en/icmrs-ai-powered-mental-healthcare-platform-wins-gold-at-national-e-governance-awards-2026/`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `ICMR’s AI-powered mental healthcare platform wins gold at National e-Governance Awards 2026`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `05/07/26 | 3:16 pm							| AI | ICMR | ICMR MINDS | Indian Council of Medical Research | mental healthcare platform | Ministry of Health and Family Welfare | MoHFW | National e-Governance Awards 2026`,
+    content: `05/07/26 | 3:16 pm							| AI | ICMR | ICMR MINDS | Indian Council of Medical Research | mental healthcare platform | Ministry of Health and Family Welfare | MoHFW | National e-Governance Awards 2026
+
+### ICMR’s AI-powered mental healthcare platform wins gold at National e-Governance Awards 2026
+
+The Indian Council of Medical Research’s (ICMR) flagship digital mental healthcare initiative, ICMR-MINDS, has been awarded the Gold Award under the “Innovation by Use of AI and Other New Age Technologies for Providing Citizen-Centric Services” category at the National Awards for e-Governance 2026.
+
+The award, instituted by the Department of Administrative Reforms and Public Grievances (DARPG) under the Ministry of Personnel, Public Grievances and Pensions, recognises the platform’s innovative use of artificial intelligence to improve access to mental healthcare and strengthen citizen-centric service delivery.
+
+The honour was presented by Union Minister of State for Personnel, Public Grievances and Pensions Dr. Jitendra Singh during the 29th National Conference on e-Governance (NCeG) 2026, held in Jaipur, Rajasthan, on July 1 and 2. The ceremony was attended by Rajasthan Minister for Information Technology and Communication Col. Rajyavardhan Rathore, Rajasthan Chief Secretary V. Srinivas, and DARPG Secretary Nivedita Shukla Verma.
+
+ICMR-MINDS is a National Health Research Priority project that focuses on integrating the screening and management of mental and substance use disorders with the treatment of other non-communicable diseases. At the core of the initiative is an Artificial Intelligence-enabled Clinical Decision Support System (CDSS) that enables trained frontline healthcare workers to provide standardised mental health screening, assessment, follow-up care and routine management with evidence-based digital guidance, reducing dependence on specialists.
+
+The platform offers standardised digital screening and assessment workflows, role-based clinical guidance, multilingual interfaces, offline functionality and gamified features designed to improve user engagement. It also includes real-time administrative dashboards for monitoring healthcare delivery and strengthening programme implementation.
+
+A key feature of the platform is its continuity-of-care framework, which facilitates structured referrals and two-way back-referral mechanisms. This allows patients with stable conditions to receive follow-up care at nearby health facilities while enabling specialists to focus on more complex cases. According to ICMR, the approach helps optimise specialist resources, empowers frontline healthcare providers, improves treatment adherence, reduces patient dropout and eases the burden on tertiary healthcare institutions.
+
+The initiative is currently being implemented across seven states through seven collaborating institutions. These include the All India Institute of Medical Sciences (AIIMS), Guwahati in Assam, Gujarat Institute of Mental Health in Ahmedabad, AIIMS New Delhi for Haryana, St. John’s Medical College in Bengaluru, AIIMS Bhopal in Madhya Pradesh, AIIMS Bhubaneswar in Odisha, and the Postgraduate Institute of Medical Education and Research (PGIMER) in Chandigarh for Punjab.
+
+Reacting to the recognition, Dr. Rajiv Bahl, Secretary, Department of Health Research, and Director General of ICMR, said the organisation would continue to develop scalable, data-driven technology solutions to address complex public health challenges. He added that ICMR remains committed to working closely with participating institutions and state health systems to provide affordable, standardised and high-quality healthcare platforms for people across the country.
+
+ICMR said the success of the project has been made possible through close collaboration with the State Health Departments of Assam, Gujarat, Haryana, Karnataka, Madhya Pradesh, Odisha and Punjab, along with State Mental Health and Non-Communicable Disease programme teams, district health authorities, principal investigators, healthcare professionals and field teams involved in implementing the initiative.
+
+3 hours ago | 29 Tonnes of Medical Aid
+
+### India sends 29 tonnes of anti-rabies vaccines, immunoglobulin to Venezuela
+
+India has dispatched a 29-tonne consignment of anti-rabies vaccines and rabies immunoglobulin to Venezuela, underscoring its continued commitment to bolstering the South American country's public health system, the Ministry of External Affairs (MEA) ...
+
+### CICT, Kashi Tamil Sangam sign MoU to promote Tamil language learning in Varanasi
+
+The Central Institute of Classical Tamil (CICT), Chennai, and Kashi Tamil Sangam, Varanasi, on Tuesday signed a Memorandum of Understanding (MoU) to promote Tamil language learning and strengthen linguistic, literary and cultural ties between Kashi a...
+
+### Historic step for women’s political empowerment under PM Modi: Haryana CM on delimitation bill
+
+Haryana Chief Minister Nayab Singh Saini on Tuesday evening hailed the passage of the Constitution Amendment Bill by the Lok Sabha, saying historic steps are being taken towards women's political empowerment under Prime Minister Narendra Modi's leade...
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://ddnews.gov.in/en/icmrs-ai-powered-mental-healthcare-platform-wins-gold-at-national-e-governance-awards-2026/)`,
+    title_en: `ICMR’s AI-powered mental healthcare platform wins gold at National e-Governance Awards 2026`,
+    summary_en: `05/07/26 | 3:16 pm							| AI | ICMR | ICMR MINDS | Indian Council of Medical Research | mental healthcare platform | Ministry of Health and Family Welfare | MoHFW | National e-Governance Awards 2026`,
+    content_en: `05/07/26 | 3:16 pm							| AI | ICMR | ICMR MINDS | Indian Council of Medical Research | mental healthcare platform | Ministry of Health and Family Welfare | MoHFW | National e-Governance Awards 2026
+
+### ICMR’s AI-powered mental healthcare platform wins gold at National e-Governance Awards 2026
+
+The Indian Council of Medical Research’s (ICMR) flagship digital mental healthcare initiative, ICMR-MINDS, has been awarded the Gold Award under the “Innovation by Use of AI and Other New Age Technologies for Providing Citizen-Centric Services” category at the National Awards for e-Governance 2026.
+
+The award, instituted by the Department of Administrative Reforms and Public Grievances (DARPG) under the Ministry of Personnel, Public Grievances and Pensions, recognises the platform’s innovative use of artificial intelligence to improve access to mental healthcare and strengthen citizen-centric service delivery.
+
+The honour was presented by Union Minister of State for Personnel, Public Grievances and Pensions Dr. Jitendra Singh during the 29th National Conference on e-Governance (NCeG) 2026, held in Jaipur, Rajasthan, on July 1 and 2. The ceremony was attended by Rajasthan Minister for Information Technology and Communication Col. Rajyavardhan Rathore, Rajasthan Chief Secretary V. Srinivas, and DARPG Secretary Nivedita Shukla Verma.
+
+ICMR-MINDS is a National Health Research Priority project that focuses on integrating the screening and management of mental and substance use disorders with the treatment of other non-communicable diseases. At the core of the initiative is an Artificial Intelligence-enabled Clinical Decision Support System (CDSS) that enables trained frontline healthcare workers to provide standardised mental health screening, assessment, follow-up care and routine management with evidence-based digital guidance, reducing dependence on specialists.
+
+The platform offers standardised digital screening and assessment workflows, role-based clinical guidance, multilingual interfaces, offline functionality and gamified features designed to improve user engagement. It also includes real-time administrative dashboards for monitoring healthcare delivery and strengthening programme implementation.
+
+A key feature of the platform is its continuity-of-care framework, which facilitates structured referrals and two-way back-referral mechanisms. This allows patients with stable conditions to receive follow-up care at nearby health facilities while enabling specialists to focus on more complex cases. According to ICMR, the approach helps optimise specialist resources, empowers frontline healthcare providers, improves treatment adherence, reduces patient dropout and eases the burden on tertiary healthcare institutions.
+
+The initiative is currently being implemented across seven states through seven collaborating institutions. These include the All India Institute of Medical Sciences (AIIMS), Guwahati in Assam, Gujarat Institute of Mental Health in Ahmedabad, AIIMS New Delhi for Haryana, St. John’s Medical College in Bengaluru, AIIMS Bhopal in Madhya Pradesh, AIIMS Bhubaneswar in Odisha, and the Postgraduate Institute of Medical Education and Research (PGIMER) in Chandigarh for Punjab.
+
+Reacting to the recognition, Dr. Rajiv Bahl, Secretary, Department of Health Research, and Director General of ICMR, said the organisation would continue to develop scalable, data-driven technology solutions to address complex public health challenges. He added that ICMR remains committed to working closely with participating institutions and state health systems to provide affordable, standardised and high-quality healthcare platforms for people across the country.
+
+ICMR said the success of the project has been made possible through close collaboration with the State Health Departments of Assam, Gujarat, Haryana, Karnataka, Madhya Pradesh, Odisha and Punjab, along with State Mental Health and Non-Communicable Disease programme teams, district health authorities, principal investigators, healthcare professionals and field teams involved in implementing the initiative.
+
+3 hours ago | 29 Tonnes of Medical Aid
+
+### India sends 29 tonnes of anti-rabies vaccines, immunoglobulin to Venezuela
+
+India has dispatched a 29-tonne consignment of anti-rabies vaccines and rabies immunoglobulin to Venezuela, underscoring its continued commitment to bolstering the South American country's public health system, the Ministry of External Affairs (MEA) ...
+
+### CICT, Kashi Tamil Sangam sign MoU to promote Tamil language learning in Varanasi
+
+The Central Institute of Classical Tamil (CICT), Chennai, and Kashi Tamil Sangam, Varanasi, on Tuesday signed a Memorandum of Understanding (MoU) to promote Tamil language learning and strengthen linguistic, literary and cultural ties between Kashi a...
+
+### Historic step for women’s political empowerment under PM Modi: Haryana CM on delimitation bill
+
+Haryana Chief Minister Nayab Singh Saini on Tuesday evening hailed the passage of the Constitution Amendment Bill by the Lok Sabha, saying historic steps are being taken towards women's political empowerment under Prime Minister Narendra Modi's leade...
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://ddnews.gov.in/en/icmrs-ai-powered-mental-healthcare-platform-wins-gold-at-national-e-governance-awards-2026/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR’s AI-powered mental healthcare platform wins gold at National e-Governance Awards 2026.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 419,
+    title: `विश्व एड्स दिवस : एचआईवी के खिलाफ जंग में विज्ञान की कामयाबी, अब समान उपचार और भेदभाव से मुक्ति की चुनौती`,
+    slug: `health-breaking-report-33399-419-2026`,
+    original_title: `विश्व एड्स दिवस : एचआईवी के खिलाफ जंग में विज्ञान की कामयाबी, अब समान उपचार और भेदभाव से मुक्ति की चुनौती`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `8 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:02Z`,
+    updated_at: `2026-12-01T22:56:02Z`,
+    source_name: `DD News`,
+    source_url: `https://ddnews.gov.in/world-aids-day-scientific-success-in-the-fight-against-hiv-the-challenge-now-lies-in-ensuring-equitable-treatment-and-freedom-from-discrimination/`,
+    source_courtesy: `Source: DD News`,
+    image_url: `https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `विश्व एड्स दिवस : एचआईवी के खिलाफ जंग में विज्ञान की कामयाबी, अब समान उपचार और भेदभाव से मुक्ति की चुनौती`,
+    image_courtesy: `Image: Ani Kolleshi / Unsplash (Unsplash License)`,
+    image_photographer: `Ani Kolleshi / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `17 hours ago							| Antiretroviral Therapy (ART) | Ending AIDS by 2030 | HIV AIDS Prevention and Treatment | HIV/AIDS Statistics in India 2025 | Lenacapavir HIV Prevention Injection | World AIDS Day 2026`,
+    content: `17 hours ago							| Antiretroviral Therapy (ART) | Ending AIDS by 2030 | HIV AIDS Prevention and Treatment | HIV/AIDS Statistics in India 2025 | Lenacapavir HIV Prevention Injection | World AIDS Day 2026
+
+### विश्व एड्स दिवस : एचआईवी के खिलाफ जंग में विज्ञान की कामयाबी, अब समान उपचार और भेदभाव से मुक्ति की चुनौती
+
+कभी एचआईवी संक्रमण को जिंदगी का अंत मान लिया जाता था, लेकिन चिकित्सा विज्ञान की प्रगति ने सोच को बदल दिया है। आज समय पर जांच और नियमित एंटीरेट्रोवायरल उपचार से एचआईवी संक्रमित व्यक्ति लंबा और सामान्य जीवन जी सकता है। इलाज के जरिए शरीर में वायरस की मात्रा इतनी कम रखी जा सकती है कि वह यौन संबंधों से दूसरे व्यक्ति तक नहीं फैलता। इसके बावजूद दुनिया में लाखों लोग हैं जिन्हें संक्रमण की जानकारी नहीं है या जांच, बचाव और उपचार की सुविधाएं उपलब्ध नहीं हैं। बीमारी से जुड़ा सामाजिक कलंक, भेदभाव, जागरूकता की कमी और स्वास्थ्य सेवाओं तक असमान पहुंच बड़ी बाधाएं बनी हुई हैं। एड्स के खिलाफ लड़ाई दवाओं तक सीमित नहीं है; इसमें समान स्वास्थ्य सुविधाएं, सामाजिक स्वीकार्यता और मानवीय संवेदनशीलता जरूरी हैं। 1 दिसंबर को मनाया जाने वाला विश्व एड्स दिवस इन चुनौतियों पर ध्यान दिलाता है। 2026 की थीम ‘एंडिंग एड्स स्टार्ट्स विद एक्सेस’ (Ending AIDS Starts with Access) का संदेश है एड्स का अंत तभी संभव है, जब हर जरूरतमंद तक जांच, बचाव और इलाज की सुविधाएं पहुंचें।
+
+विश्व एड्स दिवस की शुरुआत और इसका महत्व
+
+विश्व एड्स दिवस पहली बार 1 दिसंबर 1988 को मनाया गया था। विश्व स्वास्थ्य संगठन के दो जनसूचना अधिकारियों जेम्स डब्ल्यू. बन्न और थॉमस नेट्टर ने इसकी अवधारणा तैयार की थी। इसका उद्देश्य एचआईवी संक्रमण के प्रति जागरूकता फैलाना, बीमारी से जान गंवाने वाले लोगों को याद करना और संक्रमित व्यक्तियों के प्रति सहयोग तथा एकजुटता का भाव पैदा करना था। यह वैश्विक स्वास्थ्य के क्षेत्र में मनाया जाने वाला पहला अंतरराष्ट्रीय दिवस बना। इस अवसर पर इस्तेमाल किया जाने वाला लाल रिबन प्रेम, संवेदना, समर्थन और एकजुटता का प्रतीक है। समय के साथ यह दिवस केवल बीमारी की जानकारी देने तक सीमित नहीं रहा, बल्कि मानवाधिकार, सामाजिक समानता और स्वास्थ्य सेवाओं तक सबकी पहुंच का वैश्विक अभियान बन गया।
+
+एचआईवी और एड्स में अंतर समझना जरूरी
+
+एचआईवी यानी ह्यूमन इम्यूनोडेफिशिएंसी वायरस एक विषाणु है, जो शरीर की रोग प्रतिरोधक क्षमता को कमजोर करता है। यह मुख्य रूप से सीडी-4 कोशिकाओं पर हमला करता है। ये कोशिकाएं शरीर को संक्रमण और बीमारियों से बचाने में महत्वपूर्ण भूमिका निभाती हैं। समय पर उपचार नहीं मिलने पर एचआईवी संक्रमण गंभीर अवस्था में पहुंच सकता है। एड्स यानी एक्वायर्ड इम्यूनोडेफिशिएंसी सिंड्रोम एचआईवी संक्रमण की सबसे गंभीर अवस्था है। इसमें रोग प्रतिरोधक क्षमता बहुत कमजोर हो जाती है और व्यक्ति अवसरवादी संक्रमणों तथा कुछ विशेष प्रकार के कैंसर की चपेट में आ सकता है। हालांकि, एचआईवी संक्रमित प्रत्येक व्यक्ति को एड्स नहीं होता। नियमित जांच और एंटीरेट्रोवायरल थेरेपी (एआरटी) से संक्रमण को नियंत्रित रखा जा सकता है। इसलिए एचआईवी पॉजिटिव होना जीवन का अंत नहीं है।
+
+दुनिया में एचआईवी संक्रमण की स्थिति : प्रगति के बावजूद बड़ी चुनौती
+
+यूएनएड्स की नवंबर 2026 की फैक्टशीट के अनुसार, 2025 के अंत तक दुनिया में 4.10 करोड़ लोग एचआईवी के साथ जी रहे थे। करीब 12 लाख नए संक्रमण हुए और एड्स संबंधी बीमारियों से 5.70 लाख लोगों की मृत्यु हुई। लगभग 3.21 करोड़ लोगों को एंटीरेट्रोवायरल थेरेपी (एआरटी) मिल रही थी, जबकि 89 लाख उपचार से वंचित थे। करीब 50 लाख लोगों को संक्रमण की जानकारी नहीं थी। वर्ष 2010 की तुलना में नए संक्रमण 42 प्रतिशत और एड्स संबंधी मौतें 57 प्रतिशत घटीं, लेकिन 2030 का लक्ष्य हासिल करने की रफ्तार पर्याप्त नहीं है। संक्रमित बच्चों में केवल 55 प्रतिशत को उपचार मिला। एचआईवी के साथ जी रहे लोगों में 53 प्रतिशत महिलाएं और लड़कियां हैं। यूएनएड्स के आकलन में 47 देशों के 79 समुदाय संगठनों के सर्वेक्षण में पीआरईपी सेवाएं लगभग 50 प्रतिशत घटीं। उप-सहारा अफ्रीका में किशोरियों और युवा महिलाओं में हर सप्ताह 3,000 नए संक्रमण होना भी गंभीर चिंता की बात हैं।
+
+भारत में एचआईवी नियंत्रण की उल्लेखनीय उपलब्धियां
+
+राष्ट्रीय एड्स नियंत्रण संगठन (नाको) की इंडिया एचआईवी एस्टिमेशन 2025 रिपोर्ट के अनुसार, 2024 में भारत में लगभग 25.61 लाख लोग एचआईवी के साथ जी रहे थे, जिनमें 44 प्रतिशत महिलाएं थीं। 15 से 49 वर्ष के वयस्कों में संक्रमण की अनुमानित दर 0.20 प्रतिशत रही। वर्ष 2010 से 2024 के बीच नए संक्रमण 48.7 प्रतिशत और एड्स संबंधी मौतें 81.4 प्रतिशत घटीं। मां से बच्चे में संक्रमण की दर में भी 74.6 प्रतिशत कमी आई। ये आंकड़े रोकथाम और उपचार कार्यक्रमों की प्रगति दर्शाते हैं। राष्ट्रीय एड्स नियंत्रण कार्यक्रम के पांचवें चरण (एनएसीपी-V) में जांच, उपचार और जागरूकता सेवाओं का विस्तार हुआ। 2020-21 में 4.13 करोड़ एचआईवी जांच हुईं, जो 2024-25 में बढ़कर 6.62 करोड़ हो गईं। इसी दौरान एआरटी उपचार लेने वालों की संख्या 14.94 लाख से बढ़कर 18.60 लाख और वायरल लोड जांच 8.90 लाख से बढ़कर 15.98 लाख पहुंची। वायरल लोड जांच से उपचार के प्रभाव की निगरानी होती है।
+
+एचआईवी मुख्य रूप से असुरक्षित यौन संबंध, संक्रमित रक्त, दूषित सुई या सिरिंज के साझा इस्तेमाल और गर्भावस्था, प्रसव अथवा स्तनपान के दौरान मां से बच्चे में फैलता है। इसके विपरीत हाथ मिलाने, गले मिलने, साथ बैठने, एक ही बर्तन में खाना खाने या मच्छर के काटने से संक्रमण नहीं होता। इसलिए इससे प्रभावित लोगों से दूरी बनाने के बजाय सही जानकारी और सहयोग का माहौल तैयार करना जरूरी है। बचाव के लिए सुरक्षित यौन व्यवहार, कंडोम का सही इस्तेमाल, जांचे हुए रक्त का उपयोग और सुई-सिरिंज की स्वच्छता जरूरी है। संक्रमण की आशंका होने पर 72 घंटे के भीतर पीईपी दवा शुरू करने से संक्रमण का खतरा कम किया जा सकता है। वहीं, अधिक जोखिम वाले लोगों के लिए डॉक्टर की सलाह से पीआरईपी दवा भी बचाव का प्रभावी विकल्प है। समय पर जांच कराना और संक्रमण की पुष्टि होने पर नियमित उपचार शुरू करना सबसे महत्वपूर्ण है।
+
+लेनाकापाविर : साल में दो इंजेक्शन से बचाव की नई उम्मीद
+
+एचआईवी की रोकथाम में वर्ष 2026 की एक महत्वपूर्ण उपलब्धि लंबे समय तक प्रभावी रहने वाली दवा लेनाकापाविर है। इसे साल में केवल दो बार इंजेक्शन के रूप में देकर संक्रमण से बचाव किया जा सकता है। यह टीका नहीं, बल्कि पीआरईपी का एक नया विकल्प है। इसकी खासियत यह है कि रोजाना गोली लेने की जरूरत नहीं पड़ती। इससे उन लोगों को विशेष लाभ मिल सकता है, जिनके लिए नियमित दवा लेना या उसे गोपनीय रखना कठिन होता है। इसकी कीमत और उपलब्धता को लेकर भी महत्वपूर्ण प्रगति हुई है। यूएनएड्स के अनुसार, कम आय वाले देशों में 2027 से इसकी कीमत लगभग 40 डॉलर प्रति व्यक्ति सालाना तक लाने की योजना है। भारतीय कंपनी हेटेरो ने नवंबर 2026 में जाम्बिया, युगांडा और जिम्बाब्वे के लिए जेनेरिक लेनाकापाविर की आपूर्ति शुरू की है। कंपनी की शुरुआती योजना 3 लाख शीशियों की आपूर्ति करने की है। भारतीय कंपनियों की यह भागीदारी सस्ती दवाओं को जरूरतमंद देशों तक पहुंचाने में महत्वपूर्ण साबित हो सकती है।
+
+सामाजिक भेदभाव और अधिकारों की सुरक्षा
+
+एचआईवी के खिलाफ लड़ाई में सामाजिक कलंक और भेदभाव बड़ी बाधाएं हैं। संक्रमण की जानकारी सार्वजनिक होने का डर कई लोगों को जांच और उपचार से दूर रखता है। भारत में एचआईवी/एड्स (रोकथाम एवं नियंत्रण) अधिनियम, 2017 के माध्यम से संक्रमित लोगों के साथ भेदभाव रोकने, उनकी चिकित्सा संबंधी जानकारी की गोपनीयता बनाए रखने और उनके अधिकारों की रक्षा करने का प्रावधान किया गया है। जरूरी है कि परिवार, समाज, अस्पताल और कार्यस्थल पर उनके साथ सम्मानजनक व्यवहार हो।
+
+जून 2026 में संयुक्त राष्ट्र के सदस्य देशों ने एड्स को सार्वजनिक स्वास्थ्य के लिए खतरे के रूप में समाप्त करने के उद्देश्य से नई राजनीतिक घोषणा स्वीकार की। इसके तहत वर्ष 2030 तक 4 करोड़ लोगों को उपचार, 3.8 करोड़ लोगों को वायरस के दमन की स्थिति तक पहुंचाने और 2 करोड़ लोगों को एंटीरेट्रोवायरल आधारित रोकथाम से जोड़ने का लक्ष्य रखा गया है। इसके लिए सालाना 21.9 अरब डॉलर के संसाधन जुटाने की प्रतिबद्धता भी जताई गई है।
+
+विज्ञान के साथ संवेदनशीलता भी जरूरी
+
+विश्व एड्स दिवस हमें याद दिलाता है कि इस बीमारी के खिलाफ लड़ाई केवल दवाओं और अस्पतालों तक सीमित नहीं है। इसके लिए सही जानकारी, समय पर जांच, नियमित उपचार, सामाजिक सहयोग और स्वास्थ्य सेवाओं तक समान पहुंच जरूरी है। विज्ञान ने एचआईवी को नियंत्रित करने के प्रभावी साधन उपलब्ध करा दिए हैं। अब चुनौती इन सुविधाओं को हर जरूरतमंद व्यक्ति तक पहुंचाने की है। जब कोई व्यक्ति बिना डर जांच करा सके, सम्मान के साथ उपचार प्राप्त कर सके और समाज में भेदभाव के बिना जीवन जी सकेगा, तभी एड्स मुक्त दुनिया का सपना साकार होगा। यह आलेख वर्धमान महावीर मेडिकल कॉलेज एवं सफदरजंग अस्पताल के मेडिसिन विभाग के सीनियर प्रोफेसर डॉ. अश्वनी राय से हुई विस्तृत बातचीत और एड्स के उपचार के क्षेत्र में उनके दीर्घ चिकित्सकीय अनुभव के आधार पर तैयार किया गया है।
+
+लेखक प्रसार भारती में वरिष्‍ठ पत्रकार हैं।
+
+### बदलेगी आनंद विहार नमो भारत स्टेशन की तस्वीर: ऊपर बनेगा विशाल कमर्शियल हब, पॉड होटल से लेकर रूफटॉप लेजर तक मिलेंगी सुविधाएं
+
+दिल्ली-एनसीआर के सबसे व्यस्त परिवहन केंद्रों में शुमार आनंद विहार नमो भारत स्टेशन आने वाले दिन...
+
+12 hours ago | 27th Hornbill Festival
+
+### नागालैंड : स्थापना दिवस और हॉर्नबिल महोत्सव से विश्व पटल पर चमकती जनजातीय विरासत
+
+### संयुक्त राष्ट्र में नए महासचिव के चयन पर संकट, अमेरिका ने वैकल्पिक योजना का दिया संकेत
+
+---
+
+**मूल स्रोत (Original Source):** [DD News](https://ddnews.gov.in/world-aids-day-scientific-success-in-the-fight-against-hiv-the-challenge-now-lies-in-ensuring-equitable-treatment-and-freedom-from-discrimination/)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `विश्व एड्स दिवस : एचआईवी के खिलाफ जंग में विज्ञान की कामयाबी, अब समान उपचार और भेदभाव से मुक्ति की चुनौती`,
+    summary_hi: `17 hours ago							| Antiretroviral Therapy (ART) | Ending AIDS by 2030 | HIV AIDS Prevention and Treatment | HIV/AIDS Statistics in India 2025 | Lenacapavir HIV Prevention Injection | World AIDS Day 2026`,
+    content_hi: `17 hours ago							| Antiretroviral Therapy (ART) | Ending AIDS by 2030 | HIV AIDS Prevention and Treatment | HIV/AIDS Statistics in India 2025 | Lenacapavir HIV Prevention Injection | World AIDS Day 2026
+
+### विश्व एड्स दिवस : एचआईवी के खिलाफ जंग में विज्ञान की कामयाबी, अब समान उपचार और भेदभाव से मुक्ति की चुनौती
+
+कभी एचआईवी संक्रमण को जिंदगी का अंत मान लिया जाता था, लेकिन चिकित्सा विज्ञान की प्रगति ने सोच को बदल दिया है। आज समय पर जांच और नियमित एंटीरेट्रोवायरल उपचार से एचआईवी संक्रमित व्यक्ति लंबा और सामान्य जीवन जी सकता है। इलाज के जरिए शरीर में वायरस की मात्रा इतनी कम रखी जा सकती है कि वह यौन संबंधों से दूसरे व्यक्ति तक नहीं फैलता। इसके बावजूद दुनिया में लाखों लोग हैं जिन्हें संक्रमण की जानकारी नहीं है या जांच, बचाव और उपचार की सुविधाएं उपलब्ध नहीं हैं। बीमारी से जुड़ा सामाजिक कलंक, भेदभाव, जागरूकता की कमी और स्वास्थ्य सेवाओं तक असमान पहुंच बड़ी बाधाएं बनी हुई हैं। एड्स के खिलाफ लड़ाई दवाओं तक सीमित नहीं है; इसमें समान स्वास्थ्य सुविधाएं, सामाजिक स्वीकार्यता और मानवीय संवेदनशीलता जरूरी हैं। 1 दिसंबर को मनाया जाने वाला विश्व एड्स दिवस इन चुनौतियों पर ध्यान दिलाता है। 2026 की थीम ‘एंडिंग एड्स स्टार्ट्स विद एक्सेस’ (Ending AIDS Starts with Access) का संदेश है एड्स का अंत तभी संभव है, जब हर जरूरतमंद तक जांच, बचाव और इलाज की सुविधाएं पहुंचें।
+
+विश्व एड्स दिवस की शुरुआत और इसका महत्व
+
+विश्व एड्स दिवस पहली बार 1 दिसंबर 1988 को मनाया गया था। विश्व स्वास्थ्य संगठन के दो जनसूचना अधिकारियों जेम्स डब्ल्यू. बन्न और थॉमस नेट्टर ने इसकी अवधारणा तैयार की थी। इसका उद्देश्य एचआईवी संक्रमण के प्रति जागरूकता फैलाना, बीमारी से जान गंवाने वाले लोगों को याद करना और संक्रमित व्यक्तियों के प्रति सहयोग तथा एकजुटता का भाव पैदा करना था। यह वैश्विक स्वास्थ्य के क्षेत्र में मनाया जाने वाला पहला अंतरराष्ट्रीय दिवस बना। इस अवसर पर इस्तेमाल किया जाने वाला लाल रिबन प्रेम, संवेदना, समर्थन और एकजुटता का प्रतीक है। समय के साथ यह दिवस केवल बीमारी की जानकारी देने तक सीमित नहीं रहा, बल्कि मानवाधिकार, सामाजिक समानता और स्वास्थ्य सेवाओं तक सबकी पहुंच का वैश्विक अभियान बन गया।
+
+एचआईवी और एड्स में अंतर समझना जरूरी
+
+एचआईवी यानी ह्यूमन इम्यूनोडेफिशिएंसी वायरस एक विषाणु है, जो शरीर की रोग प्रतिरोधक क्षमता को कमजोर करता है। यह मुख्य रूप से सीडी-4 कोशिकाओं पर हमला करता है। ये कोशिकाएं शरीर को संक्रमण और बीमारियों से बचाने में महत्वपूर्ण भूमिका निभाती हैं। समय पर उपचार नहीं मिलने पर एचआईवी संक्रमण गंभीर अवस्था में पहुंच सकता है। एड्स यानी एक्वायर्ड इम्यूनोडेफिशिएंसी सिंड्रोम एचआईवी संक्रमण की सबसे गंभीर अवस्था है। इसमें रोग प्रतिरोधक क्षमता बहुत कमजोर हो जाती है और व्यक्ति अवसरवादी संक्रमणों तथा कुछ विशेष प्रकार के कैंसर की चपेट में आ सकता है। हालांकि, एचआईवी संक्रमित प्रत्येक व्यक्ति को एड्स नहीं होता। नियमित जांच और एंटीरेट्रोवायरल थेरेपी (एआरटी) से संक्रमण को नियंत्रित रखा जा सकता है। इसलिए एचआईवी पॉजिटिव होना जीवन का अंत नहीं है।
+
+दुनिया में एचआईवी संक्रमण की स्थिति : प्रगति के बावजूद बड़ी चुनौती
+
+यूएनएड्स की नवंबर 2026 की फैक्टशीट के अनुसार, 2025 के अंत तक दुनिया में 4.10 करोड़ लोग एचआईवी के साथ जी रहे थे। करीब 12 लाख नए संक्रमण हुए और एड्स संबंधी बीमारियों से 5.70 लाख लोगों की मृत्यु हुई। लगभग 3.21 करोड़ लोगों को एंटीरेट्रोवायरल थेरेपी (एआरटी) मिल रही थी, जबकि 89 लाख उपचार से वंचित थे। करीब 50 लाख लोगों को संक्रमण की जानकारी नहीं थी। वर्ष 2010 की तुलना में नए संक्रमण 42 प्रतिशत और एड्स संबंधी मौतें 57 प्रतिशत घटीं, लेकिन 2030 का लक्ष्य हासिल करने की रफ्तार पर्याप्त नहीं है। संक्रमित बच्चों में केवल 55 प्रतिशत को उपचार मिला। एचआईवी के साथ जी रहे लोगों में 53 प्रतिशत महिलाएं और लड़कियां हैं। यूएनएड्स के आकलन में 47 देशों के 79 समुदाय संगठनों के सर्वेक्षण में पीआरईपी सेवाएं लगभग 50 प्रतिशत घटीं। उप-सहारा अफ्रीका में किशोरियों और युवा महिलाओं में हर सप्ताह 3,000 नए संक्रमण होना भी गंभीर चिंता की बात हैं।
+
+भारत में एचआईवी नियंत्रण की उल्लेखनीय उपलब्धियां
+
+राष्ट्रीय एड्स नियंत्रण संगठन (नाको) की इंडिया एचआईवी एस्टिमेशन 2025 रिपोर्ट के अनुसार, 2024 में भारत में लगभग 25.61 लाख लोग एचआईवी के साथ जी रहे थे, जिनमें 44 प्रतिशत महिलाएं थीं। 15 से 49 वर्ष के वयस्कों में संक्रमण की अनुमानित दर 0.20 प्रतिशत रही। वर्ष 2010 से 2024 के बीच नए संक्रमण 48.7 प्रतिशत और एड्स संबंधी मौतें 81.4 प्रतिशत घटीं। मां से बच्चे में संक्रमण की दर में भी 74.6 प्रतिशत कमी आई। ये आंकड़े रोकथाम और उपचार कार्यक्रमों की प्रगति दर्शाते हैं। राष्ट्रीय एड्स नियंत्रण कार्यक्रम के पांचवें चरण (एनएसीपी-V) में जांच, उपचार और जागरूकता सेवाओं का विस्तार हुआ। 2020-21 में 4.13 करोड़ एचआईवी जांच हुईं, जो 2024-25 में बढ़कर 6.62 करोड़ हो गईं। इसी दौरान एआरटी उपचार लेने वालों की संख्या 14.94 लाख से बढ़कर 18.60 लाख और वायरल लोड जांच 8.90 लाख से बढ़कर 15.98 लाख पहुंची। वायरल लोड जांच से उपचार के प्रभाव की निगरानी होती है।
+
+एचआईवी मुख्य रूप से असुरक्षित यौन संबंध, संक्रमित रक्त, दूषित सुई या सिरिंज के साझा इस्तेमाल और गर्भावस्था, प्रसव अथवा स्तनपान के दौरान मां से बच्चे में फैलता है। इसके विपरीत हाथ मिलाने, गले मिलने, साथ बैठने, एक ही बर्तन में खाना खाने या मच्छर के काटने से संक्रमण नहीं होता। इसलिए इससे प्रभावित लोगों से दूरी बनाने के बजाय सही जानकारी और सहयोग का माहौल तैयार करना जरूरी है। बचाव के लिए सुरक्षित यौन व्यवहार, कंडोम का सही इस्तेमाल, जांचे हुए रक्त का उपयोग और सुई-सिरिंज की स्वच्छता जरूरी है। संक्रमण की आशंका होने पर 72 घंटे के भीतर पीईपी दवा शुरू करने से संक्रमण का खतरा कम किया जा सकता है। वहीं, अधिक जोखिम वाले लोगों के लिए डॉक्टर की सलाह से पीआरईपी दवा भी बचाव का प्रभावी विकल्प है। समय पर जांच कराना और संक्रमण की पुष्टि होने पर नियमित उपचार शुरू करना सबसे महत्वपूर्ण है।
+
+लेनाकापाविर : साल में दो इंजेक्शन से बचाव की नई उम्मीद
+
+एचआईवी की रोकथाम में वर्ष 2026 की एक महत्वपूर्ण उपलब्धि लंबे समय तक प्रभावी रहने वाली दवा लेनाकापाविर है। इसे साल में केवल दो बार इंजेक्शन के रूप में देकर संक्रमण से बचाव किया जा सकता है। यह टीका नहीं, बल्कि पीआरईपी का एक नया विकल्प है। इसकी खासियत यह है कि रोजाना गोली लेने की जरूरत नहीं पड़ती। इससे उन लोगों को विशेष लाभ मिल सकता है, जिनके लिए नियमित दवा लेना या उसे गोपनीय रखना कठिन होता है। इसकी कीमत और उपलब्धता को लेकर भी महत्वपूर्ण प्रगति हुई है। यूएनएड्स के अनुसार, कम आय वाले देशों में 2027 से इसकी कीमत लगभग 40 डॉलर प्रति व्यक्ति सालाना तक लाने की योजना है। भारतीय कंपनी हेटेरो ने नवंबर 2026 में जाम्बिया, युगांडा और जिम्बाब्वे के लिए जेनेरिक लेनाकापाविर की आपूर्ति शुरू की है। कंपनी की शुरुआती योजना 3 लाख शीशियों की आपूर्ति करने की है। भारतीय कंपनियों की यह भागीदारी सस्ती दवाओं को जरूरतमंद देशों तक पहुंचाने में महत्वपूर्ण साबित हो सकती है।
+
+सामाजिक भेदभाव और अधिकारों की सुरक्षा
+
+एचआईवी के खिलाफ लड़ाई में सामाजिक कलंक और भेदभाव बड़ी बाधाएं हैं। संक्रमण की जानकारी सार्वजनिक होने का डर कई लोगों को जांच और उपचार से दूर रखता है। भारत में एचआईवी/एड्स (रोकथाम एवं नियंत्रण) अधिनियम, 2017 के माध्यम से संक्रमित लोगों के साथ भेदभाव रोकने, उनकी चिकित्सा संबंधी जानकारी की गोपनीयता बनाए रखने और उनके अधिकारों की रक्षा करने का प्रावधान किया गया है। जरूरी है कि परिवार, समाज, अस्पताल और कार्यस्थल पर उनके साथ सम्मानजनक व्यवहार हो।
+
+जून 2026 में संयुक्त राष्ट्र के सदस्य देशों ने एड्स को सार्वजनिक स्वास्थ्य के लिए खतरे के रूप में समाप्त करने के उद्देश्य से नई राजनीतिक घोषणा स्वीकार की। इसके तहत वर्ष 2030 तक 4 करोड़ लोगों को उपचार, 3.8 करोड़ लोगों को वायरस के दमन की स्थिति तक पहुंचाने और 2 करोड़ लोगों को एंटीरेट्रोवायरल आधारित रोकथाम से जोड़ने का लक्ष्य रखा गया है। इसके लिए सालाना 21.9 अरब डॉलर के संसाधन जुटाने की प्रतिबद्धता भी जताई गई है।
+
+विज्ञान के साथ संवेदनशीलता भी जरूरी
+
+विश्व एड्स दिवस हमें याद दिलाता है कि इस बीमारी के खिलाफ लड़ाई केवल दवाओं और अस्पतालों तक सीमित नहीं है। इसके लिए सही जानकारी, समय पर जांच, नियमित उपचार, सामाजिक सहयोग और स्वास्थ्य सेवाओं तक समान पहुंच जरूरी है। विज्ञान ने एचआईवी को नियंत्रित करने के प्रभावी साधन उपलब्ध करा दिए हैं। अब चुनौती इन सुविधाओं को हर जरूरतमंद व्यक्ति तक पहुंचाने की है। जब कोई व्यक्ति बिना डर जांच करा सके, सम्मान के साथ उपचार प्राप्त कर सके और समाज में भेदभाव के बिना जीवन जी सकेगा, तभी एड्स मुक्त दुनिया का सपना साकार होगा। यह आलेख वर्धमान महावीर मेडिकल कॉलेज एवं सफदरजंग अस्पताल के मेडिसिन विभाग के सीनियर प्रोफेसर डॉ. अश्वनी राय से हुई विस्तृत बातचीत और एड्स के उपचार के क्षेत्र में उनके दीर्घ चिकित्सकीय अनुभव के आधार पर तैयार किया गया है।
+
+लेखक प्रसार भारती में वरिष्‍ठ पत्रकार हैं।
+
+### बदलेगी आनंद विहार नमो भारत स्टेशन की तस्वीर: ऊपर बनेगा विशाल कमर्शियल हब, पॉड होटल से लेकर रूफटॉप लेजर तक मिलेंगी सुविधाएं
+
+दिल्ली-एनसीआर के सबसे व्यस्त परिवहन केंद्रों में शुमार आनंद विहार नमो भारत स्टेशन आने वाले दिन...
+
+12 hours ago | 27th Hornbill Festival
+
+### नागालैंड : स्थापना दिवस और हॉर्नबिल महोत्सव से विश्व पटल पर चमकती जनजातीय विरासत
+
+### संयुक्त राष्ट्र में नए महासचिव के चयन पर संकट, अमेरिका ने वैकल्पिक योजना का दिया संकेत
+
+---
+
+**मूल स्रोत (Original Source):** [DD News](https://ddnews.gov.in/world-aids-day-scientific-success-in-the-fight-against-hiv-the-challenge-now-lies-in-ensuring-equitable-treatment-and-freedom-from-discrimination/)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट DD News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक विश्व एड्स दिवस : एचआईवी के खिलाफ जंग में विज्ञान की कामयाबी, अब समान उपचार और भेदभाव से मुक्ति की चुनौती से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `DD News`,
+  },
+  {
+    id: 420,
+    title: `Rajya Sabha member Kamal Haasan to support the Delimitation Bill`,
+    slug: `rajya-sabha-member-kamal-haasan-to-support-the-delimitation-bill-2026`,
+    original_title: `Rajya Sabha member Kamal Haasan to support the Delimitation Bill`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:05Z`,
+    updated_at: `2026-12-01T22:56:05Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/tamil-nadu/rajya-sabha-member-kamal-haasan-to-support-the-delimitation-bill/article71766513.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/rajya-sabha-member-kamal-haasan-to-support-the-delimitation-bill-2026.jpg`,
+    image_alt: `Rajya Sabha member Kamal Haasan to support the Delimitation Bill`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Chennai Makkal Needhi Maiam founder and Rajya Sabha member Kamal Haasan on Tuesday (December 1, 22026) said the “proposed Constitution (132nd Amendment) Bill, 2026, Delimitation (Second) Bill, 2026, Union Territories Laws (Second Amendment)`,
+    content: `Chennai Makkal Needhi Maiam founder and Rajya Sabha member Kamal Haasan on Tuesday (December 1, 22026) said the “proposed Constitution (132nd Amendment) Bill, 2026, Delimitation (Second) Bill, 2026, Union Territories Laws (Second Amendment) Bill, 2026, present a practical and equitable way forward”.
+
+Also read: Special Parliament session on delimitation LIVE https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece In a statement, Mr. Haasan said that “By uniformly increasing parliamentary representation by 50%, without altering the proportional share of the states”, represents a “substantial increase in representation without reducing Tamil Nadu’s proportional voice in Parliament”.
+
+DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations ‘The most prudent and constitutionally coherent solution is to extend the freeze on inter-State seat allocation for a century, until 2126,’ noted the committee’s recommendations NEWS ANALYSIS DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations storyline 1 “In the past, India has undertaken delimitation exercises on four occasions.
+
+In all of them, population was the basis for allocating seats. This proposal establishes a new precedent by recognising that, in a federal democracy, equitable representation cannot be determined by population alone.” He added, “The exercise of redrawing constituencies within states must be conducted transparently and through consultation.
+
+It must respect geographical realities, administrative boundaries and public convenience. Citizens must have a meaningful role in shaping the constituencies from which they elect their representatives. This solution protects Tamil Nadu’s voice,” he said.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/tamil-nadu/rajya-sabha-member-kamal-haasan-to-support-the-delimitation-bill/article71766513.ece)`,
+    title_en: `Rajya Sabha member Kamal Haasan to support the Delimitation Bill`,
+    summary_en: `Chennai Makkal Needhi Maiam founder and Rajya Sabha member Kamal Haasan on Tuesday (December 1, 22026) said the “proposed Constitution (132nd Amendment) Bill, 2026, Delimitation (Second) Bill, 2026, Union Territories Laws (Second Amendment)`,
+    content_en: `Chennai Makkal Needhi Maiam founder and Rajya Sabha member Kamal Haasan on Tuesday (December 1, 22026) said the “proposed Constitution (132nd Amendment) Bill, 2026, Delimitation (Second) Bill, 2026, Union Territories Laws (Second Amendment) Bill, 2026, present a practical and equitable way forward”.
+
+Also read: Special Parliament session on delimitation LIVE https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece In a statement, Mr. Haasan said that “By uniformly increasing parliamentary representation by 50%, without altering the proportional share of the states”, represents a “substantial increase in representation without reducing Tamil Nadu’s proportional voice in Parliament”.
+
+DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations ‘The most prudent and constitutionally coherent solution is to extend the freeze on inter-State seat allocation for a century, until 2126,’ noted the committee’s recommendations NEWS ANALYSIS DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations storyline 1 “In the past, India has undertaken delimitation exercises on four occasions.
+
+In all of them, population was the basis for allocating seats. This proposal establishes a new precedent by recognising that, in a federal democracy, equitable representation cannot be determined by population alone.” He added, “The exercise of redrawing constituencies within states must be conducted transparently and through consultation.
+
+It must respect geographical realities, administrative boundaries and public convenience. Citizens must have a meaningful role in shaping the constituencies from which they elect their representatives. This solution protects Tamil Nadu’s voice,” he said.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/tamil-nadu/rajya-sabha-member-kamal-haasan-to-support-the-delimitation-bill/article71766513.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Rajya Sabha member Kamal Haasan to support the Delimitation Bill.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 421,
+    title: `परिसीमन बिल लोकसभा में पास, महिला आरक्षण का रास्ता भी साफ; पीएम मोदी ने जताया सभी सांसदों का आभार - Jagran`,
+    slug: `politics-breaking-report-39175-421-2026`,
+    original_title: `परिसीमन बिल लोकसभा में पास, महिला आरक्षण का रास्ता भी साफ; पीएम मोदी ने जताया सभी सांसदों का आभार - Jagran`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:06Z`,
+    updated_at: `2026-12-01T22:56:06Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/news/national-pm-modi-expressed-gratitude-to-mps-following-passage-of-the-delimitation-bills-in-lok-sabha-40454959.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/politics-breaking-report-39175-421-2026.webp`,
+    image_alt: `परिसीमन बिल लोकसभा में पास, महिला आरक्षण का रास्ता भी साफ; पीएम मोदी ने जताया सभी सांसदों का आभार - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `लोकसभा में परिसीमन विधेयक पारित हो गया है, जिससे महिला आरक्षण का मार्ग प्रशस्त हुआ है। प्रधानमंत्री मोदी ने इसे भारत और नारी शक्ति के लिए एक बड़ा दिन बताया और सभी सांसदों का आभार व्यक्त किया।`,
+    content: `लोकसभा में परिसीमन विधेयक पारित हो गया है, जिससे महिला आरक्षण का मार्ग प्रशस्त हुआ है। प्रधानमंत्री मोदी ने इसे भारत और नारी शक्ति के लिए एक बड़ा दिन बताया और सभी सांसदों का आभार व्यक्त किया।
+
+लोकसभा में परिसीमन विधेयकों के पारित होने पर पीएम मोदी ने जताया सभी सांसदों का आभार (फोटो-PTI)
+
+लोकसभा में परिसीमन विधेयक पारित, महिला आरक्षण का मार्ग प्रशस्त।
+
+प्रधानमंत्री मोदी ने इसे भारत की नारी शक्ति के लिए बड़ा दिन बताया।
+
+विधेयक को 363 मतों के साथ दो-तिहाई बहुमत से मंजूरी मिली।
+
+डिजिटल डेस्क, नई दिल्ली। लोकसभा में परिसीमन विधेयकों के पारित होने पर प्रधानमंत्री नरेंद्र मोदी ने स्वागत किया है। उन्होंने इसे भारत के लिए एक बड़ा दिन और भारत की नारी शक्ति के लिए एक बड़ा दिन बताया।
+
+मंगलवार को निचले सदन में इन विधेयकों को पारित कराने के लिए सरकार को जरूरी समर्थन मिलने के कुछ ही समय बाद उनकी यह टिप्पणी सामने आई।
+
+सोशल मीडिया प्लेटफॉर्म एक्स पर पीएम मोदी ने इस दिन को अविस्मरणीय बताया। उन्होंने एक्स पर किए पोस्ट में लिखा, मैं उन सभी सांसदों का आभारी हूं, जिन्होंने पार्टी लाइन से ऊपर उठकर इन महत्वपूर्ण विधेयकों का समर्थन किया। ये विधेयक निर्णय लेने की प्रक्रिया में महिलाओं की भागीदारी को बढ़ाते हैं। ये एक उभरते भारत की आकांक्षाओं को पूरा करने के लिए एक व्यापक मंच सुनिश्चित करते हैं।
+
+लोकसभा ने मंगलवार को संविधान संशोधन विधेयक पारित किया है, जो तीन कानूनों के एक पैकेज का हिस्सा है। इसमें संविधान (132वां संशोधन) विधेयक, 2026; परिसीमन (दूसरा) विधेयक, 2026; और केंद्र शासित प्रदेश कानून (संशोधन) दूसरा विधेयक, 2026 शामिल हैं।
+
+इस विधायी पैकेज का मुख्य उद्देश्य परिसीमन प्रक्रिया के माध्यम से लोकसभा, राज्य विधानसभाओं और केंद्र शासित प्रदेशों की विधानसभाओं में महिलाओं के लिए 33 प्रतिशत आरक्षण की व्यवस्था करना है।
+
+पारित प्रस्ताव के तहत लोकसभा की अधिकतम सदस्य संख्या को 543 से बढ़ाकर 850 करने का प्रावधान है, जिसमें राज्यों से 815 और केंद्र शासित प्रदेशों से 35 सदस्य शामिल होंगे। इसके साथ ही राज्य विधानसभाओं में सीटों की अधिकतम सीमा 500 से बढ़ाकर 650 करने का प्रस्ताव है, जिसमें प्रत्येक राज्य और केंद्र शासित प्रदेश को आवंटित सीटों में 50 प्रतिशत की वृद्धि की जाएगी।
+
+सदन में मतदान के दौरान सरकार को इस विधेयक के पक्ष में 363 वोट मिले, जो संविधान संशोधन के लिए आवश्यक दो-तिहाई बहुमत से अधिक है। यह जीत मोदी सरकार के लिए एक बड़ी विधायी सफलता मानी जा रही है, क्योंकि इससे पहले जब परिसीमन प्रक्रिया को आगे बढ़ाने का प्रयास किया गया था, तो निर्वाचन क्षेत्रों की सीमाओं को फिर से तय करने के संभावित राजनीतिक असर को लेकर इसका विरोध हुआ था।
+
+लोकसभा से मंजूरी मिलने के बाद अब इन विधेयकों को विचार और पारित करने के लिए राज्यसभा में पेश किया जाएगा।
+
+An unforgettable day for India’s Nari Shakti. History has been created as the Lok Sabha passes The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Delimitation (Second) Bill, 2026 and The Union Territories Laws (Amendment) Second Bill, 2026. Grateful to all MPs cutting across party lines who supported these important Bills. These Bills ensure a greater say for women in the decision making process. They ensure a greater canvas for fulfilling the aspirations of a rising India.
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/news/national-pm-modi-expressed-gratitude-to-mps-following-passage-of-the-delimitation-bills-in-lok-sabha-40454959.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल लोकसभा में पास, महिला आरक्षण का रास्ता भी साफ; पीएम मोदी ने जताया सभी सांसदों का आभार - Jagran`,
+    summary_hi: `लोकसभा में परिसीमन विधेयक पारित हो गया है, जिससे महिला आरक्षण का मार्ग प्रशस्त हुआ है। प्रधानमंत्री मोदी ने इसे भारत और नारी शक्ति के लिए एक बड़ा दिन बताया और सभी सांसदों का आभार व्यक्त किया।`,
+    content_hi: `लोकसभा में परिसीमन विधेयक पारित हो गया है, जिससे महिला आरक्षण का मार्ग प्रशस्त हुआ है। प्रधानमंत्री मोदी ने इसे भारत और नारी शक्ति के लिए एक बड़ा दिन बताया और सभी सांसदों का आभार व्यक्त किया।
+
+लोकसभा में परिसीमन विधेयकों के पारित होने पर पीएम मोदी ने जताया सभी सांसदों का आभार (फोटो-PTI)
+
+लोकसभा में परिसीमन विधेयक पारित, महिला आरक्षण का मार्ग प्रशस्त।
+
+प्रधानमंत्री मोदी ने इसे भारत की नारी शक्ति के लिए बड़ा दिन बताया।
+
+विधेयक को 363 मतों के साथ दो-तिहाई बहुमत से मंजूरी मिली।
+
+डिजिटल डेस्क, नई दिल्ली। लोकसभा में परिसीमन विधेयकों के पारित होने पर प्रधानमंत्री नरेंद्र मोदी ने स्वागत किया है। उन्होंने इसे भारत के लिए एक बड़ा दिन और भारत की नारी शक्ति के लिए एक बड़ा दिन बताया।
+
+मंगलवार को निचले सदन में इन विधेयकों को पारित कराने के लिए सरकार को जरूरी समर्थन मिलने के कुछ ही समय बाद उनकी यह टिप्पणी सामने आई।
+
+सोशल मीडिया प्लेटफॉर्म एक्स पर पीएम मोदी ने इस दिन को अविस्मरणीय बताया। उन्होंने एक्स पर किए पोस्ट में लिखा, मैं उन सभी सांसदों का आभारी हूं, जिन्होंने पार्टी लाइन से ऊपर उठकर इन महत्वपूर्ण विधेयकों का समर्थन किया। ये विधेयक निर्णय लेने की प्रक्रिया में महिलाओं की भागीदारी को बढ़ाते हैं। ये एक उभरते भारत की आकांक्षाओं को पूरा करने के लिए एक व्यापक मंच सुनिश्चित करते हैं।
+
+लोकसभा ने मंगलवार को संविधान संशोधन विधेयक पारित किया है, जो तीन कानूनों के एक पैकेज का हिस्सा है। इसमें संविधान (132वां संशोधन) विधेयक, 2026; परिसीमन (दूसरा) विधेयक, 2026; और केंद्र शासित प्रदेश कानून (संशोधन) दूसरा विधेयक, 2026 शामिल हैं।
+
+इस विधायी पैकेज का मुख्य उद्देश्य परिसीमन प्रक्रिया के माध्यम से लोकसभा, राज्य विधानसभाओं और केंद्र शासित प्रदेशों की विधानसभाओं में महिलाओं के लिए 33 प्रतिशत आरक्षण की व्यवस्था करना है।
+
+पारित प्रस्ताव के तहत लोकसभा की अधिकतम सदस्य संख्या को 543 से बढ़ाकर 850 करने का प्रावधान है, जिसमें राज्यों से 815 और केंद्र शासित प्रदेशों से 35 सदस्य शामिल होंगे। इसके साथ ही राज्य विधानसभाओं में सीटों की अधिकतम सीमा 500 से बढ़ाकर 650 करने का प्रस्ताव है, जिसमें प्रत्येक राज्य और केंद्र शासित प्रदेश को आवंटित सीटों में 50 प्रतिशत की वृद्धि की जाएगी।
+
+सदन में मतदान के दौरान सरकार को इस विधेयक के पक्ष में 363 वोट मिले, जो संविधान संशोधन के लिए आवश्यक दो-तिहाई बहुमत से अधिक है। यह जीत मोदी सरकार के लिए एक बड़ी विधायी सफलता मानी जा रही है, क्योंकि इससे पहले जब परिसीमन प्रक्रिया को आगे बढ़ाने का प्रयास किया गया था, तो निर्वाचन क्षेत्रों की सीमाओं को फिर से तय करने के संभावित राजनीतिक असर को लेकर इसका विरोध हुआ था।
+
+लोकसभा से मंजूरी मिलने के बाद अब इन विधेयकों को विचार और पारित करने के लिए राज्यसभा में पेश किया जाएगा।
+
+An unforgettable day for India’s Nari Shakti. History has been created as the Lok Sabha passes The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Delimitation (Second) Bill, 2026 and The Union Territories Laws (Amendment) Second Bill, 2026. Grateful to all MPs cutting across party lines who supported these important Bills. These Bills ensure a greater say for women in the decision making process. They ensure a greater canvas for fulfilling the aspirations of a rising India.
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/news/national-pm-modi-expressed-gratitude-to-mps-following-passage-of-the-delimitation-bills-in-lok-sabha-40454959.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल लोकसभा में पास, महिला आरक्षण का रास्ता भी साफ; पीएम मोदी ने जताया सभी सांसदों का आभार - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 422,
+    title: `Tata group stocks rally: Tata Chemicals, Tata Investment surge up to 10%`,
+    slug: `tata-group-stocks-rally-tata-chemicals-tata-investment-surge-up-to-10-2026`,
+    original_title: `Tata group stocks rally: Tata Chemicals, Tata Investment surge up to 10%`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:09Z`,
+    updated_at: `2026-12-01T22:56:09Z`,
+    source_name: `Business Standard`,
+    source_url: `https://www.business-standard.com/markets/news/tata-group-stocks-rally-on-tata-sons-listing-plan-tata-chemicals-tata-investment-surge-up-to-10-126120100180_1.html`,
+    source_courtesy: `Source: Business Standard`,
+    image_url: `/images/articles/tata-group-stocks-rally-tata-chemicals-tata-investment-surge-up-to-10-2026.jpg`,
+    image_alt: `Tata group stocks rally: Tata Chemicals, Tata Investment surge up to 10%`,
+    image_courtesy: `Image: Business Standard (External Source Attribution)`,
+    image_photographer: `Business Standard`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Tata group companies share price movement&nbsp;Shares of Tata group companies rallied up to 10 per cent on the BSE in Tuesday&rsquo;s intraday deals in an otherwise subdued market after Tata Sons&#39; board approved the proposal to list the`,
+    content: `Tata group companies share price movement&nbsp;Shares of Tata group companies rallied up to 10 per cent on the BSE in Tuesday&rsquo;s intraday deals in an otherwise subdued market after Tata Sons&#39; board approved the proposal to list the company in compliance with the Reserve Bank of India&rsquo;s (RBI&#39;s) upper-layer non-banking finance company (NBFC) regulations, following a six-hour meeting on November 30, 2026.&nbsp;Share price of Tata Investment Corporation soared 10 per cent to ₹652.70, while Tata Chemicals rallied 9 per cent to ₹735 on the BSE in intraday deals.
+
+Tata Sons held a 68.51 per cent stake in Tata Investment Corporation and a 31.90 per cent holding in Tata Chemicals at the end of the September 2026 quarter, the shareholding pattern data shows.&nbsp;Meanwhile, Tata Motors Passenger Vehicles, Tata Power Company, Tata Capital, Indian Hotels Company, Tata Teleservices (Maharashtra) and Tata Motors were up in the range of 2-4 per cent.&nbsp;&nbsp;However, Tata Consultancy Services (TCS), Tata Elxsi, Tata Steel and Tata Consumer Products were down between 1-2 per cent.
+
+In comparison, the BSE Sensex was down 0.38 per cent at 84,694 at 09:27 AM.&nbsp;Shares of Shapoorji Pallonji (SP) group companies like Forbes & Company and Afcons Infrastructure surged 12 per cent and 13 per cent, respectively.&nbsp;Check - TOP GAINERS NSE | TOP LOSERS NSEWhy are Tata group stocks in focus?&nbsp;Tata Sons&#39; board approved the proposal to list the company in compliance with RBI&#39;s upper-layer NBFC regulations, following a six-hour meeting on November 30, 2026.&nbsp;&nbsp;&ldquo;A six-hour-long board meeting of Tata Sons on Monday cleared crucial proposals expected to have far-reaching implications for the group.
+
+The stock market listing of Tata Sons, as mandated by the Reserve Bank of India (RBI), topped the board agenda, potentially leading to the country&#39;s largest initial public offering (IPO),&rdquo; Business Standard reported.&nbsp;The listing resolution, which will be submitted to the RBI, was cleared through the casting vote of Chairman N Chandrasekaran, despite opposition from Noel Tata, chairman of Tata Trusts, which holds a 66 per cent stake in Tata Sons.
+
+READ MORE&nbsp;The board rejected Noel Tata&#39;s alternative restructuring proposal to retain the company&#39;s private status, citing concerns that the merger could be viewed as a means to circumvent the listing requirement.&nbsp;Meanwhile, the board approved in principle the SP Group&#39;s stake monetisation proposal, with Chandrasekaran and Noel Tata expected to discuss the structure with SP Group chairman Shapoor Mistry.&nbsp;&nbsp;All board decisions remain subject to the Bombay High Court&#39;s final verdict in the ongoing Tata Trusts-Tata Sons dispute, ICICI Securities said in a note.&nbsp;Disclaimer: Views and outlook in this report belong to the brokerages and analysts cited.
+
+They do not reflect the views of Business Standard. Readers are advised to exercise discretion.
+
+---
+
+**Original Source:** [Business Standard](https://www.business-standard.com/markets/news/tata-group-stocks-rally-on-tata-sons-listing-plan-tata-chemicals-tata-investment-surge-up-to-10-126120100180_1.html)`,
+    title_en: `Tata group stocks rally: Tata Chemicals, Tata Investment surge up to 10%`,
+    summary_en: `Tata group companies share price movement&nbsp;Shares of Tata group companies rallied up to 10 per cent on the BSE in Tuesday&rsquo;s intraday deals in an otherwise subdued market after Tata Sons&#39; board approved the proposal to list the`,
+    content_en: `Tata group companies share price movement&nbsp;Shares of Tata group companies rallied up to 10 per cent on the BSE in Tuesday&rsquo;s intraday deals in an otherwise subdued market after Tata Sons&#39; board approved the proposal to list the company in compliance with the Reserve Bank of India&rsquo;s (RBI&#39;s) upper-layer non-banking finance company (NBFC) regulations, following a six-hour meeting on November 30, 2026.&nbsp;Share price of Tata Investment Corporation soared 10 per cent to ₹652.70, while Tata Chemicals rallied 9 per cent to ₹735 on the BSE in intraday deals.
+
+Tata Sons held a 68.51 per cent stake in Tata Investment Corporation and a 31.90 per cent holding in Tata Chemicals at the end of the September 2026 quarter, the shareholding pattern data shows.&nbsp;Meanwhile, Tata Motors Passenger Vehicles, Tata Power Company, Tata Capital, Indian Hotels Company, Tata Teleservices (Maharashtra) and Tata Motors were up in the range of 2-4 per cent.&nbsp;&nbsp;However, Tata Consultancy Services (TCS), Tata Elxsi, Tata Steel and Tata Consumer Products were down between 1-2 per cent.
+
+In comparison, the BSE Sensex was down 0.38 per cent at 84,694 at 09:27 AM.&nbsp;Shares of Shapoorji Pallonji (SP) group companies like Forbes & Company and Afcons Infrastructure surged 12 per cent and 13 per cent, respectively.&nbsp;Check - TOP GAINERS NSE | TOP LOSERS NSEWhy are Tata group stocks in focus?&nbsp;Tata Sons&#39; board approved the proposal to list the company in compliance with RBI&#39;s upper-layer NBFC regulations, following a six-hour meeting on November 30, 2026.&nbsp;&nbsp;&ldquo;A six-hour-long board meeting of Tata Sons on Monday cleared crucial proposals expected to have far-reaching implications for the group.
+
+The stock market listing of Tata Sons, as mandated by the Reserve Bank of India (RBI), topped the board agenda, potentially leading to the country&#39;s largest initial public offering (IPO),&rdquo; Business Standard reported.&nbsp;The listing resolution, which will be submitted to the RBI, was cleared through the casting vote of Chairman N Chandrasekaran, despite opposition from Noel Tata, chairman of Tata Trusts, which holds a 66 per cent stake in Tata Sons.
+
+READ MORE&nbsp;The board rejected Noel Tata&#39;s alternative restructuring proposal to retain the company&#39;s private status, citing concerns that the merger could be viewed as a means to circumvent the listing requirement.&nbsp;Meanwhile, the board approved in principle the SP Group&#39;s stake monetisation proposal, with Chandrasekaran and Noel Tata expected to discuss the structure with SP Group chairman Shapoor Mistry.&nbsp;&nbsp;All board decisions remain subject to the Bombay High Court&#39;s final verdict in the ongoing Tata Trusts-Tata Sons dispute, ICICI Securities said in a note.&nbsp;Disclaimer: Views and outlook in this report belong to the brokerages and analysts cited.
+
+They do not reflect the views of Business Standard. Readers are advised to exercise discretion.
+
+---
+
+**Original Source:** [Business Standard](https://www.business-standard.com/markets/news/tata-group-stocks-rally-on-tata-sons-listing-plan-tata-chemicals-tata-investment-surge-up-to-10-126120100180_1.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Business Standard.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Tata group stocks rally: Tata Chemicals, Tata Investment surge up to 10%.`,
+    primary_source: `Business Standard`,
+  },
+  {
+    id: 423,
+    title: `Gold Silver Fall: महीने के पहले दिन सोना-चांदी और सस्ता, कल शाम आया था बड़ा क्रैश... देखें 1 दिसंबर के रेट - AajTak`,
+    slug: `gold-silver-fall-1-aajtak-2026`,
+    original_title: `Gold Silver Fall: महीने के पहले दिन सोना-चांदी और सस्ता, कल शाम आया था बड़ा क्रैश... देखें 1 दिसंबर के रेट - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:15Z`,
+    updated_at: `2026-12-01T22:56:15Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/business/utility/story/gold-silver-price-crash-yesterday-more-cheaper-on-1st-december-check-10-gram-24-karat-yellow-metal-rate-tutc-dskc-2711343-2026-12-01`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0e5e680ee42-gold-silver-rate-fall-1st-december-014303194.jpg`,
+    image_alt: `Gold Silver Fall: महीने के पहले दिन सोना-चांदी और सस्ता, कल शाम आया था बड़ा क्रैश... देखें 1 दिसंबर के रेट - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `सोना-चांदी की कीमतों (Gold-Silver Rate) को ये हुआ क्या है? ये सवाल हर उस निवेशक के मन में दौड़ रहा है, जिन्होंने इनके हाई पर दांव लगाया है और कीमती धातुओं का दाम है कि टूटता ही जा रहा है. नवंबर महीने के आखिरी दिन 30 नवंबर को मल्टी कमोडिटी ए`,
+    content: `सोना-चांदी की कीमतों (Gold-Silver Rate) को ये हुआ क्या है? ये सवाल हर उस निवेशक के मन में दौड़ रहा है, जिन्होंने इनके हाई पर दांव लगाया है और कीमती धातुओं का दाम है कि टूटता ही जा रहा है. नवंबर महीने के आखिरी दिन 30 नवंबर को मल्टी कमोडिटी एक्सचेंज यानी MCX पर शाम के सेशन में भारी गिरावट आई थी और नए दिसंबर महीने की शुरुआत के साथ ही गोल्ड-सिल्वर और भी ज्यादा सस्ता हुआ है.
+
+वायदा कारोबार में सोना 1.22 लाख रुपये प्रति 10 ग्राम, तो 1 किलो चांदी की कीमत घटकर 1.48 लाख रुपये के आसपास आ गई है. और पढ़ेंसोना दनादन सस्ता हो रहा सबसे पहले बात करते हैं एमसीएक्स पर चांदी की कीमत के बारे में, तो ये कीमती पीली धातु दनादन क्रैश होते हुए शाम के सेशन में 1,23,999 रुपये प्रति 10 ग्राम के लेवल पर आकर बंद हुई थी.
+
+वहीं मंगलवार को जब एमसीएक्स पर कारोबार की शुरुआत हुई, ये 4 दिसंबर की एक्सपायरी वाला 24 कैरेट सोना फिसलकर 1,22,910 रुपये पर आ गया. यानी सोने का भाव एक झटके में 1089 रुपये प्रति 10 ग्राम कम हो गया. इस गिरावट के साथ ही वायदा कारोबार में सोना अपने लाइफ टाइम हाई लेवल से अब और भी ज्यादा सस्ता हो गया है.
+
+जनवरी 2026 में सारे रिकॉर्ड तोड़ते हुए MCX Gold Rate करीब 1.93 लाख रुपये के लेवल पर पहुंच गया था और वर्तमान भाव से तुलना करें, तो सोना यहां से 71,000 रुपये प्रति 10 ग्राम से ज्यादा सस्ता हो गया है. Advertisement        MCX पर चांदी भी फिसली सोने के बाद मंगलवार को वायदा कारोबार में चांदी की चाल पर नजर डालें, तो ये भी सस्ती हुई है.
+
+सोमवार को शाम के सेशन में तेज गिरावट लेकर Silver Price 1,50,230 के लेवल पर आकर बंद हुआ था. इससे पहले कारोबार के दौरान ये कीमती धातु करीब 2.50 फीसदी या 4000 रुपये प्रति किलो से ज्यादा टूट गई थी. मंगलवार को एमसीएक्स ट्रेड ओपन होने के साथ ही चांदी और भी ज्यादा सस्ती हो गई और ये गिरते हुए 1,48,520 रुपये प्रति किलोग्राम पर आ गई.
+
+यानी चांदी 1710 रुपये प्रति किलो सस्ती हुई. मंगलवार को शुरुआती कारोबार में आई गिरावट के बाद अब चांदी भी अपने ऑल टाइम हाई लेवल से बहुत सस्ती हो गई है और यहां ये आधे से भी कम कीमत पर मिल रही है. बता दें कि 29 जनवरी 2026 को सिल्वर प्राइस ने अपने सारे रिकॉर्ड ध्वस्त करते हुए 4,20,048 रुपये प्रति किलो का स्तर छुआ था, लेकिन वर्तमान भाव से तुलना करें, तो चांदी इस लेवल से क्रैश हो चुकी है और फिलहाल हाई से 2,71,528 रुपये प्रति किलो सस्ती मिल रही है.
+
+(नोट: सोना-चांदी या गोल्ड-सिल्वर ईटीएफ में किसी भी तरह के निवेश से पहले अपने मार्केट एक्सपर्ट्स की सलाह जरूर लें.)---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/gold-silver-price-crash-yesterday-more-cheaper-on-1st-december-check-10-gram-24-karat-yellow-metal-rate-tutc-dskc-2711343-2026-12-01)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold Silver Fall: महीने के पहले दिन सोना-चांदी और सस्ता, कल शाम आया था बड़ा क्रैश... देखें 1 दिसंबर के रेट - AajTak`,
+    summary_hi: `सोना-चांदी की कीमतों (Gold-Silver Rate) को ये हुआ क्या है? ये सवाल हर उस निवेशक के मन में दौड़ रहा है, जिन्होंने इनके हाई पर दांव लगाया है और कीमती धातुओं का दाम है कि टूटता ही जा रहा है. नवंबर महीने के आखिरी दिन 30 नवंबर को मल्टी कमोडिटी ए`,
+    content_hi: `सोना-चांदी की कीमतों (Gold-Silver Rate) को ये हुआ क्या है? ये सवाल हर उस निवेशक के मन में दौड़ रहा है, जिन्होंने इनके हाई पर दांव लगाया है और कीमती धातुओं का दाम है कि टूटता ही जा रहा है. नवंबर महीने के आखिरी दिन 30 नवंबर को मल्टी कमोडिटी एक्सचेंज यानी MCX पर शाम के सेशन में भारी गिरावट आई थी और नए दिसंबर महीने की शुरुआत के साथ ही गोल्ड-सिल्वर और भी ज्यादा सस्ता हुआ है.
+
+वायदा कारोबार में सोना 1.22 लाख रुपये प्रति 10 ग्राम, तो 1 किलो चांदी की कीमत घटकर 1.48 लाख रुपये के आसपास आ गई है. और पढ़ेंसोना दनादन सस्ता हो रहा सबसे पहले बात करते हैं एमसीएक्स पर चांदी की कीमत के बारे में, तो ये कीमती पीली धातु दनादन क्रैश होते हुए शाम के सेशन में 1,23,999 रुपये प्रति 10 ग्राम के लेवल पर आकर बंद हुई थी.
+
+वहीं मंगलवार को जब एमसीएक्स पर कारोबार की शुरुआत हुई, ये 4 दिसंबर की एक्सपायरी वाला 24 कैरेट सोना फिसलकर 1,22,910 रुपये पर आ गया. यानी सोने का भाव एक झटके में 1089 रुपये प्रति 10 ग्राम कम हो गया. इस गिरावट के साथ ही वायदा कारोबार में सोना अपने लाइफ टाइम हाई लेवल से अब और भी ज्यादा सस्ता हो गया है.
+
+जनवरी 2026 में सारे रिकॉर्ड तोड़ते हुए MCX Gold Rate करीब 1.93 लाख रुपये के लेवल पर पहुंच गया था और वर्तमान भाव से तुलना करें, तो सोना यहां से 71,000 रुपये प्रति 10 ग्राम से ज्यादा सस्ता हो गया है. Advertisement        MCX पर चांदी भी फिसली सोने के बाद मंगलवार को वायदा कारोबार में चांदी की चाल पर नजर डालें, तो ये भी सस्ती हुई है.
+
+सोमवार को शाम के सेशन में तेज गिरावट लेकर Silver Price 1,50,230 के लेवल पर आकर बंद हुआ था. इससे पहले कारोबार के दौरान ये कीमती धातु करीब 2.50 फीसदी या 4000 रुपये प्रति किलो से ज्यादा टूट गई थी. मंगलवार को एमसीएक्स ट्रेड ओपन होने के साथ ही चांदी और भी ज्यादा सस्ती हो गई और ये गिरते हुए 1,48,520 रुपये प्रति किलोग्राम पर आ गई.
+
+यानी चांदी 1710 रुपये प्रति किलो सस्ती हुई. मंगलवार को शुरुआती कारोबार में आई गिरावट के बाद अब चांदी भी अपने ऑल टाइम हाई लेवल से बहुत सस्ती हो गई है और यहां ये आधे से भी कम कीमत पर मिल रही है. बता दें कि 29 जनवरी 2026 को सिल्वर प्राइस ने अपने सारे रिकॉर्ड ध्वस्त करते हुए 4,20,048 रुपये प्रति किलो का स्तर छुआ था, लेकिन वर्तमान भाव से तुलना करें, तो चांदी इस लेवल से क्रैश हो चुकी है और फिलहाल हाई से 2,71,528 रुपये प्रति किलो सस्ती मिल रही है.
+
+(नोट: सोना-चांदी या गोल्ड-सिल्वर ईटीएफ में किसी भी तरह के निवेश से पहले अपने मार्केट एक्सपर्ट्स की सलाह जरूर लें.)---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/gold-silver-price-crash-yesterday-more-cheaper-on-1st-december-check-10-gram-24-karat-yellow-metal-rate-tutc-dskc-2711343-2026-12-01)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold Silver Fall: महीने के पहले दिन सोना-चांदी और सस्ता, कल शाम आया था बड़ा क्रैश... देखें 1 दिसंबर के रेट - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 424,
+    title: `Next-gen Nvidia GeForce Rubin GPUs leak: RTX 6090, RTX 6080 and more are coming - Notebookcheck`,
+    slug: `next-gen-nvidia-geforce-rubin-gpus-leak-rtx-6090-rtx-6080-and-more-are-2026`,
+    original_title: `Next-gen Nvidia GeForce Rubin GPUs leak: RTX 6090, RTX 6080 and more are coming - Notebookcheck`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:16Z`,
+    updated_at: `2026-12-01T22:56:16Z`,
+    source_name: `Notebookcheck`,
+    source_url: `https://www.notebookcheck.net/Next-gen-Nvidia-GeForce-Rubin-GPUs-leak-RTX-6090-RTX-6080-and-more-are-coming.1464206.0.html`,
+    source_courtesy: `Source: Notebookcheck`,
+    image_url: `/images/articles/next-gen-nvidia-geforce-rubin-gpus-leak-rtx-6090-rtx-6080-and-more-are-2026.jpg`,
+    image_alt: `Next-gen Nvidia GeForce Rubin GPUs leak: RTX 6090, RTX 6080 and more are coming - Notebookcheck`,
+    image_courtesy: `Image: Notebookcheck (External Source Attribution)`,
+    image_photographer: `Notebookcheck`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `It would be an understatement to say that the consumer gaming GPU market is in the gutter. It has been almost two years since the GeForce RTX 50 series first launched, and things have gotten worse rather than getting better. So, many gamers`,
+    content: `It would be an understatement to say that the consumer gaming GPU market is in the gutter. It has been almost two years since the GeForce RTX 50 series first launched, and things have gotten worse rather than getting better. So, many gamers have checked out and are waiting for the next-gen GeForce RTX 60 and AMD RDNA 5 GPUs. Reliable leaker kopite7kimi claims on X that we can finally be “optimistic about the release of GeForce of Rubin”.
+
+The leaker alleges that Nvidia seems to have some sort of launch schedule now. When the next-gen RTX 60 “GeForce Rubin” GPUs do launch, kopite claims that we will see cards based on the following chips:
+
+Curiously, Kopite mentions no GB205 equivalent for the next-gen GeForce Rubin cards. So, we can assume that Nvidia is replacing GB205 with GR204.
+
+Based on Nvidia’s past GPU launches, the RTX 60 series could consist of the flagship GeForce RTX 6090 based on the GR202 die, with the RTX 6080 based on the GR203 die. Cards like the RTX 6070 Ti could also use the GR203 chip, while the RTX 6070 could use the mid-range GR204 die. True budget cards like the RTX 6060 and the RTX 6050 could then employ the small GR206 GPU.
+
+As always, this is pre-release information that has no official confirmation from Nvidia. We also don’t know how Nvidia is planning to segment the RTX 60 GPU dies. For example, Nvidia might decide to use GR202 for both the RTX 6090 and the RTX 6080 to maximize the usability of GR202 that couldn’t qualify for the RTX 6090.
+
+While we have no official confirmation of the RTX 60 release date, past leaks have claimed that Nvidia could release the GPUs in late 2027 or early 2028. Nvidia was expected to launch the RTX 50 Super to hold the gamers off till then. Team Green reportedly canceled the RTX 50 Super plan , and even a new GPU that was meant to be Jensen Huang’s consolation prize to gamers .
+
+AMD is also expected to follow roughly the same timeline, with the debut of the RDNA 5 GPUs in mid-to-late 2027.
+
+Buy the Nvidia GeForce RTX 5060 on Amazon
+
+Kopite7kimi on X , Teaser image source: Unsplash
+
+---
+
+**Original Source:** [Notebookcheck](https://www.notebookcheck.net/Next-gen-Nvidia-GeForce-Rubin-GPUs-leak-RTX-6090-RTX-6080-and-more-are-coming.1464206.0.html)`,
+    title_en: `Next-gen Nvidia GeForce Rubin GPUs leak: RTX 6090, RTX 6080 and more are coming - Notebookcheck`,
+    summary_en: `It would be an understatement to say that the consumer gaming GPU market is in the gutter. It has been almost two years since the GeForce RTX 50 series first launched, and things have gotten worse rather than getting better. So, many gamers`,
+    content_en: `It would be an understatement to say that the consumer gaming GPU market is in the gutter. It has been almost two years since the GeForce RTX 50 series first launched, and things have gotten worse rather than getting better. So, many gamers have checked out and are waiting for the next-gen GeForce RTX 60 and AMD RDNA 5 GPUs. Reliable leaker kopite7kimi claims on X that we can finally be “optimistic about the release of GeForce of Rubin”.
+
+The leaker alleges that Nvidia seems to have some sort of launch schedule now. When the next-gen RTX 60 “GeForce Rubin” GPUs do launch, kopite claims that we will see cards based on the following chips:
+
+Curiously, Kopite mentions no GB205 equivalent for the next-gen GeForce Rubin cards. So, we can assume that Nvidia is replacing GB205 with GR204.
+
+Based on Nvidia’s past GPU launches, the RTX 60 series could consist of the flagship GeForce RTX 6090 based on the GR202 die, with the RTX 6080 based on the GR203 die. Cards like the RTX 6070 Ti could also use the GR203 chip, while the RTX 6070 could use the mid-range GR204 die. True budget cards like the RTX 6060 and the RTX 6050 could then employ the small GR206 GPU.
+
+As always, this is pre-release information that has no official confirmation from Nvidia. We also don’t know how Nvidia is planning to segment the RTX 60 GPU dies. For example, Nvidia might decide to use GR202 for both the RTX 6090 and the RTX 6080 to maximize the usability of GR202 that couldn’t qualify for the RTX 6090.
+
+While we have no official confirmation of the RTX 60 release date, past leaks have claimed that Nvidia could release the GPUs in late 2027 or early 2028. Nvidia was expected to launch the RTX 50 Super to hold the gamers off till then. Team Green reportedly canceled the RTX 50 Super plan , and even a new GPU that was meant to be Jensen Huang’s consolation prize to gamers .
+
+AMD is also expected to follow roughly the same timeline, with the debut of the RDNA 5 GPUs in mid-to-late 2027.
+
+Buy the Nvidia GeForce RTX 5060 on Amazon
+
+Kopite7kimi on X , Teaser image source: Unsplash
+
+---
+
+**Original Source:** [Notebookcheck](https://www.notebookcheck.net/Next-gen-Nvidia-GeForce-Rubin-GPUs-leak-RTX-6090-RTX-6080-and-more-are-coming.1464206.0.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Notebookcheck.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Next-gen Nvidia GeForce Rubin GPUs leak: RTX 6090, RTX 6080 and more are coming - Notebookcheck.`,
+    primary_source: `Notebookcheck`,
+  },
+  {
+    id: 425,
+    title: `भारत में 2027 में लॉन्च होगा Xiaomi 18 Pro, कंपनी ने जारी किया आधिकारिक टीजर - 91Mobiles`,
+    slug: `2027-xiaomi-18-pro-91mobiles-2026`,
+    original_title: `भारत में 2027 में लॉन्च होगा Xiaomi 18 Pro, कंपनी ने जारी किया आधिकारिक टीजर - 91Mobiles`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:18Z`,
+    updated_at: `2026-12-01T22:56:18Z`,
+    source_name: `91Mobiles`,
+    source_url: `https://www.91mobiles.com/hindi/xiaomi-18-pro-india-launch-confirmed-2027-teaser/`,
+    source_courtesy: `Source: 91Mobiles`,
+    image_url: `/images/articles/2027-xiaomi-18-pro-91mobiles-2026.jpg`,
+    image_alt: `भारत में 2027 में लॉन्च होगा Xiaomi 18 Pro, कंपनी ने जारी किया आधिकारिक टीजर - 91Mobiles`,
+    image_courtesy: `Image: 91Mobiles (External Source Attribution)`,
+    image_photographer: `91Mobiles`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Xiaomi ने आधिकारिक तौर पर पुष्टि कर दी है कि उसका नया फ्लैगशिप स्मार्टफोन Xiaomi 18 Pro साल 2027 में भारत में लॉन्च होगा। कंपनी ने अपने आधिकारिक X हैंडल पर एक टीजर वीडियो जारी करते हुए यह जानकारी शेयर की है। इससे पहले अक्टूबर 2026 की शुरुआत`,
+    content: `Xiaomi ने आधिकारिक तौर पर पुष्टि कर दी है कि उसका नया फ्लैगशिप स्मार्टफोन Xiaomi 18 Pro साल 2027 में भारत में लॉन्च होगा। कंपनी ने अपने आधिकारिक X हैंडल पर एक टीजर वीडियो जारी करते हुए यह जानकारी शेयर की है। इससे पहले अक्टूबर 2026 की शुरुआत में आयोजित इंडियन मोबाइल कांग्रेस (IMC) में इस फोन की पहली झलक देखने को मिली थी, लेकिन तब कंपनी ने इसकी लॉन्च टाइमलाइन का खुलासा नहीं किया था। हालांकि, ताजा टीजर में भी सटीक डेट नहीं बताई गई है, लेकिन इसकी टाइमिंग से लगता है कि यह स्मार्टफोन जनवरी 2027 में भारतीय बाजार में आ सकता है।
+
+### Xiaomi 18 Pro इंडिया लॉन्च कंफर्म 2027
+
+इस लाइनअप को सबसे पहले 23 सितंबर 2026 को चीन में पेश किया गया था, जिसके बाद 17 नवंबर को ग्लोबल मार्केट में Xiaomi 18 Pro और 18 Pro Max दोनों मॉडल्स लॉन्च हुए थे। हालांकि, भारत के लिए जारी किए गए टीजर में केवल ‘Xiaomi 18 Pro’ का नाम लिखा गया है इससे लगता है कि कंपनी केवल प्रो मॉडल ही यहां ला रही है और 18 Pro Max के जल्द भारत आने की संभावना कम है।
+
+You’ve been waiting. #Xiaomi18Pro coming 2027. https://t.co/0x9JDGa7Ce
+
+— Xiaomi India (@XiaomiIndia) December 1, 2026
+
+स्पेसिफिकेशंस और अन्य ब्रांड से मुकाबले की बात करें तो Xiaomi 18 Pro कॉम्पैक्ट डिजाइन और प्रो-ग्रेड फोटोग्राफी के लिए तगड़ा विकल्प है। इसमें 6.4-इंच का 1.5K AMOLED डिस्प्ले मिलता है। जो साइज के मामले में इसे Vivo X500 Pro (6.3-इंच) और OPPO Find X10 (6.59-इंच) के ठीक बीच में रखता है। फोटोग्राफी के लिए इसमें LEICA के सहयोग से तैयार किया गया कैमरा सिस्टम है। जिसमें 200MP (1/1.28-इंच) का प्राइमरी सेंसर, 3.2x ऑप्टिकल ज़ूम वाला 200MP (1/1.56-इंच) पेरिस्कोप टेलीफोटो लेंस, 50MP अल्ट्रा-वाइड और 50MP का फ्रंट कैमरा शामिल है। यह बड़े कैमरा सेंसर्स के दम पर बाजार में मौजूद OPPO Find X10 और Vivo X500 Pro से भी आगे लग सकता है।
+
+ग्राहकों के अनुभव को बेहतर बनाने के लिए Xiaomi 18 Pro फोन के बैक पैनल पर 2.7-इंच का सेकेंडरी डिस्प्ले भी दिया गया है। जिस पर लाइव एक्टिविटी देखने, मिनी ऐप्स चलाने और म्यूजिक कंट्रोल करने जैसे काम आसानी से किए जा सकते हैं। परफॉरमेंस के लिए इसमें Qualcomm Snapdragon 8 Elite Gen 6 प्रोसेसर है।
+
+बैटरी की बात करें तो चाइना मॉडल में 7,000mAh और ग्लोबल में 6,000mAh की बैटरी दी गई है। ऐसे में यह देखना दिलचस्प होगा कि भारतीय मॉडल में शाओमी कौन-सी बैटरी क्षमता देगा।
+
+स्मार्टफोन इंडस्ट्री के मौजूदा ट्रेंड्स देखें तो साल 2026 के अंत तक अल्ट्रा-प्रीमियम सेगमेंट में कॉम्पैक्ट साइज के साथ बड़े पेरिस्कोप कैमरा सेंसर्स और मल्टी-स्क्रीन प्रोडक्टिविटी फीचर्स की मांग बढ़ी है। साथ ही, ग्लोबल लेवल पर मेमोरी और स्टोरेज कंपोनेंट्स की चल रही कमी ने फ्लैगशिप फोंस की लागत बढ़ा दी है। दमदार कैमरा हार्डवेयर, सेकेंडरी डिस्प्ले और महंगे कंपोनेंट्स को देखते हुए उम्मीद की जा रही है कि भारत में Xiaomi 18 Pro की कीमत 1.2 लाख से 1.5 लाख रुपये के बीच हो सकती है।
+
+यदि आप Xiaomi 18 Pro लेना चाहते हैं तो हमारी राय यह है कि अगर आप बड़े और भारी फोन की जगह एक छोटे साइज में टॉप-क्लास कैमरा और अनोखा रियर डिस्प्ले अनुभव चाहते हैं, तो जनवरी 2027 तक Xiaomi 18 Pro का इंतजार कर सकते हैं। हालांकि, यदि आपकी पहली पसंद परफॉरमेंस है और आप 1.2 लाख से अधिक खर्च नहीं करना चाहते, तो दिसंबर में लॉन्च होने वाले Snapdragon 8 Elite Extreme Gen 6 आधारित iQOO 16 और Motorola Signature 27 जैसे विकल्पों पर भी नजर रख सकते हैं। उम्मीद करते हैं यह जानकारी आपके काम आएगी। ऐसी ही और खबरों के लिए 91मोबाइल्स के साथ जुड़े रहें।
+
+---
+
+**मूल स्रोत (Original Source):** [91Mobiles](https://www.91mobiles.com/hindi/xiaomi-18-pro-india-launch-confirmed-2027-teaser/)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `भारत में 2027 में लॉन्च होगा Xiaomi 18 Pro, कंपनी ने जारी किया आधिकारिक टीजर - 91Mobiles`,
+    summary_hi: `Xiaomi ने आधिकारिक तौर पर पुष्टि कर दी है कि उसका नया फ्लैगशिप स्मार्टफोन Xiaomi 18 Pro साल 2027 में भारत में लॉन्च होगा। कंपनी ने अपने आधिकारिक X हैंडल पर एक टीजर वीडियो जारी करते हुए यह जानकारी शेयर की है। इससे पहले अक्टूबर 2026 की शुरुआत`,
+    content_hi: `Xiaomi ने आधिकारिक तौर पर पुष्टि कर दी है कि उसका नया फ्लैगशिप स्मार्टफोन Xiaomi 18 Pro साल 2027 में भारत में लॉन्च होगा। कंपनी ने अपने आधिकारिक X हैंडल पर एक टीजर वीडियो जारी करते हुए यह जानकारी शेयर की है। इससे पहले अक्टूबर 2026 की शुरुआत में आयोजित इंडियन मोबाइल कांग्रेस (IMC) में इस फोन की पहली झलक देखने को मिली थी, लेकिन तब कंपनी ने इसकी लॉन्च टाइमलाइन का खुलासा नहीं किया था। हालांकि, ताजा टीजर में भी सटीक डेट नहीं बताई गई है, लेकिन इसकी टाइमिंग से लगता है कि यह स्मार्टफोन जनवरी 2027 में भारतीय बाजार में आ सकता है।
+
+### Xiaomi 18 Pro इंडिया लॉन्च कंफर्म 2027
+
+इस लाइनअप को सबसे पहले 23 सितंबर 2026 को चीन में पेश किया गया था, जिसके बाद 17 नवंबर को ग्लोबल मार्केट में Xiaomi 18 Pro और 18 Pro Max दोनों मॉडल्स लॉन्च हुए थे। हालांकि, भारत के लिए जारी किए गए टीजर में केवल ‘Xiaomi 18 Pro’ का नाम लिखा गया है इससे लगता है कि कंपनी केवल प्रो मॉडल ही यहां ला रही है और 18 Pro Max के जल्द भारत आने की संभावना कम है।
+
+You’ve been waiting. #Xiaomi18Pro coming 2027. https://t.co/0x9JDGa7Ce
+
+— Xiaomi India (@XiaomiIndia) December 1, 2026
+
+स्पेसिफिकेशंस और अन्य ब्रांड से मुकाबले की बात करें तो Xiaomi 18 Pro कॉम्पैक्ट डिजाइन और प्रो-ग्रेड फोटोग्राफी के लिए तगड़ा विकल्प है। इसमें 6.4-इंच का 1.5K AMOLED डिस्प्ले मिलता है। जो साइज के मामले में इसे Vivo X500 Pro (6.3-इंच) और OPPO Find X10 (6.59-इंच) के ठीक बीच में रखता है। फोटोग्राफी के लिए इसमें LEICA के सहयोग से तैयार किया गया कैमरा सिस्टम है। जिसमें 200MP (1/1.28-इंच) का प्राइमरी सेंसर, 3.2x ऑप्टिकल ज़ूम वाला 200MP (1/1.56-इंच) पेरिस्कोप टेलीफोटो लेंस, 50MP अल्ट्रा-वाइड और 50MP का फ्रंट कैमरा शामिल है। यह बड़े कैमरा सेंसर्स के दम पर बाजार में मौजूद OPPO Find X10 और Vivo X500 Pro से भी आगे लग सकता है।
+
+ग्राहकों के अनुभव को बेहतर बनाने के लिए Xiaomi 18 Pro फोन के बैक पैनल पर 2.7-इंच का सेकेंडरी डिस्प्ले भी दिया गया है। जिस पर लाइव एक्टिविटी देखने, मिनी ऐप्स चलाने और म्यूजिक कंट्रोल करने जैसे काम आसानी से किए जा सकते हैं। परफॉरमेंस के लिए इसमें Qualcomm Snapdragon 8 Elite Gen 6 प्रोसेसर है।
+
+बैटरी की बात करें तो चाइना मॉडल में 7,000mAh और ग्लोबल में 6,000mAh की बैटरी दी गई है। ऐसे में यह देखना दिलचस्प होगा कि भारतीय मॉडल में शाओमी कौन-सी बैटरी क्षमता देगा।
+
+स्मार्टफोन इंडस्ट्री के मौजूदा ट्रेंड्स देखें तो साल 2026 के अंत तक अल्ट्रा-प्रीमियम सेगमेंट में कॉम्पैक्ट साइज के साथ बड़े पेरिस्कोप कैमरा सेंसर्स और मल्टी-स्क्रीन प्रोडक्टिविटी फीचर्स की मांग बढ़ी है। साथ ही, ग्लोबल लेवल पर मेमोरी और स्टोरेज कंपोनेंट्स की चल रही कमी ने फ्लैगशिप फोंस की लागत बढ़ा दी है। दमदार कैमरा हार्डवेयर, सेकेंडरी डिस्प्ले और महंगे कंपोनेंट्स को देखते हुए उम्मीद की जा रही है कि भारत में Xiaomi 18 Pro की कीमत 1.2 लाख से 1.5 लाख रुपये के बीच हो सकती है।
+
+यदि आप Xiaomi 18 Pro लेना चाहते हैं तो हमारी राय यह है कि अगर आप बड़े और भारी फोन की जगह एक छोटे साइज में टॉप-क्लास कैमरा और अनोखा रियर डिस्प्ले अनुभव चाहते हैं, तो जनवरी 2027 तक Xiaomi 18 Pro का इंतजार कर सकते हैं। हालांकि, यदि आपकी पहली पसंद परफॉरमेंस है और आप 1.2 लाख से अधिक खर्च नहीं करना चाहते, तो दिसंबर में लॉन्च होने वाले Snapdragon 8 Elite Extreme Gen 6 आधारित iQOO 16 और Motorola Signature 27 जैसे विकल्पों पर भी नजर रख सकते हैं। उम्मीद करते हैं यह जानकारी आपके काम आएगी। ऐसी ही और खबरों के लिए 91मोबाइल्स के साथ जुड़े रहें।
+
+---
+
+**मूल स्रोत (Original Source):** [91Mobiles](https://www.91mobiles.com/hindi/xiaomi-18-pro-india-launch-confirmed-2027-teaser/)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट 91Mobiles के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक भारत में 2027 में लॉन्च होगा Xiaomi 18 Pro, कंपनी ने जारी किया आधिकारिक टीजर - 91Mobiles से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `91Mobiles`,
+  },
+  {
+    id: 426,
+    title: `China conducted new space weapon test in October, raising concerns in US: Report`,
+    slug: `china-conducted-new-space-weapon-test-in-october-raising-concerns-in-u-2026`,
+    original_title: `China conducted new space weapon test in October, raising concerns in US: Report`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:20Z`,
+    updated_at: `2026-12-01T22:56:20Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/world/china/china-conducted-new-space-weapon-test-in-october-raising-concerns-in-us-report/articleshow/136339698.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/china-conducted-new-space-weapon-test-in-october-raising-concerns-in-u-2026.jpg`,
+    image_alt: `China conducted new space weapon test in October, raising concerns in US: Report`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `China conducted a test of a space-based weapon in Earth's orbit in October, raising concerns among US officials, Reuters reported, citing four people familiar with the matter.The previously unreported test took place in low-Earth orbit, a f`,
+    content: `China conducted a test of a space-based weapon in Earth's orbit in October, raising concerns among US officials, Reuters reported, citing four people familiar with the matter.The previously unreported test took place in low-Earth orbit, a few hundred kilometres above the planet. One of the sources described the weapon as one designed to physically strike and destroy another satellite using a missile or projectile.
+
+Such weapons can potentially disable or destroy satellites belonging to other countries.The test did not generate a debris field that could pose a threat to other spacecraft.A Pentagon official confirmed that the department was aware of China's space weapon test.“This event demonstrates that space is broadly recognised and treated as a warfighting domain and emphasises that China is actively developing weapons capabilities that threaten US national security interests,” the official told Reuters.China's October test is the latest in a series of military manoeuvres in space that have raised concerns among Western governments.
+
+Beijing has deployed spaceplanes capable of releasing objects in orbit and spacecraft that have latched onto other satellites and moved them into different orbits.In October, a Russian military satellite also approached a commercial satellite operated by ICEYE US in a manoeuvre that analysts said could have been a rehearsal for an attack.Military competition in orbit has been intensifying for years.
+
+China destroyed one of its own satellites using a ground-launched missile in 2007 and tested a fractional orbital bombardment system involving a hypersonic weapon in 2021.Meanwhile, the US has launched its $180 billion Golden Dome initiative, which envisages a network of satellites and weapons to detect, track and intercept attacks on its territory.You use AI every day.
+
+Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/china/china-conducted-new-space-weapon-test-in-october-raising-concerns-in-us-report/articleshow/136339698.cms)`,
+    title_en: `China conducted new space weapon test in October, raising concerns in US: Report`,
+    summary_en: `China conducted a test of a space-based weapon in Earth's orbit in October, raising concerns among US officials, Reuters reported, citing four people familiar with the matter.The previously unreported test took place in low-Earth orbit, a f`,
+    content_en: `China conducted a test of a space-based weapon in Earth's orbit in October, raising concerns among US officials, Reuters reported, citing four people familiar with the matter.The previously unreported test took place in low-Earth orbit, a few hundred kilometres above the planet. One of the sources described the weapon as one designed to physically strike and destroy another satellite using a missile or projectile.
+
+Such weapons can potentially disable or destroy satellites belonging to other countries.The test did not generate a debris field that could pose a threat to other spacecraft.A Pentagon official confirmed that the department was aware of China's space weapon test.“This event demonstrates that space is broadly recognised and treated as a warfighting domain and emphasises that China is actively developing weapons capabilities that threaten US national security interests,” the official told Reuters.China's October test is the latest in a series of military manoeuvres in space that have raised concerns among Western governments.
+
+Beijing has deployed spaceplanes capable of releasing objects in orbit and spacecraft that have latched onto other satellites and moved them into different orbits.In October, a Russian military satellite also approached a commercial satellite operated by ICEYE US in a manoeuvre that analysts said could have been a rehearsal for an attack.Military competition in orbit has been intensifying for years.
+
+China destroyed one of its own satellites using a ground-launched missile in 2007 and tested a fractional orbital bombardment system involving a hypersonic weapon in 2021.Meanwhile, the US has launched its $180 billion Golden Dome initiative, which envisages a network of satellites and weapons to detect, track and intercept attacks on its territory.You use AI every day.
+
+Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/china/china-conducted-new-space-weapon-test-in-october-raising-concerns-in-us-report/articleshow/136339698.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for China conducted new space weapon test in October, raising concerns in US: Report.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 427,
+    title: `नेतन्याहू को झटका! इजरायल की नई सरकार बनाने वाले आइसेनकोट से ट्रंप ने की फोन पर बात - AajTak`,
+    slug: `world-breaking-report-62612-427-2026`,
+    original_title: `नेतन्याहू को झटका! इजरायल की नई सरकार बनाने वाले आइसेनकोट से ट्रंप ने की फोन पर बात - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:25Z`,
+    updated_at: `2026-12-01T22:56:25Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/world/story/trump-first-call-with-gadi-eisenkot-israel-new-government-discussion-ntc-acwi-dskc-2711761-2026-12-01`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0ee825a58b5-donald-trump--gadi-eisenkot-013044574.jpg`,
+    image_alt: `नेतन्याहू को झटका! इजरायल की नई सरकार बनाने वाले आइसेनकोट से ट्रंप ने की फोन पर बात - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `नेतन्याहू को झटका! इजरायल की नई सरकार बनाने वाले आइसेनकोट से ट्रंप ने की फोन पर बात AajTak इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र BBC इजराइल- नेतन्याहू के बनाए कानून पलटने में जुटी नई संसद: `,
+    content: `### अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने गादी आइसेनकोट से पहली बार फोन पर बात की है. दोनों ने ईरान से जुड़े खतरों, हमास को निशस्त्र करने और अरब देशों के साथ समझौतों को बढ़ाने पर चर्चा की.
+
+अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने गादी आइसेनकोट से फोन पर बात की है. आइसेनकोट को इजरायल में अगली सरकार बनाने की जिम्मेदारी सौंपी गई है. दोनों के बीच यह पहली बातचीत थी. इससे पहले अक्टूबर में हुए इजरायली चुनावों से पहले ट्रंप कई बार मौजूदा प्रधानमंत्री बेंजामिन नेतन्याहू का समर्थन कर चुके हैं.
+
+वहीं, आइसेनकोट ने पूर्व प्रधानमंत्री नफ्ताली बेनेट के साथ गठबंधन समझौते पर भी हस्ताक्षर किए हैं. इसे नई सरकार बनाने की दिशा में एक अहम कदम माना जा रहा है. आइसेनकोट ने कहा कि वह गठबंधन में और दलों को शामिल करने की कोशिश जारी रखेंगे.
+
+इस बीच वेस्ट बैंक के कब्जे वाले इलाके के दो गांवों में चर्चों पर हमले हुए हैं. यरुशलम के लैटिन पैट्रियार्केट ने इन हमलों के लिए इजरायल ी यहूदी बसने वालों (सेटलर्स) को जिम्मेदार ठहराया है.
+
+यह भी पढ़ें: इजरायल ने गाजा में अंतरराष्ट्रीय फौज भेजने की इजाजत दी, हमास के हथियार छीनने का मिशन
+
+आइसेनकोट की पार्टी के मुताबिक, उन्होंने सोमवार रात पहली बार ट्रंप से बात की. पार्टी ने बताया कि ट्रंप की पहल के बाद यह बातचीत हुई है. आइसेनकोट की पार्टी के मुताबिक, इस बातचीत के दौरान आइसेनकोट और ट्रंप ने ईरान से जुड़े खतरों, हमास को निशस्त्र करने और अरब देशों के साथ समझौतों को बढ़ाने पर चर्चा की.
+
+यह बातचीत नेतन्याहू के लिए एक बड़ा झटका है. क्षेत्रीय अधिकारियों के मुताबिक, नेतन्याहू ने इस हफ्ते ईरान पर हमला करने के लिए अमेरिका से मंजूरी लेने की कोशिश की थी लेकिन उन्हें इसमें कामयाबी नहीं मिली. इजरायल में आइसेनकोट को शुक्रवार तक सरकार बनानी होगी या फिर 20 दिसंबर तक का एक्स्ट्रा समय मांगना होगा.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/trump-first-call-with-gadi-eisenkot-israel-new-government-discussion-ntc-acwi-dskc-2711761-2026-12-01)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `नेतन्याहू को झटका! इजरायल की नई सरकार बनाने वाले आइसेनकोट से ट्रंप ने की फोन पर बात - AajTak`,
+    summary_hi: `नेतन्याहू को झटका! इजरायल की नई सरकार बनाने वाले आइसेनकोट से ट्रंप ने की फोन पर बात AajTak इसराइल: नेतन्याहू का सत्ता बचाने के लिए नया दांव, क्या आइज़नकोट को मंज़ूर होगा उनका ऑफ़र BBC इजराइल- नेतन्याहू के बनाए कानून पलटने में जुटी नई संसद: `,
+    content_hi: `### अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने गादी आइसेनकोट से पहली बार फोन पर बात की है. दोनों ने ईरान से जुड़े खतरों, हमास को निशस्त्र करने और अरब देशों के साथ समझौतों को बढ़ाने पर चर्चा की.
+
+अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने गादी आइसेनकोट से फोन पर बात की है. आइसेनकोट को इजरायल में अगली सरकार बनाने की जिम्मेदारी सौंपी गई है. दोनों के बीच यह पहली बातचीत थी. इससे पहले अक्टूबर में हुए इजरायली चुनावों से पहले ट्रंप कई बार मौजूदा प्रधानमंत्री बेंजामिन नेतन्याहू का समर्थन कर चुके हैं.
+
+वहीं, आइसेनकोट ने पूर्व प्रधानमंत्री नफ्ताली बेनेट के साथ गठबंधन समझौते पर भी हस्ताक्षर किए हैं. इसे नई सरकार बनाने की दिशा में एक अहम कदम माना जा रहा है. आइसेनकोट ने कहा कि वह गठबंधन में और दलों को शामिल करने की कोशिश जारी रखेंगे.
+
+इस बीच वेस्ट बैंक के कब्जे वाले इलाके के दो गांवों में चर्चों पर हमले हुए हैं. यरुशलम के लैटिन पैट्रियार्केट ने इन हमलों के लिए इजरायल ी यहूदी बसने वालों (सेटलर्स) को जिम्मेदार ठहराया है.
+
+यह भी पढ़ें: इजरायल ने गाजा में अंतरराष्ट्रीय फौज भेजने की इजाजत दी, हमास के हथियार छीनने का मिशन
+
+आइसेनकोट की पार्टी के मुताबिक, उन्होंने सोमवार रात पहली बार ट्रंप से बात की. पार्टी ने बताया कि ट्रंप की पहल के बाद यह बातचीत हुई है. आइसेनकोट की पार्टी के मुताबिक, इस बातचीत के दौरान आइसेनकोट और ट्रंप ने ईरान से जुड़े खतरों, हमास को निशस्त्र करने और अरब देशों के साथ समझौतों को बढ़ाने पर चर्चा की.
+
+यह बातचीत नेतन्याहू के लिए एक बड़ा झटका है. क्षेत्रीय अधिकारियों के मुताबिक, नेतन्याहू ने इस हफ्ते ईरान पर हमला करने के लिए अमेरिका से मंजूरी लेने की कोशिश की थी लेकिन उन्हें इसमें कामयाबी नहीं मिली. इजरायल में आइसेनकोट को शुक्रवार तक सरकार बनानी होगी या फिर 20 दिसंबर तक का एक्स्ट्रा समय मांगना होगा.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/trump-first-call-with-gadi-eisenkot-israel-new-government-discussion-ntc-acwi-dskc-2711761-2026-12-01)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक नेतन्याहू को झटका! इजरायल की नई सरकार बनाने वाले आइसेनकोट से ट्रंप ने की फोन पर बात - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 428,
+    title: `How To Watch FIDE World Championship 2026 Game 7 - Chess.com`,
+    slug: `how-to-watch-fide-world-championship-2026-game-7-chesscom-2026`,
+    original_title: `How To Watch FIDE World Championship 2026 Game 7 - Chess.com`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:27Z`,
+    updated_at: `2026-12-01T22:56:27Z`,
+    source_name: `Chess.com`,
+    source_url: `https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7`,
+    source_courtesy: `Source: Chess.com`,
+    image_url: `/images/articles/how-to-watch-fide-world-championship-2026-game-7-chesscom-2026.png`,
+    image_alt: `How To Watch FIDE World Championship 2026 Game 7 - Chess.com`,
+    image_courtesy: `Image: Chess.com (External Source Attribution)`,
+    image_photographer: `Chess.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .`,
+    content: `The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .
+
+Sindarov has a two-point lead, and after a rest day, he starts with the white pieces. Don't miss all the action!
+
+The Salesforce FIDE World Championship 2026 in Geneva, Switzerland decides the next world champion. Uzbek Challenger Javokhir Sindarov plays Indian Defending Champion Gukesh Dommaraju in a 14-game match, with the winner the first to 7.5 points. The players have two hours for 40 moves, then 30 minutes to the end of the game, with 30 seconds added each move from move 41 onward. The prize fund is $2,500,000, with $200,000 for a win and the remaining money split equally. If tied 7-7, a playoff will take place, starting with four games of 15+10 rapid chess.
+
+### Watch The Salesforce FIDE World Chess Championship On Twitch To Earn Exclusive Flairs
+
+### New Classic Games App In Beta, Play And Learn 10 Incredible Games!
+
+---
+
+**Original Source:** [Chess.com](https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7)`,
+    title_en: `How To Watch FIDE World Championship 2026 Game 7 - Chess.com`,
+    summary_en: `The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .`,
+    content_en: `The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /  7:30 p.m. IST .
+
+Sindarov has a two-point lead, and after a rest day, he starts with the white pieces. Don't miss all the action!
+
+The Salesforce FIDE World Championship 2026 in Geneva, Switzerland decides the next world champion. Uzbek Challenger Javokhir Sindarov plays Indian Defending Champion Gukesh Dommaraju in a 14-game match, with the winner the first to 7.5 points. The players have two hours for 40 moves, then 30 minutes to the end of the game, with 30 seconds added each move from move 41 onward. The prize fund is $2,500,000, with $200,000 for a win and the remaining money split equally. If tied 7-7, a playoff will take place, starting with four games of 15+10 rapid chess.
+
+### Watch The Salesforce FIDE World Chess Championship On Twitch To Earn Exclusive Flairs
+
+### New Classic Games App In Beta, Play And Learn 10 Incredible Games!
+
+---
+
+**Original Source:** [Chess.com](https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Chess.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for How To Watch FIDE World Championship 2026 Game 7 - Chess.com.`,
+    primary_source: `Chess.com`,
+  },
+  {
+    id: 429,
+    title: `गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस`,
+    slug: `sports-breaking-report-51914-429-2026`,
+    original_title: `गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:30Z`,
+    updated_at: `2026-12-01T22:56:30Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/ckj05e5j5186o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-51914-429-2026.jpg`,
+    image_alt: `गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय पुरुष क्रिकेट टीम के मुख्य कोच गौतम गंभीर ने मंगलवार को न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस की. इस दौरान उनके कुछ बयानों को लेकर विवाद खड़ा हो गया है.`,
+    content: `भारतीय पुरुष क्रिकेट टीम के मुख्य कोच गौतम गंभीर ने मंगलवार को न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस की. इस दौरान उनके कुछ बयानों को लेकर विवाद खड़ा हो गया है.
+
+मोहम्मद सिराज को टीम में न चुनने के सवाल पर गौतम गंभीर ने बिना किसी का नाम लिए कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा , "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+पूर्व क्रिकेटर संजय मांजरेकर ने कहा तंज कसते हुए कहा है, "इस शख़्स ने कोच के तौर पर राहुल द्रविड़ की जगह ली थी."
+
+दरअसल न्यूज़लैंड के ख़िलाफ़ टेस्ट टीम के प्लेइंग इलेवन को लेकर कई पूर्व क्रिकेटरों और कमेंटेटर ने सवाल खड़े किए थे.
+
+प्रेस कॉन्फ्रेंस में दिए बयानों के बाद गौतम गंभीर ने एक्स पर एक पोस्ट में अपने ख़िलाफ़ हो रही आलोचना पर टिप्पणी की.
+
+उन्होंने लिखा , "प्रशंसा हो, शाबाशी हो, आलोचना हो या खरी-खोटी सुनाना हो... सब स्वीकार्य है, बशर्ते यह सब खेल भावना के दायरे में हो. यह खेल जितना टीम का है, उतना ही देश की जनता का भी है. हर किसी को अपनी राय रखने और अपने जुनून को खुलकर व्यक्त करने का पूरा अधिकार है. इसमें कोई समस्या नहीं है."
+
+"बस हमें खेल की भावना को पवित्र और निष्कलंक बनाए रखना है. आइए, टीम इंडिया की एकजुटता और जज़्बे को हमेशा बरकरार रखें."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+भारत ने पिछली बार साल 2009 में न्यूज़ीलैंड में टेस्ट सिरीज़ नहीं गंवाई थी. उस समय गौतम गंभीर के शतक की बदौलत भारत ने तीसरा टेस्ट मैच ड्रॉ कराया था और सिरीज़ अपने नाम की थी.
+
+इसके बाद साल 2014 और 2020 में भारत को सिरीज़ में हार का सामना करना पड़ा. लेकिन अब एक बार फिर भारत की सिरीज़ में हार हुई है, और इस बार गौतम गंभीर टीम के मुख्य कोच हैं.
+
+क्रिकेट का इतिहास खु़द को दोहरा रहा है, बस इस बार गंभीर कोच की भूमिका में हैं.
+
+गंभीर ने ने प्रेस कॉन्फ़्रेंस के दौरान कहा कि "आगे भी टीम के लिए सर्वश्रेष्ठ प्लेइंग इलेवन चुनी जाती रहेगी. अगर लगता है कि कोई गेंदबाज़ 20 विकेट लेने में सक्षम है, तो उसे टीम में खेलने का मौका दिया जाएगा."
+
+उन्होंने कुछ कमेंटेटर्स की भूमिका पर भी सवाल उठाए.
+
+गंभीर ने कहा, "किन कमेंटेटर्स की बात कर रहे हो, वो जो एनआरआई स्टेटस मेंटेन करने आते हैं या वो कमेंटेटर्स जो 20 साल से कमेंट्री बॉक्स में बैठे हैं, पहले एनआरआई बनकर और अब यहां स्पोक्सपर्सन बनकर? या फिर वो कमेंटेटर जिन्होंने कभी क्रिकेट बैट को हाथ नहीं लगाया?"
+
+गंभीर ने कहा कि ड्रेसिंग रूम में न तो कोई एनआरआई है, न किसी का स्पोक्सपर्सन और न ही ऐसा कोई व्यक्ति जिसने कभी क्रिकेट बैट को हाथ न लगाया हो.
+
+उन्होंने कहा कि ऐसे कमेंटेटर्स की राय की ड्रेसिंग रूम में कोई अहमियत नहीं है और न ही उनके पास भारतीय क्रिकेट को देने के लिए कुछ है.
+
+गंभीर ने कहा कि खिलाड़ी, टीमें, कोच और एडमिनिस्ट्रेटर बदलते रहते हैं, लेकिन कुछ लोग 30-30 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने कहा कि ऐसे लोगों की राय की कोई अहमियत नहीं है.
+
+भारत और न्यूज़ीलैंड के बीच वेलिंगटन और क्राइस्टचर्च में खेले गए दोनों टेस्ट मैच ड्रॉ हो गए.
+
+### 'कमियों को स्वीकार करने के बजाय बहाने तलाश रहे'
+
+गौतम गंभीर के इस बयान के बाद पूर्व टेस्ट क्रिकेटर वेंकटेश प्रसाद ने टिप्पणी की है.
+
+उन्होंने एक्स पर एक पोस्ट में लिखा , "टेस्ट क्रिकेट में हमारा प्रदर्शन निराशाजनक रहा है और टीम मैनेजमेंट इस सच्चाई को स्वीकार करने के बजाय इनकार की मुद्रा में दिखाई देता है. ऐसा लगता है कि वे अपनी कमियों को स्वीकार करने के बजाय बहाने तलाश रहे हैं और जायज़ आलोचना को भी सहजता से स्वीकार नहीं कर पा रहे हैं."
+
+घरेलू टेस्ट सीरीज़ में लगातार दो बार क्लीन स्वीप होना शर्मनाक है. न्यूज़ीलैंड और श्रीलंका में मिली जीत का पूरा फायदा न उठा पाना और लगातार दो आईसीसी वर्ल्ड टेस्ट चैंपियनशिप के फाइनल में जगह बनाने में नाकाम रहना भी गंभीर चिंता का विषय है."
+
+वेंकटेश प्रसाद ने लिखा, "कमेंटेटरों और पूर्व क्रिकेटरों ने भी आलोचना करते समय काफ़ी संयम बरता है, इसके बावजूद टीम मैनेजमेंट आलोचना को लेकर असहज दिखाई देता है. बहाने तो कमजोर टीमें बनाती हैं. हम भारतीय टीम से कहीं बेहतर प्रदर्शन की उम्मीद करते हैं. भारत जैसी मजबूत टेस्ट टीम से सिर्फ़ जीत नहीं, बल्कि निरंतरता, जवाबदेही और बेहतर प्रदर्शन की अपेक्षा की जाती है.
+
+### सोशल मीडिया पर गंभीर पर भड़के क्रिकेट फ़ैंस
+
+गौतम गंभीर के बयानों पर क्रिकेट फ़ैस भी आपत्ति जता रहे हैं.
+
+सोशल मीडिया एक्स पर मलय कृष्ण नाम के एक यूज़र ने लिखा, " यह बेहद घटिया और अशोभनीय था, इसे देखकर दिल को ठेस पहुँची."
+
+"क्राइस्टचर्च में दूसरे टेस्ट के बाद गौतम गंभीर से उन पूर्व खिलाड़ियों और कमेंटेटरों के बारे में पूछा गया, जिन्होंने मोहम्मद सिराज को टीम से बाहर रखने के फैसले की आलोचना की थी. गंभीर ने पूछा कि लोग किन कमेंटेटरों की बात कर रहे हैं? क्या उन लोगों की, जो एनआरआई (एनआरआई) बनकर बैठे हैं? या उन लोगों की, जो किसी के प्रवक्ता की भूमिका निभा रहे हैं?"
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ckj05e5j5186o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस`,
+    summary_hi: `भारतीय पुरुष क्रिकेट टीम के मुख्य कोच गौतम गंभीर ने मंगलवार को न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस की. इस दौरान उनके कुछ बयानों को लेकर विवाद खड़ा हो गया है.`,
+    content_hi: `भारतीय पुरुष क्रिकेट टीम के मुख्य कोच गौतम गंभीर ने मंगलवार को न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस की. इस दौरान उनके कुछ बयानों को लेकर विवाद खड़ा हो गया है.
+
+मोहम्मद सिराज को टीम में न चुनने के सवाल पर गौतम गंभीर ने बिना किसी का नाम लिए कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा , "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+पूर्व क्रिकेटर संजय मांजरेकर ने कहा तंज कसते हुए कहा है, "इस शख़्स ने कोच के तौर पर राहुल द्रविड़ की जगह ली थी."
+
+दरअसल न्यूज़लैंड के ख़िलाफ़ टेस्ट टीम के प्लेइंग इलेवन को लेकर कई पूर्व क्रिकेटरों और कमेंटेटर ने सवाल खड़े किए थे.
+
+प्रेस कॉन्फ्रेंस में दिए बयानों के बाद गौतम गंभीर ने एक्स पर एक पोस्ट में अपने ख़िलाफ़ हो रही आलोचना पर टिप्पणी की.
+
+उन्होंने लिखा , "प्रशंसा हो, शाबाशी हो, आलोचना हो या खरी-खोटी सुनाना हो... सब स्वीकार्य है, बशर्ते यह सब खेल भावना के दायरे में हो. यह खेल जितना टीम का है, उतना ही देश की जनता का भी है. हर किसी को अपनी राय रखने और अपने जुनून को खुलकर व्यक्त करने का पूरा अधिकार है. इसमें कोई समस्या नहीं है."
+
+"बस हमें खेल की भावना को पवित्र और निष्कलंक बनाए रखना है. आइए, टीम इंडिया की एकजुटता और जज़्बे को हमेशा बरकरार रखें."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+भारत ने पिछली बार साल 2009 में न्यूज़ीलैंड में टेस्ट सिरीज़ नहीं गंवाई थी. उस समय गौतम गंभीर के शतक की बदौलत भारत ने तीसरा टेस्ट मैच ड्रॉ कराया था और सिरीज़ अपने नाम की थी.
+
+इसके बाद साल 2014 और 2020 में भारत को सिरीज़ में हार का सामना करना पड़ा. लेकिन अब एक बार फिर भारत की सिरीज़ में हार हुई है, और इस बार गौतम गंभीर टीम के मुख्य कोच हैं.
+
+क्रिकेट का इतिहास खु़द को दोहरा रहा है, बस इस बार गंभीर कोच की भूमिका में हैं.
+
+गंभीर ने ने प्रेस कॉन्फ़्रेंस के दौरान कहा कि "आगे भी टीम के लिए सर्वश्रेष्ठ प्लेइंग इलेवन चुनी जाती रहेगी. अगर लगता है कि कोई गेंदबाज़ 20 विकेट लेने में सक्षम है, तो उसे टीम में खेलने का मौका दिया जाएगा."
+
+उन्होंने कुछ कमेंटेटर्स की भूमिका पर भी सवाल उठाए.
+
+गंभीर ने कहा, "किन कमेंटेटर्स की बात कर रहे हो, वो जो एनआरआई स्टेटस मेंटेन करने आते हैं या वो कमेंटेटर्स जो 20 साल से कमेंट्री बॉक्स में बैठे हैं, पहले एनआरआई बनकर और अब यहां स्पोक्सपर्सन बनकर? या फिर वो कमेंटेटर जिन्होंने कभी क्रिकेट बैट को हाथ नहीं लगाया?"
+
+गंभीर ने कहा कि ड्रेसिंग रूम में न तो कोई एनआरआई है, न किसी का स्पोक्सपर्सन और न ही ऐसा कोई व्यक्ति जिसने कभी क्रिकेट बैट को हाथ न लगाया हो.
+
+उन्होंने कहा कि ऐसे कमेंटेटर्स की राय की ड्रेसिंग रूम में कोई अहमियत नहीं है और न ही उनके पास भारतीय क्रिकेट को देने के लिए कुछ है.
+
+गंभीर ने कहा कि खिलाड़ी, टीमें, कोच और एडमिनिस्ट्रेटर बदलते रहते हैं, लेकिन कुछ लोग 30-30 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने कहा कि ऐसे लोगों की राय की कोई अहमियत नहीं है.
+
+भारत और न्यूज़ीलैंड के बीच वेलिंगटन और क्राइस्टचर्च में खेले गए दोनों टेस्ट मैच ड्रॉ हो गए.
+
+### 'कमियों को स्वीकार करने के बजाय बहाने तलाश रहे'
+
+गौतम गंभीर के इस बयान के बाद पूर्व टेस्ट क्रिकेटर वेंकटेश प्रसाद ने टिप्पणी की है.
+
+उन्होंने एक्स पर एक पोस्ट में लिखा , "टेस्ट क्रिकेट में हमारा प्रदर्शन निराशाजनक रहा है और टीम मैनेजमेंट इस सच्चाई को स्वीकार करने के बजाय इनकार की मुद्रा में दिखाई देता है. ऐसा लगता है कि वे अपनी कमियों को स्वीकार करने के बजाय बहाने तलाश रहे हैं और जायज़ आलोचना को भी सहजता से स्वीकार नहीं कर पा रहे हैं."
+
+घरेलू टेस्ट सीरीज़ में लगातार दो बार क्लीन स्वीप होना शर्मनाक है. न्यूज़ीलैंड और श्रीलंका में मिली जीत का पूरा फायदा न उठा पाना और लगातार दो आईसीसी वर्ल्ड टेस्ट चैंपियनशिप के फाइनल में जगह बनाने में नाकाम रहना भी गंभीर चिंता का विषय है."
+
+वेंकटेश प्रसाद ने लिखा, "कमेंटेटरों और पूर्व क्रिकेटरों ने भी आलोचना करते समय काफ़ी संयम बरता है, इसके बावजूद टीम मैनेजमेंट आलोचना को लेकर असहज दिखाई देता है. बहाने तो कमजोर टीमें बनाती हैं. हम भारतीय टीम से कहीं बेहतर प्रदर्शन की उम्मीद करते हैं. भारत जैसी मजबूत टेस्ट टीम से सिर्फ़ जीत नहीं, बल्कि निरंतरता, जवाबदेही और बेहतर प्रदर्शन की अपेक्षा की जाती है.
+
+### सोशल मीडिया पर गंभीर पर भड़के क्रिकेट फ़ैंस
+
+गौतम गंभीर के बयानों पर क्रिकेट फ़ैस भी आपत्ति जता रहे हैं.
+
+सोशल मीडिया एक्स पर मलय कृष्ण नाम के एक यूज़र ने लिखा, " यह बेहद घटिया और अशोभनीय था, इसे देखकर दिल को ठेस पहुँची."
+
+"क्राइस्टचर्च में दूसरे टेस्ट के बाद गौतम गंभीर से उन पूर्व खिलाड़ियों और कमेंटेटरों के बारे में पूछा गया, जिन्होंने मोहम्मद सिराज को टीम से बाहर रखने के फैसले की आलोचना की थी. गंभीर ने पूछा कि लोग किन कमेंटेटरों की बात कर रहे हैं? क्या उन लोगों की, जो एनआरआई (एनआरआई) बनकर बैठे हैं? या उन लोगों की, जो किसी के प्रवक्ता की भूमिका निभा रहे हैं?"
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ckj05e5j5186o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 430,
+    title: `Oscar-winning actor Sir Michael Caine dies - The National`,
+    slug: `oscar-winning-actor-sir-michael-caine-dies-the-national-2026`,
+    original_title: `Oscar-winning actor Sir Michael Caine dies - The National`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:31Z`,
+    updated_at: `2026-12-01T22:56:31Z`,
+    source_name: `The National`,
+    source_url: `https://www.thenationalnews.com/arts-culture/2026/12/01/oscar-winning-actor-sir-michael-caine-dies/`,
+    source_courtesy: `Source: The National`,
+    image_url: `/images/articles/oscar-winning-actor-sir-michael-caine-dies-the-national-2026.jpg`,
+    image_alt: `Oscar-winning actor Sir Michael Caine dies - The National`,
+    image_courtesy: `Image: The National (External Source Attribution)`,
+    image_photographer: `The National`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Sir Michael Caine, British actor and two-time Oscar winner, has died aged 93. <i>The Independent</i> cited a family ​statement which said: “It is with great sadness we share the news that Sir Michael Caine ⁠died peacefully this morning as h`,
+    content: `Sir Michael Caine, British actor and two-time Oscar winner, has died aged 93. <i>The Independent</i> cited a family ​statement which said: “It is with great sadness we share the news that Sir Michael Caine ⁠died peacefully this morning as he would have wished; at home, surrounded by his family – his beloved wife, Shakira, his children ⁠and grandchildren, all of whom he loved so very much.” The actor, whose real name was Maurice Micklewhite, announced his retirement in 2023 after a career spanning eight decades.
+
+Caine has appeared in more than 160 films. He was nominated for an Oscar six times and won twice, for <i>Hannah and Her Sisters</i> in 1986 and <a href="https://www.thenationalnews.com/arts-culture/books/author-john-irving-wins-literary-peace-award-1.751236" target="_blank" rel=""><i>The Cider House Rules</i></a><i> in 1999.</i> Both awards were for Best Supporting Actor.
+
+From the 1960s to the 2000s, he and Jack Nicholson were the only two actors nominated for an Academy Award in each decade. Maurice Joseph Micklewhite was born in Rotherhithe, South-east London, on March 14, 1933, the son of a fish-market porter of Gypsy heritage and a cleaning lady.
+
+An underprivileged Londoner who suffered from ​rickets as a boy, Caine battled snobbery and discrimination to lead a group of working-class actors to Hollywood stardom in a challenge to the outdated assumptions of British cinema. Evacuated from the Elephant and Castle area of south London during the Second World War Two, he was split up from his brother and suffered abuse.
+
+He was locked in a cupboard and fed just one tin of fish a day until his mother rescued him. He would later quip that he was trained to act from the age of three – by having to tell rent collectors at the door that his mother was out. He served in the Korean War – an experience he said made him a man.
+
+“I played a small part in the ‌social revolution of the 1960s that helped working-class people say, 'I can do anything',” Caine wrote in his 2018 memoir “<a href="https://www.thenationalnews.com/arts-culture/books/review-michael-caine-s-blowing-the-bloody-doors-off-offers-lessons-in-hard-lines-and-lucky-breaks-1.790136" target="_blank" rel="" title="https://www.thenationalnews.com/arts-culture/books/review-michael-caine-s-blowing-the-bloody-doors-off-offers-lessons-in-hard-lines-and-lucky-breaks-1.790136">Blowing the Bloody Doors Off</a>”.
+
+Though famous for a Cockney, or ⁠working-class London accent, which he never lost, Caine would play a dazzling array of roles: Cold War spy, imperial warrior, womaniser, thief, alcoholic professor-poet, Josef Stalin, Frederik Willem de Klerk, Batman's butler, Scrooge and even Shakespearean character Horatio.
+
+Bespectacled, thin and understated, Caine's best was ground-breaking – almost an anti-hero in tune with the waves of cultural and social change that would transform 20th-century western society. He was the working-class actor playing a foolish British colonial officer; ⁠he was the callous Alfie; he was the expendable British spy in a supermarket, or battling the computer war of a mad US billionaire; and he was a drunken poet ​who educates, falls in ⁠love with and loses Rita.
+
+“We just did what we wanted to do, took ​no notice of people who said we couldn't and it turned out for me, and people like me, to be a liberation,” he said. Years of penniless acting ended when he landed a role in <i>Zulu (</i>1964). Caine's phrases still echo through British culture – “My name is Michael Caine” (sampled by xthe British band Madness) and “Not a lot of people know that” (which originated as a joke by the actor Peter Sellers).
+
+“You're only supposed to blow the bloody doors off,” Caine as Charlie Croker in <i>The Italian Job </i>tells one particularly foolish accomplice in the daring plot to steal $4 million in gold from under the noses of the Italian mafia in Turin. Behind the iconic glasses and London banter, though, there was a burning ambition, hard discipline and talent that would earn him the respect of cinema greats such as Laurence Olivier and Jack Nicholson.
+
+---
+
+**Original Source:** [The National](https://www.thenationalnews.com/arts-culture/2026/12/01/oscar-winning-actor-sir-michael-caine-dies/)`,
+    title_en: `Oscar-winning actor Sir Michael Caine dies - The National`,
+    summary_en: `Sir Michael Caine, British actor and two-time Oscar winner, has died aged 93. <i>The Independent</i> cited a family ​statement which said: “It is with great sadness we share the news that Sir Michael Caine ⁠died peacefully this morning as h`,
+    content_en: `Sir Michael Caine, British actor and two-time Oscar winner, has died aged 93. <i>The Independent</i> cited a family ​statement which said: “It is with great sadness we share the news that Sir Michael Caine ⁠died peacefully this morning as he would have wished; at home, surrounded by his family – his beloved wife, Shakira, his children ⁠and grandchildren, all of whom he loved so very much.” The actor, whose real name was Maurice Micklewhite, announced his retirement in 2023 after a career spanning eight decades.
+
+Caine has appeared in more than 160 films. He was nominated for an Oscar six times and won twice, for <i>Hannah and Her Sisters</i> in 1986 and <a href="https://www.thenationalnews.com/arts-culture/books/author-john-irving-wins-literary-peace-award-1.751236" target="_blank" rel=""><i>The Cider House Rules</i></a><i> in 1999.</i> Both awards were for Best Supporting Actor.
+
+From the 1960s to the 2000s, he and Jack Nicholson were the only two actors nominated for an Academy Award in each decade. Maurice Joseph Micklewhite was born in Rotherhithe, South-east London, on March 14, 1933, the son of a fish-market porter of Gypsy heritage and a cleaning lady.
+
+An underprivileged Londoner who suffered from ​rickets as a boy, Caine battled snobbery and discrimination to lead a group of working-class actors to Hollywood stardom in a challenge to the outdated assumptions of British cinema. Evacuated from the Elephant and Castle area of south London during the Second World War Two, he was split up from his brother and suffered abuse.
+
+He was locked in a cupboard and fed just one tin of fish a day until his mother rescued him. He would later quip that he was trained to act from the age of three – by having to tell rent collectors at the door that his mother was out. He served in the Korean War – an experience he said made him a man.
+
+“I played a small part in the ‌social revolution of the 1960s that helped working-class people say, 'I can do anything',” Caine wrote in his 2018 memoir “<a href="https://www.thenationalnews.com/arts-culture/books/review-michael-caine-s-blowing-the-bloody-doors-off-offers-lessons-in-hard-lines-and-lucky-breaks-1.790136" target="_blank" rel="" title="https://www.thenationalnews.com/arts-culture/books/review-michael-caine-s-blowing-the-bloody-doors-off-offers-lessons-in-hard-lines-and-lucky-breaks-1.790136">Blowing the Bloody Doors Off</a>”.
+
+Though famous for a Cockney, or ⁠working-class London accent, which he never lost, Caine would play a dazzling array of roles: Cold War spy, imperial warrior, womaniser, thief, alcoholic professor-poet, Josef Stalin, Frederik Willem de Klerk, Batman's butler, Scrooge and even Shakespearean character Horatio.
+
+Bespectacled, thin and understated, Caine's best was ground-breaking – almost an anti-hero in tune with the waves of cultural and social change that would transform 20th-century western society. He was the working-class actor playing a foolish British colonial officer; ⁠he was the callous Alfie; he was the expendable British spy in a supermarket, or battling the computer war of a mad US billionaire; and he was a drunken poet ​who educates, falls in ⁠love with and loses Rita.
+
+“We just did what we wanted to do, took ​no notice of people who said we couldn't and it turned out for me, and people like me, to be a liberation,” he said. Years of penniless acting ended when he landed a role in <i>Zulu (</i>1964). Caine's phrases still echo through British culture – “My name is Michael Caine” (sampled by xthe British band Madness) and “Not a lot of people know that” (which originated as a joke by the actor Peter Sellers).
+
+“You're only supposed to blow the bloody doors off,” Caine as Charlie Croker in <i>The Italian Job </i>tells one particularly foolish accomplice in the daring plot to steal $4 million in gold from under the noses of the Italian mafia in Turin. Behind the iconic glasses and London banter, though, there was a burning ambition, hard discipline and talent that would earn him the respect of cinema greats such as Laurence Olivier and Jack Nicholson.
+
+---
+
+**Original Source:** [The National](https://www.thenationalnews.com/arts-culture/2026/12/01/oscar-winning-actor-sir-michael-caine-dies/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The National.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Oscar-winning actor Sir Michael Caine dies - The National.`,
+    primary_source: `The National`,
+  },
+  {
+    id: 431,
+    title: `Nitesh Tiwari Vs Nitesh Tiwari: 'दंगल' का महारिकॉर्ड तोड़ने की दहलीज पर 'रामायण' - AajTak`,
+    slug: `nitesh-tiwari-vs-nitesh-tiwari-aajtak-2026`,
+    original_title: `Nitesh Tiwari Vs Nitesh Tiwari: 'दंगल' का महारिकॉर्ड तोड़ने की दहलीज पर 'रामायण' - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:38Z`,
+    updated_at: `2026-12-01T22:56:38Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/news/story/nitesh-tiwari-ramayan-dangal-record-2000-box-office-collection-rttm-dskc-2711589-2026-12-01`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0eabedcbe22-nitesh-tiwari-ramayana-011348838.jpg`,
+    image_alt: `Nitesh Tiwari Vs Nitesh Tiwari: 'दंगल' का महारिकॉर्ड तोड़ने की दहलीज पर 'रामायण' - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `भारतीय सिनेमा के बॉक्स ऑफिस इतिहास में एक दिलचस्प मुकाबला चल रहा है. इस मुकाबले में दो अलग-अलग फिल्मों के सितारे आमने-सामने नहीं हैं, न ही दो बड़े प्रोडक्शन हाउस एक-दूसरे को चुनौती दे रहे हैं. यहां मुकाबला एक ही निर्देशक की दो फिल्मों के बी`,
+    content: `भारतीय सिनेमा के बॉक्स ऑफिस इतिहास में एक दिलचस्प मुकाबला चल रहा है. इस मुकाबले में दो अलग-अलग फिल्मों के सितारे आमने-सामने नहीं हैं, न ही दो बड़े प्रोडक्शन हाउस एक-दूसरे को चुनौती दे रहे हैं. यहां मुकाबला एक ही निर्देशक की दो फिल्मों के बीच है. एक तरफ 2016 में आई आमिर खान की &#039;दंगल&#039; है, जिसने दुनियाभर में कमाई के मामले में भारतीय फिल्मों के लिए एक बड़ा पैमाना तय किया था.
+
+दूसरी तरफ रणबीर कपूर, यश और साई पल्लवी की &#039;रामायण: पार्ट वन&#039; है, जो उस रिकॉर्ड के बेहद करीब पहुंच चुकी है. दिलचस्प बात यह है कि इन दोनों फिल्मों के निर्देशक नितेश तिवारी हैं. यानी जिस रिकॉर्ड को तोड़ने की कोशिश हो रही है, उसे बनाने वाले निर्देशक भी नितेश ही हैं. यह एक तरह से नितेश तिवारी वर्सेज नितेश तिवारी का मुकाबला है.
+
+और पढ़ेंरामायण के अब तक के बॉक्स ऑफिस कलेक्शन की बात करें तो अब तक रामायण तकरीबन 1854 करोड़ का कारोबार कर चुकी है. भारत में फिल्म का नेट कलेक्शन 1,038.15 करोड़ रुपये और ग्रॉस कलेक्शन 1,239.85 करोड़ रुपये बताया गया है. विदेशों से फिल्म ने करीब 615 करोड़ रुपये कमाए हैं. वहीं &#039;दंगल&#039; का दुनियाभर का कारोबार अलग-अलग बॉक्स ऑफिस ट्रैकर्स पर करीब 1,968 करोड़ से 2,070 करोड़ रुपये के बीच दर्ज है.
+
+ऐसे में &#039;रामायण&#039; दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है लेकिन &#039;दंगल&#039; को पीछे छोड़ना अभी बाकी है. &#039;दंगल&#039; की सफलता में चीन का कलेक्शन&#039;दंगल&#039; की कामयाबी को समझने के लिए उसके चीन कनेक्शन को समझना जरूरी है. 23 दिसंबर 2016 को रिलीज हुई इस फिल्म में आमिर खान ने पहलवान महावीर सिंह फोगाट का किरदार निभाया था.
+
+फिल्म की कहानी हरियाणा के एक ऐसे पिता की थी, जो अपनी बेटियों गीता और बबीता को कुश्ती में देश का नाम रोशन करते देखना चाहता है. यह कहानी सिर्फ भारत तक सीमित नहीं रही. 2017 में चीन में रिलीज होने के बाद फिल्म ने वहां जबरदस्त लोकप्रियता हासिल की. चीनी दर्शकों ने इसे &#039;शुई जियाओ बा बाबा&#039; यानी &#039;लेट्स रेसल, डैड&#039; के नाम से देखा.
+
+Advertisement        चीन में &#039;दंगल&#039; की सफलता इतनी बड़ी थी कि फिल्म ने वहां करीब 1,300 करोड़ रुपये से ज्यादा का कारोबार किया. सैकनिल्क के आंकड़ों के मुताबिक, फिल्म की कुल विदेशी कमाई करीब 1,535.30 करोड़ रुपये थी, जिसमें चीन का बड़ा योगदान रहा. यानी फिल्म की दुनियाभर में कुल कमाई का लगभग 74 फीसदी हिस्सा विदेशों से आया.
+
+यह भारतीय सिनेमा के लिए एक असाधारण उपलब्धि थी. उस वक्त चीन में भारतीय फिल्मों की पहुंच बहुत सीमित थी, लेकिन &#039;दंगल&#039; ने वहां के दर्शकों के बीच अपनी जगह बना ली.यही वह वजह है जिसके चलते &#039;दंगल&#039; का रिकॉर्ड तोड़ना किसी भी भारतीय फिल्म के लिए आसान नहीं है. &#039;रामायण&#039; ने घरेलू बाजार में शानदार प्रदर्शन किया है और विदेशों में भी इसे अच्छा रिस्पॉन्स मिला है, लेकिन चीन जैसे बड़े बाजार में अभी इसकी रिलीज नहीं हुई है.
+
+आईआईटी से निकले नितेश तिवारी ने कैसे बनाई अपनी पहचान?नितेश तिवारी की कहानी भी कम दिलचस्प नहीं है. मध्य प्रदेश के इटारसी में जन्मे नितेश ने आईआईटी बॉम्बे से मेटलर्जिकल एंड मैटेरियल्स साइंस में इंजीनियरिंग की पढ़ाई की. आमतौर पर आईआईटी से निकलने वाले युवाओं के लिए कॉरपोरेट दुनिया में शानदार करियर के रास्ते खुलते हैं, लेकिन नितेश का मन वहां नहीं लगा.
+
+उन्होंने कुछ महीने सॉफ्टवेयर कंपनी में काम किया, फिर विज्ञापन की दुनिया में चले गए. कई बड़ी एजेंसियों में काम करते हुए उन्होंने क्रिएटिव राइटिंग और कहानी कहने की कला को निखारा. बाद में उन्होंने विज्ञापन की दुनिया छोड़कर फिल्मों का रुख किया. Advertisement        साल 2011 में उन्होंने &#039;चिल्लर पार्टी&#039; से निर्देशन की शुरुआत की.
+
+बच्चों की दुनिया, उनकी दोस्ती और उनके छोटे-छोटे संघर्षों पर बनी इस फिल्म को खूब सराहना मिली. फिल्म ने दो राष्ट्रीय फिल्म पुरस्कार भी जीते. इसके बाद 2014 में &#039;भूतनाथ रिटर्न्स&#039; आई, जिसमें अमिताभ बच्चन और शाहरुख खान जैसे सितारे थे. फिर &#039;दंगल&#039; ने उन्हें देश के सबसे सफल निर्देशकों की कतार में खड़ा कर दिया.
+
+2019 में आई &#039;छिछोरे&#039; ने एक बार फिर साबित किया कि नितेश सिर्फ बड़े बजट और बड़े सितारों के निर्देशक नहीं हैं. कॉलेज की दोस्ती, असफलता, परीक्षा के दबाव और आत्महत्या जैसे गंभीर विषय को उन्होंने बेहद सहज तरीके से पर्दे पर उतारा. इस फिल्म को हिंदी की सर्वश्रेष्ठ फीचर फिल्म का राष्ट्रीय पुरस्कार मिला.
+
+इसके बाद 2023 में वरुण धवन और जाह्नवी कपूर की &#039;बवाल&#039; आई. यानी नितेश की फिल्मोग्राफी में बच्चों की कहानी, स्पोर्ट्स ड्रामा, कॉलेज लाइफ, रोमांस और सामाजिक मुद्दे तक शामिल हैं.&#039;दंगल&#039; और &#039;रामायण&#039; में क्या है नितेश तिवारी का कमाल?इन दोनों फिल्मों को एक साथ रखकर देखें तो नितेश की कहानी कहने की क्षमता का एक दिलचस्प पहलू सामने आता है.
+
+&#039;दंगल&#039; एक ऐसी कहानी थी, जिसका भावनात्मक आधार बेहद साधारण था. एक पिता अपनी बेटियों को उस मुकाम तक पहुंचाना चाहता है, जहां समाज ने लड़कियों को देखने की कल्पना भी नहीं की थी. इसमें कुश्ती थी, परिवार था, पिता-बेटियों के बीच टकराव था और महिला सशक्तीकरण का मजबूत पक्ष भी था. फिल्म ने एक स्थानीय और जमीनी कहानी को अंतरराष्ट्रीय दर्शकों तक पहुंचा दिया.
+
+Advertisement        इसके उलट &#039;रामायण&#039; का संसार बेहद विशाल है. यहां नितेश के सामने सिर्फ एक परिवार या कुछ किरदारों की कहानी कहने की चुनौती नहीं है, बल्कि भारतीय महाकाव्य को बड़े पर्दे पर एक ऐसे सिनेमाई अनुभव में बदलने की जिम्मेदारी है, जिसे भारत के साथ-साथ दुनिया के दर्शक भी देख सकें.
+
+फिल्म में रणबीर कपूर राम, साई पल्लवी सीता और यश रावण की भूमिका में हैं. नमित मल्होत्रा इसके निर्माता हैं. फिल्म का संगीत एआर रहमान और हंस जिमर ने तैयार किया है. यहां नितेश की चुनौती भी अलग है. &#039;दंगल&#039; में उनके पास एक ऐसी कहानी थी, जिसकी भावनाएं दुनिया के किसी भी हिस्से के दर्शक समझ सकते थे.
+
+वहीं &#039;रामायण&#039; भारतीय सांस्कृतिक स्मृति, आस्था और परंपरा से जुड़ी हुई है. इसे भव्य बनाना जितना जरूरी है, उतना ही जरूरी इसके मूल भाव को बनाए रखना भी है. एक तरफ दर्शकों की धार्मिक और सांस्कृतिक अपेक्षाएं हैं, दूसरी तरफ अंतरराष्ट्रीय स्तर का विजुअल अनुभव देने की जिम्मेदारी.
+
+इस लिहाज से &#039;रामायण&#039; नितेश के करियर की अब तक की सबसे बड़ी रचनात्मक परीक्षा भी है.क्या नितेश तिवारी खुद अपना रिकॉर्ड तोड़ पाएंगे?फिलहाल बॉक्स ऑफिस की तस्वीर नितेश के पक्ष में नजर आती है. &#039;रामायण&#039; ने 26 दिनों में दुनियाभर में करीब 1,854.85 करोड़ रुपये का ग्रॉस कारोबार किया है.
+
+सैकनिल्क के आंकड़ों के मुताबिक, इसने &#039;धुरंधर 2&#039; के करीब 1,813.39 करोड़ रुपये के लाइफटाइम कलेक्शन को भी पीछे छोड़ दिया है. इस तरह फिल्म दूसरे स्थान पर पहुंच चुकी है. हालांकि, &#039;दंगल&#039; के आंकड़ों में अलग-अलग ट्रैकर्स के बीच अंतर है. सैकनिल्क करीब 2,070.30 करोड़ रुपये का आंकड़ा देता है, जबकि कुछ दूसरे ट्रैकर्स का आंकड़ा इससे कम है.
+
+इसलिए &#039;रामायण&#039; को अभी अपने ही निर्देशक की सबसे बड़ी फिल्म बनने के लिए करीब 200 करोड़ रुपये या उससे अधिक का कारोबार और करना होगा.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/news/story/nitesh-tiwari-ramayan-dangal-record-2000-box-office-collection-rttm-dskc-2711589-2026-12-01)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Nitesh Tiwari Vs Nitesh Tiwari: 'दंगल' का महारिकॉर्ड तोड़ने की दहलीज पर 'रामायण' - AajTak`,
+    summary_hi: `भारतीय सिनेमा के बॉक्स ऑफिस इतिहास में एक दिलचस्प मुकाबला चल रहा है. इस मुकाबले में दो अलग-अलग फिल्मों के सितारे आमने-सामने नहीं हैं, न ही दो बड़े प्रोडक्शन हाउस एक-दूसरे को चुनौती दे रहे हैं. यहां मुकाबला एक ही निर्देशक की दो फिल्मों के बी`,
+    content_hi: `भारतीय सिनेमा के बॉक्स ऑफिस इतिहास में एक दिलचस्प मुकाबला चल रहा है. इस मुकाबले में दो अलग-अलग फिल्मों के सितारे आमने-सामने नहीं हैं, न ही दो बड़े प्रोडक्शन हाउस एक-दूसरे को चुनौती दे रहे हैं. यहां मुकाबला एक ही निर्देशक की दो फिल्मों के बीच है. एक तरफ 2016 में आई आमिर खान की &#039;दंगल&#039; है, जिसने दुनियाभर में कमाई के मामले में भारतीय फिल्मों के लिए एक बड़ा पैमाना तय किया था.
+
+दूसरी तरफ रणबीर कपूर, यश और साई पल्लवी की &#039;रामायण: पार्ट वन&#039; है, जो उस रिकॉर्ड के बेहद करीब पहुंच चुकी है. दिलचस्प बात यह है कि इन दोनों फिल्मों के निर्देशक नितेश तिवारी हैं. यानी जिस रिकॉर्ड को तोड़ने की कोशिश हो रही है, उसे बनाने वाले निर्देशक भी नितेश ही हैं. यह एक तरह से नितेश तिवारी वर्सेज नितेश तिवारी का मुकाबला है.
+
+और पढ़ेंरामायण के अब तक के बॉक्स ऑफिस कलेक्शन की बात करें तो अब तक रामायण तकरीबन 1854 करोड़ का कारोबार कर चुकी है. भारत में फिल्म का नेट कलेक्शन 1,038.15 करोड़ रुपये और ग्रॉस कलेक्शन 1,239.85 करोड़ रुपये बताया गया है. विदेशों से फिल्म ने करीब 615 करोड़ रुपये कमाए हैं. वहीं &#039;दंगल&#039; का दुनियाभर का कारोबार अलग-अलग बॉक्स ऑफिस ट्रैकर्स पर करीब 1,968 करोड़ से 2,070 करोड़ रुपये के बीच दर्ज है.
+
+ऐसे में &#039;रामायण&#039; दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है लेकिन &#039;दंगल&#039; को पीछे छोड़ना अभी बाकी है. &#039;दंगल&#039; की सफलता में चीन का कलेक्शन&#039;दंगल&#039; की कामयाबी को समझने के लिए उसके चीन कनेक्शन को समझना जरूरी है. 23 दिसंबर 2016 को रिलीज हुई इस फिल्म में आमिर खान ने पहलवान महावीर सिंह फोगाट का किरदार निभाया था.
+
+फिल्म की कहानी हरियाणा के एक ऐसे पिता की थी, जो अपनी बेटियों गीता और बबीता को कुश्ती में देश का नाम रोशन करते देखना चाहता है. यह कहानी सिर्फ भारत तक सीमित नहीं रही. 2017 में चीन में रिलीज होने के बाद फिल्म ने वहां जबरदस्त लोकप्रियता हासिल की. चीनी दर्शकों ने इसे &#039;शुई जियाओ बा बाबा&#039; यानी &#039;लेट्स रेसल, डैड&#039; के नाम से देखा.
+
+Advertisement        चीन में &#039;दंगल&#039; की सफलता इतनी बड़ी थी कि फिल्म ने वहां करीब 1,300 करोड़ रुपये से ज्यादा का कारोबार किया. सैकनिल्क के आंकड़ों के मुताबिक, फिल्म की कुल विदेशी कमाई करीब 1,535.30 करोड़ रुपये थी, जिसमें चीन का बड़ा योगदान रहा. यानी फिल्म की दुनियाभर में कुल कमाई का लगभग 74 फीसदी हिस्सा विदेशों से आया.
+
+यह भारतीय सिनेमा के लिए एक असाधारण उपलब्धि थी. उस वक्त चीन में भारतीय फिल्मों की पहुंच बहुत सीमित थी, लेकिन &#039;दंगल&#039; ने वहां के दर्शकों के बीच अपनी जगह बना ली.यही वह वजह है जिसके चलते &#039;दंगल&#039; का रिकॉर्ड तोड़ना किसी भी भारतीय फिल्म के लिए आसान नहीं है. &#039;रामायण&#039; ने घरेलू बाजार में शानदार प्रदर्शन किया है और विदेशों में भी इसे अच्छा रिस्पॉन्स मिला है, लेकिन चीन जैसे बड़े बाजार में अभी इसकी रिलीज नहीं हुई है.
+
+आईआईटी से निकले नितेश तिवारी ने कैसे बनाई अपनी पहचान?नितेश तिवारी की कहानी भी कम दिलचस्प नहीं है. मध्य प्रदेश के इटारसी में जन्मे नितेश ने आईआईटी बॉम्बे से मेटलर्जिकल एंड मैटेरियल्स साइंस में इंजीनियरिंग की पढ़ाई की. आमतौर पर आईआईटी से निकलने वाले युवाओं के लिए कॉरपोरेट दुनिया में शानदार करियर के रास्ते खुलते हैं, लेकिन नितेश का मन वहां नहीं लगा.
+
+उन्होंने कुछ महीने सॉफ्टवेयर कंपनी में काम किया, फिर विज्ञापन की दुनिया में चले गए. कई बड़ी एजेंसियों में काम करते हुए उन्होंने क्रिएटिव राइटिंग और कहानी कहने की कला को निखारा. बाद में उन्होंने विज्ञापन की दुनिया छोड़कर फिल्मों का रुख किया. Advertisement        साल 2011 में उन्होंने &#039;चिल्लर पार्टी&#039; से निर्देशन की शुरुआत की.
+
+बच्चों की दुनिया, उनकी दोस्ती और उनके छोटे-छोटे संघर्षों पर बनी इस फिल्म को खूब सराहना मिली. फिल्म ने दो राष्ट्रीय फिल्म पुरस्कार भी जीते. इसके बाद 2014 में &#039;भूतनाथ रिटर्न्स&#039; आई, जिसमें अमिताभ बच्चन और शाहरुख खान जैसे सितारे थे. फिर &#039;दंगल&#039; ने उन्हें देश के सबसे सफल निर्देशकों की कतार में खड़ा कर दिया.
+
+2019 में आई &#039;छिछोरे&#039; ने एक बार फिर साबित किया कि नितेश सिर्फ बड़े बजट और बड़े सितारों के निर्देशक नहीं हैं. कॉलेज की दोस्ती, असफलता, परीक्षा के दबाव और आत्महत्या जैसे गंभीर विषय को उन्होंने बेहद सहज तरीके से पर्दे पर उतारा. इस फिल्म को हिंदी की सर्वश्रेष्ठ फीचर फिल्म का राष्ट्रीय पुरस्कार मिला.
+
+इसके बाद 2023 में वरुण धवन और जाह्नवी कपूर की &#039;बवाल&#039; आई. यानी नितेश की फिल्मोग्राफी में बच्चों की कहानी, स्पोर्ट्स ड्रामा, कॉलेज लाइफ, रोमांस और सामाजिक मुद्दे तक शामिल हैं.&#039;दंगल&#039; और &#039;रामायण&#039; में क्या है नितेश तिवारी का कमाल?इन दोनों फिल्मों को एक साथ रखकर देखें तो नितेश की कहानी कहने की क्षमता का एक दिलचस्प पहलू सामने आता है.
+
+&#039;दंगल&#039; एक ऐसी कहानी थी, जिसका भावनात्मक आधार बेहद साधारण था. एक पिता अपनी बेटियों को उस मुकाम तक पहुंचाना चाहता है, जहां समाज ने लड़कियों को देखने की कल्पना भी नहीं की थी. इसमें कुश्ती थी, परिवार था, पिता-बेटियों के बीच टकराव था और महिला सशक्तीकरण का मजबूत पक्ष भी था. फिल्म ने एक स्थानीय और जमीनी कहानी को अंतरराष्ट्रीय दर्शकों तक पहुंचा दिया.
+
+Advertisement        इसके उलट &#039;रामायण&#039; का संसार बेहद विशाल है. यहां नितेश के सामने सिर्फ एक परिवार या कुछ किरदारों की कहानी कहने की चुनौती नहीं है, बल्कि भारतीय महाकाव्य को बड़े पर्दे पर एक ऐसे सिनेमाई अनुभव में बदलने की जिम्मेदारी है, जिसे भारत के साथ-साथ दुनिया के दर्शक भी देख सकें.
+
+फिल्म में रणबीर कपूर राम, साई पल्लवी सीता और यश रावण की भूमिका में हैं. नमित मल्होत्रा इसके निर्माता हैं. फिल्म का संगीत एआर रहमान और हंस जिमर ने तैयार किया है. यहां नितेश की चुनौती भी अलग है. &#039;दंगल&#039; में उनके पास एक ऐसी कहानी थी, जिसकी भावनाएं दुनिया के किसी भी हिस्से के दर्शक समझ सकते थे.
+
+वहीं &#039;रामायण&#039; भारतीय सांस्कृतिक स्मृति, आस्था और परंपरा से जुड़ी हुई है. इसे भव्य बनाना जितना जरूरी है, उतना ही जरूरी इसके मूल भाव को बनाए रखना भी है. एक तरफ दर्शकों की धार्मिक और सांस्कृतिक अपेक्षाएं हैं, दूसरी तरफ अंतरराष्ट्रीय स्तर का विजुअल अनुभव देने की जिम्मेदारी.
+
+इस लिहाज से &#039;रामायण&#039; नितेश के करियर की अब तक की सबसे बड़ी रचनात्मक परीक्षा भी है.क्या नितेश तिवारी खुद अपना रिकॉर्ड तोड़ पाएंगे?फिलहाल बॉक्स ऑफिस की तस्वीर नितेश के पक्ष में नजर आती है. &#039;रामायण&#039; ने 26 दिनों में दुनियाभर में करीब 1,854.85 करोड़ रुपये का ग्रॉस कारोबार किया है.
+
+सैकनिल्क के आंकड़ों के मुताबिक, इसने &#039;धुरंधर 2&#039; के करीब 1,813.39 करोड़ रुपये के लाइफटाइम कलेक्शन को भी पीछे छोड़ दिया है. इस तरह फिल्म दूसरे स्थान पर पहुंच चुकी है. हालांकि, &#039;दंगल&#039; के आंकड़ों में अलग-अलग ट्रैकर्स के बीच अंतर है. सैकनिल्क करीब 2,070.30 करोड़ रुपये का आंकड़ा देता है, जबकि कुछ दूसरे ट्रैकर्स का आंकड़ा इससे कम है.
+
+इसलिए &#039;रामायण&#039; को अभी अपने ही निर्देशक की सबसे बड़ी फिल्म बनने के लिए करीब 200 करोड़ रुपये या उससे अधिक का कारोबार और करना होगा.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/news/story/nitesh-tiwari-ramayan-dangal-record-2000-box-office-collection-rttm-dskc-2711589-2026-12-01)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Nitesh Tiwari Vs Nitesh Tiwari: 'दंगल' का महारिकॉर्ड तोड़ने की दहलीज पर 'रामायण' - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 432,
+    title: `Ramayana Rise of a Legend International Reviews: How Western Media Rated India's Costliest Epic - https://northdesk.in/`,
+    slug: `ramayana-rise-of-a-legend-international-reviews-how-western-media-rate-2026`,
+    original_title: `Ramayana Rise of a Legend International Reviews: How Western Media Rated India's Costliest Epic - https://northdesk.in/`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:41Z`,
+    updated_at: `2026-12-01T22:56:41Z`,
+    source_name: `https://northdesk.in/`,
+    source_url: `https://northdesk.in/ramayana-rise-of-a-legend-international-reviews/`,
+    source_courtesy: `Source: https://northdesk.in/`,
+    image_url: `/images/articles/ramayana-rise-of-a-legend-international-reviews-how-western-media-rate-2026.jpg`,
+    image_alt: `Ramayana Rise of a Legend International Reviews: How Western Media Rated India's Costliest Epic - https://northdesk.in/`,
+    image_courtesy: `Image: https://northdesk.in/ (External Source Attribution)`,
+    image_photographer: `https://northdesk.in/`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `By North Desk Bureau
+
+
+
+Ramayana Rise of a Legend international reviews: When producer Namit Malhotra and director Nitesh Tiwari rolled out Ramayana: Part 1 (titled globally as Ramayana: Rise of a Legend) across North America, the UK, and A`,
+    content: `By North Desk Bureau
+
+
+
+Ramayana Rise of a Legend international reviews: When producer Namit Malhotra and director Nitesh Tiwari rolled out Ramayana: Part 1 (titled globally as Ramayana: Rise of a Legend) across North America, the UK, and Australia, the production carried the immense pressure of its reported multi-crore budget and global distribution footprint.
+
+Backed by an unprecedented sonic partnership between Hans Zimmer and A.R. Rahman, the three-hour cinematic adaptation arrived before international film critics not merely as a domestic festival release, but as a direct challenge to Hollywood fantasy tentpoles. The initial verdict from foreign critics has settled into a sharply divided split: while prominent British and American reviewers celebrated the film's uninhibited visual scale and 1950s sword-and-sandal bravura, pop-culture and genre trade outlets questioned whether its digital spectacle overshadowed emotional depth and narrative completeness.
+
+Across major global publications, the Ramayana Rise of a Legend international reviews provide an intriguing look into how Western film journalists received India's most expensive epic on the global stage. Ramayana Rise of a Legend international reviews
+
+
+
+1. The Guardian: Peter Bradshaw Awards 4 Stars to an "Amazing Adventure"
+
+
+
+
+The Homeric and Shakespearean parallel: Chief film critic Peter Bradshaw offered enthusiastic praise, describing the 195-minute blockbuster as a "thoroughly engaging, rousing and spectacular Indian epic melodrama." He highlighted how the royal family's stoic acceptance of forest exile evokes Shakespearean courtly drama, noting that viewers feeling withdrawal after Christopher Nolan's The Odyssey would find Rama's journey to rescue his abducted wife deeply compelling.
+
+Visual world-building and retro energy: Bradshaw praised the grand natural skyscapes and animal kingdom tableaux, drawing comparisons to Peter Jackson's The Lord of the Rings and Disney's The Lion King. He particularly singled out the unselfconscious narrative energy reminiscent of classic 1950s and 60s Hollywood epics, calling Ravana’s Pushpaka Vimana flying machine an engagingly "Gilliamesque" creation.
+
+Standout acting presence: The review highlighted Yash’s commanding screen presence as Ravana, praising the narrative choice to explore his origins from his ascetic penance to Lord Brahma up to his lethal clash against Rama. ALSO: Ramayana Part 1 Movie Plot Explained: What Ranbir and Yash’s Epic Actually Covers
+
+
+
+2.
+
+IGN: Critical 5/10 Stance Over CGI Weight and Pacing
+
+
+
+
+The critique of digital overload: In one of the more skeptical foreign reviews, IGN took issue with the film's reliance on green-screen soundstages and heavy CGI, arguing that the divine emotional resonance of ancient scripture gets diluted beneath modern digital clutter.
+
+The "incomplete prologue" problem: The publication noted that the 195-minute runtime struggles under the weight of being only the first installment of a two-part undertaking. By ending abruptly on the Sita abduction cliffhanger and leaving the Vanara army alliance for the next chapter, the first half can feel like an extended setup rather than a self-contained dramatic journey.
+
+Action mechanics: While acknowledging the physical choreography spearheaded by Hollywood action veterans Terry Notary and Guy Norris, the review argued that certain sequences lacked grounded physical weight compared to recent international cross-over hits. 3. The Hollywood Reporter &amp; Western Trade Coverage
+
+
+
+
+Devotion versus drama: Trade reviews in major American industry trades analyzed the narrative challenge of adapting sacred scripture for international audiences.
+
+Critics observed that because Rama is treated as an inherently flawless avatar of virtue, Ranbir Kapoor's character has less room for traditional character-driven failure or vulnerability. The villain outshining the hero: In contrast, foreign trades universally lauded Yash’s interpretation of Ravana.
+
+Western reviewers found his tragic internal corruption, demonic anger, and intellectual brilliance to be the most dynamic acting arc in the movie, making his kingdom of Lanka the most visually distinct world on screen. DNEG's VFX milestone: Multiple American critics noted that Namit Malhotra's DNEG delivered creature animation—especially the climactic mid-air combat between Ravana's chariot and the mythical demigod bird Jatayu—that legitimately competes with contemporary Hollywood studio output.
+
+4. Fresh Fiction &amp; US Genre Outlets: A Soaring 4.5/5 Endorsement
+
+
+
+
+Praise for cultural gateway: American genre portal Fresh Fiction praised the film with an enthusiastic 4.5 out of 5 rating, describing it as a "mesmerizing, explosive epic" that serves as a soaring achievement not solely for Indian cinema, but for worldwide fantasy filmmaking.
+
+Balanced ensemble praise: Beyond Ranbir Kapoor's restrained dignity, US indie critics singled out Sai Pallavi for imbuing Sita with genuine grace, vulnerability, and internal strength, while commending Ravie Dubey for grounding Lakshmana's fierce loyalty with emotional authenticity.
+
+Zimmer and Rahman's sonic tapestry: Western reviewers frequently highlighted the cross-cultural score, noting that Hans Zimmer's thunderous orchestral brass blends seamlessly with A.R. Rahman's Indian classical instrumentation, particularly during the celestial prologue and the tragic Jatayu funeral pyre sequence.
+
+5. Foreign Media Review Matrix at a Glance
+
+
+
+International PublicationReviewer / CriticVerdict / RatingKey HighlightPrimary CriticismThe Guardian (UK)Peter Bradshaw★★★★☆ (4/5)Rousing retro epic scale, Shakespearean exile themesOccasional melodramatic pacingIGN (US)Siddharth Adlakha5 / 10Impressive physical creature design in practical setsPacing stumbles, digital CGI clutterFresh Fiction (US)Film Desk4.5 / 5Mesmerizing visuals, Yash's magnetic screen commandAbrupt ending leaving main war for sequelUS Industry TradesTrade CriticsPositive-LeaningGroundbreaking VFX, Jatayu aerial dogfightHero treated with reverential caution
+
+
+
+6.
+
+The Verdict: How the West Views India's Biggest Bet
+
+
+
+
+Surpassing the Adipurush benchmark: Foreign critics made note of the massive qualitative upgrade from previous mythological adaptations, noting that Rise of a Legend successfully established a credible visual standard for Indian epics.
+
+A cultural test in Western markets: While the three-hour runtime and absence of standard song-and-dance numbers surprised some casual western viewers, critics largely agreed that as an introductory portal into Indian mythology, the film succeeds on sheer scale and ambition. The stage is set for Part 2: With the foundation laid and the core characters established, international reviews concluded that the ultimate critical legacy of the franchise will depend on how the planned sequel delivers its wartime conflict and emotional payoff.
+
+ALSO: Gajab Raat Story Explained: Full Plot of the Manoj Bajpayee Thriller
+
+
+
+Follow North Desk on WhatsApp for the latest from Punjab, Haryana and Himachal Pradesh:&nbsp;https://whatsapp.com/channel/0029Vb7ccdxJENy2H87DBG3E
+
+---
+
+**Original Source:** [https://northdesk.in/](https://northdesk.in/ramayana-rise-of-a-legend-international-reviews/)`,
+    title_en: `Ramayana Rise of a Legend International Reviews: How Western Media Rated India's Costliest Epic - https://northdesk.in/`,
+    summary_en: `By North Desk Bureau
+
+
+
+Ramayana Rise of a Legend international reviews: When producer Namit Malhotra and director Nitesh Tiwari rolled out Ramayana: Part 1 (titled globally as Ramayana: Rise of a Legend) across North America, the UK, and A`,
+    content_en: `By North Desk Bureau
+
+
+
+Ramayana Rise of a Legend international reviews: When producer Namit Malhotra and director Nitesh Tiwari rolled out Ramayana: Part 1 (titled globally as Ramayana: Rise of a Legend) across North America, the UK, and Australia, the production carried the immense pressure of its reported multi-crore budget and global distribution footprint.
+
+Backed by an unprecedented sonic partnership between Hans Zimmer and A.R. Rahman, the three-hour cinematic adaptation arrived before international film critics not merely as a domestic festival release, but as a direct challenge to Hollywood fantasy tentpoles. The initial verdict from foreign critics has settled into a sharply divided split: while prominent British and American reviewers celebrated the film's uninhibited visual scale and 1950s sword-and-sandal bravura, pop-culture and genre trade outlets questioned whether its digital spectacle overshadowed emotional depth and narrative completeness.
+
+Across major global publications, the Ramayana Rise of a Legend international reviews provide an intriguing look into how Western film journalists received India's most expensive epic on the global stage. Ramayana Rise of a Legend international reviews
+
+
+
+1. The Guardian: Peter Bradshaw Awards 4 Stars to an "Amazing Adventure"
+
+
+
+
+The Homeric and Shakespearean parallel: Chief film critic Peter Bradshaw offered enthusiastic praise, describing the 195-minute blockbuster as a "thoroughly engaging, rousing and spectacular Indian epic melodrama." He highlighted how the royal family's stoic acceptance of forest exile evokes Shakespearean courtly drama, noting that viewers feeling withdrawal after Christopher Nolan's The Odyssey would find Rama's journey to rescue his abducted wife deeply compelling.
+
+Visual world-building and retro energy: Bradshaw praised the grand natural skyscapes and animal kingdom tableaux, drawing comparisons to Peter Jackson's The Lord of the Rings and Disney's The Lion King. He particularly singled out the unselfconscious narrative energy reminiscent of classic 1950s and 60s Hollywood epics, calling Ravana’s Pushpaka Vimana flying machine an engagingly "Gilliamesque" creation.
+
+Standout acting presence: The review highlighted Yash’s commanding screen presence as Ravana, praising the narrative choice to explore his origins from his ascetic penance to Lord Brahma up to his lethal clash against Rama. ALSO: Ramayana Part 1 Movie Plot Explained: What Ranbir and Yash’s Epic Actually Covers
+
+
+
+2.
+
+IGN: Critical 5/10 Stance Over CGI Weight and Pacing
+
+
+
+
+The critique of digital overload: In one of the more skeptical foreign reviews, IGN took issue with the film's reliance on green-screen soundstages and heavy CGI, arguing that the divine emotional resonance of ancient scripture gets diluted beneath modern digital clutter.
+
+The "incomplete prologue" problem: The publication noted that the 195-minute runtime struggles under the weight of being only the first installment of a two-part undertaking. By ending abruptly on the Sita abduction cliffhanger and leaving the Vanara army alliance for the next chapter, the first half can feel like an extended setup rather than a self-contained dramatic journey.
+
+Action mechanics: While acknowledging the physical choreography spearheaded by Hollywood action veterans Terry Notary and Guy Norris, the review argued that certain sequences lacked grounded physical weight compared to recent international cross-over hits. 3. The Hollywood Reporter &amp; Western Trade Coverage
+
+
+
+
+Devotion versus drama: Trade reviews in major American industry trades analyzed the narrative challenge of adapting sacred scripture for international audiences.
+
+Critics observed that because Rama is treated as an inherently flawless avatar of virtue, Ranbir Kapoor's character has less room for traditional character-driven failure or vulnerability. The villain outshining the hero: In contrast, foreign trades universally lauded Yash’s interpretation of Ravana.
+
+Western reviewers found his tragic internal corruption, demonic anger, and intellectual brilliance to be the most dynamic acting arc in the movie, making his kingdom of Lanka the most visually distinct world on screen. DNEG's VFX milestone: Multiple American critics noted that Namit Malhotra's DNEG delivered creature animation—especially the climactic mid-air combat between Ravana's chariot and the mythical demigod bird Jatayu—that legitimately competes with contemporary Hollywood studio output.
+
+4. Fresh Fiction &amp; US Genre Outlets: A Soaring 4.5/5 Endorsement
+
+
+
+
+Praise for cultural gateway: American genre portal Fresh Fiction praised the film with an enthusiastic 4.5 out of 5 rating, describing it as a "mesmerizing, explosive epic" that serves as a soaring achievement not solely for Indian cinema, but for worldwide fantasy filmmaking.
+
+Balanced ensemble praise: Beyond Ranbir Kapoor's restrained dignity, US indie critics singled out Sai Pallavi for imbuing Sita with genuine grace, vulnerability, and internal strength, while commending Ravie Dubey for grounding Lakshmana's fierce loyalty with emotional authenticity.
+
+Zimmer and Rahman's sonic tapestry: Western reviewers frequently highlighted the cross-cultural score, noting that Hans Zimmer's thunderous orchestral brass blends seamlessly with A.R. Rahman's Indian classical instrumentation, particularly during the celestial prologue and the tragic Jatayu funeral pyre sequence.
+
+5. Foreign Media Review Matrix at a Glance
+
+
+
+International PublicationReviewer / CriticVerdict / RatingKey HighlightPrimary CriticismThe Guardian (UK)Peter Bradshaw★★★★☆ (4/5)Rousing retro epic scale, Shakespearean exile themesOccasional melodramatic pacingIGN (US)Siddharth Adlakha5 / 10Impressive physical creature design in practical setsPacing stumbles, digital CGI clutterFresh Fiction (US)Film Desk4.5 / 5Mesmerizing visuals, Yash's magnetic screen commandAbrupt ending leaving main war for sequelUS Industry TradesTrade CriticsPositive-LeaningGroundbreaking VFX, Jatayu aerial dogfightHero treated with reverential caution
+
+
+
+6.
+
+The Verdict: How the West Views India's Biggest Bet
+
+
+
+
+Surpassing the Adipurush benchmark: Foreign critics made note of the massive qualitative upgrade from previous mythological adaptations, noting that Rise of a Legend successfully established a credible visual standard for Indian epics.
+
+A cultural test in Western markets: While the three-hour runtime and absence of standard song-and-dance numbers surprised some casual western viewers, critics largely agreed that as an introductory portal into Indian mythology, the film succeeds on sheer scale and ambition. The stage is set for Part 2: With the foundation laid and the core characters established, international reviews concluded that the ultimate critical legacy of the franchise will depend on how the planned sequel delivers its wartime conflict and emotional payoff.
+
+ALSO: Gajab Raat Story Explained: Full Plot of the Manoj Bajpayee Thriller
+
+
+
+Follow North Desk on WhatsApp for the latest from Punjab, Haryana and Himachal Pradesh:&nbsp;https://whatsapp.com/channel/0029Vb7ccdxJENy2H87DBG3E
+
+---
+
+**Original Source:** [https://northdesk.in/](https://northdesk.in/ramayana-rise-of-a-legend-international-reviews/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to https://northdesk.in/.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Ramayana Rise of a Legend International Reviews: How Western Media Rated India's Costliest Epic - https://northdesk.in/.`,
+    primary_source: `https://northdesk.in/`,
+  },
+  {
+    id: 433,
+    title: `रामायण' की ढाल बने महाभारत के दुर्योधन पुनीत, 'श्रीकृष्ण' को दिया जवाब? बोले- छोटी-छोटी गलतियां मत निकालो - AajTak`,
+    slug: `ramayana-breaking-report-40919-433-2026`,
+    original_title: `रामायण' की ढाल बने महाभारत के दुर्योधन पुनीत, 'श्रीकृष्ण' को दिया जवाब? बोले- छोटी-छोटी गलतियां मत निकालो - AajTak`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T22:56:47Z`,
+    updated_at: `2026-12-01T22:56:47Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/mahabharata-duryodhan-puneet-issar-supports-ranbir-kapoor-ramayana-amid-nitish-bhardwaj-mukesh-khanna-oppose-tmova-dskc-2711478-2026-12-01`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0e7a815f950-puneet-issar-backs-ramayana-01425689.jpg`,
+    image_alt: `रामायण' की ढाल बने महाभारत के दुर्योधन पुनीत, 'श्रीकृष्ण' को दिया जवाब? बोले- छोटी-छोटी गलतियां मत निकालो - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `नमित मल्होत्रा की रामायण रिलीज के 26 दिन बाद थियेटर में धूम मचा रही है. फिल्म की जोर-शोर से चर्चा हो रही है, हर कोई इस पर अपनी राय रख रहा है. रामानंद सागर की रामायण और बीआर चोपड़ा की महाभारत के कास्ट ने भी फिल्म को लेकर अपनी-अपनी सोच जाहिर `,
+    content: `नमित मल्होत्रा की रामायण रिलीज के 26 दिन बाद थियेटर में धूम मचा रही है. फिल्म की जोर-शोर से चर्चा हो रही है, हर कोई इस पर अपनी राय रख रहा है. रामानंद सागर की रामायण और बीआर चोपड़ा की महाभारत के कास्ट ने भी फिल्म को लेकर अपनी-अपनी सोच जाहिर की. महाभारत में श्रीकृष्ण का किरदार निभा चुके नीतीश भारद्वाज ने जहां इसे नाकाबिल फिल्म बताया था वहीं अब दुर्योधन का किरदार निभा चुके पुनीत इस्सर ने इसे बेहतरीन करार दिया है.
+
+वह फिल्म के बचाव में उतरे हैं. और पढ़ेंटीवी के आइकॉनिक शो &#039;महाभारत&#039; में दुर्योधन का दमदार किरदार निभाकर घर-घर में मशहूर हुए दिग्गज एक्टर पुनीत इस्सर इन दिनों रणबीर कपूर की फिल्म &#039;रामायण&#039; के सपोर्ट में उतर आए हैं. फिल्म को लेकर हो रही तमाम आलोचनाओं के बीच पुनीत इस्सर ने न सिर्फ फिल्म की जमकर तारीफ की, बल्कि रणबीर कपूर को भी शानदार एक्टर बताया है.
+
+उनका कहना है कि इतने बड़े और महत्वाकांक्षी प्रोजेक्ट को छोटी-मोटी बातों के आधार पर जज करना सही नहीं है.रणबीर की &#039;रामायण&#039; पर फिदा हुए दुर्योधनपुनीत इस्सर ने नितेश तिवारी के निर्देशन में बनी &#039;रामायण&#039; को एक &#039;आउटस्टैंडिंग फिल्म&#039; बताया है. इतना ही नहीं, उन्होंने इसकी तुलना हॉलीवुड की बड़ी फिल्मों &#039;अवतार&#039; और &#039;द लॉर्ड ऑफ द रिंग्स&#039; से भी की.
+
+हाल ही में एक इवेंट के दौरान पैपराजी से बातचीत करते हुए एक्टर ने कहा, &amp;quot;यह एक शानदार फिल्म है. आउटस्टैंडिंग, रणबीर कपूर भी कमाल के हैं. हमें छोटी-छोटी चीजों में गलतियां नहीं निकालनी चाहिए कि ये गलत है, वो गलत है. ऐसा मत कीजिए. मुझे याद है करीब 15 साल पहले जब हम हॉलीवुड की फिल्में देखते थे, जैसे &#039;अवतार&#039; और &#039;द लॉर्ड ऑफ द रिंग्स&#039;, तो मेरे मन में एक कॉम्प्लेक्स आ जाता था कि क्या हम भारतीय भी कभी ऐसी फिल्में बना पाएंगे?&amp;quot; Advertisement        &#039;महाभारत&#039; के कृष्ण और भीष्म ने उठाए थे सवालदरअसल, &#039;रामायण&#039; को लेकर विवाद तब और चर्चा में आ गया, जब बीआर चोपड़ा की &#039;महाभारत&#039; में कृष्ण का किरदार निभाने वाले नीतीश भारद्वाज और भीष्म पितामह के रोल से पहचान बनाने वाले मुकेश खन्ना ने फिल्म के कुछ पहलुओं पर सवाल उठाए.नीतीश भारद्वाज ने फिल्म को &#039;एजेंडा ड्रिवन&#039; बताते हुए इसके कथित 4,000 करोड़ रुपये के बजट और फंडिंग पर सवाल खड़े किए.
+
+उन्होंने कहा कि उन्हें लगता है कि यह सिर्फ एक साधारण नजरिया नहीं, बल्कि एक एजेंडे के तहत बनाई गई फिल्म है. उनके मुताबिक, फिल्म के लिए लगने वाला पैसा लक्जमबर्ग, यूएई और सिंगापुर जैसे देशों से आया है.वहीं, मुकेश खन्ना ने कहा कि फिल्म देखते हुए वह रणबीर कपूर को भगवान राम के रूप में पूरी तरह महसूस नहीं कर पाए.
+
+उन्हें पर्दे पर राम के बजाय रणबीर कपूर ही नजर आए. हालांकि, उन्होंने एक्टर की परफॉर्मेंस की तारीफ की, लेकिन उनका मानना था कि फिल्म के एक्शन सीक्वेंस रामायण के युद्ध की बजाय किसी आम हिंदी फिल्म की लड़ाई जैसे लगते हैं. उन्होंने युद्ध के दौरान भगवान राम के चित्रण पर भी सवाल उठाए.बॉक्स ऑफिस पर भी &#039;रामायण&#039; का जलवाविवादों और चर्चाओं के बीच रणबीर कपूर, साई पल्लवी, यश और रवि दुबे स्टारर &#039;रामायण&#039; 5 नवंबर को सिनेमाघरों में रिलीज हुई.
+
+फिल्म को बॉक्स ऑफिस पर शानदार रिस्पॉन्स मिला है और रिलीज के बाद से ही यह कमाई के नए रिकॉर्ड बनाने में जुटी है. Advertisement        अब एक तरफ जहां फिल्म को लेकर सवाल उठ रहे हैं, वहीं पुनीत इस्सर जैसे दिग्गज कलाकार का खुलकर समर्थन करना मेकर्स के लिए किसी बड़ी तारीफ से कम नहीं है. देखना दिलचस्प होगा कि &#039;रामायण&#039; को लेकर यह बहस आगे क्या नया मोड़ लेती है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/mahabharata-duryodhan-puneet-issar-supports-ranbir-kapoor-ramayana-amid-nitish-bhardwaj-mukesh-khanna-oppose-tmova-dskc-2711478-2026-12-01)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `रामायण' की ढाल बने महाभारत के दुर्योधन पुनीत, 'श्रीकृष्ण' को दिया जवाब? बोले- छोटी-छोटी गलतियां मत निकालो - AajTak`,
+    summary_hi: `नमित मल्होत्रा की रामायण रिलीज के 26 दिन बाद थियेटर में धूम मचा रही है. फिल्म की जोर-शोर से चर्चा हो रही है, हर कोई इस पर अपनी राय रख रहा है. रामानंद सागर की रामायण और बीआर चोपड़ा की महाभारत के कास्ट ने भी फिल्म को लेकर अपनी-अपनी सोच जाहिर `,
+    content_hi: `नमित मल्होत्रा की रामायण रिलीज के 26 दिन बाद थियेटर में धूम मचा रही है. फिल्म की जोर-शोर से चर्चा हो रही है, हर कोई इस पर अपनी राय रख रहा है. रामानंद सागर की रामायण और बीआर चोपड़ा की महाभारत के कास्ट ने भी फिल्म को लेकर अपनी-अपनी सोच जाहिर की. महाभारत में श्रीकृष्ण का किरदार निभा चुके नीतीश भारद्वाज ने जहां इसे नाकाबिल फिल्म बताया था वहीं अब दुर्योधन का किरदार निभा चुके पुनीत इस्सर ने इसे बेहतरीन करार दिया है.
+
+वह फिल्म के बचाव में उतरे हैं. और पढ़ेंटीवी के आइकॉनिक शो &#039;महाभारत&#039; में दुर्योधन का दमदार किरदार निभाकर घर-घर में मशहूर हुए दिग्गज एक्टर पुनीत इस्सर इन दिनों रणबीर कपूर की फिल्म &#039;रामायण&#039; के सपोर्ट में उतर आए हैं. फिल्म को लेकर हो रही तमाम आलोचनाओं के बीच पुनीत इस्सर ने न सिर्फ फिल्म की जमकर तारीफ की, बल्कि रणबीर कपूर को भी शानदार एक्टर बताया है.
+
+उनका कहना है कि इतने बड़े और महत्वाकांक्षी प्रोजेक्ट को छोटी-मोटी बातों के आधार पर जज करना सही नहीं है.रणबीर की &#039;रामायण&#039; पर फिदा हुए दुर्योधनपुनीत इस्सर ने नितेश तिवारी के निर्देशन में बनी &#039;रामायण&#039; को एक &#039;आउटस्टैंडिंग फिल्म&#039; बताया है. इतना ही नहीं, उन्होंने इसकी तुलना हॉलीवुड की बड़ी फिल्मों &#039;अवतार&#039; और &#039;द लॉर्ड ऑफ द रिंग्स&#039; से भी की.
+
+हाल ही में एक इवेंट के दौरान पैपराजी से बातचीत करते हुए एक्टर ने कहा, &amp;quot;यह एक शानदार फिल्म है. आउटस्टैंडिंग, रणबीर कपूर भी कमाल के हैं. हमें छोटी-छोटी चीजों में गलतियां नहीं निकालनी चाहिए कि ये गलत है, वो गलत है. ऐसा मत कीजिए. मुझे याद है करीब 15 साल पहले जब हम हॉलीवुड की फिल्में देखते थे, जैसे &#039;अवतार&#039; और &#039;द लॉर्ड ऑफ द रिंग्स&#039;, तो मेरे मन में एक कॉम्प्लेक्स आ जाता था कि क्या हम भारतीय भी कभी ऐसी फिल्में बना पाएंगे?&amp;quot; Advertisement        &#039;महाभारत&#039; के कृष्ण और भीष्म ने उठाए थे सवालदरअसल, &#039;रामायण&#039; को लेकर विवाद तब और चर्चा में आ गया, जब बीआर चोपड़ा की &#039;महाभारत&#039; में कृष्ण का किरदार निभाने वाले नीतीश भारद्वाज और भीष्म पितामह के रोल से पहचान बनाने वाले मुकेश खन्ना ने फिल्म के कुछ पहलुओं पर सवाल उठाए.नीतीश भारद्वाज ने फिल्म को &#039;एजेंडा ड्रिवन&#039; बताते हुए इसके कथित 4,000 करोड़ रुपये के बजट और फंडिंग पर सवाल खड़े किए.
+
+उन्होंने कहा कि उन्हें लगता है कि यह सिर्फ एक साधारण नजरिया नहीं, बल्कि एक एजेंडे के तहत बनाई गई फिल्म है. उनके मुताबिक, फिल्म के लिए लगने वाला पैसा लक्जमबर्ग, यूएई और सिंगापुर जैसे देशों से आया है.वहीं, मुकेश खन्ना ने कहा कि फिल्म देखते हुए वह रणबीर कपूर को भगवान राम के रूप में पूरी तरह महसूस नहीं कर पाए.
+
+उन्हें पर्दे पर राम के बजाय रणबीर कपूर ही नजर आए. हालांकि, उन्होंने एक्टर की परफॉर्मेंस की तारीफ की, लेकिन उनका मानना था कि फिल्म के एक्शन सीक्वेंस रामायण के युद्ध की बजाय किसी आम हिंदी फिल्म की लड़ाई जैसे लगते हैं. उन्होंने युद्ध के दौरान भगवान राम के चित्रण पर भी सवाल उठाए.बॉक्स ऑफिस पर भी &#039;रामायण&#039; का जलवाविवादों और चर्चाओं के बीच रणबीर कपूर, साई पल्लवी, यश और रवि दुबे स्टारर &#039;रामायण&#039; 5 नवंबर को सिनेमाघरों में रिलीज हुई.
+
+फिल्म को बॉक्स ऑफिस पर शानदार रिस्पॉन्स मिला है और रिलीज के बाद से ही यह कमाई के नए रिकॉर्ड बनाने में जुटी है. Advertisement        अब एक तरफ जहां फिल्म को लेकर सवाल उठ रहे हैं, वहीं पुनीत इस्सर जैसे दिग्गज कलाकार का खुलकर समर्थन करना मेकर्स के लिए किसी बड़ी तारीफ से कम नहीं है. देखना दिलचस्प होगा कि &#039;रामायण&#039; को लेकर यह बहस आगे क्या नया मोड़ लेती है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/mahabharata-duryodhan-puneet-issar-supports-ranbir-kapoor-ramayana-amid-nitish-bhardwaj-mukesh-khanna-oppose-tmova-dskc-2711478-2026-12-01)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक रामायण' की ढाल बने महाभारत के दुर्योधन पुनीत, 'श्रीकृष्ण' को दिया जवाब? बोले- छोटी-छोटी गलतियां मत निकालो - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+{
     id: 416,
     title: `Bangladesh opt to bat in ODI series opener against South Africa`,
     slug: `bangladesh-opt-to-bat-in-odi-series-opener-against-south-africa-2026`,
