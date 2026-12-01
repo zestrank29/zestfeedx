@@ -49,6 +49,8 @@
   "overrides": {
     "esbuild": "^0.28.2",
     "minimatch": "^11.0.9",
-    "next": "16.4.6"
+    "next": "16.4.6",
+    "cross-spawn": ">=7.1.0",
+    "flatted": ">=3.5.0"
   }
 }
