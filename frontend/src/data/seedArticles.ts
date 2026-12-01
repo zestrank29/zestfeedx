@@ -34,7 +34,1759 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 416,
+    title: `Bangladesh opt to bat in ODI series opener against South Africa`,
+    slug: `bangladesh-opt-to-bat-in-odi-series-opener-against-south-africa-2026`,
+    original_title: `Bangladesh opt to bat in ODI series opener against South Africa`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:50Z`,
+    updated_at: `2026-12-01T08:06:50Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564887.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Bangladesh opt to bat in ODI series opener against South Africa`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Bangladesh have three quicks in their XI, including two left-armers in Mustafizur Rahman and Shoriful Islam, while South Africa welcome Lungi Ngidi back to their XI`,
+    content: `Bangladesh have three quicks in their XI, including two left-armers in Mustafizur Rahman and Shoriful Islam, while South Africa welcome Lungi Ngidi back to their XI
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564887.html?ex_cid=OTC-RSS)`,
+    title_en: `Bangladesh opt to bat in ODI series opener against South Africa`,
+    summary_en: `Bangladesh have three quicks in their XI, including two left-armers in Mustafizur Rahman and Shoriful Islam, while South Africa welcome Lungi Ngidi back to their XI`,
+    content_en: `Bangladesh have three quicks in their XI, including two left-armers in Mustafizur Rahman and Shoriful Islam, while South Africa welcome Lungi Ngidi back to their XI
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564887.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-south-africa-vs-bangladesh-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-01 13:36:50 IST`,
+    detected_at: `2026-12-01T08:06:49Z`,
+    verified_at: `2026-12-01T08:06:50Z`,
+    approved_at: `2026-12-01T08:06:50Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Bangladesh opt to bat in ODI series opener against South Africa.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 417,
+    title: `'Been hard on guys' - Head's worry amid sandpaper controversy`,
+    slug: `been-hard-on-guys-heads-worry-amid-sandpaper-controversy-2026`,
+    original_title: `'Been hard on guys' - Head's worry amid sandpaper controversy`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:50Z`,
+    updated_at: `2026-12-01T08:06:50Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564879.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `'Been hard on guys' - Head's worry amid sandpaper controversy`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Head hopes that returning to Test cricket next week against New Zealand will help the game move forward`,
+    content: `Head hopes that returning to Test cricket next week against New Zealand will help the game move forward
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564879.html?ex_cid=OTC-RSS)`,
+    title_en: `'Been hard on guys' - Head's worry amid sandpaper controversy`,
+    summary_en: `Head hopes that returning to Test cricket next week against New Zealand will help the game move forward`,
+    content_en: `Head hopes that returning to Test cricket next week against New Zealand will help the game move forward
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564879.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-417`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-01 13:36:50 IST`,
+    detected_at: `2026-12-01T08:06:49Z`,
+    verified_at: `2026-12-01T08:06:50Z`,
+    approved_at: `2026-12-01T08:06:50Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding 'Been hard on guys' - Head's worry amid sandpaper controversy.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 400,
+    title: `Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked? - The South First`,
+    slug: `prostate-cancer-deaths-are-rising-in-india-yet-mass-screening-is-not-r-2026`,
+    original_title: `Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked? - The South First`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `8 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:05:56Z`,
+    updated_at: `2026-12-01T08:05:56Z`,
+    source_name: `The South First`,
+    source_url: `https://thesouthfirst.com/health/prostate-cancer-deaths-are-rising-in-india-yet-mass-screening-is-not-recommended-are-high-risk-men-being-overlooked/`,
+    source_courtesy: `Source: The South First`,
+    image_url: `/images/articles/prostate-cancer-deaths-are-rising-in-india-yet-mass-screening-is-not-r-2026.jpg`,
+    image_alt: `Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked? - The South First`,
+    image_courtesy: `Image: The South First (External Source Attribution)`,
+    image_photographer: `The South First`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Synopsis: India does not recommend population-wide prostate cancer screening, unlike the American Cancer Society's updated guidelines. However, Indian urologists argue that men with higher genetic and familial risks need earlier testing. Wi`,
+    content: `Synopsis: India does not recommend population-wide prostate cancer screening, unlike the American Cancer Society's updated guidelines. However, Indian urologists argue that men with higher genetic and familial risks need earlier testing. With many patients presenting with advanced disease, doctors call for a targeted screening strategy that balances early detection against overdiagnosis and overtreatment.
+
+India's medically certified cause-of-death records also show an increase in deaths attributed to prostate cancer. The number rose from 1,248 in 2015 to 2,234 in 2024, an increase of nearly 79 percent. Yet India’s approach to prostate cancer screening is more cautious than the recommendations issued by the American Cancer Society (ACS), which now calls for regular prostate-specific antigen (PSA) testing for men aged 50 to 69 and earlier testing for certain high-risk groups.
+
+The Indian Council of Medical Research (ICMR), in its 2023 consensus document, does not recommend population-based prostate cancer screening for Indian men in any age group. The Urological Society of India (USI), however, allows individualised risk assessment for men above 50 who have a life expectancy exceeding 10 to 15 years.
+
+The ACS updated its recommendations on 12 November 2026, recommending PSA-based screening every two years for average-risk men aged 50 to 69. For men at higher risk, including those with a strong family history of prostate cancer, it recommends annual testing from 45. Indian urologists say the country should not simply adopt Western screening recommendations.
+
+However, they also believe that its cautious approach should not prevent men at higher risk from being evaluated earlier. Dr Pramod BR, Consultant Urologist at Apollo Hospitals, Jayanagar, Bengaluru, said avoiding universal screening was justified, but maintaining a blanket position against screening was becoming increasingly difficult to defend.
+
+"Keeping a rigid 'do not screen' stance across the board is becoming harder to defend in urban clinical practice, where life expectancy is rising and men are increasingly presenting with advanced disease that could have been caught earlier," he told South First. Dr Antan Uresh Kumar, Senior Consultant Urologist at Apollo Speciality Hospitals, Vanagaram, Chennai, also called for India to reconsider its approach, favouring risk-based testing over universal screening.
+
+"India should revisit its recommendations and consider a risk-based approach that prioritises men who are more likely to benefit from early testing, rather than introducing universal screening," he told South First. Also Read: Is anaemia actually declining in India, or has the Union government simply changed how it is measured?
+
+Why India is cautious about prostate cancer screening
+The ICMR's 2023 consensus document states that available evidence does not support population-based prostate cancer screening in India, irrespective of age. It also says routine PSA screening cannot be recommended even for men carrying BRCA2 mutations, which are associated with an increased risk of clinically significant prostate cancer, because of limited evidence.
+
+The USI's 2022 guidelines on the other hand, allow personalised risk stratification for early detection on a case-by-case basis after the age of 50, provided the man has a life expectancy exceeding 10 to 15 years. They recommend both serum PSA testing and digital rectal examination (DRE) for men considered at risk.
+
+Dr Pramod said India's lower prostate cancer incidence compared with Western countries was one reason mass screening could have unintended consequences. He estimated that age-adjusted incidence rates in India range from five to 12 per 100,000 men, compared with more than 100 per 100,000 in several Western countries.
+
+"In an Indian clinic, an elevated PSA is far more likely to reflect benign prostatic hyperplasia (BPH) or chronic prostatitis than malignancy," he said. BPH is a non-cancerous enlargement of the prostate, while prostatitis refers to inflammation of the prostate gland. Both can increase PSA levels.
+
+Dr Pramod warned that screening millions of men without adequate risk assessment could result in unnecessary anxiety, repeat tests and invasive biopsies, which carry risks including bleeding and infection. "Subjecting tens of thousands of men to unnecessary anxiety, repeat testing, and invasive biopsies, along with their risks of sepsis and bleeding, would overwhelm an already stretched healthcare system," he said.
+
+Dr Antan similarly said PSA testing could identify slow-growing cancers that might never affect a man's life, leading to unnecessary investigations and treatment. However, he pointed to growing international evidence that appropriately conducted PSA screening can reduce prostate cancer deaths and diagnoses of advanced-stage disease.
+
+He also cited improvements in diagnostic pathways that help doctors decide which patients need further investigations. Also Read: The food industry shapes what Indians eat. Why should consumers alone bear the burden? SC asks
+Are high-risk men being missed? Both urologists believe that men with a strong family history of prostate cancer or inherited genetic mutations should be evaluated differently from the general population.
+
+The ACS recommends annual PSA testing from age 45 to 69 for men with a strong family history. This includes men with a first-degree relative diagnosed before 65 or multiple first-degree relatives diagnosed with prostate cancer. For non-Black men with one first-degree relative diagnosed at 65 or older, it recommends testing every two years from 45 to 69.
+
+Dr Antan said men whose fathers or brothers developed prostate cancer at a younger age, as well as those with confirmed BRCA2 mutations, may benefit from earlier evaluation. "These individuals should consider consulting a urologist in their mid-40s to discuss their risk and whether an earlier baseline PSA test is appropriate," he said.
+
+He added that an elevated PSA does not automatically indicate cancer or mean that a biopsy is necessary. "PSA is organ-specific, not cancer-specific," he said, explaining that infections and other prostate conditions can also increase PSA levels. Dr Pramod believes that waiting until 50 to assess men with a strong family history could mean missing an opportunity for early detection.
+
+He said a man whose father or brother had prostate cancer, or whose family history suggested an inherited BRCA mutation, should discuss baseline PSA testing with a doctor earlier. "Inherited prostate cancers, particularly those linked to BRCA2, tend to appear earlier and behave more aggressively," he said.
+
+He suggested that a baseline PSA test at 40 to 45 could be considered after discussing the benefits and limitations of testing with the patient. The two doctors also differ from the ICMR's position on routine PSA testing for confirmed BRCA2 mutation carriers. While Dr Antan supports individualised monitoring and genetic counselling, Dr Pramod explicitly disagrees with withholding routine PSA testing from this group.
+
+"Waiting decades for local Level 1 evidence when global data clearly shows a high lifetime risk and aggressive tumour biology puts known carriers at unnecessary risk," he said. He added that men with confirmed BRCA1, BRCA2 or HOXB13 mutations, or a strong family history of prostate, breast or ovarian cancers, should receive proactive risk assessment.
+
+Also Read: Always feeling tired but blood tests look normal? You may have undiagnosed iron deficiency
+India has a late-diagnosis problem
+The debate over screening also comes against the backdrop of advanced-stage prostate cancer diagnoses in India. According to the ICMR consensus document, India recorded 41,532 prostate cancer cases in 2020, with projections exceeding 47,000 by 2025.
+
+The average age at diagnosis was 69.7 years. A 2026 analysis of hospital-based cancer registries under the National Cancer Registry Programme found that 43 percent of prostate cancer patients presented with distant metastases. The analysis also found that 57 percent were diagnosed with either localised or locoregional disease.
+
+Dr Pramod said Indian patients often presented with higher PSA levels and more advanced disease than patients in Western countries. "Indian patients tend to present with higher baseline serum PSA levels, frequently above 10 ng/mL, and higher Gleason scores of seven or above at the time of diagnosis," he said.
+
+He argued that India's screening strategy should account for this difference rather than simply adopting recommendations designed for Western populations. "We cannot simply copy-paste Western guidelines designed to curb overdiagnosis of early-stage disease when our primary clinical crisis is late-stage, metastatic presentation," he said.
+
+Dr Antan, meanwhile, said the absence of population-based screening could contribute to delayed diagnosis, but it was not the only factor. "Limited awareness, reluctance to seek medical attention and unequal access to diagnostic facilities are also important factors," he said. He pointed out that men often dismiss weak urine streams and frequent urination as part of ageing.
+
+Although these symptoms can occur with benign prostate conditions, persistent changes warrant medical evaluation. Early prostate cancer, however, may not produce noticeable symptoms. Dr Pramod also highlighted social stigma and diagnostic bottlenecks outside major cities. While PSA testing is relatively accessible in urban diagnostic centres, access to advanced MRI facilities, specialised biopsies and trained uro-oncologists remains concentrated in larger cities.
+
+Patients in smaller towns may spend months receiving treatment for presumed benign prostate enlargement or urinary infections before undergoing appropriate evaluation, he said. Also Read: ‘India’s demographic story is convergence, not competition’: PFI on Pew’s Hindu, Muslim population growth projections
+PSA, DRE and MRI: What should Indian doctors follow?
+
+Another difference between the recommendations concerns the tests used for early detection. The ACS recommends PSA-based screening and does not recommend DRE as a screening test. The USI, in contrast, recommends both PSA and DRE for men identified as being at risk. Dr Pramod said DRE had limitations as a primary screening tool because of its low sensitivity and variation between examiners.
+
+However, he argued that it could still provide useful clinical information in selected patients. "In Indian urological practice, we see a small but meaningful subset of aggressive, poorly differentiated prostate cancers that produce very little PSA," he said. He cautioned that relying exclusively on a blood test could miss some cancers.
+
+Dr Antan also said PSA and DRE should be interpreted alongside the patient's age, symptoms and risk factors rather than in isolation. An elevated PSA does not automatically mean a patient needs a biopsy. The ACS recommends repeating an elevated PSA before further investigation and offering MRI and/or validated biomarker testing to guide biopsy decisions when the elevation is confirmed.
+
+---
+
+**Original Source:** [The South First](https://thesouthfirst.com/health/prostate-cancer-deaths-are-rising-in-india-yet-mass-screening-is-not-recommended-are-high-risk-men-being-overlooked/)`,
+    title_en: `Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked? - The South First`,
+    summary_en: `Synopsis: India does not recommend population-wide prostate cancer screening, unlike the American Cancer Society's updated guidelines. However, Indian urologists argue that men with higher genetic and familial risks need earlier testing. Wi`,
+    content_en: `Synopsis: India does not recommend population-wide prostate cancer screening, unlike the American Cancer Society's updated guidelines. However, Indian urologists argue that men with higher genetic and familial risks need earlier testing. With many patients presenting with advanced disease, doctors call for a targeted screening strategy that balances early detection against overdiagnosis and overtreatment.
+
+India's medically certified cause-of-death records also show an increase in deaths attributed to prostate cancer. The number rose from 1,248 in 2015 to 2,234 in 2024, an increase of nearly 79 percent. Yet India’s approach to prostate cancer screening is more cautious than the recommendations issued by the American Cancer Society (ACS), which now calls for regular prostate-specific antigen (PSA) testing for men aged 50 to 69 and earlier testing for certain high-risk groups.
+
+The Indian Council of Medical Research (ICMR), in its 2023 consensus document, does not recommend population-based prostate cancer screening for Indian men in any age group. The Urological Society of India (USI), however, allows individualised risk assessment for men above 50 who have a life expectancy exceeding 10 to 15 years.
+
+The ACS updated its recommendations on 12 November 2026, recommending PSA-based screening every two years for average-risk men aged 50 to 69. For men at higher risk, including those with a strong family history of prostate cancer, it recommends annual testing from 45. Indian urologists say the country should not simply adopt Western screening recommendations.
+
+However, they also believe that its cautious approach should not prevent men at higher risk from being evaluated earlier. Dr Pramod BR, Consultant Urologist at Apollo Hospitals, Jayanagar, Bengaluru, said avoiding universal screening was justified, but maintaining a blanket position against screening was becoming increasingly difficult to defend.
+
+"Keeping a rigid 'do not screen' stance across the board is becoming harder to defend in urban clinical practice, where life expectancy is rising and men are increasingly presenting with advanced disease that could have been caught earlier," he told South First. Dr Antan Uresh Kumar, Senior Consultant Urologist at Apollo Speciality Hospitals, Vanagaram, Chennai, also called for India to reconsider its approach, favouring risk-based testing over universal screening.
+
+"India should revisit its recommendations and consider a risk-based approach that prioritises men who are more likely to benefit from early testing, rather than introducing universal screening," he told South First. Also Read: Is anaemia actually declining in India, or has the Union government simply changed how it is measured?
+
+Why India is cautious about prostate cancer screening
+The ICMR's 2023 consensus document states that available evidence does not support population-based prostate cancer screening in India, irrespective of age. It also says routine PSA screening cannot be recommended even for men carrying BRCA2 mutations, which are associated with an increased risk of clinically significant prostate cancer, because of limited evidence.
+
+The USI's 2022 guidelines on the other hand, allow personalised risk stratification for early detection on a case-by-case basis after the age of 50, provided the man has a life expectancy exceeding 10 to 15 years. They recommend both serum PSA testing and digital rectal examination (DRE) for men considered at risk.
+
+Dr Pramod said India's lower prostate cancer incidence compared with Western countries was one reason mass screening could have unintended consequences. He estimated that age-adjusted incidence rates in India range from five to 12 per 100,000 men, compared with more than 100 per 100,000 in several Western countries.
+
+"In an Indian clinic, an elevated PSA is far more likely to reflect benign prostatic hyperplasia (BPH) or chronic prostatitis than malignancy," he said. BPH is a non-cancerous enlargement of the prostate, while prostatitis refers to inflammation of the prostate gland. Both can increase PSA levels.
+
+Dr Pramod warned that screening millions of men without adequate risk assessment could result in unnecessary anxiety, repeat tests and invasive biopsies, which carry risks including bleeding and infection. "Subjecting tens of thousands of men to unnecessary anxiety, repeat testing, and invasive biopsies, along with their risks of sepsis and bleeding, would overwhelm an already stretched healthcare system," he said.
+
+Dr Antan similarly said PSA testing could identify slow-growing cancers that might never affect a man's life, leading to unnecessary investigations and treatment. However, he pointed to growing international evidence that appropriately conducted PSA screening can reduce prostate cancer deaths and diagnoses of advanced-stage disease.
+
+He also cited improvements in diagnostic pathways that help doctors decide which patients need further investigations. Also Read: The food industry shapes what Indians eat. Why should consumers alone bear the burden? SC asks
+Are high-risk men being missed? Both urologists believe that men with a strong family history of prostate cancer or inherited genetic mutations should be evaluated differently from the general population.
+
+The ACS recommends annual PSA testing from age 45 to 69 for men with a strong family history. This includes men with a first-degree relative diagnosed before 65 or multiple first-degree relatives diagnosed with prostate cancer. For non-Black men with one first-degree relative diagnosed at 65 or older, it recommends testing every two years from 45 to 69.
+
+Dr Antan said men whose fathers or brothers developed prostate cancer at a younger age, as well as those with confirmed BRCA2 mutations, may benefit from earlier evaluation. "These individuals should consider consulting a urologist in their mid-40s to discuss their risk and whether an earlier baseline PSA test is appropriate," he said.
+
+He added that an elevated PSA does not automatically indicate cancer or mean that a biopsy is necessary. "PSA is organ-specific, not cancer-specific," he said, explaining that infections and other prostate conditions can also increase PSA levels. Dr Pramod believes that waiting until 50 to assess men with a strong family history could mean missing an opportunity for early detection.
+
+He said a man whose father or brother had prostate cancer, or whose family history suggested an inherited BRCA mutation, should discuss baseline PSA testing with a doctor earlier. "Inherited prostate cancers, particularly those linked to BRCA2, tend to appear earlier and behave more aggressively," he said.
+
+He suggested that a baseline PSA test at 40 to 45 could be considered after discussing the benefits and limitations of testing with the patient. The two doctors also differ from the ICMR's position on routine PSA testing for confirmed BRCA2 mutation carriers. While Dr Antan supports individualised monitoring and genetic counselling, Dr Pramod explicitly disagrees with withholding routine PSA testing from this group.
+
+"Waiting decades for local Level 1 evidence when global data clearly shows a high lifetime risk and aggressive tumour biology puts known carriers at unnecessary risk," he said. He added that men with confirmed BRCA1, BRCA2 or HOXB13 mutations, or a strong family history of prostate, breast or ovarian cancers, should receive proactive risk assessment.
+
+Also Read: Always feeling tired but blood tests look normal? You may have undiagnosed iron deficiency
+India has a late-diagnosis problem
+The debate over screening also comes against the backdrop of advanced-stage prostate cancer diagnoses in India. According to the ICMR consensus document, India recorded 41,532 prostate cancer cases in 2020, with projections exceeding 47,000 by 2025.
+
+The average age at diagnosis was 69.7 years. A 2026 analysis of hospital-based cancer registries under the National Cancer Registry Programme found that 43 percent of prostate cancer patients presented with distant metastases. The analysis also found that 57 percent were diagnosed with either localised or locoregional disease.
+
+Dr Pramod said Indian patients often presented with higher PSA levels and more advanced disease than patients in Western countries. "Indian patients tend to present with higher baseline serum PSA levels, frequently above 10 ng/mL, and higher Gleason scores of seven or above at the time of diagnosis," he said.
+
+He argued that India's screening strategy should account for this difference rather than simply adopting recommendations designed for Western populations. "We cannot simply copy-paste Western guidelines designed to curb overdiagnosis of early-stage disease when our primary clinical crisis is late-stage, metastatic presentation," he said.
+
+Dr Antan, meanwhile, said the absence of population-based screening could contribute to delayed diagnosis, but it was not the only factor. "Limited awareness, reluctance to seek medical attention and unequal access to diagnostic facilities are also important factors," he said. He pointed out that men often dismiss weak urine streams and frequent urination as part of ageing.
+
+Although these symptoms can occur with benign prostate conditions, persistent changes warrant medical evaluation. Early prostate cancer, however, may not produce noticeable symptoms. Dr Pramod also highlighted social stigma and diagnostic bottlenecks outside major cities. While PSA testing is relatively accessible in urban diagnostic centres, access to advanced MRI facilities, specialised biopsies and trained uro-oncologists remains concentrated in larger cities.
+
+Patients in smaller towns may spend months receiving treatment for presumed benign prostate enlargement or urinary infections before undergoing appropriate evaluation, he said. Also Read: ‘India’s demographic story is convergence, not competition’: PFI on Pew’s Hindu, Muslim population growth projections
+PSA, DRE and MRI: What should Indian doctors follow?
+
+Another difference between the recommendations concerns the tests used for early detection. The ACS recommends PSA-based screening and does not recommend DRE as a screening test. The USI, in contrast, recommends both PSA and DRE for men identified as being at risk. Dr Pramod said DRE had limitations as a primary screening tool because of its low sensitivity and variation between examiners.
+
+However, he argued that it could still provide useful clinical information in selected patients. "In Indian urological practice, we see a small but meaningful subset of aggressive, poorly differentiated prostate cancers that produce very little PSA," he said. He cautioned that relying exclusively on a blood test could miss some cancers.
+
+Dr Antan also said PSA and DRE should be interpreted alongside the patient's age, symptoms and risk factors rather than in isolation. An elevated PSA does not automatically mean a patient needs a biopsy. The ACS recommends repeating an elevated PSA before further investigation and offering MRI and/or validated biomarker testing to guide biopsy decisions when the elevation is confirmed.
+
+---
+
+**Original Source:** [The South First](https://thesouthfirst.com/health/prostate-cancer-deaths-are-rising-in-india-yet-mass-screening-is-not-recommended-are-high-risk-men-being-overlooked/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The South First.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Prostate cancer deaths are rising in India, yet mass screening is not recommended. Are high-risk men being overlooked? - The South First.`,
+    primary_source: `The South First`,
+  },
+  {
+    id: 401,
+    title: `विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर`,
+    slug: `health-breaking-report-39701-401-2026`,
+    original_title: `विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:05:59Z`,
+    updated_at: `2026-12-01T08:05:59Z`,
+    source_name: `DD News`,
+    source_url: `https://ddnews.gov.in/world-aids-day-2026-emphasizing-equal-access-to-healthcare-services-and-rights-in-the-fight-against-aids/`,
+    source_courtesy: `Source: DD News`,
+    image_url: `https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर`,
+    image_courtesy: `Image: Ella Olsson / Unsplash (Unsplash License)`,
+    image_photographer: `Ella Olsson / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `2 hours ago							| Ending AIDS by 2030 | healthcare access | HIV AIDS Awareness | HIV Prevention | World AIDS Day 2026`,
+    content: `2 hours ago							| Ending AIDS by 2030 | healthcare access | HIV AIDS Awareness | HIV Prevention | World AIDS Day 2026
+
+### विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर
+
+इस साल विश्व एड्स दिवस की थीम ‘पहुंच’ (Access) है। इसका मतलब है कि हर व्यक्ति को स्वास्थ्य सेवाओं, अधिकारों, संसाधनों और राजनीतिक नेतृत्व का लाभ मिलना चाहिए। इन सुविधाओं तक सभी की पहुंच सुनिश्चित किए बिना दुनिया से एड्स को खत्म करना संभव नहीं है।
+
+केवल स्वास्थ्य सेवाओं का उपलब्ध होना ही काफी नहीं है, बल्कि यह भी जरूरी है कि हर व्यक्ति उन तक आसानी से पहुंच सके। हालांकि, दुनिया में इन सेवाओं तक पहुंच समान नहीं है। कई जगह प्रतिबंधात्मक कानूनों, तकनीक तक असमान पहुंच, फंडिंग में कमी और अधिकारों, लैंगिक समानता तथा वंचित समुदायों को शामिल करने के प्रयासों के खिलाफ बढ़ते विरोध के कारण स्थिति और चुनौतीपूर्ण हो रही है। दुनिया के पास एड्स खत्म करने के लिए जरूरी जानकारी और वैज्ञानिक तकनीक मौजूद है, लेकिन सभी के लिए इन तक पहुंच सुनिश्चित नहीं की गई तो अब तक हुई प्रगति पर असर पड़ सकता है।
+
+स्वास्थ्य सेवाएं लोगों के घरों के नजदीक, किफायती, निजी और भेदभाव से मुक्त होनी चाहिए। लोगों के अधिकारों की रक्षा भी जरूरी है, क्योंकि ऐसे कानून जो किसी समुदाय या व्यक्ति को अपराधी ठहराते हैं, उन्हें स्वास्थ्य केंद्रों और इलाज से दूर कर सकते हैं।
+
+इसके साथ ही जरूरी संसाधनों की उपलब्धता बनाए रखना भी अहम है। वर्ष 2025 में एचआईवी से जुड़ी बाहरी फंडिंग में 18 प्रतिशत की गिरावट आई, जो करीब दो दशकों में सबसे बड़ी कमी है। इसका सबसे ज्यादा असर उन समुदाय आधारित संगठनों पर पड़ा, जो उन लोगों तक सेवाएं पहुंचाते हैं, जिन्हें अक्सर मदद नहीं मिल पाती।
+
+दुनिया के पास एड्स से निपटने के लिए जरूरी संसाधन, लक्ष्य और प्रतिबद्धताएं मौजूद हैं। वर्ष 2030 तक एड्स को सार्वजनिक स्वास्थ्य के लिए खतरे के रूप में खत्म करना अब भी संभव है, लेकिन इसके लिए जरूरी है कि हर व्यक्ति को स्वास्थ्य सेवाओं, अधिकारों और संसाधनों तक समान पहुंच मिले।
+
+### जेब में संविधान की प्रति रखने या लहराने से मालिकाना हक नहीं मिल जाता : गृह मंत्री अमित शाह
+
+### संसद में हंगामे के बीच किरेन रिजिजू का पलटवार: “कल्याण बनर्जी पहले ही निलंबित थे, इसे विधेयकों पर बहस से न जोड़ें”
+
+### कनिमोझी और सुप्रिया सुले ने कांग्रेस को घेरा, भाषण के दौरान कांग्रेस कर रही थी नारेबाजी
+
+लोकसभा में मंगलवार को परिसीमन बिल पर बहस के दौरान जमकर हंगामा हुआ। डीएमके सांसद कनिमोझी करुणान...
+
+---
+
+**मूल स्रोत (Original Source):** [DD News](https://ddnews.gov.in/world-aids-day-2026-emphasizing-equal-access-to-healthcare-services-and-rights-in-the-fight-against-aids/)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर`,
+    summary_hi: `2 hours ago							| Ending AIDS by 2030 | healthcare access | HIV AIDS Awareness | HIV Prevention | World AIDS Day 2026`,
+    content_hi: `2 hours ago							| Ending AIDS by 2030 | healthcare access | HIV AIDS Awareness | HIV Prevention | World AIDS Day 2026
+
+### विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर
+
+इस साल विश्व एड्स दिवस की थीम ‘पहुंच’ (Access) है। इसका मतलब है कि हर व्यक्ति को स्वास्थ्य सेवाओं, अधिकारों, संसाधनों और राजनीतिक नेतृत्व का लाभ मिलना चाहिए। इन सुविधाओं तक सभी की पहुंच सुनिश्चित किए बिना दुनिया से एड्स को खत्म करना संभव नहीं है।
+
+केवल स्वास्थ्य सेवाओं का उपलब्ध होना ही काफी नहीं है, बल्कि यह भी जरूरी है कि हर व्यक्ति उन तक आसानी से पहुंच सके। हालांकि, दुनिया में इन सेवाओं तक पहुंच समान नहीं है। कई जगह प्रतिबंधात्मक कानूनों, तकनीक तक असमान पहुंच, फंडिंग में कमी और अधिकारों, लैंगिक समानता तथा वंचित समुदायों को शामिल करने के प्रयासों के खिलाफ बढ़ते विरोध के कारण स्थिति और चुनौतीपूर्ण हो रही है। दुनिया के पास एड्स खत्म करने के लिए जरूरी जानकारी और वैज्ञानिक तकनीक मौजूद है, लेकिन सभी के लिए इन तक पहुंच सुनिश्चित नहीं की गई तो अब तक हुई प्रगति पर असर पड़ सकता है।
+
+स्वास्थ्य सेवाएं लोगों के घरों के नजदीक, किफायती, निजी और भेदभाव से मुक्त होनी चाहिए। लोगों के अधिकारों की रक्षा भी जरूरी है, क्योंकि ऐसे कानून जो किसी समुदाय या व्यक्ति को अपराधी ठहराते हैं, उन्हें स्वास्थ्य केंद्रों और इलाज से दूर कर सकते हैं।
+
+इसके साथ ही जरूरी संसाधनों की उपलब्धता बनाए रखना भी अहम है। वर्ष 2025 में एचआईवी से जुड़ी बाहरी फंडिंग में 18 प्रतिशत की गिरावट आई, जो करीब दो दशकों में सबसे बड़ी कमी है। इसका सबसे ज्यादा असर उन समुदाय आधारित संगठनों पर पड़ा, जो उन लोगों तक सेवाएं पहुंचाते हैं, जिन्हें अक्सर मदद नहीं मिल पाती।
+
+दुनिया के पास एड्स से निपटने के लिए जरूरी संसाधन, लक्ष्य और प्रतिबद्धताएं मौजूद हैं। वर्ष 2030 तक एड्स को सार्वजनिक स्वास्थ्य के लिए खतरे के रूप में खत्म करना अब भी संभव है, लेकिन इसके लिए जरूरी है कि हर व्यक्ति को स्वास्थ्य सेवाओं, अधिकारों और संसाधनों तक समान पहुंच मिले।
+
+### जेब में संविधान की प्रति रखने या लहराने से मालिकाना हक नहीं मिल जाता : गृह मंत्री अमित शाह
+
+### संसद में हंगामे के बीच किरेन रिजिजू का पलटवार: “कल्याण बनर्जी पहले ही निलंबित थे, इसे विधेयकों पर बहस से न जोड़ें”
+
+### कनिमोझी और सुप्रिया सुले ने कांग्रेस को घेरा, भाषण के दौरान कांग्रेस कर रही थी नारेबाजी
+
+लोकसभा में मंगलवार को परिसीमन बिल पर बहस के दौरान जमकर हंगामा हुआ। डीएमके सांसद कनिमोझी करुणान...
+
+---
+
+**मूल स्रोत (Original Source):** [DD News](https://ddnews.gov.in/world-aids-day-2026-emphasizing-equal-access-to-healthcare-services-and-rights-in-the-fight-against-aids/)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट DD News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `DD News`,
+  },
+  {
+    id: 402,
+    title: `Delimitation Bill Parliament debate: Key developments on Day 1`,
+    slug: `delimitation-bill-parliament-debate-key-developments-on-day-1-2026`,
+    original_title: `Delimitation Bill Parliament debate: Key developments on Day 1`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:00Z`,
+    updated_at: `2026-12-01T08:06:00Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/delimitation-bill-parliament-debate-key-developments-on-day-1/article71761441.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/delimitation-bill-parliament-debate-key-developments-on-day-1-2026.jpg`,
+    image_alt: `Delimitation Bill Parliament debate: Key developments on Day 1`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `The Lok Sabha on Monday (November 30, 2026) held a discussion during a Special Sitting to debate three proposed legislations: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026; The Union Territories Laws (Amendment) Seco`,
+    content: `The Lok Sabha on Monday (November 30, 2026) held a discussion during a Special Sitting to debate three proposed legislations: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026; The Union Territories Laws (Amendment) Second Bill, 2026; and The Delimitation Bill, 2026.
+
+Here is a look at the key developments on Day 1 of the special Parliament session. Delimitation Bill: Opposition reaches out to individual MPs after setback https://www.thehindu.com/news/national/delimitation-bill-opposition-reaches-out-to-individual-mps-after-setback/article71762202.ece Amit Shah thanks leaders for backing the Bill Union Home Minister Amit Shah on Monday thanked M.K.
+
+Stalin, Sharad Pawar, K. Chandrashekar Rao and Y.S. Jagan Mohan Reddy for supporting the delimitation-linked Constitution Amendment Bill aimed at implementing women’s reservation by 2029. In separate messages posted on X, Mr. Shah described the move as a “historic step” towards women’s empowerment.
+
+The backing of the DMK, NCP (SP), BRS and YSRCP has placed the Centre in a comfortable position to secure passage of the Bill. Delimitation Bill: Rahul, Rijiju urge each other to vote in favour of the opposite side https://www.thehindu.com/news/national/delimitation-bill-rahul-rijiju-urge-each-other-to-vote-in-favour-of-the-opposite-side/article71762727.ece Three major Bills introduced The Constitution Amendment Bill, the Union Territories Laws Amendment Bill, and the Delimitation Bill were introduced in the Lok Sabha amid Opposition protests.
+
+Watch: 850 seats, redrawn boundaries & quota bill: What happened on Day 1 in Lok Sabha https://www.thehindu.com/videos/watch-850-seats-redrawn-boundaries-quota-bill-what-happened-on-day-1-in-lok-sabha/article71762474.ece The proposed legislations seek to provide 33% reservation for women in the Lok Sabha and in State and Union Territory Assemblies by expanding the strength of the Lok Sabha through a 50% increase in seats across States and Union Territories, while freezing delimitation figures until 2051.
+
+The Bills also propose raising the Lok Sabha’s maximum strength from 543 to 850, with up to 815 members from States and 35 from Union Territories. The ceiling for State Assemblies would increase from 500 to 650. DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations ‘The most prudent and constitutionally coherent solution is to extend the freeze on inter-State seat allocation for a century, until 2126,’ noted the committee’s recommendations NEWS ANALYSIS DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations storyline 1 Congress-DMK sparring DMK president M.K.
+
+Stalin on Sunday (November 29, 2026) rejected overtures from Congress leader Rahul Gandhi on the Delimitation Bill, saying the DMK had always taken decisions keeping the interests of Tamil Nadu and its people foremost. His remarks triggered an exchange of criticism between leaders of the two parties.
+
+On Monday (November 30, 2026), the DMK criticised TNCC president Manickam Tagore over the delimitation row, accusing him of political opportunism, lacking the moral standing to advise the party and orchestrating a “betrayal” of the DMK-led alliance in favour of the ruling TVK. The controversy arose from Mr.
+
+Tagore’s post on X, in which he said anyone opposing the RSS’s political dominance was a “Kattabomman of the 21st century”, while those backing the RSS agenda were “Ettappans of the 21st century”. A day earlier, Mr. Stalin had said history would remember the DMK as “Kattabommans, not Ettappans” for supporting the Centre’s Delimitation Bill to safeguard Tamil Nadu’s interests.
+
+Mr. Tagore later used the same analogy to criticise the party. Akhilesh Yadav comments on the Bill During the debate, Samajwadi Party president Akhilesh Yadav accused the BJP-led government of using the women’s reservation proposal as a pretext to advance its delimitation agenda.
+
+While clarifying that his party was not opposed to delimitation, he questioned the government’s intentions. Mr. Yadav demanded 50% reservation for women in the additional Lok Sabha seats proposed under the delimitation exercise and questioned why the government had limited the quota to 33%.
+
+He also took a swipe at ally Congress over its handling of ties with the DMK, saying a true friend should point out mistakes rather than remain silent. Gogoi raises concerns over Assam delimitation exercise Congress deputy leader in the Lok Sabha Gaurav Gogoi questioned the government’s decision to undertake delimitation before completion of the Census, describing the proposed 50% increase in the strength of the House as arbitrary.
+
+Citing the 2022-23 delimitation exercise in Assam, Mr. Gogoi said villages had been divided between parliamentary constituencies, creating difficulties for residents seeking access to their Members of Parliament. He also alleged that the Election Commission had introduced population density as a criterion despite constitutional provisions requiring delimitation to be based on population ratios.
+
+Mr. Gogoi said the government’s intention appeared to be to complete delimitation ahead of the 2029 general election. He also questioned the link between women’s reservation and the delimitation process. Amit Shah on the Delimitation Commission Responding to Opposition criticism, Mr.
+
+Shah said the Bill would not interfere with the independent functioning of Parliament and asserted that the proposed Delimitation Commission would function autonomously. Rejecting allegations from Opposition parties, he told the Lok Sabha on Monday (November 30, 2026) that there was nothing unconstitutional about the Delimitation Bill.
+
+Mr. Shah also said the government would ensure that the proposed Delimitation Commission functioned with complete sanctity and independence, adding that there would be “zero bulldozing” by the government. Sunil Mane resigns from NCP (SP) Nationalist Congress Party (Sharadchandra Pawar) State general secretary and spokesperson Sunil Mane resigned from the party on Monday (November 30, 2026), citing its likely support for the Constitution Amendment Bill and the Delimitation Bill in the Lok Sabha.
+
+https://www.thehindu.com/news/national/maharashtra/ncpsp-spokesperson-sunil-mane-resigns-from-party/article71761122.ece Dissent has been growing within the NCP (SP) over its support for the Delimitation Bill tabled in Parliament. Mr. Mane praised Congress leader Rahul Gandhi and the Congress party for taking a stand on issues affecting marginalised sections and on the Special Intensive Revision (SIR).
+
+Non-BJP women MPs join Modi for lunch Prime Minister Narendra Modi on Monday hosted a lunch meeting with women MPs from the NDA as well as parties supporting the Constitution Amendment Bill. PM tells women MPs over lunch diplomacy that he built such a large Parliament ‘to do something’ https://www.thehindu.com/news/national/pm-tells-women-mps-over-lunch-diplomacy-that-he-built-such-a-large-parliament-to-do-something/article71761160.ece Among those present were DMK’s Kanimozhi Karunanidhi and T.
+
+Sumathy Thangapandian, NCP (SP)’s Supriya Sule, Shiromani Akali Dal’s Harsimrat Kaur Badal, along with several women MPs from the BJP. During the interaction, Mr. Modi discussed the growing drug menace in the country and the significance of women’s reservation in the Lok Sabha and State Assemblies.
+
+Opposition reaches out to individual MPs After the Opposition INDIA bloc’s attempt to convince DMK’s MK Stalin and NCP(SP)’s Sharad Pawar to oppose the Delimitation Bill, a report published in The Hindu says that the bloc is now reaching out to individual MPs, particularly among the dissident members of the Trinamool Congress, DMK and sections of NCP(SP).
+
+https://www.thehindu.com/news/national/delimitation-bill-opposition-reaches-out-to-individual-mps-after-setback/article71762202.ece Amit Shah on SC/ST representation after delimitation and seat increase Union Home Minister Amit Shah on November 30 urged that the representation of the Scheduled Castes and the Scheduled Tribes will not suffer because of the proposed delimitation and the increase in the number of seats in Lok Sabha and State Assemblies.
+
+https://www.thehindu.com/news/national/scst-representation-will-not-decrease-after-delimitation-and-seat-increase-shah-tells-lok-sabha/article71761937.ece “The SC/ST seats are at present determined on the basis of the 1971 population, and once seats are fixed on the basis of the 2011 Census, these sections will get even better representation,” Mr.
+
+Shah said. Parliament special session on delimitation: Follow LIVE updates on December 1, 2026 https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-parliament-debate-key-developments-on-day-1/article71761441.ece)`,
+    title_en: `Delimitation Bill Parliament debate: Key developments on Day 1`,
+    summary_en: `The Lok Sabha on Monday (November 30, 2026) held a discussion during a Special Sitting to debate three proposed legislations: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026; The Union Territories Laws (Amendment) Seco`,
+    content_en: `The Lok Sabha on Monday (November 30, 2026) held a discussion during a Special Sitting to debate three proposed legislations: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026; The Union Territories Laws (Amendment) Second Bill, 2026; and The Delimitation Bill, 2026.
+
+Here is a look at the key developments on Day 1 of the special Parliament session. Delimitation Bill: Opposition reaches out to individual MPs after setback https://www.thehindu.com/news/national/delimitation-bill-opposition-reaches-out-to-individual-mps-after-setback/article71762202.ece Amit Shah thanks leaders for backing the Bill Union Home Minister Amit Shah on Monday thanked M.K.
+
+Stalin, Sharad Pawar, K. Chandrashekar Rao and Y.S. Jagan Mohan Reddy for supporting the delimitation-linked Constitution Amendment Bill aimed at implementing women’s reservation by 2029. In separate messages posted on X, Mr. Shah described the move as a “historic step” towards women’s empowerment.
+
+The backing of the DMK, NCP (SP), BRS and YSRCP has placed the Centre in a comfortable position to secure passage of the Bill. Delimitation Bill: Rahul, Rijiju urge each other to vote in favour of the opposite side https://www.thehindu.com/news/national/delimitation-bill-rahul-rijiju-urge-each-other-to-vote-in-favour-of-the-opposite-side/article71762727.ece Three major Bills introduced The Constitution Amendment Bill, the Union Territories Laws Amendment Bill, and the Delimitation Bill were introduced in the Lok Sabha amid Opposition protests.
+
+Watch: 850 seats, redrawn boundaries & quota bill: What happened on Day 1 in Lok Sabha https://www.thehindu.com/videos/watch-850-seats-redrawn-boundaries-quota-bill-what-happened-on-day-1-in-lok-sabha/article71762474.ece The proposed legislations seek to provide 33% reservation for women in the Lok Sabha and in State and Union Territory Assemblies by expanding the strength of the Lok Sabha through a 50% increase in seats across States and Union Territories, while freezing delimitation figures until 2051.
+
+The Bills also propose raising the Lok Sabha’s maximum strength from 543 to 850, with up to 815 members from States and 35 from Union Territories. The ceiling for State Assemblies would increase from 500 to 650. DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations ‘The most prudent and constitutionally coherent solution is to extend the freeze on inter-State seat allocation for a century, until 2126,’ noted the committee’s recommendations NEWS ANALYSIS DMK’s delimitation stand: How it departs from the Justice Kurian Joseph Committee’s recommendations storyline 1 Congress-DMK sparring DMK president M.K.
+
+Stalin on Sunday (November 29, 2026) rejected overtures from Congress leader Rahul Gandhi on the Delimitation Bill, saying the DMK had always taken decisions keeping the interests of Tamil Nadu and its people foremost. His remarks triggered an exchange of criticism between leaders of the two parties.
+
+On Monday (November 30, 2026), the DMK criticised TNCC president Manickam Tagore over the delimitation row, accusing him of political opportunism, lacking the moral standing to advise the party and orchestrating a “betrayal” of the DMK-led alliance in favour of the ruling TVK. The controversy arose from Mr.
+
+Tagore’s post on X, in which he said anyone opposing the RSS’s political dominance was a “Kattabomman of the 21st century”, while those backing the RSS agenda were “Ettappans of the 21st century”. A day earlier, Mr. Stalin had said history would remember the DMK as “Kattabommans, not Ettappans” for supporting the Centre’s Delimitation Bill to safeguard Tamil Nadu’s interests.
+
+Mr. Tagore later used the same analogy to criticise the party. Akhilesh Yadav comments on the Bill During the debate, Samajwadi Party president Akhilesh Yadav accused the BJP-led government of using the women’s reservation proposal as a pretext to advance its delimitation agenda.
+
+While clarifying that his party was not opposed to delimitation, he questioned the government’s intentions. Mr. Yadav demanded 50% reservation for women in the additional Lok Sabha seats proposed under the delimitation exercise and questioned why the government had limited the quota to 33%.
+
+He also took a swipe at ally Congress over its handling of ties with the DMK, saying a true friend should point out mistakes rather than remain silent. Gogoi raises concerns over Assam delimitation exercise Congress deputy leader in the Lok Sabha Gaurav Gogoi questioned the government’s decision to undertake delimitation before completion of the Census, describing the proposed 50% increase in the strength of the House as arbitrary.
+
+Citing the 2022-23 delimitation exercise in Assam, Mr. Gogoi said villages had been divided between parliamentary constituencies, creating difficulties for residents seeking access to their Members of Parliament. He also alleged that the Election Commission had introduced population density as a criterion despite constitutional provisions requiring delimitation to be based on population ratios.
+
+Mr. Gogoi said the government’s intention appeared to be to complete delimitation ahead of the 2029 general election. He also questioned the link between women’s reservation and the delimitation process. Amit Shah on the Delimitation Commission Responding to Opposition criticism, Mr.
+
+Shah said the Bill would not interfere with the independent functioning of Parliament and asserted that the proposed Delimitation Commission would function autonomously. Rejecting allegations from Opposition parties, he told the Lok Sabha on Monday (November 30, 2026) that there was nothing unconstitutional about the Delimitation Bill.
+
+Mr. Shah also said the government would ensure that the proposed Delimitation Commission functioned with complete sanctity and independence, adding that there would be “zero bulldozing” by the government. Sunil Mane resigns from NCP (SP) Nationalist Congress Party (Sharadchandra Pawar) State general secretary and spokesperson Sunil Mane resigned from the party on Monday (November 30, 2026), citing its likely support for the Constitution Amendment Bill and the Delimitation Bill in the Lok Sabha.
+
+https://www.thehindu.com/news/national/maharashtra/ncpsp-spokesperson-sunil-mane-resigns-from-party/article71761122.ece Dissent has been growing within the NCP (SP) over its support for the Delimitation Bill tabled in Parliament. Mr. Mane praised Congress leader Rahul Gandhi and the Congress party for taking a stand on issues affecting marginalised sections and on the Special Intensive Revision (SIR).
+
+Non-BJP women MPs join Modi for lunch Prime Minister Narendra Modi on Monday hosted a lunch meeting with women MPs from the NDA as well as parties supporting the Constitution Amendment Bill. PM tells women MPs over lunch diplomacy that he built such a large Parliament ‘to do something’ https://www.thehindu.com/news/national/pm-tells-women-mps-over-lunch-diplomacy-that-he-built-such-a-large-parliament-to-do-something/article71761160.ece Among those present were DMK’s Kanimozhi Karunanidhi and T.
+
+Sumathy Thangapandian, NCP (SP)’s Supriya Sule, Shiromani Akali Dal’s Harsimrat Kaur Badal, along with several women MPs from the BJP. During the interaction, Mr. Modi discussed the growing drug menace in the country and the significance of women’s reservation in the Lok Sabha and State Assemblies.
+
+Opposition reaches out to individual MPs After the Opposition INDIA bloc’s attempt to convince DMK’s MK Stalin and NCP(SP)’s Sharad Pawar to oppose the Delimitation Bill, a report published in The Hindu says that the bloc is now reaching out to individual MPs, particularly among the dissident members of the Trinamool Congress, DMK and sections of NCP(SP).
+
+https://www.thehindu.com/news/national/delimitation-bill-opposition-reaches-out-to-individual-mps-after-setback/article71762202.ece Amit Shah on SC/ST representation after delimitation and seat increase Union Home Minister Amit Shah on November 30 urged that the representation of the Scheduled Castes and the Scheduled Tribes will not suffer because of the proposed delimitation and the increase in the number of seats in Lok Sabha and State Assemblies.
+
+https://www.thehindu.com/news/national/scst-representation-will-not-decrease-after-delimitation-and-seat-increase-shah-tells-lok-sabha/article71761937.ece “The SC/ST seats are at present determined on the basis of the 1971 population, and once seats are fixed on the basis of the 2011 Census, these sections will get even better representation,” Mr.
+
+Shah said. Parliament special session on delimitation: Follow LIVE updates on December 1, 2026 https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bill-parliament-debate-key-developments-on-day-1/article71761441.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Delimitation Bill Parliament debate: Key developments on Day 1.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 403,
+    title: `परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर`,
+    slug: `politics-breaking-report-57425-403-2026`,
+    original_title: `परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:01Z`,
+    updated_at: `2026-12-01T08:06:01Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/ck1wrl9z4qylo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-57425-403-2026.jpg`,
+    image_alt: `परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `केंद्र सरकार लोकसभा में परिसीमन और महिला आरक्षण लागू करने से जुड़ा संविधान संशोधन विधेयक लाई थी. लेकिन उसे पास कराने के लिए ज़रूरी वोट नहीं मिले. विधेयक के विरोध में दक्षिण भारत के कई दल थे, जिनमें डीएमके प्रमुख थी.`,
+    content: `केंद्र सरकार लोकसभा में परिसीमन और महिला आरक्षण लागू करने से जुड़ा संविधान संशोधन विधेयक लाई थी. लेकिन उसे पास कराने के लिए ज़रूरी वोट नहीं मिले. विधेयक के विरोध में दक्षिण भारत के कई दल थे, जिनमें डीएमके प्रमुख थी.
+
+लोकसभा में 528 सांसदों ने वोट दिया था. विधेयक के पक्ष में 298 और विरोध में 230 वोट पड़े.
+
+विधेयक पास कराने के लिए सरकार को 54 वोट और चाहिए थे. मोदी सरकार के कार्यकाल में यह पहली बार था जब कोई संविधान संशोधन विधेयक लोकसभा में पास नहीं हो पाया.
+
+7 महीने बाद, 30 नवंबर, 2026 को संसद के विशेष सत्र में मोदी सरकार एक बार फिर संविधान संशोधन विधेयक लेकर आई है.
+
+राजनीतिक विश्लेषकों का कहना है कि विपक्ष को ऐसा लग रहा था कि अप्रैल में विधेयक पास नहीं होने के बाद यह मामला आगे नहीं बढ़ेगा.
+
+लेकिन इन 7 महीनों में लोकसभा में दलों का गणित बदला है. डीएमके और एनसीपी (एसपी) के इस बार सरकार का साथ देने की संभावना है. वहीं, हेमंत सोरेन की पार्टी झारखंड मुक्ति मोर्चा का रुख़ अभी साफ़ नहीं है.
+
+इस बार लोकसभा में क़रीब 538 सांसदों के मतदान करने का अनुमान है. अगर इतने सांसद वोट देते हैं, तो विधेयक के पक्ष में क़रीब 360 वोट चाहिए होंगे. एनडीए के पास 321 सांसद हैं. इस गिनती में टीएमसी से अलग हुए सांसद भी शामिल हैं. अगर डीएमके, एनसीपी (एसपी) और वाईएसआर कांग्रेस विधेयक का समर्थन करती हैं, तो पक्ष में क़रीब 355 वोट पड़ सकते हैं. विरोध में पड़ने वाले वोटों का अनुमान क़रीब 174 है.
+
+### बीजेपी ने समर्थन जुटाने के लिए क्या किया?
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+राजनीतिक पत्रकार और विश्लेषक नीरजा चौधरी का कहना है कि पिछले 5-6 महीनों में बीजेपी कमज़ोर स्थिति में दिख रही थी और ऐसा लग रहा था कि उसका ग्राफ़ गिर रहा है.
+
+उनके मुताबिक़, 20 जुलाई को हुई पुलिस कार्रवाई (जंतर-मंतर के प्रदर्शनकारियों पर) के बाद अमित शाह संसद तो जा रहे थे, लेकिन सदन में नहीं दिख रहे थे. चौधरी का आकलन है कि इस दौरान भी शाह का ध्यान परिसीमन विधेयक पर था.
+
+20 जुलाई, 2026 को दिल्ली पुलिस ने कॉकरोच जनता पार्टी के 'संसद चलो' मार्च में शामिल प्रदर्शनकारियों को रोकने के लिए लाठियां चलाईं और आंसू गैस के गोले छोड़े. प्रदर्शनकारी नीट-यूजी का पर्चा लीक होने के बाद केंद्रीय शिक्षा मंत्री धर्मेंद्र प्रधान का इस्तीफ़ा मांग रहे थे. पुलिस कार्रवाई के बाद भी जंतर-मंतर पर धरना जारी रहा. तब विपक्ष ने इस कार्रवाई पर गृह मंत्री अमित शाह से सदन में बयान देने की मांग की थी.
+
+नीरजा चौधरी कहती हैं, "मोदी-शाह की जोड़ी अंदरखाने अपना नंबरगेम मज़बूत करने में लगी थी. लीडरशिप की डीएमके के साथ बैकडोर ट्रैक टू डिप्लोमेसी चल रही थी, उसके बाद जब कांग्रेस डीएमके को छोड़कर टीवीके के पास चली गई, तो डीएमके नाराज़ हो गई और बातचीत का दायरा कम होता गया. दूसरी तरफ़ बीजेपी ने शरद पवार से बातचीत जारी रखी. जब दोनों मान गए और बात पुख़्ता हो गई तब जाकर ये फ़ैसला हुआ है."
+
+17 अप्रैल: संविधान संशोधन विधेयक लोकसभा में पास नहीं हुआ. सरकार ज़रूरी संख्या से 54 वोट पीछे रह गई. उस वक़्त विपक्षी दल सदन में एकजुट दिखे थे.
+
+24 अप्रैल: आम आदमी पार्टी के राज्यसभा के 10 सांसदों में से 7 पार्टी छोड़कर बीजेपी में शामिल हो गए. विपक्ष के लिए यह पहला बड़ा झटका था. हालांकि, इसका लोकसभा के आंकड़ों पर कोई असर नहीं था. विपक्ष ने उस समय इस बदलाव को आगे के लिए एक संकेत के तौर पर नहीं देखा.
+
+25 मई: बीजेडी के राज्यसभा सांसद देबाशीश सामंत राय ने इस्तीफ़ा दिया. बाद में वह बीजेपी के टिकट पर राज्यसभा में लौटे.
+
+मई: पश्चिम बंगाल, असम, केरल और तमिलनाडु के विधानसभा चुनावों के नतीजे आए. इनमें कांग्रेस सिर्फ़ केरल में जीती. असम और पश्चिम बंगाल में बीजेपी ने चुनाव जीता. तमिलनाडु में कांग्रेस ने डीएमके के साथ मिलकर चुनाव लड़ा था, लेकिन नतीजों के बाद उसने डीएमके का साथ छोड़कर टीवीके को समर्थन दे दिया. डीएमके की नाराज़गी यहीं से शुरू हुई.
+
+जून: पश्चिम बंगाल में चुनाव हारने के बाद टीएमसी में टूट हुई. उसके 20 लोकसभा सांसद नई पार्टी एनसीपीआई में चले गए और एनडीए का हिस्सा बन गए.
+
+जून: उद्धव ठाकरे की शिवसेना में दूसरी बार टूट हुई. उसके 6 सांसद एकनाथ शिंदे की शिवसेना में शामिल हुए और एनडीए का हिस्सा बन गए.
+
+जून-जुलाई: टीएमसी के राज्यसभा सांसदों ने इस्तीफ़ा दिया. बाद में बीजेपी ने इन सीटों पर वापसी की.
+
+अगस्त से अक्तूबर: देश में कॉकरोच जनता पार्टी का आंदोलन हुआ. इसके बाद एसआईआर के विरोध में विपक्ष का आंदोलन तेज़ हुआ. कांग्रेस नेता राहुल गांधी ने दिल्ली में इन आंदोलनों का नेतृत्व किया. इस दौरान कांग्रेस की ओर से अपने पुराने सहयोगी डीएमके की नाराज़गी दूर करने की कोई पहल नहीं हुई.
+
+नवंबर के आख़िर में: मोदी सरकार ने संसद का विशेष सत्र बुलाने का एलान किया. अप्रैल में विधेयक के विरोध में एकजुट दिखे दलों के बीच अब मतभेद सामने आए. इनमें डीएमके और एनसीपी (एसपी) के रुख़ में बदलाव सबसे अहम था.
+
+नीरजा चौधरी के मुताबिक़, इस पूरी क़वायद का श्रेय बीजेपी सरकार को मिलेगा. उनका मानना है कि इससे यह संदेश जाएगा कि "नरेंद्र मोदी अभी अजेय हैं" और सरकार को लेकर लोगों में दिख रही थकान और सत्ता विरोधी भावना कम करने में मदद मिलेगी.
+
+चौधरी की नज़र में बीजेपी की रणनीति दूसरे दलों से सांसदों को अपने साथ लाने की थी.
+
+वह कहती हैं कि पश्चिम बंगाल का चुनाव जीतने के बाद बीजेपी पर आरोप लगा कि उसने टीएमसी में टूट कराई, तब सवाल उठा था कि राज्य में सत्ता मिलने के बाद भी उसे ऐसा करने की क्या ज़रूरत थी.
+
+उनके मुताबिक़, परिसीमन विधेयक पर समर्थन जुटाने की कोशिशों से अब उस फ़ैसले का मक़सद समझ आता है.
+
+### परिसीमन पर डीएमके का रुख़ कैसे बदला?
+
+सरकार के नए प्रस्ताव में सभी राज्यों की सीटें एक ही अनुपात में बढ़ाने की बात है. इस बदलाव के बाद डीएमके समेत दक्षिण भारत के दलों की उस आपत्ति का जवाब देने की कोशिश हुई है, जो लोकसभा में उनके प्रतिनिधित्व से जुड़ी थी.
+
+चुनावी विश्लेषक और वोटवाइब के संस्थापक अमिताभ तिवारी अप्रैल 2026 में विधेयक का पास नहीं होना, 12 साल में मोदी सरकार की सबसे बड़ी विधायी नाकामी मानते हैं.
+
+उनके मुताबिक़, इसके बाद सरकार के लिए विधेयक पास कराना प्रतिष्ठा का सवाल बन गया. दक्षिण भारत की पार्टियों की आपत्तियां इसमें सबसे बड़ी अड़चन थीं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ck1wrl9z4qylo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर`,
+    summary_hi: `केंद्र सरकार लोकसभा में परिसीमन और महिला आरक्षण लागू करने से जुड़ा संविधान संशोधन विधेयक लाई थी. लेकिन उसे पास कराने के लिए ज़रूरी वोट नहीं मिले. विधेयक के विरोध में दक्षिण भारत के कई दल थे, जिनमें डीएमके प्रमुख थी.`,
+    content_hi: `केंद्र सरकार लोकसभा में परिसीमन और महिला आरक्षण लागू करने से जुड़ा संविधान संशोधन विधेयक लाई थी. लेकिन उसे पास कराने के लिए ज़रूरी वोट नहीं मिले. विधेयक के विरोध में दक्षिण भारत के कई दल थे, जिनमें डीएमके प्रमुख थी.
+
+लोकसभा में 528 सांसदों ने वोट दिया था. विधेयक के पक्ष में 298 और विरोध में 230 वोट पड़े.
+
+विधेयक पास कराने के लिए सरकार को 54 वोट और चाहिए थे. मोदी सरकार के कार्यकाल में यह पहली बार था जब कोई संविधान संशोधन विधेयक लोकसभा में पास नहीं हो पाया.
+
+7 महीने बाद, 30 नवंबर, 2026 को संसद के विशेष सत्र में मोदी सरकार एक बार फिर संविधान संशोधन विधेयक लेकर आई है.
+
+राजनीतिक विश्लेषकों का कहना है कि विपक्ष को ऐसा लग रहा था कि अप्रैल में विधेयक पास नहीं होने के बाद यह मामला आगे नहीं बढ़ेगा.
+
+लेकिन इन 7 महीनों में लोकसभा में दलों का गणित बदला है. डीएमके और एनसीपी (एसपी) के इस बार सरकार का साथ देने की संभावना है. वहीं, हेमंत सोरेन की पार्टी झारखंड मुक्ति मोर्चा का रुख़ अभी साफ़ नहीं है.
+
+इस बार लोकसभा में क़रीब 538 सांसदों के मतदान करने का अनुमान है. अगर इतने सांसद वोट देते हैं, तो विधेयक के पक्ष में क़रीब 360 वोट चाहिए होंगे. एनडीए के पास 321 सांसद हैं. इस गिनती में टीएमसी से अलग हुए सांसद भी शामिल हैं. अगर डीएमके, एनसीपी (एसपी) और वाईएसआर कांग्रेस विधेयक का समर्थन करती हैं, तो पक्ष में क़रीब 355 वोट पड़ सकते हैं. विरोध में पड़ने वाले वोटों का अनुमान क़रीब 174 है.
+
+### बीजेपी ने समर्थन जुटाने के लिए क्या किया?
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+राजनीतिक पत्रकार और विश्लेषक नीरजा चौधरी का कहना है कि पिछले 5-6 महीनों में बीजेपी कमज़ोर स्थिति में दिख रही थी और ऐसा लग रहा था कि उसका ग्राफ़ गिर रहा है.
+
+उनके मुताबिक़, 20 जुलाई को हुई पुलिस कार्रवाई (जंतर-मंतर के प्रदर्शनकारियों पर) के बाद अमित शाह संसद तो जा रहे थे, लेकिन सदन में नहीं दिख रहे थे. चौधरी का आकलन है कि इस दौरान भी शाह का ध्यान परिसीमन विधेयक पर था.
+
+20 जुलाई, 2026 को दिल्ली पुलिस ने कॉकरोच जनता पार्टी के 'संसद चलो' मार्च में शामिल प्रदर्शनकारियों को रोकने के लिए लाठियां चलाईं और आंसू गैस के गोले छोड़े. प्रदर्शनकारी नीट-यूजी का पर्चा लीक होने के बाद केंद्रीय शिक्षा मंत्री धर्मेंद्र प्रधान का इस्तीफ़ा मांग रहे थे. पुलिस कार्रवाई के बाद भी जंतर-मंतर पर धरना जारी रहा. तब विपक्ष ने इस कार्रवाई पर गृह मंत्री अमित शाह से सदन में बयान देने की मांग की थी.
+
+नीरजा चौधरी कहती हैं, "मोदी-शाह की जोड़ी अंदरखाने अपना नंबरगेम मज़बूत करने में लगी थी. लीडरशिप की डीएमके के साथ बैकडोर ट्रैक टू डिप्लोमेसी चल रही थी, उसके बाद जब कांग्रेस डीएमके को छोड़कर टीवीके के पास चली गई, तो डीएमके नाराज़ हो गई और बातचीत का दायरा कम होता गया. दूसरी तरफ़ बीजेपी ने शरद पवार से बातचीत जारी रखी. जब दोनों मान गए और बात पुख़्ता हो गई तब जाकर ये फ़ैसला हुआ है."
+
+17 अप्रैल: संविधान संशोधन विधेयक लोकसभा में पास नहीं हुआ. सरकार ज़रूरी संख्या से 54 वोट पीछे रह गई. उस वक़्त विपक्षी दल सदन में एकजुट दिखे थे.
+
+24 अप्रैल: आम आदमी पार्टी के राज्यसभा के 10 सांसदों में से 7 पार्टी छोड़कर बीजेपी में शामिल हो गए. विपक्ष के लिए यह पहला बड़ा झटका था. हालांकि, इसका लोकसभा के आंकड़ों पर कोई असर नहीं था. विपक्ष ने उस समय इस बदलाव को आगे के लिए एक संकेत के तौर पर नहीं देखा.
+
+25 मई: बीजेडी के राज्यसभा सांसद देबाशीश सामंत राय ने इस्तीफ़ा दिया. बाद में वह बीजेपी के टिकट पर राज्यसभा में लौटे.
+
+मई: पश्चिम बंगाल, असम, केरल और तमिलनाडु के विधानसभा चुनावों के नतीजे आए. इनमें कांग्रेस सिर्फ़ केरल में जीती. असम और पश्चिम बंगाल में बीजेपी ने चुनाव जीता. तमिलनाडु में कांग्रेस ने डीएमके के साथ मिलकर चुनाव लड़ा था, लेकिन नतीजों के बाद उसने डीएमके का साथ छोड़कर टीवीके को समर्थन दे दिया. डीएमके की नाराज़गी यहीं से शुरू हुई.
+
+जून: पश्चिम बंगाल में चुनाव हारने के बाद टीएमसी में टूट हुई. उसके 20 लोकसभा सांसद नई पार्टी एनसीपीआई में चले गए और एनडीए का हिस्सा बन गए.
+
+जून: उद्धव ठाकरे की शिवसेना में दूसरी बार टूट हुई. उसके 6 सांसद एकनाथ शिंदे की शिवसेना में शामिल हुए और एनडीए का हिस्सा बन गए.
+
+जून-जुलाई: टीएमसी के राज्यसभा सांसदों ने इस्तीफ़ा दिया. बाद में बीजेपी ने इन सीटों पर वापसी की.
+
+अगस्त से अक्तूबर: देश में कॉकरोच जनता पार्टी का आंदोलन हुआ. इसके बाद एसआईआर के विरोध में विपक्ष का आंदोलन तेज़ हुआ. कांग्रेस नेता राहुल गांधी ने दिल्ली में इन आंदोलनों का नेतृत्व किया. इस दौरान कांग्रेस की ओर से अपने पुराने सहयोगी डीएमके की नाराज़गी दूर करने की कोई पहल नहीं हुई.
+
+नवंबर के आख़िर में: मोदी सरकार ने संसद का विशेष सत्र बुलाने का एलान किया. अप्रैल में विधेयक के विरोध में एकजुट दिखे दलों के बीच अब मतभेद सामने आए. इनमें डीएमके और एनसीपी (एसपी) के रुख़ में बदलाव सबसे अहम था.
+
+नीरजा चौधरी के मुताबिक़, इस पूरी क़वायद का श्रेय बीजेपी सरकार को मिलेगा. उनका मानना है कि इससे यह संदेश जाएगा कि "नरेंद्र मोदी अभी अजेय हैं" और सरकार को लेकर लोगों में दिख रही थकान और सत्ता विरोधी भावना कम करने में मदद मिलेगी.
+
+चौधरी की नज़र में बीजेपी की रणनीति दूसरे दलों से सांसदों को अपने साथ लाने की थी.
+
+वह कहती हैं कि पश्चिम बंगाल का चुनाव जीतने के बाद बीजेपी पर आरोप लगा कि उसने टीएमसी में टूट कराई, तब सवाल उठा था कि राज्य में सत्ता मिलने के बाद भी उसे ऐसा करने की क्या ज़रूरत थी.
+
+उनके मुताबिक़, परिसीमन विधेयक पर समर्थन जुटाने की कोशिशों से अब उस फ़ैसले का मक़सद समझ आता है.
+
+### परिसीमन पर डीएमके का रुख़ कैसे बदला?
+
+सरकार के नए प्रस्ताव में सभी राज्यों की सीटें एक ही अनुपात में बढ़ाने की बात है. इस बदलाव के बाद डीएमके समेत दक्षिण भारत के दलों की उस आपत्ति का जवाब देने की कोशिश हुई है, जो लोकसभा में उनके प्रतिनिधित्व से जुड़ी थी.
+
+चुनावी विश्लेषक और वोटवाइब के संस्थापक अमिताभ तिवारी अप्रैल 2026 में विधेयक का पास नहीं होना, 12 साल में मोदी सरकार की सबसे बड़ी विधायी नाकामी मानते हैं.
+
+उनके मुताबिक़, इसके बाद सरकार के लिए विधेयक पास कराना प्रतिष्ठा का सवाल बन गया. दक्षिण भारत की पार्टियों की आपत्तियां इसमें सबसे बड़ी अड़चन थीं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ck1wrl9z4qylo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 404,
+    title: `Why is market falling today? Sensex tanks over 600 pts, Nifty below 25,950. 5 major factors behind the sha - The Economic Times`,
+    slug: `why-is-market-falling-today-sensex-tanks-over-600-pts-nifty-below-2595-2026`,
+    original_title: `Why is market falling today? Sensex tanks over 600 pts, Nifty below 25,950. 5 major factors behind the sha - The Economic Times`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:04Z`,
+    updated_at: `2026-12-01T08:06:04Z`,
+    source_name: `The Economic Times`,
+    source_url: `https://m.economictimes.com/markets/stocks/news/why-is-market-falling-today-sensex-tanks-over-600-pts-nifty-below-25950-4-major-factors-behind-the-sharp-selloff/articleshow/136314754.cms`,
+    source_courtesy: `Source: The Economic Times`,
+    image_url: `/images/articles/why-is-market-falling-today-sensex-tanks-over-600-pts-nifty-below-2595-2026.jpg`,
+    image_alt: `Why is market falling today? Sensex tanks over 600 pts, Nifty below 25,950. 5 major factors behind the sha - The Economic Times`,
+    image_courtesy: `Image: The Economic Times (External Source Attribution)`,
+    image_photographer: `The Economic Times`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Benchmark indices Nifty and Sensex kickstarted December on a weak note after a fall in IT, bank, metal and pharma stocks dragged the frontline indices lower. The drop comes just a day after the two rallied over 2% to close November higher, `,
+    content: `Benchmark indices Nifty and Sensex kickstarted December on a weak note after a fall in IT, bank, metal and pharma stocks dragged the frontline indices lower. The drop comes just a day after the two rallied over 2% to close November higher, coinciding with the best monthly-gain since March 2020.At 01.24 AM, Sensex dropped over 600 points to drop below 84,400, while the Nifty slipped over 200 points to trade below the 25,900 mark.
+
+Axis Bank, IndiGo, Trent, Maruti Suzuki, and Kotak Mahindra Bank were the top gainers on the Sensex. Laggards on the index included Infosys, SBI, Tech Mahindra, HCL Tech, Sun Pharma, and NTPC, down up to 2%.Smallcap index bucked the weakness rising almost a percent while the Nifty Midcap 150 index traded in the red.Here are the factors that triggered today's sharp selloff:1) Profit booking The fall comes after a super surge on Monday where both indices rose over 2% and Nifty recorded its best month in 6 years.
+
+India’s stock market is closing in on its previous peaks, powered by FII reversal that has rapidly changed the tone of trading. The Nifty50 is now just a tad more than 1% below its all-time high of 26,373.20.FIIs, for which India was among the most shunned markets in the world, have now extended their buying streak to 5th consecutive week, with their net purchases in Indian equities now crossing ₹1.44 lakh crore in this month alone, the highest ever.2) RBI’s 50 bps surprise The Reserve Bank of India (RBI) could deliver a bigger-than-expected 50-basis-point (bps) interest rate hike at its December 4 monetary policy meeting, taking the benchmark repo rate to 6%, as rising food prices, higher core inflation and resilient economic growth strengthen the case for frontloaded monetary tightening, according to Nomura.The brokerage has revised its rate hike forecast from 25 bps to 50 bps, assigning a 60% probability to the larger increase.
+
+It expects a 5-1 vote split by the Monetary Policy Committee (MPC). The remaining 40% probability is assigned to a 25-bps hike, which is also the consensus expectation.Nomura's revised assessment reflects a sharp escalation in food prices in November, which it expects will push headline inflation above the RBI's 6% upper tolerance limit for at least two quarters.3) IT stocks crash After a strong end to November amid AI selloff, TCS, HCL Tech, Infosys, others dipped up to 3%, dragging the IT index lower by 1.5%.Nomura expects revenue growth in FY28F to outpace FY27F, which it believes has been a particularly challenging year for the Indian IT services sector due to multiple headwinds occurring simultaneously.These include AI-led deflation, estimated to have reduced revenue growth by around 3-4% year-on-year, macroeconomic uncertainty, elevated energy prices amid the Middle East conflict and subdued discretionary spending by clients.Based on its discussions with industry experts and companies, Nomura expects the revenue impact from AI-led deflation to begin easing over the next 2-3 quarters.
+
+Companies such as TCS, Infosys and Cognizant have indicated that most of their businesses have already experienced AI-led deflation and that its pace is no longer accelerating. At the same time, AI projects are continuing to expand, moving beyond experimental stages towards large-scale enterprise adoption.4) Oil gains again Oil prices edged higher on Tuesday, kickstarting the month on a strong note, as renewed attacks on shipping in the Strait of Hormuz outweighed optimism stemming from improving crude supply.Yemen's Iran-aligned Houthis have intensified attacks on Saudi energy infrastructure in recent weeks.
+
+The group has claimed responsibility for strikes on Jeddah port, gas facilities in Saudi Arabia's Eastern Province and, most recently, a gas facility in Khamis Mushait. Saudi authorities said the latest incident resulted in a limited fire but did not disrupt operations.Iran's Revolutionary Guards said on Thursday that two tankers had exploded and caught fire after striking sea mines north of Oman's Khasab port while attempting to navigate the Strait of Hormuz through an unauthorised route.5) US Fed meet next week Markets are pricing in a 94% chance of a 25-basis-point hike at the Fed's policy meeting next week, and a 6% probability of a larger 50-basis-point hike, according to the CME FedWatch Tool.“A hawkish commentary by the Fed on December 9th can push up the bond yields and the dollar index further up, thereby impacting equity markets,” V K Vijayakumar of Geojit Investments said.Disclaimer: This article has been written by Veer Sharma, who is not a SEBI-registered Research Analyst or an Investment Adviser.
+
+Veer Sharma and his/her ‘relative(s)’ (as defined under Section 2(77) of the Companies Act, 2013) do not hold any financial interest in the companies mentioned in this article as of the date of publication. The views/recommendations mentioned in this article, wherever applicable, are those of the respective SEBI-registered Research Analyst/brokerage and have been reproduced/reported with due attribution.
+
+They should not be construed as the views or recommendations of The Economic Times Digital or the journalist. Readers are advised to consider the original research report and make their investment decisions based on their own assessment. Brokerage disclaimers here
+
+---
+
+**Original Source:** [The Economic Times](https://m.economictimes.com/markets/stocks/news/why-is-market-falling-today-sensex-tanks-over-600-pts-nifty-below-25950-4-major-factors-behind-the-sharp-selloff/articleshow/136314754.cms)`,
+    title_en: `Why is market falling today? Sensex tanks over 600 pts, Nifty below 25,950. 5 major factors behind the sha - The Economic Times`,
+    summary_en: `Benchmark indices Nifty and Sensex kickstarted December on a weak note after a fall in IT, bank, metal and pharma stocks dragged the frontline indices lower. The drop comes just a day after the two rallied over 2% to close November higher, `,
+    content_en: `Benchmark indices Nifty and Sensex kickstarted December on a weak note after a fall in IT, bank, metal and pharma stocks dragged the frontline indices lower. The drop comes just a day after the two rallied over 2% to close November higher, coinciding with the best monthly-gain since March 2020.At 01.24 AM, Sensex dropped over 600 points to drop below 84,400, while the Nifty slipped over 200 points to trade below the 25,900 mark.
+
+Axis Bank, IndiGo, Trent, Maruti Suzuki, and Kotak Mahindra Bank were the top gainers on the Sensex. Laggards on the index included Infosys, SBI, Tech Mahindra, HCL Tech, Sun Pharma, and NTPC, down up to 2%.Smallcap index bucked the weakness rising almost a percent while the Nifty Midcap 150 index traded in the red.Here are the factors that triggered today's sharp selloff:1) Profit booking The fall comes after a super surge on Monday where both indices rose over 2% and Nifty recorded its best month in 6 years.
+
+India’s stock market is closing in on its previous peaks, powered by FII reversal that has rapidly changed the tone of trading. The Nifty50 is now just a tad more than 1% below its all-time high of 26,373.20.FIIs, for which India was among the most shunned markets in the world, have now extended their buying streak to 5th consecutive week, with their net purchases in Indian equities now crossing ₹1.44 lakh crore in this month alone, the highest ever.2) RBI’s 50 bps surprise The Reserve Bank of India (RBI) could deliver a bigger-than-expected 50-basis-point (bps) interest rate hike at its December 4 monetary policy meeting, taking the benchmark repo rate to 6%, as rising food prices, higher core inflation and resilient economic growth strengthen the case for frontloaded monetary tightening, according to Nomura.The brokerage has revised its rate hike forecast from 25 bps to 50 bps, assigning a 60% probability to the larger increase.
+
+It expects a 5-1 vote split by the Monetary Policy Committee (MPC). The remaining 40% probability is assigned to a 25-bps hike, which is also the consensus expectation.Nomura's revised assessment reflects a sharp escalation in food prices in November, which it expects will push headline inflation above the RBI's 6% upper tolerance limit for at least two quarters.3) IT stocks crash After a strong end to November amid AI selloff, TCS, HCL Tech, Infosys, others dipped up to 3%, dragging the IT index lower by 1.5%.Nomura expects revenue growth in FY28F to outpace FY27F, which it believes has been a particularly challenging year for the Indian IT services sector due to multiple headwinds occurring simultaneously.These include AI-led deflation, estimated to have reduced revenue growth by around 3-4% year-on-year, macroeconomic uncertainty, elevated energy prices amid the Middle East conflict and subdued discretionary spending by clients.Based on its discussions with industry experts and companies, Nomura expects the revenue impact from AI-led deflation to begin easing over the next 2-3 quarters.
+
+Companies such as TCS, Infosys and Cognizant have indicated that most of their businesses have already experienced AI-led deflation and that its pace is no longer accelerating. At the same time, AI projects are continuing to expand, moving beyond experimental stages towards large-scale enterprise adoption.4) Oil gains again Oil prices edged higher on Tuesday, kickstarting the month on a strong note, as renewed attacks on shipping in the Strait of Hormuz outweighed optimism stemming from improving crude supply.Yemen's Iran-aligned Houthis have intensified attacks on Saudi energy infrastructure in recent weeks.
+
+The group has claimed responsibility for strikes on Jeddah port, gas facilities in Saudi Arabia's Eastern Province and, most recently, a gas facility in Khamis Mushait. Saudi authorities said the latest incident resulted in a limited fire but did not disrupt operations.Iran's Revolutionary Guards said on Thursday that two tankers had exploded and caught fire after striking sea mines north of Oman's Khasab port while attempting to navigate the Strait of Hormuz through an unauthorised route.5) US Fed meet next week Markets are pricing in a 94% chance of a 25-basis-point hike at the Fed's policy meeting next week, and a 6% probability of a larger 50-basis-point hike, according to the CME FedWatch Tool.“A hawkish commentary by the Fed on December 9th can push up the bond yields and the dollar index further up, thereby impacting equity markets,” V K Vijayakumar of Geojit Investments said.Disclaimer: This article has been written by Veer Sharma, who is not a SEBI-registered Research Analyst or an Investment Adviser.
+
+Veer Sharma and his/her ‘relative(s)’ (as defined under Section 2(77) of the Companies Act, 2013) do not hold any financial interest in the companies mentioned in this article as of the date of publication. The views/recommendations mentioned in this article, wherever applicable, are those of the respective SEBI-registered Research Analyst/brokerage and have been reproduced/reported with due attribution.
+
+They should not be construed as the views or recommendations of The Economic Times Digital or the journalist. Readers are advised to consider the original research report and make their investment decisions based on their own assessment. Brokerage disclaimers here
+
+---
+
+**Original Source:** [The Economic Times](https://m.economictimes.com/markets/stocks/news/why-is-market-falling-today-sensex-tanks-over-600-pts-nifty-below-25950-4-major-factors-behind-the-sharp-selloff/articleshow/136314754.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Economic Times.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Why is market falling today? Sensex tanks over 600 pts, Nifty below 25,950. 5 major factors behind the sha - The Economic Times.`,
+    primary_source: `The Economic Times`,
+  },
+  {
+    id: 405,
+    title: `गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak`,
+    slug: `markets-breaking-report-12465-405-2026`,
+    original_title: `गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:09Z`,
+    updated_at: `2026-12-01T08:06:09Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/opinion-analysis-/story/gold-price-fall-raises-risk-for-loan-sector-rbi-monitoring-ntc-dhrj-dskc-2709905-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं. दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखि`,
+    content: `सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं. दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखिम बढ़ जाता है. और पढ़ेंशादियों का सीजन है और सोने की कीमतों में गिरावट का भी.
+
+ऐसे में यह गिरावट उन परिवारों के लिए राहत की खबर हो सकती है, जिनके घरों में शादी की तैयारियां चल रही हैं. सबसे बड़ी बात कि हमारे देश में शादी-ब्याह के दौरान सोना खरीदना सिर्फ शौक या निवेश का मामला नहीं, बल्कि सामाजिक और पारिवारिक जरूरत भी मानी जाती है. ऐसे में सोने की कीमत घटने का सबसे सीधा फायदा उन लोगों के लिए है, जिन्हें गहने खरीदने हैं.जनवरी के बाद से ही सोने और चांदी की कीमतों में रिकॉर्डतोड़ गिरावट देखने को मिली है.
+
+मल्टी कमोडिटी एक्सचेंज (MCX) के मुताबिक, 10 महीने से ज्‍यादा वक्‍त में फ्यूचर सोना अपने हाई से करीब 72000 रुपये प्रति 10 ग्राम सस्‍ता हो चुका है. तकनीकी तौर पर देखें तो सोना शायद ही कभी इतनी तेजी से गिरा होगा. अमेरिकी और ग्लोबल मार्केट की गतिविधियों पर नजर रखने वाला चर्चित प्लेटफॉर्म द कोबेइसी लेटर (The Kobeissi Letter) के डाटा को मानें तो सोना ओवरसोल्‍ड हो चुका है यानी बहुत ज्‍यादा गिर चुका है.
+
+सोने की कीमत अपने 200 दिन के मूविंग एवरेज से 20% नीचे कारोबार कर रही है, जो जून 2013 के बाद से सबसे बड़ी गिरावट को दिखाता है. इसका मतलब है कि सोने में 13 साल की सबसे बड़ी गिरावट आई है. हाल के हफ्तों में यह गिरावट और तेज हुई है. इसकी एक वजह अमेरिकी फेडरल रिजर्व की ओर से ब्याज दरों को लेकर सख्त रुख अपनाने की आशंका है.
+
+Advertisement        आमतौर पर किसी भी चीज की कीमतों में गिरावट उपभोक्ताओं के लिए राहत की ही बात मानी जाती है. लेकिन सोना के मामले में जैसा दिख रहा है, वैसा है नहीं. इसका असर बैंकिंग सिस्टम से लेकर हमारी अर्थव्यवस्था पर देखने को मिल सकता है. मसला यह है कि सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं.
+
+दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखिम बढ़ जाता है.सोने की कीमत घटने का सीधा असर गोल्ड लोन लेने वालों पर भी पड़ सकता है. मान लीजिए किसी व्यक्ति ने 10 लाख रुपये का सोना गिरवी रखकर 8 लाख रुपये का कर्ज लिया.
+
+अगर सोने की कीमत काफी गिरती है, तो गिरवी रखे सोने का मूल्य कर्ज की तुलना में कम हो जाएगा. ऐसे में कर्ज देने वाले बैंक या वित्तीय कंपनियां अतिरिक्त सोना गिरवी रखने या कर्ज का कुछ हिस्सा चुकाने के लिए कह सकता है. अगर कीमतों में गिरावट लंबे समय तक जारी रहती है तो कर्ज की किस्तें चुकाने में चूक के मामले बढ़ सकते हैं.
+
+इससे वित्तीय कंपनियों को नुकसान उठाना पड़ सकता है. Advertisement        RBI क्या कदम उठा रहा हैदूसरी बड़ी बात यह कि बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFC) को गिरवी रखे सोने के मूल्य का अधिकतम 85 फीसदी तक कर्ज देने की इजाजत है. इस स्थिति को देखते हुए रिजर्व बैंक ऑफ इंडिया (RBI) ने गोल्ड लोन देने वाले बैंकों और वित्तीय कंपनियों की निगरानी बढ़ा दी है.
+
+आरबीआई यह जांच कर रहा है कि सोने की मौजूदा कीमत के मुकाबले कर्ज की रकम तय सीमा के भीतर है या नहीं. ब्लूमबर्ग की रिपोर्ट के मुताबिक, भारत का गोल्ड लोन बाजार करीब 23 लाख करोड़ रुपये का हो चुका है. हालांकि, सितंबर तक गोल्ड लोन का हिस्सा भारत के कुल बैंक कर्ज में करीब 2.5 फीसदी ही था.
+
+इसलिए फिलहाल इससे पूरी बैंकिंग व्यवस्था पर बड़े जोखिम की आशंका सीमित है. फिर भी आने वाली कुछ तिमाहियों तक गोल्ड लोन देने वाली कंपनियों के सामने भुगतान संबंधी दबाव बने रहने की आशंका है. ऐसे में रिजर्व बैंक ऑफ इंडिया ने एहतियातन पूरे मामले को रेगुलेट करने के लिए अपनी निगरानी बढ़ी दी है.सोने की कीमतों में आई ताजा गिरावट ने निवेशकों को भी चौंका दिया है.
+
+जनवरी 2026 में रिकॉर्ड ऊंचाई छूने के बाद सोना करीब 28 फीसदी तक टूट चुका है. सोने के इतिहास पर नजर डालें तो यह गिरावट कोई बिल्कुल नई घटना नहीं है. इससे पहले भी जब सोने की कीमतें तेजी से बढ़ी हैं, उसके बाद उनमें बड़ी गिरावट देखने को मिली है. यहां एक बात यह भी ध्यान देने वाली है कि इंटरनेशनल मार्केट में सोने की कीमतों में आई गिरावट का पूरा असर भारतीय खरीदारों तक नहीं पहुंचा है.
+
+इसकी पहली वजह यह है कि केंद्र सरकार ने इसी साल मई में सोने पर आयात शुल्क 6 फीसदी से बढ़ाकर 15 फीसदी कर दिया. इससे विदेश से आने वाला सोना महंगा हो गया. Advertisement        इंटरनेशनल मार्केट में कीमतें गिरने के बावजूद घरेलू बाजार में सोने की कीमतों को सहारा मिला. दूसरी वजह रुपये की कमजोरी रही.
+
+दरअसल, इंटरनेशनल मार्केट में सोने का कारोबार डॉलर में होता है. ऐसे में जब रुपया डॉलर के मुकाबले कमजोर होता है तो भारत के लिए सोने का आयात महंगा हो जाता है. इससे वैश्विक बाजार में सोने की कीमत घटने का पूरा फायदा भारतीय ग्राहकों को नहीं मिल पाता. इस पूरे मामले का लब्बोलुआब यह है कि कीमतों में आई गिरावट यह बताती है कि सोना हमेशा एकतरफा मुनाफा देने वाला निवेश नहीं है.
+
+इसमें भी तेजी के बाद बड़ी गिरावट आ सकती है. इसलिए सिर्फ कीमतों में तेजी देखकर निवेश करना जोखिम भरा हो सकता है. हालांकि, यह भी सच है कि कीमतों में गिरावट या उछाल भी स्थायी नहीं है. ठीक उसी तरह जैसे &#039;ग्रहण&#039; भी कुछ समय के लिए ही होता है. फिर सब सामान्य. गोल्ड के मामले में भी यही बात कही जा सकती है.
+
+---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/opinion-analysis-/story/gold-price-fall-raises-risk-for-loan-sector-rbi-monitoring-ntc-dhrj-dskc-2709905-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak`,
+    summary_hi: `सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं. दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखि`,
+    content_hi: `सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं. दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखिम बढ़ जाता है. और पढ़ेंशादियों का सीजन है और सोने की कीमतों में गिरावट का भी.
+
+ऐसे में यह गिरावट उन परिवारों के लिए राहत की खबर हो सकती है, जिनके घरों में शादी की तैयारियां चल रही हैं. सबसे बड़ी बात कि हमारे देश में शादी-ब्याह के दौरान सोना खरीदना सिर्फ शौक या निवेश का मामला नहीं, बल्कि सामाजिक और पारिवारिक जरूरत भी मानी जाती है. ऐसे में सोने की कीमत घटने का सबसे सीधा फायदा उन लोगों के लिए है, जिन्हें गहने खरीदने हैं.जनवरी के बाद से ही सोने और चांदी की कीमतों में रिकॉर्डतोड़ गिरावट देखने को मिली है.
+
+मल्टी कमोडिटी एक्सचेंज (MCX) के मुताबिक, 10 महीने से ज्‍यादा वक्‍त में फ्यूचर सोना अपने हाई से करीब 72000 रुपये प्रति 10 ग्राम सस्‍ता हो चुका है. तकनीकी तौर पर देखें तो सोना शायद ही कभी इतनी तेजी से गिरा होगा. अमेरिकी और ग्लोबल मार्केट की गतिविधियों पर नजर रखने वाला चर्चित प्लेटफॉर्म द कोबेइसी लेटर (The Kobeissi Letter) के डाटा को मानें तो सोना ओवरसोल्‍ड हो चुका है यानी बहुत ज्‍यादा गिर चुका है.
+
+सोने की कीमत अपने 200 दिन के मूविंग एवरेज से 20% नीचे कारोबार कर रही है, जो जून 2013 के बाद से सबसे बड़ी गिरावट को दिखाता है. इसका मतलब है कि सोने में 13 साल की सबसे बड़ी गिरावट आई है. हाल के हफ्तों में यह गिरावट और तेज हुई है. इसकी एक वजह अमेरिकी फेडरल रिजर्व की ओर से ब्याज दरों को लेकर सख्त रुख अपनाने की आशंका है.
+
+Advertisement        आमतौर पर किसी भी चीज की कीमतों में गिरावट उपभोक्ताओं के लिए राहत की ही बात मानी जाती है. लेकिन सोना के मामले में जैसा दिख रहा है, वैसा है नहीं. इसका असर बैंकिंग सिस्टम से लेकर हमारी अर्थव्यवस्था पर देखने को मिल सकता है. मसला यह है कि सोने की कीमतों में तेज गिरावट ने गोल्ड लोन यानी सोने के बदले मिलने वाले कर्ज के कारोबार की मुश्किलें बढ़ा दी हैं.
+
+दरअसल, सोने की कीमत घटने से कर्ज के बदले गिरवी रखी संपत्ति का मूल्य भी कम हो जाता है. इससे कर्ज देने वाली संस्थाओं के लिए जोखिम बढ़ जाता है.सोने की कीमत घटने का सीधा असर गोल्ड लोन लेने वालों पर भी पड़ सकता है. मान लीजिए किसी व्यक्ति ने 10 लाख रुपये का सोना गिरवी रखकर 8 लाख रुपये का कर्ज लिया.
+
+अगर सोने की कीमत काफी गिरती है, तो गिरवी रखे सोने का मूल्य कर्ज की तुलना में कम हो जाएगा. ऐसे में कर्ज देने वाले बैंक या वित्तीय कंपनियां अतिरिक्त सोना गिरवी रखने या कर्ज का कुछ हिस्सा चुकाने के लिए कह सकता है. अगर कीमतों में गिरावट लंबे समय तक जारी रहती है तो कर्ज की किस्तें चुकाने में चूक के मामले बढ़ सकते हैं.
+
+इससे वित्तीय कंपनियों को नुकसान उठाना पड़ सकता है. Advertisement        RBI क्या कदम उठा रहा हैदूसरी बड़ी बात यह कि बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFC) को गिरवी रखे सोने के मूल्य का अधिकतम 85 फीसदी तक कर्ज देने की इजाजत है. इस स्थिति को देखते हुए रिजर्व बैंक ऑफ इंडिया (RBI) ने गोल्ड लोन देने वाले बैंकों और वित्तीय कंपनियों की निगरानी बढ़ा दी है.
+
+आरबीआई यह जांच कर रहा है कि सोने की मौजूदा कीमत के मुकाबले कर्ज की रकम तय सीमा के भीतर है या नहीं. ब्लूमबर्ग की रिपोर्ट के मुताबिक, भारत का गोल्ड लोन बाजार करीब 23 लाख करोड़ रुपये का हो चुका है. हालांकि, सितंबर तक गोल्ड लोन का हिस्सा भारत के कुल बैंक कर्ज में करीब 2.5 फीसदी ही था.
+
+इसलिए फिलहाल इससे पूरी बैंकिंग व्यवस्था पर बड़े जोखिम की आशंका सीमित है. फिर भी आने वाली कुछ तिमाहियों तक गोल्ड लोन देने वाली कंपनियों के सामने भुगतान संबंधी दबाव बने रहने की आशंका है. ऐसे में रिजर्व बैंक ऑफ इंडिया ने एहतियातन पूरे मामले को रेगुलेट करने के लिए अपनी निगरानी बढ़ी दी है.सोने की कीमतों में आई ताजा गिरावट ने निवेशकों को भी चौंका दिया है.
+
+जनवरी 2026 में रिकॉर्ड ऊंचाई छूने के बाद सोना करीब 28 फीसदी तक टूट चुका है. सोने के इतिहास पर नजर डालें तो यह गिरावट कोई बिल्कुल नई घटना नहीं है. इससे पहले भी जब सोने की कीमतें तेजी से बढ़ी हैं, उसके बाद उनमें बड़ी गिरावट देखने को मिली है. यहां एक बात यह भी ध्यान देने वाली है कि इंटरनेशनल मार्केट में सोने की कीमतों में आई गिरावट का पूरा असर भारतीय खरीदारों तक नहीं पहुंचा है.
+
+इसकी पहली वजह यह है कि केंद्र सरकार ने इसी साल मई में सोने पर आयात शुल्क 6 फीसदी से बढ़ाकर 15 फीसदी कर दिया. इससे विदेश से आने वाला सोना महंगा हो गया. Advertisement        इंटरनेशनल मार्केट में कीमतें गिरने के बावजूद घरेलू बाजार में सोने की कीमतों को सहारा मिला. दूसरी वजह रुपये की कमजोरी रही.
+
+दरअसल, इंटरनेशनल मार्केट में सोने का कारोबार डॉलर में होता है. ऐसे में जब रुपया डॉलर के मुकाबले कमजोर होता है तो भारत के लिए सोने का आयात महंगा हो जाता है. इससे वैश्विक बाजार में सोने की कीमत घटने का पूरा फायदा भारतीय ग्राहकों को नहीं मिल पाता. इस पूरे मामले का लब्बोलुआब यह है कि कीमतों में आई गिरावट यह बताती है कि सोना हमेशा एकतरफा मुनाफा देने वाला निवेश नहीं है.
+
+इसमें भी तेजी के बाद बड़ी गिरावट आ सकती है. इसलिए सिर्फ कीमतों में तेजी देखकर निवेश करना जोखिम भरा हो सकता है. हालांकि, यह भी सच है कि कीमतों में गिरावट या उछाल भी स्थायी नहीं है. ठीक उसी तरह जैसे &#039;ग्रहण&#039; भी कुछ समय के लिए ही होता है. फिर सब सामान्य. गोल्ड के मामले में भी यही बात कही जा सकती है.
+
+---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/opinion-analysis-/story/gold-price-fall-raises-risk-for-loan-sector-rbi-monitoring-ntc-dhrj-dskc-2709905-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गोल्ड पर 'ग्रहण': सोने की कीमतों में गिरावट से लोन पर कितना संकट - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 406,
+    title: `CoinGlass Tells iPhone Users Pop-Up Warning Is Routine iOS Patch Nudge, Not a Breach - BigGo Finance`,
+    slug: `coinglass-tells-iphone-users-pop-up-warning-is-routine-ios-patch-nudge-2026`,
+    original_title: `CoinGlass Tells iPhone Users Pop-Up Warning Is Routine iOS Patch Nudge, Not a Breach - BigGo Finance`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:12Z`,
+    updated_at: `2026-12-01T08:06:12Z`,
+    source_name: `BigGo Finance`,
+    source_url: `https://finance.biggo.com/news/f514aa0a-23b6-4b1e-a267-33fe6d95a654`,
+    source_courtesy: `Source: BigGo Finance`,
+    image_url: `/images/articles/coinglass-tells-iphone-users-pop-up-warning-is-routine-ios-patch-nudge-2026.webp`,
+    image_alt: `CoinGlass Tells iPhone Users Pop-Up Warning Is Routine iOS Patch Nudge, Not a Breach - BigGo Finance`,
+    image_courtesy: `Image: BigGo Finance (External Source Attribution)`,
+    image_photographer: `BigGo Finance`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `CoinGlass moved to calm iPhone users after a security notification surfaced inside its app, saying the message reflects unpatched iOS vulnerabilities on the device rather than any compromise of user accounts or holdings.`,
+    content: `CoinGlass moved to calm iPhone users after a security notification surfaced inside its app, saying the message reflects unpatched iOS vulnerabilities on the device rather than any compromise of user accounts or holdings.
+
+The market-data platform said the pop-up is a routine reminder tied to Apple's latest iOS security releases. Users who prefer not to install the update right away can acknowledge the alert and tap "Proceed Anyway" to keep using the app, according to the company.
+
+"The notification is a routine reminder to install Apple's most recent iOS security updates, without any implication of accounts or devices being at risk," CoinGlass said.
+
+The clarification follows a broader wave of similar warnings across crypto applications. Changpeng Zhao, founder of Binance, said in a November 28 post that a security notice will appear in most applications and internet services across the Binance ecosystem when an iPhone is running a known vulnerable iOS version. He identified the affected range as iOS 18.4 through 18.7.
+
+CoinGlass operates within the CoinMarketCap ecosystem and is known for short-term market data and derivatives metrics. It said normal functionality resumes once the alert is dismissed.
+
+The warnings trace back to exploit tooling documented by Google's Threat Intelligence Group in March 2026. Two frameworks, Coruna and DarkSword, were flagged for their ability to compromise vulnerable devices.
+
+Note: Version ranges as documented by Google's Threat Intelligence Group.
+
+Telegram also began alerting users on outdated iOS versions on November 27, according to founder Pavel Durov. The next day, Zhao pointed to warnings extending across Binance-linked products including Trust Wallet, PancakeSwap and Binance Wallet.
+
+The risk differs from conventional phishing. Operating-system exploits can compromise a device through malicious web content, meaning a user may never hand over credentials knowingly. Trust Wallet said in a November 6 advisory that such threats could expose crypto recovery phrases stored on vulnerable devices, including phrases saved in screenshots, photos or notes. Anyone holding a seed phrase can control the associated assets without ever opening the original wallet app.
+
+Crypto assets live on blockchains, not on handsets; wallet software merely manages the credentials that authorize transactions. Encryption, biometric locks and transaction alerts raise the bar but cannot fully offset a compromised operating system, and even hardware wallets offer limited cover when recovery credentials sit on a connected device.
+
+Apple has already patched the vulnerabilities behind the documented attacks, stating that devices running appropriately updated software are protected. The company recommends installing the newest iOS build available and avoiding storage of recovery phrases in digital photos or notes, and suggests Lockdown Mode where an immediate update is not possible.
+
+The industry guidance is consistent: these alerts are preventive notices, not evidence that Telegram, Binance or CoinGlass suffered a breach. For investors, the practical takeaway is that wallet security now hinges as much on device hygiene as on the apps themselves. A user who suspects a seed phrase has been exposed should treat it as a full wallet compromise, since a software update cannot undo a theft that has already occurred.
+
+CoinGlass said its notice was intended only to prompt users to patch, and that the app remains fully usable in the meantime.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/f514aa0a-23b6-4b1e-a267-33fe6d95a654)`,
+    title_en: `CoinGlass Tells iPhone Users Pop-Up Warning Is Routine iOS Patch Nudge, Not a Breach - BigGo Finance`,
+    summary_en: `CoinGlass moved to calm iPhone users after a security notification surfaced inside its app, saying the message reflects unpatched iOS vulnerabilities on the device rather than any compromise of user accounts or holdings.`,
+    content_en: `CoinGlass moved to calm iPhone users after a security notification surfaced inside its app, saying the message reflects unpatched iOS vulnerabilities on the device rather than any compromise of user accounts or holdings.
+
+The market-data platform said the pop-up is a routine reminder tied to Apple's latest iOS security releases. Users who prefer not to install the update right away can acknowledge the alert and tap "Proceed Anyway" to keep using the app, according to the company.
+
+"The notification is a routine reminder to install Apple's most recent iOS security updates, without any implication of accounts or devices being at risk," CoinGlass said.
+
+The clarification follows a broader wave of similar warnings across crypto applications. Changpeng Zhao, founder of Binance, said in a November 28 post that a security notice will appear in most applications and internet services across the Binance ecosystem when an iPhone is running a known vulnerable iOS version. He identified the affected range as iOS 18.4 through 18.7.
+
+CoinGlass operates within the CoinMarketCap ecosystem and is known for short-term market data and derivatives metrics. It said normal functionality resumes once the alert is dismissed.
+
+The warnings trace back to exploit tooling documented by Google's Threat Intelligence Group in March 2026. Two frameworks, Coruna and DarkSword, were flagged for their ability to compromise vulnerable devices.
+
+Note: Version ranges as documented by Google's Threat Intelligence Group.
+
+Telegram also began alerting users on outdated iOS versions on November 27, according to founder Pavel Durov. The next day, Zhao pointed to warnings extending across Binance-linked products including Trust Wallet, PancakeSwap and Binance Wallet.
+
+The risk differs from conventional phishing. Operating-system exploits can compromise a device through malicious web content, meaning a user may never hand over credentials knowingly. Trust Wallet said in a November 6 advisory that such threats could expose crypto recovery phrases stored on vulnerable devices, including phrases saved in screenshots, photos or notes. Anyone holding a seed phrase can control the associated assets without ever opening the original wallet app.
+
+Crypto assets live on blockchains, not on handsets; wallet software merely manages the credentials that authorize transactions. Encryption, biometric locks and transaction alerts raise the bar but cannot fully offset a compromised operating system, and even hardware wallets offer limited cover when recovery credentials sit on a connected device.
+
+Apple has already patched the vulnerabilities behind the documented attacks, stating that devices running appropriately updated software are protected. The company recommends installing the newest iOS build available and avoiding storage of recovery phrases in digital photos or notes, and suggests Lockdown Mode where an immediate update is not possible.
+
+The industry guidance is consistent: these alerts are preventive notices, not evidence that Telegram, Binance or CoinGlass suffered a breach. For investors, the practical takeaway is that wallet security now hinges as much on device hygiene as on the apps themselves. A user who suspects a seed phrase has been exposed should treat it as a full wallet compromise, since a software update cannot undo a theft that has already occurred.
+
+CoinGlass said its notice was intended only to prompt users to patch, and that the app remains fully usable in the meantime.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/f514aa0a-23b6-4b1e-a267-33fe6d95a654)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BigGo Finance.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for CoinGlass Tells iPhone Users Pop-Up Warning Is Routine iOS Patch Nudge, Not a Breach - BigGo Finance.`,
+    primary_source: `BigGo Finance`,
+  },
+  {
+    id: 407,
+    title: `iPhone 17 Pro Discount: ₹1.34 लाख वाला फोन अब ₹80 हजार से कम में! जानिए कैसे मिलेगा यह ऑफर - AajTak`,
+    slug: `iphone-17-pro-discount-134-80-aajtak-2026`,
+    original_title: `iPhone 17 Pro Discount: ₹1.34 लाख वाला फोन अब ₹80 हजार से कम में! जानिए कैसे मिलेगा यह ऑफर - AajTak`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:18Z`,
+    updated_at: `2026-12-01T08:06:18Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/technology/tech-deals-/story/iphone-17-pro-under-80000-flipkart-exchange-bank-offer-ttecm-dskc-2711470-2026-12-01`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0e77b99f984-iphone-17-pro-17-pro-max-prices-slashed-294607831.jpg`,
+    image_alt: `iPhone 17 Pro Discount: ₹1.34 लाख वाला फोन अब ₹80 हजार से कम में! जानिए कैसे मिलेगा यह ऑफर - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Apple का Pro iPhone खरीदना चाहते हैं, लेकिन इसकी कीमत देखकर हर बार अपना इरादा बदल देते हैं? ये ऑफर आपके लिए बेहतरन हो सकता है. यह फोन अब Flipkart पर कुछ खास ऑफर्स के साथ 80 हजार रुपये से कम की इफेक्टिव कीमत पर मिल रहा है. जिस iPhone 17 Pro `,
+    content: `Apple का Pro iPhone खरीदना चाहते हैं, लेकिन इसकी कीमत देखकर हर बार अपना इरादा बदल देते हैं? ये ऑफर आपके लिए बेहतरन हो सकता है. यह फोन अब Flipkart पर कुछ खास ऑफर्स के साथ 80 हजार रुपये से कम की इफेक्टिव कीमत पर मिल रहा है. जिस iPhone 17 Pro की शुरुआती कीमत 1,34,900 रुपये थी, उसका 256GB वेरिएंट ऑफर्स के बाद 79,443 रुपये तक पहुंच सकता है.
+
+और पढ़ेंसुनने में यह किसी बड़े डिस्काउंट से कम नहीं लगता. आखिर एक लाख रुपये से ज्यादा कीमत वाला iPhone अगर 80 हजार रुपये से कम में मिल जाए तो कौन इसे नजरअंदाज करेगा? लेकिन यहां एक जरूरी बात समझने वाली है. यह कीमत हर कस्टमर को नहीं मिलेगी. इसके लिए आपको अपना पुराना iPhone एक्सचेंज करना होगा और ICICI बैंक कार्ड से मिलने वाली छूट का फायदा भी उठाना होगा.कैसे 1.30 लाख रुपये वाला iPhone 80 हजार से कम में मिल रहा?Flipkart पर iPhone 17 Pro के 256GB वेरिएंट की लिस्टेड कीमत 1,30,900 रुपये है.
+
+इसकी शुरुआती कीमत 1,34,900 रुपये थी. यानी प्लेटफॉर्म पर पहले से ही 4,000 रुपये की सीधी छूट मिल रही है.इसके बाद असली खेल एक्सचेंज ऑफर का है. Flipkart पुराने स्मार्टफोन को एक्सचेंज करने पर 47,450 रुपये तक की छूट दे रहा है. हालांकि, इतनी बड़ी एक्सचेंज वैल्यू किसी भी पुराने फोन पर नहीं मिलेगी.
+
+अधिकतम कीमत Apple iPhone 15 Pro Max को एक्सचेंज करने पर दिखाई गई है. Advertisement        इसके अलावा ICICI बैंक कार्ड से पेमेंट करने पर 4,000 रुपये की एक्स्ट्रा छूट मिल रही है. प्लेटफॉर्म पर 7 रुपये का SuperCoin फायदा भी दिखाया गया है.इन सभी ऑफर्स को जोड़ने पर फोन की प्रभावी कीमत 79,443 रुपये हो जाती है.
+
+यानी करीब 51,457 रुपये की कुल बचत का दावा किया जा रहा है. इस कीमत तक पहुंचने के लिए अधिकतम एक्सचेंज वैल्यू और बैंक ऑफर दोनों का मिलना जरूरी है.आपके पास पुराना iPhone नहीं है तो कितनी पड़ेगी कीमत?यही वह सवाल है जो इस डील को समझने के लिए सबसे जरूरी है. अगर आपके पास iPhone 15 Pro Max नहीं है, तो जरूरी नहीं कि आपको 47,450 रुपये का एक्सचेंज फायदा मिले.Flipkart पुराने फोन का मॉडल, उसकी हालत और काम करने की स्थिति देखकर एक्सचेंज वैल्यू तय करता है.
+
+अगर फोन की स्क्रीन टूटी है, उसमें कोई खराबी है या उसकी स्थिति अच्छी नहीं है तो एक्सचेंज कीमत कम हो सकती है.मसलन, अगर आपके पुराने फोन की एक्सचेंज वैल्यू 15,000 रुपये बनती है, तो आपको अधिकतम 47,450 रुपये वाली छूट नहीं मिलेगी. ऐसे में iPhone 17 Pro की अंतिम कीमत भी बढ़ जाएगी.इसलिए सिर्फ 79,443 रुपये की कीमत देखकर खरीदारी का फैसला करना सही नहीं होगा.
+
+पहले अपने पुराने फोन की एक्सचेंज वैल्यू चेक करें और फिर बैंक ऑफर जोड़कर फाइनल कीमत देखें. Advertisement        iPhone 17 Pro में ऐसा क्या खास है कि इसकी कीमत इतनी ज्यादा है? यह Apple का प्रीमियम स्मार्टफोन है और इसमें कैमरा, परफॉर्मेंस और वीडियो रिकॉर्डिंग पर खास ध्यान दिया गया है.
+
+फोन में A19 Pro चिप दी गई है. यह चिप गेमिंग, वीडियो एडिटिंग और रोजमर्रा के भारी कामों को संभालने के लिए बनाई गई है. Apple ने इसमें हीट को कंट्रोल करने के लिए Vapor Chamber कूलिंग सिस्टम भी दिया है, ताकि लंबे समय तक इस्तेमाल करने पर फोन बेहतर परफॉर्मेंस दे सके.कैमरे की बात करें तो फोन के पीछे तीन 48MP कैमरे मिलते हैं.
+
+इनमें मेन कैमरा, अल्ट्रा-वाइड कैमरा और टेलीफोटो कैमरा शामिल हैं. टेलीफोटो कैमरे के जरिए 8x तक ऑप्टिकल-क्वालिटी जूम मिलता है. वहीं सामने की तरफ 18MP का Center Stage कैमरा दिया गया है.वीडियो बनाने वालों के लिए इसमें ProRes RAW, Apple Log 2 और Genlock जैसे फीचर्स भी हैं. ये फीचर्स खासतौर पर उन लोगों के काम आते हैं जो फोन से प्रोफेशनल वीडियो शूट करते हैं.फोन में 120Hz ProMotion सपोर्ट वाला Super Retina XDR डिस्प्ले है.
+
+इसकी पीक ब्राइटनेस 3,000 निट्स तक है. डिस्प्ले पर सेरेमिक शील्ड 2 की सुरक्षा मिलती है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-deals-/story/iphone-17-pro-under-80000-flipkart-exchange-bank-offer-ttecm-dskc-2711470-2026-12-01)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `iPhone 17 Pro Discount: ₹1.34 लाख वाला फोन अब ₹80 हजार से कम में! जानिए कैसे मिलेगा यह ऑफर - AajTak`,
+    summary_hi: `Apple का Pro iPhone खरीदना चाहते हैं, लेकिन इसकी कीमत देखकर हर बार अपना इरादा बदल देते हैं? ये ऑफर आपके लिए बेहतरन हो सकता है. यह फोन अब Flipkart पर कुछ खास ऑफर्स के साथ 80 हजार रुपये से कम की इफेक्टिव कीमत पर मिल रहा है. जिस iPhone 17 Pro `,
+    content_hi: `Apple का Pro iPhone खरीदना चाहते हैं, लेकिन इसकी कीमत देखकर हर बार अपना इरादा बदल देते हैं? ये ऑफर आपके लिए बेहतरन हो सकता है. यह फोन अब Flipkart पर कुछ खास ऑफर्स के साथ 80 हजार रुपये से कम की इफेक्टिव कीमत पर मिल रहा है. जिस iPhone 17 Pro की शुरुआती कीमत 1,34,900 रुपये थी, उसका 256GB वेरिएंट ऑफर्स के बाद 79,443 रुपये तक पहुंच सकता है.
+
+और पढ़ेंसुनने में यह किसी बड़े डिस्काउंट से कम नहीं लगता. आखिर एक लाख रुपये से ज्यादा कीमत वाला iPhone अगर 80 हजार रुपये से कम में मिल जाए तो कौन इसे नजरअंदाज करेगा? लेकिन यहां एक जरूरी बात समझने वाली है. यह कीमत हर कस्टमर को नहीं मिलेगी. इसके लिए आपको अपना पुराना iPhone एक्सचेंज करना होगा और ICICI बैंक कार्ड से मिलने वाली छूट का फायदा भी उठाना होगा.कैसे 1.30 लाख रुपये वाला iPhone 80 हजार से कम में मिल रहा?Flipkart पर iPhone 17 Pro के 256GB वेरिएंट की लिस्टेड कीमत 1,30,900 रुपये है.
+
+इसकी शुरुआती कीमत 1,34,900 रुपये थी. यानी प्लेटफॉर्म पर पहले से ही 4,000 रुपये की सीधी छूट मिल रही है.इसके बाद असली खेल एक्सचेंज ऑफर का है. Flipkart पुराने स्मार्टफोन को एक्सचेंज करने पर 47,450 रुपये तक की छूट दे रहा है. हालांकि, इतनी बड़ी एक्सचेंज वैल्यू किसी भी पुराने फोन पर नहीं मिलेगी.
+
+अधिकतम कीमत Apple iPhone 15 Pro Max को एक्सचेंज करने पर दिखाई गई है. Advertisement        इसके अलावा ICICI बैंक कार्ड से पेमेंट करने पर 4,000 रुपये की एक्स्ट्रा छूट मिल रही है. प्लेटफॉर्म पर 7 रुपये का SuperCoin फायदा भी दिखाया गया है.इन सभी ऑफर्स को जोड़ने पर फोन की प्रभावी कीमत 79,443 रुपये हो जाती है.
+
+यानी करीब 51,457 रुपये की कुल बचत का दावा किया जा रहा है. इस कीमत तक पहुंचने के लिए अधिकतम एक्सचेंज वैल्यू और बैंक ऑफर दोनों का मिलना जरूरी है.आपके पास पुराना iPhone नहीं है तो कितनी पड़ेगी कीमत?यही वह सवाल है जो इस डील को समझने के लिए सबसे जरूरी है. अगर आपके पास iPhone 15 Pro Max नहीं है, तो जरूरी नहीं कि आपको 47,450 रुपये का एक्सचेंज फायदा मिले.Flipkart पुराने फोन का मॉडल, उसकी हालत और काम करने की स्थिति देखकर एक्सचेंज वैल्यू तय करता है.
+
+अगर फोन की स्क्रीन टूटी है, उसमें कोई खराबी है या उसकी स्थिति अच्छी नहीं है तो एक्सचेंज कीमत कम हो सकती है.मसलन, अगर आपके पुराने फोन की एक्सचेंज वैल्यू 15,000 रुपये बनती है, तो आपको अधिकतम 47,450 रुपये वाली छूट नहीं मिलेगी. ऐसे में iPhone 17 Pro की अंतिम कीमत भी बढ़ जाएगी.इसलिए सिर्फ 79,443 रुपये की कीमत देखकर खरीदारी का फैसला करना सही नहीं होगा.
+
+पहले अपने पुराने फोन की एक्सचेंज वैल्यू चेक करें और फिर बैंक ऑफर जोड़कर फाइनल कीमत देखें. Advertisement        iPhone 17 Pro में ऐसा क्या खास है कि इसकी कीमत इतनी ज्यादा है? यह Apple का प्रीमियम स्मार्टफोन है और इसमें कैमरा, परफॉर्मेंस और वीडियो रिकॉर्डिंग पर खास ध्यान दिया गया है.
+
+फोन में A19 Pro चिप दी गई है. यह चिप गेमिंग, वीडियो एडिटिंग और रोजमर्रा के भारी कामों को संभालने के लिए बनाई गई है. Apple ने इसमें हीट को कंट्रोल करने के लिए Vapor Chamber कूलिंग सिस्टम भी दिया है, ताकि लंबे समय तक इस्तेमाल करने पर फोन बेहतर परफॉर्मेंस दे सके.कैमरे की बात करें तो फोन के पीछे तीन 48MP कैमरे मिलते हैं.
+
+इनमें मेन कैमरा, अल्ट्रा-वाइड कैमरा और टेलीफोटो कैमरा शामिल हैं. टेलीफोटो कैमरे के जरिए 8x तक ऑप्टिकल-क्वालिटी जूम मिलता है. वहीं सामने की तरफ 18MP का Center Stage कैमरा दिया गया है.वीडियो बनाने वालों के लिए इसमें ProRes RAW, Apple Log 2 और Genlock जैसे फीचर्स भी हैं. ये फीचर्स खासतौर पर उन लोगों के काम आते हैं जो फोन से प्रोफेशनल वीडियो शूट करते हैं.फोन में 120Hz ProMotion सपोर्ट वाला Super Retina XDR डिस्प्ले है.
+
+इसकी पीक ब्राइटनेस 3,000 निट्स तक है. डिस्प्ले पर सेरेमिक शील्ड 2 की सुरक्षा मिलती है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-deals-/story/iphone-17-pro-under-80000-flipkart-exchange-bank-offer-ttecm-dskc-2711470-2026-12-01)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक iPhone 17 Pro Discount: ₹1.34 लाख वाला फोन अब ₹80 हजार से कम में! जानिए कैसे मिलेगा यह ऑफर - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 408,
+    title: `North Korea’s Kim Jong Un in China for first state visit - Al Jazeera`,
+    slug: `north-koreas-kim-jong-un-in-china-for-first-state-visit-al-jazeera-2026`,
+    original_title: `North Korea’s Kim Jong Un in China for first state visit - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:20Z`,
+    updated_at: `2026-12-01T08:06:20Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/north-koreas-kim-jong-un-in-china-for-first-state-visit-al-jazeera-2026.webp`,
+    image_alt: `North Korea’s Kim Jong Un in China for first state visit - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.`,
+    content: `Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.
+
+North Korea’s leader Kim Jong Un has arrived in Beijing on his first state visit to China, according to Chinese state media.
+
+Kim left the North Korean capital by private train on Monday evening and is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials, the North Korean news agency KCNA reported.
+
+He is expected to spend two days in Beijing, where he will hold talks with Chinese President Xi Jinping.
+
+The official Chinese Xinhua News Agency described Kim’s trip as a state visit. This would mark the first state visit to China by a North Korean leader since Kim’s grandfather, state founder Kim Il Sung, visited in 1982.
+
+The trip will be Kim’s second meeting this year with Xi ⁠and his seventh visit to China since 2018.
+
+Asked about details of the visit, Chinese Foreign Ministry spokesperson Guo Jiakun on Monday said Xi would host a welcoming ceremony for Kim, followed by talks and a banquet. Gao did not specify when the events would take place.
+
+Guo said that relations between the two countries “have entered a new historical era,” with cooperation across various fields maintaining positive momentum. He said both leaders “will exchange views on China-DPRK relations and issues of mutual concern,” referring to North Korea’s formal name, the Democratic People’s Republic of Korea.
+
+Rachel Minyoung Lee, a senior fellow for the Stimson Center’s Korea programme and 38 North, said the talks will build on agreements made during Chinese Foreign Minister Wang Yi’s visit to Pyongyang in April to strengthen high-level strategic communication and policy coordination.
+
+“The two leaders will almost certainly discuss key regional and international issues, possibly including the recent trilateral US-China-Russia summit and the upcoming G20 summit,” she told Al Jazeera.
+
+“I think the upcoming Kim-Xi summit will focus on further improving bilateral ties and showing off their solidarity.”
+
+Kim has recently taken steps to bolster ties with China after years of prioritising Russia, including by sending troops and ammunition to support its war against Ukraine, she noted.
+
+“North Korea-Russia relations appear to have transitioned from a honeymoon phase to a stable phase,” Lee said.
+
+“North Korea values China and Russia for different reasons – the economy and trade, and the latter for security and military. Kim Jong Un could also be looking to use China to balance against Russia, as it does not want to be overly dependent on any single country.”
+
+China remains a vital trade partner to the internationally isolated regime. According to the Korea Trade-Investment Promotion Agency (KOTRA), China accounted for 98.2 percent of North Korea’s recorded foreign trade in 2025, up from 96.7 percent in 2022.
+
+Lee said that Beijing “tolerates” the North Korea-Russia partnership “as it serves China’s broader objective of undermining US and Western interests” but wants to “preserve its influence over North Korea”.
+
+Kim’s diplomatic outreach towards China comes amid a prolonged impasse in diplomacy with the United States. Kim met US President Donald Trump three times during the latter’s first term, but their talks collapsed in 2019 over disagreements on Pyongyang’s nuclear programme.
+
+Kim has since accelerated his nuclear and weapons programme while adopting a hardline stance towards South Korea.
+
+Trump, for his part, has expressed an eagerness to meet Kim, suggesting ahead of his November summit with Xi and Russia’s President Vladimir Putin in China’s Shenzhen that he would meet the North Korean leader there. But Kim did not attend those talks.
+
+“It is possible that Kim and Xi may each share his views on North Korea-US relations,” Lee said. “That said, it is unlikely that Kim Jong Un will meet with Trump in the near future as he has little to gain by meeting him.”
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit)`,
+    title_en: `North Korea’s Kim Jong Un in China for first state visit - Al Jazeera`,
+    summary_en: `Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.`,
+    content_en: `Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.
+
+North Korea’s leader Kim Jong Un has arrived in Beijing on his first state visit to China, according to Chinese state media.
+
+Kim left the North Korean capital by private train on Monday evening and is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials, the North Korean news agency KCNA reported.
+
+He is expected to spend two days in Beijing, where he will hold talks with Chinese President Xi Jinping.
+
+The official Chinese Xinhua News Agency described Kim’s trip as a state visit. This would mark the first state visit to China by a North Korean leader since Kim’s grandfather, state founder Kim Il Sung, visited in 1982.
+
+The trip will be Kim’s second meeting this year with Xi ⁠and his seventh visit to China since 2018.
+
+Asked about details of the visit, Chinese Foreign Ministry spokesperson Guo Jiakun on Monday said Xi would host a welcoming ceremony for Kim, followed by talks and a banquet. Gao did not specify when the events would take place.
+
+Guo said that relations between the two countries “have entered a new historical era,” with cooperation across various fields maintaining positive momentum. He said both leaders “will exchange views on China-DPRK relations and issues of mutual concern,” referring to North Korea’s formal name, the Democratic People’s Republic of Korea.
+
+Rachel Minyoung Lee, a senior fellow for the Stimson Center’s Korea programme and 38 North, said the talks will build on agreements made during Chinese Foreign Minister Wang Yi’s visit to Pyongyang in April to strengthen high-level strategic communication and policy coordination.
+
+“The two leaders will almost certainly discuss key regional and international issues, possibly including the recent trilateral US-China-Russia summit and the upcoming G20 summit,” she told Al Jazeera.
+
+“I think the upcoming Kim-Xi summit will focus on further improving bilateral ties and showing off their solidarity.”
+
+Kim has recently taken steps to bolster ties with China after years of prioritising Russia, including by sending troops and ammunition to support its war against Ukraine, she noted.
+
+“North Korea-Russia relations appear to have transitioned from a honeymoon phase to a stable phase,” Lee said.
+
+“North Korea values China and Russia for different reasons – the economy and trade, and the latter for security and military. Kim Jong Un could also be looking to use China to balance against Russia, as it does not want to be overly dependent on any single country.”
+
+China remains a vital trade partner to the internationally isolated regime. According to the Korea Trade-Investment Promotion Agency (KOTRA), China accounted for 98.2 percent of North Korea’s recorded foreign trade in 2025, up from 96.7 percent in 2022.
+
+Lee said that Beijing “tolerates” the North Korea-Russia partnership “as it serves China’s broader objective of undermining US and Western interests” but wants to “preserve its influence over North Korea”.
+
+Kim’s diplomatic outreach towards China comes amid a prolonged impasse in diplomacy with the United States. Kim met US President Donald Trump three times during the latter’s first term, but their talks collapsed in 2019 over disagreements on Pyongyang’s nuclear programme.
+
+Kim has since accelerated his nuclear and weapons programme while adopting a hardline stance towards South Korea.
+
+Trump, for his part, has expressed an eagerness to meet Kim, suggesting ahead of his November summit with Xi and Russia’s President Vladimir Putin in China’s Shenzhen that he would meet the North Korean leader there. But Kim did not attend those talks.
+
+“It is possible that Kim and Xi may each share his views on North Korea-US relations,” Lee said. “That said, it is unlikely that Kim Jong Un will meet with Trump in the near future as he has little to gain by meeting him.”
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for North Korea’s Kim Jong Un in China for first state visit - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 409,
+    title: `ईरान पर फिर हमले की तैयारी में था इजरायल, ट्रंप के इनकार से टला बड़ा युद्ध - AajTak`,
+    slug: `world-breaking-report-35208-409-2026`,
+    original_title: `ईरान पर फिर हमले की तैयारी में था इजरायल, ट्रंप के इनकार से टला बड़ा युद्ध - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:25Z`,
+    updated_at: `2026-12-01T08:06:25Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/world/story/donald-trump-rejects-benjamin-netanyahu-plan-for-fresh-israel-strike-on-iran-ntc-apdy-dskc-2711052-2026-12-01`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0e06553f6f5-trump-netanyahu-302716195.png`,
+    image_alt: `ईरान पर फिर हमले की तैयारी में था इजरायल, ट्रंप के इनकार से टला बड़ा युद्ध - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `इजरायल के प्रधानमंत्री बेंजामिन नेतन्याहू ने इस सप्ताह ईरान पर नए हमले के लिए अमेरिका से मंजूरी मांगी थी, लेकिन डोनाल्ड ट्रंप प्रशासन ने इसका समर्थन नहीं किया. इस दौरान इजरायल हमले के बेहद करीब पहुंच गया था. मिडिल-ईस्ट के दो देशों के अधिकार`,
+    content: `इजरायल के प्रधानमंत्री बेंजामिन नेतन्याहू ने इस सप्ताह ईरान पर नए हमले के लिए अमेरिका से मंजूरी मांगी थी, लेकिन डोनाल्ड ट्रंप प्रशासन ने इसका समर्थन नहीं किया. इस दौरान इजरायल हमले के बेहद करीब पहुंच गया था. मिडिल-ईस्ट के दो देशों के अधिकारियों ने सोमवार को यह जानकारी दी. और पढ़ेंरिपोर्ट के मुताबिक, नेतन्याहू ने अमेरिका को बताया था कि इजरायल अपने स्तर पर ईरान पर हमला करने के लिए तैयार है, लेकिन संभावित ईरानी जवाबी कार्रवाई से बचाव के लिए उसे अमेरिका की मदद चाहिए.
+
+हालांकि, ट्रंप प्रशासन के भीतर इस प्रस्ताव का विरोध हुआ. एक क्षेत्रीय सुरक्षा अधिकारी ने कहा कि इजरायल हमले से एक कदम दूर था.रिपोर्ट के अनुसार, नेतन्याहू कई हफ्तों से अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप से ईरान के खिलाफ एक और सैन्य अभियान के लिए मंजूरी मांग रहे थे. वहीं, क्षेत्र में अमेरिका के सहयोगी देश तनाव बढ़ने से रोकने के लिए लगातार कूटनीतिक प्रयास कर रहे हैं.
+
+यूरोपीय अधिकारी भी इन कोशिशों में शामिल हैं. उन्हें डर है कि दोबारा संघर्ष शुरू होने से सर्दियों के दौरान ऊर्जा की कीमतों में तेज बढ़ोतरी हो सकती है. Advertisement        ट्रंप ने भी प्रस्तावित हमले को लेकर अपनी असहमति का संकेत दिया है. उन्होंने रविवार को एक्सियोस से बातचीत में कहा, &#039;ईरान पर हमला करने से पहले आपको यह पता लगाना होगा कि इजरायल में सरकार कौन चला रही है.&#039;इजरायल में नई सरकार को लेकर अमेरिका की चिंताअमेरिकी अधिकारियों ने कथित तौर पर इजरायल की ओर से एक और सैन्य अभियान शुरू करने के समय पर सवाल उठाए हैं.
+
+अमेरिका का कहना है कि इजरायल में नई सरकार बनने से पहले ईरान पर नए हमले करना कितना सही होगा, इस पर विचार किया जाना चाहिए. अक्टूबर में हुए चुनाव के बाद नेतन्याहू के गठबंधन ने संसद में अपना बहुमत खो दिया था. इसके बाद उनके राजनीतिक विरोधी वैकल्पिक सरकार बनाने की कोशिश कर रहे हैं. इससे नेतन्याहू के पद से हटने की संभावना भी बनी हुई है.नेतन्याहू ने हाल ही में अपने मुख्य प्रतिद्वंद्वी और पूर्व सैन्य प्रमुख गादी आइसेनकोट के साथ एकता सरकार बनाने का प्रस्ताव रखा था.
+
+हालांकि, इन कोशिशों के आगे बढ़ने के संकेत नहीं हैं. ईरान के साथ दोबारा युद्ध शुरू होने से नेतन्याहू को राजनीतिक समर्थन जुटाने और आपातकालीन सरकार बनाने में मदद मिल सकती है. लेकिन इससे ईरान की ओर से बड़े जवाबी हमले का खतरा भी है और क्षेत्र में पहले से अस्थिर स्थिति फिर बिगड़ सकती है.
+
+Advertisement         सैन्य कार्रवाई में साथ आए इजरायल-अमेरिकाइजरायल और अमेरिका पहले ही ईरान के खिलाफ दो बार सैन्य अभियान में साथ आ चुके हैं. फरवरी में इजरायल ने अमेरिका के साथ मिलकर अचानक हमला किया था. इसके बाद कई हफ्तों तक ईरान के नेताओं, परमाणु ठिकानों और सैन्य प्रतिष्ठानों को निशाना बनाकर हवाई हमले किए गए.
+
+इसके जवाब में ईरान ने इजरायल और खाड़ी क्षेत्र में अमेरिका के सहयोगियों पर हमले किए थे.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/donald-trump-rejects-benjamin-netanyahu-plan-for-fresh-israel-strike-on-iran-ntc-apdy-dskc-2711052-2026-12-01)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ईरान पर फिर हमले की तैयारी में था इजरायल, ट्रंप के इनकार से टला बड़ा युद्ध - AajTak`,
+    summary_hi: `इजरायल के प्रधानमंत्री बेंजामिन नेतन्याहू ने इस सप्ताह ईरान पर नए हमले के लिए अमेरिका से मंजूरी मांगी थी, लेकिन डोनाल्ड ट्रंप प्रशासन ने इसका समर्थन नहीं किया. इस दौरान इजरायल हमले के बेहद करीब पहुंच गया था. मिडिल-ईस्ट के दो देशों के अधिकार`,
+    content_hi: `इजरायल के प्रधानमंत्री बेंजामिन नेतन्याहू ने इस सप्ताह ईरान पर नए हमले के लिए अमेरिका से मंजूरी मांगी थी, लेकिन डोनाल्ड ट्रंप प्रशासन ने इसका समर्थन नहीं किया. इस दौरान इजरायल हमले के बेहद करीब पहुंच गया था. मिडिल-ईस्ट के दो देशों के अधिकारियों ने सोमवार को यह जानकारी दी. और पढ़ेंरिपोर्ट के मुताबिक, नेतन्याहू ने अमेरिका को बताया था कि इजरायल अपने स्तर पर ईरान पर हमला करने के लिए तैयार है, लेकिन संभावित ईरानी जवाबी कार्रवाई से बचाव के लिए उसे अमेरिका की मदद चाहिए.
+
+हालांकि, ट्रंप प्रशासन के भीतर इस प्रस्ताव का विरोध हुआ. एक क्षेत्रीय सुरक्षा अधिकारी ने कहा कि इजरायल हमले से एक कदम दूर था.रिपोर्ट के अनुसार, नेतन्याहू कई हफ्तों से अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप से ईरान के खिलाफ एक और सैन्य अभियान के लिए मंजूरी मांग रहे थे. वहीं, क्षेत्र में अमेरिका के सहयोगी देश तनाव बढ़ने से रोकने के लिए लगातार कूटनीतिक प्रयास कर रहे हैं.
+
+यूरोपीय अधिकारी भी इन कोशिशों में शामिल हैं. उन्हें डर है कि दोबारा संघर्ष शुरू होने से सर्दियों के दौरान ऊर्जा की कीमतों में तेज बढ़ोतरी हो सकती है. Advertisement        ट्रंप ने भी प्रस्तावित हमले को लेकर अपनी असहमति का संकेत दिया है. उन्होंने रविवार को एक्सियोस से बातचीत में कहा, &#039;ईरान पर हमला करने से पहले आपको यह पता लगाना होगा कि इजरायल में सरकार कौन चला रही है.&#039;इजरायल में नई सरकार को लेकर अमेरिका की चिंताअमेरिकी अधिकारियों ने कथित तौर पर इजरायल की ओर से एक और सैन्य अभियान शुरू करने के समय पर सवाल उठाए हैं.
+
+अमेरिका का कहना है कि इजरायल में नई सरकार बनने से पहले ईरान पर नए हमले करना कितना सही होगा, इस पर विचार किया जाना चाहिए. अक्टूबर में हुए चुनाव के बाद नेतन्याहू के गठबंधन ने संसद में अपना बहुमत खो दिया था. इसके बाद उनके राजनीतिक विरोधी वैकल्पिक सरकार बनाने की कोशिश कर रहे हैं. इससे नेतन्याहू के पद से हटने की संभावना भी बनी हुई है.नेतन्याहू ने हाल ही में अपने मुख्य प्रतिद्वंद्वी और पूर्व सैन्य प्रमुख गादी आइसेनकोट के साथ एकता सरकार बनाने का प्रस्ताव रखा था.
+
+हालांकि, इन कोशिशों के आगे बढ़ने के संकेत नहीं हैं. ईरान के साथ दोबारा युद्ध शुरू होने से नेतन्याहू को राजनीतिक समर्थन जुटाने और आपातकालीन सरकार बनाने में मदद मिल सकती है. लेकिन इससे ईरान की ओर से बड़े जवाबी हमले का खतरा भी है और क्षेत्र में पहले से अस्थिर स्थिति फिर बिगड़ सकती है.
+
+Advertisement         सैन्य कार्रवाई में साथ आए इजरायल-अमेरिकाइजरायल और अमेरिका पहले ही ईरान के खिलाफ दो बार सैन्य अभियान में साथ आ चुके हैं. फरवरी में इजरायल ने अमेरिका के साथ मिलकर अचानक हमला किया था. इसके बाद कई हफ्तों तक ईरान के नेताओं, परमाणु ठिकानों और सैन्य प्रतिष्ठानों को निशाना बनाकर हवाई हमले किए गए.
+
+इसके जवाब में ईरान ने इजरायल और खाड़ी क्षेत्र में अमेरिका के सहयोगियों पर हमले किए थे.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/donald-trump-rejects-benjamin-netanyahu-plan-for-fresh-israel-strike-on-iran-ntc-apdy-dskc-2711052-2026-12-01)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ईरान पर फिर हमले की तैयारी में था इजरायल, ट्रंप के इनकार से टला बड़ा युद्ध - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 410,
+    title: `IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0`,
+    slug: `ind-vs-nz-2nd-test-match-ends-in-draw-as-rain-stops-play-test-series-d-2026`,
+    original_title: `IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:26Z`,
+    updated_at: `2026-12-01T08:06:26Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-day-5-updates/article71762924.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/ind-vs-nz-2nd-test-match-ends-in-draw-as-rain-stops-play-test-series-d-2026.jpg`,
+    image_alt: `IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Christchurch Rain had the final say of what seems to be an intriguing series between India and New Zealand. As the rain persisted, at about 3.45 p.m. umpires called off the final day and the second Test also ended in a draw. With the first `,
+    content: `Christchurch Rain had the final say of what seems to be an intriguing series between India and New Zealand. As the rain persisted, at about 3.45 p.m. umpires called off the final day and the second Test also ended in a draw. With the first Test drawn, the two-Test series ended in a 0-0 draw.
+
+There was no play possible after the lunch. Padikkal has worked hard to improve his technique: Kotak Padikkal has worked hard to improve his technique: Kotak Rahul’s vigil, along with Devdutt Padikkal’s knock, gave India a solid start in the fourth innings of the second Test against New Zealand at Hagley Oval Padikkal has worked hard to improve his technique: Kotak storyline 1 Earlier before lunch, K.L.
+
+Rahul (62 n.o., 185b, 4x4) and Devdutt Padikkal (59 n.o., 156b, 6x4) extended India’s resistance on the final morning of the second Test against New Zealand, but southerly rain brought proceedings to a halt at Hagley Oval before lunch on Tuesday (December 1, 2026). The unbeaten pair added 35 runs in 13.4 overs, stretching their partnership to 107 runs and taking India to 150 for one in its pursuit of a daunting 418-run target.
+
+With rain forcing an early lunch, the visitors still need 268 runs to win, while New Zealand is nine wickets away from sealing the series. Hadlee, Gavaskar revisit memorable battles, rekindle friendship Hadlee, Gavaskar revisit memorable battles, rekindle friendship The conversation ranged from their playing days to life after cricket, with Hadlee recalling details of Gavaskar’s Test century against New Zealand and even Gundappa Viswanath’s contribution to the innings Hadlee, Gavaskar revisit memorable battles, rekindle friendship storyline 1 Rahul and Padikkal showed little discomfort during the 58 minutes of play, negotiating the opening spells of Matt Henry and Jacob Duffy with caution.
+
+Play had started on time despite an early-morning drizzle, and the two Indian batters appeared intent on preserving their wickets rather than taking unnecessary risks. Padikkal, who had resumed on 30, brought up his second half-century of the series in the eighth over of the morning.
+
+With the skies beginning to turn grey, he punched Henry through point for three before producing a delightful backfoot punch off the final delivery of the over to reach the milestone. No question about Siraj’s ability to make a comeback: India batting coach No question about Siraj’s ability to make a comeback: India batting coach I have often heard people ask why he continues to be in the side, and the answer is that the team believes he can return to his best, you continue to back him, says Sitanshu Kotak No question about Siraj’s ability to make a comeback: India batting coach storyline 1 The floodlights were switched on 50 minutes into the day’s play as the cloud cover thickened.
+
+A drizzle soon followed, however, forcing the umpires to suspend play before the 14th over could be completed. Scoreboard New Zealand (1st innings): 356 all out India (1st innings): 246 all out New Zealand (2nd Innings): 307/5 declared India (2nd Innings, Overnight: 115/1): Yashasvi Jaiswal c Blundell b Smith 22; KL Rahul (batting) 62; Devdutt Padikkal (batting) 59.
+
+Extras (LB-4, NB-2, W-1) 7 Total (1 wicket, 65.4 overs) 150 Fall of wicket: 1-43 New Zealand bowling: Matt Henry 17-5-42-0, Kyle Jamieson 14.4-5-28-0, Nathan Smith 13-4-27-1, Jacob Duffy 15-5-28-0, Glenn Phillips 6-0-21-0.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-day-5-updates/article71762924.ece)`,
+    title_en: `IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0`,
+    summary_en: `Christchurch Rain had the final say of what seems to be an intriguing series between India and New Zealand. As the rain persisted, at about 3.45 p.m. umpires called off the final day and the second Test also ended in a draw. With the first `,
+    content_en: `Christchurch Rain had the final say of what seems to be an intriguing series between India and New Zealand. As the rain persisted, at about 3.45 p.m. umpires called off the final day and the second Test also ended in a draw. With the first Test drawn, the two-Test series ended in a 0-0 draw.
+
+There was no play possible after the lunch. Padikkal has worked hard to improve his technique: Kotak Padikkal has worked hard to improve his technique: Kotak Rahul’s vigil, along with Devdutt Padikkal’s knock, gave India a solid start in the fourth innings of the second Test against New Zealand at Hagley Oval Padikkal has worked hard to improve his technique: Kotak storyline 1 Earlier before lunch, K.L.
+
+Rahul (62 n.o., 185b, 4x4) and Devdutt Padikkal (59 n.o., 156b, 6x4) extended India’s resistance on the final morning of the second Test against New Zealand, but southerly rain brought proceedings to a halt at Hagley Oval before lunch on Tuesday (December 1, 2026). The unbeaten pair added 35 runs in 13.4 overs, stretching their partnership to 107 runs and taking India to 150 for one in its pursuit of a daunting 418-run target.
+
+With rain forcing an early lunch, the visitors still need 268 runs to win, while New Zealand is nine wickets away from sealing the series. Hadlee, Gavaskar revisit memorable battles, rekindle friendship Hadlee, Gavaskar revisit memorable battles, rekindle friendship The conversation ranged from their playing days to life after cricket, with Hadlee recalling details of Gavaskar’s Test century against New Zealand and even Gundappa Viswanath’s contribution to the innings Hadlee, Gavaskar revisit memorable battles, rekindle friendship storyline 1 Rahul and Padikkal showed little discomfort during the 58 minutes of play, negotiating the opening spells of Matt Henry and Jacob Duffy with caution.
+
+Play had started on time despite an early-morning drizzle, and the two Indian batters appeared intent on preserving their wickets rather than taking unnecessary risks. Padikkal, who had resumed on 30, brought up his second half-century of the series in the eighth over of the morning.
+
+With the skies beginning to turn grey, he punched Henry through point for three before producing a delightful backfoot punch off the final delivery of the over to reach the milestone. No question about Siraj’s ability to make a comeback: India batting coach No question about Siraj’s ability to make a comeback: India batting coach I have often heard people ask why he continues to be in the side, and the answer is that the team believes he can return to his best, you continue to back him, says Sitanshu Kotak No question about Siraj’s ability to make a comeback: India batting coach storyline 1 The floodlights were switched on 50 minutes into the day’s play as the cloud cover thickened.
+
+A drizzle soon followed, however, forcing the umpires to suspend play before the 14th over could be completed. Scoreboard New Zealand (1st innings): 356 all out India (1st innings): 246 all out New Zealand (2nd Innings): 307/5 declared India (2nd Innings, Overnight: 115/1): Yashasvi Jaiswal c Blundell b Smith 22; KL Rahul (batting) 62; Devdutt Padikkal (batting) 59.
+
+Extras (LB-4, NB-2, W-1) 7 Total (1 wicket, 65.4 overs) 150 Fall of wicket: 1-43 New Zealand bowling: Matt Henry 17-5-42-0, Kyle Jamieson 14.4-5-28-0, Nathan Smith 13-4-27-1, Jacob Duffy 15-5-28-0, Glenn Phillips 6-0-21-0.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sport/cricket/india-vs-new-zealand-second-test-day-5-updates/article71762924.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 411,
+    title: `सिराज को खिलाते क्यों नहीं, टीम में रखते क्यों हैं? बैटिंग कोच कोटक की दो टूक- हर बात नहीं बताएगा मैनेजमेंट - AajTak`,
+    slug: `sports-breaking-report-83959-411-2026`,
+    original_title: `सिराज को खिलाते क्यों नहीं, टीम में रखते क्यों हैं? बैटिंग कोच कोटक की दो टूक- हर बात नहीं बताएगा मैनेजमेंट - AajTak`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:33Z`,
+    updated_at: `2026-12-01T08:06:33Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/sports/cricket/story/mohammed-siraj-playing-xi-sitanshu-kotak-team-management-reply-bmsp-dskc-2710305-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0d2387a4cf9-mohammed-siraj-301934304.jpg`,
+    image_alt: `सिराज को खिलाते क्यों नहीं, टीम में रखते क्यों हैं? बैटिंग कोच कोटक की दो टूक- हर बात नहीं बताएगा मैनेजमेंट - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `न्यूजीलैंड के खिलाफ टेस्ट सीरीज में मोहम्मद सिराज को लगातार प्लेइंग-11 से बाहर रखने के फैसले पर उठ रहे सवालों के बीच भारतीय टीम के बैटिंग कोच सितांशु कोटक ने आलोचकों को दो टूक जवाब दिया है. उन्होंने साफ कहा कि टीम मैनेजमेंट के कुछ फैसलों के`,
+    content: `न्यूजीलैंड के खिलाफ टेस्ट सीरीज में मोहम्मद सिराज को लगातार प्लेइंग-11 से बाहर रखने के फैसले पर उठ रहे सवालों के बीच भारतीय टीम के बैटिंग कोच सितांशु कोटक ने आलोचकों को दो टूक जवाब दिया है. उन्होंने साफ कहा कि टीम मैनेजमेंट के कुछ फैसलों के पीछे ऐसी वजहें होती हैं, जिन्हें सार्वजनिक रूप से समझाया नहीं जा सकता.
+
+कोटक ने यह भी सवाल उठाया कि किसी फैसले पर अलग राय रखने का मतलब यह नहीं है कि टीम मैनेजमेंट गलत है. और पढ़ेंसिराज को लेकर विवाद उस समय और गहरा गया, जब न्यूजीलैंड के खिलाफ दूसरे और आखिरी टेस्ट के तीसरे दिन आकाश दीप के कन्कशन सब्स्टीट्यूट के तौर पर भी सिराज को मैदान पर नहीं उतारा गया.
+
+उनकी जगह प्रसिद्ध कृष्णा को मौका दिया गया. इसके बाद एक बार फिर सवाल उठने लगे कि जब सिराज टीम में मौजूद हैं तो उन्हें खेलने का मौका क्यों नहीं दिया जा रहा है.प्रसिद्ध कृष्णा को लेकर पहले ही हो चुका था फैसलाकोटक ने कन्कशन सब्स्टीट्यूट के चयन पर स्थिति स्पष्ट करते हुए बताया कि यह फैसला मैच शुरू होने से पहले ही ले लिया गया था.
+
+उन्होंने कहा कि टॉस से पहले ही प्रसिद्ध कृष्णा का नाम तय करके अधिकारियों को बता दिया गया था. इसलिए आकाश दीप के चोटिल होने के बाद उनकी जगह प्रसिद्ध को मैदान पर उतारा गया. Advertisement        कोटक ने चौथे दिन का खेल समाप्त होने के बाद कहा, &#039;कन्कशन सब्स्टीट्यूट पहले ही तय कर लिया गया था और टॉस से पहले प्रसिद्ध का नाम बता दिया गया था.&#039;यह भी पढ़ें - क्राइस्टचर्च टेस्ट में टीम इंडिया को बड़ा झटका, पहली पारी के हीरो आकाश दीप OUT, प्रसिद्ध कृष्णा की एंट्रीसिराज को टीम में रखने की वजह भी बताईसिराज को प्लेइंग-11 में जगह नहीं मिलने पर लगातार हो रही चर्चा के बीच कोटक ने कहा कि टीम मैनेजमेंट के कुछ फैसलों के बारे में वह सार्वजनिक रूप से कुछ नहीं बताएंगे.
+
+उन्होंने इस बात पर भी जोर दिया कि सिराज को टीम में इसलिए रखा गया है क्योंकि वह अच्छे खिलाड़ी हैं और टीम को उनसे वापसी की उम्मीद है.कोटक ने कहा, &#039;सिराज के मामले में कुछ ऐसी बातें हैं, जिन्हें टीम मैनेजमेंट नहीं बताएगा. मैंने कई लोगों को यह कहते सुना कि अगर सिराज खेल ही नहीं रहे हैं तो उन्हें टीम में क्यों रखा गया है?
+
+उन्हें टीम में इसलिए रखा गया है क्योंकि वह अच्छे खिलाड़ी हैं और हमें उम्मीद है कि वह वापसी कर सकते हैं.&#039;उन्होंने कप्तान शुभमन गिल के पहले दिए गए बयान का भी जिक्र किया. गिल पहले ही स्पष्ट कर चुके हैं कि इस समय टीम को किसी दूसरे खिलाड़ी की जरूरत थी. कोटक ने कहा कि टीम मैनेजमेंट हर फैसले के पीछे की पूरी कहानी सार्वजनिक नहीं करता.
+
+Advertisement        उन्होंने श्रीलंका के खिलाफ दूसरे टेस्ट में सिराज के प्रदर्शन का उदाहरण देते हुए कहा कि टीम इस तरह की बातें नहीं करती कि अगर सिराज ने उस मैच में पांच विकेट लिए होते तो उन्हें इस सीरीज में मौका मिल जाता.यह भी पढ़ें - पाकिस्तानी टीम पर PCB मेहरबान, नकवी ने खोला खजाना, एशिया कप राइजिंग स्टार्स का नाम भी बदला&#039;आपकी राय मेरी राय से अलग है तो इसका मतलब यह नहीं कि मैं गलत हूं&#039;कोटक ने टीम मैनेजमेंट के फैसलों पर हो रही आलोचना को लेकर भी कड़ा रुख अपनाया.
+
+उन्होंने कहा कि टीम के हित को ध्यान में रखकर ही हर फैसला लिया जाता है. पिछले चार-पांच दिनों से इस मुद्दे पर अलग-अलग राय सामने आ रही हैं, लेकिन सिर्फ असहमति के आधार पर किसी को गलत नहीं ठहराया जा सकता.उन्होंने कहा, &#039;टीम मैनेजमेंट जो भी फैसला लेता है, वह टीम के सर्वोत्तम हित को ध्यान में रखकर लिया जाता है.
+
+मैं पिछले चार-पांच दिनों से अलग-अलग राय देख रहा हूं. सिर्फ इसलिए कि आपकी राय मेरी राय से अलग है, इसका मतलब यह नहीं कि मैं गलत हूं.&#039;कोटक ने अपनी बात समझाने के लिए परिवार का उदाहरण भी दिया. उन्होंने कहा, &#039;जैसे आपकी और आपके बेटे की राय अलग हो सकती है. सिर्फ अलग राय रखने के लिए किसी को सजा नहीं दी जा सकती.&#039; Advertisement        कोटक का यह बयान ऐसे समय आया है, जब सिराज को लगातार बाहर रखने के फैसले पर टीम मैनेजमेंट की रणनीति को लेकर सवाल उठ रहे हैं.जायसवाल को कट शॉट खेलने में सावधानी बरतने की सलाहकोटक ने इस दौरान युवा सलामी बल्लेबाज यशस्वी जायसवाल की बल्लेबाजी पर भी बात की.
+
+उन्होंने कहा कि जायसवाल को यह बेहतर तरीके से समझना होगा कि शुरुआती ओवरों में कौन सी गेंदों को छोड़ना है और किन पर शॉट खेलना है. खासकर कट शॉट खेलने की प्रवृत्ति पर उन्हें काम करने की जरूरत है, क्योंकि इस शॉट के कारण उन्हें कई बार अपना विकेट गंवाना पड़ा है.कोटक के मुताबिक, शुरुआती 10 ओवर में बल्लेबाज के लिए यह समझना बेहद जरूरी है कि किस गेंद को खेलने का जोखिम लेना है और किसे छोड़ देना है.उन्होंने कहा, &#039;सलामी बल्लेबाजों को शुरुआती 10 ओवर में पता होना चाहिए कि कौन सी गेंद छोड़नी है और कौन सी खेलनी है.
+
+कुछ ऐसे शॉट हैं, जिनकी वजह से आप आउट हुए हैं. आपको उनसे बचना चाहिए. गेंद की मूवमेंट कम होने या पिच के थोड़ा आसान होने का इंतजार करना चाहिए.&#039;उन्होंने बताया कि जायसवाल के साथ सिर्फ तकनीक पर ही नहीं, बल्कि मानसिकता को लेकर भी बातचीत की जा रही है. कोटक ने कहा, &#039;हम जायसवाल के साथ उनकी तकनीक के साथ-साथ मानसिकता पर भी काम कर रहे हैं.&#039; Advertisement        यह भी पढ़ें- IND Vs NZ: 303 रन बाकी, भारत की जीत मुमकिन...
+
+लेकिन क्राइस्टचर्च का मौसम बनेगा विलेन?केएल राहुल को बताया युवा खिलाड़ियों का रोल मॉडलकोटक ने अनुभवी बल्लेबाज केएल राहुल की भी जमकर तारीफ की. उन्होंने राहुल को युवा खिलाड़ियों के लिए एक आदर्श बताया और कहा कि उनसे यह सीखा जा सकता है कि रेड बॉल और व्हाइट बॉल क्रिकेट में किस तरह बल्लेबाजी करनी चाहिए.कोटक के मुताबिक, राहुल का खेल के दोनों प्रारूपों को समझने और उनके हिसाब से अपनी बल्लेबाजी का तरीका बदलने का अंदाज युवा खिलाड़ियों के लिए सीखने लायक है.उन्होंने कहा, &#039;केएल राहुल जूनियर खिलाड़ियों के लिए एक रोल मॉडल हैं कि रेड बॉल और व्हाइट बॉल क्रिकेट कैसे खेलना चाहिए और दोनों प्रारूपों को किस तरह अप्रोच करना चाहिए.&#039;---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/mohammed-siraj-playing-xi-sitanshu-kotak-team-management-reply-bmsp-dskc-2710305-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `सिराज को खिलाते क्यों नहीं, टीम में रखते क्यों हैं? बैटिंग कोच कोटक की दो टूक- हर बात नहीं बताएगा मैनेजमेंट - AajTak`,
+    summary_hi: `न्यूजीलैंड के खिलाफ टेस्ट सीरीज में मोहम्मद सिराज को लगातार प्लेइंग-11 से बाहर रखने के फैसले पर उठ रहे सवालों के बीच भारतीय टीम के बैटिंग कोच सितांशु कोटक ने आलोचकों को दो टूक जवाब दिया है. उन्होंने साफ कहा कि टीम मैनेजमेंट के कुछ फैसलों के`,
+    content_hi: `न्यूजीलैंड के खिलाफ टेस्ट सीरीज में मोहम्मद सिराज को लगातार प्लेइंग-11 से बाहर रखने के फैसले पर उठ रहे सवालों के बीच भारतीय टीम के बैटिंग कोच सितांशु कोटक ने आलोचकों को दो टूक जवाब दिया है. उन्होंने साफ कहा कि टीम मैनेजमेंट के कुछ फैसलों के पीछे ऐसी वजहें होती हैं, जिन्हें सार्वजनिक रूप से समझाया नहीं जा सकता.
+
+कोटक ने यह भी सवाल उठाया कि किसी फैसले पर अलग राय रखने का मतलब यह नहीं है कि टीम मैनेजमेंट गलत है. और पढ़ेंसिराज को लेकर विवाद उस समय और गहरा गया, जब न्यूजीलैंड के खिलाफ दूसरे और आखिरी टेस्ट के तीसरे दिन आकाश दीप के कन्कशन सब्स्टीट्यूट के तौर पर भी सिराज को मैदान पर नहीं उतारा गया.
+
+उनकी जगह प्रसिद्ध कृष्णा को मौका दिया गया. इसके बाद एक बार फिर सवाल उठने लगे कि जब सिराज टीम में मौजूद हैं तो उन्हें खेलने का मौका क्यों नहीं दिया जा रहा है.प्रसिद्ध कृष्णा को लेकर पहले ही हो चुका था फैसलाकोटक ने कन्कशन सब्स्टीट्यूट के चयन पर स्थिति स्पष्ट करते हुए बताया कि यह फैसला मैच शुरू होने से पहले ही ले लिया गया था.
+
+उन्होंने कहा कि टॉस से पहले ही प्रसिद्ध कृष्णा का नाम तय करके अधिकारियों को बता दिया गया था. इसलिए आकाश दीप के चोटिल होने के बाद उनकी जगह प्रसिद्ध को मैदान पर उतारा गया. Advertisement        कोटक ने चौथे दिन का खेल समाप्त होने के बाद कहा, &#039;कन्कशन सब्स्टीट्यूट पहले ही तय कर लिया गया था और टॉस से पहले प्रसिद्ध का नाम बता दिया गया था.&#039;यह भी पढ़ें - क्राइस्टचर्च टेस्ट में टीम इंडिया को बड़ा झटका, पहली पारी के हीरो आकाश दीप OUT, प्रसिद्ध कृष्णा की एंट्रीसिराज को टीम में रखने की वजह भी बताईसिराज को प्लेइंग-11 में जगह नहीं मिलने पर लगातार हो रही चर्चा के बीच कोटक ने कहा कि टीम मैनेजमेंट के कुछ फैसलों के बारे में वह सार्वजनिक रूप से कुछ नहीं बताएंगे.
+
+उन्होंने इस बात पर भी जोर दिया कि सिराज को टीम में इसलिए रखा गया है क्योंकि वह अच्छे खिलाड़ी हैं और टीम को उनसे वापसी की उम्मीद है.कोटक ने कहा, &#039;सिराज के मामले में कुछ ऐसी बातें हैं, जिन्हें टीम मैनेजमेंट नहीं बताएगा. मैंने कई लोगों को यह कहते सुना कि अगर सिराज खेल ही नहीं रहे हैं तो उन्हें टीम में क्यों रखा गया है?
+
+उन्हें टीम में इसलिए रखा गया है क्योंकि वह अच्छे खिलाड़ी हैं और हमें उम्मीद है कि वह वापसी कर सकते हैं.&#039;उन्होंने कप्तान शुभमन गिल के पहले दिए गए बयान का भी जिक्र किया. गिल पहले ही स्पष्ट कर चुके हैं कि इस समय टीम को किसी दूसरे खिलाड़ी की जरूरत थी. कोटक ने कहा कि टीम मैनेजमेंट हर फैसले के पीछे की पूरी कहानी सार्वजनिक नहीं करता.
+
+Advertisement        उन्होंने श्रीलंका के खिलाफ दूसरे टेस्ट में सिराज के प्रदर्शन का उदाहरण देते हुए कहा कि टीम इस तरह की बातें नहीं करती कि अगर सिराज ने उस मैच में पांच विकेट लिए होते तो उन्हें इस सीरीज में मौका मिल जाता.यह भी पढ़ें - पाकिस्तानी टीम पर PCB मेहरबान, नकवी ने खोला खजाना, एशिया कप राइजिंग स्टार्स का नाम भी बदला&#039;आपकी राय मेरी राय से अलग है तो इसका मतलब यह नहीं कि मैं गलत हूं&#039;कोटक ने टीम मैनेजमेंट के फैसलों पर हो रही आलोचना को लेकर भी कड़ा रुख अपनाया.
+
+उन्होंने कहा कि टीम के हित को ध्यान में रखकर ही हर फैसला लिया जाता है. पिछले चार-पांच दिनों से इस मुद्दे पर अलग-अलग राय सामने आ रही हैं, लेकिन सिर्फ असहमति के आधार पर किसी को गलत नहीं ठहराया जा सकता.उन्होंने कहा, &#039;टीम मैनेजमेंट जो भी फैसला लेता है, वह टीम के सर्वोत्तम हित को ध्यान में रखकर लिया जाता है.
+
+मैं पिछले चार-पांच दिनों से अलग-अलग राय देख रहा हूं. सिर्फ इसलिए कि आपकी राय मेरी राय से अलग है, इसका मतलब यह नहीं कि मैं गलत हूं.&#039;कोटक ने अपनी बात समझाने के लिए परिवार का उदाहरण भी दिया. उन्होंने कहा, &#039;जैसे आपकी और आपके बेटे की राय अलग हो सकती है. सिर्फ अलग राय रखने के लिए किसी को सजा नहीं दी जा सकती.&#039; Advertisement        कोटक का यह बयान ऐसे समय आया है, जब सिराज को लगातार बाहर रखने के फैसले पर टीम मैनेजमेंट की रणनीति को लेकर सवाल उठ रहे हैं.जायसवाल को कट शॉट खेलने में सावधानी बरतने की सलाहकोटक ने इस दौरान युवा सलामी बल्लेबाज यशस्वी जायसवाल की बल्लेबाजी पर भी बात की.
+
+उन्होंने कहा कि जायसवाल को यह बेहतर तरीके से समझना होगा कि शुरुआती ओवरों में कौन सी गेंदों को छोड़ना है और किन पर शॉट खेलना है. खासकर कट शॉट खेलने की प्रवृत्ति पर उन्हें काम करने की जरूरत है, क्योंकि इस शॉट के कारण उन्हें कई बार अपना विकेट गंवाना पड़ा है.कोटक के मुताबिक, शुरुआती 10 ओवर में बल्लेबाज के लिए यह समझना बेहद जरूरी है कि किस गेंद को खेलने का जोखिम लेना है और किसे छोड़ देना है.उन्होंने कहा, &#039;सलामी बल्लेबाजों को शुरुआती 10 ओवर में पता होना चाहिए कि कौन सी गेंद छोड़नी है और कौन सी खेलनी है.
+
+कुछ ऐसे शॉट हैं, जिनकी वजह से आप आउट हुए हैं. आपको उनसे बचना चाहिए. गेंद की मूवमेंट कम होने या पिच के थोड़ा आसान होने का इंतजार करना चाहिए.&#039;उन्होंने बताया कि जायसवाल के साथ सिर्फ तकनीक पर ही नहीं, बल्कि मानसिकता को लेकर भी बातचीत की जा रही है. कोटक ने कहा, &#039;हम जायसवाल के साथ उनकी तकनीक के साथ-साथ मानसिकता पर भी काम कर रहे हैं.&#039; Advertisement        यह भी पढ़ें- IND Vs NZ: 303 रन बाकी, भारत की जीत मुमकिन...
+
+लेकिन क्राइस्टचर्च का मौसम बनेगा विलेन?केएल राहुल को बताया युवा खिलाड़ियों का रोल मॉडलकोटक ने अनुभवी बल्लेबाज केएल राहुल की भी जमकर तारीफ की. उन्होंने राहुल को युवा खिलाड़ियों के लिए एक आदर्श बताया और कहा कि उनसे यह सीखा जा सकता है कि रेड बॉल और व्हाइट बॉल क्रिकेट में किस तरह बल्लेबाजी करनी चाहिए.कोटक के मुताबिक, राहुल का खेल के दोनों प्रारूपों को समझने और उनके हिसाब से अपनी बल्लेबाजी का तरीका बदलने का अंदाज युवा खिलाड़ियों के लिए सीखने लायक है.उन्होंने कहा, &#039;केएल राहुल जूनियर खिलाड़ियों के लिए एक रोल मॉडल हैं कि रेड बॉल और व्हाइट बॉल क्रिकेट कैसे खेलना चाहिए और दोनों प्रारूपों को किस तरह अप्रोच करना चाहिए.&#039;---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/mohammed-siraj-playing-xi-sitanshu-kotak-team-management-reply-bmsp-dskc-2710305-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक सिराज को खिलाते क्यों नहीं, टीम में रखते क्यों हैं? बैटिंग कोच कोटक की दो टूक- हर बात नहीं बताएगा मैनेजमेंट - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 412,
+    title: `Who Is Modi Bowing Down To?`,
+    slug: `who-is-modi-bowing-down-to-2026`,
+    original_title: `Who Is Modi Bowing Down To?`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:37Z`,
+    updated_at: `2026-12-01T08:06:37Z`,
+    source_name: `Rediff.com`,
+    source_url: `https://m.rediff.com/movies/report/usha-mangeshkar-honoured-with-bhupen-hazarika-national-award/20261130.htm`,
+    source_courtesy: `Source: Rediff.com`,
+    image_url: `/images/articles/who-is-modi-bowing-down-to-2026.webp`,
+    image_alt: `Who Is Modi Bowing Down To?`,
+    image_courtesy: `Image: Rediff.com (External Source Attribution)`,
+    image_photographer: `Rediff.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Bhupenda was very close to the Mangeshkars, especially Latadidi (Mangeshkar) and Ashadidi (Bhosle). They collaborated over many masterpieces. Their songs together are sung and hummed all across the world to this day.IMAGE: Prime Minister Na`,
+    content: `Bhupenda was very close to the Mangeshkars, especially Latadidi (Mangeshkar) and Ashadidi (Bhosle). They collaborated over many masterpieces. Their songs together are sung and hummed all across the world to this day.IMAGE: Prime Minister Narendra Modi with Usha Mangeshkar. Photograph: Kind courtesy Press Information BureauKey PointsUsha Mangeshkar is the first recipient of the Bharat Ratna Dr Bhupen Hazarika National Award.Prime Minister Narendra Modi presented the award on November 29 at Bharat Mandapam in New Delhi.The award includes a cash prize of Rs 10 lakh and a citation, recognising contributions to music, cinema, or arts.&nbsp;Prime Minister Narendra Modi presented the first Bharat Ratna Dr Bhupen Hazarika National Award to Usha Mangeshkar on November 29 at the Bharat Mandapam in New Delhi.
+
+The ceremony marked the grand finale of Bhupendas birth centenary celebrations.The honour includes a cash prize of Rs 10 lakh and an official citation.Usha Mangeshkar is being honoured for her immense contributions to playback music and her collaborative association with Bhupen Hazarikas musical creations.Ushajis voice brought life to several of Bhupendas compositionsIMAGE: Prime Minister Narendra Modi with Usha Mangeshkar and Assam Chief Minister Himanta Biswa Sarma, among others.
+
+Photograph: Kind courtesy Press Information BureauSharing glimpses of Usha Mangeshkar receiving the award, Assam Chief Minister Himanta Biswa Sarma tweeted, A beautiful beginning to a new tradition of celebrating the legends who have enriched Indian music and culture. It gives me immense joy to see Smt Usha Mangeshkarji receive the inaugural Dr Bhupen Hazarika National Award from Adarniya @narendramodiji.Her voice brought life to several of Bhupendas compositions, creating a musical bond that Assam continues to cherish.
+
+An honour that carries a very special meaning for us.The Assam government will confer the award once every three years.Bhupenda was very close to the MangeshkarsIMAGE: Prime Minister Modi with Usha Mangeshkar. Photograph: Kind courtesy Press Information BureauExpressing her happiness at the honour conferred upon her, Usha Mangeshkar tells Subhash K Jha.
+
+To be given such an honour, and that too named after a musician as great as Bhupenda, is a blessing. And to receive the honour from the prime minister himself, what more could I ask for?Ushaji recalls her long association with Bhupenda: He was very close to the Mangeshkars, especially Latadidi (Mangeshkar) and Ashadidi (Bhosle).
+
+They collaborated over many masterpieces. Their songs together are sung and hummed all across the world to this day.I had the privilege to work with the legendary maestro, frequently performing his compositions on stage in both Assamese and Bengali. One of my most celebrated Assamese songs composed by Bhupenda is Luitate Mor Ghar, capturing the spirit of Assam.Padmar Dhumuhai is another timeless classic duet composed by Bhupenda which I had the privilege to sing with him.
+
+I also sang Bhupendas Sangram Jibanar Jodi Eti Naam, a revolutionary song focused on human struggles and social justice.Then there were Palashaer Rang, Barsar Ei Rimjhim... so many. As this honour comes to me, I remember all the music and laughter we Mangeshkars shared with Bhupenda.Photographs curated by Satish Bodas/Rediff
+
+---
+
+**Original Source:** [Rediff.com](https://m.rediff.com/movies/report/usha-mangeshkar-honoured-with-bhupen-hazarika-national-award/20261130.htm)`,
+    title_en: `Who Is Modi Bowing Down To?`,
+    summary_en: `Bhupenda was very close to the Mangeshkars, especially Latadidi (Mangeshkar) and Ashadidi (Bhosle). They collaborated over many masterpieces. Their songs together are sung and hummed all across the world to this day.IMAGE: Prime Minister Na`,
+    content_en: `Bhupenda was very close to the Mangeshkars, especially Latadidi (Mangeshkar) and Ashadidi (Bhosle). They collaborated over many masterpieces. Their songs together are sung and hummed all across the world to this day.IMAGE: Prime Minister Narendra Modi with Usha Mangeshkar. Photograph: Kind courtesy Press Information BureauKey PointsUsha Mangeshkar is the first recipient of the Bharat Ratna Dr Bhupen Hazarika National Award.Prime Minister Narendra Modi presented the award on November 29 at Bharat Mandapam in New Delhi.The award includes a cash prize of Rs 10 lakh and a citation, recognising contributions to music, cinema, or arts.&nbsp;Prime Minister Narendra Modi presented the first Bharat Ratna Dr Bhupen Hazarika National Award to Usha Mangeshkar on November 29 at the Bharat Mandapam in New Delhi.
+
+The ceremony marked the grand finale of Bhupendas birth centenary celebrations.The honour includes a cash prize of Rs 10 lakh and an official citation.Usha Mangeshkar is being honoured for her immense contributions to playback music and her collaborative association with Bhupen Hazarikas musical creations.Ushajis voice brought life to several of Bhupendas compositionsIMAGE: Prime Minister Narendra Modi with Usha Mangeshkar and Assam Chief Minister Himanta Biswa Sarma, among others.
+
+Photograph: Kind courtesy Press Information BureauSharing glimpses of Usha Mangeshkar receiving the award, Assam Chief Minister Himanta Biswa Sarma tweeted, A beautiful beginning to a new tradition of celebrating the legends who have enriched Indian music and culture. It gives me immense joy to see Smt Usha Mangeshkarji receive the inaugural Dr Bhupen Hazarika National Award from Adarniya @narendramodiji.Her voice brought life to several of Bhupendas compositions, creating a musical bond that Assam continues to cherish.
+
+An honour that carries a very special meaning for us.The Assam government will confer the award once every three years.Bhupenda was very close to the MangeshkarsIMAGE: Prime Minister Modi with Usha Mangeshkar. Photograph: Kind courtesy Press Information BureauExpressing her happiness at the honour conferred upon her, Usha Mangeshkar tells Subhash K Jha.
+
+To be given such an honour, and that too named after a musician as great as Bhupenda, is a blessing. And to receive the honour from the prime minister himself, what more could I ask for?Ushaji recalls her long association with Bhupenda: He was very close to the Mangeshkars, especially Latadidi (Mangeshkar) and Ashadidi (Bhosle).
+
+They collaborated over many masterpieces. Their songs together are sung and hummed all across the world to this day.I had the privilege to work with the legendary maestro, frequently performing his compositions on stage in both Assamese and Bengali. One of my most celebrated Assamese songs composed by Bhupenda is Luitate Mor Ghar, capturing the spirit of Assam.Padmar Dhumuhai is another timeless classic duet composed by Bhupenda which I had the privilege to sing with him.
+
+I also sang Bhupendas Sangram Jibanar Jodi Eti Naam, a revolutionary song focused on human struggles and social justice.Then there were Palashaer Rang, Barsar Ei Rimjhim... so many. As this honour comes to me, I remember all the music and laughter we Mangeshkars shared with Bhupenda.Photographs curated by Satish Bodas/Rediff
+
+---
+
+**Original Source:** [Rediff.com](https://m.rediff.com/movies/report/usha-mangeshkar-honoured-with-bhupen-hazarika-national-award/20261130.htm)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Rediff.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Who Is Modi Bowing Down To?.`,
+    primary_source: `Rediff.com`,
+  },
+  {
+    id: 413,
+    title: `ग्लोबल बॉक्स ऑफिस के 'राजा-राम' बने रणबीर कपूर, 26वें दिन नहीं रुका Ramayana की बंपर कमाई का रथ - Jagran`,
+    slug: `26-ramayana-jagran-2026`,
+    original_title: `ग्लोबल बॉक्स ऑफिस के 'राजा-राम' बने रणबीर कपूर, 26वें दिन नहीं रुका Ramayana की बंपर कमाई का रथ - Jagran`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:39Z`,
+    updated_at: `2026-12-01T08:06:39Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/entertainment/box-office-ramayana-worldwide-collection-day-26-report-ranbir-kapoor-movie-earning-globally-1854-crore-40453940.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/26-ramayana-jagran-2026.webp`,
+    image_alt: `ग्लोबल बॉक्स ऑफिस के 'राजा-राम' बने रणबीर कपूर, 26वें दिन नहीं रुका Ramayana की बंपर कमाई का रथ - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `अभिनेता रणबीर कपूर की फिल्म रामायणम् कमाई के मामले में पूरी दुनिया में शानदार प्रदर्शन करती हुई आगे बढ़ रही है।`,
+    content: `अभिनेता रणबीर कपूर की फिल्म रामायणम् कमाई के मामले में पूरी दुनिया में शानदार प्रदर्शन करती हुई आगे बढ़ रही है।
+
+रामायणम् कलेक्शन रिपोर्ट (फोटो क्रेडिट- एक्स)
+
+रामायणम् ने ग्लोबली किया इतना बिजनेस
+
+एंटरटेनमेंट डेस्क, नई दिल्ली। निर्देशक नितेश तिवारी की रामायणम् की रिलीज को जल्द ही पहला महीना पूरा हो जाएगा। इसक बावजूद अभिनेता रणबीर कपूर, साई पल्लवी और यश स्टारर इस माइथोलॉजिकल फिल्म को लेकर फैंस में क्रेज कम होता हुआ नजर नहीं आ रहा है। जिसका सीधा उदाहरण रामायणम् पार्ट-1 की वर्ल्डवाइड कमाई को देखकर लगाया जा सकता है।
+
+रिलीज के 26वें दिन रामायणम् ने दुनियाभर में एक बार फिर से बंपर कलेक्शन का डंका बजाया है और ये साबित कर दिया है कि ग्लोबल बॉक्स ऑफिस पर अभी ये मूवी और लंबे समय तक राज करेगी।
+
+### 26वें दिन रामायणम् का वर्ल्डवाइड कलेक्शन
+
+अक्सर देखा जाता है कि वीकेंड के बाद फिल्मों की कमाई में गिरावट जरूर आती है, लेकिन अगर कोई भी फिल्म सोमवार के दिन रिलीज के तीन सप्ताह से अधिक का समय पूरा करने के बाद 10 करोड़ के आस-पास का कारोबार करती है, वह उसके लिए बड़ी बात होती है। सैकनिल्क की रिपोर्ट के अनुसार रणबीर कपूर की रामायणम् (Ramayana) ने भी रिलीज के 26वें दिन लगभग ग्लोबली इतनी ही कमाई की है।
+
+इसकी मदद से अब रामायणम् पार्ट-1 का टोटल वर्ल्डवाइड कलेक्शन 1854 करोड़ के पार पहुंच गया है और इसके साथ ही अब रामायणम् हिंदी सिनेमा की ग्लोबली सबसे अधिक कमाई करने वाली दूसरी फिल्म बन गई है। इस मूवी से आगे सुपरस्टार आमिर खान की 10 साल पहले आई ब्लॉकबस्टर फिल्म दंगल है, जिसने दुनियाभर में तकरीबन 2000 करोड़ का बिजनेस किया था।
+
+लेकिन फिलहाल जिस तरह से चौथा वीकेंड रामायणम् के लिए कमाई के लिहाज से गुजरा है। उसको देखकर ये अंदाजा आसानी से लगाया जा सकता है कि अभी भी रणबीर की माइथोलॉजिकल फिल्म दंगल का रिकॉर्ड तोड़ती हुई नजर आ सकती है।
+
+आपको बता दें कि इस साल की सबसे अधिक कमाई करने वाली फिल्म रणवीर सिंह की धुरंधर 2 थी, जिसने वर्ल्डवाइड 1850 करोड़ से अधिक का कारोबार किया था, जिसे अब रणबीर कपूर की रामायणम् ने पीछे छोड़ दिया है और अपने नाम एक खास उपलब्धि दर्ज की है। जल्द ही रामायणम् बॉलीवुड की हाईएस्ट ग्रॉसिंग फिल्म भी बनती हुई नजर आ सकती है।
+
+यह भी पढ़ें- 26वें दिन बदला Ramayana की कमाई का गणित, सोमवार को रणबीर कपूर की फिल्म का कलेक्शन कर देगा हैरान
+
+यह भी पढ़ें- 25वें दिन Ramayana पर हुई नोटों की बारिश, दुनियाभर में 2000 करोड़ रुपये के करीब पहुंचा कलेक्शन
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/entertainment/box-office-ramayana-worldwide-collection-day-26-report-ranbir-kapoor-movie-earning-globally-1854-crore-40453940.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ग्लोबल बॉक्स ऑफिस के 'राजा-राम' बने रणबीर कपूर, 26वें दिन नहीं रुका Ramayana की बंपर कमाई का रथ - Jagran`,
+    summary_hi: `अभिनेता रणबीर कपूर की फिल्म रामायणम् कमाई के मामले में पूरी दुनिया में शानदार प्रदर्शन करती हुई आगे बढ़ रही है।`,
+    content_hi: `अभिनेता रणबीर कपूर की फिल्म रामायणम् कमाई के मामले में पूरी दुनिया में शानदार प्रदर्शन करती हुई आगे बढ़ रही है।
+
+रामायणम् कलेक्शन रिपोर्ट (फोटो क्रेडिट- एक्स)
+
+रामायणम् ने ग्लोबली किया इतना बिजनेस
+
+एंटरटेनमेंट डेस्क, नई दिल्ली। निर्देशक नितेश तिवारी की रामायणम् की रिलीज को जल्द ही पहला महीना पूरा हो जाएगा। इसक बावजूद अभिनेता रणबीर कपूर, साई पल्लवी और यश स्टारर इस माइथोलॉजिकल फिल्म को लेकर फैंस में क्रेज कम होता हुआ नजर नहीं आ रहा है। जिसका सीधा उदाहरण रामायणम् पार्ट-1 की वर्ल्डवाइड कमाई को देखकर लगाया जा सकता है।
+
+रिलीज के 26वें दिन रामायणम् ने दुनियाभर में एक बार फिर से बंपर कलेक्शन का डंका बजाया है और ये साबित कर दिया है कि ग्लोबल बॉक्स ऑफिस पर अभी ये मूवी और लंबे समय तक राज करेगी।
+
+### 26वें दिन रामायणम् का वर्ल्डवाइड कलेक्शन
+
+अक्सर देखा जाता है कि वीकेंड के बाद फिल्मों की कमाई में गिरावट जरूर आती है, लेकिन अगर कोई भी फिल्म सोमवार के दिन रिलीज के तीन सप्ताह से अधिक का समय पूरा करने के बाद 10 करोड़ के आस-पास का कारोबार करती है, वह उसके लिए बड़ी बात होती है। सैकनिल्क की रिपोर्ट के अनुसार रणबीर कपूर की रामायणम् (Ramayana) ने भी रिलीज के 26वें दिन लगभग ग्लोबली इतनी ही कमाई की है।
+
+इसकी मदद से अब रामायणम् पार्ट-1 का टोटल वर्ल्डवाइड कलेक्शन 1854 करोड़ के पार पहुंच गया है और इसके साथ ही अब रामायणम् हिंदी सिनेमा की ग्लोबली सबसे अधिक कमाई करने वाली दूसरी फिल्म बन गई है। इस मूवी से आगे सुपरस्टार आमिर खान की 10 साल पहले आई ब्लॉकबस्टर फिल्म दंगल है, जिसने दुनियाभर में तकरीबन 2000 करोड़ का बिजनेस किया था।
+
+लेकिन फिलहाल जिस तरह से चौथा वीकेंड रामायणम् के लिए कमाई के लिहाज से गुजरा है। उसको देखकर ये अंदाजा आसानी से लगाया जा सकता है कि अभी भी रणबीर की माइथोलॉजिकल फिल्म दंगल का रिकॉर्ड तोड़ती हुई नजर आ सकती है।
+
+आपको बता दें कि इस साल की सबसे अधिक कमाई करने वाली फिल्म रणवीर सिंह की धुरंधर 2 थी, जिसने वर्ल्डवाइड 1850 करोड़ से अधिक का कारोबार किया था, जिसे अब रणबीर कपूर की रामायणम् ने पीछे छोड़ दिया है और अपने नाम एक खास उपलब्धि दर्ज की है। जल्द ही रामायणम् बॉलीवुड की हाईएस्ट ग्रॉसिंग फिल्म भी बनती हुई नजर आ सकती है।
+
+यह भी पढ़ें- 26वें दिन बदला Ramayana की कमाई का गणित, सोमवार को रणबीर कपूर की फिल्म का कलेक्शन कर देगा हैरान
+
+यह भी पढ़ें- 25वें दिन Ramayana पर हुई नोटों की बारिश, दुनियाभर में 2000 करोड़ रुपये के करीब पहुंचा कलेक्शन
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/entertainment/box-office-ramayana-worldwide-collection-day-26-report-ranbir-kapoor-movie-earning-globally-1854-crore-40453940.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ग्लोबल बॉक्स ऑफिस के 'राजा-राम' बने रणबीर कपूर, 26वें दिन नहीं रुका Ramayana की बंपर कमाई का रथ - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 414,
+    title: `Vivek Oberoi says the reaction of children to 'Ramayana' holds more value than its box office collection`,
+    slug: `vivek-oberoi-says-the-reaction-of-children-to-ramayana-holds-more-valu-2026`,
+    original_title: `Vivek Oberoi says the reaction of children to 'Ramayana' holds more value than its box office collection`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:41Z`,
+    updated_at: `2026-12-01T08:06:41Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vivek-oberoi-says-the-reaction-of-children-to-ramayana-holds-more-value-than-its-box-office-collection-of-over-rs-1800-crore-everyone-from-grandparents-aged-80-to-85-years-old-to-five-year-old-children/articleshow/136270279.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/vivek-oberoi-says-the-reaction-of-children-to-ramayana-holds-more-valu-2026.jpg`,
+    image_alt: `Vivek Oberoi says the reaction of children to 'Ramayana' holds more value than its box office collection`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Vivek Oberoi believes the success of Nitesh Tiwari’s ‘Ramayana’ should not be judged solely by its impressive box-office numbers. The actor, who essays Vidyuthjiva in the mythological epic, feels that bringing the story of Lord Ram closer t`,
+    content: `Vivek Oberoi believes the success of Nitesh Tiwari’s ‘Ramayana’ should not be judged solely by its impressive box-office numbers. The actor, who essays Vidyuthjiva in the mythological epic, feels that bringing the story of Lord Ram closer to a new generation is a much bigger achievement than earning hundreds of crores at the ticket window.
+
+He also opened up about accepting a role with limited screen time and why being associated with the film was important to him.Speaking to reporters at an event in Mumbai on Saturday, Vivek discussed the film’s cultural significance and the encouraging response it has received from children.
+
+The actor was present at a special screening of ‘Ramayana’ organised for children battling cancer.Reflecting on the film’s commercial performance, Vivek said its true worth could not be determined by the money it has made.“A film like Ramayana, I don’t think its value can be measured in monetary terms, like how many crores it earned or didn’t earn," he said.
+
+He further shared how children from his family and social circle had responded to the film, describing their appreciation as particularly meaningful.“What I personally loved is the reaction from the children — my own kids, my sister’s children who attended the premiere, and the children of my friends — they’ve all reached out to say that this has been a great service," Vivek added.The actor believes that introducing the younger generation to an epic that forms an integral part of India's cultural heritage is one of the film's biggest contributions.Vivek also took a trip down memory lane, recalling how he would watch Ramanand Sagar's iconic 1987 television series ‘Ramayan’ with his family every Sunday.
+
+He feels the new film has recreated that sense of togetherness by bringing audiences across generations to theatres.“The story of Lord Ram, which is so beautiful and offers such profound inspiration, is a cornerstone of our cultural heritage. We’ve managed to convey this to children in such an engaging and accessible way," he explained.Pointing to the film's wide appeal, Vivek said it has found an audience among both young children and elderly viewers.“Everyone, from grandparents aged 80 to 85 years old to five-year-old children, is enjoying it.
+
+I don’t think there could be a greater contribution than this," he said.Why Vivek Oberoi agreed to play Vidyuthjiva in ‘Ramayana’Although his character has a relatively small part in the larger narrative, Vivek said the opportunity to be associated with a story as significant as ‘Ramayana’ was reason enough to come on board.When producer Namit Malhotra approached him to portray Vidyuthjiva, the actor viewed his contribution as a small “aahuti" in the larger “mahayagna" of ‘Ramayana’.
+
+Vidyuthjiva is Shurpanakha's husband, with Rakul Preet Singh playing the latter in the film.The mythological epic features Ranbir Kapoor as Rama, Sai Pallavi as Sita, Yash as Ravana and Sunny Deol as Hanuman.‘Ramayana’ box-office performanceAs per reported figures, ‘Ramayana’ has collected over Rs 1,814 crore worldwide in 24 days of its theatrical run.
+
+Its domestic collection stands at Rs 1,015.20 crore net, with gross earnings of over Rs 1,212 crore. The film has also earned more than Rs 602 crore from overseas markets.The film has reportedly overtaken ‘Baahubali 2: The Conclusion’ and ‘Dhurandhar 2: The Revenge’ to emerge as the second-highest-grossing Indian film worldwide, with Aamir Khan's ‘Dangal’ continuing to hold the top position.Mounted on a reported budget of over Rs 2,000 crore, the film has also become the first non-sequel to cross the Rs 1,000 crore net mark at the domestic box office.The second instalment of ‘Ramayana’ is scheduled to arrive in theatres during Diwali 2028.Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vivek-oberoi-says-the-reaction-of-children-to-ramayana-holds-more-value-than-its-box-office-collection-of-over-rs-1800-crore-everyone-from-grandparents-aged-80-to-85-years-old-to-five-year-old-children/articleshow/136270279.cms)`,
+    title_en: `Vivek Oberoi says the reaction of children to 'Ramayana' holds more value than its box office collection`,
+    summary_en: `Vivek Oberoi believes the success of Nitesh Tiwari’s ‘Ramayana’ should not be judged solely by its impressive box-office numbers. The actor, who essays Vidyuthjiva in the mythological epic, feels that bringing the story of Lord Ram closer t`,
+    content_en: `Vivek Oberoi believes the success of Nitesh Tiwari’s ‘Ramayana’ should not be judged solely by its impressive box-office numbers. The actor, who essays Vidyuthjiva in the mythological epic, feels that bringing the story of Lord Ram closer to a new generation is a much bigger achievement than earning hundreds of crores at the ticket window.
+
+He also opened up about accepting a role with limited screen time and why being associated with the film was important to him.Speaking to reporters at an event in Mumbai on Saturday, Vivek discussed the film’s cultural significance and the encouraging response it has received from children.
+
+The actor was present at a special screening of ‘Ramayana’ organised for children battling cancer.Reflecting on the film’s commercial performance, Vivek said its true worth could not be determined by the money it has made.“A film like Ramayana, I don’t think its value can be measured in monetary terms, like how many crores it earned or didn’t earn," he said.
+
+He further shared how children from his family and social circle had responded to the film, describing their appreciation as particularly meaningful.“What I personally loved is the reaction from the children — my own kids, my sister’s children who attended the premiere, and the children of my friends — they’ve all reached out to say that this has been a great service," Vivek added.The actor believes that introducing the younger generation to an epic that forms an integral part of India's cultural heritage is one of the film's biggest contributions.Vivek also took a trip down memory lane, recalling how he would watch Ramanand Sagar's iconic 1987 television series ‘Ramayan’ with his family every Sunday.
+
+He feels the new film has recreated that sense of togetherness by bringing audiences across generations to theatres.“The story of Lord Ram, which is so beautiful and offers such profound inspiration, is a cornerstone of our cultural heritage. We’ve managed to convey this to children in such an engaging and accessible way," he explained.Pointing to the film's wide appeal, Vivek said it has found an audience among both young children and elderly viewers.“Everyone, from grandparents aged 80 to 85 years old to five-year-old children, is enjoying it.
+
+I don’t think there could be a greater contribution than this," he said.Why Vivek Oberoi agreed to play Vidyuthjiva in ‘Ramayana’Although his character has a relatively small part in the larger narrative, Vivek said the opportunity to be associated with a story as significant as ‘Ramayana’ was reason enough to come on board.When producer Namit Malhotra approached him to portray Vidyuthjiva, the actor viewed his contribution as a small “aahuti" in the larger “mahayagna" of ‘Ramayana’.
+
+Vidyuthjiva is Shurpanakha's husband, with Rakul Preet Singh playing the latter in the film.The mythological epic features Ranbir Kapoor as Rama, Sai Pallavi as Sita, Yash as Ravana and Sunny Deol as Hanuman.‘Ramayana’ box-office performanceAs per reported figures, ‘Ramayana’ has collected over Rs 1,814 crore worldwide in 24 days of its theatrical run.
+
+Its domestic collection stands at Rs 1,015.20 crore net, with gross earnings of over Rs 1,212 crore. The film has also earned more than Rs 602 crore from overseas markets.The film has reportedly overtaken ‘Baahubali 2: The Conclusion’ and ‘Dhurandhar 2: The Revenge’ to emerge as the second-highest-grossing Indian film worldwide, with Aamir Khan's ‘Dangal’ continuing to hold the top position.Mounted on a reported budget of over Rs 2,000 crore, the film has also become the first non-sequel to cross the Rs 1,000 crore net mark at the domestic box office.The second instalment of ‘Ramayana’ is scheduled to arrive in theatres during Diwali 2028.Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vivek-oberoi-says-the-reaction-of-children-to-ramayana-holds-more-value-than-its-box-office-collection-of-over-rs-1800-crore-everyone-from-grandparents-aged-80-to-85-years-old-to-five-year-old-children/articleshow/136270279.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Vivek Oberoi says the reaction of children to 'Ramayana' holds more value than its box office collection.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 415,
+    title: `अखंड रामायण पाठ के बाद सुगही गांव में भंडारा: श्रद्धालुओं ने प्रसाद ग्रहण किया और भगवान श्रीराम का आशीर्वाद... - Dainik Bhaskar`,
+    slug: `ramayana-breaking-report-23318-415-2026`,
+    original_title: `अखंड रामायण पाठ के बाद सुगही गांव में भंडारा: श्रद्धालुओं ने प्रसाद ग्रहण किया और भगवान श्रीराम का आशीर्वाद... - Dainik Bhaskar`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T08:06:48Z`,
+    updated_at: `2026-12-01T08:06:48Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/uttar-pradesh/siddharthnagar/uskabazar/news/sugahi-village-siddharthnagar-akhand-ramayan-path-bhandara-prasad-139850506.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/ramayana-breaking-report-23318-415-2026.jpg`,
+    image_alt: `अखंड रामायण पाठ के बाद सुगही गांव में भंडारा: श्रद्धालुओं ने प्रसाद ग्रहण किया और भगवान श्रीराम का आशीर्वाद... - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `सिद्धार्थनगर के उसका बाजार ब्लॉक के सुगही गांव में अखंड रामायण पाठ के समापन के बाद सोमवार को भंडारा हुआ। गांव और आसपास के इलाकों से आए श्रद्धालुओं ने प्रसाद ग्रहण किया।`,
+    content: `सिद्धार्थनगर के उसका बाजार ब्लॉक के सुगही गांव में अखंड रामायण पाठ के समापन के बाद सोमवार को भंडारा हुआ। गांव और आसपास के इलाकों से आए श्रद्धालुओं ने प्रसाद ग्रहण किया।
+
+ग्रामीणों ने मिलकर अखंड रामायण पाठ का आयोजन किया था। श्रद्धालुओं ने रामचरितमानस की चौपाइयों का पाठ किया और सुना। कार्यक्रम के दौरान रामनाम और भक्ति गीत गूंजते रहे।
+
+पाठ पूरा होने के बाद पूजा-अर्चना की गई। इसके बाद भंडारा शुरू हुआ। सुबह से श्रद्धालु पहुंचने लगे और ग्रामीणों ने उन्हें प्रसाद बांटा।
+
+आयोजन में ग्रामीणों ने सहयोग किया। कार्यक्रम के दौरान गांव में धार्मिक माहौल रहा।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/siddharthnagar/uskabazar/news/sugahi-village-siddharthnagar-akhand-ramayan-path-bhandara-prasad-139850506.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `अखंड रामायण पाठ के बाद सुगही गांव में भंडारा: श्रद्धालुओं ने प्रसाद ग्रहण किया और भगवान श्रीराम का आशीर्वाद... - Dainik Bhaskar`,
+    summary_hi: `सिद्धार्थनगर के उसका बाजार ब्लॉक के सुगही गांव में अखंड रामायण पाठ के समापन के बाद सोमवार को भंडारा हुआ। गांव और आसपास के इलाकों से आए श्रद्धालुओं ने प्रसाद ग्रहण किया।`,
+    content_hi: `सिद्धार्थनगर के उसका बाजार ब्लॉक के सुगही गांव में अखंड रामायण पाठ के समापन के बाद सोमवार को भंडारा हुआ। गांव और आसपास के इलाकों से आए श्रद्धालुओं ने प्रसाद ग्रहण किया।
+
+ग्रामीणों ने मिलकर अखंड रामायण पाठ का आयोजन किया था। श्रद्धालुओं ने रामचरितमानस की चौपाइयों का पाठ किया और सुना। कार्यक्रम के दौरान रामनाम और भक्ति गीत गूंजते रहे।
+
+पाठ पूरा होने के बाद पूजा-अर्चना की गई। इसके बाद भंडारा शुरू हुआ। सुबह से श्रद्धालु पहुंचने लगे और ग्रामीणों ने उन्हें प्रसाद बांटा।
+
+आयोजन में ग्रामीणों ने सहयोग किया। कार्यक्रम के दौरान गांव में धार्मिक माहौल रहा।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/siddharthnagar/uskabazar/news/sugahi-village-siddharthnagar-akhand-ramayan-path-bhandara-prasad-139850506.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक अखंड रामायण पाठ के बाद सुगही गांव में भंडारा: श्रद्धालुओं ने प्रसाद ग्रहण किया और भगवान श्रीराम का आशीर्वाद... - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+{
     id: 398,
     title: `Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility'`,
     slug: `jansens-ipl-retirement-pbks-co-owner-wants-boards-to-take-greater-2026`,
