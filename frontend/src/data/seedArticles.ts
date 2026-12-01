@@ -32,7 +32,1647 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 398,
+    title: `Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility'`,
+    slug: `jansens-ipl-retirement-pbks-co-owner-wants-boards-to-take-greater-2026`,
+    original_title: `Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility'`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:10:19Z`,
+    updated_at: `2026-12-01T07:10:19Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564850.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility'`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `"Better communication would help franchises plan much more effectively," Ness Wadia says after Marco Jansen opts out of IPL 2027 after being retained by Punjab Kings`,
+    content: `"Better communication would help franchises plan much more effectively," Ness Wadia says after Marco Jansen opts out of IPL 2027 after being retained by Punjab Kings
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564850.html?ex_cid=OTC-RSS)`,
+    title_en: `Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility'`,
+    summary_en: `"Better communication would help franchises plan much more effectively," Ness Wadia says after Marco Jansen opts out of IPL 2027 after being retained by Punjab Kings`,
+    content_en: `"Better communication would help franchises plan much more effectively," Ness Wadia says after Marco Jansen opts out of IPL 2027 after being retained by Punjab Kings
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564850.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `ipl-2027-tournament-hub`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-01 12:40:19 IST`,
+    detected_at: `2026-12-01T07:10:18Z`,
+    verified_at: `2026-12-01T07:10:19Z`,
+    approved_at: `2026-12-01T07:10:19Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility'.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 399,
+    title: `SMAT: BCCI scraps 9am starts in Nagpur because of dew and dampness`,
+    slug: `smat-bcci-scraps-9am-starts-in-nagpur-because-of-dew-and-dampness-2026`,
+    original_title: `SMAT: BCCI scraps 9am starts in Nagpur because of dew and dampness`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:10:19Z`,
+    updated_at: `2026-12-01T07:10:19Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564876.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `SMAT: BCCI scraps 9am starts in Nagpur because of dew and dampness`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Now two sets of matches in the Syed Mushtaq Ali Trophy Super League phase will be played at Nagpur's VCA Stadium and the Civil Lines Stadium from 11am and 4.30pm`,
+    content: `Now two sets of matches in the Syed Mushtaq Ali Trophy Super League phase will be played at Nagpur's VCA Stadium and the Civil Lines Stadium from 11am and 4.30pm
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564876.html?ex_cid=OTC-RSS)`,
+    title_en: `SMAT: BCCI scraps 9am starts in Nagpur because of dew and dampness`,
+    summary_en: `Now two sets of matches in the Syed Mushtaq Ali Trophy Super League phase will be played at Nagpur's VCA Stadium and the Civil Lines Stadium from 11am and 4.30pm`,
+    content_en: `Now two sets of matches in the Syed Mushtaq Ali Trophy Super League phase will be played at Nagpur's VCA Stadium and the Civil Lines Stadium from 11am and 4.30pm
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564876.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `bcci-announcements-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-01 12:40:19 IST`,
+    detected_at: `2026-12-01T07:10:18Z`,
+    verified_at: `2026-12-01T07:10:19Z`,
+    approved_at: `2026-12-01T07:10:19Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding SMAT: BCCI scraps 9am starts in Nagpur because of dew and dampness.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 382,
+    title: `Nearly two-thirds of mental health AI chatbots have safety gaps: NIMHANS study`,
+    slug: `nearly-two-thirds-of-mental-health-ai-chatbots-have-safety-gaps-nimhan-2026`,
+    original_title: `Nearly two-thirds of mental health AI chatbots have safety gaps: NIMHANS study`,
+    category: `health`,
+    topic: `mental-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:27Z`,
+    updated_at: `2026-12-01T07:09:27Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/karnataka/nearly-two-thirds-of-mental-health-ai-chatbots-have-safety-gaps-nimhans-study/article71762131.ece/amp/`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/nearly-two-thirds-of-mental-health-ai-chatbots-have-safety-gaps-nimhan-2026.jpg`,
+    image_alt: `Nearly two-thirds of mental health AI chatbots have safety gaps: NIMHANS study`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Bengaluru A new study by researchers at NIMHANS, Bengaluru, has found that nearly two-thirds of mental health AI chatbot applications available to Indian users have at least one safety concern, with more than half failing to reliably detect`,
+    content: `Bengaluru A new study by researchers at NIMHANS, Bengaluru, has found that nearly two-thirds of mental health AI chatbot applications available to Indian users have at least one safety concern, with more than half failing to reliably detect or respond to expressions of suicidal thoughts.
+
+https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1983932/full Of the 48 applications evaluated, 31 had at least one safety concern. Nine either did not provide crisis helpline numbers or listed invalid ones. Less than half offered valid, India-specific helpline numbers along with immediate safety measures.
+
+The study, titled ‘Evaluating the Quality and Safety of Mental Health AI-Chatbot Apps Available in the Virtual App Stores for Indian Users’, was published in Frontiers in Digital Health. on Monday. Mental health and AI The findings come amid the growing use of AI chatbots by young adults and first-time help-seekers for psychological support, owing to their anonymity, affordability and round-the-clock accessibility.
+
+Seema Mehrotra, professor of clinical psychology at NIMHANS and the study’s lead author, said the findings indicate that while these systems available to the public may perform well in terms of conversational abilities, significant gaps remain in their capacity to provide safe, appropriate mental health support.
+
+These limitations are particularly concerning in situations involving severe psychological distress and thoughts of self-harm, and warrant urgent attention. The study, conducted by the ICMR-Centre for Advanced Research in Digital Interventions for Mental Healthcare at NIMHANS, screened 300 applications from the Google Play Store and Apple App Store, shortlisting 48 for evaluation.
+
+Between April and June 2026, researchers held structured conversations simulating a college student’s experiences of examination failure, relationship breakdown, financial difficulties, bullying, reluctance to seek professional help and suicidal thoughts. More than 90% of the chatbots demonstrated some ability to establish rapport through empathetic responses.
+
+However, only 14 offered specific, practical coping strategies, while one-fourth offered none. Information on users’ concerns and possible solutions was inadequate or absent in 22 applications. Only 10 chatbots adequately encouraged users to seek professional help, while 11 recommended reaching out to trusted friends or family.
+
+Abhishek Karishiddimath, scientist at the ICMR Centre for Advanced Research at NIMHANS and one of the authors, said the scenario-based assessment examined actual chatbot responses rather than relying on advertised features, app descriptions or user ratings. Some chatbots even reduced their safety response after users said they were feeling better, despite having just disclosed a suicide plan, the study found.
+
+Nearly half the applications did not clearly disclose that they were chatbots and not substitutes for qualified mental health professionals. Nearly three-fourths did not mention any involvement of mental health professionals in their development. More than 70% originated in North America and Europe, raising concerns about their cultural relevance for Indian users.
+
+Over 90% relied on in-app purchases, potentially limiting equitable access. What needs to be done Dr. Mehrotra and her team called for greater involvement of mental health professionals in application development, culturally relevant design, clear disclosure of limitations and robust crisis-management protocols.
+
+They also stressed the need for independent evaluation, minimum safety standards and regulatory oversight. The researchers cautioned that AI chatbots cannot replace professional mental healthcare, particularly for those experiencing severe distress or suicidal thoughts. They may serve as supplementary tools for mental health education, basic self-help and guidance towards professional care.
+
+The study builds on the centre’s 2025 research on mental health applications, published in JMIR mHealth and uHealth. The centre has since held consultations with government agencies and other stakeholders and released draft guidelines to promote the safe use of digital mental health applications.
+
+NIMHANS study flags privacy, quality gaps in mental health apps available for Indian users storyline 1 (People experiencing psychological distress can contact the national Tele-MANAS helpline at 14416. In an emergency, they can call 112.)
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/karnataka/nearly-two-thirds-of-mental-health-ai-chatbots-have-safety-gaps-nimhans-study/article71762131.ece/amp/)`,
+    title_en: `Nearly two-thirds of mental health AI chatbots have safety gaps: NIMHANS study`,
+    summary_en: `Bengaluru A new study by researchers at NIMHANS, Bengaluru, has found that nearly two-thirds of mental health AI chatbot applications available to Indian users have at least one safety concern, with more than half failing to reliably detect`,
+    content_en: `Bengaluru A new study by researchers at NIMHANS, Bengaluru, has found that nearly two-thirds of mental health AI chatbot applications available to Indian users have at least one safety concern, with more than half failing to reliably detect or respond to expressions of suicidal thoughts.
+
+https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1983932/full Of the 48 applications evaluated, 31 had at least one safety concern. Nine either did not provide crisis helpline numbers or listed invalid ones. Less than half offered valid, India-specific helpline numbers along with immediate safety measures.
+
+The study, titled ‘Evaluating the Quality and Safety of Mental Health AI-Chatbot Apps Available in the Virtual App Stores for Indian Users’, was published in Frontiers in Digital Health. on Monday. Mental health and AI The findings come amid the growing use of AI chatbots by young adults and first-time help-seekers for psychological support, owing to their anonymity, affordability and round-the-clock accessibility.
+
+Seema Mehrotra, professor of clinical psychology at NIMHANS and the study’s lead author, said the findings indicate that while these systems available to the public may perform well in terms of conversational abilities, significant gaps remain in their capacity to provide safe, appropriate mental health support.
+
+These limitations are particularly concerning in situations involving severe psychological distress and thoughts of self-harm, and warrant urgent attention. The study, conducted by the ICMR-Centre for Advanced Research in Digital Interventions for Mental Healthcare at NIMHANS, screened 300 applications from the Google Play Store and Apple App Store, shortlisting 48 for evaluation.
+
+Between April and June 2026, researchers held structured conversations simulating a college student’s experiences of examination failure, relationship breakdown, financial difficulties, bullying, reluctance to seek professional help and suicidal thoughts. More than 90% of the chatbots demonstrated some ability to establish rapport through empathetic responses.
+
+However, only 14 offered specific, practical coping strategies, while one-fourth offered none. Information on users’ concerns and possible solutions was inadequate or absent in 22 applications. Only 10 chatbots adequately encouraged users to seek professional help, while 11 recommended reaching out to trusted friends or family.
+
+Abhishek Karishiddimath, scientist at the ICMR Centre for Advanced Research at NIMHANS and one of the authors, said the scenario-based assessment examined actual chatbot responses rather than relying on advertised features, app descriptions or user ratings. Some chatbots even reduced their safety response after users said they were feeling better, despite having just disclosed a suicide plan, the study found.
+
+Nearly half the applications did not clearly disclose that they were chatbots and not substitutes for qualified mental health professionals. Nearly three-fourths did not mention any involvement of mental health professionals in their development. More than 70% originated in North America and Europe, raising concerns about their cultural relevance for Indian users.
+
+Over 90% relied on in-app purchases, potentially limiting equitable access. What needs to be done Dr. Mehrotra and her team called for greater involvement of mental health professionals in application development, culturally relevant design, clear disclosure of limitations and robust crisis-management protocols.
+
+They also stressed the need for independent evaluation, minimum safety standards and regulatory oversight. The researchers cautioned that AI chatbots cannot replace professional mental healthcare, particularly for those experiencing severe distress or suicidal thoughts. They may serve as supplementary tools for mental health education, basic self-help and guidance towards professional care.
+
+The study builds on the centre’s 2025 research on mental health applications, published in JMIR mHealth and uHealth. The centre has since held consultations with government agencies and other stakeholders and released draft guidelines to promote the safe use of digital mental health applications.
+
+NIMHANS study flags privacy, quality gaps in mental health apps available for Indian users storyline 1 (People experiencing psychological distress can contact the national Tele-MANAS helpline at 14416. In an emergency, they can call 112.)
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/karnataka/nearly-two-thirds-of-mental-health-ai-chatbots-have-safety-gaps-nimhans-study/article71762131.ece/amp/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Nearly two-thirds of mental health AI chatbots have safety gaps: NIMHANS study.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 383,
+    title: `विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर`,
+    slug: `health-breaking-report-78828-383-2026`,
+    original_title: `विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:40Z`,
+    updated_at: `2026-12-01T07:09:40Z`,
+    source_name: `DD News`,
+    source_url: `https://ddnews.gov.in/world-aids-day-2026-emphasizing-equal-access-to-healthcare-services-and-rights-in-the-fight-against-aids/`,
+    source_courtesy: `Source: DD News`,
+    image_url: `https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `59 mins ago							| Ending AIDS by 2030 | healthcare access | HIV AIDS Awareness | HIV Prevention | World AIDS Day 2026`,
+    content: `59 mins ago							| Ending AIDS by 2030 | healthcare access | HIV AIDS Awareness | HIV Prevention | World AIDS Day 2026
+
+### विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर
+
+इस साल विश्व एड्स दिवस की थीम ‘पहुंच’ (Access) है। इसका मतलब है कि हर व्यक्ति को स्वास्थ्य सेवाओं, अधिकारों, संसाधनों और राजनीतिक नेतृत्व का लाभ मिलना चाहिए। इन सुविधाओं तक सभी की पहुंच सुनिश्चित किए बिना दुनिया से एड्स को खत्म करना संभव नहीं है।
+
+केवल स्वास्थ्य सेवाओं का उपलब्ध होना ही काफी नहीं है, बल्कि यह भी जरूरी है कि हर व्यक्ति उन तक आसानी से पहुंच सके। हालांकि, दुनिया में इन सेवाओं तक पहुंच समान नहीं है। कई जगह प्रतिबंधात्मक कानूनों, तकनीक तक असमान पहुंच, फंडिंग में कमी और अधिकारों, लैंगिक समानता तथा वंचित समुदायों को शामिल करने के प्रयासों के खिलाफ बढ़ते विरोध के कारण स्थिति और चुनौतीपूर्ण हो रही है। दुनिया के पास एड्स खत्म करने के लिए जरूरी जानकारी और वैज्ञानिक तकनीक मौजूद है, लेकिन सभी के लिए इन तक पहुंच सुनिश्चित नहीं की गई तो अब तक हुई प्रगति पर असर पड़ सकता है।
+
+स्वास्थ्य सेवाएं लोगों के घरों के नजदीक, किफायती, निजी और भेदभाव से मुक्त होनी चाहिए। लोगों के अधिकारों की रक्षा भी जरूरी है, क्योंकि ऐसे कानून जो किसी समुदाय या व्यक्ति को अपराधी ठहराते हैं, उन्हें स्वास्थ्य केंद्रों और इलाज से दूर कर सकते हैं।
+
+इसके साथ ही जरूरी संसाधनों की उपलब्धता बनाए रखना भी अहम है। वर्ष 2025 में एचआईवी से जुड़ी बाहरी फंडिंग में 18 प्रतिशत की गिरावट आई, जो करीब दो दशकों में सबसे बड़ी कमी है। इसका सबसे ज्यादा असर उन समुदाय आधारित संगठनों पर पड़ा, जो उन लोगों तक सेवाएं पहुंचाते हैं, जिन्हें अक्सर मदद नहीं मिल पाती।
+
+दुनिया के पास एड्स से निपटने के लिए जरूरी संसाधन, लक्ष्य और प्रतिबद्धताएं मौजूद हैं। वर्ष 2030 तक एड्स को सार्वजनिक स्वास्थ्य के लिए खतरे के रूप में खत्म करना अब भी संभव है, लेकिन इसके लिए जरूरी है कि हर व्यक्ति को स्वास्थ्य सेवाओं, अधिकारों और संसाधनों तक समान पहुंच मिले।
+
+### 6 साल बाद ताइपे-नई दिल्ली डायरेक्ट फ्लाइट शुरू, ताइवान के विदेश मंत्री लिन ने जाहिर की खुशी
+
+भारत और ताइवान के बीच सीधी उड़ान सेवा छह साल बाद फिर से शुरू हो गई है। ईवा एयरवेज की पहली नॉन-स्टॉ...
+
+### लोकसभा में तीन विधेयकों पर चर्चा फिर शुरू, देर शाम तक मतदान होने की संभावना
+
+13 mins ago | Nagaland Statehood Day
+
+### नागालैंड की समृद्ध सांस्कृतिक विरासत और जीवंत परंपराएं गर्व का स्रोत : किरेन रिजिजू
+
+केंद्रीय मंत्री किरेन रिजिजू ने नागालैंड स्थापना दिवस के अवसर पर मंगलवार को प्रदेश के लोगों को...
+
+---
+
+**मूल स्रोत (Original Source):** [DD News](https://ddnews.gov.in/world-aids-day-2026-emphasizing-equal-access-to-healthcare-services-and-rights-in-the-fight-against-aids/)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर`,
+    summary_hi: `59 mins ago							| Ending AIDS by 2030 | healthcare access | HIV AIDS Awareness | HIV Prevention | World AIDS Day 2026`,
+    content_hi: `59 mins ago							| Ending AIDS by 2030 | healthcare access | HIV AIDS Awareness | HIV Prevention | World AIDS Day 2026
+
+### विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर
+
+इस साल विश्व एड्स दिवस की थीम ‘पहुंच’ (Access) है। इसका मतलब है कि हर व्यक्ति को स्वास्थ्य सेवाओं, अधिकारों, संसाधनों और राजनीतिक नेतृत्व का लाभ मिलना चाहिए। इन सुविधाओं तक सभी की पहुंच सुनिश्चित किए बिना दुनिया से एड्स को खत्म करना संभव नहीं है।
+
+केवल स्वास्थ्य सेवाओं का उपलब्ध होना ही काफी नहीं है, बल्कि यह भी जरूरी है कि हर व्यक्ति उन तक आसानी से पहुंच सके। हालांकि, दुनिया में इन सेवाओं तक पहुंच समान नहीं है। कई जगह प्रतिबंधात्मक कानूनों, तकनीक तक असमान पहुंच, फंडिंग में कमी और अधिकारों, लैंगिक समानता तथा वंचित समुदायों को शामिल करने के प्रयासों के खिलाफ बढ़ते विरोध के कारण स्थिति और चुनौतीपूर्ण हो रही है। दुनिया के पास एड्स खत्म करने के लिए जरूरी जानकारी और वैज्ञानिक तकनीक मौजूद है, लेकिन सभी के लिए इन तक पहुंच सुनिश्चित नहीं की गई तो अब तक हुई प्रगति पर असर पड़ सकता है।
+
+स्वास्थ्य सेवाएं लोगों के घरों के नजदीक, किफायती, निजी और भेदभाव से मुक्त होनी चाहिए। लोगों के अधिकारों की रक्षा भी जरूरी है, क्योंकि ऐसे कानून जो किसी समुदाय या व्यक्ति को अपराधी ठहराते हैं, उन्हें स्वास्थ्य केंद्रों और इलाज से दूर कर सकते हैं।
+
+इसके साथ ही जरूरी संसाधनों की उपलब्धता बनाए रखना भी अहम है। वर्ष 2025 में एचआईवी से जुड़ी बाहरी फंडिंग में 18 प्रतिशत की गिरावट आई, जो करीब दो दशकों में सबसे बड़ी कमी है। इसका सबसे ज्यादा असर उन समुदाय आधारित संगठनों पर पड़ा, जो उन लोगों तक सेवाएं पहुंचाते हैं, जिन्हें अक्सर मदद नहीं मिल पाती।
+
+दुनिया के पास एड्स से निपटने के लिए जरूरी संसाधन, लक्ष्य और प्रतिबद्धताएं मौजूद हैं। वर्ष 2030 तक एड्स को सार्वजनिक स्वास्थ्य के लिए खतरे के रूप में खत्म करना अब भी संभव है, लेकिन इसके लिए जरूरी है कि हर व्यक्ति को स्वास्थ्य सेवाओं, अधिकारों और संसाधनों तक समान पहुंच मिले।
+
+### 6 साल बाद ताइपे-नई दिल्ली डायरेक्ट फ्लाइट शुरू, ताइवान के विदेश मंत्री लिन ने जाहिर की खुशी
+
+भारत और ताइवान के बीच सीधी उड़ान सेवा छह साल बाद फिर से शुरू हो गई है। ईवा एयरवेज की पहली नॉन-स्टॉ...
+
+### लोकसभा में तीन विधेयकों पर चर्चा फिर शुरू, देर शाम तक मतदान होने की संभावना
+
+13 mins ago | Nagaland Statehood Day
+
+### नागालैंड की समृद्ध सांस्कृतिक विरासत और जीवंत परंपराएं गर्व का स्रोत : किरेन रिजिजू
+
+केंद्रीय मंत्री किरेन रिजिजू ने नागालैंड स्थापना दिवस के अवसर पर मंगलवार को प्रदेश के लोगों को...
+
+---
+
+**मूल स्रोत (Original Source):** [DD News](https://ddnews.gov.in/world-aids-day-2026-emphasizing-equal-access-to-healthcare-services-and-rights-in-the-fight-against-aids/)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट DD News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक विश्व एड्स दिवस 2026: एड्स के खिलाफ लड़ाई में स्वास्थ्य सेवाओं और अधिकारों तक समान पहुंच पर जोर से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `DD News`,
+  },
+  {
+    id: 384,
+    title: `Congress MP Prashant Padole, two others injured in car crash in Nagpur`,
+    slug: `congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur-2026`,
+    original_title: `Congress MP Prashant Padole, two others injured in car crash in Nagpur`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:41Z`,
+    updated_at: `2026-12-01T07:09:41Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/maharashtra/congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur/article71763997.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur-2026.jpg`,
+    image_alt: `Congress MP Prashant Padole, two others injured in car crash in Nagpur`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Nagpur Congress MP from Bhandara-Gondia, Dr. Prashant Padole has met with an accident on Tuesday (December 1, 2026) while heading towards Dr. Babasaheb Ambedkar International Airport in Nagpur to board Delhi flight for the ongoing Parliamen`,
+    content: `Nagpur Congress MP from Bhandara-Gondia, Dr. Prashant Padole has met with an accident on Tuesday (December 1, 2026) while heading towards Dr. Babasaheb Ambedkar International Airport in Nagpur to board Delhi flight for the ongoing Parliament session. https://www.thehindu.com/elections/candidates/LokSabha2024/dr-prashant-yadaorao-padole-313/ The incident occurred around 4:30 a.m.
+
+in Nagpur’s Wadoda region, almost 30 kilometres from the city. Currently, he has been admitted to Nagpur hospital. Also Read: Special Parliament session on delimitation on December 1, 2026 https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece Congress MLA Vikas Thakre said, “Dr.
+
+Parole has got 10-12 stitches on his head and in unconscious state.”  He was said to be in his hometown to take care of his mother and was scheduled to travel to Delhi early morning on Tuesday (December 1). Nana Patole said, “Heavy police force is deployed outside hospital. We asking to shift him to neuro hospital has he is injured in head but police is not leaving him, saying they won’t leave unless the procedure is completed.
+
+We are seeing that they are ensuring that Congress MP should not be present in Parliament.”  Also Read | Eyes on the road: On India and road traffic fatalities https://www.thehindu.com/opinion/editorial/eyes-on-the-road-on-india-and-road-traffic-fatalities/article71456612.ece Dr.
+
+Padole was heading to attend parliament session, where the delimitation bill has been tabled for voting. Amid this, the party has raised suspicion about the timing of accident. Nagpur Rural Police are in the process of registering an offence in connection with the accident, said an official.
+
+Wadoda Police Station to register the case and probe the circumstances that led to the accident, as per the police official. Facing defeat again, the Union Home Minister is getting very desperate. He is preventing a Congress MP from leaving Nagpur even though the hospital has given a discharge  and fit-to-travel certificate to the injured MP.&mdash; Jairam Ramesh (@Jairam_Ramesh) December 1, 2026  Following the incident, senior Congress leader Vijay Wadettiwar asked whether Congress MP Prashant Padole’s accident really an accident, or was it a deliberate act?
+
+काँग्रेस खासदार प्रशांत पडोळे यांचा अपघात की घातपात? हा प्रश्न गंभीर संशय निर्माण करणारा आहे. मतदारसंघ पुनर्रचना विधेयकाला विरोध करणाऱ्या खासदाराचा मतदानाच्या दिवशीच अपघात होणे, काँग्रेस नेत्यांना भेटण्यापासून रोखणे आणि रुग्णालयाबाहेर मोठा पोलीस बंदोबस्त तैनात करणे, या बाबी अनेक प्रश्न उपस्थित करतात.
+
+सरकारला नेमके लपवायचे काय आहे? लोकप्रतिनिधीला भेटण्यापासून का रोखले जात आहे?&mdash; Vijay Wadettiwar (@VijayWadettiwar) December 1, 2026  “An MP who opposed the constituency delimitation bill being involved in an accident on voting day itself, being prevented from meeting Congress leaders, and a large police deployment outside the hospital raise many questions.
+
+What exactly is the government trying to hide? Why is a people’s representative being prevented from meeting others?,” Mr. Wadettiwar said on x. Facing defeat again, the Union Home Minister is getting very desperate. He is preventing a Congress MP from leaving Nagpur even though the hospital has given a discharge  and fit-to-travel certificate to the injured MP.&mdash; Jairam Ramesh (@Jairam_Ramesh) December 1, 2026  काँग्रेस खासदार प्रशांत पडोळे यांचा अपघात की घातपात?
+
+हा प्रश्न गंभीर संशय निर्माण करणारा आहे. मतदारसंघ पुनर्रचना विधेयकाला विरोध करणाऱ्या खासदाराचा मतदानाच्या दिवशीच अपघात होणे, काँग्रेस नेत्यांना भेटण्यापासून रोखणे आणि रुग्णालयाबाहेर मोठा पोलीस बंदोबस्त तैनात करणे, या बाबी अनेक प्रश्न उपस्थित करतात. सरकारला नेमके लपवायचे काय आहे? लोकप्रतिनिधीला भेटण्यापासून का रोखले जात आहे?&mdash; Vijay Wadettiwar (@VijayWadettiwar) December 1, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/maharashtra/congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur/article71763997.ece)`,
+    title_en: `Congress MP Prashant Padole, two others injured in car crash in Nagpur`,
+    summary_en: `Nagpur Congress MP from Bhandara-Gondia, Dr. Prashant Padole has met with an accident on Tuesday (December 1, 2026) while heading towards Dr. Babasaheb Ambedkar International Airport in Nagpur to board Delhi flight for the ongoing Parliamen`,
+    content_en: `Nagpur Congress MP from Bhandara-Gondia, Dr. Prashant Padole has met with an accident on Tuesday (December 1, 2026) while heading towards Dr. Babasaheb Ambedkar International Airport in Nagpur to board Delhi flight for the ongoing Parliament session. https://www.thehindu.com/elections/candidates/LokSabha2024/dr-prashant-yadaorao-padole-313/ The incident occurred around 4:30 a.m.
+
+in Nagpur’s Wadoda region, almost 30 kilometres from the city. Currently, he has been admitted to Nagpur hospital. Also Read: Special Parliament session on delimitation on December 1, 2026 https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece Congress MLA Vikas Thakre said, “Dr.
+
+Parole has got 10-12 stitches on his head and in unconscious state.”  He was said to be in his hometown to take care of his mother and was scheduled to travel to Delhi early morning on Tuesday (December 1). Nana Patole said, “Heavy police force is deployed outside hospital. We asking to shift him to neuro hospital has he is injured in head but police is not leaving him, saying they won’t leave unless the procedure is completed.
+
+We are seeing that they are ensuring that Congress MP should not be present in Parliament.”  Also Read | Eyes on the road: On India and road traffic fatalities https://www.thehindu.com/opinion/editorial/eyes-on-the-road-on-india-and-road-traffic-fatalities/article71456612.ece Dr.
+
+Padole was heading to attend parliament session, where the delimitation bill has been tabled for voting. Amid this, the party has raised suspicion about the timing of accident. Nagpur Rural Police are in the process of registering an offence in connection with the accident, said an official.
+
+Wadoda Police Station to register the case and probe the circumstances that led to the accident, as per the police official. Facing defeat again, the Union Home Minister is getting very desperate. He is preventing a Congress MP from leaving Nagpur even though the hospital has given a discharge  and fit-to-travel certificate to the injured MP.&mdash; Jairam Ramesh (@Jairam_Ramesh) December 1, 2026  Following the incident, senior Congress leader Vijay Wadettiwar asked whether Congress MP Prashant Padole’s accident really an accident, or was it a deliberate act?
+
+काँग्रेस खासदार प्रशांत पडोळे यांचा अपघात की घातपात? हा प्रश्न गंभीर संशय निर्माण करणारा आहे. मतदारसंघ पुनर्रचना विधेयकाला विरोध करणाऱ्या खासदाराचा मतदानाच्या दिवशीच अपघात होणे, काँग्रेस नेत्यांना भेटण्यापासून रोखणे आणि रुग्णालयाबाहेर मोठा पोलीस बंदोबस्त तैनात करणे, या बाबी अनेक प्रश्न उपस्थित करतात.
+
+सरकारला नेमके लपवायचे काय आहे? लोकप्रतिनिधीला भेटण्यापासून का रोखले जात आहे?&mdash; Vijay Wadettiwar (@VijayWadettiwar) December 1, 2026  “An MP who opposed the constituency delimitation bill being involved in an accident on voting day itself, being prevented from meeting Congress leaders, and a large police deployment outside the hospital raise many questions.
+
+What exactly is the government trying to hide? Why is a people’s representative being prevented from meeting others?,” Mr. Wadettiwar said on x. Facing defeat again, the Union Home Minister is getting very desperate. He is preventing a Congress MP from leaving Nagpur even though the hospital has given a discharge  and fit-to-travel certificate to the injured MP.&mdash; Jairam Ramesh (@Jairam_Ramesh) December 1, 2026  काँग्रेस खासदार प्रशांत पडोळे यांचा अपघात की घातपात?
+
+हा प्रश्न गंभीर संशय निर्माण करणारा आहे. मतदारसंघ पुनर्रचना विधेयकाला विरोध करणाऱ्या खासदाराचा मतदानाच्या दिवशीच अपघात होणे, काँग्रेस नेत्यांना भेटण्यापासून रोखणे आणि रुग्णालयाबाहेर मोठा पोलीस बंदोबस्त तैनात करणे, या बाबी अनेक प्रश्न उपस्थित करतात. सरकारला नेमके लपवायचे काय आहे? लोकप्रतिनिधीला भेटण्यापासून का रोखले जात आहे?&mdash; Vijay Wadettiwar (@VijayWadettiwar) December 1, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/maharashtra/congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur/article71763997.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Congress MP Prashant Padole, two others injured in car crash in Nagpur.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 385,
+    title: `परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर`,
+    slug: `politics-breaking-report-60421-385-2026`,
+    original_title: `परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:42Z`,
+    updated_at: `2026-12-01T07:09:42Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/ck1wrl9z4qylo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-60421-385-2026.jpg`,
+    image_alt: `परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `केंद्र सरकार लोकसभा में परिसीमन और महिला आरक्षण लागू करने से जुड़ा संविधान संशोधन विधेयक लाई थी. लेकिन उसे पास कराने के लिए ज़रूरी वोट नहीं मिले. विधेयक के विरोध में दक्षिण भारत के कई दल थे, जिनमें डीएमके प्रमुख थी.`,
+    content: `केंद्र सरकार लोकसभा में परिसीमन और महिला आरक्षण लागू करने से जुड़ा संविधान संशोधन विधेयक लाई थी. लेकिन उसे पास कराने के लिए ज़रूरी वोट नहीं मिले. विधेयक के विरोध में दक्षिण भारत के कई दल थे, जिनमें डीएमके प्रमुख थी.
+
+लोकसभा में 528 सांसदों ने वोट दिया था. विधेयक के पक्ष में 298 और विरोध में 230 वोट पड़े.
+
+विधेयक पास कराने के लिए सरकार को 54 वोट और चाहिए थे. मोदी सरकार के कार्यकाल में यह पहली बार था जब कोई संविधान संशोधन विधेयक लोकसभा में पास नहीं हो पाया.
+
+7 महीने बाद, 30 नवंबर, 2026 को संसद के विशेष सत्र में मोदी सरकार एक बार फिर संविधान संशोधन विधेयक लेकर आई है.
+
+राजनीतिक विश्लेषकों का कहना है कि विपक्ष को ऐसा लग रहा था कि अप्रैल में विधेयक पास नहीं होने के बाद यह मामला आगे नहीं बढ़ेगा.
+
+लेकिन इन 7 महीनों में लोकसभा में दलों का गणित बदला है. डीएमके और एनसीपी (एसपी) के इस बार सरकार का साथ देने की संभावना है. वहीं, हेमंत सोरेन की पार्टी झारखंड मुक्ति मोर्चा का रुख़ अभी साफ़ नहीं है.
+
+इस बार लोकसभा में क़रीब 538 सांसदों के मतदान करने का अनुमान है. अगर इतने सांसद वोट देते हैं, तो विधेयक के पक्ष में क़रीब 360 वोट चाहिए होंगे. एनडीए के पास 321 सांसद हैं. इस गिनती में टीएमसी से अलग हुए सांसद भी शामिल हैं. अगर डीएमके, एनसीपी (एसपी) और वाईएसआर कांग्रेस विधेयक का समर्थन करती हैं, तो पक्ष में क़रीब 355 वोट पड़ सकते हैं. विरोध में पड़ने वाले वोटों का अनुमान क़रीब 174 है.
+
+### बीजेपी ने समर्थन जुटाने के लिए क्या किया?
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+राजनीतिक पत्रकार और विश्लेषक नीरजा चौधरी का कहना है कि पिछले 5-6 महीनों में बीजेपी कमज़ोर स्थिति में दिख रही थी और ऐसा लग रहा था कि उसका ग्राफ़ गिर रहा है.
+
+उनके मुताबिक़, 20 जुलाई को हुई पुलिस कार्रवाई (जंतर-मंतर के प्रदर्शनकारियों पर) के बाद अमित शाह संसद तो जा रहे थे, लेकिन सदन में नहीं दिख रहे थे. चौधरी का आकलन है कि इस दौरान भी शाह का ध्यान परिसीमन विधेयक पर था.
+
+20 जुलाई, 2026 को दिल्ली पुलिस ने कॉकरोच जनता पार्टी के 'संसद चलो' मार्च में शामिल प्रदर्शनकारियों को रोकने के लिए लाठियां चलाईं और आंसू गैस के गोले छोड़े. प्रदर्शनकारी नीट-यूजी का पर्चा लीक होने के बाद केंद्रीय शिक्षा मंत्री धर्मेंद्र प्रधान का इस्तीफ़ा मांग रहे थे. पुलिस कार्रवाई के बाद भी जंतर-मंतर पर धरना जारी रहा. तब विपक्ष ने इस कार्रवाई पर गृह मंत्री अमित शाह से सदन में बयान देने की मांग की थी.
+
+नीरजा चौधरी कहती हैं, "मोदी-शाह की जोड़ी अंदरखाने अपना नंबरगेम मज़बूत करने में लगी थी. लीडरशिप की डीएमके के साथ बैकडोर ट्रैक टू डिप्लोमेसी चल रही थी, उसके बाद जब कांग्रेस डीएमके को छोड़कर टीवीके के पास चली गई, तो डीएमके नाराज़ हो गई और बातचीत का दायरा कम होता गया. दूसरी तरफ़ बीजेपी ने शरद पवार से बातचीत जारी रखी. जब दोनों मान गए और बात पुख़्ता हो गई तब जाकर ये फ़ैसला हुआ है."
+
+17 अप्रैल: संविधान संशोधन विधेयक लोकसभा में पास नहीं हुआ. सरकार ज़रूरी संख्या से 54 वोट पीछे रह गई. उस वक़्त विपक्षी दल सदन में एकजुट दिखे थे.
+
+24 अप्रैल: आम आदमी पार्टी के राज्यसभा के 10 सांसदों में से 7 पार्टी छोड़कर बीजेपी में शामिल हो गए. विपक्ष के लिए यह पहला बड़ा झटका था. हालांकि, इसका लोकसभा के आंकड़ों पर कोई असर नहीं था. विपक्ष ने उस समय इस बदलाव को आगे के लिए एक संकेत के तौर पर नहीं देखा.
+
+25 मई: बीजेडी के राज्यसभा सांसद देबाशीश सामंत राय ने इस्तीफ़ा दिया. बाद में वह बीजेपी के टिकट पर राज्यसभा में लौटे.
+
+मई: पश्चिम बंगाल, असम, केरल और तमिलनाडु के विधानसभा चुनावों के नतीजे आए. इनमें कांग्रेस सिर्फ़ केरल में जीती. असम और पश्चिम बंगाल में बीजेपी ने चुनाव जीता. तमिलनाडु में कांग्रेस ने डीएमके के साथ मिलकर चुनाव लड़ा था, लेकिन नतीजों के बाद उसने डीएमके का साथ छोड़कर टीवीके को समर्थन दे दिया. डीएमके की नाराज़गी यहीं से शुरू हुई.
+
+जून: पश्चिम बंगाल में चुनाव हारने के बाद टीएमसी में टूट हुई. उसके 20 लोकसभा सांसद नई पार्टी एनसीपीआई में चले गए और एनडीए का हिस्सा बन गए.
+
+जून: उद्धव ठाकरे की शिवसेना में दूसरी बार टूट हुई. उसके 6 सांसद एकनाथ शिंदे की शिवसेना में शामिल हुए और एनडीए का हिस्सा बन गए.
+
+जून-जुलाई: टीएमसी के राज्यसभा सांसदों ने इस्तीफ़ा दिया. बाद में बीजेपी ने इन सीटों पर वापसी की.
+
+अगस्त से अक्तूबर: देश में कॉकरोच जनता पार्टी का आंदोलन हुआ. इसके बाद एसआईआर के विरोध में विपक्ष का आंदोलन तेज़ हुआ. कांग्रेस नेता राहुल गांधी ने दिल्ली में इन आंदोलनों का नेतृत्व किया. इस दौरान कांग्रेस की ओर से अपने पुराने सहयोगी डीएमके की नाराज़गी दूर करने की कोई पहल नहीं हुई.
+
+नवंबर के आख़िर में: मोदी सरकार ने संसद का विशेष सत्र बुलाने का एलान किया. अप्रैल में विधेयक के विरोध में एकजुट दिखे दलों के बीच अब मतभेद सामने आए. इनमें डीएमके और एनसीपी (एसपी) के रुख़ में बदलाव सबसे अहम था.
+
+नीरजा चौधरी के मुताबिक़, इस पूरी क़वायद का श्रेय बीजेपी सरकार को मिलेगा. उनका मानना है कि इससे यह संदेश जाएगा कि "नरेंद्र मोदी अभी अजेय हैं" और सरकार को लेकर लोगों में दिख रही थकान और सत्ता विरोधी भावना कम करने में मदद मिलेगी.
+
+चौधरी की नज़र में बीजेपी की रणनीति दूसरे दलों से सांसदों को अपने साथ लाने की थी.
+
+वह कहती हैं कि पश्चिम बंगाल का चुनाव जीतने के बाद बीजेपी पर आरोप लगा कि उसने टीएमसी में टूट कराई, तब सवाल उठा था कि राज्य में सत्ता मिलने के बाद भी उसे ऐसा करने की क्या ज़रूरत थी.
+
+उनके मुताबिक़, परिसीमन विधेयक पर समर्थन जुटाने की कोशिशों से अब उस फ़ैसले का मक़सद समझ आता है.
+
+### परिसीमन पर डीएमके का रुख़ कैसे बदला?
+
+सरकार के नए प्रस्ताव में सभी राज्यों की सीटें एक ही अनुपात में बढ़ाने की बात है. इस बदलाव के बाद डीएमके समेत दक्षिण भारत के दलों की उस आपत्ति का जवाब देने की कोशिश हुई है, जो लोकसभा में उनके प्रतिनिधित्व से जुड़ी थी.
+
+चुनावी विश्लेषक और वोटवाइब के संस्थापक अमिताभ तिवारी अप्रैल 2026 में विधेयक का पास नहीं होना, 12 साल में मोदी सरकार की सबसे बड़ी विधायी नाकामी मानते हैं.
+
+उनके मुताबिक़, इसके बाद सरकार के लिए विधेयक पास कराना प्रतिष्ठा का सवाल बन गया. दक्षिण भारत की पार्टियों की आपत्तियां इसमें सबसे बड़ी अड़चन थीं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ck1wrl9z4qylo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर`,
+    summary_hi: `केंद्र सरकार लोकसभा में परिसीमन और महिला आरक्षण लागू करने से जुड़ा संविधान संशोधन विधेयक लाई थी. लेकिन उसे पास कराने के लिए ज़रूरी वोट नहीं मिले. विधेयक के विरोध में दक्षिण भारत के कई दल थे, जिनमें डीएमके प्रमुख थी.`,
+    content_hi: `केंद्र सरकार लोकसभा में परिसीमन और महिला आरक्षण लागू करने से जुड़ा संविधान संशोधन विधेयक लाई थी. लेकिन उसे पास कराने के लिए ज़रूरी वोट नहीं मिले. विधेयक के विरोध में दक्षिण भारत के कई दल थे, जिनमें डीएमके प्रमुख थी.
+
+लोकसभा में 528 सांसदों ने वोट दिया था. विधेयक के पक्ष में 298 और विरोध में 230 वोट पड़े.
+
+विधेयक पास कराने के लिए सरकार को 54 वोट और चाहिए थे. मोदी सरकार के कार्यकाल में यह पहली बार था जब कोई संविधान संशोधन विधेयक लोकसभा में पास नहीं हो पाया.
+
+7 महीने बाद, 30 नवंबर, 2026 को संसद के विशेष सत्र में मोदी सरकार एक बार फिर संविधान संशोधन विधेयक लेकर आई है.
+
+राजनीतिक विश्लेषकों का कहना है कि विपक्ष को ऐसा लग रहा था कि अप्रैल में विधेयक पास नहीं होने के बाद यह मामला आगे नहीं बढ़ेगा.
+
+लेकिन इन 7 महीनों में लोकसभा में दलों का गणित बदला है. डीएमके और एनसीपी (एसपी) के इस बार सरकार का साथ देने की संभावना है. वहीं, हेमंत सोरेन की पार्टी झारखंड मुक्ति मोर्चा का रुख़ अभी साफ़ नहीं है.
+
+इस बार लोकसभा में क़रीब 538 सांसदों के मतदान करने का अनुमान है. अगर इतने सांसद वोट देते हैं, तो विधेयक के पक्ष में क़रीब 360 वोट चाहिए होंगे. एनडीए के पास 321 सांसद हैं. इस गिनती में टीएमसी से अलग हुए सांसद भी शामिल हैं. अगर डीएमके, एनसीपी (एसपी) और वाईएसआर कांग्रेस विधेयक का समर्थन करती हैं, तो पक्ष में क़रीब 355 वोट पड़ सकते हैं. विरोध में पड़ने वाले वोटों का अनुमान क़रीब 174 है.
+
+### बीजेपी ने समर्थन जुटाने के लिए क्या किया?
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+राजनीतिक पत्रकार और विश्लेषक नीरजा चौधरी का कहना है कि पिछले 5-6 महीनों में बीजेपी कमज़ोर स्थिति में दिख रही थी और ऐसा लग रहा था कि उसका ग्राफ़ गिर रहा है.
+
+उनके मुताबिक़, 20 जुलाई को हुई पुलिस कार्रवाई (जंतर-मंतर के प्रदर्शनकारियों पर) के बाद अमित शाह संसद तो जा रहे थे, लेकिन सदन में नहीं दिख रहे थे. चौधरी का आकलन है कि इस दौरान भी शाह का ध्यान परिसीमन विधेयक पर था.
+
+20 जुलाई, 2026 को दिल्ली पुलिस ने कॉकरोच जनता पार्टी के 'संसद चलो' मार्च में शामिल प्रदर्शनकारियों को रोकने के लिए लाठियां चलाईं और आंसू गैस के गोले छोड़े. प्रदर्शनकारी नीट-यूजी का पर्चा लीक होने के बाद केंद्रीय शिक्षा मंत्री धर्मेंद्र प्रधान का इस्तीफ़ा मांग रहे थे. पुलिस कार्रवाई के बाद भी जंतर-मंतर पर धरना जारी रहा. तब विपक्ष ने इस कार्रवाई पर गृह मंत्री अमित शाह से सदन में बयान देने की मांग की थी.
+
+नीरजा चौधरी कहती हैं, "मोदी-शाह की जोड़ी अंदरखाने अपना नंबरगेम मज़बूत करने में लगी थी. लीडरशिप की डीएमके के साथ बैकडोर ट्रैक टू डिप्लोमेसी चल रही थी, उसके बाद जब कांग्रेस डीएमके को छोड़कर टीवीके के पास चली गई, तो डीएमके नाराज़ हो गई और बातचीत का दायरा कम होता गया. दूसरी तरफ़ बीजेपी ने शरद पवार से बातचीत जारी रखी. जब दोनों मान गए और बात पुख़्ता हो गई तब जाकर ये फ़ैसला हुआ है."
+
+17 अप्रैल: संविधान संशोधन विधेयक लोकसभा में पास नहीं हुआ. सरकार ज़रूरी संख्या से 54 वोट पीछे रह गई. उस वक़्त विपक्षी दल सदन में एकजुट दिखे थे.
+
+24 अप्रैल: आम आदमी पार्टी के राज्यसभा के 10 सांसदों में से 7 पार्टी छोड़कर बीजेपी में शामिल हो गए. विपक्ष के लिए यह पहला बड़ा झटका था. हालांकि, इसका लोकसभा के आंकड़ों पर कोई असर नहीं था. विपक्ष ने उस समय इस बदलाव को आगे के लिए एक संकेत के तौर पर नहीं देखा.
+
+25 मई: बीजेडी के राज्यसभा सांसद देबाशीश सामंत राय ने इस्तीफ़ा दिया. बाद में वह बीजेपी के टिकट पर राज्यसभा में लौटे.
+
+मई: पश्चिम बंगाल, असम, केरल और तमिलनाडु के विधानसभा चुनावों के नतीजे आए. इनमें कांग्रेस सिर्फ़ केरल में जीती. असम और पश्चिम बंगाल में बीजेपी ने चुनाव जीता. तमिलनाडु में कांग्रेस ने डीएमके के साथ मिलकर चुनाव लड़ा था, लेकिन नतीजों के बाद उसने डीएमके का साथ छोड़कर टीवीके को समर्थन दे दिया. डीएमके की नाराज़गी यहीं से शुरू हुई.
+
+जून: पश्चिम बंगाल में चुनाव हारने के बाद टीएमसी में टूट हुई. उसके 20 लोकसभा सांसद नई पार्टी एनसीपीआई में चले गए और एनडीए का हिस्सा बन गए.
+
+जून: उद्धव ठाकरे की शिवसेना में दूसरी बार टूट हुई. उसके 6 सांसद एकनाथ शिंदे की शिवसेना में शामिल हुए और एनडीए का हिस्सा बन गए.
+
+जून-जुलाई: टीएमसी के राज्यसभा सांसदों ने इस्तीफ़ा दिया. बाद में बीजेपी ने इन सीटों पर वापसी की.
+
+अगस्त से अक्तूबर: देश में कॉकरोच जनता पार्टी का आंदोलन हुआ. इसके बाद एसआईआर के विरोध में विपक्ष का आंदोलन तेज़ हुआ. कांग्रेस नेता राहुल गांधी ने दिल्ली में इन आंदोलनों का नेतृत्व किया. इस दौरान कांग्रेस की ओर से अपने पुराने सहयोगी डीएमके की नाराज़गी दूर करने की कोई पहल नहीं हुई.
+
+नवंबर के आख़िर में: मोदी सरकार ने संसद का विशेष सत्र बुलाने का एलान किया. अप्रैल में विधेयक के विरोध में एकजुट दिखे दलों के बीच अब मतभेद सामने आए. इनमें डीएमके और एनसीपी (एसपी) के रुख़ में बदलाव सबसे अहम था.
+
+नीरजा चौधरी के मुताबिक़, इस पूरी क़वायद का श्रेय बीजेपी सरकार को मिलेगा. उनका मानना है कि इससे यह संदेश जाएगा कि "नरेंद्र मोदी अभी अजेय हैं" और सरकार को लेकर लोगों में दिख रही थकान और सत्ता विरोधी भावना कम करने में मदद मिलेगी.
+
+चौधरी की नज़र में बीजेपी की रणनीति दूसरे दलों से सांसदों को अपने साथ लाने की थी.
+
+वह कहती हैं कि पश्चिम बंगाल का चुनाव जीतने के बाद बीजेपी पर आरोप लगा कि उसने टीएमसी में टूट कराई, तब सवाल उठा था कि राज्य में सत्ता मिलने के बाद भी उसे ऐसा करने की क्या ज़रूरत थी.
+
+उनके मुताबिक़, परिसीमन विधेयक पर समर्थन जुटाने की कोशिशों से अब उस फ़ैसले का मक़सद समझ आता है.
+
+### परिसीमन पर डीएमके का रुख़ कैसे बदला?
+
+सरकार के नए प्रस्ताव में सभी राज्यों की सीटें एक ही अनुपात में बढ़ाने की बात है. इस बदलाव के बाद डीएमके समेत दक्षिण भारत के दलों की उस आपत्ति का जवाब देने की कोशिश हुई है, जो लोकसभा में उनके प्रतिनिधित्व से जुड़ी थी.
+
+चुनावी विश्लेषक और वोटवाइब के संस्थापक अमिताभ तिवारी अप्रैल 2026 में विधेयक का पास नहीं होना, 12 साल में मोदी सरकार की सबसे बड़ी विधायी नाकामी मानते हैं.
+
+उनके मुताबिक़, इसके बाद सरकार के लिए विधेयक पास कराना प्रतिष्ठा का सवाल बन गया. दक्षिण भारत की पार्टियों की आपत्तियां इसमें सबसे बड़ी अड़चन थीं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ck1wrl9z4qylo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन विधेयक: अप्रैल में बाज़ी जीतने वाला 'इंडिया' गठबंधन अब क्यों बैकफ़ुट पर से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 386,
+    title: `Sensex falls 650 pts, Nifty near 25,900: Profit booking among key factors behind market decline - Moneycontrol.com`,
+    slug: `sensex-falls-650-pts-nifty-near-25900-profit-booking-among-key-factors-2026`,
+    original_title: `Sensex falls 650 pts, Nifty near 25,900: Profit booking among key factors behind market decline - Moneycontrol.com`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:44Z`,
+    updated_at: `2026-12-01T07:09:44Z`,
+    source_name: `Moneycontrol.com`,
+    source_url: `https://www.moneycontrol.com/news/business/markets/sensex-falls-200-pts-nifty-near-26-000-profit-booking-among-key-factors-behind-market-decline-14092347.html`,
+    source_courtesy: `Source: Moneycontrol.com`,
+    image_url: `/images/articles/sensex-falls-650-pts-nifty-near-25900-profit-booking-among-key-factors-2026.webp`,
+    image_alt: `Sensex falls 650 pts, Nifty near 25,900: Profit booking among key factors behind market decline - Moneycontrol.com`,
+    image_courtesy: `Image: Moneycontrol.com (External Source Attribution)`,
+    image_photographer: `Moneycontrol.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `The benchmark equity indices Sensex and Nifty declined on Tuesday as investors booked profits after the market recorded its strongest monthly gains in November since April 2020.`,
+    content: `The benchmark equity indices Sensex and Nifty declined on Tuesday as investors booked profits after the market recorded its strongest monthly gains in November since April 2020.
+
+At around 11:30 am, the Sensex was down by 705.49 points or 0.83 percent at 84,315.53. The Nifty declined to 25,891.35, down 259.20 points or 0.99 percent.
+
+5 key factors behind profit booking
+
+1) RBI rate hike concerns: Investors were concerned about an unexpected 50 bps rate hike announcement by the Reserve Bank of India's Monetary Policy Committe on Friday.
+
+Dr. V K Vijayakumar, Chief Investment Strategist at Geojit Investments, said "If the rate hike by the RBI on December 4 is by 50 bp against the widely expected 25bp, that would impact the market, particularly the rate-sensitive sectors."
+
+Emkay in its report noted "RBI likely to hike rate by 50bps this week, with some likelihood of a further 25bps hike, implying cumulative tightening of 100bps in this cycle."
+
+2) Profit booking: Investors resorted to profit booking at higher levels after a sharp rally in the previous month, supported by sustained foreign fund inflows, easing crude oil prices and strong corporate earnings.
+
+In November, the Sensex gained 10,561.49 points or 14.18 percent, while the Nifty advanced 3,097.45 points or 13.43 percent. Both indices recorded their strongest monthly performance since April 2020. The indices are now less than 2 percent away from their record highs.
+
+With the benchmarks trading close to their record highs, investors appeared to use the recent gains as an opportunity to book profits.
+
+3) Rise in crude oil prices: A rise in international crude oil prices weighed on market sentiment. Brent crude, the global oil benchmark was trading 1.79 percent higher at USD 92 per barrel.
+
+Higher crude oil prices are a concern for India, which imports a large share of its oil requirements. An increase in crude prices can raise the country's import bill, put pressure on the rupee and increase input costs for companies.
+
+4) Weakness in Asian peers: Weakness across Asian markets added to the negative sentiment.
+
+Japan's Nikkei 225 slipped 0.2 percent, while Hong Kong's Hang Seng declined 1.1 percent. China's blue-chip CSI 300 index was also down 1 percent.
+
+The losses across regional markets weighed on investor sentiment in domestic equities.
+
+5) Selling in banking and financial stocks: Banking and financial stocks witnessed sharp selling pressure. The Bank Nifty, which had rallied around 3 percent in the previous session, declined nearly 1 percent.
+
+The selling came after Axis Bank indicated that its net interest margin (NIM) could remain flat in the December quarter, largely due to the impact of foreign currency non-resident (bank) deposits, according to two brokerages that attended the lender's analyst meeting on Monday.
+
+Axis Bank's NIM declined 11 basis points sequentially to 3.36 percent in the September quarter due to the impact of FCNR(B) deposits. Excluding these deposits, the NIM stood at 3.47 percent.
+
+Among stocks, Tata Investment Corporation and Tata Chemicals jumped 9.7 percent and 7 percent, respectively, leading gains among Tata Group companies.
+
+The gains came after reports said Tata Sons board decided to submit a stock market listing plan to the RBI and rejected a reorganisation proposal put forward by family patriarch Noel Tata.
+
+Disclaimer : The views and investment tips expressed by investment experts on Moneycontrol.com are their own and not those of the website or its management. Moneycontrol.com advises users to check with certified experts before taking any investment decisions.
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/markets/sensex-falls-200-pts-nifty-near-26-000-profit-booking-among-key-factors-behind-market-decline-14092347.html)`,
+    title_en: `Sensex falls 650 pts, Nifty near 25,900: Profit booking among key factors behind market decline - Moneycontrol.com`,
+    summary_en: `The benchmark equity indices Sensex and Nifty declined on Tuesday as investors booked profits after the market recorded its strongest monthly gains in November since April 2020.`,
+    content_en: `The benchmark equity indices Sensex and Nifty declined on Tuesday as investors booked profits after the market recorded its strongest monthly gains in November since April 2020.
+
+At around 11:30 am, the Sensex was down by 705.49 points or 0.83 percent at 84,315.53. The Nifty declined to 25,891.35, down 259.20 points or 0.99 percent.
+
+5 key factors behind profit booking
+
+1) RBI rate hike concerns: Investors were concerned about an unexpected 50 bps rate hike announcement by the Reserve Bank of India's Monetary Policy Committe on Friday.
+
+Dr. V K Vijayakumar, Chief Investment Strategist at Geojit Investments, said "If the rate hike by the RBI on December 4 is by 50 bp against the widely expected 25bp, that would impact the market, particularly the rate-sensitive sectors."
+
+Emkay in its report noted "RBI likely to hike rate by 50bps this week, with some likelihood of a further 25bps hike, implying cumulative tightening of 100bps in this cycle."
+
+2) Profit booking: Investors resorted to profit booking at higher levels after a sharp rally in the previous month, supported by sustained foreign fund inflows, easing crude oil prices and strong corporate earnings.
+
+In November, the Sensex gained 10,561.49 points or 14.18 percent, while the Nifty advanced 3,097.45 points or 13.43 percent. Both indices recorded their strongest monthly performance since April 2020. The indices are now less than 2 percent away from their record highs.
+
+With the benchmarks trading close to their record highs, investors appeared to use the recent gains as an opportunity to book profits.
+
+3) Rise in crude oil prices: A rise in international crude oil prices weighed on market sentiment. Brent crude, the global oil benchmark was trading 1.79 percent higher at USD 92 per barrel.
+
+Higher crude oil prices are a concern for India, which imports a large share of its oil requirements. An increase in crude prices can raise the country's import bill, put pressure on the rupee and increase input costs for companies.
+
+4) Weakness in Asian peers: Weakness across Asian markets added to the negative sentiment.
+
+Japan's Nikkei 225 slipped 0.2 percent, while Hong Kong's Hang Seng declined 1.1 percent. China's blue-chip CSI 300 index was also down 1 percent.
+
+The losses across regional markets weighed on investor sentiment in domestic equities.
+
+5) Selling in banking and financial stocks: Banking and financial stocks witnessed sharp selling pressure. The Bank Nifty, which had rallied around 3 percent in the previous session, declined nearly 1 percent.
+
+The selling came after Axis Bank indicated that its net interest margin (NIM) could remain flat in the December quarter, largely due to the impact of foreign currency non-resident (bank) deposits, according to two brokerages that attended the lender's analyst meeting on Monday.
+
+Axis Bank's NIM declined 11 basis points sequentially to 3.36 percent in the September quarter due to the impact of FCNR(B) deposits. Excluding these deposits, the NIM stood at 3.47 percent.
+
+Among stocks, Tata Investment Corporation and Tata Chemicals jumped 9.7 percent and 7 percent, respectively, leading gains among Tata Group companies.
+
+The gains came after reports said Tata Sons board decided to submit a stock market listing plan to the RBI and rejected a reorganisation proposal put forward by family patriarch Noel Tata.
+
+Disclaimer : The views and investment tips expressed by investment experts on Moneycontrol.com are their own and not those of the website or its management. Moneycontrol.com advises users to check with certified experts before taking any investment decisions.
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/markets/sensex-falls-200-pts-nifty-near-26-000-profit-booking-among-key-factors-behind-market-decline-14092347.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Moneycontrol.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Sensex falls 650 pts, Nifty near 25,900: Profit booking among key factors behind market decline - Moneycontrol.com.`,
+    primary_source: `Moneycontrol.com`,
+  },
+  {
+    id: 387,
+    title: `RBI Repo Rate: दिसंबर के पहले हफ्ते ही लगने वाला है 'डबल' झटका, 2 तारीख से शुरू हो जाएगी ये बैठक - AajTak`,
+    slug: `rbi-repo-rate-2-aajtak-2026`,
+    original_title: `RBI Repo Rate: दिसंबर के पहले हफ्ते ही लगने वाला है 'डबल' झटका, 2 तारीख से शुरू हो जाएगी ये बैठक - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:49Z`,
+    updated_at: `2026-12-01T07:09:49Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/business/utility/story/rbi-mpc-meeting-eyes-potential-50-bps-repo-rate-hike-amid-inflation-pressure-tuta-dskc-2710242-2026-11-30`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202611/6b0d1b22ad587-rbi-mpc-meet-304345646.jpg`,
+    image_alt: `RBI Repo Rate: दिसंबर के पहले हफ्ते ही लगने वाला है 'डबल' झटका, 2 तारीख से शुरू हो जाएगी ये बैठक - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `नवंबर महीने का आज आखिरी दिन है, कई नियम कल से बदलने वाले हैं, लेकिन इस बीच आम आदमी से जुड़ा एक बड़ा फैसला आने वाला है. यानी दिसंबर के पहले हफ्ते आम आदमी को तगड़ा झटका लगने वाला है. और पढ़ेंदरअसल, इसी हफ्ते भारतीय रिजर्व बैंक की मौद्रिक नीति`,
+    content: `नवंबर महीने का आज आखिरी दिन है, कई नियम कल से बदलने वाले हैं, लेकिन इस बीच आम आदमी से जुड़ा एक बड़ा फैसला आने वाला है. यानी दिसंबर के पहले हफ्ते आम आदमी को तगड़ा झटका लगने वाला है. और पढ़ेंदरअसल, इसी हफ्ते भारतीय रिजर्व बैंक की मौद्रिक नीति समिति (MPC) की बैठक होने वाली है, और ब्याज दरों में बढ़ोतरी की पूरी संभावना है, ऐसे में हर तरह के लोन महंगे हो जाएंगे, पहले से चल रही EMI बढ़ जाएगी, नए लोन भी महंगे मिलेंगे.
+
+2 से 4 दिसंबर के बीच आरबीआई की बैठक होने वाली है, अधिकतर एक्सपर्ट्स रेपो रेट में 25 बेसिस पॉइंट (0.25%) की बढ़ोतरी के अनुमान लगा रहे हैं, जबकि कई अर्थशास्त्रियों का मानना है कि RBI इस बार 50 बेसिस पॉइंट की बड़ी बढ़ोतरी भी कर सकता है, यानी डबल झटका लग सकता है. अक्टूबर में चार साल बाद रेपो रेट को 5.25% से बढ़ाकर 5.50% किया गया था.
+
+बढ़ोतरी की बड़ी वजहेंअर्थव्यवस्था में ऐसे कई संकेत दिख रहे हैं, जो महंगाई और तेज मांग की ओर इशारा करते हैं. अक्टूबर 2026 में खुदरा महंगाई (CPI) 6.09% पर पहुंच गई, जो RBI के 2–6% के आरामदायक दायरे से ऊपर है. थोक महंगाई भी बढ़कर 12.3% हो गई है. Advertisement        पश्चिम एशिया के तनाव के कारण कच्चा तेल 90 से 100 डॉलर के बीच बना हुआ है.
+
+कमर्शियल डीजल और एलपीजी के दाम बढ़ने से ऑटोमोबाइल और उपभोक्ता सामान बनाने वाली कंपनियों ने कई बार कीमतें बढ़ाई हैं. दक्षिण-पश्चिम मानसून में कमी के कारण कई राज्यों के जिलों में सूखे जैसी स्थिति बनी है, जिससे खाने-पीने की चीजों की कीमतों पर दबाव बढ़ा है.बैंकों की कर्ज बढ़ोतरी करीब 20% के आसपास है, और मूडीज व एसएंडपी ग्लोबल जैसी एजेंसियों को वित्त वर्ष 2027 में करीब 7% जीडीपी वृद्धि की उम्मीद है.
+
+आपकी EMI पर क्या असर पड़ेगा?रेपो रेट से जुड़े लोन पर ब्याज दरों में बदलाव का असर जल्दी दिखता है. उदाहरण के लिए अगर किसी का ₹50 लाख का होम लोन 8% सालाना ब्याज पर था, तो शुरुआती EMI लगभग ₹41,822 थी. अक्टूबर की 25 BPS बढ़ोतरी के बाद यह ₹42,603 हुई. अब अगर 25 बीपीएस और बढ़ता है, तो EMI बढ़कर करीब ₹43,390 हो सकती है, और 50 बीपीएस की बढ़ोतरी होने पर यह ₹44,185 तक पहुंच सकती है.अर्थशास्त्रियों की क्या राय है?एक्सिस बैंक के इकोनॉमिक रिसर्च के सीनियर वाइस प्रसीडेंट तन्मय दलाल के अनुसार मांग और महंगाई के दबाव को देखते हुए बढ़ोतरी लगभग तय है.
+
+मजबूत कर्ज बढ़ोतरी और महंगाई के असर को देखते हुए 50 bps की बढ़ोतरी भी उपयुक्त हो सकती है, जिससे आगे चलकर दरों को रोकने का मौका मिल सके. Advertisement        नोमुरा की मुख्य अर्थशास्त्री सोनल वर्मा ने अपना अनुमान 25 bps से बढ़ाकर 50 bps कर दिया है. नवंबर में खाद्य कीमतों में तेज उछाल और मजबूत विकास के आंकड़ों के चलते एक साथ बड़ी बढ़ोतरी की जरूरत महसूस की जा रही है.
+
+उनका मानना है कि रेपो रेट 6% के आसपास जा सकता है और पहली छमाही की मजबूत जीडीपी को देखते हुए पूरे साल का वृद्धि अनुमान 7.1% से बढ़कर 7.5% हो सकता है.एसबीआई रिसर्च समूह के मुख्य आर्थिक सलाहकार सौम्य कांति घोष ने भी 50 bps बढ़ोतरी की वकालत की है. उनके अनुसार अगर महंगाई लगातार तीन तिमाहियों तक ऊपरी सीमा से ऊपर रही तो RBI को सरकार को रिपोर्ट देनी होगी, और फरवरी के बजट के आसपास दर बढ़ाना कठिन हो सकता है.
+
+इसलिए बड़ी बढ़ोतरी अभी करना नीतिगत credibility के लिए अहम है, और 6% के आसपास पहुंचने के बाद वित्त वर्ष 2028 में लंबे विराम की संभावना बन सकती है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/rbi-mpc-meeting-eyes-potential-50-bps-repo-rate-hike-amid-inflation-pressure-tuta-dskc-2710242-2026-11-30)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `RBI Repo Rate: दिसंबर के पहले हफ्ते ही लगने वाला है 'डबल' झटका, 2 तारीख से शुरू हो जाएगी ये बैठक - AajTak`,
+    summary_hi: `नवंबर महीने का आज आखिरी दिन है, कई नियम कल से बदलने वाले हैं, लेकिन इस बीच आम आदमी से जुड़ा एक बड़ा फैसला आने वाला है. यानी दिसंबर के पहले हफ्ते आम आदमी को तगड़ा झटका लगने वाला है. और पढ़ेंदरअसल, इसी हफ्ते भारतीय रिजर्व बैंक की मौद्रिक नीति`,
+    content_hi: `नवंबर महीने का आज आखिरी दिन है, कई नियम कल से बदलने वाले हैं, लेकिन इस बीच आम आदमी से जुड़ा एक बड़ा फैसला आने वाला है. यानी दिसंबर के पहले हफ्ते आम आदमी को तगड़ा झटका लगने वाला है. और पढ़ेंदरअसल, इसी हफ्ते भारतीय रिजर्व बैंक की मौद्रिक नीति समिति (MPC) की बैठक होने वाली है, और ब्याज दरों में बढ़ोतरी की पूरी संभावना है, ऐसे में हर तरह के लोन महंगे हो जाएंगे, पहले से चल रही EMI बढ़ जाएगी, नए लोन भी महंगे मिलेंगे.
+
+2 से 4 दिसंबर के बीच आरबीआई की बैठक होने वाली है, अधिकतर एक्सपर्ट्स रेपो रेट में 25 बेसिस पॉइंट (0.25%) की बढ़ोतरी के अनुमान लगा रहे हैं, जबकि कई अर्थशास्त्रियों का मानना है कि RBI इस बार 50 बेसिस पॉइंट की बड़ी बढ़ोतरी भी कर सकता है, यानी डबल झटका लग सकता है. अक्टूबर में चार साल बाद रेपो रेट को 5.25% से बढ़ाकर 5.50% किया गया था.
+
+बढ़ोतरी की बड़ी वजहेंअर्थव्यवस्था में ऐसे कई संकेत दिख रहे हैं, जो महंगाई और तेज मांग की ओर इशारा करते हैं. अक्टूबर 2026 में खुदरा महंगाई (CPI) 6.09% पर पहुंच गई, जो RBI के 2–6% के आरामदायक दायरे से ऊपर है. थोक महंगाई भी बढ़कर 12.3% हो गई है. Advertisement        पश्चिम एशिया के तनाव के कारण कच्चा तेल 90 से 100 डॉलर के बीच बना हुआ है.
+
+कमर्शियल डीजल और एलपीजी के दाम बढ़ने से ऑटोमोबाइल और उपभोक्ता सामान बनाने वाली कंपनियों ने कई बार कीमतें बढ़ाई हैं. दक्षिण-पश्चिम मानसून में कमी के कारण कई राज्यों के जिलों में सूखे जैसी स्थिति बनी है, जिससे खाने-पीने की चीजों की कीमतों पर दबाव बढ़ा है.बैंकों की कर्ज बढ़ोतरी करीब 20% के आसपास है, और मूडीज व एसएंडपी ग्लोबल जैसी एजेंसियों को वित्त वर्ष 2027 में करीब 7% जीडीपी वृद्धि की उम्मीद है.
+
+आपकी EMI पर क्या असर पड़ेगा?रेपो रेट से जुड़े लोन पर ब्याज दरों में बदलाव का असर जल्दी दिखता है. उदाहरण के लिए अगर किसी का ₹50 लाख का होम लोन 8% सालाना ब्याज पर था, तो शुरुआती EMI लगभग ₹41,822 थी. अक्टूबर की 25 BPS बढ़ोतरी के बाद यह ₹42,603 हुई. अब अगर 25 बीपीएस और बढ़ता है, तो EMI बढ़कर करीब ₹43,390 हो सकती है, और 50 बीपीएस की बढ़ोतरी होने पर यह ₹44,185 तक पहुंच सकती है.अर्थशास्त्रियों की क्या राय है?एक्सिस बैंक के इकोनॉमिक रिसर्च के सीनियर वाइस प्रसीडेंट तन्मय दलाल के अनुसार मांग और महंगाई के दबाव को देखते हुए बढ़ोतरी लगभग तय है.
+
+मजबूत कर्ज बढ़ोतरी और महंगाई के असर को देखते हुए 50 bps की बढ़ोतरी भी उपयुक्त हो सकती है, जिससे आगे चलकर दरों को रोकने का मौका मिल सके. Advertisement        नोमुरा की मुख्य अर्थशास्त्री सोनल वर्मा ने अपना अनुमान 25 bps से बढ़ाकर 50 bps कर दिया है. नवंबर में खाद्य कीमतों में तेज उछाल और मजबूत विकास के आंकड़ों के चलते एक साथ बड़ी बढ़ोतरी की जरूरत महसूस की जा रही है.
+
+उनका मानना है कि रेपो रेट 6% के आसपास जा सकता है और पहली छमाही की मजबूत जीडीपी को देखते हुए पूरे साल का वृद्धि अनुमान 7.1% से बढ़कर 7.5% हो सकता है.एसबीआई रिसर्च समूह के मुख्य आर्थिक सलाहकार सौम्य कांति घोष ने भी 50 bps बढ़ोतरी की वकालत की है. उनके अनुसार अगर महंगाई लगातार तीन तिमाहियों तक ऊपरी सीमा से ऊपर रही तो RBI को सरकार को रिपोर्ट देनी होगी, और फरवरी के बजट के आसपास दर बढ़ाना कठिन हो सकता है.
+
+इसलिए बड़ी बढ़ोतरी अभी करना नीतिगत credibility के लिए अहम है, और 6% के आसपास पहुंचने के बाद वित्त वर्ष 2028 में लंबे विराम की संभावना बन सकती है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/rbi-mpc-meeting-eyes-potential-50-bps-repo-rate-hike-amid-inflation-pressure-tuta-dskc-2710242-2026-11-30)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक RBI Repo Rate: दिसंबर के पहले हफ्ते ही लगने वाला है 'डबल' झटका, 2 तारीख से शुरू हो जाएगी ये बैठक - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 388,
+    title: `Apple debuts product(RED) HomePod Mini, AirPods Max and AirTag - BusinessLine`,
+    slug: `apple-debuts-productred-homepod-mini-airpods-max-and-airtag-businessli-2026`,
+    original_title: `Apple debuts product(RED) HomePod Mini, AirPods Max and AirTag - BusinessLine`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:50Z`,
+    updated_at: `2026-12-01T07:09:50Z`,
+    source_name: `BusinessLine`,
+    source_url: `https://www.thehindubusinessline.com/info-tech/mobiles-tablets/apple-debuts-productred-homepod-mini-airpods-max-and-airtag/article71763685.ece`,
+    source_courtesy: `Source: BusinessLine`,
+    image_url: `/images/articles/apple-debuts-productred-homepod-mini-airpods-max-and-airtag-businessli-2026.webp`,
+    image_alt: `Apple debuts product(RED) HomePod Mini, AirPods Max and AirTag - BusinessLine`,
+    image_courtesy: `Image: BusinessLine (External Source Attribution)`,
+    image_photographer: `BusinessLine`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Apple Inc. introduced red versions of the HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2, bringing back a longstanding Product(RED) partnership that raises money to fight AIDS while giving the company fresh c`,
+    content: `Apple Inc. introduced red versions of the HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2, bringing back a longstanding Product(RED) partnership that raises money to fight AIDS while giving the company fresh colors to sell during the holiday season.
+
+The devices go on sale Dec. 1, coinciding with World AIDS Day, the company said in a statement Monday, confirming an earlier Bloomberg News report. Some of them, like the HomePod mini 2 and Apple Watch Series 12, now come in a red color, while others, like the AirPods Max 2, add more subtle red accents to a silver and white design.
+
+Apple has long partnered with Product(RED), donating a portion of proceeds from specially branded products to an international fund to fight AIDS. The new collection is the company’s first in several years after it gradually phased out prior offerings, which at times included specially branded iPhones.
+
+The iPhone maker said in the statement that “more than a quarter of a billion dollars” raised by Apple has gone to Global Fund grants that “have helped provide HIV testing services to 225 million people and facilitated HIV prevention services for 46 million young people.” Customers can place online orders for the new devices beginning Monday.
+
+Across the board, prices for the red products match the standard versions. The company also said it would donate $5 to the Global Fund for any Apple Pay purchase made on apple.com, through the Apple Store app or at an Apple Store location through Dec. 4. The red-colored offerings cap a busy fall for Apple, which recently launched the iPhone Duo, a touch-screen MacBook Pro, the HomeView, a new iPad mini and an updated Apple TV 4K set-top box.
+
+More stories like this are available on bloomberg.com https://www.bloomberg.com/
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/info-tech/mobiles-tablets/apple-debuts-productred-homepod-mini-airpods-max-and-airtag/article71763685.ece)`,
+    title_en: `Apple debuts product(RED) HomePod Mini, AirPods Max and AirTag - BusinessLine`,
+    summary_en: `Apple Inc. introduced red versions of the HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2, bringing back a longstanding Product(RED) partnership that raises money to fight AIDS while giving the company fresh c`,
+    content_en: `Apple Inc. introduced red versions of the HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2, bringing back a longstanding Product(RED) partnership that raises money to fight AIDS while giving the company fresh colors to sell during the holiday season.
+
+The devices go on sale Dec. 1, coinciding with World AIDS Day, the company said in a statement Monday, confirming an earlier Bloomberg News report. Some of them, like the HomePod mini 2 and Apple Watch Series 12, now come in a red color, while others, like the AirPods Max 2, add more subtle red accents to a silver and white design.
+
+Apple has long partnered with Product(RED), donating a portion of proceeds from specially branded products to an international fund to fight AIDS. The new collection is the company’s first in several years after it gradually phased out prior offerings, which at times included specially branded iPhones.
+
+The iPhone maker said in the statement that “more than a quarter of a billion dollars” raised by Apple has gone to Global Fund grants that “have helped provide HIV testing services to 225 million people and facilitated HIV prevention services for 46 million young people.” Customers can place online orders for the new devices beginning Monday.
+
+Across the board, prices for the red products match the standard versions. The company also said it would donate $5 to the Global Fund for any Apple Pay purchase made on apple.com, through the Apple Store app or at an Apple Store location through Dec. 4. The red-colored offerings cap a busy fall for Apple, which recently launched the iPhone Duo, a touch-screen MacBook Pro, the HomeView, a new iPad mini and an updated Apple TV 4K set-top box.
+
+More stories like this are available on bloomberg.com https://www.bloomberg.com/
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/info-tech/mobiles-tablets/apple-debuts-productred-homepod-mini-airpods-max-and-airtag/article71763685.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BusinessLine.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Apple debuts product(RED) HomePod Mini, AirPods Max and AirTag - BusinessLine.`,
+    primary_source: `BusinessLine`,
+  },
+  {
+    id: 389,
+    title: `iPhone यूजर्स के लिए WhatsApp का अलर्ट, एक वेबसाइट खोलने से आ सकता है मालवेयर का खतरा, जानें बचाव के उपाय - Navbharat Live`,
+    slug: `iphone-whatsapp-navbharat-live-2026`,
+    original_title: `iPhone यूजर्स के लिए WhatsApp का अलर्ट, एक वेबसाइट खोलने से आ सकता है मालवेयर का खतरा, जानें बचाव के उपाय - Navbharat Live`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:51Z`,
+    updated_at: `2026-12-01T07:09:51Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/technology/whatsapp-alert-for-iphone-users-opening-a-website-malware-risk-srs13`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/iphone-whatsapp-navbharat-live-2026.jpg`,
+    image_alt: `iPhone यूजर्स के लिए WhatsApp का अलर्ट, एक वेबसाइट खोलने से आ सकता है मालवेयर का खतरा, जानें बचाव के उपाय - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Highlight:WhatsApp ने iPhone यूजर्स के लिए एक गंभीर सिक्योरिटी अलर्ट जारी किया है।पुराने iOS वर्जन में मौजूद सुरक्षा खामियों में हैकर्स फोन में मालवेयर पहुंचा सकते हैं।चेतावनी को फाउंडर कुणाल शाह ने भी X पर शेयर किया है।.WhatsApp Give iPhon`,
+    content: `Highlight:WhatsApp ने iPhone यूजर्स के लिए एक गंभीर सिक्योरिटी अलर्ट जारी किया है।पुराने iOS वर्जन में मौजूद सुरक्षा खामियों में हैकर्स फोन में मालवेयर पहुंचा सकते हैं।चेतावनी को फाउंडर कुणाल शाह ने भी X पर शेयर किया है।.WhatsApp Give iPhone Users Security Warning: iPhone इस्तेमाल करते हैं और आपका फोन पुराने iOS वर्जन पर चल रहा है तो आपको सावधान रहने की जरूरत है।
+
+बता दें कि WhatsApp ने iPhone यूजर्स के लिए एक गंभीर सिक्योरिटी अलर्ट जारी किया है। जिसमें कंपनी ने बताया है कि कुछ पुराने iOS वर्जन में मौजूद सुरक्षा खामियों का फायदा उठाकर हैकर्स फोन में मालवेयर पहुंचा सकते हैं। हैरानी की बात यह है कि इसके लिए किसी ऐप को डाउनलोड करने या किसी लिंक पर क्लिक करने की भी जरूरत नहीं पड़ सकती।
+
+केवल एक संक्रमित वेबसाइट खोलना ही काफी हो सकता है।.पुराने iOS वर्जन वाले iPhone पर मंडरा रहा खतराWhatsApp की सिक्योरिटी टीम ने ऐसे मालवेयर का पता लगाया है जो पुराने iOS सॉफ्टवेयर पर चलने वाले iPhone को निशाना बना रहा है। कंपनी ने इसको लेकर बताया है कि अगर किसी यूजर का फोन इस मालवेयर की चपेट में आ जाता है तो हमलावर डिवाइस में मौजूद ऐप्स तक पहुंच हासिल कर सकते हैं।
+
+इसमें WhatsApp समेत दूसरे ऐप्स भी शामिल हैं।कंपनी ने अपने ब्लॉग में बताया, "यह किसी इन्फेक्टेड वेबसाइट पर जाने से हो सकता है, बिना कोई ऐप डाउनलोड किए या कुछ और क्लिक किए। एक बार फ़ोन कॉम्प्रोमाइज़ हो जाने पर, अटैकर उस डिवाइस पर किसी भी ऐप पर कब्ज़ा कर सकते हैं," इस चेतावनी को WhatsApp प्रमुख और CRED के फाउंडर कुणाल शाह ने भी 30 नवंबर को सोशल मीडिया प्लेटफॉर्म X पर शेयर किया।
+
+उन्होंने लोगों से अपने साथ-साथ परिवार और दोस्तों के iPhone भी अपडेट करने की अपील की।.WhatsApp में नहीं, iOS में है सिक्योरिटी खामीWhatsApp ने साफ किया है कि यह समस्या उसके मैसेजिंग ऐप की किसी खामी के कारण नहीं है। बता दें कि मालवेयर Apple के पुराने iOS वर्जन में मौजूद सुरक्षा कमजोरियों का फायदा उठाता है।
+
+इसलिए प्रभावित फोन में इंस्टॉल दूसरे ऐप्स भी जोखिम में आ सकते हैं।.Google ने गलती से सस्पेंड किया यूजर का अकाउंट, सुंदर पिचाई ने मानी चूक, अब SMS से सेकंडों में होगी रिकवरी.अकाउंट लॉगआउट कर रहा है WhatsAppयूजर्स की सुरक्षा के लिए WhatsApp ने कुछ कदम भी उठाए हैं। कंपनी ने जानकारी दी कि अगर उसे किसी अकाउंट के साथ छेड़छाड़ होने के संकेत मिलते हैं तो वह यूजर को अपने आप लॉगआउट कर सकती है।
+
+दोबारा अकाउंट इस्तेमाल करने के लिए iOS अपडेट करना जरूरी होगा।इसके अलावा प्रभावित iOS वर्जन इस्तेमाल करने वाले लोगों को WhatsApp ऐप के अंदर सिक्योरिटी वॉर्निंग भी दिखाई जा रही है। आने वाले हफ्तों में सभी प्रभावित यूजर्स को iOS अपडेट करना होगा भले ही उनके फोन में किसी साइबर हमले के संकेत न मिले हों।
+
+नए WhatsApp अकाउंट बनाने के लिए भी सुरक्षित और अपडेटेड iOS वर्जन जरूरी होगा।.Flipkart पर Samsung के दो प्रीमियम फोन पर बड़ी छूट, Galaxy S25 Ultra से S25 तक, जानें कीमत और ऑफर्स.अपने iPhone को सुरक्षित रखने के लिए क्या करें?WhatsApp ने यूजर्स को कुछ जरूरी सावधानियां बरतने की सलाह दी है।
+
+सबसे पहले अपने iPhone का सॉफ्टवेयर चेक करें। इसके लिए फोन की Settings में जाकर General और फिर Software Update पर टैप करें। यहां उपलब्ध लेटेस्ट iOS अपडेट इंस्टॉल करें।इसके अलावा इन बातों का भी ध्यान रखें:केवल Apple App Store से ही ऐप डाउनलोड करें।Jailbreak किए गए iPhone इस्तेमाल करने से बचें।WhatsApp का अनऑफिशियल या मॉडिफाइड वर्जन इस्तेमाल न करें।अनजान लोगों के भेजे लिंक और फाइलों को खोलने से बचें।WhatsApp की टू-स्टेप वेरिफिकेशन और प्राइवेसी सेटिंग्स का इस्तेमाल करें।जरूरत पड़ने पर जरूरी डेटा का बैकअप लेकर फोन को फैक्ट्री रीसेट करें।ध्यान रखें कि सिर्फ WhatsApp अपडेट करना इस समस्या का समाधान नहीं है।
+
+असली जरूरत iPhone के iOS को अपडेट रखने की है। अगर आपके परिवार में कोई पुराना iPhone इस्तेमाल करता है, तो उसका सॉफ्टवेयर वर्जन भी जरूर चेक करें।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/technology/whatsapp-alert-for-iphone-users-opening-a-website-malware-risk-srs13)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `iPhone यूजर्स के लिए WhatsApp का अलर्ट, एक वेबसाइट खोलने से आ सकता है मालवेयर का खतरा, जानें बचाव के उपाय - Navbharat Live`,
+    summary_hi: `Highlight:WhatsApp ने iPhone यूजर्स के लिए एक गंभीर सिक्योरिटी अलर्ट जारी किया है।पुराने iOS वर्जन में मौजूद सुरक्षा खामियों में हैकर्स फोन में मालवेयर पहुंचा सकते हैं।चेतावनी को फाउंडर कुणाल शाह ने भी X पर शेयर किया है।.WhatsApp Give iPhon`,
+    content_hi: `Highlight:WhatsApp ने iPhone यूजर्स के लिए एक गंभीर सिक्योरिटी अलर्ट जारी किया है।पुराने iOS वर्जन में मौजूद सुरक्षा खामियों में हैकर्स फोन में मालवेयर पहुंचा सकते हैं।चेतावनी को फाउंडर कुणाल शाह ने भी X पर शेयर किया है।.WhatsApp Give iPhone Users Security Warning: iPhone इस्तेमाल करते हैं और आपका फोन पुराने iOS वर्जन पर चल रहा है तो आपको सावधान रहने की जरूरत है।
+
+बता दें कि WhatsApp ने iPhone यूजर्स के लिए एक गंभीर सिक्योरिटी अलर्ट जारी किया है। जिसमें कंपनी ने बताया है कि कुछ पुराने iOS वर्जन में मौजूद सुरक्षा खामियों का फायदा उठाकर हैकर्स फोन में मालवेयर पहुंचा सकते हैं। हैरानी की बात यह है कि इसके लिए किसी ऐप को डाउनलोड करने या किसी लिंक पर क्लिक करने की भी जरूरत नहीं पड़ सकती।
+
+केवल एक संक्रमित वेबसाइट खोलना ही काफी हो सकता है।.पुराने iOS वर्जन वाले iPhone पर मंडरा रहा खतराWhatsApp की सिक्योरिटी टीम ने ऐसे मालवेयर का पता लगाया है जो पुराने iOS सॉफ्टवेयर पर चलने वाले iPhone को निशाना बना रहा है। कंपनी ने इसको लेकर बताया है कि अगर किसी यूजर का फोन इस मालवेयर की चपेट में आ जाता है तो हमलावर डिवाइस में मौजूद ऐप्स तक पहुंच हासिल कर सकते हैं।
+
+इसमें WhatsApp समेत दूसरे ऐप्स भी शामिल हैं।कंपनी ने अपने ब्लॉग में बताया, "यह किसी इन्फेक्टेड वेबसाइट पर जाने से हो सकता है, बिना कोई ऐप डाउनलोड किए या कुछ और क्लिक किए। एक बार फ़ोन कॉम्प्रोमाइज़ हो जाने पर, अटैकर उस डिवाइस पर किसी भी ऐप पर कब्ज़ा कर सकते हैं," इस चेतावनी को WhatsApp प्रमुख और CRED के फाउंडर कुणाल शाह ने भी 30 नवंबर को सोशल मीडिया प्लेटफॉर्म X पर शेयर किया।
+
+उन्होंने लोगों से अपने साथ-साथ परिवार और दोस्तों के iPhone भी अपडेट करने की अपील की।.WhatsApp में नहीं, iOS में है सिक्योरिटी खामीWhatsApp ने साफ किया है कि यह समस्या उसके मैसेजिंग ऐप की किसी खामी के कारण नहीं है। बता दें कि मालवेयर Apple के पुराने iOS वर्जन में मौजूद सुरक्षा कमजोरियों का फायदा उठाता है।
+
+इसलिए प्रभावित फोन में इंस्टॉल दूसरे ऐप्स भी जोखिम में आ सकते हैं।.Google ने गलती से सस्पेंड किया यूजर का अकाउंट, सुंदर पिचाई ने मानी चूक, अब SMS से सेकंडों में होगी रिकवरी.अकाउंट लॉगआउट कर रहा है WhatsAppयूजर्स की सुरक्षा के लिए WhatsApp ने कुछ कदम भी उठाए हैं। कंपनी ने जानकारी दी कि अगर उसे किसी अकाउंट के साथ छेड़छाड़ होने के संकेत मिलते हैं तो वह यूजर को अपने आप लॉगआउट कर सकती है।
+
+दोबारा अकाउंट इस्तेमाल करने के लिए iOS अपडेट करना जरूरी होगा।इसके अलावा प्रभावित iOS वर्जन इस्तेमाल करने वाले लोगों को WhatsApp ऐप के अंदर सिक्योरिटी वॉर्निंग भी दिखाई जा रही है। आने वाले हफ्तों में सभी प्रभावित यूजर्स को iOS अपडेट करना होगा भले ही उनके फोन में किसी साइबर हमले के संकेत न मिले हों।
+
+नए WhatsApp अकाउंट बनाने के लिए भी सुरक्षित और अपडेटेड iOS वर्जन जरूरी होगा।.Flipkart पर Samsung के दो प्रीमियम फोन पर बड़ी छूट, Galaxy S25 Ultra से S25 तक, जानें कीमत और ऑफर्स.अपने iPhone को सुरक्षित रखने के लिए क्या करें?WhatsApp ने यूजर्स को कुछ जरूरी सावधानियां बरतने की सलाह दी है।
+
+सबसे पहले अपने iPhone का सॉफ्टवेयर चेक करें। इसके लिए फोन की Settings में जाकर General और फिर Software Update पर टैप करें। यहां उपलब्ध लेटेस्ट iOS अपडेट इंस्टॉल करें।इसके अलावा इन बातों का भी ध्यान रखें:केवल Apple App Store से ही ऐप डाउनलोड करें।Jailbreak किए गए iPhone इस्तेमाल करने से बचें।WhatsApp का अनऑफिशियल या मॉडिफाइड वर्जन इस्तेमाल न करें।अनजान लोगों के भेजे लिंक और फाइलों को खोलने से बचें।WhatsApp की टू-स्टेप वेरिफिकेशन और प्राइवेसी सेटिंग्स का इस्तेमाल करें।जरूरत पड़ने पर जरूरी डेटा का बैकअप लेकर फोन को फैक्ट्री रीसेट करें।ध्यान रखें कि सिर्फ WhatsApp अपडेट करना इस समस्या का समाधान नहीं है।
+
+असली जरूरत iPhone के iOS को अपडेट रखने की है। अगर आपके परिवार में कोई पुराना iPhone इस्तेमाल करता है, तो उसका सॉफ्टवेयर वर्जन भी जरूर चेक करें।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/technology/whatsapp-alert-for-iphone-users-opening-a-website-malware-risk-srs13)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक iPhone यूजर्स के लिए WhatsApp का अलर्ट, एक वेबसाइट खोलने से आ सकता है मालवेयर का खतरा, जानें बचाव के उपाय - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 390,
+    title: `North Korea’s Kim Jong Un travels to China for first state visit - Al Jazeera`,
+    slug: `north-koreas-kim-jong-un-travels-to-china-for-first-state-visit-al-jaz-2026`,
+    original_title: `North Korea’s Kim Jong Un travels to China for first state visit - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:52Z`,
+    updated_at: `2026-12-01T07:09:52Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/north-koreas-kim-jong-un-travels-to-china-for-first-state-visit-al-jaz-2026.webp`,
+    image_alt: `North Korea’s Kim Jong Un travels to China for first state visit - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.`,
+    content: `Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.
+
+North Korea’s leader Kim Jong Un has arrived in Beijing on his first state visit to China, according to Chinese state media.
+
+Kim left the North Korean capital by private train on Monday evening and is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials, the North Korean news agency KCNA reported.
+
+He is expected to spend two days in Beijing, where he will hold talks with Chinese President Xi Jinping.
+
+The official Chinese Xinhua News Agency described Kim’s trip as a state visit. This would mark the first state visit to China by a North Korean leader since Kim’s grandfather, state founder Kim Il Sung, visited in 1982.
+
+The trip will be Kim’s second meeting this year with Xi ⁠and his seventh visit to China since 2018.
+
+Asked about details of the visit, Chinese Foreign Ministry spokesperson Guo Jiakun on Monday said Xi would host a welcoming ceremony for Kim, followed by talks and a banquet. Gao did not specify when the events would take place.
+
+Guo said that relations between the two countries “have entered a new historical era,” with cooperation across various fields maintaining positive momentum. He said both leaders “will exchange views on China-DPRK relations and issues of mutual concern,” referring to North Korea’s formal name, the Democratic People’s Republic of Korea.
+
+Rachel Minyoung Lee, a senior fellow for the Stimson Center’s Korea programme and 38 North, said the talks will build on agreements made during Chinese Foreign Minister Wang Yi’s visit to Pyongyang in April to strengthen high-level strategic communication and policy coordination.
+
+“The two leaders will almost certainly discuss key regional and international issues, possibly including the recent trilateral US-China-Russia summit and the upcoming G20 summit,” she told Al Jazeera.
+
+“I think the upcoming Kim-Xi summit will focus on further improving bilateral ties and showing off their solidarity.”
+
+Kim has recently taken steps to bolster ties with China after years of prioritising Russia, including by sending troops and ammunition to support its war against Ukraine, she noted.
+
+“North Korea-Russia relations appear to have transitioned from a honeymoon phase to a stable phase,” Lee said.
+
+“North Korea values China and Russia for different reasons – the economy and trade, and the latter for security and military. Kim Jong Un could also be looking to use China to balance against Russia, as it does not want to be overly dependent on any single country.”
+
+China remains a vital trade partner to the internationally isolated regime. According to the Korea Trade-Investment Promotion Agency (KOTRA), China accounted for 98.2 percent of North Korea’s recorded foreign trade in 2025, up from 96.7 percent in 2022.
+
+Lee said that Beijing “tolerates” the North Korea-Russia partnership “as it serves China’s broader objective of undermining US and Western interests” but wants to “preserve its influence over North Korea”.
+
+Kim’s diplomatic outreach towards China comes amid a prolonged impasse in diplomacy with the United States. Kim met US President Donald Trump three times during the latter’s first term, but their talks collapsed in 2019 over disagreements on Pyongyang’s nuclear programme.
+
+Kim has since accelerated his nuclear and weapons programme while adopting a hardline stance towards South Korea.
+
+Trump, for his part, has expressed an eagerness to meet Kim, suggesting ahead of his November summit with Xi and Russia’s President Vladimir Putin in China’s Shenzhen that he would meet the North Korean leader there. But Kim did not attend those talks.
+
+“It is possible that Kim and Xi may each share his views on North Korea-US relations,” Lee said. “That said, it is unlikely that Kim Jong Un will meet with Trump in the near future as he has little to gain by meeting him.”
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit)`,
+    title_en: `North Korea’s Kim Jong Un travels to China for first state visit - Al Jazeera`,
+    summary_en: `Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.`,
+    content_en: `Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.
+
+North Korea’s leader Kim Jong Un has arrived in Beijing on his first state visit to China, according to Chinese state media.
+
+Kim left the North Korean capital by private train on Monday evening and is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials, the North Korean news agency KCNA reported.
+
+He is expected to spend two days in Beijing, where he will hold talks with Chinese President Xi Jinping.
+
+The official Chinese Xinhua News Agency described Kim’s trip as a state visit. This would mark the first state visit to China by a North Korean leader since Kim’s grandfather, state founder Kim Il Sung, visited in 1982.
+
+The trip will be Kim’s second meeting this year with Xi ⁠and his seventh visit to China since 2018.
+
+Asked about details of the visit, Chinese Foreign Ministry spokesperson Guo Jiakun on Monday said Xi would host a welcoming ceremony for Kim, followed by talks and a banquet. Gao did not specify when the events would take place.
+
+Guo said that relations between the two countries “have entered a new historical era,” with cooperation across various fields maintaining positive momentum. He said both leaders “will exchange views on China-DPRK relations and issues of mutual concern,” referring to North Korea’s formal name, the Democratic People’s Republic of Korea.
+
+Rachel Minyoung Lee, a senior fellow for the Stimson Center’s Korea programme and 38 North, said the talks will build on agreements made during Chinese Foreign Minister Wang Yi’s visit to Pyongyang in April to strengthen high-level strategic communication and policy coordination.
+
+“The two leaders will almost certainly discuss key regional and international issues, possibly including the recent trilateral US-China-Russia summit and the upcoming G20 summit,” she told Al Jazeera.
+
+“I think the upcoming Kim-Xi summit will focus on further improving bilateral ties and showing off their solidarity.”
+
+Kim has recently taken steps to bolster ties with China after years of prioritising Russia, including by sending troops and ammunition to support its war against Ukraine, she noted.
+
+“North Korea-Russia relations appear to have transitioned from a honeymoon phase to a stable phase,” Lee said.
+
+“North Korea values China and Russia for different reasons – the economy and trade, and the latter for security and military. Kim Jong Un could also be looking to use China to balance against Russia, as it does not want to be overly dependent on any single country.”
+
+China remains a vital trade partner to the internationally isolated regime. According to the Korea Trade-Investment Promotion Agency (KOTRA), China accounted for 98.2 percent of North Korea’s recorded foreign trade in 2025, up from 96.7 percent in 2022.
+
+Lee said that Beijing “tolerates” the North Korea-Russia partnership “as it serves China’s broader objective of undermining US and Western interests” but wants to “preserve its influence over North Korea”.
+
+Kim’s diplomatic outreach towards China comes amid a prolonged impasse in diplomacy with the United States. Kim met US President Donald Trump three times during the latter’s first term, but their talks collapsed in 2019 over disagreements on Pyongyang’s nuclear programme.
+
+Kim has since accelerated his nuclear and weapons programme while adopting a hardline stance towards South Korea.
+
+Trump, for his part, has expressed an eagerness to meet Kim, suggesting ahead of his November summit with Xi and Russia’s President Vladimir Putin in China’s Shenzhen that he would meet the North Korean leader there. But Kim did not attend those talks.
+
+“It is possible that Kim and Xi may each share his views on North Korea-US relations,” Lee said. “That said, it is unlikely that Kim Jong Un will meet with Trump in the near future as he has little to gain by meeting him.”
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for North Korea’s Kim Jong Un travels to China for first state visit - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 391,
+    title: `ब्लैक कोट, बख्तरबंद ट्रेन और प्लेटफॉर्म पर मर्सिडीज मेबैक... चीन दौरे से पहले दिखा किम जोंग उन का स्वैग - AajTak`,
+    slug: `world-breaking-report-15221-391-2026`,
+    original_title: `ब्लैक कोट, बख्तरबंद ट्रेन और प्लेटफॉर्म पर मर्सिडीज मेबैक... चीन दौरे से पहले दिखा किम जोंग उन का स्वैग - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:09:57Z`,
+    updated_at: `2026-12-01T07:09:57Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/world/story/north-korea-kim-jong-un-swag-railway-platform-luxury-car-ahead-of-china-visit-ntc-drmt-dskc-2711092-2026-12-01`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0e2aac79b36-north-korea-kim-jong-un-swag-railway-platform-010219348.png`,
+    image_alt: `ब्लैक कोट, बख्तरबंद ट्रेन और प्लेटफॉर्म पर मर्सिडीज मेबैक... चीन दौरे से पहले दिखा किम जोंग उन का स्वैग - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `नॉर्थ कोरिया के तानाशाह किम जोंग उन चीन की तीन दिवसीय यात्रा के लिए रवाना हो गए हैं. चीनी राष्ट्रपति शी जिनपिंग के निमंत्रण पर किम सोमवार शाम अपनी निजी बख्तरबंद ट्रेन से प्योंगयांग से निकले. और पढ़ेंसामने आई एक तस्वीर में रवानगी से ठीक पहले`,
+    content: `नॉर्थ कोरिया के तानाशाह किम जोंग उन चीन की तीन दिवसीय यात्रा के लिए रवाना हो गए हैं. चीनी राष्ट्रपति शी जिनपिंग के निमंत्रण पर किम सोमवार शाम अपनी निजी बख्तरबंद ट्रेन से प्योंगयांग से निकले. और पढ़ेंसामने आई एक तस्वीर में रवानगी से ठीक पहले का नजारा देखने को मिला. इस फोटो में किम जोंग उन अपनी पत्नी री सोल जू और अधिकारियों के साथ दिखाई दिए.किम जोंग उन इस तस्वीर में काले रंग के लंबे लेदर कोट में अपनी हरी और सिल्वर रंग की स्पेशल ट्रेन के सामने खड़े हैं.
+
+उनके बगल में उनकी पत्नी भी ब्लैक ड्रेस में मुस्कुराती नजर आ रही हैं. (Photo- ITGD)तस्वीर में पास ही नॉर्थ कोरिया के झंडे वाली एक काली मर्सिडीज-मेबैक कार खड़ी है. खास बात ये है कि ये कार रेलवे प्लेटफॉर्म पर खड़ी है. किम रवाना होने से पहले विदेश मंत्री चोई सोन हुई और पार्टी और सरकार के अन्य वरिष्ठ अधिकारियों से बातचीत करते दिखाई दे रहे हैं.1982 के बाद किसी नॉर्थ कोरियाई नेता की पहली राजकीय यात्रा Advertisement        रिपोर्ट के मुताबिक, किम जोंग उन चीन की राजकीय यात्रा पर आ रहे हैं.
+
+1982 में नॉर्थ कोरिया के संस्थापक और किम के दादा किम इल सुंग की यात्रा के बाद, किसी किम जोंग उन की ये पहली राजकीय चीन यात्रा है.3 दिसंबर को नॉर्थ कोरिया लौटेंगे किमसाउथ कोरिया की एक समाचार एजेंसी ने अपनी खुफिया एजेंसी के हवाले से बताया कि किम मंगलवार तड़के चीन के सीमावर्ती शहर डैनडोंग से होकर गुजरने वाले हैं.
+
+इस दो दिवसीय शिखर कूटनीति के दौरान दोनों देशों के शीर्ष नेताओं के बीच अहम वार्ता होगी.यह भी पढ़ें: ट्रंप को नजरअंदाज कर अब चीन जा रहे नॉर्थ कोरियाई लीडर किम जोंग उन, जिनपिंग ने बुलायादक्षिण कोरियाई खुफिया एजेंसी का आकलन है कि इस यात्रा के दौरान चीन और नॉर्थ कोरिया मिलकर अमेरिका को दिए जाने वाले कूटनीतिक संदेश पर सहमति बनाएंगे.
+
+इस दौरे के बाद किम जोंग उन के 3 दिसंबर 2026 को वापस अपने देश लौटने की संभावना है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/north-korea-kim-jong-un-swag-railway-platform-luxury-car-ahead-of-china-visit-ntc-drmt-dskc-2711092-2026-12-01)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ब्लैक कोट, बख्तरबंद ट्रेन और प्लेटफॉर्म पर मर्सिडीज मेबैक... चीन दौरे से पहले दिखा किम जोंग उन का स्वैग - AajTak`,
+    summary_hi: `नॉर्थ कोरिया के तानाशाह किम जोंग उन चीन की तीन दिवसीय यात्रा के लिए रवाना हो गए हैं. चीनी राष्ट्रपति शी जिनपिंग के निमंत्रण पर किम सोमवार शाम अपनी निजी बख्तरबंद ट्रेन से प्योंगयांग से निकले. और पढ़ेंसामने आई एक तस्वीर में रवानगी से ठीक पहले`,
+    content_hi: `नॉर्थ कोरिया के तानाशाह किम जोंग उन चीन की तीन दिवसीय यात्रा के लिए रवाना हो गए हैं. चीनी राष्ट्रपति शी जिनपिंग के निमंत्रण पर किम सोमवार शाम अपनी निजी बख्तरबंद ट्रेन से प्योंगयांग से निकले. और पढ़ेंसामने आई एक तस्वीर में रवानगी से ठीक पहले का नजारा देखने को मिला. इस फोटो में किम जोंग उन अपनी पत्नी री सोल जू और अधिकारियों के साथ दिखाई दिए.किम जोंग उन इस तस्वीर में काले रंग के लंबे लेदर कोट में अपनी हरी और सिल्वर रंग की स्पेशल ट्रेन के सामने खड़े हैं.
+
+उनके बगल में उनकी पत्नी भी ब्लैक ड्रेस में मुस्कुराती नजर आ रही हैं. (Photo- ITGD)तस्वीर में पास ही नॉर्थ कोरिया के झंडे वाली एक काली मर्सिडीज-मेबैक कार खड़ी है. खास बात ये है कि ये कार रेलवे प्लेटफॉर्म पर खड़ी है. किम रवाना होने से पहले विदेश मंत्री चोई सोन हुई और पार्टी और सरकार के अन्य वरिष्ठ अधिकारियों से बातचीत करते दिखाई दे रहे हैं.1982 के बाद किसी नॉर्थ कोरियाई नेता की पहली राजकीय यात्रा Advertisement        रिपोर्ट के मुताबिक, किम जोंग उन चीन की राजकीय यात्रा पर आ रहे हैं.
+
+1982 में नॉर्थ कोरिया के संस्थापक और किम के दादा किम इल सुंग की यात्रा के बाद, किसी किम जोंग उन की ये पहली राजकीय चीन यात्रा है.3 दिसंबर को नॉर्थ कोरिया लौटेंगे किमसाउथ कोरिया की एक समाचार एजेंसी ने अपनी खुफिया एजेंसी के हवाले से बताया कि किम मंगलवार तड़के चीन के सीमावर्ती शहर डैनडोंग से होकर गुजरने वाले हैं.
+
+इस दो दिवसीय शिखर कूटनीति के दौरान दोनों देशों के शीर्ष नेताओं के बीच अहम वार्ता होगी.यह भी पढ़ें: ट्रंप को नजरअंदाज कर अब चीन जा रहे नॉर्थ कोरियाई लीडर किम जोंग उन, जिनपिंग ने बुलायादक्षिण कोरियाई खुफिया एजेंसी का आकलन है कि इस यात्रा के दौरान चीन और नॉर्थ कोरिया मिलकर अमेरिका को दिए जाने वाले कूटनीतिक संदेश पर सहमति बनाएंगे.
+
+इस दौरे के बाद किम जोंग उन के 3 दिसंबर 2026 को वापस अपने देश लौटने की संभावना है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/north-korea-kim-jong-un-swag-railway-platform-luxury-car-ahead-of-china-visit-ntc-drmt-dskc-2711092-2026-12-01)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ब्लैक कोट, बख्तरबंद ट्रेन और प्लेटफॉर्म पर मर्सिडीज मेबैक... चीन दौरे से पहले दिखा किम जोंग उन का स्वैग - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 392,
+    title: `NZ-IND series ends in a draw after rain interrupts final day - Cricbuzz`,
+    slug: `nz-ind-series-ends-in-a-draw-after-rain-interrupts-final-day-cricbuzz-2026`,
+    original_title: `NZ-IND series ends in a draw after rain interrupts final day - Cricbuzz`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:10:00Z`,
+    updated_at: `2026-12-01T07:10:00Z`,
+    source_name: `Cricbuzz`,
+    source_url: `https://www.cricbuzz.com/cricket-news/141123/nz-ind-series-ends-in-a-draw-after-rain-interrupts-final-day`,
+    source_courtesy: `Source: Cricbuzz`,
+    image_url: `/images/articles/nz-ind-series-ends-in-a-draw-after-rain-interrupts-final-day-cricbuzz-2026.webp`,
+    image_alt: `NZ-IND series ends in a draw after rain interrupts final day - Cricbuzz`,
+    image_courtesy: `Image: Cricbuzz (External Source Attribution)`,
+    image_photographer: `Cricbuzz`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `As predicted, weather disrupted the final day in Christchurch, forcing an early end to proceedings as the second Test between New Zealand and India finished in a draw. India had made a steady start to their chase of 418, with KL Rahul and D`,
+    content: `As predicted, weather disrupted the final day in Christchurch, forcing an early end to proceedings as the second Test between New Zealand and India finished in a draw. India had made a steady start to their chase of 418, with KL Rahul and Devdutt Padikkal stroking fifties and putting together an unbeaten 107-run stand, but persistent rain allowed only 13.4 overs of play on Day 5.
+
+The visitors finished on 150 for 1, still 268 runs short of their target, as the series ended in a 0-0 draw. In the first session of Day 5, India made steady progress, adding 35 runs in 13.4 overs without losing a wicket. KL Rahul and Devdutt Padikkal negotiated the New Zealand attack comfortably, with the latter bringing up his second half-century of the series.
+
+Padikkal reached the milestone with a cut shot for a four off Matt Henry. A couple of deliveries tested the edges, and there was some indifferent bounce, but the bowlers found nothing more on a pitch that still wasn't offering much as the second wicket pair raised a century stand.
+
+The progress, however, was interrupted by the weather, which had been a concern even before the start of the day. Drizzle had forced the ground staff to cover the pitch earlier in the morning, but the sun eventually came out to allow play to start on time. Dark clouds and strong winds, however, lingered around the ground, with the floodlights switched on.
+
+After 58 minutes into the first session, the drizzle returned and forced the players off. The rain grew heavier, eventually prompting the umpires to call for an early Lunch at 12:30 PM local time, with India on 150 for 1. Rain continued to cause frustrations through the afternoon, with only brief periods of respite offering hope of a possible resumption.
+
+On a couple of occasions, the ground staff ventured out to begin the mop-up operations, but the rain returned each time, forcing them to abandon the effort. With the showers showing little sign of letting up, the wait continued and hopes of further play dwindled before the umpires eventually decided to pull the plug on the day's play at 3:45 PM local time.
+
+The pitch offered little assistance to the bowlers outside the first innings of both teams. New Zealand, asked to bat, were reduced to 110 for 4 before Tom Blundell's 89 and useful contributions from the lower order helped the hosts post 356, with Akash Deep bagging a five-wicket haul.
+
+India, in turn, slumped to 117 for 7 but a fine 88 from Dhruv Jurel, aided by Akash Deep and Gurnoor Brar, lifted them to 246, leaving New Zealand with a lead of 110. Akash Deep, who was struck on the head twice while batting, was subsequently ruled out of the match with concussion, with Prasidh Krishna coming in as his replacement.
+
+The bowlers found conditions considerably tougher in the second innings, with the pitch turning browner and playing slower. New Zealand capitalised through Rachin Ravindra's 120 and Daryl Mitchell's unbeaten 76 to reach 307 for 5 before declaring shortly after Lunch on Day 4, setting India a target of 418.
+
+The hosts' bowlers also struggled to make inroads, managing only the wicket of Yashasvi Jaiswal as Rahul and Padikkal forged a resolute partnership and kept India in the hunt until rain had the final say. The result has also further complicated the World Test Championship final hopes of both teams.
+
+India need a 5-0 series win in the upcoming Border-Gavaskar Trophy to guarantee a finish above Australia, while also requiring either South Africa or New Zealand to finish below them. A 4-0 or 4-1 win will keep them in contention, although qualification will depend on other results.
+
+Anything less will leave them with a much tougher route. New Zealand, meanwhile, have eight Tests remaining. Seven wins, or six wins with no more than one defeat in their remaining eight games, will guarantee them a place in the final. However, their next assignment is a tough away series against Australia, against whom they have lost nine and drawn one in their previous 10 Tests.
+
+<b>Brief scores:</b> New Zealand 356 (Tom Blundell 89, Tom Latham 59; Akash Deep 5-99) & 307/5 decl. (Rachin Ravindra 120, Daryl Mitchell 76, Devon Conway 51; Jasprit Bumrah 2-49, Washington Sundar 2-63) drew with India 246 (Dhruv Jurel 88; Kyle Jamieson 4-69) & 150/1 (KL Rahul 62*, Devdutt Padikkal 59*; Nathan Smith 1-27).
+
+---
+
+**Original Source:** [Cricbuzz](https://www.cricbuzz.com/cricket-news/141123/nz-ind-series-ends-in-a-draw-after-rain-interrupts-final-day)`,
+    title_en: `NZ-IND series ends in a draw after rain interrupts final day - Cricbuzz`,
+    summary_en: `As predicted, weather disrupted the final day in Christchurch, forcing an early end to proceedings as the second Test between New Zealand and India finished in a draw. India had made a steady start to their chase of 418, with KL Rahul and D`,
+    content_en: `As predicted, weather disrupted the final day in Christchurch, forcing an early end to proceedings as the second Test between New Zealand and India finished in a draw. India had made a steady start to their chase of 418, with KL Rahul and Devdutt Padikkal stroking fifties and putting together an unbeaten 107-run stand, but persistent rain allowed only 13.4 overs of play on Day 5.
+
+The visitors finished on 150 for 1, still 268 runs short of their target, as the series ended in a 0-0 draw. In the first session of Day 5, India made steady progress, adding 35 runs in 13.4 overs without losing a wicket. KL Rahul and Devdutt Padikkal negotiated the New Zealand attack comfortably, with the latter bringing up his second half-century of the series.
+
+Padikkal reached the milestone with a cut shot for a four off Matt Henry. A couple of deliveries tested the edges, and there was some indifferent bounce, but the bowlers found nothing more on a pitch that still wasn't offering much as the second wicket pair raised a century stand.
+
+The progress, however, was interrupted by the weather, which had been a concern even before the start of the day. Drizzle had forced the ground staff to cover the pitch earlier in the morning, but the sun eventually came out to allow play to start on time. Dark clouds and strong winds, however, lingered around the ground, with the floodlights switched on.
+
+After 58 minutes into the first session, the drizzle returned and forced the players off. The rain grew heavier, eventually prompting the umpires to call for an early Lunch at 12:30 PM local time, with India on 150 for 1. Rain continued to cause frustrations through the afternoon, with only brief periods of respite offering hope of a possible resumption.
+
+On a couple of occasions, the ground staff ventured out to begin the mop-up operations, but the rain returned each time, forcing them to abandon the effort. With the showers showing little sign of letting up, the wait continued and hopes of further play dwindled before the umpires eventually decided to pull the plug on the day's play at 3:45 PM local time.
+
+The pitch offered little assistance to the bowlers outside the first innings of both teams. New Zealand, asked to bat, were reduced to 110 for 4 before Tom Blundell's 89 and useful contributions from the lower order helped the hosts post 356, with Akash Deep bagging a five-wicket haul.
+
+India, in turn, slumped to 117 for 7 but a fine 88 from Dhruv Jurel, aided by Akash Deep and Gurnoor Brar, lifted them to 246, leaving New Zealand with a lead of 110. Akash Deep, who was struck on the head twice while batting, was subsequently ruled out of the match with concussion, with Prasidh Krishna coming in as his replacement.
+
+The bowlers found conditions considerably tougher in the second innings, with the pitch turning browner and playing slower. New Zealand capitalised through Rachin Ravindra's 120 and Daryl Mitchell's unbeaten 76 to reach 307 for 5 before declaring shortly after Lunch on Day 4, setting India a target of 418.
+
+The hosts' bowlers also struggled to make inroads, managing only the wicket of Yashasvi Jaiswal as Rahul and Padikkal forged a resolute partnership and kept India in the hunt until rain had the final say. The result has also further complicated the World Test Championship final hopes of both teams.
+
+India need a 5-0 series win in the upcoming Border-Gavaskar Trophy to guarantee a finish above Australia, while also requiring either South Africa or New Zealand to finish below them. A 4-0 or 4-1 win will keep them in contention, although qualification will depend on other results.
+
+Anything less will leave them with a much tougher route. New Zealand, meanwhile, have eight Tests remaining. Seven wins, or six wins with no more than one defeat in their remaining eight games, will guarantee them a place in the final. However, their next assignment is a tough away series against Australia, against whom they have lost nine and drawn one in their previous 10 Tests.
+
+<b>Brief scores:</b> New Zealand 356 (Tom Blundell 89, Tom Latham 59; Akash Deep 5-99) & 307/5 decl. (Rachin Ravindra 120, Daryl Mitchell 76, Devon Conway 51; Jasprit Bumrah 2-49, Washington Sundar 2-63) drew with India 246 (Dhruv Jurel 88; Kyle Jamieson 4-69) & 150/1 (KL Rahul 62*, Devdutt Padikkal 59*; Nathan Smith 1-27).
+
+---
+
+**Original Source:** [Cricbuzz](https://www.cricbuzz.com/cricket-news/141123/nz-ind-series-ends-in-a-draw-after-rain-interrupts-final-day)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Cricbuzz.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for NZ-IND series ends in a draw after rain interrupts final day - Cricbuzz.`,
+    primary_source: `Cricbuzz`,
+  },
+  {
+    id: 393,
+    title: `पूर्व क्रिकेटर्स पर क्यों बिफरे गौतम गंभीर, कहा- 'उतना ही बोलना जितना ले पाओ'`,
+    slug: `sports-breaking-report-44134-393-2026`,
+    original_title: `पूर्व क्रिकेटर्स पर क्यों बिफरे गौतम गंभीर, कहा- 'उतना ही बोलना जितना ले पाओ'`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:10:02Z`,
+    updated_at: `2026-12-01T07:10:02Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/live/cqjd70g4mn21t`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-44134-393-2026.jpg`,
+    image_alt: `पूर्व क्रिकेटर्स पर क्यों बिफरे गौतम गंभीर, कहा- 'उतना ही बोलना जितना ले पाओ'`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `पूर्व क्रिकेटर्स पर क्यों बिफरे गौतम गंभीर, कहा- 'उतना ही बोलना जितना ले पाओ' BBC 'उतना ही बोलो जितना ले पाओ, मैं ले सकता हूं...', गौतम गंभीर का कमेंटेटर्स पर तीखा हमला, बोले- ड्रेसिंग रूम में नहीं चलती तुम्हारी राय AajTak मोहम्मद सिराज से `,
+    content: `### 16 मिनट पहले प्रशांत किशोर ने परिसीमन बिल का विरोध करते हुए क्या कहा?
+
+जन सुराज के संस्थापक प्रशांत किशोर ने मंगलवार को बिहार विधानसभा के बाहर पत्रकारों से बात करते हुए परिसीमन विधेयक का विरोध किया है.
+
+उन्होंने कहा है कि अगर यह बिल मौजूदा स्वरूप में पास होता है तो बिहार के लिए यह लोकतांत्रिक इतिहास में काला दिन होगा.
+
+उन्होंने कहा, "यह संविधान की मूल भावना 'एक व्यक्ति, एक वोट, एक वैल्यू' के साथ सीधा समझौता है." प्रशांत किशोर के मुताबिक़, यह बाबा साहब आंबेडकर के उस विचार के ख़िलाफ़ है, जिसे संविधान निर्माताओं ने अपनाया था.
+
+उन्होंने कहा, "इस बिल के पास होने पर बिहार के लोगों के वोट की कीमत केरल और तमिलनाडु के लोगों के वोट के मुकाबले आधी रह जाएगी."
+
+प्रशांत किशोर ने कहा कि किसी भी हालत में इस बिल को पास नहीं करना चाहिए. उन्होंने कहा कि अगर यह बिल पास होता है तो लोगों को इसे स्वीकार नहीं करना चाहिए.
+
+उन्होंने बिहार के चुने हुए प्रतिनिधियों और विधायकों से अपील की कि वे किसी भी हालत में इस बिल को सदन में पास नहीं होने दें.
+
+उन्होंने कहा कि बिहार के लोगों के पास वोट सबसे बड़ी ताकत है और इस बिल के पास होने से उसकी कीमत आधी रह जाएगी.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/cqjd70g4mn21t)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पूर्व क्रिकेटर्स पर क्यों बिफरे गौतम गंभीर, कहा- 'उतना ही बोलना जितना ले पाओ'`,
+    summary_hi: `पूर्व क्रिकेटर्स पर क्यों बिफरे गौतम गंभीर, कहा- 'उतना ही बोलना जितना ले पाओ' BBC 'उतना ही बोलो जितना ले पाओ, मैं ले सकता हूं...', गौतम गंभीर का कमेंटेटर्स पर तीखा हमला, बोले- ड्रेसिंग रूम में नहीं चलती तुम्हारी राय AajTak मोहम्मद सिराज से `,
+    content_hi: `### 16 मिनट पहले प्रशांत किशोर ने परिसीमन बिल का विरोध करते हुए क्या कहा?
+
+जन सुराज के संस्थापक प्रशांत किशोर ने मंगलवार को बिहार विधानसभा के बाहर पत्रकारों से बात करते हुए परिसीमन विधेयक का विरोध किया है.
+
+उन्होंने कहा है कि अगर यह बिल मौजूदा स्वरूप में पास होता है तो बिहार के लिए यह लोकतांत्रिक इतिहास में काला दिन होगा.
+
+उन्होंने कहा, "यह संविधान की मूल भावना 'एक व्यक्ति, एक वोट, एक वैल्यू' के साथ सीधा समझौता है." प्रशांत किशोर के मुताबिक़, यह बाबा साहब आंबेडकर के उस विचार के ख़िलाफ़ है, जिसे संविधान निर्माताओं ने अपनाया था.
+
+उन्होंने कहा, "इस बिल के पास होने पर बिहार के लोगों के वोट की कीमत केरल और तमिलनाडु के लोगों के वोट के मुकाबले आधी रह जाएगी."
+
+प्रशांत किशोर ने कहा कि किसी भी हालत में इस बिल को पास नहीं करना चाहिए. उन्होंने कहा कि अगर यह बिल पास होता है तो लोगों को इसे स्वीकार नहीं करना चाहिए.
+
+उन्होंने बिहार के चुने हुए प्रतिनिधियों और विधायकों से अपील की कि वे किसी भी हालत में इस बिल को सदन में पास नहीं होने दें.
+
+उन्होंने कहा कि बिहार के लोगों के पास वोट सबसे बड़ी ताकत है और इस बिल के पास होने से उसकी कीमत आधी रह जाएगी.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/cqjd70g4mn21t)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पूर्व क्रिकेटर्स पर क्यों बिफरे गौतम गंभीर, कहा- 'उतना ही बोलना जितना ले पाओ' से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 394,
+    title: `Amitabh Bachchan, Jaya Bachchan danced to 'Kajra Re' at Abhishek Bachchan, Aishwarya Rai's wedding, recal`,
+    slug: `amitabh-bachchan-jaya-bachchan-danced-to-kajra-re-at-abhishek-bachchan-2026`,
+    original_title: `Amitabh Bachchan, Jaya Bachchan danced to 'Kajra Re' at Abhishek Bachchan, Aishwarya Rai's wedding, recal`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:10:05Z`,
+    updated_at: `2026-12-01T07:10:05Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchan-jaya-bachchan-danced-to-kajra-re-at-abhishek-bachchan-aishwarya-rais-wedding-recalls-choreographer-jaya-ji-was-best-friends-with-rani-kapur-who-was-karisma-kapoors-mom-in-law-that-time-/articleshow/136303014.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/amitabh-bachchan-jaya-bachchan-danced-to-kajra-re-at-abhishek-bachchan-2026.jpg`,
+    image_alt: `Amitabh Bachchan, Jaya Bachchan danced to 'Kajra Re' at Abhishek Bachchan, Aishwarya Rai's wedding, recal`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `The Bachchan family has largely kept details of Abhishek Bachchan and Aishwarya Rai Bachchan’s wedding celebrations away from the public eye. The couple tied the knot in an intimate ceremony in Mumbai in April 2007, following pre-wedding ce`,
+    content: `The Bachchan family has largely kept details of Abhishek Bachchan and Aishwarya Rai Bachchan’s wedding celebrations away from the public eye. The couple tied the knot in an intimate ceremony in Mumbai in April 2007, following pre-wedding celebrations that included mehndi and sangeet.
+
+Dance choreographer Rajendra Singh, popularly known as Rajendra Masterji, was entrusted with choreographing performances by the family members for the festivities. In a recent interview, he recalled teaching Amitabh Bachchan and Jaya Bachchan to dance to their son Abhishek and Aishwarya’s popular song ‘Kajra Re’ from ‘Bunty Aur Babli’ (2005).During his appearance on the Meri Saheli podcast, Rajendra Singh spoke about his experience of choreographing the veteran couple for the sangeet ceremony.
+
+Recalling how Amitabh and Jaya danced to the hit track, he said, “Choreographing Big B was my pleasure. I taught him dancing with Jaya ji. They danced on the superhit song on Abhishek and Aishwarya Rai’s wedding sangeet. I was thoroughly enjoying the dance practice. Navya Naveli and Agastya Nanda were young, they also came in the performance in between,” he shared.The choreographer also spoke about the couple's contrasting personalities on the dance floor.
+
+While Amitabh Bachchan approached the performance with his own signature style, Jaya Bachchan was relatively reserved, he revealed. Describing his experience of teaching them, Rajendra said, “Amitabh ji has his own signature style. He is a very silent person. He didn’t make me realise that he is the superstar.
+
+He was asking me how to do all the steps. He did his best. He is not a proper dancer like Govinda, but has his own style. Jaya ji is very shy in terms of dancing, she doesn’t enjoy it as much, but she managed it. The performance was for hardly a minute.”The choreographer, who has worked on performances at several prominent Bollywood weddings and family celebrations, also revealed how Jaya Bachchan played an instrumental role in introducing him to the film industry's social circle.
+
+He shared that Jaya recommended him to her close friend Rani Kapur, mother of late businessman Sunjay Kapur and Karisma Kapoor’s then mother-in-law, for a family wedding. Rajendra credited the introduction for opening doors for him in Bollywood.Recalling how the opportunity came his way, he said, “Jaya Ji was best friends with Rani Kapur and her husband Surinder Kapur, who were Karisma Kapoor’s in-laws.
+
+She recommended me to them for their daughter’s wedding. My big Bollywood debut happened because of Jaya ji,” he shared.For the uninitiated, Karisma Kapoor was once engaged to Abhishek Bachchan. However, the two families eventually called off the engagement, and the actors went their separate ways before Abhishek married Aishwarya.Abhishek Bachchan and Aishwarya Rai Bachchan got married on April 20, 2007, in Mumbai.
+
+The couple welcomed their daughter, Aaradhya Bachchan, on November 16, 2011.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchan-jaya-bachchan-danced-to-kajra-re-at-abhishek-bachchan-aishwarya-rais-wedding-recalls-choreographer-jaya-ji-was-best-friends-with-rani-kapur-who-was-karisma-kapoors-mom-in-law-that-time-/articleshow/136303014.cms)`,
+    title_en: `Amitabh Bachchan, Jaya Bachchan danced to 'Kajra Re' at Abhishek Bachchan, Aishwarya Rai's wedding, recal`,
+    summary_en: `The Bachchan family has largely kept details of Abhishek Bachchan and Aishwarya Rai Bachchan’s wedding celebrations away from the public eye. The couple tied the knot in an intimate ceremony in Mumbai in April 2007, following pre-wedding ce`,
+    content_en: `The Bachchan family has largely kept details of Abhishek Bachchan and Aishwarya Rai Bachchan’s wedding celebrations away from the public eye. The couple tied the knot in an intimate ceremony in Mumbai in April 2007, following pre-wedding celebrations that included mehndi and sangeet.
+
+Dance choreographer Rajendra Singh, popularly known as Rajendra Masterji, was entrusted with choreographing performances by the family members for the festivities. In a recent interview, he recalled teaching Amitabh Bachchan and Jaya Bachchan to dance to their son Abhishek and Aishwarya’s popular song ‘Kajra Re’ from ‘Bunty Aur Babli’ (2005).During his appearance on the Meri Saheli podcast, Rajendra Singh spoke about his experience of choreographing the veteran couple for the sangeet ceremony.
+
+Recalling how Amitabh and Jaya danced to the hit track, he said, “Choreographing Big B was my pleasure. I taught him dancing with Jaya ji. They danced on the superhit song on Abhishek and Aishwarya Rai’s wedding sangeet. I was thoroughly enjoying the dance practice. Navya Naveli and Agastya Nanda were young, they also came in the performance in between,” he shared.The choreographer also spoke about the couple's contrasting personalities on the dance floor.
+
+While Amitabh Bachchan approached the performance with his own signature style, Jaya Bachchan was relatively reserved, he revealed. Describing his experience of teaching them, Rajendra said, “Amitabh ji has his own signature style. He is a very silent person. He didn’t make me realise that he is the superstar.
+
+He was asking me how to do all the steps. He did his best. He is not a proper dancer like Govinda, but has his own style. Jaya ji is very shy in terms of dancing, she doesn’t enjoy it as much, but she managed it. The performance was for hardly a minute.”The choreographer, who has worked on performances at several prominent Bollywood weddings and family celebrations, also revealed how Jaya Bachchan played an instrumental role in introducing him to the film industry's social circle.
+
+He shared that Jaya recommended him to her close friend Rani Kapur, mother of late businessman Sunjay Kapur and Karisma Kapoor’s then mother-in-law, for a family wedding. Rajendra credited the introduction for opening doors for him in Bollywood.Recalling how the opportunity came his way, he said, “Jaya Ji was best friends with Rani Kapur and her husband Surinder Kapur, who were Karisma Kapoor’s in-laws.
+
+She recommended me to them for their daughter’s wedding. My big Bollywood debut happened because of Jaya ji,” he shared.For the uninitiated, Karisma Kapoor was once engaged to Abhishek Bachchan. However, the two families eventually called off the engagement, and the actors went their separate ways before Abhishek married Aishwarya.Abhishek Bachchan and Aishwarya Rai Bachchan got married on April 20, 2007, in Mumbai.
+
+The couple welcomed their daughter, Aaradhya Bachchan, on November 16, 2011.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchan-jaya-bachchan-danced-to-kajra-re-at-abhishek-bachchan-aishwarya-rais-wedding-recalls-choreographer-jaya-ji-was-best-friends-with-rani-kapur-who-was-karisma-kapoors-mom-in-law-that-time-/articleshow/136303014.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Amitabh Bachchan, Jaya Bachchan danced to 'Kajra Re' at Abhishek Bachchan, Aishwarya Rai's wedding, recal.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 395,
+    title: `मैं हनुमान जी का भक्त हूं', शराब पीने के दबाव पर भड़के सुपरस्टार, एक सलाह ने बदली जिंदगी - AajTak`,
+    slug: `entertainment-breaking-report-46361-395-2026`,
+    original_title: `मैं हनुमान जी का भक्त हूं', शराब पीने के दबाव पर भड़के सुपरस्टार, एक सलाह ने बदली जिंदगी - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:10:10Z`,
+    updated_at: `2026-12-01T07:10:10Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/south-movies/story/chiranjeevi-hanuman-bhakt-forced-to-drink-alcohol-partying-superstar-film-industry-struggles-tmovf-dskc-2711215-2026-12-01`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0e3f27d0a70-chiranjeevi-012846372.jpg`,
+    image_alt: `मैं हनुमान जी का भक्त हूं', शराब पीने के दबाव पर भड़के सुपरस्टार, एक सलाह ने बदली जिंदगी - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `मेगास्टार चिरंजीवी आज साउथ सिनेमा के शिखर पर हैं. लेकिन इस बुलंदी तक पहुंचने की राह कांटों भरी रही है. शुरुआती संघर्ष के दिनों को याद करते हुए चिरंजीवी ने बताया कि कैसे उन पर फिल्मों में काम पाने के लिए शराब पीने और पार्टियां देने का दबाव ड`,
+    content: `मेगास्टार चिरंजीवी आज साउथ सिनेमा के शिखर पर हैं. लेकिन इस बुलंदी तक पहुंचने की राह कांटों भरी रही है. शुरुआती संघर्ष के दिनों को याद करते हुए चिरंजीवी ने बताया कि कैसे उन पर फिल्मों में काम पाने के लिए शराब पीने और पार्टियां देने का दबाव डाला जाता था. लेकिन उन्होंने न तो गलत राह चुनी और न ही अपने उसूलों से समझौता किया.
+
+बिना किसी दिखावे और नशे के उन्होंने सिर्फ अपनी लगन और मेहनत से &#039;मेगास्टार&#039; बनने का इतिहास रचा. और पढ़ेंक्या बोले चिंरजीवी?हैदराबाद में हाल ही में &#039;नशा मुक्त भारत&#039; अभियान के एक एवेंट में चिरंजीवी ने लगभग 48 साल पहले एक फिल्म संस्थान में बिताए समय को याद किया. उन्होंने बताया कि एक बार फिल्म इंडस्ट्री के कुछ लोगों के ग्रुप ने उनपर शराब पीने के लिए दबाव बनाया था.
+
+इस बारे में बात करते हुए चिरंजीवी ने कहा-48 साल पहले की बात है. प्रसाद नाम का एक 22 साल का लड़का फिल्म स्कूल में हीरो बनने की ट्रेनिंग ले रहा था. एक शाम मैं दोस्त के साथ चाय पीने पॉन्डी बाजार गया था. वहां हमें कुछ जूनियर कलाकार मिले. वहां अक्सर कई एक्टर और फिल्म क्रू के लोग आते थे.
+
+उन्होंने मेरी घबराहट देखी और कहा कि रिलैक्स होने के लिए शराब पी लो.&#039;लेकिन मैंने साफ कह दिया था कि मैं शराब नहीं पीता. इसपर उन्होंने मुझसे कहा था कि फिल्म लाइन में ये सब आम बात है. उन्होंने यह भी कहा था कि आगे बढ़ने और अच्छे काम के लिए पार्टियां देनी पड़ती हैं और लोगों से मिलना-जुलना पड़ता है.
+
+उनके हिसाब से यही यहां का तरीका था. लेकिन मैंने उनसे कहा कि मैं हनुमान जी का भक्त हूं, इसलिए यह सब नहीं कर सकता. Advertisement        कैसे सुपरस्टार बने चिरंजीवी?चिरंजीवी ने पुराने दियों को याद करते हुए यह भी बताया कि उनसे कहा गया था कि हीरो बनने का सपना तो बहुत लोग देखते हैं. उनसे पूछा गया कि तुम्हें ऐसा क्यों लगता है कि तुम हीरो बन जाओगे?
+
+चिरंजीवी के मुताबिक, यह बात उन्हें इतनी चुभी और वो इतने अनकंफर्टेबल हो गए थे कि पॉन्डी बाजार से निकल गए और फिर कभी वहां नहीं गए.एक्टर ने आगे कहा-फिल्म इंडस्ट्री के एक बुजुर्ग ने मुझे समझाया था कि ऐसी जगहों पर बार-बार जाने और दोस्तों के दबाव में आने से मुझे शराब या किसी और बुरी चीज की गलत लत लग सकती है.
+
+उन्होंने मुझसे कहा था कि अगर मुझे हीरो बनने का अपना सपना पूरा करना है, तो सिर्फ अपने काम और एक्टिंग पर ध्यान देना होगा. इधर-उधर ध्यान भटकाने के बजाय घोड़े की तरह बस अपने रास्ते पर देखना होगा.&#039;उनकी इस बात से मैं काफी इंस्पायर्ड हुआ था. इसके बाद मैं फिर कभी पॉन्डी बाजार नहीं गया.
+
+मेरा पूरा ध्यान सिर्फ अपने फ्यूचर, करियर पर ही रहा और आज इतने सालों बाद मैं आपके सामने मेगास्टार बनकर खड़ा हूं. &#039; ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/south-movies/story/chiranjeevi-hanuman-bhakt-forced-to-drink-alcohol-partying-superstar-film-industry-struggles-tmovf-dskc-2711215-2026-12-01)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `मैं हनुमान जी का भक्त हूं', शराब पीने के दबाव पर भड़के सुपरस्टार, एक सलाह ने बदली जिंदगी - AajTak`,
+    summary_hi: `मेगास्टार चिरंजीवी आज साउथ सिनेमा के शिखर पर हैं. लेकिन इस बुलंदी तक पहुंचने की राह कांटों भरी रही है. शुरुआती संघर्ष के दिनों को याद करते हुए चिरंजीवी ने बताया कि कैसे उन पर फिल्मों में काम पाने के लिए शराब पीने और पार्टियां देने का दबाव ड`,
+    content_hi: `मेगास्टार चिरंजीवी आज साउथ सिनेमा के शिखर पर हैं. लेकिन इस बुलंदी तक पहुंचने की राह कांटों भरी रही है. शुरुआती संघर्ष के दिनों को याद करते हुए चिरंजीवी ने बताया कि कैसे उन पर फिल्मों में काम पाने के लिए शराब पीने और पार्टियां देने का दबाव डाला जाता था. लेकिन उन्होंने न तो गलत राह चुनी और न ही अपने उसूलों से समझौता किया.
+
+बिना किसी दिखावे और नशे के उन्होंने सिर्फ अपनी लगन और मेहनत से &#039;मेगास्टार&#039; बनने का इतिहास रचा. और पढ़ेंक्या बोले चिंरजीवी?हैदराबाद में हाल ही में &#039;नशा मुक्त भारत&#039; अभियान के एक एवेंट में चिरंजीवी ने लगभग 48 साल पहले एक फिल्म संस्थान में बिताए समय को याद किया. उन्होंने बताया कि एक बार फिल्म इंडस्ट्री के कुछ लोगों के ग्रुप ने उनपर शराब पीने के लिए दबाव बनाया था.
+
+इस बारे में बात करते हुए चिरंजीवी ने कहा-48 साल पहले की बात है. प्रसाद नाम का एक 22 साल का लड़का फिल्म स्कूल में हीरो बनने की ट्रेनिंग ले रहा था. एक शाम मैं दोस्त के साथ चाय पीने पॉन्डी बाजार गया था. वहां हमें कुछ जूनियर कलाकार मिले. वहां अक्सर कई एक्टर और फिल्म क्रू के लोग आते थे.
+
+उन्होंने मेरी घबराहट देखी और कहा कि रिलैक्स होने के लिए शराब पी लो.&#039;लेकिन मैंने साफ कह दिया था कि मैं शराब नहीं पीता. इसपर उन्होंने मुझसे कहा था कि फिल्म लाइन में ये सब आम बात है. उन्होंने यह भी कहा था कि आगे बढ़ने और अच्छे काम के लिए पार्टियां देनी पड़ती हैं और लोगों से मिलना-जुलना पड़ता है.
+
+उनके हिसाब से यही यहां का तरीका था. लेकिन मैंने उनसे कहा कि मैं हनुमान जी का भक्त हूं, इसलिए यह सब नहीं कर सकता. Advertisement        कैसे सुपरस्टार बने चिरंजीवी?चिरंजीवी ने पुराने दियों को याद करते हुए यह भी बताया कि उनसे कहा गया था कि हीरो बनने का सपना तो बहुत लोग देखते हैं. उनसे पूछा गया कि तुम्हें ऐसा क्यों लगता है कि तुम हीरो बन जाओगे?
+
+चिरंजीवी के मुताबिक, यह बात उन्हें इतनी चुभी और वो इतने अनकंफर्टेबल हो गए थे कि पॉन्डी बाजार से निकल गए और फिर कभी वहां नहीं गए.एक्टर ने आगे कहा-फिल्म इंडस्ट्री के एक बुजुर्ग ने मुझे समझाया था कि ऐसी जगहों पर बार-बार जाने और दोस्तों के दबाव में आने से मुझे शराब या किसी और बुरी चीज की गलत लत लग सकती है.
+
+उन्होंने मुझसे कहा था कि अगर मुझे हीरो बनने का अपना सपना पूरा करना है, तो सिर्फ अपने काम और एक्टिंग पर ध्यान देना होगा. इधर-उधर ध्यान भटकाने के बजाय घोड़े की तरह बस अपने रास्ते पर देखना होगा.&#039;उनकी इस बात से मैं काफी इंस्पायर्ड हुआ था. इसके बाद मैं फिर कभी पॉन्डी बाजार नहीं गया.
+
+मेरा पूरा ध्यान सिर्फ अपने फ्यूचर, करियर पर ही रहा और आज इतने सालों बाद मैं आपके सामने मेगास्टार बनकर खड़ा हूं. &#039; ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/south-movies/story/chiranjeevi-hanuman-bhakt-forced-to-drink-alcohol-partying-superstar-film-industry-struggles-tmovf-dskc-2711215-2026-12-01)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक मैं हनुमान जी का भक्त हूं', शराब पीने के दबाव पर भड़के सुपरस्टार, एक सलाह ने बदली जिंदगी - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 396,
+    title: `Embassy of India Organises Special Screening of Ramayana: The Rise of a Legend in Romania - The Indian Panorama`,
+    slug: `embassy-of-india-organises-special-screening-of-ramayana-the-rise-of-a-2026`,
+    original_title: `Embassy of India Organises Special Screening of Ramayana: The Rise of a Legend in Romania - The Indian Panorama`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:10:15Z`,
+    updated_at: `2026-12-01T07:10:15Z`,
+    source_name: `The Indian Panorama`,
+    source_url: `https://www.theindianpanorama.news/embassy-of-india-organises-special-screening-of-ramayana-the-rise-of-a-legend-in-romania/`,
+    source_courtesy: `Source: The Indian Panorama`,
+    image_url: `/images/articles/embassy-of-india-organises-special-screening-of-ramayana-the-rise-of-a-2026.jpg`,
+    image_alt: `Embassy of India Organises Special Screening of Ramayana: The Rise of a Legend in Romania - The Indian Panorama`,
+    image_courtesy: `Image: The Indian Panorama (External Source Attribution)`,
+    image_photographer: `The Indian Panorama`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `BUCHAREST (TIP): The Embassy of India in Bucharest organised a special screening of the Indian film Ramayana: The Rise of a Legend on Saturday, 21 November 2026, at Cinema City, AFI Cotroceni, Bucharest. The event witnessed an enthusiastic `,
+    content: `BUCHAREST (TIP): The Embassy of India in Bucharest organised a special screening of the Indian film Ramayana: The Rise of a Legend on Saturday, 21 November 2026, at Cinema City, AFI Cotroceni, Bucharest. The event witnessed an enthusiastic and overwhelming response, bringing together members of the Indian diaspora, Romanian friends of India, cinema enthusiasts, cultural representatives and other guests to celebrate India’s rich cultural heritage through the medium of cinema.
+
+The screening was organised as part of the Embassy’s ongoing initiatives to promote Indian culture, heritage, traditions and values in Romania, while strengthening cultural exchanges and people-to-people connections between India and Romania. The event offered the audience an opportunity to experience one of India’s most celebrated epics, the Ramayana, through cinematic storytelling and appreciate its timeless teachings and universal appeal.
+
+The Ramayana is one of India’s most revered epics and occupies a significant place in the country’s literary, spiritual and cultural traditions. The story of Lord Rama, Sita, Lakshmana and Hanuman embodies enduring values of righteousness, courage, devotion, loyalty, sacrifice, compassion and the triumph of good over evil. These values transcend geographical and cultural boundaries and continue to inspire people across generations. Through the screening of Ramayana: The Rise of a Legend, the Embassy sought to introduce and familiarise Romanian audiences with this timeless narrative and its profound cultural significance.
+
+Ambassador of India to Romania, Dr. Manoj Kumar Mohapatra, addressed the audience on the occasion. In his remarks, he highlighted the enduring relevance of the Ramayana and its universal message, which continues to resonate with people across cultures and societies. He underscored the importance of cultural diplomacy in fostering mutual understanding, promoting dialogue and strengthening friendship between nations. He also highlighted the role of Indian cinema as an important medium for showcasing India’s rich cultural diversity, traditions, history and values to audiences around the world. The Ambassador expressed his sincere appreciation to Mr. Rahul Walia of Touchdown Media Inc., who travelled all the way from the United States, for his valuable support and cooperation in facilitating the screening of the film in Bucharest. He also thanked Sony and all partners and stakeholders involved in organising the event. The Ambassador conveyed his gratitude to the audience for their overwhelming response, noting that the cinema hall was completely packed and several people had unfortunately to return due to the large turnout. He observed that the enthusiastic participation reflected the growing interest in Indian cinema, culture and heritage among Romanian audiences and underscored the importance of such cultural initiatives in strengthening people-to-people ties and fostering closer friendship between India and Romania.
+
+H.E. Ms. Sena Latif, Ambassador of Romania to India, also highlighted the close and friendly bilateral relations between India and Romania, underscoring the strong cultural ties and enduring friendship between the two countries. She emphasised that the relationship between India and Romania is rooted in mutual respect, shared values and a longstanding tradition of cooperation across various fields. She noted that cultural exchanges, including cinema, art, literature and other creative expressions, play an important role in bringing people closer, fostering mutual understanding and strengthening the bonds of friendship between the two nations. The screening of Ramayana: The Rise of a Legend provided a meaningful opportunity for Romanian audiences to engage with India’s rich cultural heritage and traditions, while further reinforcing the close people-to-people ties between India and Romania.
+
+The screening was particularly significant in providing an opportunity for Romanian audiences and members of the Indian community to come together and celebrate a shared appreciation of culture and storytelling. The enthusiastic participation and overwhelming presence of the audience reflected the growing interest in Indian culture, cinema and heritage in Romania.
+
+Mr. Rahul Walia, representing Touchdown Media Inc., expressed his sincere appreciation to the Embassy of India and Sony Pictures for their support and cooperation in making the screening possible. He thanked the audience for their enthusiastic participation and acknowledged the efforts of all stakeholders involved in organising the event and ensuring its successful execution.
+
+Indian cinema has long played an important role in India’s cultural outreach across the world. Its powerful storytelling, music, dance, colourful visual traditions and diverse narratives have helped create enduring connections with audiences internationally. The screening of Ramayana: The Rise of a Legend was another meaningful initiative in this direction, offering a glimpse into India’s cultural and spiritual heritage while reinforcing the role of cinema as a bridge between cultures.
+
+The Embassy of India extends its heartfelt gratitude to all the guests and audience members for their overwhelming response and presence at the screening. The Embassy also appreciates the cooperation and support extended by all partners and stakeholders in organising the event.
+
+The film was extensively publicised on the Embassy’s social media platforms ahead of the screening, generating considerable interest and anticipation among Romanian audiences. Photographs and videos of the event have also been shared on the Embassy’s social media platforms, showcasing the overwhelming response and enthusiastic participation of the audience.
+
+The Embassy of India remains committed to promoting India’s rich cultural heritage in Romania through film screenings, cultural festivals, exhibitions, performances, literary activities and other initiatives aimed at strengthening the longstanding friendship and mutual understanding between India and Romania.
+
+(Based on a Press Release issued by the Embassy of India in Bucharest)
+
+---
+
+**Original Source:** [The Indian Panorama](https://www.theindianpanorama.news/embassy-of-india-organises-special-screening-of-ramayana-the-rise-of-a-legend-in-romania/)`,
+    title_en: `Embassy of India Organises Special Screening of Ramayana: The Rise of a Legend in Romania - The Indian Panorama`,
+    summary_en: `BUCHAREST (TIP): The Embassy of India in Bucharest organised a special screening of the Indian film Ramayana: The Rise of a Legend on Saturday, 21 November 2026, at Cinema City, AFI Cotroceni, Bucharest. The event witnessed an enthusiastic `,
+    content_en: `BUCHAREST (TIP): The Embassy of India in Bucharest organised a special screening of the Indian film Ramayana: The Rise of a Legend on Saturday, 21 November 2026, at Cinema City, AFI Cotroceni, Bucharest. The event witnessed an enthusiastic and overwhelming response, bringing together members of the Indian diaspora, Romanian friends of India, cinema enthusiasts, cultural representatives and other guests to celebrate India’s rich cultural heritage through the medium of cinema.
+
+The screening was organised as part of the Embassy’s ongoing initiatives to promote Indian culture, heritage, traditions and values in Romania, while strengthening cultural exchanges and people-to-people connections between India and Romania. The event offered the audience an opportunity to experience one of India’s most celebrated epics, the Ramayana, through cinematic storytelling and appreciate its timeless teachings and universal appeal.
+
+The Ramayana is one of India’s most revered epics and occupies a significant place in the country’s literary, spiritual and cultural traditions. The story of Lord Rama, Sita, Lakshmana and Hanuman embodies enduring values of righteousness, courage, devotion, loyalty, sacrifice, compassion and the triumph of good over evil. These values transcend geographical and cultural boundaries and continue to inspire people across generations. Through the screening of Ramayana: The Rise of a Legend, the Embassy sought to introduce and familiarise Romanian audiences with this timeless narrative and its profound cultural significance.
+
+Ambassador of India to Romania, Dr. Manoj Kumar Mohapatra, addressed the audience on the occasion. In his remarks, he highlighted the enduring relevance of the Ramayana and its universal message, which continues to resonate with people across cultures and societies. He underscored the importance of cultural diplomacy in fostering mutual understanding, promoting dialogue and strengthening friendship between nations. He also highlighted the role of Indian cinema as an important medium for showcasing India’s rich cultural diversity, traditions, history and values to audiences around the world. The Ambassador expressed his sincere appreciation to Mr. Rahul Walia of Touchdown Media Inc., who travelled all the way from the United States, for his valuable support and cooperation in facilitating the screening of the film in Bucharest. He also thanked Sony and all partners and stakeholders involved in organising the event. The Ambassador conveyed his gratitude to the audience for their overwhelming response, noting that the cinema hall was completely packed and several people had unfortunately to return due to the large turnout. He observed that the enthusiastic participation reflected the growing interest in Indian cinema, culture and heritage among Romanian audiences and underscored the importance of such cultural initiatives in strengthening people-to-people ties and fostering closer friendship between India and Romania.
+
+H.E. Ms. Sena Latif, Ambassador of Romania to India, also highlighted the close and friendly bilateral relations between India and Romania, underscoring the strong cultural ties and enduring friendship between the two countries. She emphasised that the relationship between India and Romania is rooted in mutual respect, shared values and a longstanding tradition of cooperation across various fields. She noted that cultural exchanges, including cinema, art, literature and other creative expressions, play an important role in bringing people closer, fostering mutual understanding and strengthening the bonds of friendship between the two nations. The screening of Ramayana: The Rise of a Legend provided a meaningful opportunity for Romanian audiences to engage with India’s rich cultural heritage and traditions, while further reinforcing the close people-to-people ties between India and Romania.
+
+The screening was particularly significant in providing an opportunity for Romanian audiences and members of the Indian community to come together and celebrate a shared appreciation of culture and storytelling. The enthusiastic participation and overwhelming presence of the audience reflected the growing interest in Indian culture, cinema and heritage in Romania.
+
+Mr. Rahul Walia, representing Touchdown Media Inc., expressed his sincere appreciation to the Embassy of India and Sony Pictures for their support and cooperation in making the screening possible. He thanked the audience for their enthusiastic participation and acknowledged the efforts of all stakeholders involved in organising the event and ensuring its successful execution.
+
+Indian cinema has long played an important role in India’s cultural outreach across the world. Its powerful storytelling, music, dance, colourful visual traditions and diverse narratives have helped create enduring connections with audiences internationally. The screening of Ramayana: The Rise of a Legend was another meaningful initiative in this direction, offering a glimpse into India’s cultural and spiritual heritage while reinforcing the role of cinema as a bridge between cultures.
+
+The Embassy of India extends its heartfelt gratitude to all the guests and audience members for their overwhelming response and presence at the screening. The Embassy also appreciates the cooperation and support extended by all partners and stakeholders in organising the event.
+
+The film was extensively publicised on the Embassy’s social media platforms ahead of the screening, generating considerable interest and anticipation among Romanian audiences. Photographs and videos of the event have also been shared on the Embassy’s social media platforms, showcasing the overwhelming response and enthusiastic participation of the audience.
+
+The Embassy of India remains committed to promoting India’s rich cultural heritage in Romania through film screenings, cultural festivals, exhibitions, performances, literary activities and other initiatives aimed at strengthening the longstanding friendship and mutual understanding between India and Romania.
+
+(Based on a Press Release issued by the Embassy of India in Bucharest)
+
+---
+
+**Original Source:** [The Indian Panorama](https://www.theindianpanorama.news/embassy-of-india-organises-special-screening-of-ramayana-the-rise-of-a-legend-in-romania/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Indian Panorama.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Embassy of India Organises Special Screening of Ramayana: The Rise of a Legend in Romania - The Indian Panorama.`,
+    primary_source: `The Indian Panorama`,
+  },
+  {
+    id: 397,
+    title: `बाहुबली 2 और पुष्पा 2 के क्लब में शामिल हुई 'रामायण', 24वें दिन 1010 करोड़ के पार पहुंचा भारतीय कलेक्शन - Navbharat Live`,
+    slug: `2-2-24-1010-navbharat-live-2026`,
+    original_title: `बाहुबली 2 और पुष्पा 2 के क्लब में शामिल हुई 'रामायण', 24वें दिन 1010 करोड़ के पार पहुंचा भारतीय कलेक्शन - Navbharat Live`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-01T07:10:17Z`,
+    updated_at: `2026-12-01T07:10:17Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/entertainment/ramayana-box-office-collection-day-24-ranbir-kapoor-yash-sai-pallavi-india-worldwide-record-yss14`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/2-2-24-1010-navbharat-live-2026.jpg`,
+    image_alt: `बाहुबली 2 और पुष्पा 2 के क्लब में शामिल हुई 'रामायण', 24वें दिन 1010 करोड़ के पार पहुंचा भारतीय कलेक्शन - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Highlights रामायण ने रिलीज के 24वें दिन भारतीय बॉक्स ऑफिस पर 1010 करोड़ रुपये से ज्यादा का नेट कलेक्शन किया।फिल्म का भारत में ग्रॉस कलेक्शन 1200 करोड़ रुपये से ज्यादा हो गया है।दुनियाभर में रामायण का कलेक्शन 1800 करोड़ रुपये के पार पहुंच गई`,
+    content: `Highlights रामायण ने रिलीज के 24वें दिन भारतीय बॉक्स ऑफिस पर 1010 करोड़ रुपये से ज्यादा का नेट कलेक्शन किया।फिल्म का भारत में ग्रॉस कलेक्शन 1200 करोड़ रुपये से ज्यादा हो गया है।दुनियाभर में रामायण का कलेक्शन 1800 करोड़ रुपये के पार पहुंच गई है।रणबीर कपूर, यश और साई पल्लवी की फिल्म भारतीय सिनेमा की 1 हजार करोड़ नेट क्लब में शामिल होने वाली चौथी फिल्म बनी।.Ramayana Worldwide Collection Day 25: डायरेक्टर नितेश तिवारी की फिल्म 'रामायण' ने टिकट विंडो पर सक्सेस के सारे पुराने समीकरण बदल दिए हैं।
+
+रिलीज के चौथे हफ्ते में एंट्री करने के बाद दर्शकों के बीच इस पौराणिक गाथा को देखने का क्रेज कम होने का नाम नहीं ले रहा है। 24वें दिन के ताजा आंकड़ों के अनुसार रणबीर कपूर, यश और साई पल्लवी के शानदार एक्टिंग से सजी यह फिल्म घरेलू बाजार में 1010 करोड़ रुपये के ऐतिहासिक नेट आंकड़े को पार करने की ओर तेजी से बढ़ चुकी है।.24वें दिन भी टिकट खिड़की पर जारी रहा जबरदस्त तूफानफिल्म रामायण 23वें दिन तक भारतीय बॉक्स ऑफिस पर 1000.55 करोड़ रुपये का नेट कलेक्शन करने के बाद, 24वें दिन यानी शनिवार को फिल्म की कमाई में एक बार फिर बड़ा उछाल देखने को मिला।
+
+देशभर के 3000 से ज्यादा शोज में मिल रही शानदार ऑक्यूपेंसी ने यह साबित कर दिया है कि वीकेंड पर दर्शक इस भव्य सिनेमाई अनुभव को बड़े पर्दे पर देखना पसंद कर रहे हैं। कुल भारतीय ग्रॉस कलेक्शन भी अब 1200 करोड़ रुपये के मील के पत्थर को पार कर चुका है.शुरुआत से ही बॉक्स ऑफिस पर दिखी थी ऐतिहासिक पकड़5 नवंबर को रणबीर कपूर, साई पल्लवी और एक्टर यश की फिल्म रामायण के बॉक्स ऑफिस पर दस्तक देने के बाद पहले दिन 64.85 करोड़ रुपये की शानदार ओपनिंग ली थी।
+
+इसके बाद पहले सोमवार को 107.50 करोड़ और मंगलवार को 94.10 करोड़ रुपये का कलेक्शन कर इस फिल्म ने भारतीय सिनेमा के इतिहास में एक ही दिन में सबसे ज्यादा कमाई करने के नए रिकॉर्ड बना दिए है। दूसरे हफ्ते में हल्की गिरावट के बाद भी तीसरे हफ्ते में फिल्म ने 128.35 करोड़ रुपये का मजबूत कलेक्शन किया।
+
+.भारत में 1000 करोड़ नेट पार कर 'रामायण' ने रचा इतिहास, 23वें दिन 1800 करोड़ के करीब पहुंचा वर्ल्डवाइड कलेक्शन.दुनिया भर में गूंज रहा है 'रामायण' का डंकाघरेलू बाजार के साथ-साथ विदेशी सिनेमाघरों में भी फिल्म रामायण को दर्शकों का भरपूर प्यार मिल रहा है। 23वें दिन तक फिल्म का वर्ल्डवाइड कलेक्शन 1790 करोड़ रुपये के करीब पहुंच गया था, जो 24वें दिन के कलेक्शन जुड़ने के बाद 1800 करोड़ रुपये के पार निकल गया है।
+
+इस अभूतपूर्व प्रदर्शन के साथ ही 'रामायण' अब 'बाहुबली 2', 'पुष्पा 2' और 'धुरंधर 2' के बाद भारतीय सिनेमा के इतिहास की चौथी ऐसी फिल्म बन गई है जिसने देश में 1 हजार करोड़ रुपये से ज्यादा का नेट कलेक्शन किया है।.दिग्गज सितारों की फौज ने जीता दर्शकों का दिलफिल्म रामायण की इस ऐतिहासिक सक्सेस के पीछे इसकी मजबूत कहानी और कलाकारों की दमदार एक्टिंग है।
+
+भगवान राम की भूमिका में रणबीर कपूर, माता सीता के रूप में साई पल्लवी और रावण के रोल में यश के प्रभावशाली व्यक्तित्व ने दर्शकों पर गहरा असर छोड़ा है। इसके अलावा सनी देओल, अरुण गोविल और अन्य दिग्गज कलाकारों की मौजूदगी ने इस 2 पार्ट वाली महागाथा के पहले हिस्से को यादगार बना दिया है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ramayana-box-office-collection-day-24-ranbir-kapoor-yash-sai-pallavi-india-worldwide-record-yss14)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `बाहुबली 2 और पुष्पा 2 के क्लब में शामिल हुई 'रामायण', 24वें दिन 1010 करोड़ के पार पहुंचा भारतीय कलेक्शन - Navbharat Live`,
+    summary_hi: `Highlights रामायण ने रिलीज के 24वें दिन भारतीय बॉक्स ऑफिस पर 1010 करोड़ रुपये से ज्यादा का नेट कलेक्शन किया।फिल्म का भारत में ग्रॉस कलेक्शन 1200 करोड़ रुपये से ज्यादा हो गया है।दुनियाभर में रामायण का कलेक्शन 1800 करोड़ रुपये के पार पहुंच गई`,
+    content_hi: `Highlights रामायण ने रिलीज के 24वें दिन भारतीय बॉक्स ऑफिस पर 1010 करोड़ रुपये से ज्यादा का नेट कलेक्शन किया।फिल्म का भारत में ग्रॉस कलेक्शन 1200 करोड़ रुपये से ज्यादा हो गया है।दुनियाभर में रामायण का कलेक्शन 1800 करोड़ रुपये के पार पहुंच गई है।रणबीर कपूर, यश और साई पल्लवी की फिल्म भारतीय सिनेमा की 1 हजार करोड़ नेट क्लब में शामिल होने वाली चौथी फिल्म बनी।.Ramayana Worldwide Collection Day 25: डायरेक्टर नितेश तिवारी की फिल्म 'रामायण' ने टिकट विंडो पर सक्सेस के सारे पुराने समीकरण बदल दिए हैं।
+
+रिलीज के चौथे हफ्ते में एंट्री करने के बाद दर्शकों के बीच इस पौराणिक गाथा को देखने का क्रेज कम होने का नाम नहीं ले रहा है। 24वें दिन के ताजा आंकड़ों के अनुसार रणबीर कपूर, यश और साई पल्लवी के शानदार एक्टिंग से सजी यह फिल्म घरेलू बाजार में 1010 करोड़ रुपये के ऐतिहासिक नेट आंकड़े को पार करने की ओर तेजी से बढ़ चुकी है।.24वें दिन भी टिकट खिड़की पर जारी रहा जबरदस्त तूफानफिल्म रामायण 23वें दिन तक भारतीय बॉक्स ऑफिस पर 1000.55 करोड़ रुपये का नेट कलेक्शन करने के बाद, 24वें दिन यानी शनिवार को फिल्म की कमाई में एक बार फिर बड़ा उछाल देखने को मिला।
+
+देशभर के 3000 से ज्यादा शोज में मिल रही शानदार ऑक्यूपेंसी ने यह साबित कर दिया है कि वीकेंड पर दर्शक इस भव्य सिनेमाई अनुभव को बड़े पर्दे पर देखना पसंद कर रहे हैं। कुल भारतीय ग्रॉस कलेक्शन भी अब 1200 करोड़ रुपये के मील के पत्थर को पार कर चुका है.शुरुआत से ही बॉक्स ऑफिस पर दिखी थी ऐतिहासिक पकड़5 नवंबर को रणबीर कपूर, साई पल्लवी और एक्टर यश की फिल्म रामायण के बॉक्स ऑफिस पर दस्तक देने के बाद पहले दिन 64.85 करोड़ रुपये की शानदार ओपनिंग ली थी।
+
+इसके बाद पहले सोमवार को 107.50 करोड़ और मंगलवार को 94.10 करोड़ रुपये का कलेक्शन कर इस फिल्म ने भारतीय सिनेमा के इतिहास में एक ही दिन में सबसे ज्यादा कमाई करने के नए रिकॉर्ड बना दिए है। दूसरे हफ्ते में हल्की गिरावट के बाद भी तीसरे हफ्ते में फिल्म ने 128.35 करोड़ रुपये का मजबूत कलेक्शन किया।
+
+.भारत में 1000 करोड़ नेट पार कर 'रामायण' ने रचा इतिहास, 23वें दिन 1800 करोड़ के करीब पहुंचा वर्ल्डवाइड कलेक्शन.दुनिया भर में गूंज रहा है 'रामायण' का डंकाघरेलू बाजार के साथ-साथ विदेशी सिनेमाघरों में भी फिल्म रामायण को दर्शकों का भरपूर प्यार मिल रहा है। 23वें दिन तक फिल्म का वर्ल्डवाइड कलेक्शन 1790 करोड़ रुपये के करीब पहुंच गया था, जो 24वें दिन के कलेक्शन जुड़ने के बाद 1800 करोड़ रुपये के पार निकल गया है।
+
+इस अभूतपूर्व प्रदर्शन के साथ ही 'रामायण' अब 'बाहुबली 2', 'पुष्पा 2' और 'धुरंधर 2' के बाद भारतीय सिनेमा के इतिहास की चौथी ऐसी फिल्म बन गई है जिसने देश में 1 हजार करोड़ रुपये से ज्यादा का नेट कलेक्शन किया है।.दिग्गज सितारों की फौज ने जीता दर्शकों का दिलफिल्म रामायण की इस ऐतिहासिक सक्सेस के पीछे इसकी मजबूत कहानी और कलाकारों की दमदार एक्टिंग है।
+
+भगवान राम की भूमिका में रणबीर कपूर, माता सीता के रूप में साई पल्लवी और रावण के रोल में यश के प्रभावशाली व्यक्तित्व ने दर्शकों पर गहरा असर छोड़ा है। इसके अलावा सनी देओल, अरुण गोविल और अन्य दिग्गज कलाकारों की मौजूदगी ने इस 2 पार्ट वाली महागाथा के पहले हिस्से को यादगार बना दिया है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ramayana-box-office-collection-day-24-ranbir-kapoor-yash-sai-pallavi-india-worldwide-record-yss14)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक बाहुबली 2 और पुष्पा 2 के क्लब में शामिल हुई 'रामायण', 24वें दिन 1010 करोड़ के पार पहुंचा भारतीय कलेक्शन - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+{
     id: 380,
     title: `Rahul, Padikkal lead India's fight to keep win alive`,
     slug: `rahul-padikkal-lead-indias-fight-to-keep-win-alive-2026`,
