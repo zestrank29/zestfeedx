@@ -38,7 +38,1861 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 452,
+    title: `New Zealand get T20I revival plans going with three-team women's tri-series`,
+    slug: `new-zealand-get-t20i-revival-plans-going-with-three-team-womens-t-2026`,
+    original_title: `New Zealand get T20I revival plans going with three-team women's tri-series`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:44Z`,
+    updated_at: `2026-12-02T04:50:44Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565380.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `New Zealand get T20I revival plans going with three-team women's tri-series`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `A number of centrally contracted players will be in action for the three teams alongside emerging players, but Melie Kerr, Izzy Gaze and Fran Jonas will be missing out`,
+    content: `A number of centrally contracted players will be in action for the three teams alongside emerging players, but Melie Kerr, Izzy Gaze and Fran Jonas will be missing out
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565380.html?ex_cid=OTC-RSS)`,
+    title_en: `New Zealand get T20I revival plans going with three-team women's tri-series`,
+    summary_en: `A number of centrally contracted players will be in action for the three teams alongside emerging players, but Melie Kerr, Izzy Gaze and Fran Jonas will be missing out`,
+    content_en: `A number of centrally contracted players will be in action for the three teams alongside emerging players, but Melie Kerr, Izzy Gaze and Fran Jonas will be missing out
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565380.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-452`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Session Break`,
+    score_verified_at: `2026-12-02 10:20:44 IST`,
+    detected_at: `2026-12-02T04:50:43Z`,
+    verified_at: `2026-12-02T04:50:44Z`,
+    approved_at: `2026-12-02T04:50:44Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding New Zealand get T20I revival plans going with three-team women's tri-series.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 453,
+    title: `Young guns inspiring Brisbane Heat's unlikely WBBL resurgence`,
+    slug: `young-guns-inspiring-brisbane-heats-unlikely-wbbl-resurgence-2026`,
+    original_title: `Young guns inspiring Brisbane Heat's unlikely WBBL resurgence`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:44Z`,
+    updated_at: `2026-12-02T04:50:44Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565312.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Young guns inspiring Brisbane Heat's unlikely WBBL resurgence`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Lucy Hamilton bowled a perfect super over after 16-year legspinner Ayaka Kato-Stafford had taken four wickets`,
+    content: `Lucy Hamilton bowled a perfect super over after 16-year legspinner Ayaka Kato-Stafford had taken four wickets
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565312.html?ex_cid=OTC-RSS)`,
+    title_en: `Young guns inspiring Brisbane Heat's unlikely WBBL resurgence`,
+    summary_en: `Lucy Hamilton bowled a perfect super over after 16-year legspinner Ayaka Kato-Stafford had taken four wickets`,
+    content_en: `Lucy Hamilton bowled a perfect super over after 16-year legspinner Ayaka Kato-Stafford had taken four wickets
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565312.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-453`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-02 10:20:44 IST`,
+    detected_at: `2026-12-02T04:50:43Z`,
+    verified_at: `2026-12-02T04:50:44Z`,
+    approved_at: `2026-12-02T04:50:44Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Young guns inspiring Brisbane Heat's unlikely WBBL resurgence.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 436,
+    title: `Industry dialogue on Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) Scheme held at Mumbai on 13th March 2025 - www.pib.gov.in`,
+    slug: `industry-dialogue-on-promotion-of-research-and-innovation-in-pharma-me-2026`,
+    original_title: `Industry dialogue on Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) Scheme held at Mumbai on 13th March 2025 - www.pib.gov.in`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:05Z`,
+    updated_at: `2026-12-02T04:50:05Z`,
+    source_name: `www.pib.gov.in`,
+    source_url: `https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2111230&reg=1&lang=1`,
+    source_courtesy: `Source: www.pib.gov.in`,
+    image_url: `https:/pib.gov.in/images/indian-emblem.png`,
+    image_alt: `Industry dialogue on Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) Scheme held at Mumbai on 13th March 2025 - www.pib.gov.in`,
+    image_courtesy: `Image: www.pib.gov.in (External Source Attribution)`,
+    image_photographer: `www.pib.gov.in`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Industry dialogue on Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) Scheme held at Mumbai on 13th March 2025 www.pib.gov.in`,
+    content: `### Industry dialogue on Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) Scheme held at Mumbai on 13th March 2025
+
+The Department of Pharmaceuticals, Government of India, organised an Industry dialogue on the Promotion of Research and Innovation in the Pharma-MedTech Sector (PRIP) Scheme in Mumbai. The event served as a platform for industry leaders, associations and research institute from Indian Council for Medical Research (ICMR), Council of Scientific and Industrial Research (CSIR) and National Institute of Pharmaceutical Education and Research (NIPERs) to engage in discussions on strengthening industry-academia linkages, fostering collaboration and leveraging government initiatives to accelerate R&D and commercialise innovative solutions in the pharmaceutical and medical technology sectors.
+
+Besides details of the PRIP Scheme, other Government initiatives which promote and enable research innovation in the sector, such as ICMR’s PATENT MITRA, MEDTECH MITRA and INTENT programs providing support for patent filing, facilitating the innovation journey and clinical trials and the CSIR’s Innovation Complex at Mumbai for translational work connecting research institutions and industry were shown.
+
+Dr Sharvil Patel Vice President, Indian Pharmaceutical Association (IPA) underlined the significance of industry-driven innovation, the need for regulatory support and enhanced investments in emerging pharmaceutical technologies and appreciated the efforts of the Government of India in bringing out the PRIP scheme.
+
+Mr Anil Matai Director General, Organisation of Pharmaceutical Producers of India (OPPI) highlighted the necessity of a conducive policy environment to further drive industry participation in research and development.
+
+Mr Bharat Shah National President, Indian Drug Manufacturers' Association (IDMA) highlighted the challenges and opportunities for MSMEs in adopting research-led growth strategies and welcomed Government’s effort in catalysing innovation through the PRIP scheme.
+
+Mr Veeraal Gandhi Vice President, Association of Diagnostics Manufacturers India (ADMI) spoke of the growing importance of diagnostic technologies and India’s potential to emerge as a global leader in point-of-care diagnostic innovations, which would significantly contribute to make India future-ready in advanced healthcare solutions.
+
+Shri Amit Agrawal, Secretary, Department of Pharmaceuticals, emphasised the importance of futuristic products and the need for affordable healthcare solutions as fundamental pillars of India’s global leadership in pharmaceuticals and medical technology. He highlighted that data-driven markets will play a transformative role in shaping the future of Pharma-MedTech R&D and stressed that India, with its highly diverse gene pool and as home to one-sixth of the world's population, holds a unique comparative advantage in developing personalised and precision medicines. He further stated that the PRIP Scheme is focussed on enabling research and innovation for the health challenges of tomorrow, with the aim of supporting innovative, cost-effective, and affordable healthcare solutions that can strengthen both domestic and global healthcare ecosystems .
+
+In the breakout sessions, industry representatives and other stakeholders gave in-depth feedback regarding research and innovation opportunities, emerging R&D trends, strategies to enhance industry-academia collaboration. Useful suggestions were made regarding streamlining regulatory pathways, maximising funding opportunities and scaling up innovative research initiatives to drive the sector’s growth.
+
+Industry stakeholders were encouraged to submit their feedback and project details through the Expression of Interest (EoI) hosted on the Department of Pharmaceuticals website, which will be open till April 7, 2025. This process will help refine the implementation strategy of the PRIP Scheme, ensuring it aligns with industry need and drives sectoral growth.
+
+The Industry Dialogue in Mumbai concluded on a positive note, with participants reaffirming their commitment to foster a collaborative and innovation-driven ecosystem in the Pharma-MedTech sector.
+
+---
+
+**Original Source:** [www.pib.gov.in](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2111230&reg=1&lang=1)`,
+    title_en: `Industry dialogue on Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) Scheme held at Mumbai on 13th March 2025 - www.pib.gov.in`,
+    summary_en: `Industry dialogue on Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) Scheme held at Mumbai on 13th March 2025 www.pib.gov.in`,
+    content_en: `### Industry dialogue on Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) Scheme held at Mumbai on 13th March 2025
+
+The Department of Pharmaceuticals, Government of India, organised an Industry dialogue on the Promotion of Research and Innovation in the Pharma-MedTech Sector (PRIP) Scheme in Mumbai. The event served as a platform for industry leaders, associations and research institute from Indian Council for Medical Research (ICMR), Council of Scientific and Industrial Research (CSIR) and National Institute of Pharmaceutical Education and Research (NIPERs) to engage in discussions on strengthening industry-academia linkages, fostering collaboration and leveraging government initiatives to accelerate R&D and commercialise innovative solutions in the pharmaceutical and medical technology sectors.
+
+Besides details of the PRIP Scheme, other Government initiatives which promote and enable research innovation in the sector, such as ICMR’s PATENT MITRA, MEDTECH MITRA and INTENT programs providing support for patent filing, facilitating the innovation journey and clinical trials and the CSIR’s Innovation Complex at Mumbai for translational work connecting research institutions and industry were shown.
+
+Dr Sharvil Patel Vice President, Indian Pharmaceutical Association (IPA) underlined the significance of industry-driven innovation, the need for regulatory support and enhanced investments in emerging pharmaceutical technologies and appreciated the efforts of the Government of India in bringing out the PRIP scheme.
+
+Mr Anil Matai Director General, Organisation of Pharmaceutical Producers of India (OPPI) highlighted the necessity of a conducive policy environment to further drive industry participation in research and development.
+
+Mr Bharat Shah National President, Indian Drug Manufacturers' Association (IDMA) highlighted the challenges and opportunities for MSMEs in adopting research-led growth strategies and welcomed Government’s effort in catalysing innovation through the PRIP scheme.
+
+Mr Veeraal Gandhi Vice President, Association of Diagnostics Manufacturers India (ADMI) spoke of the growing importance of diagnostic technologies and India’s potential to emerge as a global leader in point-of-care diagnostic innovations, which would significantly contribute to make India future-ready in advanced healthcare solutions.
+
+Shri Amit Agrawal, Secretary, Department of Pharmaceuticals, emphasised the importance of futuristic products and the need for affordable healthcare solutions as fundamental pillars of India’s global leadership in pharmaceuticals and medical technology. He highlighted that data-driven markets will play a transformative role in shaping the future of Pharma-MedTech R&D and stressed that India, with its highly diverse gene pool and as home to one-sixth of the world's population, holds a unique comparative advantage in developing personalised and precision medicines. He further stated that the PRIP Scheme is focussed on enabling research and innovation for the health challenges of tomorrow, with the aim of supporting innovative, cost-effective, and affordable healthcare solutions that can strengthen both domestic and global healthcare ecosystems .
+
+In the breakout sessions, industry representatives and other stakeholders gave in-depth feedback regarding research and innovation opportunities, emerging R&D trends, strategies to enhance industry-academia collaboration. Useful suggestions were made regarding streamlining regulatory pathways, maximising funding opportunities and scaling up innovative research initiatives to drive the sector’s growth.
+
+Industry stakeholders were encouraged to submit their feedback and project details through the Expression of Interest (EoI) hosted on the Department of Pharmaceuticals website, which will be open till April 7, 2025. This process will help refine the implementation strategy of the PRIP Scheme, ensuring it aligns with industry need and drives sectoral growth.
+
+The Industry Dialogue in Mumbai concluded on a positive note, with participants reaffirming their commitment to foster a collaborative and innovation-driven ecosystem in the Pharma-MedTech sector.
+
+---
+
+**Original Source:** [www.pib.gov.in](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2111230&reg=1&lang=1)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to www.pib.gov.in.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Industry dialogue on Promotion of Research and Innovation in Pharma-MedTech Sector (PRIP) Scheme held at Mumbai on 13th March 2025 - www.pib.gov.in.`,
+    primary_source: `www.pib.gov.in`,
+  },
+  {
+    id: 437,
+    title: `विश्व एड्स दिवस 2026 - Drishti IAS`,
+    slug: `2026-drishti-ias-2026`,
+    original_title: `विश्व एड्स दिवस 2026 - Drishti IAS`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:06Z`,
+    updated_at: `2026-12-02T04:50:06Z`,
+    source_name: `Drishti IAS`,
+    source_url: `https://www.drishtiias.com/hindi/daily-updates/daily-news-analysis/world-aids-day-2026`,
+    source_courtesy: `Source: Drishti IAS`,
+    image_url: `/images/articles/2026-drishti-ias-2026.jpg`,
+    image_alt: `विश्व एड्स दिवस 2026 - Drishti IAS`,
+    image_courtesy: `Image: Drishti IAS (External Source Attribution)`,
+    image_photographer: `Drishti IAS`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `विश्व एड्स दिवस 2026 1 दिसंबर को “एंडिंग एड्स स्टार्ट्स विद एक्सेस" (एड्स का अंत पहुँच से शुरू होता है)” थीम के तहत मनाया गया, जिसमें सतत वित्तपोषण, राजनीतिक प्रतिबद्धता तथा पूर्वाग्रह और भेदभाव के उन्मूलन के माध्यम से HIV की रोकथाम, जाँच, `,
+    content: `विश्व एड्स दिवस 2026 1 दिसंबर को “एंडिंग एड्स स्टार्ट्स विद एक्सेस" (एड्स का अंत पहुँच से शुरू होता है)” थीम के तहत मनाया गया, जिसमें सतत वित्तपोषण, राजनीतिक प्रतिबद्धता तथा पूर्वाग्रह और भेदभाव के उन्मूलन के माध्यम से HIV की रोकथाम, जाँच, उपचार तथा देखभाल तक समान पहुँच पर बल दिया गया।
+
+### विश्व एड्स दिवस से संबंधित मुख्य बिंदु क्या हैं?
+
+### भारत ने HIV/AIDS की समस्या से निपटने हेतु कौन-से उपाय किये हैं?
+
+भारत की 95-95-95 लक्ष्यों की दिशा में प्रगति HIV के निदान, उपचार और वायरल दमन के क्षेत्र में महत्त्वपूर्ण प्रगति को दर्शाती है। वर्ष 2030 तक AIDS को लोक स्वास्थ्य के लिये खतरे के रूप में समाप्त करने के लिये वैज्ञानिक नवाचार, समान एवं न्यायसंगत स्वास्थ्य सेवा तक पहुँच , सतत वित्तपोषण, समुदाय-आधारित रोकथाम तथा स्टिग्मा-मुक्त स्वास्थ्य सेवाओं को एकीकृत करना आवश्यक है।
+
+प्रश्न. वैश्विक 95-95-95 लक्ष्यों की दिशा में भारत की प्रगति HIV/AIDS नियंत्रण में महत्त्वपूर्ण प्रगति को दर्शाती है, किंतु उपचार संबंधी कमियाँ, सोशल स्टिग्मा और वैज्ञानिक चुनौतियाँ अभी भी बनी हुई हैं। चर्चा कीजिये।
+
+1. विश्व एड्स दिवस कब मनाया जाता है? विश्व एड्स दिवस प्रत्येक वर्ष 1 दिसंबर को मनाया जाता है। इसे पहली बार वर्ष 1988 में मनाया गया था।
+
+2. विश्व एड्स दिवस 2026 की थीम क्या है? इस वर्ष की थीम “Ending AIDS Starts with Access” है, जो HIV की रोकथाम, जाँच, उपचार, देखभाल और सहायता तक समान एवं न्यायसंगत पहुँच पर बल देती है।
+
+3. UNAIDS के 95-95-95 लक्ष्य क्या हैं? इन लक्ष्यों का उद्देश्य यह सुनिश्चित करना है कि HIV के साथ जीवन जी रहे 95% लोगों को अपनी HIV स्थिति की जानकारी हो, निदान किये गए 95% लोगों को ART प्राप्त हो तथा ART प्राप्त कर रहे 95% लोगों में वायरल दमन प्राप्त हो।
+
+4. 95-95-95 लक्ष्यों की दिशा में भारत की प्रगति क्या है? विश्व एड्स दिवस 2026 से पहले भारत का रिपोर्ट किया गया राष्ट्रीय प्रदर्शन 94.3%–92.2%–96.8% है। सरकार के अनुसार, 10 राज्यों और 250 ज़िलों ने तीनों मानक प्राप्त कर लिये हैं।
+
+5. मोबिलाइज़ेशन फॉर एड्स सुरक्षा (MAS) क्या है? MAS राष्ट्रीय एड्स एवं यौन संचारित संक्रमण नियंत्रण कार्यक्रम के तहत एक पहल है, जो ज़िला-स्तरीय HIV रोकथाम, जाँच, उपचार, निगरानी और जवाबदेही को सुदृढ़ करती है।
+
+### UPSC सिविल सेवा परीक्षा, विगत वर्ष के प्रश्न (PYQ)
+
+प्रश्न: निम्नलिखित में से कौन-सा रोग टैटू गुदवाने से एक व्यक्ति से दूसरे व्यक्ति में फैल सकता है? (2013)
+
+नीचे दिये गए कूट का प्रयोग कर सही उत्तर चुनिये:
+
+प्रश्न. निम्नलिखित कथनों में से कौन-सा सही नहीं है? (2019)
+
+(a) यकृतशोध B विषाणु HIV की तरह ही संचरित होता है।
+
+(b) यकृतशोध C का टीका होता है, जबकि यकृतशोध B का कोई टीका नहीं होता।
+
+(c) सार्वभौम रूप से यकृतशोध B और C विषाणुओं से संक्रमित व्यक्तियों की संख्या HIV से संक्रमित लोगों की संख्या से कई गुना अधिक है।
+
+(d) यकृतशोध B और C विषाणुओं से संक्रमित कुछ व्यक्तियों में अनेक वर्षों तक इसके लक्षण दिखाई नहीं देते।
+
+प्रश्न. "एक कल्याणकारी राज्य की नैतिक अनिवार्यता के अलावा, प्राथमिक स्वास्थ्य संरचना धारणीय विकास की एक आवश्यक पूर्व शर्त है।" विश्लेषण कीजिये। (2021)
+
+---
+
+**मूल स्रोत (Original Source):** [Drishti IAS](https://www.drishtiias.com/hindi/daily-updates/daily-news-analysis/world-aids-day-2026)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `विश्व एड्स दिवस 2026 - Drishti IAS`,
+    summary_hi: `विश्व एड्स दिवस 2026 1 दिसंबर को “एंडिंग एड्स स्टार्ट्स विद एक्सेस" (एड्स का अंत पहुँच से शुरू होता है)” थीम के तहत मनाया गया, जिसमें सतत वित्तपोषण, राजनीतिक प्रतिबद्धता तथा पूर्वाग्रह और भेदभाव के उन्मूलन के माध्यम से HIV की रोकथाम, जाँच, `,
+    content_hi: `विश्व एड्स दिवस 2026 1 दिसंबर को “एंडिंग एड्स स्टार्ट्स विद एक्सेस" (एड्स का अंत पहुँच से शुरू होता है)” थीम के तहत मनाया गया, जिसमें सतत वित्तपोषण, राजनीतिक प्रतिबद्धता तथा पूर्वाग्रह और भेदभाव के उन्मूलन के माध्यम से HIV की रोकथाम, जाँच, उपचार तथा देखभाल तक समान पहुँच पर बल दिया गया।
+
+### विश्व एड्स दिवस से संबंधित मुख्य बिंदु क्या हैं?
+
+### भारत ने HIV/AIDS की समस्या से निपटने हेतु कौन-से उपाय किये हैं?
+
+भारत की 95-95-95 लक्ष्यों की दिशा में प्रगति HIV के निदान, उपचार और वायरल दमन के क्षेत्र में महत्त्वपूर्ण प्रगति को दर्शाती है। वर्ष 2030 तक AIDS को लोक स्वास्थ्य के लिये खतरे के रूप में समाप्त करने के लिये वैज्ञानिक नवाचार, समान एवं न्यायसंगत स्वास्थ्य सेवा तक पहुँच , सतत वित्तपोषण, समुदाय-आधारित रोकथाम तथा स्टिग्मा-मुक्त स्वास्थ्य सेवाओं को एकीकृत करना आवश्यक है।
+
+प्रश्न. वैश्विक 95-95-95 लक्ष्यों की दिशा में भारत की प्रगति HIV/AIDS नियंत्रण में महत्त्वपूर्ण प्रगति को दर्शाती है, किंतु उपचार संबंधी कमियाँ, सोशल स्टिग्मा और वैज्ञानिक चुनौतियाँ अभी भी बनी हुई हैं। चर्चा कीजिये।
+
+1. विश्व एड्स दिवस कब मनाया जाता है? विश्व एड्स दिवस प्रत्येक वर्ष 1 दिसंबर को मनाया जाता है। इसे पहली बार वर्ष 1988 में मनाया गया था।
+
+2. विश्व एड्स दिवस 2026 की थीम क्या है? इस वर्ष की थीम “Ending AIDS Starts with Access” है, जो HIV की रोकथाम, जाँच, उपचार, देखभाल और सहायता तक समान एवं न्यायसंगत पहुँच पर बल देती है।
+
+3. UNAIDS के 95-95-95 लक्ष्य क्या हैं? इन लक्ष्यों का उद्देश्य यह सुनिश्चित करना है कि HIV के साथ जीवन जी रहे 95% लोगों को अपनी HIV स्थिति की जानकारी हो, निदान किये गए 95% लोगों को ART प्राप्त हो तथा ART प्राप्त कर रहे 95% लोगों में वायरल दमन प्राप्त हो।
+
+4. 95-95-95 लक्ष्यों की दिशा में भारत की प्रगति क्या है? विश्व एड्स दिवस 2026 से पहले भारत का रिपोर्ट किया गया राष्ट्रीय प्रदर्शन 94.3%–92.2%–96.8% है। सरकार के अनुसार, 10 राज्यों और 250 ज़िलों ने तीनों मानक प्राप्त कर लिये हैं।
+
+5. मोबिलाइज़ेशन फॉर एड्स सुरक्षा (MAS) क्या है? MAS राष्ट्रीय एड्स एवं यौन संचारित संक्रमण नियंत्रण कार्यक्रम के तहत एक पहल है, जो ज़िला-स्तरीय HIV रोकथाम, जाँच, उपचार, निगरानी और जवाबदेही को सुदृढ़ करती है।
+
+### UPSC सिविल सेवा परीक्षा, विगत वर्ष के प्रश्न (PYQ)
+
+प्रश्न: निम्नलिखित में से कौन-सा रोग टैटू गुदवाने से एक व्यक्ति से दूसरे व्यक्ति में फैल सकता है? (2013)
+
+नीचे दिये गए कूट का प्रयोग कर सही उत्तर चुनिये:
+
+प्रश्न. निम्नलिखित कथनों में से कौन-सा सही नहीं है? (2019)
+
+(a) यकृतशोध B विषाणु HIV की तरह ही संचरित होता है।
+
+(b) यकृतशोध C का टीका होता है, जबकि यकृतशोध B का कोई टीका नहीं होता।
+
+(c) सार्वभौम रूप से यकृतशोध B और C विषाणुओं से संक्रमित व्यक्तियों की संख्या HIV से संक्रमित लोगों की संख्या से कई गुना अधिक है।
+
+(d) यकृतशोध B और C विषाणुओं से संक्रमित कुछ व्यक्तियों में अनेक वर्षों तक इसके लक्षण दिखाई नहीं देते।
+
+प्रश्न. "एक कल्याणकारी राज्य की नैतिक अनिवार्यता के अलावा, प्राथमिक स्वास्थ्य संरचना धारणीय विकास की एक आवश्यक पूर्व शर्त है।" विश्लेषण कीजिये। (2021)
+
+---
+
+**मूल स्रोत (Original Source):** [Drishti IAS](https://www.drishtiias.com/hindi/daily-updates/daily-news-analysis/world-aids-day-2026)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Drishti IAS के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक विश्व एड्स दिवस 2026 - Drishti IAS से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Drishti IAS`,
+  },
+  {
+    id: 438,
+    title: `2 RJD MPs who tore Delimitation Bill copies among cross-voters - India Today`,
+    slug: `2-rjd-mps-who-tore-delimitation-bill-copies-among-cross-voters-india-t-2026`,
+    original_title: `2 RJD MPs who tore Delimitation Bill copies among cross-voters - India Today`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:10Z`,
+    updated_at: `2026-12-02T04:50:10Z`,
+    source_name: `India Today`,
+    source_url: `https://www.indiatoday.in/india/story/delimitation-bills-eight-opposition-including-two-rjd-who-tore-copies-cross-vote-lok-sabha-misa-bharti-kirti-azad-chandrashekhar-3051555-2026-12-01`,
+    source_courtesy: `Source: India Today`,
+    image_url: `/images/articles/2-rjd-mps-who-tore-delimitation-bill-copies-among-cross-voters-india-t-2026.webp`,
+    image_alt: `2 RJD MPs who tore Delimitation Bill copies among cross-voters - India Today`,
+    image_courtesy: `Image: India Today (External Source Attribution)`,
+    image_photographer: `India Today`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `At least five Opposition MPs from Mamata Banerjee faction of the Trinamool Congress (TMC), Aam Aadmi Party (AAP) and RJD cross-voted in favour of the delimitation bills in the Lok Sabha on Tuesday, sources said. Among those who voted in fav`,
+    content: `At least five Opposition MPs from Mamata Banerjee faction of the Trinamool Congress (TMC), Aam Aadmi Party (AAP) and RJD cross-voted in favour of the delimitation bills in the Lok Sabha on Tuesday, sources said. Among those who voted in favour were TMC MP Kirti Azad, RJD MPs Abhay Kushwaha and Surender Yadav, and AAP MP Malvinder Singh Kang.
+
+Notably, hours before voting in favour of the Bill, Abhay Kushwaha and Surender Yadav had openly opposed the legislation during the debate by tearing copies of the Bill inside the House.Independent MP Mohmad Haneefa from Ladakh also voted in the favour of the Bill.The cross-voting came as the BJP-led government secured the Lok Sabha&#039;s approval for the Constitution (132nd Amendment) Bill, receiving 363 votes in favour and 166 against.
+
+The legislation secured 10 votes more than the required two-thirds majority of 353.RJD MPs TORE COPIES OF BILLEarlier in the day, in a dramatic protest, RJD MPs Abhay Kushwaha, representing Bihar&#039;s Aurangabad, and Surender Yadav, the MP from Jehanabad, tore copies of the Delimitation Bill during the debate inside the Lok Sabha.The two MPs were opposing the proposed legislation, with Yadav standing up to register his opposition before tearing the document.
+
+The act also revived memories of July 20, 1998, when Surender Yadav had torn a copy of the Women&#039;s Reservation Bill during the tenure of the Atal Bihari Vajpayee government.GOVERNMENT CROSSES TWO-THIRDS MARKThe passage of the Constitution amendment bill marked a significant shift from April, when a united Opposition had defeated the government&#039;s earlier attempt to link women&#039;s reservation with delimitation.The legislation provides for a uniform 50 per cent increase in Lok Sabha seats for every state and Union territory, along with a corresponding expansion of state assemblies.
+
+It raises the constitutional ceiling for the Lok Sabha from 550 to 850 seats and that for state assemblies from 500 to 650. The proposed changes also provide for freezing states&#039; shares in the Lok Sabha until 2051.The House also considered the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill.The government has maintained that the proposed changes will facilitate the implementation of 33 per cent reservation for women in the Lok Sabha and state assemblies by the 2029 general elections.
+
+The bills will now require approval from the Rajya Sabha.OPPOSITION ALLEGES PRESSURE ON MPsThe voting was preceded by allegations of pressure and attempts to prevent Opposition MPs from participating in the proceedings.Leader of Opposition Rahul Gandhi alleged that leaders of several parties had spoken about threats to them, their businesses and their children.
+
+He also claimed that NCP (SP) MP Supriya Sule had told him she was threatened, an allegation she subsequently dismissed.Congress president Mallikarjun Kharge accused the government of preventing five or six Opposition MPs from voting and alleged that it had secured additional support by creating divisions within Opposition parties.Meanwhile, BJP president Nitin Nabin thanked Prime Minister Narendra Modi for turning what he described as a historic promise into reality.- EndsMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/india/story/delimitation-bills-eight-opposition-including-two-rjd-who-tore-copies-cross-vote-lok-sabha-misa-bharti-kirti-azad-chandrashekhar-3051555-2026-12-01)`,
+    title_en: `2 RJD MPs who tore Delimitation Bill copies among cross-voters - India Today`,
+    summary_en: `At least five Opposition MPs from Mamata Banerjee faction of the Trinamool Congress (TMC), Aam Aadmi Party (AAP) and RJD cross-voted in favour of the delimitation bills in the Lok Sabha on Tuesday, sources said. Among those who voted in fav`,
+    content_en: `At least five Opposition MPs from Mamata Banerjee faction of the Trinamool Congress (TMC), Aam Aadmi Party (AAP) and RJD cross-voted in favour of the delimitation bills in the Lok Sabha on Tuesday, sources said. Among those who voted in favour were TMC MP Kirti Azad, RJD MPs Abhay Kushwaha and Surender Yadav, and AAP MP Malvinder Singh Kang.
+
+Notably, hours before voting in favour of the Bill, Abhay Kushwaha and Surender Yadav had openly opposed the legislation during the debate by tearing copies of the Bill inside the House.Independent MP Mohmad Haneefa from Ladakh also voted in the favour of the Bill.The cross-voting came as the BJP-led government secured the Lok Sabha&#039;s approval for the Constitution (132nd Amendment) Bill, receiving 363 votes in favour and 166 against.
+
+The legislation secured 10 votes more than the required two-thirds majority of 353.RJD MPs TORE COPIES OF BILLEarlier in the day, in a dramatic protest, RJD MPs Abhay Kushwaha, representing Bihar&#039;s Aurangabad, and Surender Yadav, the MP from Jehanabad, tore copies of the Delimitation Bill during the debate inside the Lok Sabha.The two MPs were opposing the proposed legislation, with Yadav standing up to register his opposition before tearing the document.
+
+The act also revived memories of July 20, 1998, when Surender Yadav had torn a copy of the Women&#039;s Reservation Bill during the tenure of the Atal Bihari Vajpayee government.GOVERNMENT CROSSES TWO-THIRDS MARKThe passage of the Constitution amendment bill marked a significant shift from April, when a united Opposition had defeated the government&#039;s earlier attempt to link women&#039;s reservation with delimitation.The legislation provides for a uniform 50 per cent increase in Lok Sabha seats for every state and Union territory, along with a corresponding expansion of state assemblies.
+
+It raises the constitutional ceiling for the Lok Sabha from 550 to 850 seats and that for state assemblies from 500 to 650. The proposed changes also provide for freezing states&#039; shares in the Lok Sabha until 2051.The House also considered the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill.The government has maintained that the proposed changes will facilitate the implementation of 33 per cent reservation for women in the Lok Sabha and state assemblies by the 2029 general elections.
+
+The bills will now require approval from the Rajya Sabha.OPPOSITION ALLEGES PRESSURE ON MPsThe voting was preceded by allegations of pressure and attempts to prevent Opposition MPs from participating in the proceedings.Leader of Opposition Rahul Gandhi alleged that leaders of several parties had spoken about threats to them, their businesses and their children.
+
+He also claimed that NCP (SP) MP Supriya Sule had told him she was threatened, an allegation she subsequently dismissed.Congress president Mallikarjun Kharge accused the government of preventing five or six Opposition MPs from voting and alleged that it had secured additional support by creating divisions within Opposition parties.Meanwhile, BJP president Nitin Nabin thanked Prime Minister Narendra Modi for turning what he described as a historic promise into reality.- EndsMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/india/story/delimitation-bills-eight-opposition-including-two-rjd-who-tore-copies-cross-vote-lok-sabha-misa-bharti-kirti-azad-chandrashekhar-3051555-2026-12-01)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to India Today.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for 2 RJD MPs who tore Delimitation Bill copies among cross-voters - India Today.`,
+    primary_source: `India Today`,
+  },
+  {
+    id: 439,
+    title: `वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान`,
+    slug: `politics-breaking-report-64479-439-2026`,
+    original_title: `वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:11Z`,
+    updated_at: `2026-12-02T04:50:11Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cje39w7ngrp5o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-64479-439-2026.jpg`,
+    image_alt: `वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `अमेरिका के अरबपति बिज़नेस टाइकून और समाजसेवी वॉरेन बफ़ेट का 96 साल की उम्र में निधन हो गया है. उन्हें अक्सर दुनिया का सबसे बड़ा निवेशक कहा जाता था.`,
+    content: `अमेरिका के अरबपति बिज़नेस टाइकून और समाजसेवी वॉरेन बफ़ेट का 96 साल की उम्र में निधन हो गया है. उन्हें अक्सर दुनिया का सबसे बड़ा निवेशक कहा जाता था.
+
+वे निश्चित रूप से अब तक के सबसे सफल निवेशकों में से एक और दुनिया के सबसे अमीर लोगों में से एक थे.
+
+1930 में जन्मे बफ़ेट ने बहुत कम उम्र में ही अपना इन्वेस्टमेंट करियर शुरू कर दिया था; सिर्फ़ 11 साल की उम्र में अपने पहले शेयर खरीदे और 13 साल की उम्र में अपना पहला टैक्स रिटर्न भरा. इसके बाद उन्होंने कभी पीछे मुड़कर नहीं देखा.
+
+अमेरिकी मैगज़ीन फोर्ब्स के अनुसार, जब 2026 में वे रिटायर हुए, तो उनकी कुल संपत्ति 144.6 अरब डॉलर थी.
+
+अपने होमटाउन ओमाहा, नेब्रास्का से काम करते हुए, बफ़ेट ने अपनी कंपनी बर्कशायर हैथवे के इर्द-गिर्द एक विशाल बिज़नेस साम्राज्य खड़ा किया.
+
+कंपनी ने 2 दिसंबर को कहा कि बफ़ेट का "आज 96 साल की उम्र में शांति से निधन हो गया".
+
+कंपनी ने एक बयान में कहा, "बर्कशायर के बोर्ड ऑफ़ डायरेक्टर्स और लीडरशिप टीम की ओर से, हम पूरे बफ़ेट परिवार के साथ-साथ दुनिया भर में वॉरेन के कई दोस्तों और साथियों, और उन लाखों लोगों के प्रति अपनी गहरी संवेदना व्यक्त करते हैं जिन्हें उन्होंने प्रेरित किया और जिनसे वे जुड़े रहे."
+
+बफ़ेट ने लंबे समय के निवेश और "वैल्यू इन्वेस्टिंग" पर ध्यान देकर और शेयरों की तेज़ी से ख़रीद-फ़रोख्त से बचकर (जिसे वे "सट्टेबाज़ी" कहते थे) अपना बिज़नेस चलाने का एक अलग तरीक़ा इज़ाद किया.
+
+उन्होंने 2017 में बर्कशायर हैथवे के शेयरधारकों को लिखे एक सालाना पत्र में कहा, "दूसरे लोग अपने कामकाज में जितनी कम समझदारी दिखाते हैं, हमें अपने कामकाज में भी उतनी ही ज़्यादा समझदारी दिखानी चाहिए."
+
+लंबे समय तक मुनाफ़ा देने वाले मार्केट विनर चुनने की उनकी काबिलियत मशहूर थी और उनके निवेश के फ़ैसलों पर हमेशा बारीक़ी से नज़र रखी जाती थी.
+
+फ़ाइनेंशियल सेक्टर में ज़्यादा आक्रामक खिलाड़ियों के उलट, वे 'हॉस्टाइल टेकओवर' (जबरन अधिग्रहण) में यक़ीन नहीं रखते थे.
+
+हॉस्टाइल टेकओवर ऐसी प्रक्रिया होती है जिसमें कंपनियाँ टार्गेट कंपनी के बोर्ड की सहमति के बिना सीधे शेयरहोल्डर्स से शेयर खरीदने की कोशिश करती हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वे वॉल स्ट्रीट को कभी-कभी मिलने वाले ज़रूरत से ज़्यादा अहमियत लेकर भी शक ज़ाहिर करते थे. 2009 में उन्होंने बीबीसी से कहा था, "यह सोच कि पैसे का लेन-देन करने वाले लोग ख़ास हैं, मुझे उस जगह से काफ़ी दूर ले जाती हुई लगती है जहाँ हमें होना चाहिए."
+
+बाद के सालों में वे एक जाने-माने समाजसेवी बन गए.
+
+2006 में, उन्होंने धीरे-धीरे अपनी 99% संपत्ति दान करने का वादा किया और चार साल बाद अपने दोस्त बिल गेट्स के साथ मिलकर 'गिविंग प्लेज' शुरू किया, जिसमें उन्होंने दूसरे अरबपतियों से अपनी आधी संपत्ति दान करने के लिए सहमत होने को कहा.
+
+बफ़ेट हर साल अपना वादा पूरा करने के लिए अपने कुछ शेयर बेचते थे. उदाहरण के लिए, 2019 में उन्होंने चैरिटी के कामों के लिए 3.6 अरब डॉलर दान किए, जिसमें से ज़्यादातर हिस्सा बिल एंड मेलिंडा गेट्स फ़ाउंडेशन को दिया गया.
+
+'द गिविंग प्लेज' वेबसाइट पर एक बयान में बफ़ेट ने अपनी वजह बताई.
+
+"डॉलर के हिसाब से देखें तो यह योगदान बहुत बड़ा है. लेकिन तुलना करें तो कई लोग हर दिन दूसरों को इससे ज़्यादा देते हैं. लाखों लोग जो चर्च, स्कूल और दूसरी संस्थाओं को नियमित रूप से दान देते हैं, वे असल में उस पैसे का इस्तेमाल छोड़ देते हैं जो उनके अपने परिवार के काम आ सकता था."
+
+"हालांकि, मैं जो कर सकता हूं, वह यह है कि बर्कशायर हैथवे के स्टॉक का एक बड़ा हिस्सा लूं... जिसे कैश में बदलने पर बहुत सारे संसाधन मिल सकते हैं - और उसे उन लोगों की मदद के लिए लगाऊं, जिन्हें किस्मत की वजह से ज़िंदगी में कमतर मौके मिले हैं."
+
+जुलाई 2026 में, बफ़ेट ने गेट्स फ़ाउंडेशन को स्टॉक देना बंद कर दिया और अपने परिवार द्वारा चलाए जा रहे परोपकारी संगठनों के बीच अपना डोनेशन देना शुरू कर दिया.
+
+### एक डूबती हुई कंपनी को अव्वल बनाने की कहानी
+
+1960 के दशक की शुरुआत में, बफ़ेट ने बर्कशायर हैथवे नाम की एक डूबती हुई टेक्सटाइल कंपनी को अपने हाथ में लिया और समय के साथ उसे दुनिया की सबसे बड़ी कंपनियों और होल्डिंग कंपनियों में से एक बना दिया.
+
+उनके रिटायरमेंट के समय, कंपनी का मार्केट कैपिटलाइज़ेशन लगभग 1.07 ट्रिलियन डॉलर था.
+
+उनके रिटायरमेंट के समय, कंपनी की फ्रेट रेल, प्रमुख इंश्योरेंस कंपनियों, प्रॉपर्टी, अखबारों और यूटिलिटी सेक्टर में बड़ी हिस्सेदारी थी - साथ ही एप्पल, बैंक ऑफ़ अमेरिका, ड्रिंक्स बनाने वाली कंपनी कोका-कोला, फाइनेंशियल सर्विस फर्म वेल्स फार्गो और फूड सेक्टर की बड़ी कंपनी क्राफ्ट हेन्ज़ जैसी कंपनियों में भी निवेश था.
+
+एक निवेशक के तौर पर अपने आखिरी सालों में, बफ़ेट ने अपनी निवेश रणनीति बदली और कुछ कंपनियों को पूरी तरह से खरीदना शुरू कर दिया.
+
+बर्कशायर हैथवे ने अमेरिकी कार इंश्योरेंस कंपनी गायको, कपड़े बनाने वाली कंपनी फ्रूट ऑफ़ द लूम, बैटरी बनाने वाली कंपनी ड्यूरासेल और नॉर्दर्न पावरग्रिड की सब्सिडियरी कंपनियों को खरीद लिया; नॉर्दर्न पावरग्रिड की ये कंपनियाँ ब्रिटेन में लगभग 39 लाख ग्राहकों को सेवाएँ देती हैं.
+
+इस कंपनी और इसकी सहायक कंपनियों में दुनिया भर में 3,67,000 से ज़्यादा लोग काम करते हैं. बफ़ेट ने छह दशकों से ज़्यादा समय तक इसे चलाया, जिससे उन्होंने भारी संपत्ति बनाई और वे 'फॉर्च्यून 500' कंपनियों में से सबसे उम्रदराज़ चीफ़ एग्ज़ीक्यूटिव बने.
+
+बफ़ेट के कई आलोचक भी थे, जिन्होंने बर्कशायर हैथवे पर समय-समय पर एक 'फाइनेंशियल प्रीडेटर' की तरह काम करने और अर्थव्यवस्था को नुकसान पहुँचाने वाले सेक्टर में भारी निवेश करने का आरोप लगाया.
+
+लेकिन शुरुआती निवेशकों के लिए औसत सालाना रिटर्न लगभग 20 फ़ीसदी था, जबकि अमेरिका की सबसे बड़ी कंपनियों के बेंचमार्क इंडेक्स, एसएंडपी 500 के लिए यह 10 फ़ीसदी था.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cje39w7ngrp5o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान`,
+    summary_hi: `अमेरिका के अरबपति बिज़नेस टाइकून और समाजसेवी वॉरेन बफ़ेट का 96 साल की उम्र में निधन हो गया है. उन्हें अक्सर दुनिया का सबसे बड़ा निवेशक कहा जाता था.`,
+    content_hi: `अमेरिका के अरबपति बिज़नेस टाइकून और समाजसेवी वॉरेन बफ़ेट का 96 साल की उम्र में निधन हो गया है. उन्हें अक्सर दुनिया का सबसे बड़ा निवेशक कहा जाता था.
+
+वे निश्चित रूप से अब तक के सबसे सफल निवेशकों में से एक और दुनिया के सबसे अमीर लोगों में से एक थे.
+
+1930 में जन्मे बफ़ेट ने बहुत कम उम्र में ही अपना इन्वेस्टमेंट करियर शुरू कर दिया था; सिर्फ़ 11 साल की उम्र में अपने पहले शेयर खरीदे और 13 साल की उम्र में अपना पहला टैक्स रिटर्न भरा. इसके बाद उन्होंने कभी पीछे मुड़कर नहीं देखा.
+
+अमेरिकी मैगज़ीन फोर्ब्स के अनुसार, जब 2026 में वे रिटायर हुए, तो उनकी कुल संपत्ति 144.6 अरब डॉलर थी.
+
+अपने होमटाउन ओमाहा, नेब्रास्का से काम करते हुए, बफ़ेट ने अपनी कंपनी बर्कशायर हैथवे के इर्द-गिर्द एक विशाल बिज़नेस साम्राज्य खड़ा किया.
+
+कंपनी ने 2 दिसंबर को कहा कि बफ़ेट का "आज 96 साल की उम्र में शांति से निधन हो गया".
+
+कंपनी ने एक बयान में कहा, "बर्कशायर के बोर्ड ऑफ़ डायरेक्टर्स और लीडरशिप टीम की ओर से, हम पूरे बफ़ेट परिवार के साथ-साथ दुनिया भर में वॉरेन के कई दोस्तों और साथियों, और उन लाखों लोगों के प्रति अपनी गहरी संवेदना व्यक्त करते हैं जिन्हें उन्होंने प्रेरित किया और जिनसे वे जुड़े रहे."
+
+बफ़ेट ने लंबे समय के निवेश और "वैल्यू इन्वेस्टिंग" पर ध्यान देकर और शेयरों की तेज़ी से ख़रीद-फ़रोख्त से बचकर (जिसे वे "सट्टेबाज़ी" कहते थे) अपना बिज़नेस चलाने का एक अलग तरीक़ा इज़ाद किया.
+
+उन्होंने 2017 में बर्कशायर हैथवे के शेयरधारकों को लिखे एक सालाना पत्र में कहा, "दूसरे लोग अपने कामकाज में जितनी कम समझदारी दिखाते हैं, हमें अपने कामकाज में भी उतनी ही ज़्यादा समझदारी दिखानी चाहिए."
+
+लंबे समय तक मुनाफ़ा देने वाले मार्केट विनर चुनने की उनकी काबिलियत मशहूर थी और उनके निवेश के फ़ैसलों पर हमेशा बारीक़ी से नज़र रखी जाती थी.
+
+फ़ाइनेंशियल सेक्टर में ज़्यादा आक्रामक खिलाड़ियों के उलट, वे 'हॉस्टाइल टेकओवर' (जबरन अधिग्रहण) में यक़ीन नहीं रखते थे.
+
+हॉस्टाइल टेकओवर ऐसी प्रक्रिया होती है जिसमें कंपनियाँ टार्गेट कंपनी के बोर्ड की सहमति के बिना सीधे शेयरहोल्डर्स से शेयर खरीदने की कोशिश करती हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वे वॉल स्ट्रीट को कभी-कभी मिलने वाले ज़रूरत से ज़्यादा अहमियत लेकर भी शक ज़ाहिर करते थे. 2009 में उन्होंने बीबीसी से कहा था, "यह सोच कि पैसे का लेन-देन करने वाले लोग ख़ास हैं, मुझे उस जगह से काफ़ी दूर ले जाती हुई लगती है जहाँ हमें होना चाहिए."
+
+बाद के सालों में वे एक जाने-माने समाजसेवी बन गए.
+
+2006 में, उन्होंने धीरे-धीरे अपनी 99% संपत्ति दान करने का वादा किया और चार साल बाद अपने दोस्त बिल गेट्स के साथ मिलकर 'गिविंग प्लेज' शुरू किया, जिसमें उन्होंने दूसरे अरबपतियों से अपनी आधी संपत्ति दान करने के लिए सहमत होने को कहा.
+
+बफ़ेट हर साल अपना वादा पूरा करने के लिए अपने कुछ शेयर बेचते थे. उदाहरण के लिए, 2019 में उन्होंने चैरिटी के कामों के लिए 3.6 अरब डॉलर दान किए, जिसमें से ज़्यादातर हिस्सा बिल एंड मेलिंडा गेट्स फ़ाउंडेशन को दिया गया.
+
+'द गिविंग प्लेज' वेबसाइट पर एक बयान में बफ़ेट ने अपनी वजह बताई.
+
+"डॉलर के हिसाब से देखें तो यह योगदान बहुत बड़ा है. लेकिन तुलना करें तो कई लोग हर दिन दूसरों को इससे ज़्यादा देते हैं. लाखों लोग जो चर्च, स्कूल और दूसरी संस्थाओं को नियमित रूप से दान देते हैं, वे असल में उस पैसे का इस्तेमाल छोड़ देते हैं जो उनके अपने परिवार के काम आ सकता था."
+
+"हालांकि, मैं जो कर सकता हूं, वह यह है कि बर्कशायर हैथवे के स्टॉक का एक बड़ा हिस्सा लूं... जिसे कैश में बदलने पर बहुत सारे संसाधन मिल सकते हैं - और उसे उन लोगों की मदद के लिए लगाऊं, जिन्हें किस्मत की वजह से ज़िंदगी में कमतर मौके मिले हैं."
+
+जुलाई 2026 में, बफ़ेट ने गेट्स फ़ाउंडेशन को स्टॉक देना बंद कर दिया और अपने परिवार द्वारा चलाए जा रहे परोपकारी संगठनों के बीच अपना डोनेशन देना शुरू कर दिया.
+
+### एक डूबती हुई कंपनी को अव्वल बनाने की कहानी
+
+1960 के दशक की शुरुआत में, बफ़ेट ने बर्कशायर हैथवे नाम की एक डूबती हुई टेक्सटाइल कंपनी को अपने हाथ में लिया और समय के साथ उसे दुनिया की सबसे बड़ी कंपनियों और होल्डिंग कंपनियों में से एक बना दिया.
+
+उनके रिटायरमेंट के समय, कंपनी का मार्केट कैपिटलाइज़ेशन लगभग 1.07 ट्रिलियन डॉलर था.
+
+उनके रिटायरमेंट के समय, कंपनी की फ्रेट रेल, प्रमुख इंश्योरेंस कंपनियों, प्रॉपर्टी, अखबारों और यूटिलिटी सेक्टर में बड़ी हिस्सेदारी थी - साथ ही एप्पल, बैंक ऑफ़ अमेरिका, ड्रिंक्स बनाने वाली कंपनी कोका-कोला, फाइनेंशियल सर्विस फर्म वेल्स फार्गो और फूड सेक्टर की बड़ी कंपनी क्राफ्ट हेन्ज़ जैसी कंपनियों में भी निवेश था.
+
+एक निवेशक के तौर पर अपने आखिरी सालों में, बफ़ेट ने अपनी निवेश रणनीति बदली और कुछ कंपनियों को पूरी तरह से खरीदना शुरू कर दिया.
+
+बर्कशायर हैथवे ने अमेरिकी कार इंश्योरेंस कंपनी गायको, कपड़े बनाने वाली कंपनी फ्रूट ऑफ़ द लूम, बैटरी बनाने वाली कंपनी ड्यूरासेल और नॉर्दर्न पावरग्रिड की सब्सिडियरी कंपनियों को खरीद लिया; नॉर्दर्न पावरग्रिड की ये कंपनियाँ ब्रिटेन में लगभग 39 लाख ग्राहकों को सेवाएँ देती हैं.
+
+इस कंपनी और इसकी सहायक कंपनियों में दुनिया भर में 3,67,000 से ज़्यादा लोग काम करते हैं. बफ़ेट ने छह दशकों से ज़्यादा समय तक इसे चलाया, जिससे उन्होंने भारी संपत्ति बनाई और वे 'फॉर्च्यून 500' कंपनियों में से सबसे उम्रदराज़ चीफ़ एग्ज़ीक्यूटिव बने.
+
+बफ़ेट के कई आलोचक भी थे, जिन्होंने बर्कशायर हैथवे पर समय-समय पर एक 'फाइनेंशियल प्रीडेटर' की तरह काम करने और अर्थव्यवस्था को नुकसान पहुँचाने वाले सेक्टर में भारी निवेश करने का आरोप लगाया.
+
+लेकिन शुरुआती निवेशकों के लिए औसत सालाना रिटर्न लगभग 20 फ़ीसदी था, जबकि अमेरिका की सबसे बड़ी कंपनियों के बेंचमार्क इंडेक्स, एसएंडपी 500 के लिए यह 10 फ़ीसदी था.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cje39w7ngrp5o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 440,
+    title: `Warren Buffett, US investor who built Berkshire Hathaway, dies at 96 - Al Jazeera`,
+    slug: `warren-buffett-us-investor-who-built-berkshire-hathaway-dies-at-96-al-2026`,
+    original_title: `Warren Buffett, US investor who built Berkshire Hathaway, dies at 96 - Al Jazeera`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:12Z`,
+    updated_at: `2026-12-02T04:50:12Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/warren-buffett-us-investor-who-built-berkshire-hathaway-dies-at-96-al-2026.webp`,
+    image_alt: `Warren Buffett, US investor who built Berkshire Hathaway, dies at 96 - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `The legendary businessman beat the market for decades with his slow-and-steady philosophy.`,
+    content: `The legendary businessman beat the market for decades with his slow-and-steady philosophy.
+
+Warren Buffett began investing at the age of 11, buying three shares of a New York-based utilities company at $38 a share.
+
+By the time Buffett died on Tuesday at the age of 96, he was worth more than $150bn.
+
+In a statement , his company Berkshire Hathaway said the chairman emeritus “passed away peacefully”. No further details were provided.
+
+One of the most influential investors of all time, renowned in his native United States and around the world, Buffett prospered with a slow-and-steady approach that prioritised long-term growth over quick profit-seeking.
+
+“No matter how great the talent or effort, some things just take time: You can’t produce a baby in one month by getting nine women pregnant,” Buffett said in a 1985 letter to shareholders, summing up his patient approach to investing.
+
+On Wall Street, Buffett’s knack for picking winning stocks became legendary, earning him the moniker “the Oracle of Omaha”, a reference to his hometown in Nebraska state.
+
+Coupled with his extraordinary success, Buffett’s folksy, down-to-earth persona and penchant for colourful soundbites won him unusual prominence outside financial circles, placing him among a handful of investors who ranked as household names.
+
+During his six-decade run at the helm of Berkshire Hathaway, Buffett arguably did more to demystify the stock market and showcase the power of compound interest to the masses than any investor before him.
+
+“Buffett is the most successful investor of all time based on the longevity of his outperformance,” said Ernest Wong, a portfolio manager at Baskin Wealth Management.
+
+“There are many investors who achieve high returns for a decade or two, but none who have done it consistently for over 50 years. Most fade away due to an inability to adapt to changing markets or simply lose the drive after getting rich.”
+
+### From chewing gum sticks to a sticky partnership
+
+Warren Edward Buffett was born in Omaha on August 30, 1930, the son of businessman and US Congressman Howard Buffett and Leila Stahl, a homemaker.
+
+From his early years, Buffett demonstrated an unusual business savvy, as well as the ability to learn from his mistakes.
+
+At age six, Buffett made his first foray into entrepreneurship by selling sticks of chewing gum door-to-door in his neighbourhood, according to his 2008 biography, The Snowball: Warren Buffett and the Business of Life.
+
+Soon, the young Buffett graduated to buying packs of Coca-Cola to sell individual bottles at a small profit.
+
+At 11, he made his first bet on the stock market with his savings, buying three shares in the now-defunct utilities provider Cities Service.
+
+After the stock rose from $38 to $40, the neophyte investor quickly pocketed the profit – only to see the price rise several multiples higher.
+
+Buffett would later recall that the experience taught him the value of holding quality stocks throughout the ups and downs of the market.
+
+After attending the University of Nebraska in 1949, Buffett enrolled at Columbia Business School to study under economist Benjamin Graham, whose book The Intelligent Investor had profoundly influenced his thinking around investing.
+
+Buffett’s refined version of Graham’s investment philosophy — known as value investing — would become the cornerstone of Berkshire Hathaway’s evolution from a struggling textile firm into one of the world’s most successful companies.
+
+“It changed my life,” Buffett recalled of his experience at Columbia in a 2014 interview.
+
+In 1952, Buffett married Susan Thompson, with whom he would raise three children: Susan, Howard and Peter.
+
+Though the couple began living separately in the 1970s, they remained married until Susan died in 2004.
+
+Two years after his first wife’s passing, Buffett married Astrid Menks, his longtime partner, and remained wedded to her until his death.
+
+In 1959, Buffett met his future business partner and “best pal” Charlie Munger through a mutual friend, marking the start of a decades-long relationship that would define the course of their lives.
+
+In a 2014 interview, Buffett said he and Munger, who served as vice chairman of Berkshire Hathaway for more than four decades until his death in 2023 at the age of 99, had never once fought.
+
+“We’ve disagreed on a lot of things. And it’s just never led, and never will, lead to an argument,” Buffett said.
+
+In 1962, Buffett made his first investment in Berkshire Hathaway, then a declining textile manufacturer based in Massachusetts.
+
+Three years later, Buffett took over management of the company with the purchase of a controlling stake.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96)`,
+    title_en: `Warren Buffett, US investor who built Berkshire Hathaway, dies at 96 - Al Jazeera`,
+    summary_en: `The legendary businessman beat the market for decades with his slow-and-steady philosophy.`,
+    content_en: `The legendary businessman beat the market for decades with his slow-and-steady philosophy.
+
+Warren Buffett began investing at the age of 11, buying three shares of a New York-based utilities company at $38 a share.
+
+By the time Buffett died on Tuesday at the age of 96, he was worth more than $150bn.
+
+In a statement , his company Berkshire Hathaway said the chairman emeritus “passed away peacefully”. No further details were provided.
+
+One of the most influential investors of all time, renowned in his native United States and around the world, Buffett prospered with a slow-and-steady approach that prioritised long-term growth over quick profit-seeking.
+
+“No matter how great the talent or effort, some things just take time: You can’t produce a baby in one month by getting nine women pregnant,” Buffett said in a 1985 letter to shareholders, summing up his patient approach to investing.
+
+On Wall Street, Buffett’s knack for picking winning stocks became legendary, earning him the moniker “the Oracle of Omaha”, a reference to his hometown in Nebraska state.
+
+Coupled with his extraordinary success, Buffett’s folksy, down-to-earth persona and penchant for colourful soundbites won him unusual prominence outside financial circles, placing him among a handful of investors who ranked as household names.
+
+During his six-decade run at the helm of Berkshire Hathaway, Buffett arguably did more to demystify the stock market and showcase the power of compound interest to the masses than any investor before him.
+
+“Buffett is the most successful investor of all time based on the longevity of his outperformance,” said Ernest Wong, a portfolio manager at Baskin Wealth Management.
+
+“There are many investors who achieve high returns for a decade or two, but none who have done it consistently for over 50 years. Most fade away due to an inability to adapt to changing markets or simply lose the drive after getting rich.”
+
+### From chewing gum sticks to a sticky partnership
+
+Warren Edward Buffett was born in Omaha on August 30, 1930, the son of businessman and US Congressman Howard Buffett and Leila Stahl, a homemaker.
+
+From his early years, Buffett demonstrated an unusual business savvy, as well as the ability to learn from his mistakes.
+
+At age six, Buffett made his first foray into entrepreneurship by selling sticks of chewing gum door-to-door in his neighbourhood, according to his 2008 biography, The Snowball: Warren Buffett and the Business of Life.
+
+Soon, the young Buffett graduated to buying packs of Coca-Cola to sell individual bottles at a small profit.
+
+At 11, he made his first bet on the stock market with his savings, buying three shares in the now-defunct utilities provider Cities Service.
+
+After the stock rose from $38 to $40, the neophyte investor quickly pocketed the profit – only to see the price rise several multiples higher.
+
+Buffett would later recall that the experience taught him the value of holding quality stocks throughout the ups and downs of the market.
+
+After attending the University of Nebraska in 1949, Buffett enrolled at Columbia Business School to study under economist Benjamin Graham, whose book The Intelligent Investor had profoundly influenced his thinking around investing.
+
+Buffett’s refined version of Graham’s investment philosophy — known as value investing — would become the cornerstone of Berkshire Hathaway’s evolution from a struggling textile firm into one of the world’s most successful companies.
+
+“It changed my life,” Buffett recalled of his experience at Columbia in a 2014 interview.
+
+In 1952, Buffett married Susan Thompson, with whom he would raise three children: Susan, Howard and Peter.
+
+Though the couple began living separately in the 1970s, they remained married until Susan died in 2004.
+
+Two years after his first wife’s passing, Buffett married Astrid Menks, his longtime partner, and remained wedded to her until his death.
+
+In 1959, Buffett met his future business partner and “best pal” Charlie Munger through a mutual friend, marking the start of a decades-long relationship that would define the course of their lives.
+
+In a 2014 interview, Buffett said he and Munger, who served as vice chairman of Berkshire Hathaway for more than four decades until his death in 2023 at the age of 99, had never once fought.
+
+“We’ve disagreed on a lot of things. And it’s just never led, and never will, lead to an argument,” Buffett said.
+
+In 1962, Buffett made his first investment in Berkshire Hathaway, then a declining textile manufacturer based in Massachusetts.
+
+Three years later, Buffett took over management of the company with the purchase of a controlling stake.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Warren Buffett, US investor who built Berkshire Hathaway, dies at 96 - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 441,
+    title: `Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट, जानें 1 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live`,
+    slug: `gold-silver-price-1-navbharat-live-2026`,
+    original_title: `Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट, जानें 1 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:13Z`,
+    updated_at: `2026-12-02T04:50:13Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/business/gold-silver-price-fall-1-december-city-wise-rates-ags10`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/gold-silver-price-1-navbharat-live-2026.jpg`,
+    image_alt: `Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट, जानें 1 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Highlights:22 कैरेट सोने का भाव 1,15, 665 रुपये प्रति ग्राम1 दिसंबर को 24 कैरेट गोल्ड 1,26,180 रुपये प्रति 10 ग्राम दर्ज किया गया1 दिसंबर को भारत में चांदी की कीमत &nbsp;1,53,340 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जर`,
+    content: `Highlights:22 कैरेट सोने का भाव 1,15, 665 रुपये प्रति ग्राम1 दिसंबर को 24 कैरेट गोल्ड 1,26,180 रुपये प्रति 10 ग्राम दर्ज किया गया1 दिसंबर को भारत में चांदी की कीमत &nbsp;1,53,340 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोने-चांदी के भाव.Gold Silver Rate Today 1 December 2026: सोना और चांदी खरीदने की तैयारी कर रहे लोगों के लिए मंगलवार, 1 दिसंबर को राहत भरी खबर है।
+
+घरेलू सर्राफा बाजार में दोनों कीमती धातुओं के भाव में गिरावट दर्ज की गई है। रुपये की मजबूती और अंतरराष्ट्रीय बाजार में कमजोर संकेतों के कारण सोने-चांदी की कीमतों पर दबाव देखने को मिला। बुलियन के मुताबिक, मंगलवार को सोने का भाव 1,26,040 रुपये प्रति 10 ग्राम और चांदी की कीमत 1,53,180 रुपये प्रति किलोग्राम रही।पिछले सप्ताह सोने और चांदी की कीमतों में अच्छी तेजी देखने को मिली थी।
+
+हालांकि, अब बाजार में मुनाफावसूली और कमजोर वैश्विक संकेतों के चलते इनके दाम नीचे आए हैं।.दिल्ली से चेन्नई तक सोने के ताजा भावदेश के प्रमुख शहरों में सोने की कीमतों में अंतर देखने को मिला। दक्षिण भारत के बाजारों में सोना अपेक्षाकृत महंगा रहा। चेन्नई में 24 कैरेट सोने का भाव सबसे अधिक 1,26,180 रुपये प्रति 10 ग्राम दर्ज किया गया।
+
+वहीं दिल्ली में इसकी कीमत सबसे कम 1,25,590 रुपये रही।अन्य शहरों की बात करें तो हैदराबाद में सोना 1,26,010 रुपये, बेंगलुरु में 1,25,910 रुपये, मुंबई में 1,25,810 रुपये और कोलकाता में 1,25,640 रुपये प्रति 10 ग्राम पर रहा।.25 दिन में 52 लाख शादियां, 7.5 लाख करोड़ का कारोबार; सेंको ने लॉन्च किया खास ‘विवाह’ कलेक्शन.प्रमुख शहरों में चांदी का भावचांदी की कीमतों में भी नरमी देखने को मिली।
+
+चेन्नई में एक किलो चांदी का भाव 1,53,340 रुपये रहा। हैदराबाद में यह 1,53,140 रुपये और बेंगलुरु में 1,53,020 रुपये प्रति किलो दर्ज किया गया। वहीं मुंबई में चांदी 1,52,900 रुपये और दिल्ली में 1,52,630 रुपये प्रति किलोग्राम पर रही।.Year Ender 2026: कभी Tata तो कभी TVS, देश के दिग्गज कारोबारी घरानों के लिए विवादों भरा रहा यह साल.क्यों सस्ती हुई सोना-चांदी?सोने और चांदी की कीमतों में गिरावट की प्रमुख वजह रुपये का मजबूत होना माना जा रहा है।
+
+भारत अपनी जरूरत का बड़ा हिस्सा विदेशों से आयात करता है। ऐसे में रुपया मजबूत होने पर डॉलर में होने वाला आयात सस्ता पड़ता है। इससे घरेलू बाजार में सोने की लागत कम होती है।इसके अलावा अंतरराष्ट्रीय बाजार में भी दोनों धातुओं की कीमतों में कमजोरी आई है। ब्लूमबर्ग के मुताबिक, मंगलवार सुबह अंतरराष्ट्रीय बाजार में स्पॉट गोल्ड 0.2 फीसदी गिरकर 3,620.23 डॉलर प्रति औंस पर आ गया।
+
+वहीं चांदी 0.1 फीसदी टूटकर 42.96 डॉलर प्रति औंस पर पहुंच गई।.खरीदारी से पहले इन बातों का रखें ध्यानसोने-चांदी की कीमतें डॉलर की स्थिति, ब्याज दरों, वैश्विक आर्थिक हालात और भू-राजनीतिक घटनाओं से प्रभावित होती हैं। इसलिए इनके भाव में दिनभर बदलाव संभव है। अगर आप आभूषण खरीदने जा रहे हैं तो बाजार का ताजा रेट जरूर पता करें।
+
+साथ ही ध्यान रखें कि आभूषणों की अंतिम कीमत में जीएसटी और मेकिंग चार्ज भी जुड़ते हैं।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-fall-1-december-city-wise-rates-ags10)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट, जानें 1 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live`,
+    summary_hi: `Highlights:22 कैरेट सोने का भाव 1,15, 665 रुपये प्रति ग्राम1 दिसंबर को 24 कैरेट गोल्ड 1,26,180 रुपये प्रति 10 ग्राम दर्ज किया गया1 दिसंबर को भारत में चांदी की कीमत &nbsp;1,53,340 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जर`,
+    content_hi: `Highlights:22 कैरेट सोने का भाव 1,15, 665 रुपये प्रति ग्राम1 दिसंबर को 24 कैरेट गोल्ड 1,26,180 रुपये प्रति 10 ग्राम दर्ज किया गया1 दिसंबर को भारत में चांदी की कीमत &nbsp;1,53,340 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोने-चांदी के भाव.Gold Silver Rate Today 1 December 2026: सोना और चांदी खरीदने की तैयारी कर रहे लोगों के लिए मंगलवार, 1 दिसंबर को राहत भरी खबर है।
+
+घरेलू सर्राफा बाजार में दोनों कीमती धातुओं के भाव में गिरावट दर्ज की गई है। रुपये की मजबूती और अंतरराष्ट्रीय बाजार में कमजोर संकेतों के कारण सोने-चांदी की कीमतों पर दबाव देखने को मिला। बुलियन के मुताबिक, मंगलवार को सोने का भाव 1,26,040 रुपये प्रति 10 ग्राम और चांदी की कीमत 1,53,180 रुपये प्रति किलोग्राम रही।पिछले सप्ताह सोने और चांदी की कीमतों में अच्छी तेजी देखने को मिली थी।
+
+हालांकि, अब बाजार में मुनाफावसूली और कमजोर वैश्विक संकेतों के चलते इनके दाम नीचे आए हैं।.दिल्ली से चेन्नई तक सोने के ताजा भावदेश के प्रमुख शहरों में सोने की कीमतों में अंतर देखने को मिला। दक्षिण भारत के बाजारों में सोना अपेक्षाकृत महंगा रहा। चेन्नई में 24 कैरेट सोने का भाव सबसे अधिक 1,26,180 रुपये प्रति 10 ग्राम दर्ज किया गया।
+
+वहीं दिल्ली में इसकी कीमत सबसे कम 1,25,590 रुपये रही।अन्य शहरों की बात करें तो हैदराबाद में सोना 1,26,010 रुपये, बेंगलुरु में 1,25,910 रुपये, मुंबई में 1,25,810 रुपये और कोलकाता में 1,25,640 रुपये प्रति 10 ग्राम पर रहा।.25 दिन में 52 लाख शादियां, 7.5 लाख करोड़ का कारोबार; सेंको ने लॉन्च किया खास ‘विवाह’ कलेक्शन.प्रमुख शहरों में चांदी का भावचांदी की कीमतों में भी नरमी देखने को मिली।
+
+चेन्नई में एक किलो चांदी का भाव 1,53,340 रुपये रहा। हैदराबाद में यह 1,53,140 रुपये और बेंगलुरु में 1,53,020 रुपये प्रति किलो दर्ज किया गया। वहीं मुंबई में चांदी 1,52,900 रुपये और दिल्ली में 1,52,630 रुपये प्रति किलोग्राम पर रही।.Year Ender 2026: कभी Tata तो कभी TVS, देश के दिग्गज कारोबारी घरानों के लिए विवादों भरा रहा यह साल.क्यों सस्ती हुई सोना-चांदी?सोने और चांदी की कीमतों में गिरावट की प्रमुख वजह रुपये का मजबूत होना माना जा रहा है।
+
+भारत अपनी जरूरत का बड़ा हिस्सा विदेशों से आयात करता है। ऐसे में रुपया मजबूत होने पर डॉलर में होने वाला आयात सस्ता पड़ता है। इससे घरेलू बाजार में सोने की लागत कम होती है।इसके अलावा अंतरराष्ट्रीय बाजार में भी दोनों धातुओं की कीमतों में कमजोरी आई है। ब्लूमबर्ग के मुताबिक, मंगलवार सुबह अंतरराष्ट्रीय बाजार में स्पॉट गोल्ड 0.2 फीसदी गिरकर 3,620.23 डॉलर प्रति औंस पर आ गया।
+
+वहीं चांदी 0.1 फीसदी टूटकर 42.96 डॉलर प्रति औंस पर पहुंच गई।.खरीदारी से पहले इन बातों का रखें ध्यानसोने-चांदी की कीमतें डॉलर की स्थिति, ब्याज दरों, वैश्विक आर्थिक हालात और भू-राजनीतिक घटनाओं से प्रभावित होती हैं। इसलिए इनके भाव में दिनभर बदलाव संभव है। अगर आप आभूषण खरीदने जा रहे हैं तो बाजार का ताजा रेट जरूर पता करें।
+
+साथ ही ध्यान रखें कि आभूषणों की अंतिम कीमत में जीएसटी और मेकिंग चार्ज भी जुड़ते हैं।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-fall-1-december-city-wise-rates-ags10)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट, जानें 1 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 442,
+    title: `Samsung launches 14-inch Galaxy Book 6 in India with up to 25-hour battery life - Mezha.net`,
+    slug: `samsung-launches-14-inch-galaxy-book-6-in-india-with-up-to-25-hour-bat-2026`,
+    original_title: `Samsung launches 14-inch Galaxy Book 6 in India with up to 25-hour battery life - Mezha.net`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:15Z`,
+    updated_at: `2026-12-02T04:50:15Z`,
+    source_name: `Mezha.net`,
+    source_url: `https://mezha.net/eng/news/mezha-5a304e2dd4d0258ef9252bc3_samsung_launches_14-inch/`,
+    source_courtesy: `Source: Mezha.net`,
+    image_url: `/images/articles/samsung-launches-14-inch-galaxy-book-6-in-india-with-up-to-25-hour-bat-2026.jpg`,
+    image_alt: `Samsung launches 14-inch Galaxy Book 6 in India with up to 25-hour battery life - Mezha.net`,
+    image_courtesy: `Image: Mezha.net (External Source Attribution)`,
+    image_photographer: `Mezha.net`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `The entry-level laptop goes on sale December 1, with launch promotional prices starting at Rs. 74,990.`,
+    content: `The entry-level laptop goes on sale December 1, with launch promotional prices starting at Rs. 74,990.
+
+Samsung’s budget-friendly 14-inch Galaxy Book 6 is now available in India. The company began selling the Galaxy Book 6 range worldwide early this year, with the Ultra, Pro and standard models reaching India in March. In September, Samsung introduced the lower-cost 14-inch model in other markets, powered by entry-level Intel chips.
+
+The laptop has a 14-inch LCD with a resolution of 1920 x 1200, a 16:10 aspect ratio, brightness of up to 350 nits, a matte anti-glare finish and a 60Hz refresh rate. It is 15.7mm thick and weighs 1.35kg.
+
+Buyers can choose an Intel Core 5 315 or a less expensive Core 3 304, both with integrated Intel Graphics. Memory options are 8GB or up to 16GB of LPDDR5x, and storage comes on a 256GB or 512GB NVMe drive. The 61.2Wh battery is claimed to last up to 25 hours when streaming video. The laptop charges with the included 45W adapter.
+
+Ports include two USB-C and two USB-A connectors, HDMI 1.4, a microSD slot and a headphone jack. Other features include a 1080p camera, fingerprint login and two 2W Dolby Atmos speakers. The software bundle includes Windows 11 Home, Office Home 2024 and 12 months of Microsoft 365.
+
+Galaxy AI features include on-screen lookups with AI Select, one-click background removal and note summaries. Samsung phone owners can transfer files with Quick Share or browse their phone’s storage directly. Second Screen lets users use a Galaxy Tab as a second monitor.
+
+The laptop comes in Grey and Violet Silver, a new color for the Galaxy Book range. The Core 3 configuration with 8GB of RAM and 256GB of storage is priced at Rs. 74,990. The Core 5 model with 512GB of storage costs Rs. 88,990 with 8GB of RAM or Rs. 1,00,990 with 16GB.
+
+These are launch promotional prices. Buyers can also pay in installments over as many as 24 months at no extra cost, and separate student discounts are available. Sales begin December 1 through Samsung’s online store, its retail outlets and partner shops.
+
+---
+
+**Original Source:** [Mezha.net](https://mezha.net/eng/news/mezha-5a304e2dd4d0258ef9252bc3_samsung_launches_14-inch/)`,
+    title_en: `Samsung launches 14-inch Galaxy Book 6 in India with up to 25-hour battery life - Mezha.net`,
+    summary_en: `The entry-level laptop goes on sale December 1, with launch promotional prices starting at Rs. 74,990.`,
+    content_en: `The entry-level laptop goes on sale December 1, with launch promotional prices starting at Rs. 74,990.
+
+Samsung’s budget-friendly 14-inch Galaxy Book 6 is now available in India. The company began selling the Galaxy Book 6 range worldwide early this year, with the Ultra, Pro and standard models reaching India in March. In September, Samsung introduced the lower-cost 14-inch model in other markets, powered by entry-level Intel chips.
+
+The laptop has a 14-inch LCD with a resolution of 1920 x 1200, a 16:10 aspect ratio, brightness of up to 350 nits, a matte anti-glare finish and a 60Hz refresh rate. It is 15.7mm thick and weighs 1.35kg.
+
+Buyers can choose an Intel Core 5 315 or a less expensive Core 3 304, both with integrated Intel Graphics. Memory options are 8GB or up to 16GB of LPDDR5x, and storage comes on a 256GB or 512GB NVMe drive. The 61.2Wh battery is claimed to last up to 25 hours when streaming video. The laptop charges with the included 45W adapter.
+
+Ports include two USB-C and two USB-A connectors, HDMI 1.4, a microSD slot and a headphone jack. Other features include a 1080p camera, fingerprint login and two 2W Dolby Atmos speakers. The software bundle includes Windows 11 Home, Office Home 2024 and 12 months of Microsoft 365.
+
+Galaxy AI features include on-screen lookups with AI Select, one-click background removal and note summaries. Samsung phone owners can transfer files with Quick Share or browse their phone’s storage directly. Second Screen lets users use a Galaxy Tab as a second monitor.
+
+The laptop comes in Grey and Violet Silver, a new color for the Galaxy Book range. The Core 3 configuration with 8GB of RAM and 256GB of storage is priced at Rs. 74,990. The Core 5 model with 512GB of storage costs Rs. 88,990 with 8GB of RAM or Rs. 1,00,990 with 16GB.
+
+These are launch promotional prices. Buyers can also pay in installments over as many as 24 months at no extra cost, and separate student discounts are available. Sales begin December 1 through Samsung’s online store, its retail outlets and partner shops.
+
+---
+
+**Original Source:** [Mezha.net](https://mezha.net/eng/news/mezha-5a304e2dd4d0258ef9252bc3_samsung_launches_14-inch/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Mezha.net.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Samsung launches 14-inch Galaxy Book 6 in India with up to 25-hour battery life - Mezha.net.`,
+    primary_source: `Mezha.net`,
+  },
+  {
+    id: 443,
+    title: `पावरफुल Vivo X500 सीरीज की पहली सेल कल, मिलेगी 18 हजार तक की छूट, लगा सकेंगे DSLR जैसा लेंस - AajTak`,
+    slug: `vivo-x500-18-dslr-aajtak-2026`,
+    original_title: `पावरफुल Vivo X500 सीरीज की पहली सेल कल, मिलेगी 18 हजार तक की छूट, लगा सकेंगे DSLR जैसा लेंस - AajTak`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:20Z`,
+    updated_at: `2026-12-02T04:50:20Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/technology/tech-news/story/vivo-x500-pro-max-sale-start-3-december-launch-offer-save-upto-18000-ttecr-dskc-2711865-2026-12-02`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0f790a40dd7-vivo-02485772.jpg`,
+    image_alt: `पावरफुल Vivo X500 सीरीज की पहली सेल कल, मिलेगी 18 हजार तक की छूट, लगा सकेंगे DSLR जैसा लेंस - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Vivo ने बीते सप्ताह ही भारत में अपनी पावरफुल लेटेस्ट फ्लैगशिप सीरीज को लॉन्च किया, जिसका नाम Vivo X500 सीरीज है. अब 3 दिसंबर से इसकी सेल शुरू होने जा रही है. Vivo X500 सीरीज में पावरफुल परफॉर्मेंस और बेहतरीन फोटोग्राफी के लिए एक्सटर्नल कैमर`,
+    content: `Vivo ने बीते सप्ताह ही भारत में अपनी पावरफुल लेटेस्ट फ्लैगशिप सीरीज को लॉन्च किया, जिसका नाम Vivo X500 सीरीज है. अब 3 दिसंबर से इसकी सेल शुरू होने जा रही है. Vivo X500 सीरीज में पावरफुल परफॉर्मेंस और बेहतरीन फोटोग्राफी के लिए एक्सटर्नल कैमरा लेंस का लगाया जा सकेगा. और पढ़ेंVivo X500 सीरीज के तहत तीन हैंडसेट आते हैं, जिनके नाम Vivo X500, X500 Pro और 500 Pro Max के नाम शामिल हैं.
+
+इसकी पहली सेल 3 दिसंबर से शुरू हो रही है, जिसकी प्री बुकिंग पहले से लाइव है. Vivo एक्सक्लुसिव लॉन्च ऑफर के तहत मैक्सिमम 18 हजार रुपये तक की सेविंग की जा सकेगी. ईकॉमर्स प्लेटफॉर्म फ्लिपकार्ट पर एक्सक्लूसिव लॉन्च ऑफर लिस्ट है. लॉन्च ऑफर में एक टेबल लिस्ट है, जिसमें वेरिएंट, ओरिजनल कीमत, बैंक डिस्काउंट और इफेक्टिव कीमत के बारे में बताया है.
+
+Vivo X500 सीरीज पर मिलने वाले ऑफर	फोन का नाम 			X500 Pro 			500 Pro Max			X500 Pro Max		वेरिएंट 			12+256GB			12+256GB  			12+512GB		ओरिजनल प्राइस 			₹1,49,999			 ₹1,64,999			 ₹1,79,999		बैंक डिस्काउंट 			₹15,000 			16,500			₹18,000		नेट इफेक्टिव प्राइस 			₹1,34,999			₹1,48,499			₹1,61,999			 		No-Cost EMI (up to 24 months)			₹6,250/month			₹6,875/month			₹7,500/month		Vivo X500 Pro Max का कैमरा  Advertisement        Vivo X500 Pro Max में 200 मेगापिक्सल का ZEISS APO टेलीफोटो कैमरा दिया गया है.
+
+इसकी फोकल लेंथ 85mm (इक्विवेलेंट) है. इसमें 1/1.4-इंच का HP0 सेंसर इस्तेमाल किया है. साथ ही इसमें  CIPA 7.0 स्टेबलाइजेशन के साथ 3 डिग्री गिम्बल-ग्रेड ऑप्टिकल इमेज स्टेबलाइजेशन (OIS) मिलता है. इसे कम रोशनी में भी बेहतर फोटो लेने और हाथ से पकड़कर फोटो लेते समय स्टेबिलिटी बनी रहती है.
+
+Vivo का यह स्मार्टफोन 400mm इक्विवेलेंट Vivo ZEISS Telephoto Extender Gen 2 Ultra को भी सपोर्ट करता है. इसका यूज 10 अलग-अलग शूटिंग मोड में किया जा सकता है. Vivo X500 Pro का कैमरा सेटअप Vivo X500 Pro में 85mm इक्विवेलेंट ZEISS APO टेलीफोटो लेंस का इस्तेमाल किया है. इसमें 64 मेगापिक्सल के Sony LYTIA 610 सेंसर को कनेक्ट किया है.
+
+साथ ही इसमें ZEISS T एंटी रिफ्लेक्टिव कोटिंग मिलती है और यह क्रोमैटिक एबर्रेशन यानी रंग में होने वाले बदलाव को कम करने में मदद करता है. Vivo के इस स्मार्टफोन के साथ 200mm इक्विवेलेंट Telephoto Extender Gen 2 का इस्तेमाल किया जा सकता है. यह भी पढ़ें: 200MP कैमरा और 400mm जूम! Vivo ने लॉन्च किए 3 नए फोन, फोन में लगा सकेंगे DSLR जैसा लेंसVivo X500 कैमरा एक्सटेंडर Vivo X500 स्टैंडर्ड मॉडल में 72mm इक्विवेलेंट ZEISS APO टेलीफोटो लेंस दिया गया है.
+
+इसके साथ ही 50 मेगापिक्सल का 1/1.28-इंच प्राइमरी कैमरा दिया गया है. इसके अंदर सिनेमेटिक पोर्ट्रेट लाइटिंग प्रीसेट जैसे सॉफ्टवेयर फीचर्स दिए गए हैं. Advertisement        वीडियो और मोशन ट्रैकिंग फीचर्स दिए हैं Vivo X500 Pro और X500 Pro Max दोनों में कंपनी का X-Track Engine दिया गया है.
+
+यह तेजी से मूव करने वाले सब्जेक्ट को ऑटोफोकस ट्रैकिंग के जरिए लॉक करके फोकस में बनाए रखने में मदद करता है. Vivo X500 Pro और Pro Max के अंदर Cinematic Pro Log Video वीडियो फीचर दिया गया है. यह फीचर मुख्य सेंसर की जगह पर 17 EV डायनामिक रेंज के हिसाब से ट्यून किया गया है. इस फीचर के अंदर वीडियो एडिटिंग के दौरान हाइलाइट्स और शैडो की डिटेल्स बनाए रखने में मदद मिलती है.
+
+हाई स्पीड रिकॉर्डिंग के लिए 240fps तक की नेटिव 4K वीडियो रिकॉर्डिंग का फीचर दिया गया है. साथ ही मल्टी फोकल 4K 120fps मोड का सपोर्ट मिलता है. सिनेमैटिक मोड्स भी शानदार Vivo X500 Pro और X500 Pro Max के अंदर 4K सिनेमैटिक पोर्ट्रेट वीडियो प्रोफाइल दिया गया है. इसके अंदर अलग-अलग कलर साइंस का इस्तेमाल किया गा है.
+
+न्यू सीरीज में 2.4:1 आस्पेक्ट रेशियो वाला फिल्म फॉर्मेट मिलता है, जिसमें सिम्युलेटेड ग्रेन और हैलेशन इफेक्ट को शामिल किया है. साथ ही इवेंट्स की मल्टी-एंगल रिकॉर्डिंग के लिए Stage Mode 3.0 को दिया है. Vivo X500 सीरीज का प्रोसेसर कंपनी ने पावरफुल परफॉर्मेंस्ड के लिए X500 Pro Max और X500 Pro में मीडियाटेक डाइमेंसिटी 9600 Pro प्रोसेसर दिया गया है.
+
+इसको 2nm प्रोसेस पर तैयार किया गया है. Advertisement        Vivo X500 स्टैंडर्ड में X500 में MediaTek Dimensity 9600M प्रोसेसर का इस्तेमाल किया गया है. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-news/story/vivo-x500-pro-max-sale-start-3-december-launch-offer-save-upto-18000-ttecr-dskc-2711865-2026-12-02)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पावरफुल Vivo X500 सीरीज की पहली सेल कल, मिलेगी 18 हजार तक की छूट, लगा सकेंगे DSLR जैसा लेंस - AajTak`,
+    summary_hi: `Vivo ने बीते सप्ताह ही भारत में अपनी पावरफुल लेटेस्ट फ्लैगशिप सीरीज को लॉन्च किया, जिसका नाम Vivo X500 सीरीज है. अब 3 दिसंबर से इसकी सेल शुरू होने जा रही है. Vivo X500 सीरीज में पावरफुल परफॉर्मेंस और बेहतरीन फोटोग्राफी के लिए एक्सटर्नल कैमर`,
+    content_hi: `Vivo ने बीते सप्ताह ही भारत में अपनी पावरफुल लेटेस्ट फ्लैगशिप सीरीज को लॉन्च किया, जिसका नाम Vivo X500 सीरीज है. अब 3 दिसंबर से इसकी सेल शुरू होने जा रही है. Vivo X500 सीरीज में पावरफुल परफॉर्मेंस और बेहतरीन फोटोग्राफी के लिए एक्सटर्नल कैमरा लेंस का लगाया जा सकेगा. और पढ़ेंVivo X500 सीरीज के तहत तीन हैंडसेट आते हैं, जिनके नाम Vivo X500, X500 Pro और 500 Pro Max के नाम शामिल हैं.
+
+इसकी पहली सेल 3 दिसंबर से शुरू हो रही है, जिसकी प्री बुकिंग पहले से लाइव है. Vivo एक्सक्लुसिव लॉन्च ऑफर के तहत मैक्सिमम 18 हजार रुपये तक की सेविंग की जा सकेगी. ईकॉमर्स प्लेटफॉर्म फ्लिपकार्ट पर एक्सक्लूसिव लॉन्च ऑफर लिस्ट है. लॉन्च ऑफर में एक टेबल लिस्ट है, जिसमें वेरिएंट, ओरिजनल कीमत, बैंक डिस्काउंट और इफेक्टिव कीमत के बारे में बताया है.
+
+Vivo X500 सीरीज पर मिलने वाले ऑफर	फोन का नाम 			X500 Pro 			500 Pro Max			X500 Pro Max		वेरिएंट 			12+256GB			12+256GB  			12+512GB		ओरिजनल प्राइस 			₹1,49,999			 ₹1,64,999			 ₹1,79,999		बैंक डिस्काउंट 			₹15,000 			16,500			₹18,000		नेट इफेक्टिव प्राइस 			₹1,34,999			₹1,48,499			₹1,61,999			 		No-Cost EMI (up to 24 months)			₹6,250/month			₹6,875/month			₹7,500/month		Vivo X500 Pro Max का कैमरा  Advertisement        Vivo X500 Pro Max में 200 मेगापिक्सल का ZEISS APO टेलीफोटो कैमरा दिया गया है.
+
+इसकी फोकल लेंथ 85mm (इक्विवेलेंट) है. इसमें 1/1.4-इंच का HP0 सेंसर इस्तेमाल किया है. साथ ही इसमें  CIPA 7.0 स्टेबलाइजेशन के साथ 3 डिग्री गिम्बल-ग्रेड ऑप्टिकल इमेज स्टेबलाइजेशन (OIS) मिलता है. इसे कम रोशनी में भी बेहतर फोटो लेने और हाथ से पकड़कर फोटो लेते समय स्टेबिलिटी बनी रहती है.
+
+Vivo का यह स्मार्टफोन 400mm इक्विवेलेंट Vivo ZEISS Telephoto Extender Gen 2 Ultra को भी सपोर्ट करता है. इसका यूज 10 अलग-अलग शूटिंग मोड में किया जा सकता है. Vivo X500 Pro का कैमरा सेटअप Vivo X500 Pro में 85mm इक्विवेलेंट ZEISS APO टेलीफोटो लेंस का इस्तेमाल किया है. इसमें 64 मेगापिक्सल के Sony LYTIA 610 सेंसर को कनेक्ट किया है.
+
+साथ ही इसमें ZEISS T एंटी रिफ्लेक्टिव कोटिंग मिलती है और यह क्रोमैटिक एबर्रेशन यानी रंग में होने वाले बदलाव को कम करने में मदद करता है. Vivo के इस स्मार्टफोन के साथ 200mm इक्विवेलेंट Telephoto Extender Gen 2 का इस्तेमाल किया जा सकता है. यह भी पढ़ें: 200MP कैमरा और 400mm जूम! Vivo ने लॉन्च किए 3 नए फोन, फोन में लगा सकेंगे DSLR जैसा लेंसVivo X500 कैमरा एक्सटेंडर Vivo X500 स्टैंडर्ड मॉडल में 72mm इक्विवेलेंट ZEISS APO टेलीफोटो लेंस दिया गया है.
+
+इसके साथ ही 50 मेगापिक्सल का 1/1.28-इंच प्राइमरी कैमरा दिया गया है. इसके अंदर सिनेमेटिक पोर्ट्रेट लाइटिंग प्रीसेट जैसे सॉफ्टवेयर फीचर्स दिए गए हैं. Advertisement        वीडियो और मोशन ट्रैकिंग फीचर्स दिए हैं Vivo X500 Pro और X500 Pro Max दोनों में कंपनी का X-Track Engine दिया गया है.
+
+यह तेजी से मूव करने वाले सब्जेक्ट को ऑटोफोकस ट्रैकिंग के जरिए लॉक करके फोकस में बनाए रखने में मदद करता है. Vivo X500 Pro और Pro Max के अंदर Cinematic Pro Log Video वीडियो फीचर दिया गया है. यह फीचर मुख्य सेंसर की जगह पर 17 EV डायनामिक रेंज के हिसाब से ट्यून किया गया है. इस फीचर के अंदर वीडियो एडिटिंग के दौरान हाइलाइट्स और शैडो की डिटेल्स बनाए रखने में मदद मिलती है.
+
+हाई स्पीड रिकॉर्डिंग के लिए 240fps तक की नेटिव 4K वीडियो रिकॉर्डिंग का फीचर दिया गया है. साथ ही मल्टी फोकल 4K 120fps मोड का सपोर्ट मिलता है. सिनेमैटिक मोड्स भी शानदार Vivo X500 Pro और X500 Pro Max के अंदर 4K सिनेमैटिक पोर्ट्रेट वीडियो प्रोफाइल दिया गया है. इसके अंदर अलग-अलग कलर साइंस का इस्तेमाल किया गा है.
+
+न्यू सीरीज में 2.4:1 आस्पेक्ट रेशियो वाला फिल्म फॉर्मेट मिलता है, जिसमें सिम्युलेटेड ग्रेन और हैलेशन इफेक्ट को शामिल किया है. साथ ही इवेंट्स की मल्टी-एंगल रिकॉर्डिंग के लिए Stage Mode 3.0 को दिया है. Vivo X500 सीरीज का प्रोसेसर कंपनी ने पावरफुल परफॉर्मेंस्ड के लिए X500 Pro Max और X500 Pro में मीडियाटेक डाइमेंसिटी 9600 Pro प्रोसेसर दिया गया है.
+
+इसको 2nm प्रोसेस पर तैयार किया गया है. Advertisement        Vivo X500 स्टैंडर्ड में X500 में MediaTek Dimensity 9600M प्रोसेसर का इस्तेमाल किया गया है. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-news/story/vivo-x500-pro-max-sale-start-3-december-launch-offer-save-upto-18000-ttecr-dskc-2711865-2026-12-02)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पावरफुल Vivo X500 सीरीज की पहली सेल कल, मिलेगी 18 हजार तक की छूट, लगा सकेंगे DSLR जैसा लेंस - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 444,
+    title: `Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy - Al Jazeera`,
+    slug: `nvidia-ceo-jensen-huang-faces-congress-over-affair-with-alleged-chines-2026`,
+    original_title: `Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:21Z`,
+    updated_at: `2026-12-02T04:50:21Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/nvidia-ceo-jensen-huang-faces-congress-over-affair-with-alleged-chines-2026.webp`,
+    image_alt: `Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Jensen Huang faces congressional scrutiny over various issues, including alleged ties to Alice Huang, a suspected Chinese spy.`,
+    content: `Jensen Huang faces congressional scrutiny over various issues, including alleged ties to Alice Huang, a suspected Chinese spy.
+
+Nvidia CEO Jensen Huang is in Washington, DC, to meet publicly and privately with lawmakers this week, starting with closed-door testimony before the Committee on Foreign Affairs in the House of Representatives.
+
+The closed-door session began at 9am (14:00 GMT) on Tuesday after committees had requested a recorded interview amid reports that he had an extramarital affair with Alice Huang, who is suspected of having ties with Chinese intelligence.
+
+“During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the US government,” Huang said in his opening statement, referring to a formal warning by US intelligence services to people it thinks are the target of foreign governments.
+
+Al Jazeera obtained a copy of Jensen Huang’s statement.
+
+Alice Huang was an executive at Megaspeed, a Singapore-based artificial intelligence infrastructure firm that, according to recent reporting from the Reuters news agency, received $13.3bn in contracts from Nvidia for hardware that was subject to US export controls. Jensen Huang resigned when the affair became public, and it was clear that the company’s board was looking into ousting him. But his resignation was short-lived. The board reinstated him a week and a half later.
+
+US President Donald Trump, who has claimed he was instrumental in getting Huang back at the helm of Nvidia, commented on the ongoing testimonies to reporters in the Oval Office, arguing that Huang was not replaceable when it came to the success of the Santa Clara, California-based tech giant.
+
+“If you take Babe Ruth off the Yankees, how many World Series would they have won? Maybe none. It would’ve been a different team. He’s the Babe Ruth of that world. And I didn’t want anyone else getting him,” Trump said, referring to the US baseball player whose home-run hitting helped transform baseball.
+
+“I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,” Jensen Huang said in his remarks on Tuesday.
+
+The CEO of the chipmaker also used the opportunity to double down on Nvidia’s competitiveness in the global market, saying it puts pressure on China.
+
+“We cannot make the same mistake we made with 5G and cede AI infrastructure leadership to China. Restricting US suppliers can give companies such as Huawei a protected home market to build scale, develop technologies and standards that compete with ours, and expand Chinese influence around the world,” Jensen Huang’s written statement said.
+
+“China in particular are going to come up with a chip and make it themselves. And I understand that viewpoint, too. That’s Jensen’s viewpoint,” Trump said.
+
+“That does not mean every sale should be permitted. Access to advanced technology carries risks, and national security must set the boundaries. Within those boundaries, I believe America is stronger when US companies compete – and win.”
+
+Tuesday’s hearing is part of a slate of meetings Jensen Huang has scheduled with lawmakers this week, including public testimony before the Senate Committee on Banking, Housing and Urban Affairs on Thursday.
+
+“Jensen is clearly taking the stance we expected, and the market reaction will be a positive initially to this testimony. It all comes down to more investigations this week and over the coming months around Jensen and Nvidia and the role Alice Huang played as an alleged China spy/asset. This is just the start of a wild week ahead,” Dan Ives, partner and senior managing director at Yorkville Ives, said in an analyst note on Tuesday.
+
+Nvidia’s stock rose in early trading on Tuesday, gaining 3.2 percent as its CEO’s questioning began.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy)`,
+    title_en: `Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy - Al Jazeera`,
+    summary_en: `Jensen Huang faces congressional scrutiny over various issues, including alleged ties to Alice Huang, a suspected Chinese spy.`,
+    content_en: `Jensen Huang faces congressional scrutiny over various issues, including alleged ties to Alice Huang, a suspected Chinese spy.
+
+Nvidia CEO Jensen Huang is in Washington, DC, to meet publicly and privately with lawmakers this week, starting with closed-door testimony before the Committee on Foreign Affairs in the House of Representatives.
+
+The closed-door session began at 9am (14:00 GMT) on Tuesday after committees had requested a recorded interview amid reports that he had an extramarital affair with Alice Huang, who is suspected of having ties with Chinese intelligence.
+
+“During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the US government,” Huang said in his opening statement, referring to a formal warning by US intelligence services to people it thinks are the target of foreign governments.
+
+Al Jazeera obtained a copy of Jensen Huang’s statement.
+
+Alice Huang was an executive at Megaspeed, a Singapore-based artificial intelligence infrastructure firm that, according to recent reporting from the Reuters news agency, received $13.3bn in contracts from Nvidia for hardware that was subject to US export controls. Jensen Huang resigned when the affair became public, and it was clear that the company’s board was looking into ousting him. But his resignation was short-lived. The board reinstated him a week and a half later.
+
+US President Donald Trump, who has claimed he was instrumental in getting Huang back at the helm of Nvidia, commented on the ongoing testimonies to reporters in the Oval Office, arguing that Huang was not replaceable when it came to the success of the Santa Clara, California-based tech giant.
+
+“If you take Babe Ruth off the Yankees, how many World Series would they have won? Maybe none. It would’ve been a different team. He’s the Babe Ruth of that world. And I didn’t want anyone else getting him,” Trump said, referring to the US baseball player whose home-run hitting helped transform baseball.
+
+“I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,” Jensen Huang said in his remarks on Tuesday.
+
+The CEO of the chipmaker also used the opportunity to double down on Nvidia’s competitiveness in the global market, saying it puts pressure on China.
+
+“We cannot make the same mistake we made with 5G and cede AI infrastructure leadership to China. Restricting US suppliers can give companies such as Huawei a protected home market to build scale, develop technologies and standards that compete with ours, and expand Chinese influence around the world,” Jensen Huang’s written statement said.
+
+“China in particular are going to come up with a chip and make it themselves. And I understand that viewpoint, too. That’s Jensen’s viewpoint,” Trump said.
+
+“That does not mean every sale should be permitted. Access to advanced technology carries risks, and national security must set the boundaries. Within those boundaries, I believe America is stronger when US companies compete – and win.”
+
+Tuesday’s hearing is part of a slate of meetings Jensen Huang has scheduled with lawmakers this week, including public testimony before the Senate Committee on Banking, Housing and Urban Affairs on Thursday.
+
+“Jensen is clearly taking the stance we expected, and the market reaction will be a positive initially to this testimony. It all comes down to more investigations this week and over the coming months around Jensen and Nvidia and the role Alice Huang played as an alleged China spy/asset. This is just the start of a wild week ahead,” Dan Ives, partner and senior managing director at Yorkville Ives, said in an analyst note on Tuesday.
+
+Nvidia’s stock rose in early trading on Tuesday, gaining 3.2 percent as its CEO’s questioning began.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 445,
+    title: `पुतिन की लग्ज़री कार 'ऑरस' में दिखे शहबाज़ शरीफ़, रूस से कई समझौतों पर सहमति`,
+    slug: `world-breaking-report-71541-445-2026`,
+    original_title: `पुतिन की लग्ज़री कार 'ऑरस' में दिखे शहबाज़ शरीफ़, रूस से कई समझौतों पर सहमति`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:23Z`,
+    updated_at: `2026-12-02T04:50:23Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/live/cmze78yn477yt`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-71541-445-2026.jpg`,
+    image_alt: `पुतिन की लग्ज़री कार 'ऑरस' में दिखे शहबाज़ शरीफ़, रूस से कई समझौतों पर सहमति`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `पुतिन की लग्ज़री कार 'ऑरस' में दिखे शहबाज़ शरीफ़, रूस से कई समझौतों पर सहमति BBC 'मैं रूसी उपकरणों का ब्रांड एंबेसडर हूं', मॉस्को में पुतिन से बोले शहबाज शरीफ AajTak रूस तक ट्रेन भेजेगा पाकिस्तान, भारत की बिछाई पटरी पर दौड़ेगी शहबाज की रेलग`,
+    content: `### 9 मिनट पहले ट्रंप ने नेतन्याहू के प्रतिद्वंद्वी आइज़नकोट से फोन पर बात की, कहा- 'अच्छे इंसान लगते हैं'
+
+अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने इसराइली प्रधानमंत्री बिन्यामिन नेतन्याहू के प्रतिद्वंद्वी और पूर्व सेना प्रमुख गादी आइज़नकोट से फोन पर बात की.
+
+इसराइल में हाल ही में हुए संसदीय चुनावों के बाद गादी आइज़नकोट प्रधानमंत्री पद के मजबूत दावेदार हैं.
+
+मंगलवार को आइज़नकोट के कार्यालय की ओर से जारी बयान में कहा गया है कि उन्होंने ट्रंप से फ़ोन पर बात की. दोनों नेताओं के बीच यह पहली डायरेक्ट बातचीत थी.
+
+बयान के मुताबिक़, दोनों नेताओं ने 'ईरान के ख़तरे का सामना करने, हमास को हथियार छोड़ने के लिए मजबूर करने, अब्राहम समझौते का दायरा बढ़ाने और दूसरे रणनीतिक मुद्दों' पर चर्चा की.
+
+बयान में कहा गया कि आइज़नकोट ने ट्रंप से कहा कि वह अमेरिका और इसराइल के बीच सहयोग को और मज़बूत करना चाहते हैं.
+
+ट्रंप ने अमेरिकी न्यूज़ वेबसाइट एक्सियोस को बताया कि आइज़नकोट के साथ उनकी बातचीत 'बहुत अच्छी' रही. उन्होंने कहा 'आइज़नकोट अच्छे इंसान लगते हैं'.
+
+ट्रंप ने फ़ोन पर हुई बातचीत के बारे में और कुछ बताने से इनकार कर दिया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/cmze78yn477yt)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पुतिन की लग्ज़री कार 'ऑरस' में दिखे शहबाज़ शरीफ़, रूस से कई समझौतों पर सहमति`,
+    summary_hi: `पुतिन की लग्ज़री कार 'ऑरस' में दिखे शहबाज़ शरीफ़, रूस से कई समझौतों पर सहमति BBC 'मैं रूसी उपकरणों का ब्रांड एंबेसडर हूं', मॉस्को में पुतिन से बोले शहबाज शरीफ AajTak रूस तक ट्रेन भेजेगा पाकिस्तान, भारत की बिछाई पटरी पर दौड़ेगी शहबाज की रेलग`,
+    content_hi: `### 9 मिनट पहले ट्रंप ने नेतन्याहू के प्रतिद्वंद्वी आइज़नकोट से फोन पर बात की, कहा- 'अच्छे इंसान लगते हैं'
+
+अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने इसराइली प्रधानमंत्री बिन्यामिन नेतन्याहू के प्रतिद्वंद्वी और पूर्व सेना प्रमुख गादी आइज़नकोट से फोन पर बात की.
+
+इसराइल में हाल ही में हुए संसदीय चुनावों के बाद गादी आइज़नकोट प्रधानमंत्री पद के मजबूत दावेदार हैं.
+
+मंगलवार को आइज़नकोट के कार्यालय की ओर से जारी बयान में कहा गया है कि उन्होंने ट्रंप से फ़ोन पर बात की. दोनों नेताओं के बीच यह पहली डायरेक्ट बातचीत थी.
+
+बयान के मुताबिक़, दोनों नेताओं ने 'ईरान के ख़तरे का सामना करने, हमास को हथियार छोड़ने के लिए मजबूर करने, अब्राहम समझौते का दायरा बढ़ाने और दूसरे रणनीतिक मुद्दों' पर चर्चा की.
+
+बयान में कहा गया कि आइज़नकोट ने ट्रंप से कहा कि वह अमेरिका और इसराइल के बीच सहयोग को और मज़बूत करना चाहते हैं.
+
+ट्रंप ने अमेरिकी न्यूज़ वेबसाइट एक्सियोस को बताया कि आइज़नकोट के साथ उनकी बातचीत 'बहुत अच्छी' रही. उन्होंने कहा 'आइज़नकोट अच्छे इंसान लगते हैं'.
+
+ट्रंप ने फ़ोन पर हुई बातचीत के बारे में और कुछ बताने से इनकार कर दिया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/cmze78yn477yt)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पुतिन की लग्ज़री कार 'ऑरस' में दिखे शहबाज़ शरीफ़, रूस से कई समझौतों पर सहमति से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 446,
+    title: `‘Experience optional, transition permanent’: Shastri takes a dig at Gambhir’s cryptic remarks`,
+    slug: `experience-optional-transition-permanent-shastri-takes-a-dig-at-gambhi-2026`,
+    original_title: `‘Experience optional, transition permanent’: Shastri takes a dig at Gambhir’s cryptic remarks`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:24Z`,
+    updated_at: `2026-12-02T04:50:24Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/sport/cricket/experience-optional-transition-permanent-shastri-takes-a-dig-at-gambhirs-cryptic-remarks/article71766775.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/experience-optional-transition-permanent-shastri-takes-a-dig-at-gambhi-2026.jpg`,
+    image_alt: `‘Experience optional, transition permanent’: Shastri takes a dig at Gambhir’s cryptic remarks`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Former Indian head coach and commentator Ravi Shastri on Tuesday (December 1, 2026) took a dig at coach Gautam Gambhir post his cryptic press conference after India's two-match Test series against New Zealand ended in a draw. “Hats off to h`,
+    content: `Former Indian head coach and commentator Ravi Shastri on Tuesday (December 1, 2026) took a dig at coach Gautam Gambhir post his cryptic press conference after India's two-match Test series against New Zealand ended in a draw. “Hats off to head coach India! Drawing a Test series with a team that is perennially in transition.
+
+Some achievement, that! Experience optional, transition permanent. Well done,” Shastri posted on X. Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls “People who care enough about Indian cricket should know me before talking about me.
+
+For me, those people in the dressing room matter, no one else,” says India head coach Gautam Gambhir Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls storyline 1 Post India's series draw in New Zealand, Gambhir addressed a presser, in which he unleashed some fiery jabs towards his critics, even throwing potshots at commentators without naming them.
+
+The word "transition" in Shastri’s post is a term often used by Gambhir during pressers while talking about his team's performances in the post-Rohit Sharma-Virat Kohli era. Another commentator, Harsha Bhogle, used the analogy of a batter "leaving the ball outside off stump" to hint that he would not pay attention to Gambhir's remarks.
+
+"As all good batsmen know, to play a long innings, you leave some balls outside the off stump. And when you do, the bowler's aggression is wasted. I have had a long innings. Leaving another and marking my guard for the next ball," said Bhogle on X. IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0 IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0 K.L.
+
+Rahul (62 n.o.) and Devdutt Padikkal (59 n.o.) extended India’s resistance on the final morning of the second Test, but southerly rain brought proceedings to a halt at Hagley Oval before lunch IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0 storyline 1 Speaking at the post-match press conference after the second Test ended in a draw at Hagley Oval on Tuesday (December 1, 2026), Gambhir defended his selection decisions and made it clear that he would continue to pick the combination he believes is best suited to win matches for India.
+
+"I want to say to those ex-cricketers: only say what you can take back, because I can take it, but they can't. And which commentators are you talking about? Those who come here to maintain their NRI status, or those who have been in the commentary box for the last 20 years as NRIs and are now spokespersons, or those who have never touched a bat in their entire life?" "In that dressing room, nobody is an NRI, nobody is someone's spokesperson, and there is not a single person who has never touched a cricket bat.
+
+That is why the opinions of those ex-cricketers and commentators have no value in that dressing room. They have nothing left to give to Indian cricket. Everything changes -players, teams, coaches, administrators. So these people have no value and their opinions don't matter," he added.
+
+Pacer Mohammed Siraj's omission despite his fantastic record in overseas conditions, from both Tests, had attracted considerable attention. Several former cricketers and commentators questioned the team management's decision to keep the senior fast bowler on the sidelines. No question about Siraj’s ability to make a comeback: India batting coach No question about Siraj’s ability to make a comeback: India batting coach I have often heard people ask why he continues to be in the side, and the answer is that the team believes he can return to his best, you continue to back him, says Sitanshu Kotak No question about Siraj’s ability to make a comeback: India batting coach storyline 1 India's first Test ended in a draw, with the bowlers unable to take New Zealand's remaining wickets on the final day.
+
+The selection debate continued in Christchurch, where Punjab pacer Gurnoor Brar was handed his Test debut, while Siraj remained on the bench. Even after Akash Deep was ruled out through a concussion substitution during the second Test, the team management opted for Prasidh Krishna, who had featured in the opening match.
+
+Gambhir also described India's performance in New Zealand as a significant achievement, pointing to the limited experience within the squad of playing Test cricket in the country. "It's a massive achievement; not many teams have done what we have achieved. Out of the entire squad, only Jasprit Bumrah and Rishabh Pant had played here before.
+
+We are very proud," he said. The two-match Test series ended 0-0 after persistent rain washed out the final day's play in Christchurch. The drawn series followed India's 3-2 victory in the five-match T20I series and 3-1 triumph in the preceding ODI series. India have won just two of their 11 Test series in New Zealand, with their previous series triumph coming in 2008-09.
+
+The latest 0-0 result means the visitors will have to wait longer for another Test series victory in the country.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sport/cricket/experience-optional-transition-permanent-shastri-takes-a-dig-at-gambhirs-cryptic-remarks/article71766775.ece)`,
+    title_en: `‘Experience optional, transition permanent’: Shastri takes a dig at Gambhir’s cryptic remarks`,
+    summary_en: `Former Indian head coach and commentator Ravi Shastri on Tuesday (December 1, 2026) took a dig at coach Gautam Gambhir post his cryptic press conference after India's two-match Test series against New Zealand ended in a draw. “Hats off to h`,
+    content_en: `Former Indian head coach and commentator Ravi Shastri on Tuesday (December 1, 2026) took a dig at coach Gautam Gambhir post his cryptic press conference after India's two-match Test series against New Zealand ended in a draw. “Hats off to head coach India! Drawing a Test series with a team that is perennially in transition.
+
+Some achievement, that! Experience optional, transition permanent. Well done,” Shastri posted on X. Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls “People who care enough about Indian cricket should know me before talking about me.
+
+For me, those people in the dressing room matter, no one else,” says India head coach Gautam Gambhir Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls storyline 1 Post India's series draw in New Zealand, Gambhir addressed a presser, in which he unleashed some fiery jabs towards his critics, even throwing potshots at commentators without naming them.
+
+The word "transition" in Shastri’s post is a term often used by Gambhir during pressers while talking about his team's performances in the post-Rohit Sharma-Virat Kohli era. Another commentator, Harsha Bhogle, used the analogy of a batter "leaving the ball outside off stump" to hint that he would not pay attention to Gambhir's remarks.
+
+"As all good batsmen know, to play a long innings, you leave some balls outside the off stump. And when you do, the bowler's aggression is wasted. I have had a long innings. Leaving another and marking my guard for the next ball," said Bhogle on X. IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0 IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0 K.L.
+
+Rahul (62 n.o.) and Devdutt Padikkal (59 n.o.) extended India’s resistance on the final morning of the second Test, but southerly rain brought proceedings to a halt at Hagley Oval before lunch IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0 storyline 1 Speaking at the post-match press conference after the second Test ended in a draw at Hagley Oval on Tuesday (December 1, 2026), Gambhir defended his selection decisions and made it clear that he would continue to pick the combination he believes is best suited to win matches for India.
+
+"I want to say to those ex-cricketers: only say what you can take back, because I can take it, but they can't. And which commentators are you talking about? Those who come here to maintain their NRI status, or those who have been in the commentary box for the last 20 years as NRIs and are now spokespersons, or those who have never touched a bat in their entire life?" "In that dressing room, nobody is an NRI, nobody is someone's spokesperson, and there is not a single person who has never touched a cricket bat.
+
+That is why the opinions of those ex-cricketers and commentators have no value in that dressing room. They have nothing left to give to Indian cricket. Everything changes -players, teams, coaches, administrators. So these people have no value and their opinions don't matter," he added.
+
+Pacer Mohammed Siraj's omission despite his fantastic record in overseas conditions, from both Tests, had attracted considerable attention. Several former cricketers and commentators questioned the team management's decision to keep the senior fast bowler on the sidelines. No question about Siraj’s ability to make a comeback: India batting coach No question about Siraj’s ability to make a comeback: India batting coach I have often heard people ask why he continues to be in the side, and the answer is that the team believes he can return to his best, you continue to back him, says Sitanshu Kotak No question about Siraj’s ability to make a comeback: India batting coach storyline 1 India's first Test ended in a draw, with the bowlers unable to take New Zealand's remaining wickets on the final day.
+
+The selection debate continued in Christchurch, where Punjab pacer Gurnoor Brar was handed his Test debut, while Siraj remained on the bench. Even after Akash Deep was ruled out through a concussion substitution during the second Test, the team management opted for Prasidh Krishna, who had featured in the opening match.
+
+Gambhir also described India's performance in New Zealand as a significant achievement, pointing to the limited experience within the squad of playing Test cricket in the country. "It's a massive achievement; not many teams have done what we have achieved. Out of the entire squad, only Jasprit Bumrah and Rishabh Pant had played here before.
+
+We are very proud," he said. The two-match Test series ended 0-0 after persistent rain washed out the final day's play in Christchurch. The drawn series followed India's 3-2 victory in the five-match T20I series and 3-1 triumph in the preceding ODI series. India have won just two of their 11 Test series in New Zealand, with their previous series triumph coming in 2008-09.
+
+The latest 0-0 result means the visitors will have to wait longer for another Test series victory in the country.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sport/cricket/experience-optional-transition-permanent-shastri-takes-a-dig-at-gambhirs-cryptic-remarks/article71766775.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ‘Experience optional, transition permanent’: Shastri takes a dig at Gambhir’s cryptic remarks.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 447,
+    title: `गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस`,
+    slug: `sports-breaking-report-43841-447-2026`,
+    original_title: `गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:25Z`,
+    updated_at: `2026-12-02T04:50:25Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/ckj05e5j5186o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-43841-447-2026.jpg`,
+    image_alt: `गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय पुरुष क्रिकेट टीम के मुख्य कोच गौतम गंभीर ने मंगलवार को न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस की. इस दौरान उनके कुछ बयानों को लेकर विवाद खड़ा हो गया है.`,
+    content: `भारतीय पुरुष क्रिकेट टीम के मुख्य कोच गौतम गंभीर ने मंगलवार को न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस की. इस दौरान उनके कुछ बयानों को लेकर विवाद खड़ा हो गया है.
+
+मोहम्मद सिराज को टीम में न चुनने के सवाल पर गौतम गंभीर ने बिना किसी का नाम लिए कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा , "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+पूर्व क्रिकेटर संजय मांजरेकर ने कहा तंज कसते हुए कहा है, "इस शख़्स ने कोच के तौर पर राहुल द्रविड़ की जगह ली थी."
+
+दरअसल न्यूज़लैंड के ख़िलाफ़ टेस्ट टीम के प्लेइंग इलेवन को लेकर कई पूर्व क्रिकेटरों और कमेंटेटर ने सवाल खड़े किए थे.
+
+प्रेस कॉन्फ्रेंस में दिए बयानों के बाद गौतम गंभीर ने एक्स पर एक पोस्ट में अपने ख़िलाफ़ हो रही आलोचना पर टिप्पणी की.
+
+उन्होंने लिखा , "प्रशंसा हो, शाबाशी हो, आलोचना हो या खरी-खोटी सुनाना हो... सब स्वीकार्य है, बशर्ते यह सब खेल भावना के दायरे में हो. यह खेल जितना टीम का है, उतना ही देश की जनता का भी है. हर किसी को अपनी राय रखने और अपने जुनून को खुलकर व्यक्त करने का पूरा अधिकार है. इसमें कोई समस्या नहीं है."
+
+"बस हमें खेल की भावना को पवित्र और निष्कलंक बनाए रखना है. आइए, टीम इंडिया की एकजुटता और जज़्बे को हमेशा बरकरार रखें."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+भारत ने पिछली बार साल 2009 में न्यूज़ीलैंड में टेस्ट सिरीज़ नहीं गंवाई थी. उस समय गौतम गंभीर के शतक की बदौलत भारत ने तीसरा टेस्ट मैच ड्रॉ कराया था और सिरीज़ अपने नाम की थी.
+
+इसके बाद साल 2014 और 2020 में भारत को सिरीज़ में हार का सामना करना पड़ा. लेकिन अब एक बार फिर भारत की सिरीज़ में हार हुई है, और इस बार गौतम गंभीर टीम के मुख्य कोच हैं.
+
+क्रिकेट का इतिहास खु़द को दोहरा रहा है, बस इस बार गंभीर कोच की भूमिका में हैं.
+
+गंभीर ने ने प्रेस कॉन्फ़्रेंस के दौरान कहा कि "आगे भी टीम के लिए सर्वश्रेष्ठ प्लेइंग इलेवन चुनी जाती रहेगी. अगर लगता है कि कोई गेंदबाज़ 20 विकेट लेने में सक्षम है, तो उसे टीम में खेलने का मौका दिया जाएगा."
+
+उन्होंने कुछ कमेंटेटर्स की भूमिका पर भी सवाल उठाए.
+
+गंभीर ने कहा, "किन कमेंटेटर्स की बात कर रहे हो, वो जो एनआरआई स्टेटस मेंटेन करने आते हैं या वो कमेंटेटर्स जो 20 साल से कमेंट्री बॉक्स में बैठे हैं, पहले एनआरआई बनकर और अब यहां स्पोक्सपर्सन बनकर? या फिर वो कमेंटेटर जिन्होंने कभी क्रिकेट बैट को हाथ नहीं लगाया?"
+
+गंभीर ने कहा कि ड्रेसिंग रूम में न तो कोई एनआरआई है, न किसी का स्पोक्सपर्सन और न ही ऐसा कोई व्यक्ति जिसने कभी क्रिकेट बैट को हाथ न लगाया हो.
+
+उन्होंने कहा कि ऐसे कमेंटेटर्स की राय की ड्रेसिंग रूम में कोई अहमियत नहीं है और न ही उनके पास भारतीय क्रिकेट को देने के लिए कुछ है.
+
+गंभीर ने कहा कि खिलाड़ी, टीमें, कोच और एडमिनिस्ट्रेटर बदलते रहते हैं, लेकिन कुछ लोग 30-30 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने कहा कि ऐसे लोगों की राय की कोई अहमियत नहीं है.
+
+भारत और न्यूज़ीलैंड के बीच वेलिंगटन और क्राइस्टचर्च में खेले गए दोनों टेस्ट मैच ड्रॉ हो गए.
+
+### 'कमियों को स्वीकार करने के बजाय बहाने तलाश रहे'
+
+गौतम गंभीर के इस बयान के बाद पूर्व टेस्ट क्रिकेटर वेंकटेश प्रसाद ने टिप्पणी की है.
+
+उन्होंने एक्स पर एक पोस्ट में लिखा , "टेस्ट क्रिकेट में हमारा प्रदर्शन निराशाजनक रहा है और टीम मैनेजमेंट इस सच्चाई को स्वीकार करने के बजाय इनकार की मुद्रा में दिखाई देता है. ऐसा लगता है कि वे अपनी कमियों को स्वीकार करने के बजाय बहाने तलाश रहे हैं और जायज़ आलोचना को भी सहजता से स्वीकार नहीं कर पा रहे हैं."
+
+घरेलू टेस्ट सीरीज़ में लगातार दो बार क्लीन स्वीप होना शर्मनाक है. न्यूज़ीलैंड और श्रीलंका में मिली जीत का पूरा फायदा न उठा पाना और लगातार दो आईसीसी वर्ल्ड टेस्ट चैंपियनशिप के फाइनल में जगह बनाने में नाकाम रहना भी गंभीर चिंता का विषय है."
+
+वेंकटेश प्रसाद ने लिखा, "कमेंटेटरों और पूर्व क्रिकेटरों ने भी आलोचना करते समय काफ़ी संयम बरता है, इसके बावजूद टीम मैनेजमेंट आलोचना को लेकर असहज दिखाई देता है. बहाने तो कमजोर टीमें बनाती हैं. हम भारतीय टीम से कहीं बेहतर प्रदर्शन की उम्मीद करते हैं. भारत जैसी मजबूत टेस्ट टीम से सिर्फ़ जीत नहीं, बल्कि निरंतरता, जवाबदेही और बेहतर प्रदर्शन की अपेक्षा की जाती है.
+
+### सोशल मीडिया पर गंभीर पर भड़के क्रिकेट फ़ैंस
+
+गौतम गंभीर के बयानों पर क्रिकेट फ़ैस भी आपत्ति जता रहे हैं.
+
+सोशल मीडिया एक्स पर मलय कृष्ण नाम के एक यूज़र ने लिखा, " यह बेहद घटिया और अशोभनीय था, इसे देखकर दिल को ठेस पहुँची."
+
+"क्राइस्टचर्च में दूसरे टेस्ट के बाद गौतम गंभीर से उन पूर्व खिलाड़ियों और कमेंटेटरों के बारे में पूछा गया, जिन्होंने मोहम्मद सिराज को टीम से बाहर रखने के फैसले की आलोचना की थी. गंभीर ने पूछा कि लोग किन कमेंटेटरों की बात कर रहे हैं? क्या उन लोगों की, जो एनआरआई (एनआरआई) बनकर बैठे हैं? या उन लोगों की, जो किसी के प्रवक्ता की भूमिका निभा रहे हैं?"
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ckj05e5j5186o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस`,
+    summary_hi: `भारतीय पुरुष क्रिकेट टीम के मुख्य कोच गौतम गंभीर ने मंगलवार को न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस की. इस दौरान उनके कुछ बयानों को लेकर विवाद खड़ा हो गया है.`,
+    content_hi: `भारतीय पुरुष क्रिकेट टीम के मुख्य कोच गौतम गंभीर ने मंगलवार को न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस की. इस दौरान उनके कुछ बयानों को लेकर विवाद खड़ा हो गया है.
+
+मोहम्मद सिराज को टीम में न चुनने के सवाल पर गौतम गंभीर ने बिना किसी का नाम लिए कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा , "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+पूर्व क्रिकेटर संजय मांजरेकर ने कहा तंज कसते हुए कहा है, "इस शख़्स ने कोच के तौर पर राहुल द्रविड़ की जगह ली थी."
+
+दरअसल न्यूज़लैंड के ख़िलाफ़ टेस्ट टीम के प्लेइंग इलेवन को लेकर कई पूर्व क्रिकेटरों और कमेंटेटर ने सवाल खड़े किए थे.
+
+प्रेस कॉन्फ्रेंस में दिए बयानों के बाद गौतम गंभीर ने एक्स पर एक पोस्ट में अपने ख़िलाफ़ हो रही आलोचना पर टिप्पणी की.
+
+उन्होंने लिखा , "प्रशंसा हो, शाबाशी हो, आलोचना हो या खरी-खोटी सुनाना हो... सब स्वीकार्य है, बशर्ते यह सब खेल भावना के दायरे में हो. यह खेल जितना टीम का है, उतना ही देश की जनता का भी है. हर किसी को अपनी राय रखने और अपने जुनून को खुलकर व्यक्त करने का पूरा अधिकार है. इसमें कोई समस्या नहीं है."
+
+"बस हमें खेल की भावना को पवित्र और निष्कलंक बनाए रखना है. आइए, टीम इंडिया की एकजुटता और जज़्बे को हमेशा बरकरार रखें."
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+भारत ने पिछली बार साल 2009 में न्यूज़ीलैंड में टेस्ट सिरीज़ नहीं गंवाई थी. उस समय गौतम गंभीर के शतक की बदौलत भारत ने तीसरा टेस्ट मैच ड्रॉ कराया था और सिरीज़ अपने नाम की थी.
+
+इसके बाद साल 2014 और 2020 में भारत को सिरीज़ में हार का सामना करना पड़ा. लेकिन अब एक बार फिर भारत की सिरीज़ में हार हुई है, और इस बार गौतम गंभीर टीम के मुख्य कोच हैं.
+
+क्रिकेट का इतिहास खु़द को दोहरा रहा है, बस इस बार गंभीर कोच की भूमिका में हैं.
+
+गंभीर ने ने प्रेस कॉन्फ़्रेंस के दौरान कहा कि "आगे भी टीम के लिए सर्वश्रेष्ठ प्लेइंग इलेवन चुनी जाती रहेगी. अगर लगता है कि कोई गेंदबाज़ 20 विकेट लेने में सक्षम है, तो उसे टीम में खेलने का मौका दिया जाएगा."
+
+उन्होंने कुछ कमेंटेटर्स की भूमिका पर भी सवाल उठाए.
+
+गंभीर ने कहा, "किन कमेंटेटर्स की बात कर रहे हो, वो जो एनआरआई स्टेटस मेंटेन करने आते हैं या वो कमेंटेटर्स जो 20 साल से कमेंट्री बॉक्स में बैठे हैं, पहले एनआरआई बनकर और अब यहां स्पोक्सपर्सन बनकर? या फिर वो कमेंटेटर जिन्होंने कभी क्रिकेट बैट को हाथ नहीं लगाया?"
+
+गंभीर ने कहा कि ड्रेसिंग रूम में न तो कोई एनआरआई है, न किसी का स्पोक्सपर्सन और न ही ऐसा कोई व्यक्ति जिसने कभी क्रिकेट बैट को हाथ न लगाया हो.
+
+उन्होंने कहा कि ऐसे कमेंटेटर्स की राय की ड्रेसिंग रूम में कोई अहमियत नहीं है और न ही उनके पास भारतीय क्रिकेट को देने के लिए कुछ है.
+
+गंभीर ने कहा कि खिलाड़ी, टीमें, कोच और एडमिनिस्ट्रेटर बदलते रहते हैं, लेकिन कुछ लोग 30-30 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने कहा कि ऐसे लोगों की राय की कोई अहमियत नहीं है.
+
+भारत और न्यूज़ीलैंड के बीच वेलिंगटन और क्राइस्टचर्च में खेले गए दोनों टेस्ट मैच ड्रॉ हो गए.
+
+### 'कमियों को स्वीकार करने के बजाय बहाने तलाश रहे'
+
+गौतम गंभीर के इस बयान के बाद पूर्व टेस्ट क्रिकेटर वेंकटेश प्रसाद ने टिप्पणी की है.
+
+उन्होंने एक्स पर एक पोस्ट में लिखा , "टेस्ट क्रिकेट में हमारा प्रदर्शन निराशाजनक रहा है और टीम मैनेजमेंट इस सच्चाई को स्वीकार करने के बजाय इनकार की मुद्रा में दिखाई देता है. ऐसा लगता है कि वे अपनी कमियों को स्वीकार करने के बजाय बहाने तलाश रहे हैं और जायज़ आलोचना को भी सहजता से स्वीकार नहीं कर पा रहे हैं."
+
+घरेलू टेस्ट सीरीज़ में लगातार दो बार क्लीन स्वीप होना शर्मनाक है. न्यूज़ीलैंड और श्रीलंका में मिली जीत का पूरा फायदा न उठा पाना और लगातार दो आईसीसी वर्ल्ड टेस्ट चैंपियनशिप के फाइनल में जगह बनाने में नाकाम रहना भी गंभीर चिंता का विषय है."
+
+वेंकटेश प्रसाद ने लिखा, "कमेंटेटरों और पूर्व क्रिकेटरों ने भी आलोचना करते समय काफ़ी संयम बरता है, इसके बावजूद टीम मैनेजमेंट आलोचना को लेकर असहज दिखाई देता है. बहाने तो कमजोर टीमें बनाती हैं. हम भारतीय टीम से कहीं बेहतर प्रदर्शन की उम्मीद करते हैं. भारत जैसी मजबूत टेस्ट टीम से सिर्फ़ जीत नहीं, बल्कि निरंतरता, जवाबदेही और बेहतर प्रदर्शन की अपेक्षा की जाती है.
+
+### सोशल मीडिया पर गंभीर पर भड़के क्रिकेट फ़ैंस
+
+गौतम गंभीर के बयानों पर क्रिकेट फ़ैस भी आपत्ति जता रहे हैं.
+
+सोशल मीडिया एक्स पर मलय कृष्ण नाम के एक यूज़र ने लिखा, " यह बेहद घटिया और अशोभनीय था, इसे देखकर दिल को ठेस पहुँची."
+
+"क्राइस्टचर्च में दूसरे टेस्ट के बाद गौतम गंभीर से उन पूर्व खिलाड़ियों और कमेंटेटरों के बारे में पूछा गया, जिन्होंने मोहम्मद सिराज को टीम से बाहर रखने के फैसले की आलोचना की थी. गंभीर ने पूछा कि लोग किन कमेंटेटरों की बात कर रहे हैं? क्या उन लोगों की, जो एनआरआई (एनआरआई) बनकर बैठे हैं? या उन लोगों की, जो किसी के प्रवक्ता की भूमिका निभा रहे हैं?"
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/ckj05e5j5186o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर के बयान, 'उतना ही बोलो जितना ले पाओ' पर भड़के मांजरेकर और वेंकटेश प्रसाद समेत कई एक्सपर्ट और फ़ैंस से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 448,
+    title: `Inside Isha Ambani's twins' fairytale-theme 4th birthday bash: Nita Ambani dancing with kids, dreamy decor and stylish outfits | Fashion Trends - Hindustan Times`,
+    slug: `inside-isha-ambanis-twins-fairytale-theme-4th-birthday-bash-nita-amban-2026`,
+    original_title: `Inside Isha Ambani's twins' fairytale-theme 4th birthday bash: Nita Ambani dancing with kids, dreamy decor and stylish outfits | Fashion Trends - Hindustan Times`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:28Z`,
+    updated_at: `2026-12-02T04:50:28Z`,
+    source_name: `Hindustan Times`,
+    source_url: `https://www.hindustantimes.com/lifestyle/fashion/inside-isha-ambani-twins-aadiya-and-krishna-fairytale-theme-4th-birthday-bash-nita-ambani-dancing-with-kids-dreamy-decor-101796112872617.html`,
+    source_courtesy: `Source: Hindustan Times`,
+    image_url: `https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Inside Isha Ambani's twins' fairytale-theme 4th birthday bash: Nita Ambani dancing with kids, dreamy decor and stylish outfits | Fashion Trends - Hindustan Times`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Isha Ambani hosted the most lavish, colourful party for her twins, Aadiya and Krishna, who celebrate their birthday on November 19. Isha's twins turned four this year, and to celebrate the occasion, Nita and Mukesh Ambani's eldest daughter `,
+    content: `Isha Ambani hosted the most lavish, colourful party for her twins, Aadiya and Krishna, who celebrate their birthday on November 19. Isha's twins turned four this year, and to celebrate the occasion, Nita and Mukesh Ambani's eldest daughter went all out.Also Read | Step inside Antilia: Isha Ambani hosts dreamy garden-inspired dinner under crystal chandeliers at Ambani's lavish residence On December 1, Orry posted an Instagram Reel giving a glimpse of all that went down at the twins' birthday bash with the caption, “Oh, to have a mother like Isha Ambani…Someone pls throw me a party like this.”Inside Isha Ambani's twins' birthday partyThe twins' birthday decor was inspired by a fairytale land featuring women dressed as fairies wearing cute dresses, colourful castles, a dreamy garden, a dance show featuring fairies, animal figurines, a life-size dragon piñata game, butterflies, guests wearing wings, a ‘Make A Wish’ basket, a play area for kids, and so much more.The video also showed Isha Ambani dancing with her daughter, Aadiya; multiple fairytale cakes—mini cakes with the twins' initials, a ‘Fourever’ castle cake and mini house cakes; Aadiya and Krishna cutting their birthday cake; Radhika Merchant singing the birthday song for the twins; Nita Ambani dancing with her grandchildren; Mukesh Ambani feeding Isha the cake; and Krishna playing with the piñata.
+
+What did the Ambani women wearFor her kids' birthday bash, Isha Ambani wore a mauve pink dress featuring a sleeveless design with a round neckline, sequin embellishments, and a tulle overlay, which she styled with dainty diamond earrings, a stack of bracelets, diamond rings, minimal glam, and her hair left loose in a side parting styled with soft waves.Nita Ambani opted for an ivory knee-length dress for her grandchildrens' fourth birthday party.
+
+The ensemble features crystal embellishments, tull bell sleeves, a crew neck, and a flowy silhouette. She paired the outfit with a simple hairdo, sequins adorned eye makeup, glossy pink lips, and diamond earrings.Radhika Merchant also picked a pretty ivory dress decked with black sequin detailing and featuring a cinched waist, puffy tulle cap sleeves, and a voluminous skirt, styled with minimal glam and hair tied in a half-up hairdo styled with a pink bow hairclip.About Isha Ambani's kidsIsha Ambani and Anand Piramal welcomed their twins, Aadiya Shakti and Krishna, on November 19, 2022.
+
+In a 2024 Vogue India interview, Isha had opened up about opting for IVF, stressing she wanted to normalise assisted reproduction and reduce stigma around fertility treatments. Her mother, Nita Ambani, also conceived Isha and her twin brother, Akash, through IVF.
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/lifestyle/fashion/inside-isha-ambani-twins-aadiya-and-krishna-fairytale-theme-4th-birthday-bash-nita-ambani-dancing-with-kids-dreamy-decor-101796112872617.html)`,
+    title_en: `Inside Isha Ambani's twins' fairytale-theme 4th birthday bash: Nita Ambani dancing with kids, dreamy decor and stylish outfits | Fashion Trends - Hindustan Times`,
+    summary_en: `Isha Ambani hosted the most lavish, colourful party for her twins, Aadiya and Krishna, who celebrate their birthday on November 19. Isha's twins turned four this year, and to celebrate the occasion, Nita and Mukesh Ambani's eldest daughter `,
+    content_en: `Isha Ambani hosted the most lavish, colourful party for her twins, Aadiya and Krishna, who celebrate their birthday on November 19. Isha's twins turned four this year, and to celebrate the occasion, Nita and Mukesh Ambani's eldest daughter went all out.Also Read | Step inside Antilia: Isha Ambani hosts dreamy garden-inspired dinner under crystal chandeliers at Ambani's lavish residence On December 1, Orry posted an Instagram Reel giving a glimpse of all that went down at the twins' birthday bash with the caption, “Oh, to have a mother like Isha Ambani…Someone pls throw me a party like this.”Inside Isha Ambani's twins' birthday partyThe twins' birthday decor was inspired by a fairytale land featuring women dressed as fairies wearing cute dresses, colourful castles, a dreamy garden, a dance show featuring fairies, animal figurines, a life-size dragon piñata game, butterflies, guests wearing wings, a ‘Make A Wish’ basket, a play area for kids, and so much more.The video also showed Isha Ambani dancing with her daughter, Aadiya; multiple fairytale cakes—mini cakes with the twins' initials, a ‘Fourever’ castle cake and mini house cakes; Aadiya and Krishna cutting their birthday cake; Radhika Merchant singing the birthday song for the twins; Nita Ambani dancing with her grandchildren; Mukesh Ambani feeding Isha the cake; and Krishna playing with the piñata.
+
+What did the Ambani women wearFor her kids' birthday bash, Isha Ambani wore a mauve pink dress featuring a sleeveless design with a round neckline, sequin embellishments, and a tulle overlay, which she styled with dainty diamond earrings, a stack of bracelets, diamond rings, minimal glam, and her hair left loose in a side parting styled with soft waves.Nita Ambani opted for an ivory knee-length dress for her grandchildrens' fourth birthday party.
+
+The ensemble features crystal embellishments, tull bell sleeves, a crew neck, and a flowy silhouette. She paired the outfit with a simple hairdo, sequins adorned eye makeup, glossy pink lips, and diamond earrings.Radhika Merchant also picked a pretty ivory dress decked with black sequin detailing and featuring a cinched waist, puffy tulle cap sleeves, and a voluminous skirt, styled with minimal glam and hair tied in a half-up hairdo styled with a pink bow hairclip.About Isha Ambani's kidsIsha Ambani and Anand Piramal welcomed their twins, Aadiya Shakti and Krishna, on November 19, 2022.
+
+In a 2024 Vogue India interview, Isha had opened up about opting for IVF, stressing she wanted to normalise assisted reproduction and reduce stigma around fertility treatments. Her mother, Nita Ambani, also conceived Isha and her twin brother, Akash, through IVF.
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/lifestyle/fashion/inside-isha-ambani-twins-aadiya-and-krishna-fairytale-theme-4th-birthday-bash-nita-ambani-dancing-with-kids-dreamy-decor-101796112872617.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Hindustan Times.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Inside Isha Ambani's twins' fairytale-theme 4th birthday bash: Nita Ambani dancing with kids, dreamy decor and stylish outfits | Fashion Trends - Hindustan Times.`,
+    primary_source: `Hindustan Times`,
+  },
+  {
+    id: 449,
+    title: `Pooja Banerjee On Comeback: 4 साल बाद TV पर लौट रहीं पूजा बनर्जी, 'दिल की बेवफाइयां' में छाने को तैयार, मां बनने के बाद इतनी बदली दुनिया - AajTak`,
+    slug: `pooja-banerjee-on-comeback-4-tv-aajtak-2026`,
+    original_title: `Pooja Banerjee On Comeback: 4 साल बाद TV पर लौट रहीं पूजा बनर्जी, 'दिल की बेवफाइयां' में छाने को तैयार, मां बनने के बाद इतनी बदली दुनिया - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `8 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:33Z`,
+    updated_at: `2026-12-02T04:50:33Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/television/story/pooja-banerjee-interview-actress-tv-comeback-motherhood-dil-ki-bewafaiyan-ekta-kapoor-shraddha-arya-gaurav-khanna-tmovf-dskc-2711863-2026-12-02`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0f7f1bbe4f9-pooja-banerjee-on-comeback-021448453.jpg`,
+    image_alt: `Pooja Banerjee On Comeback: 4 साल बाद TV पर लौट रहीं पूजा बनर्जी, 'दिल की बेवफाइयां' में छाने को तैयार, मां बनने के बाद इतनी बदली दुनिया - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Pooja Banerjee On Comeback: 4 साल बाद TV पर लौट रहीं पूजा बनर्जी, 'दिल की बेवफाइयां' में छाने को तैयार, मां बनने के बाद इतनी बदली दुनिया AajTak 4 साल तक टीवी से दूर क्यों रहीं पूजा बनर्जी? एक्ट्रेस ने बताई वजह India TV Hindi 35 साड़ियां पहन`,
+    content: `### मां बनने के बाद बदली दुनिया के बीच मशहूर एक्ट्रेस पूजा बनर्जी चार साल बाद शो 'दिल की बेवफाइयां' से टीवी पर वापसी कर रही हैं. इस बार उनके लिए कैमरे के सामने लौटना सिर्फ एक किरदार निभाना नहीं, बल्कि मदरहुड और काम के जुनून के बीच नया बैलेंस बनाना भी है. आइए जानते हैं पूजा बनर्जी ने अपने इस कमबैक पर क्या कहा.
+
+एक्ट्रेस बनने का सपना तो कई लड़कियां देखती हैं, लेकिन उसे हकीकत में कुछ ही लोग बदल पाते हैं. पूजा बनर्जी उन एक्ट्रेसेस में एक हैं, जिन्होंने अपनी कड़ी मेहनत के दम पर इंडस्ट्री में न सिर्फ पहचान बनाई, बल्कि सालों से राज भी कर रही हैं. चार साल के लंबे ब्रेक के बाद 'दिल की बेवफाइयां' शो से कमबैक करके पूजा स्क्रीन पर छाने को तैयार हैं.
+
+पूजा के लिए यह सफर सिर्फ कैमरे के सामने लौटने का नहीं, बल्कि एक मां और एक कलाकार के बीच नया तालमेल बिठाने का भी है. एकता कपूर के साथ सातवें प्रोजेक्ट... श्रद्धा आर्या और गौरव खन्ना संग बॉन्डिंग और परिवार के साथ जिम्मेदारियां बांटने तक... उन्होंने अपनी जिंदगी और करियर से जुड़ी कई अहम बातें Aajtak.in संग खास बातचीत में साझा की हैं.
+
+सवाल: एकता कपूर के साथ पहले भी कई शोज किए हैं. आपके करियर में एकता का कितना अहम योगदान रहा है?
+
+'एकता मैम का मेरे करियर में बहुत बड़ा योगदान रहा है. 'दिल की बेवफाइयां' बालाजी के साथ यह मेरा सातवां प्रोजेक्ट है. 'कसौटी जिंदगी की', 'कुमकुम भाग्य', 'दिल ही तो है' और 'कहने को हमसफर हैं' जैसे शोज में मुझे अलग-अलग तरह के किरदार निभाने का मौका मिला है. एकता मैम की एक बात मुझे बहुत अच्छी लगती है कि वो एक कलाकार की खूबियों को पहचानती हैं और उसे हमेशा कुछ नया करने का मौका देती हैं.'
+
+'इस बार भी जब मैं टीवी पर वापसी करने को लेकर कंफ्यूजन में थी, तब उनकी टीम ने मुझे काफी प्रोत्साहित किया. मैं अपने बच्चों को छोड़कर कहानी सुनने के लिए भी मुंबई नहीं आ पा रही थी, तो उन्होंने मुझे फोन और जूम के जरिए कहानी सुनाई. उन्होंने मेरी सिचुएशन को समझा और मेरी सहूलियत का पूरा ध्यान रखा. इतने सालों बाद भी जब कोई आप पर इतना भरोसा जताता है, तो वो आपके लिए बहुत मायने रखता है.'
+
+सवाल: को-स्टार्स श्रद्धा आर्या और गौरव खन्ना के साथ आपका कैसा रिश्ता है? दोनों के साथ काम करने का एक्सपीरियंस कैसा रहा? 'श्रद्धा और मैं एक-दूसरे को करीब 6-7 साल से जानते हैं. जब वो 'कुंडली भाग्य' कर रही थीं और मैं 'कुमकुम भाग्य', तब हम लगभग रोज मिलते थे. हम अक्सर एक-दूसरे से कहते थे कि यार, हम साथ में शो कब करेंगे? और अब देखिए, हम दोनों बहनों का किरदार निभा रहे हैं और शो में उनका पति मेरा एक्स बॉयफ्रेंड है.
+
+'वहीं, गौरव खन्ना के साथ मैं पहली बार काम कर रही हूं. मजेदार बात यह है कि हमारा पहला सीन ही एक रोमांटिक फ्लैशबैक था, जिसमें हम दोनों एक-दूसरे के प्यार में पागल हैं. मैंने सोचा- अरे बाप रे... मैं तो इनसे पहली बार मिल रही हूं. न मैं इन्हें जानती हूं, न ये मुझे जानते हैं. हम दोनों ही बहुत बातूनी हैं, लेकिन फिर भी एक-दूसरे के साथ कंफर्टेबल होने में थोड़ा वक्त लगा. अब हमारे बीच काफी हंसी-मजाक होता है. दोनों के साथ काम करने में बहुत मजा आ रहा है.'
+
+सवाल: 4 साल बाद 'दिल की बेवफाइयां' से कमबैक कर रही हैं, स्क्रीन पर लौटने के लिए इतना टाइम क्यों लिया?
+
+'मैं अपनी फैमिली पर फोकस कर रही थी. मैंने बॉम्बे छोड़ दिया था. अब मेरे दो प्यारे बच्चे हैं, तो टाइम सारा मैंने अपने बच्चों को दे दिया. यह शो बहुत अच्छा है, कास्ट शानदार है. चैनल और प्रोडक्शन हाउस... हर एक चीज मेरे लिए विन-विन सिचुएशन थी. जब मुझे पता चला कि ये शो हो रहा है, तो मैंने सोचा कि इसके लिए मैं कैसे मना कर सकती हूं. यह मेरे लिए एक ड्रीम रोल है, इसलिए मैंने हां कह दिया. यह शो काफी अलग है.'
+
+सवाल: मां बनने के बाद टीवी पर वापसी करना और बच्चों से दूर घंटों सेट पर शूटिंग करना कितना चैलेंजिंग है? पहले और अब की रूटीन में कितना बदलाव आया है?
+
+'मां बनने के बाद आपकी पूरी जिंदगी बदल जाती है. पहले मैं कभी भी अपना बैग पैक करके शूटिंग के लिए निकल जाती थी, लेकिन अब मुझे अपने साथ-साथ अपने दोनों बच्चों की रूटीन के बारे में भी सोचना पड़ता है. मैं दिल्ली में रहती हूं और शूटिंग के लिए मुंबई आती हूं. ऐसे में अपने दोनों बच्चों को छोड़कर आना इमोशनली काफी मुश्किल होता है.'
+
+'जब मुझे 'दिल की बेवफाइयां' का ऑफर मिला था, तब मैं काम पर लौटने के लिए बिल्कुल तैयार नहीं थी. एक मां के तौर पर मेरा मन नहीं मान रहा था, लेकिन एक कलाकार के तौर पर मैं कामना का किरदार निभाने का मौका भी नहीं गंवाना चाहती थी. अब मेरी प्रायोरिटीज बदल गई हैं. शूटिंग के अलावा मुझे जितना भी टाइम मिलता है, मैं उसे अपने बच्चों के साथ बिताना चाहती हूं. धीरे-धीरे मैं इस नई रूटीन के साथ तालमेल बिठा रही हूं.'
+
+सवाल: मां की जिम्मेदारियों के साथ अपने काम को कैसे बैलेंस करती हैं?
+
+'सच कहूं तो मैं अभी भी सीख रही हूं. दो बच्चों की मां होने के नाते हर दिन एक नया एक्सपीरियंस होता है. कभी सब कुछ आपकी प्लानिंग के हिसाब से होता है, तो कभी पूरी प्लानिंग बदल जाती है. मुझे लगता है कि हर दिन हर चीज के बीच सही बैलेंस बनाना आसान नहीं होता और इस बात को स्वीकार करना भी जरूरी है.'
+
+'मैं खुशकिस्मत हूं कि मेरा परिवार मेरा पूरा साथ देता है. बड़े परिवार में रहने का सबसे बड़ा फायदा यह है कि बच्चों को सभी का प्यार मिलता है और जिम्मेदारियां भी बंट जाती हैं. मेरी कोशिश रहती है कि जब मैं सेट पर रहूं, तो अपना पूरा ध्यान काम पर दूं और जब बच्चों के साथ रहूं, तो उनके साथ अच्छे से समय बिताऊं.'
+
+सवाल: आपके कमबैक में परिवार और पति का कितना सपोर्ट रहा?
+
+'बहुत ज्यादा, जब मुझे इस शो का ऑफर मिला, तो मैं काफी उलझन में थी. मैंने संदीप से पूछा- मैं क्या करूं? उन्होंने मुझसे कहा- तुम खुद से पूछो कि तुम क्या करना चाहती हो. मुझे उनकी यह बात बहुत अच्छी लगी, क्योंकि उन्होंने फैसला मुझ पर छोड़ा और अपनी पसंद का काम करने के लिए मेरा हौसला बढ़ाया.'
+
+'संदीप खुद एक खिलाड़ी रहे हैं, इसलिए वह काम से जुड़ी जिम्मेदारियों और अनुशासन की अहमियत को बहुत अच्छी तरह समझते हैं. हम दोनों मिलकर बच्चों की जिम्मेदारियां संभालते हैं. मेरे परिवार का भी मुझे बहुत सपोर्ट मिला है. जब आपको पता होता है कि घर पर आपके बच्चे अपनों के बीच हैं, तो काम करते वक्त एक अलग ही सुकून मिलता है.'
+
+सवाल: पढ़ाई के बीच एक्टिंग की शुरुआत कैसे हुई? एक्टिंग में करियर बनाने के लिए परिवार को कैसे मनाया?
+
+'मेरी एक्टिंग की शुरुआत काफी दिलचस्प रही है, क्योंकि मैंने कभी एक्ट्रेस बनने की प्लानिंग नहीं की थी. मैं नागपुर से हूं और राष्ट्रीय स्तर की स्विमर रह चुकी हूं. मेरी जिंदगी का एक बड़ा हिस्सा स्विमिंग और पढ़ाई में गुजरा है. मैंने कॉमर्स में ग्रेजुएशन और इंग्लिश में मास्टर्स किया है.'
+
+'मेरे कुछ दोस्त 'रोडीज 8' के ऑडिशन देने जा रहे थे और उन्होंने मुझे भी ऑडिशन देने के लिए मनाया. वहीं से मेरे टेलीविजन करियर की शुरुआत हुई. उसके बाद मुझे एक्टिंग के ऑफर मिलने लगे और मैंने 'एक दूसरे से करते हैं प्यार हम' से एक्टिंग की दुनिया में कदम रखा.'
+
+'अपना पहला शो करने के बाद भी मुझे यकीन नहीं था कि मैं एक्टिंग में ही करियर बनाना चाहती हूं. लेकिन धीरे-धीरे जब मुझे अलग-अलग किरदार निभाने का मौका मिला, तो एक्टिंग में मेरी दिलचस्पी बढ़ती गई. मैंने काम के साथ अपनी पढ़ाई भी जारी रखी. जब मैं टेलीविजन पर काम कर रही थी, उसी दौरान मैंने अपनी मास्टर्स की पढ़ाई भी पूरी की. मेरे लिए अपनी पढ़ाई पूरी करना भी उतना ही जरूरी था.'
+
+इंडस्ट्री में अपनी पहचान बनाने के लिए किन-किन मुश्किलों का सामना करना पड़ा?
+
+'मेरे लिए सबसे बड़ा बदलाव एक खिलाड़ी से एक्ट्रेस बनने का सफर था. स्विमिंग मेरी जिंदगी का बहुत अहम हिस्सा था. आर्थिक रूप से प्रोफेशनल स्विमिंग जारी रखना काफी चैलेंजिंग था. जब मैंने स्विमिंग छोड़ी थी, तो मैं काफी भावुक हो गई थी. लेकिन खेल ने मुझे अनुशासन, धैर्य और लगातार मेहनत करना सिखाया, जो आगे चलकर एक्टिंग की दुनिया में मेरे बहुत काम आया.'
+
+शोबिज में कदम रखने वाली नई लड़कियों को क्या सलाह देना चाहेंगी?
+
+'इंडस्ट्री में कदम रखने वाली लड़कियों से मैं यही कहना चाहूंगी कि अपनी पढ़ाई को जरूर महत्व दें. एक्टिंग की दुनिया बहुत एक्साइटिंग है, लेकिन यहां धैर्य रखना भी बेहद जरूरी है. हर ऑडिशन में आपका सिलेक्शन नहीं होगा और हर प्रोजेक्ट आपकी उम्मीदों के मुताबिक नहीं होगा. अपनी प्रतिभा को निखारने पर ध्यान दें, अपने फैसले खुद लें और इस बात को लेकर स्पष्ट रहें कि आप किस चीज में कंफर्टेबल हैं. अपनी तुलना किसी दूसरे के सफर से मत कीजिए. हर इंसान का अपना सफर होता है और हर किसी को सफलता अपने समय पर मिलती है.'
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/story/pooja-banerjee-interview-actress-tv-comeback-motherhood-dil-ki-bewafaiyan-ekta-kapoor-shraddha-arya-gaurav-khanna-tmovf-dskc-2711863-2026-12-02)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Pooja Banerjee On Comeback: 4 साल बाद TV पर लौट रहीं पूजा बनर्जी, 'दिल की बेवफाइयां' में छाने को तैयार, मां बनने के बाद इतनी बदली दुनिया - AajTak`,
+    summary_hi: `Pooja Banerjee On Comeback: 4 साल बाद TV पर लौट रहीं पूजा बनर्जी, 'दिल की बेवफाइयां' में छाने को तैयार, मां बनने के बाद इतनी बदली दुनिया AajTak 4 साल तक टीवी से दूर क्यों रहीं पूजा बनर्जी? एक्ट्रेस ने बताई वजह India TV Hindi 35 साड़ियां पहन`,
+    content_hi: `### मां बनने के बाद बदली दुनिया के बीच मशहूर एक्ट्रेस पूजा बनर्जी चार साल बाद शो 'दिल की बेवफाइयां' से टीवी पर वापसी कर रही हैं. इस बार उनके लिए कैमरे के सामने लौटना सिर्फ एक किरदार निभाना नहीं, बल्कि मदरहुड और काम के जुनून के बीच नया बैलेंस बनाना भी है. आइए जानते हैं पूजा बनर्जी ने अपने इस कमबैक पर क्या कहा.
+
+एक्ट्रेस बनने का सपना तो कई लड़कियां देखती हैं, लेकिन उसे हकीकत में कुछ ही लोग बदल पाते हैं. पूजा बनर्जी उन एक्ट्रेसेस में एक हैं, जिन्होंने अपनी कड़ी मेहनत के दम पर इंडस्ट्री में न सिर्फ पहचान बनाई, बल्कि सालों से राज भी कर रही हैं. चार साल के लंबे ब्रेक के बाद 'दिल की बेवफाइयां' शो से कमबैक करके पूजा स्क्रीन पर छाने को तैयार हैं.
+
+पूजा के लिए यह सफर सिर्फ कैमरे के सामने लौटने का नहीं, बल्कि एक मां और एक कलाकार के बीच नया तालमेल बिठाने का भी है. एकता कपूर के साथ सातवें प्रोजेक्ट... श्रद्धा आर्या और गौरव खन्ना संग बॉन्डिंग और परिवार के साथ जिम्मेदारियां बांटने तक... उन्होंने अपनी जिंदगी और करियर से जुड़ी कई अहम बातें Aajtak.in संग खास बातचीत में साझा की हैं.
+
+सवाल: एकता कपूर के साथ पहले भी कई शोज किए हैं. आपके करियर में एकता का कितना अहम योगदान रहा है?
+
+'एकता मैम का मेरे करियर में बहुत बड़ा योगदान रहा है. 'दिल की बेवफाइयां' बालाजी के साथ यह मेरा सातवां प्रोजेक्ट है. 'कसौटी जिंदगी की', 'कुमकुम भाग्य', 'दिल ही तो है' और 'कहने को हमसफर हैं' जैसे शोज में मुझे अलग-अलग तरह के किरदार निभाने का मौका मिला है. एकता मैम की एक बात मुझे बहुत अच्छी लगती है कि वो एक कलाकार की खूबियों को पहचानती हैं और उसे हमेशा कुछ नया करने का मौका देती हैं.'
+
+'इस बार भी जब मैं टीवी पर वापसी करने को लेकर कंफ्यूजन में थी, तब उनकी टीम ने मुझे काफी प्रोत्साहित किया. मैं अपने बच्चों को छोड़कर कहानी सुनने के लिए भी मुंबई नहीं आ पा रही थी, तो उन्होंने मुझे फोन और जूम के जरिए कहानी सुनाई. उन्होंने मेरी सिचुएशन को समझा और मेरी सहूलियत का पूरा ध्यान रखा. इतने सालों बाद भी जब कोई आप पर इतना भरोसा जताता है, तो वो आपके लिए बहुत मायने रखता है.'
+
+सवाल: को-स्टार्स श्रद्धा आर्या और गौरव खन्ना के साथ आपका कैसा रिश्ता है? दोनों के साथ काम करने का एक्सपीरियंस कैसा रहा? 'श्रद्धा और मैं एक-दूसरे को करीब 6-7 साल से जानते हैं. जब वो 'कुंडली भाग्य' कर रही थीं और मैं 'कुमकुम भाग्य', तब हम लगभग रोज मिलते थे. हम अक्सर एक-दूसरे से कहते थे कि यार, हम साथ में शो कब करेंगे? और अब देखिए, हम दोनों बहनों का किरदार निभा रहे हैं और शो में उनका पति मेरा एक्स बॉयफ्रेंड है.
+
+'वहीं, गौरव खन्ना के साथ मैं पहली बार काम कर रही हूं. मजेदार बात यह है कि हमारा पहला सीन ही एक रोमांटिक फ्लैशबैक था, जिसमें हम दोनों एक-दूसरे के प्यार में पागल हैं. मैंने सोचा- अरे बाप रे... मैं तो इनसे पहली बार मिल रही हूं. न मैं इन्हें जानती हूं, न ये मुझे जानते हैं. हम दोनों ही बहुत बातूनी हैं, लेकिन फिर भी एक-दूसरे के साथ कंफर्टेबल होने में थोड़ा वक्त लगा. अब हमारे बीच काफी हंसी-मजाक होता है. दोनों के साथ काम करने में बहुत मजा आ रहा है.'
+
+सवाल: 4 साल बाद 'दिल की बेवफाइयां' से कमबैक कर रही हैं, स्क्रीन पर लौटने के लिए इतना टाइम क्यों लिया?
+
+'मैं अपनी फैमिली पर फोकस कर रही थी. मैंने बॉम्बे छोड़ दिया था. अब मेरे दो प्यारे बच्चे हैं, तो टाइम सारा मैंने अपने बच्चों को दे दिया. यह शो बहुत अच्छा है, कास्ट शानदार है. चैनल और प्रोडक्शन हाउस... हर एक चीज मेरे लिए विन-विन सिचुएशन थी. जब मुझे पता चला कि ये शो हो रहा है, तो मैंने सोचा कि इसके लिए मैं कैसे मना कर सकती हूं. यह मेरे लिए एक ड्रीम रोल है, इसलिए मैंने हां कह दिया. यह शो काफी अलग है.'
+
+सवाल: मां बनने के बाद टीवी पर वापसी करना और बच्चों से दूर घंटों सेट पर शूटिंग करना कितना चैलेंजिंग है? पहले और अब की रूटीन में कितना बदलाव आया है?
+
+'मां बनने के बाद आपकी पूरी जिंदगी बदल जाती है. पहले मैं कभी भी अपना बैग पैक करके शूटिंग के लिए निकल जाती थी, लेकिन अब मुझे अपने साथ-साथ अपने दोनों बच्चों की रूटीन के बारे में भी सोचना पड़ता है. मैं दिल्ली में रहती हूं और शूटिंग के लिए मुंबई आती हूं. ऐसे में अपने दोनों बच्चों को छोड़कर आना इमोशनली काफी मुश्किल होता है.'
+
+'जब मुझे 'दिल की बेवफाइयां' का ऑफर मिला था, तब मैं काम पर लौटने के लिए बिल्कुल तैयार नहीं थी. एक मां के तौर पर मेरा मन नहीं मान रहा था, लेकिन एक कलाकार के तौर पर मैं कामना का किरदार निभाने का मौका भी नहीं गंवाना चाहती थी. अब मेरी प्रायोरिटीज बदल गई हैं. शूटिंग के अलावा मुझे जितना भी टाइम मिलता है, मैं उसे अपने बच्चों के साथ बिताना चाहती हूं. धीरे-धीरे मैं इस नई रूटीन के साथ तालमेल बिठा रही हूं.'
+
+सवाल: मां की जिम्मेदारियों के साथ अपने काम को कैसे बैलेंस करती हैं?
+
+'सच कहूं तो मैं अभी भी सीख रही हूं. दो बच्चों की मां होने के नाते हर दिन एक नया एक्सपीरियंस होता है. कभी सब कुछ आपकी प्लानिंग के हिसाब से होता है, तो कभी पूरी प्लानिंग बदल जाती है. मुझे लगता है कि हर दिन हर चीज के बीच सही बैलेंस बनाना आसान नहीं होता और इस बात को स्वीकार करना भी जरूरी है.'
+
+'मैं खुशकिस्मत हूं कि मेरा परिवार मेरा पूरा साथ देता है. बड़े परिवार में रहने का सबसे बड़ा फायदा यह है कि बच्चों को सभी का प्यार मिलता है और जिम्मेदारियां भी बंट जाती हैं. मेरी कोशिश रहती है कि जब मैं सेट पर रहूं, तो अपना पूरा ध्यान काम पर दूं और जब बच्चों के साथ रहूं, तो उनके साथ अच्छे से समय बिताऊं.'
+
+सवाल: आपके कमबैक में परिवार और पति का कितना सपोर्ट रहा?
+
+'बहुत ज्यादा, जब मुझे इस शो का ऑफर मिला, तो मैं काफी उलझन में थी. मैंने संदीप से पूछा- मैं क्या करूं? उन्होंने मुझसे कहा- तुम खुद से पूछो कि तुम क्या करना चाहती हो. मुझे उनकी यह बात बहुत अच्छी लगी, क्योंकि उन्होंने फैसला मुझ पर छोड़ा और अपनी पसंद का काम करने के लिए मेरा हौसला बढ़ाया.'
+
+'संदीप खुद एक खिलाड़ी रहे हैं, इसलिए वह काम से जुड़ी जिम्मेदारियों और अनुशासन की अहमियत को बहुत अच्छी तरह समझते हैं. हम दोनों मिलकर बच्चों की जिम्मेदारियां संभालते हैं. मेरे परिवार का भी मुझे बहुत सपोर्ट मिला है. जब आपको पता होता है कि घर पर आपके बच्चे अपनों के बीच हैं, तो काम करते वक्त एक अलग ही सुकून मिलता है.'
+
+सवाल: पढ़ाई के बीच एक्टिंग की शुरुआत कैसे हुई? एक्टिंग में करियर बनाने के लिए परिवार को कैसे मनाया?
+
+'मेरी एक्टिंग की शुरुआत काफी दिलचस्प रही है, क्योंकि मैंने कभी एक्ट्रेस बनने की प्लानिंग नहीं की थी. मैं नागपुर से हूं और राष्ट्रीय स्तर की स्विमर रह चुकी हूं. मेरी जिंदगी का एक बड़ा हिस्सा स्विमिंग और पढ़ाई में गुजरा है. मैंने कॉमर्स में ग्रेजुएशन और इंग्लिश में मास्टर्स किया है.'
+
+'मेरे कुछ दोस्त 'रोडीज 8' के ऑडिशन देने जा रहे थे और उन्होंने मुझे भी ऑडिशन देने के लिए मनाया. वहीं से मेरे टेलीविजन करियर की शुरुआत हुई. उसके बाद मुझे एक्टिंग के ऑफर मिलने लगे और मैंने 'एक दूसरे से करते हैं प्यार हम' से एक्टिंग की दुनिया में कदम रखा.'
+
+'अपना पहला शो करने के बाद भी मुझे यकीन नहीं था कि मैं एक्टिंग में ही करियर बनाना चाहती हूं. लेकिन धीरे-धीरे जब मुझे अलग-अलग किरदार निभाने का मौका मिला, तो एक्टिंग में मेरी दिलचस्पी बढ़ती गई. मैंने काम के साथ अपनी पढ़ाई भी जारी रखी. जब मैं टेलीविजन पर काम कर रही थी, उसी दौरान मैंने अपनी मास्टर्स की पढ़ाई भी पूरी की. मेरे लिए अपनी पढ़ाई पूरी करना भी उतना ही जरूरी था.'
+
+इंडस्ट्री में अपनी पहचान बनाने के लिए किन-किन मुश्किलों का सामना करना पड़ा?
+
+'मेरे लिए सबसे बड़ा बदलाव एक खिलाड़ी से एक्ट्रेस बनने का सफर था. स्विमिंग मेरी जिंदगी का बहुत अहम हिस्सा था. आर्थिक रूप से प्रोफेशनल स्विमिंग जारी रखना काफी चैलेंजिंग था. जब मैंने स्विमिंग छोड़ी थी, तो मैं काफी भावुक हो गई थी. लेकिन खेल ने मुझे अनुशासन, धैर्य और लगातार मेहनत करना सिखाया, जो आगे चलकर एक्टिंग की दुनिया में मेरे बहुत काम आया.'
+
+शोबिज में कदम रखने वाली नई लड़कियों को क्या सलाह देना चाहेंगी?
+
+'इंडस्ट्री में कदम रखने वाली लड़कियों से मैं यही कहना चाहूंगी कि अपनी पढ़ाई को जरूर महत्व दें. एक्टिंग की दुनिया बहुत एक्साइटिंग है, लेकिन यहां धैर्य रखना भी बेहद जरूरी है. हर ऑडिशन में आपका सिलेक्शन नहीं होगा और हर प्रोजेक्ट आपकी उम्मीदों के मुताबिक नहीं होगा. अपनी प्रतिभा को निखारने पर ध्यान दें, अपने फैसले खुद लें और इस बात को लेकर स्पष्ट रहें कि आप किस चीज में कंफर्टेबल हैं. अपनी तुलना किसी दूसरे के सफर से मत कीजिए. हर इंसान का अपना सफर होता है और हर किसी को सफलता अपने समय पर मिलती है.'
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/story/pooja-banerjee-interview-actress-tv-comeback-motherhood-dil-ki-bewafaiyan-ekta-kapoor-shraddha-arya-gaurav-khanna-tmovf-dskc-2711863-2026-12-02)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Pooja Banerjee On Comeback: 4 साल बाद TV पर लौट रहीं पूजा बनर्जी, 'दिल की बेवफाइयां' में छाने को तैयार, मां बनने के बाद इतनी बदली दुनिया - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 450,
+    title: `Amit Shah meets ‘Ramayana’ team, praises effort to take Lord Rama’s ideals to youth - DD India`,
+    slug: `amit-shah-meets-ramayana-team-praises-effort-to-take-lord-ramas-ideals-2026`,
+    original_title: `Amit Shah meets ‘Ramayana’ team, praises effort to take Lord Rama’s ideals to youth - DD India`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:40Z`,
+    updated_at: `2026-12-02T04:50:40Z`,
+    source_name: `DD India`,
+    source_url: `https://ddindia.co.in/2026/11/amit-shah-meets-ramayana-team-praises-effort-to-take-lord-ramas-ideals-to-youth/`,
+    source_courtesy: `Source: DD India`,
+    image_url: `/images/articles/amit-shah-meets-ramayana-team-praises-effort-to-take-lord-ramas-ideals-2026.jpg`,
+    image_alt: `Amit Shah meets ‘Ramayana’ team, praises effort to take Lord Rama’s ideals to youth - DD India`,
+    image_courtesy: `Image: DD India (External Source Attribution)`,
+    image_photographer: `DD India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Indian Mythology | Ramayana Adaptation | Amit Shah | Indian Heritage | Ramayana | Lord Ram | Indian culture | youth inspiration | Ramayana Team | Lord Rama | Ideals of Lord Rama | Sanatan Values`,
+    content: `Indian Mythology | Ramayana Adaptation | Amit Shah | Indian Heritage | Ramayana | Lord Ram | Indian culture | youth inspiration | Ramayana Team | Lord Rama | Ideals of Lord Rama | Sanatan Values
+
+### Amit Shah meets ‘Ramayana’ team, praises effort to take Lord Rama’s ideals to youth
+
+Union Home Minister Amit Shah on Thursday met the team of “Ramayana” in the national capital and congratulated them on their effort to take the ideals of duty, sacrifice and integrity associated with Lord Rama to the younger generation through modern cinematic technology.
+
+The meeting was attended by actors Ranbir Kapoor, Sai Pallavi, director Nitesh Tiwari, film producer Namit Malhotra and co-producer Niraj Sanghai.
+
+“Met with the team behind the film ‘Ramayana’ in New Delhi. Congratulations to the entire team on this innovative effort to bring the ideals of duty, sacrifice and integrity that Lord Rama, the embodiment of righteousness, set through his life to the new generation through modern filmmaking technology,” Shah said on X.
+
+The minister also shared photos of the meeting along with his post.
+
+Since its release on November 5, “Ramayana: Part 1” has emerged as one of the year’s major commercial successes, earning over Rs 1,500 crore at the worldwide box office.
+
+The first instalment of the two-part cinematic adaptation of the Indian epic also features Kapoor as Lord Rama, Pallavi as Sita, Yash as Ravana and Ravie Dubey as Lakshman.
+
+Oscar winning composers A R Rahman and Hans Zimmer have composed the film’s music.
+
+The film has also advanced to the top 20 contenders in the Visual Effects category for the 99th Academy Awards, joining major Hollywood productions such as “The Odyssey” and “Avengers: Doomsday”.
+
+The second instalment of “Ramayana” is currently slated for a theatrical release in 2028.
+
+---
+
+**Original Source:** [DD India](https://ddindia.co.in/2026/11/amit-shah-meets-ramayana-team-praises-effort-to-take-lord-ramas-ideals-to-youth/)`,
+    title_en: `Amit Shah meets ‘Ramayana’ team, praises effort to take Lord Rama’s ideals to youth - DD India`,
+    summary_en: `Indian Mythology | Ramayana Adaptation | Amit Shah | Indian Heritage | Ramayana | Lord Ram | Indian culture | youth inspiration | Ramayana Team | Lord Rama | Ideals of Lord Rama | Sanatan Values`,
+    content_en: `Indian Mythology | Ramayana Adaptation | Amit Shah | Indian Heritage | Ramayana | Lord Ram | Indian culture | youth inspiration | Ramayana Team | Lord Rama | Ideals of Lord Rama | Sanatan Values
+
+### Amit Shah meets ‘Ramayana’ team, praises effort to take Lord Rama’s ideals to youth
+
+Union Home Minister Amit Shah on Thursday met the team of “Ramayana” in the national capital and congratulated them on their effort to take the ideals of duty, sacrifice and integrity associated with Lord Rama to the younger generation through modern cinematic technology.
+
+The meeting was attended by actors Ranbir Kapoor, Sai Pallavi, director Nitesh Tiwari, film producer Namit Malhotra and co-producer Niraj Sanghai.
+
+“Met with the team behind the film ‘Ramayana’ in New Delhi. Congratulations to the entire team on this innovative effort to bring the ideals of duty, sacrifice and integrity that Lord Rama, the embodiment of righteousness, set through his life to the new generation through modern filmmaking technology,” Shah said on X.
+
+The minister also shared photos of the meeting along with his post.
+
+Since its release on November 5, “Ramayana: Part 1” has emerged as one of the year’s major commercial successes, earning over Rs 1,500 crore at the worldwide box office.
+
+The first instalment of the two-part cinematic adaptation of the Indian epic also features Kapoor as Lord Rama, Pallavi as Sita, Yash as Ravana and Ravie Dubey as Lakshman.
+
+Oscar winning composers A R Rahman and Hans Zimmer have composed the film’s music.
+
+The film has also advanced to the top 20 contenders in the Visual Effects category for the 99th Academy Awards, joining major Hollywood productions such as “The Odyssey” and “Avengers: Doomsday”.
+
+The second instalment of “Ramayana” is currently slated for a theatrical release in 2028.
+
+---
+
+**Original Source:** [DD India](https://ddindia.co.in/2026/11/amit-shah-meets-ramayana-team-praises-effort-to-take-lord-ramas-ideals-to-youth/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to DD India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Amit Shah meets ‘Ramayana’ team, praises effort to take Lord Rama’s ideals to youth - DD India.`,
+    primary_source: `DD India`,
+  },
+  {
+    id: 451,
+    title: `27वें दिन Ramayana पर मेहरबान हुए बजरंग बली, मंगलवार को रणबीर कपूर की फिल्म के वीकडे कलेक्शन ने कर दिया 'खेल' - ramayana box office collection day 27 ranbir kapoor yash film close to 1100 crore at indian box office - Jagran`,
+    slug: `27-ramayana-ramayana-box-office-collection-day-27-ranbir-kapoor-yash-f-2026`,
+    original_title: `27वें दिन Ramayana पर मेहरबान हुए बजरंग बली, मंगलवार को रणबीर कपूर की फिल्म के वीकडे कलेक्शन ने कर दिया 'खेल' - ramayana box office collection day 27 ranbir kapoor yash film close to 1100 crore at indian box office - Jagran`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-02T04:50:42Z`,
+    updated_at: `2026-12-02T04:50:42Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/entertainment/box-office-ramayana-box-office-collection-day-27-ranbir-kapoor-yash-film-close-to-1100-crore-at-indian-box-office-40454801.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/27-ramayana-ramayana-box-office-collection-day-27-ranbir-kapoor-yash-f-2026.webp`,
+    image_alt: `27वें दिन Ramayana पर मेहरबान हुए बजरंग बली, मंगलवार को रणबीर कपूर की फिल्म के वीकडे कलेक्शन ने कर दिया 'खेल' - ramayana box office collection day 27 ranbir kapoor yash film close to 1100 crore at indian box office - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `नितेश तिवारी की फिल्म 'रामायण' ने बॉक्स ऑफिस पर 27 दिन पूरे कर लिए हैं। दुनियाभर में इसने 1854.85 करोड़ रुपये का कलेक्शन किया है।`,
+    content: `नितेश तिवारी की फिल्म 'रामायण' ने बॉक्स ऑफिस पर 27 दिन पूरे कर लिए हैं। दुनियाभर में इसने 1854.85 करोड़ रुपये का कलेक्शन किया है।
+
+बॉक्स ऑफिस पर 27वें दिन रामायण ने चौंकाया
+
+'रामायण' ने 27 दिनों में किया चमत्कार
+
+फिल्म का वर्ल्डवाइड कलेक्शन 1,854.85 करोड़ रुपये पहुंचा
+
+'रामायण' बनी दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म
+
+एंटरटेनमेंट डेस्क, नई दिल्ली। नितेश तिवारी निर्देशित फिल्म रामायण (Ramayana) को बॉक्स ऑफिस पर आज 27 दिन पूरे हो चुके हैं। फिल्म 5 नवंबर को दीवाली के मौके पर रिलीज हुई थी और तभी से लगातार अच्छा प्रदर्शन कर रही है।
+
+चौथे हफ्ते की कमाई की बात करें तो एक तरफ जहां 25वें दिन वीकेंड तक रामायण ने 17.50 करोड़ रुपये का कलेक्शन किया। वहीं वीकडे पर कमाई में खास गिरावट देखने को मिली। रामायण ने 26वें दिन यानी सोमवार को सिर्फ 5.45 करोड़ रुपये कमाए।
+
+### कितना रहा फिल्म का 27वें दिन का कलेक्शन?
+
+वहीं 27वें दिन मंगलवार के भी लाइव अपडेट्स सामने आ गए हैं। रामायण ने 27वें दिन 4.34 करोड़ रुपये का कलेक्शन अभी तक कर लिया है। इस हिसाब से रामायण का चौथा हफ्ता 50.39 करोड़ रुपये और पांचवा हफ्ता 59.97 करोड़ रुपये के साथ खत्म हुआ।
+
+27 दिनों में रामायण ने अभी तक 1042.49 करोड़ रुपये का कलेक्शन कर लिया है जबकि इसकी ग्राॉस कमाई 1244.97 करोड़ रुपये हो गई है। वहीं दुनियाभर में रामायण ने अपनी कमाई से सभी को चौंका दिया है। ओवरसीज 615 करोड़ रुपये के कलेक्शन के साथ रामायण ने 26 दिनों में वर्ल्डवाइड 1,854.85 करोड़ रुपये का कलेक्शन कर लिया है।
+
+### दुनियाभर में शानदार कमाई कर रही फिल्म
+
+हाल ही में, 'रामायण पार्ट 1' ने वर्ल्डवाइड बॉक्स ऑफिस पर एक और बड़ा मुकाम हासिल किया है। सैकनिल्क (Sacnilk) के अनुसार, 'रामायण' ने 'धुरंधर 2' को पीछे छोड़ दिया है, जिसने दुनिया भर में 1,813.39 करोड़ रुपये की कमाई की थी।
+
+अब यह दुनिया भर में सबसे ज्यादा कमाई करने वाली दूसरी भारतीय फिल्म बन गई है। आमिर खान की फिल्म 'दंगल' 2,070 करोड़ रुपये की वर्ल्डवाइड कमाई के साथ इस लिस्ट में सबसे ऊपर बनी हुई है।
+
+नमित मल्होत्रा के प्राइम फोकस स्टूडियो और यश के मॉन्स्टर माइंड क्रिएशन्स द्वारा निर्मित, रामायण में साईं पल्लवी, रवि दुबे, काजल अग्रवाल, रकुल प्रीत सिंह, विवेक ओबेरॉय, कुणाल कपूर, आदिनाथ कोठारे, अरुण गोविल, इंदिरा कृष्णन और लारा दत्ता भी शामिल हैं।
+
+यह भी पढ़ें- Ramayana 3 को लेकर खत्म हुआ सस्पेंस, सामने आ गया मेगा फ्रेंचाइजी पर मेकर्स का प्लान?
+
+यह भी पढ़ें- ग्लोबल बॉक्स ऑफिस के 'राजा-राम' बने रणबीर कपूर, 26वें दिन नहीं रुका Ramayana की बंपर कमाई का रथ
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/entertainment/box-office-ramayana-box-office-collection-day-27-ranbir-kapoor-yash-film-close-to-1100-crore-at-indian-box-office-40454801.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `27वें दिन Ramayana पर मेहरबान हुए बजरंग बली, मंगलवार को रणबीर कपूर की फिल्म के वीकडे कलेक्शन ने कर दिया 'खेल' - ramayana box office collection day 27 ranbir kapoor yash film close to 1100 crore at indian box office - Jagran`,
+    summary_hi: `नितेश तिवारी की फिल्म 'रामायण' ने बॉक्स ऑफिस पर 27 दिन पूरे कर लिए हैं। दुनियाभर में इसने 1854.85 करोड़ रुपये का कलेक्शन किया है।`,
+    content_hi: `नितेश तिवारी की फिल्म 'रामायण' ने बॉक्स ऑफिस पर 27 दिन पूरे कर लिए हैं। दुनियाभर में इसने 1854.85 करोड़ रुपये का कलेक्शन किया है।
+
+बॉक्स ऑफिस पर 27वें दिन रामायण ने चौंकाया
+
+'रामायण' ने 27 दिनों में किया चमत्कार
+
+फिल्म का वर्ल्डवाइड कलेक्शन 1,854.85 करोड़ रुपये पहुंचा
+
+'रामायण' बनी दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म
+
+एंटरटेनमेंट डेस्क, नई दिल्ली। नितेश तिवारी निर्देशित फिल्म रामायण (Ramayana) को बॉक्स ऑफिस पर आज 27 दिन पूरे हो चुके हैं। फिल्म 5 नवंबर को दीवाली के मौके पर रिलीज हुई थी और तभी से लगातार अच्छा प्रदर्शन कर रही है।
+
+चौथे हफ्ते की कमाई की बात करें तो एक तरफ जहां 25वें दिन वीकेंड तक रामायण ने 17.50 करोड़ रुपये का कलेक्शन किया। वहीं वीकडे पर कमाई में खास गिरावट देखने को मिली। रामायण ने 26वें दिन यानी सोमवार को सिर्फ 5.45 करोड़ रुपये कमाए।
+
+### कितना रहा फिल्म का 27वें दिन का कलेक्शन?
+
+वहीं 27वें दिन मंगलवार के भी लाइव अपडेट्स सामने आ गए हैं। रामायण ने 27वें दिन 4.34 करोड़ रुपये का कलेक्शन अभी तक कर लिया है। इस हिसाब से रामायण का चौथा हफ्ता 50.39 करोड़ रुपये और पांचवा हफ्ता 59.97 करोड़ रुपये के साथ खत्म हुआ।
+
+27 दिनों में रामायण ने अभी तक 1042.49 करोड़ रुपये का कलेक्शन कर लिया है जबकि इसकी ग्राॉस कमाई 1244.97 करोड़ रुपये हो गई है। वहीं दुनियाभर में रामायण ने अपनी कमाई से सभी को चौंका दिया है। ओवरसीज 615 करोड़ रुपये के कलेक्शन के साथ रामायण ने 26 दिनों में वर्ल्डवाइड 1,854.85 करोड़ रुपये का कलेक्शन कर लिया है।
+
+### दुनियाभर में शानदार कमाई कर रही फिल्म
+
+हाल ही में, 'रामायण पार्ट 1' ने वर्ल्डवाइड बॉक्स ऑफिस पर एक और बड़ा मुकाम हासिल किया है। सैकनिल्क (Sacnilk) के अनुसार, 'रामायण' ने 'धुरंधर 2' को पीछे छोड़ दिया है, जिसने दुनिया भर में 1,813.39 करोड़ रुपये की कमाई की थी।
+
+अब यह दुनिया भर में सबसे ज्यादा कमाई करने वाली दूसरी भारतीय फिल्म बन गई है। आमिर खान की फिल्म 'दंगल' 2,070 करोड़ रुपये की वर्ल्डवाइड कमाई के साथ इस लिस्ट में सबसे ऊपर बनी हुई है।
+
+नमित मल्होत्रा के प्राइम फोकस स्टूडियो और यश के मॉन्स्टर माइंड क्रिएशन्स द्वारा निर्मित, रामायण में साईं पल्लवी, रवि दुबे, काजल अग्रवाल, रकुल प्रीत सिंह, विवेक ओबेरॉय, कुणाल कपूर, आदिनाथ कोठारे, अरुण गोविल, इंदिरा कृष्णन और लारा दत्ता भी शामिल हैं।
+
+यह भी पढ़ें- Ramayana 3 को लेकर खत्म हुआ सस्पेंस, सामने आ गया मेगा फ्रेंचाइजी पर मेकर्स का प्लान?
+
+यह भी पढ़ें- ग्लोबल बॉक्स ऑफिस के 'राजा-राम' बने रणबीर कपूर, 26वें दिन नहीं रुका Ramayana की बंपर कमाई का रथ
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/entertainment/box-office-ramayana-box-office-collection-day-27-ranbir-kapoor-yash-film-close-to-1100-crore-at-indian-box-office-40454801.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक 27वें दिन Ramayana पर मेहरबान हुए बजरंग बली, मंगलवार को रणबीर कपूर की फिल्म के वीकडे कलेक्शन ने कर दिया 'खेल' - ramayana box office collection day 27 ranbir kapoor yash film close to 1100 crore at indian box office - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+{
     id: 434,
     title: `Pakistan players to feature in ILT20 after PCB, Emirates agree strategic partnership`,
     slug: `pakistan-players-to-feature-in-ilt20-after-pcb-emirates-agree-str-2026`,
