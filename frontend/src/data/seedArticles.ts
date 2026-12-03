@@ -40,7 +40,1865 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 470,
+    title: `Mandhana eyes 'lot more role clarity' and 'accountability' in T20Is ahead of CT'27`,
+    slug: `mandhana-eyes-lot-more-role-clarity-and-accountability-in-t20is-a-2026`,
+    original_title: `Mandhana eyes 'lot more role clarity' and 'accountability' in T20Is ahead of CT'27`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:29Z`,
+    updated_at: `2026-12-03T04:06:29Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565517.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Mandhana eyes 'lot more role clarity' and 'accountability' in T20Is ahead of CT'27`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The Indian team has "spoken a lot" in the last two months about turning their T20 fortunes around in big tournaments, the India captain said`,
+    content: `The Indian team has "spoken a lot" in the last two months about turning their T20 fortunes around in big tournaments, the India captain said
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565517.html?ex_cid=OTC-RSS)`,
+    title_en: `Mandhana eyes 'lot more role clarity' and 'accountability' in T20Is ahead of CT'27`,
+    summary_en: `The Indian team has "spoken a lot" in the last two months about turning their T20 fortunes around in big tournaments, the India captain said`,
+    content_en: `The Indian team has "spoken a lot" in the last two months about turning their T20 fortunes around in big tournaments, the India captain said
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565517.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-470`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Session Break`,
+    score_verified_at: `2026-12-03 09:36:29 IST`,
+    detected_at: `2026-12-03T04:06:28Z`,
+    verified_at: `2026-12-03T04:06:29Z`,
+    approved_at: `2026-12-03T04:06:29Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Mandhana eyes 'lot more role clarity' and 'accountability' in T20Is ahead of CT'27.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 471,
+    title: `'Hope I've led the country well': Marsh reflects on tough challenge`,
+    slug: `hope-ive-led-the-country-well-marsh-reflects-on-tough-challenge-2026`,
+    original_title: `'Hope I've led the country well': Marsh reflects on tough challenge`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:29Z`,
+    updated_at: `2026-12-03T04:06:29Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565519.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `'Hope I've led the country well': Marsh reflects on tough challenge`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Australia's T20I captain, who made back-to-back centuries against England, was still unsure whether he would take part in the 2018 forum`,
+    content: `Australia's T20I captain, who made back-to-back centuries against England, was still unsure whether he would take part in the 2018 forum
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565519.html?ex_cid=OTC-RSS)`,
+    title_en: `'Hope I've led the country well': Marsh reflects on tough challenge`,
+    summary_en: `Australia's T20I captain, who made back-to-back centuries against England, was still unsure whether he would take part in the 2018 forum`,
+    content_en: `Australia's T20I captain, who made back-to-back centuries against England, was still unsure whether he would take part in the 2018 forum
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565519.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-australia-vs-england-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-03 09:36:29 IST`,
+    detected_at: `2026-12-03T04:06:28Z`,
+    verified_at: `2026-12-03T04:06:29Z`,
+    approved_at: `2026-12-03T04:06:29Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding 'Hope I've led the country well': Marsh reflects on tough challenge.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 454,
+    title: `Former ICMR Director General Dr Sriram Prasad Tripathy passes away - Medical Dialogues`,
+    slug: `former-icmr-director-general-dr-sriram-prasad-tripathy-passes-away-med-2026`,
+    original_title: `Former ICMR Director General Dr Sriram Prasad Tripathy passes away - Medical Dialogues`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:05:39Z`,
+    updated_at: `2026-12-03T04:05:39Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://medicaldialogues.in/amp/news/health/doctors/former-icmr-director-general-dr-sriram-prasad-tripathy-passes-away-184391`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/former-icmr-director-general-dr-sriram-prasad-tripathy-passes-away-med-2026.jpg`,
+    image_alt: `Former ICMR Director General Dr Sriram Prasad Tripathy passes away - Medical Dialogues`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `New Delhi: Dr Sriram Prasad Tripathy, an eminent medical scientist and distinguished former Director General of the Indian Council of Medical Research (ICMR), has passed away, prompting tributes from the medical research fraternity for his `,
+    content: `New Delhi: Dr Sriram Prasad Tripathy, an eminent medical scientist and distinguished former Director General of the Indian Council of Medical Research (ICMR), has passed away, prompting tributes from the medical research fraternity for his significant contributions. Dr. Tripathy made exemplary contributions to the advancement of biomedical research and public health in India.
+
+An outstanding academician, he began his distinguished career at SCB Medical College, Cuttack, and went on to hold several key scientific and administrative positions. He was appointed Director General of ICMR in 1991 and served in the position until 1994. Also Read:Renowned general surgeon Dr C Rajesh Ballal passes away in MangaluruDuring his career, he made pioneering contributions to tuberculosis and HIV research and also played a key role in the evolution of the Tuberculosis Chemotherapy Centre into the Tuberculosis Research Centre, now known as the National Institute for Research in Tuberculosis (NIRT).His tenure at ICMR was also marked by the historic first detection of HIV in India, an important milestone in the country's medical research and public health journey.
+
+In a Facebook post, ICMR described Dr Tripathy as an outstanding academician whose scientific vision and exemplary service had left a lasting mark on the country's research ecosystem.The council said his contributions would continue to inspire the scientific and medical fraternity.
+
+It also extended its heartfelt condolences to his family, colleagues and the wider scientific community, stating that his contributions to Indian medical science would be remembered with deep respect and gratitude. Meanwhile, former WHO Chief Scientist Soumya Swaminathan paid tribute to Dr Tripathy in a recent post on X, recalling his long association with ICMR and his support for health research and young researchers.
+
+"Dr Tripathy led @icmr_nirt for over 20 years and the @ICMRDELHI HQ for many more. He was a great supporter of health research, and the students he trained have continued the tradition," she said. Also Read:Dr Raseswari Panigrahi, Renowned gynaecologist and Former Sambalpur MLA, passes away
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://medicaldialogues.in/amp/news/health/doctors/former-icmr-director-general-dr-sriram-prasad-tripathy-passes-away-184391)`,
+    title_en: `Former ICMR Director General Dr Sriram Prasad Tripathy passes away - Medical Dialogues`,
+    summary_en: `New Delhi: Dr Sriram Prasad Tripathy, an eminent medical scientist and distinguished former Director General of the Indian Council of Medical Research (ICMR), has passed away, prompting tributes from the medical research fraternity for his `,
+    content_en: `New Delhi: Dr Sriram Prasad Tripathy, an eminent medical scientist and distinguished former Director General of the Indian Council of Medical Research (ICMR), has passed away, prompting tributes from the medical research fraternity for his significant contributions. Dr. Tripathy made exemplary contributions to the advancement of biomedical research and public health in India.
+
+An outstanding academician, he began his distinguished career at SCB Medical College, Cuttack, and went on to hold several key scientific and administrative positions. He was appointed Director General of ICMR in 1991 and served in the position until 1994. Also Read:Renowned general surgeon Dr C Rajesh Ballal passes away in MangaluruDuring his career, he made pioneering contributions to tuberculosis and HIV research and also played a key role in the evolution of the Tuberculosis Chemotherapy Centre into the Tuberculosis Research Centre, now known as the National Institute for Research in Tuberculosis (NIRT).His tenure at ICMR was also marked by the historic first detection of HIV in India, an important milestone in the country's medical research and public health journey.
+
+In a Facebook post, ICMR described Dr Tripathy as an outstanding academician whose scientific vision and exemplary service had left a lasting mark on the country's research ecosystem.The council said his contributions would continue to inspire the scientific and medical fraternity.
+
+It also extended its heartfelt condolences to his family, colleagues and the wider scientific community, stating that his contributions to Indian medical science would be remembered with deep respect and gratitude. Meanwhile, former WHO Chief Scientist Soumya Swaminathan paid tribute to Dr Tripathy in a recent post on X, recalling his long association with ICMR and his support for health research and young researchers.
+
+"Dr Tripathy led @icmr_nirt for over 20 years and the @ICMRDELHI HQ for many more. He was a great supporter of health research, and the students he trained have continued the tradition," she said. Also Read:Dr Raseswari Panigrahi, Renowned gynaecologist and Former Sambalpur MLA, passes away
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://medicaldialogues.in/amp/news/health/doctors/former-icmr-director-general-dr-sriram-prasad-tripathy-passes-away-184391)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Former ICMR Director General Dr Sriram Prasad Tripathy passes away - Medical Dialogues.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 455,
+    title: `जरूरत की खबर- हरी मिर्च के 10 हेल्थ बेनिफिट्स: इम्यूनिटी बढ़ाए, पाचन सुधारे, न्यूट्रिशनिस्ट से जानें किन लो... - Dainik Bhaskar`,
+    slug: `10-dainik-bhaskar-2026`,
+    original_title: `जरूरत की खबर- हरी मिर्च के 10 हेल्थ बेनिफिट्स: इम्यूनिटी बढ़ाए, पाचन सुधारे, न्यूट्रिशनिस्ट से जानें किन लो... - Dainik Bhaskar`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:05:46Z`,
+    updated_at: `2026-12-03T04:05:46Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/lifestyle/news/green-chilli-health-benefits-nutritional-value-overdose-side-effects-immunity-139865958.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/10-dainik-bhaskar-2026.jpg`,
+    image_alt: `जरूरत की खबर- हरी मिर्च के 10 हेल्थ बेनिफिट्स: इम्यूनिटी बढ़ाए, पाचन सुधारे, न्यूट्रिशनिस्ट से जानें किन लो... - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `हरी मिर्च खाते ही अक्सर मुंह से ऐसे ही शब्द निकलते हैं। आज भारतीय खाने में इसका इस्तेमाल इतना कॉमन है कि इसके बिना खाने की थाली अधूरी लगती है। लेकिन क्या आप जानते हैं कि भारतीय खानपान का अहम हिस्सा बन चुकी मिर्च मूल रूप से भारत की नहीं है? `,
+    content: `हरी मिर्च खाते ही अक्सर मुंह से ऐसे ही शब्द निकलते हैं। आज भारतीय खाने में इसका इस्तेमाल इतना कॉमन है कि इसके बिना खाने की थाली अधूरी लगती है। लेकिन क्या आप जानते हैं कि भारतीय खानपान का अहम हिस्सा बन चुकी मिर्च मूल रूप से भारत की नहीं है? इसकी उत्पत्ति अमेरिका महाद्वीप में हुई थी। 16वीं शताब्दी में पुर्तगाली व्यापारियों के साथ यह भारत पहुंची और फिर हमारे भोजन में ऐसे घुल गई, जैसे पानी में नमक। हरी मिर्च सिर्फ खाने का स्वाद ही नहीं बढ़ाती, बल्कि कुछ जरूरी न्यूट्रिशन भी देती है।
+
+इसलिए आज 'जरूरत की खबर' में हरी मिर्च के हेल्थ बेनिफिट्स की बात करेंगे। साथ ही जानेंगे कि-
+
+एक्सपर्ट- डॉ. अनु अग्रवाल, सीनियर क्लीनिकल डाइटीशियन, फाउंडर- ‘वनडाइटटुडे’
+
+सवाल- हरी मिर्च में कौन-कौन से पोषक तत्व होते हैं?
+
+जवाब- हरी मिर्च में कई तरह के विटामिन, मिनरल्स और बायोएक्टिव कंपाउंड्स होते हैं। इसमें खासतौर पर विटामिन C अच्छी मात्रा में होता है। ग्राफिक में इसमें मौजूद सभी पोषक तत्व देखिए-
+
+सवाल- हरी मिर्च में तीखापन क्यों होता है?
+
+सवाल- क्या हरी मिर्च में लाल मिर्च से ज्यादा न्यूट्रिशन होता है?
+
+जवाब- दोनों में पोषक तत्वों की मात्रा अलग-अलग होती है। हरी मिर्च में विटामिन C ज्यादा होता है, जबकि पकी लाल मिर्च में बीटा-कैरोटीन और अन्य कैरोटिनॉयड्स ज्यादा होते हैं। इसलिए यह कहना सही नहीं होगा कि किसी एक में दूसरे से ज्यादा पोषक तत्व होते हैं।
+
+सवाल- हरी मिर्च के हेल्थ बेनिफिट्स क्या हैं?
+
+जवाब- इसमें मौजूद विटामिन C इम्यून सिस्टम को सपोर्ट करता है। वहीं, कैप्साइसिन शरीर में दर्द महसूस करने वाले रिसेप्टर्स को प्रभावित करता है। ग्राफिक में इसके सभी हेल्थ बेनिफिट्स देखिए-
+
+सवाल- रोज कितनी हरी मिर्च खाना सुरक्षित है? क्या इसकी कोई तय मात्रा है?
+
+जवाब- हरी मिर्च खाने की कोई निर्धारित मात्रा नहीं है। यह व्यक्ति की पाचन क्षमता, मिर्च के तीखेपन और हेल्थ पर निर्भर करती है। एक स्वस्थ व्यक्ति अपनी सहनशीलता के अनुसार सीमित मात्रा में हरी मिर्च खा सकता है।
+
+सवाल- हरी मिर्च कच्ची, पकाकर या भूनकर, कैसे खानी चाहिए?
+
+जवाब- हरी मिर्च कच्ची खाने से इसमें मौजूद विटामिन C ज्यादा मिलता है। इसे पॉइंटर्स से समझिए-
+
+कच्ची मिर्च खाना: इसमें विटामिन C की मात्रा अच्छी होती है।
+
+पकाकर खाना: ज्यादा देर तक पकाने से विटामिन C कम हो सकता है।
+
+भूनकर खाना: तेज आंच में देर तक भूनने से कुछ विटामिन नष्ट हो सकते हैं।
+
+तलकर खाना: ज्यादा तेल में तलने से अतिरिक्त फैट और कैलोरी बढ़ सकती है।
+
+सवाल- क्या हरी मिर्च के बीज भी खाने चाहिए?
+
+जवाब- हां, इनमें थोड़ी मात्रा में फाइबर और दूसरे पोषक तत्व होते हैं।
+
+सवाल- हरी मिर्च खाते हुए क्या गलतियां नहीं करनी चाहिए?
+
+जवाब- इसे खाने से पहले अच्छी तरह धोएं और अपनी सहनशीलता के अनुसार ही खाएं। इसके अलावा इन छोटी-छोटी गलतियों से बचें-
+
+सवाल- किन लोगों को हरी मिर्च कम खानी चाहिए या इससे परहेज करना चाहिए?
+
+जवाब- जिन लोगों को पहले से पेट या आंतों से जुड़ी समस्या है, उन्हें हरी मिर्च खाने में सावधानी रखनी चाहिए। इसका तीखापन कुछ लोगों के लक्षण बढ़ा सकता है।
+
+सवाल- ज्यादा हरी मिर्च खाने से क्या प्रॉब्लम्स हो सकती हैं?
+
+जवाब- जरूरत से ज्यादा खाने पर इसका तीखापन डाइजेस्टिव सिस्टम के अलग-अलग हिस्सों को प्रभावित करता है। ग्राफिक में देखिए ज्यादा मिर्च खाने से कौन-सी समस्याएं हो सकती हैं-
+
+सवाल- हरी मिर्च खरीदते हुए किन बातों का ध्यान रखें?
+
+जवाब- खरीदते समय इन बातों का ध्यान रखें-
+
+सवाल- हरी मिर्च को लंबे समय तक ताजा कैसे रखें?
+
+जवाब- हरी मिर्च में नमी ज्यादा होती है। इसलिए इसे सही तरीके से स्टोर न करने पर यह जल्दी खराब हो सकती है। इसे लंबे समय तक ताजा रखने के लिए इन बातों का ध्यान रखें-
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/lifestyle/news/green-chilli-health-benefits-nutritional-value-overdose-side-effects-immunity-139865958.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `जरूरत की खबर- हरी मिर्च के 10 हेल्थ बेनिफिट्स: इम्यूनिटी बढ़ाए, पाचन सुधारे, न्यूट्रिशनिस्ट से जानें किन लो... - Dainik Bhaskar`,
+    summary_hi: `हरी मिर्च खाते ही अक्सर मुंह से ऐसे ही शब्द निकलते हैं। आज भारतीय खाने में इसका इस्तेमाल इतना कॉमन है कि इसके बिना खाने की थाली अधूरी लगती है। लेकिन क्या आप जानते हैं कि भारतीय खानपान का अहम हिस्सा बन चुकी मिर्च मूल रूप से भारत की नहीं है? `,
+    content_hi: `हरी मिर्च खाते ही अक्सर मुंह से ऐसे ही शब्द निकलते हैं। आज भारतीय खाने में इसका इस्तेमाल इतना कॉमन है कि इसके बिना खाने की थाली अधूरी लगती है। लेकिन क्या आप जानते हैं कि भारतीय खानपान का अहम हिस्सा बन चुकी मिर्च मूल रूप से भारत की नहीं है? इसकी उत्पत्ति अमेरिका महाद्वीप में हुई थी। 16वीं शताब्दी में पुर्तगाली व्यापारियों के साथ यह भारत पहुंची और फिर हमारे भोजन में ऐसे घुल गई, जैसे पानी में नमक। हरी मिर्च सिर्फ खाने का स्वाद ही नहीं बढ़ाती, बल्कि कुछ जरूरी न्यूट्रिशन भी देती है।
+
+इसलिए आज 'जरूरत की खबर' में हरी मिर्च के हेल्थ बेनिफिट्स की बात करेंगे। साथ ही जानेंगे कि-
+
+एक्सपर्ट- डॉ. अनु अग्रवाल, सीनियर क्लीनिकल डाइटीशियन, फाउंडर- ‘वनडाइटटुडे’
+
+सवाल- हरी मिर्च में कौन-कौन से पोषक तत्व होते हैं?
+
+जवाब- हरी मिर्च में कई तरह के विटामिन, मिनरल्स और बायोएक्टिव कंपाउंड्स होते हैं। इसमें खासतौर पर विटामिन C अच्छी मात्रा में होता है। ग्राफिक में इसमें मौजूद सभी पोषक तत्व देखिए-
+
+सवाल- हरी मिर्च में तीखापन क्यों होता है?
+
+सवाल- क्या हरी मिर्च में लाल मिर्च से ज्यादा न्यूट्रिशन होता है?
+
+जवाब- दोनों में पोषक तत्वों की मात्रा अलग-अलग होती है। हरी मिर्च में विटामिन C ज्यादा होता है, जबकि पकी लाल मिर्च में बीटा-कैरोटीन और अन्य कैरोटिनॉयड्स ज्यादा होते हैं। इसलिए यह कहना सही नहीं होगा कि किसी एक में दूसरे से ज्यादा पोषक तत्व होते हैं।
+
+सवाल- हरी मिर्च के हेल्थ बेनिफिट्स क्या हैं?
+
+जवाब- इसमें मौजूद विटामिन C इम्यून सिस्टम को सपोर्ट करता है। वहीं, कैप्साइसिन शरीर में दर्द महसूस करने वाले रिसेप्टर्स को प्रभावित करता है। ग्राफिक में इसके सभी हेल्थ बेनिफिट्स देखिए-
+
+सवाल- रोज कितनी हरी मिर्च खाना सुरक्षित है? क्या इसकी कोई तय मात्रा है?
+
+जवाब- हरी मिर्च खाने की कोई निर्धारित मात्रा नहीं है। यह व्यक्ति की पाचन क्षमता, मिर्च के तीखेपन और हेल्थ पर निर्भर करती है। एक स्वस्थ व्यक्ति अपनी सहनशीलता के अनुसार सीमित मात्रा में हरी मिर्च खा सकता है।
+
+सवाल- हरी मिर्च कच्ची, पकाकर या भूनकर, कैसे खानी चाहिए?
+
+जवाब- हरी मिर्च कच्ची खाने से इसमें मौजूद विटामिन C ज्यादा मिलता है। इसे पॉइंटर्स से समझिए-
+
+कच्ची मिर्च खाना: इसमें विटामिन C की मात्रा अच्छी होती है।
+
+पकाकर खाना: ज्यादा देर तक पकाने से विटामिन C कम हो सकता है।
+
+भूनकर खाना: तेज आंच में देर तक भूनने से कुछ विटामिन नष्ट हो सकते हैं।
+
+तलकर खाना: ज्यादा तेल में तलने से अतिरिक्त फैट और कैलोरी बढ़ सकती है।
+
+सवाल- क्या हरी मिर्च के बीज भी खाने चाहिए?
+
+जवाब- हां, इनमें थोड़ी मात्रा में फाइबर और दूसरे पोषक तत्व होते हैं।
+
+सवाल- हरी मिर्च खाते हुए क्या गलतियां नहीं करनी चाहिए?
+
+जवाब- इसे खाने से पहले अच्छी तरह धोएं और अपनी सहनशीलता के अनुसार ही खाएं। इसके अलावा इन छोटी-छोटी गलतियों से बचें-
+
+सवाल- किन लोगों को हरी मिर्च कम खानी चाहिए या इससे परहेज करना चाहिए?
+
+जवाब- जिन लोगों को पहले से पेट या आंतों से जुड़ी समस्या है, उन्हें हरी मिर्च खाने में सावधानी रखनी चाहिए। इसका तीखापन कुछ लोगों के लक्षण बढ़ा सकता है।
+
+सवाल- ज्यादा हरी मिर्च खाने से क्या प्रॉब्लम्स हो सकती हैं?
+
+जवाब- जरूरत से ज्यादा खाने पर इसका तीखापन डाइजेस्टिव सिस्टम के अलग-अलग हिस्सों को प्रभावित करता है। ग्राफिक में देखिए ज्यादा मिर्च खाने से कौन-सी समस्याएं हो सकती हैं-
+
+सवाल- हरी मिर्च खरीदते हुए किन बातों का ध्यान रखें?
+
+जवाब- खरीदते समय इन बातों का ध्यान रखें-
+
+सवाल- हरी मिर्च को लंबे समय तक ताजा कैसे रखें?
+
+जवाब- हरी मिर्च में नमी ज्यादा होती है। इसलिए इसे सही तरीके से स्टोर न करने पर यह जल्दी खराब हो सकती है। इसे लंबे समय तक ताजा रखने के लिए इन बातों का ध्यान रखें-
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/lifestyle/news/green-chilli-health-benefits-nutritional-value-overdose-side-effects-immunity-139865958.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक जरूरत की खबर- हरी मिर्च के 10 हेल्थ बेनिफिट्स: इम्यूनिटी बढ़ाए, पाचन सुधारे, न्यूट्रिशनिस्ट से जानें किन लो... - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 456,
+    title: `Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi`,
+    slug: `some-of-our-friends-became-traitors-fight-against-delimitation-far-fro-2026`,
+    original_title: `Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:05:48Z`,
+    updated_at: `2026-12-03T04:05:48Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/some-of-our-friends-became-traitors-fight-against-delimitation-far-from-over-rahul-gandhi/article71769920.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/some-of-our-friends-became-traitors-fight-against-delimitation-far-fro-2026.jpg`,
+    image_alt: `Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `New Delhi A day after the Lok Sabha passed three Bills to operationalise the women’s reservation law following a fresh delimitation exercise, Leader of the Opposition in the Lok Sabha Rahul Gandhi told party MPs on Wednesday (December 2, 20`,
+    content: `New Delhi A day after the Lok Sabha passed three Bills to operationalise the women’s reservation law following a fresh delimitation exercise, Leader of the Opposition in the Lok Sabha Rahul Gandhi told party MPs on Wednesday (December 2, 2026) that some of “our friends became traitors”.
+
+Mr. Gandhi did not name any party or leader at the closed-door meeting but said the fight against the government over the issue of delimitation was far from over. He lauded the unity of his colleagues and urged them to remain fearless and not be rattled by any setback. Special Parliament session on delimitation LIVE updates https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece Congress deputy leader Gaurav Gogoi convened the meeting, which was attended by the party’s Lok Sabha members.
+
+Senior leaders, including general secretary (organisation) K.C. Venugopal and Chief Whip K.S. Suresh, also joined. “Modi was visibly anxious yesterday. He had to use thousands of crores of filthy stolen money to coerce votes. And yet Amit Shah with all his money and threats could not break a single Congress MP.
+
+There is a message in that for India,” Mr. Gandhi said in a post on X, sharing a video montage put out by the Maharashtra Congress that featured him at an earlier rally. Modi was visibly anxious yesterday. He had to use thousands of crores of filthy stolen money to coerce votes. And yet Amit Shah with all his money and threats could not break a single Congress MP.
+
+There is a message in that for India. https://t.co/hqO4xVjMUf&mdash; Rahul Gandhi (@RahulGandhi) December 2, 2026  The Congress has 98 MPs in the Lok Sabha, of whom 97 were present and voted against the Bills, while one MP, Prashant Padole from Maharashtra, remained stranded at the Nagpur airport after an accident on Tuesday morning.
+
+“For all those who habitually trash the Congress party, please note: 97 out of 97 Congress MPs stood unwavering. They voted to protect the Constitution of India and to shield democracy from the BJP’s devious designs despite all manner of pressures, bribes and threats,” Priyanka Gandhi Vadra said in a post on X, adding, “Every Congressman and woman should be proud.
+
+We will fight on!” The public praise of party MPs in the face of alleged pressure from the government is significant, as Congress leaders also conveyed a message to constituents of the INDIA bloc, including the Rashtriya Janata Dal (RJD), whose MP Misa Bharti, daughter of party chief Lalu Prasad, is alleged to have cross-voted.
+
+Not drawing boundaries of constituencies today, only laying down legal framework: Nirmala Sitharaman Not drawing boundaries of constituencies today, only laying down legal framework: Nirmala Sitharaman Union Finance Minister says the members who alleged gerrymandering in Assam should appreciate the complexities involved in the exercise Not drawing boundaries of constituencies today, only laying down legal framework: Nirmala Sitharaman storyline 1 Though Ms.
+
+Vadra did not name any party, she claimed that many leaders had spoken about pressure from the government. “I was talking to leaders of various parties for the last two days. The manner in which money was distributed, pressure deployed, people even cried before me… But not one of our MPs budged from their position and stood resolutely to save the country and its Constitution.
+
+The whole country should note who is fighting,” she said. At the meeting, Mr. Venugopal said Tuesday’s (December 1, 2026) developments would push the party towards a new beginning and assured his colleagues that it had nothing to worry about delimitation. He said the party had won in Kerala after a similar exercise earlier and had recently won local body polls in Rajasthan.
+
+Modi was visibly anxious yesterday. He had to use thousands of crores of filthy stolen money to coerce votes. And yet Amit Shah with all his money and threats could not break a single Congress MP. There is a message in that for India. https://t.co/hqO4xVjMUf&mdash; Rahul Gandhi (@RahulGandhi) December 2, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/some-of-our-friends-became-traitors-fight-against-delimitation-far-from-over-rahul-gandhi/article71769920.ece)`,
+    title_en: `Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi`,
+    summary_en: `New Delhi A day after the Lok Sabha passed three Bills to operationalise the women’s reservation law following a fresh delimitation exercise, Leader of the Opposition in the Lok Sabha Rahul Gandhi told party MPs on Wednesday (December 2, 20`,
+    content_en: `New Delhi A day after the Lok Sabha passed three Bills to operationalise the women’s reservation law following a fresh delimitation exercise, Leader of the Opposition in the Lok Sabha Rahul Gandhi told party MPs on Wednesday (December 2, 2026) that some of “our friends became traitors”.
+
+Mr. Gandhi did not name any party or leader at the closed-door meeting but said the fight against the government over the issue of delimitation was far from over. He lauded the unity of his colleagues and urged them to remain fearless and not be rattled by any setback. Special Parliament session on delimitation LIVE updates https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece Congress deputy leader Gaurav Gogoi convened the meeting, which was attended by the party’s Lok Sabha members.
+
+Senior leaders, including general secretary (organisation) K.C. Venugopal and Chief Whip K.S. Suresh, also joined. “Modi was visibly anxious yesterday. He had to use thousands of crores of filthy stolen money to coerce votes. And yet Amit Shah with all his money and threats could not break a single Congress MP.
+
+There is a message in that for India,” Mr. Gandhi said in a post on X, sharing a video montage put out by the Maharashtra Congress that featured him at an earlier rally. Modi was visibly anxious yesterday. He had to use thousands of crores of filthy stolen money to coerce votes. And yet Amit Shah with all his money and threats could not break a single Congress MP.
+
+There is a message in that for India. https://t.co/hqO4xVjMUf&mdash; Rahul Gandhi (@RahulGandhi) December 2, 2026  The Congress has 98 MPs in the Lok Sabha, of whom 97 were present and voted against the Bills, while one MP, Prashant Padole from Maharashtra, remained stranded at the Nagpur airport after an accident on Tuesday morning.
+
+“For all those who habitually trash the Congress party, please note: 97 out of 97 Congress MPs stood unwavering. They voted to protect the Constitution of India and to shield democracy from the BJP’s devious designs despite all manner of pressures, bribes and threats,” Priyanka Gandhi Vadra said in a post on X, adding, “Every Congressman and woman should be proud.
+
+We will fight on!” The public praise of party MPs in the face of alleged pressure from the government is significant, as Congress leaders also conveyed a message to constituents of the INDIA bloc, including the Rashtriya Janata Dal (RJD), whose MP Misa Bharti, daughter of party chief Lalu Prasad, is alleged to have cross-voted.
+
+Not drawing boundaries of constituencies today, only laying down legal framework: Nirmala Sitharaman Not drawing boundaries of constituencies today, only laying down legal framework: Nirmala Sitharaman Union Finance Minister says the members who alleged gerrymandering in Assam should appreciate the complexities involved in the exercise Not drawing boundaries of constituencies today, only laying down legal framework: Nirmala Sitharaman storyline 1 Though Ms.
+
+Vadra did not name any party, she claimed that many leaders had spoken about pressure from the government. “I was talking to leaders of various parties for the last two days. The manner in which money was distributed, pressure deployed, people even cried before me… But not one of our MPs budged from their position and stood resolutely to save the country and its Constitution.
+
+The whole country should note who is fighting,” she said. At the meeting, Mr. Venugopal said Tuesday’s (December 1, 2026) developments would push the party towards a new beginning and assured his colleagues that it had nothing to worry about delimitation. He said the party had won in Kerala after a similar exercise earlier and had recently won local body polls in Rajasthan.
+
+Modi was visibly anxious yesterday. He had to use thousands of crores of filthy stolen money to coerce votes. And yet Amit Shah with all his money and threats could not break a single Congress MP. There is a message in that for India. https://t.co/hqO4xVjMUf&mdash; Rahul Gandhi (@RahulGandhi) December 2, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/some-of-our-friends-became-traitors-fight-against-delimitation-far-from-over-rahul-gandhi/article71769920.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 457,
+    title: `परिसीमन बिल पास होना जिन सांसदों की गैरहाज़िरी की वजह से हुआ 'आसान'`,
+    slug: `politics-breaking-report-79194-457-2026`,
+    original_title: `परिसीमन बिल पास होना जिन सांसदों की गैरहाज़िरी की वजह से हुआ 'आसान'`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:05:49Z`,
+    updated_at: `2026-12-03T04:05:49Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqevr818xm94o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-79194-457-2026.jpg`,
+    image_alt: `परिसीमन बिल पास होना जिन सांसदों की गैरहाज़िरी की वजह से हुआ 'आसान'`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `मंगलवार को परिसीमन और महिला आरक्षण से जुड़े 132वें संविधान संशोधन विधेयक पर वोटिंग हुई. इस वोटिंग में विपक्षी गठबंधन के कई सांसदों पर क्रॉस वोटिंग के आरोप लगे हैं.`,
+    content: `मंगलवार को परिसीमन और महिला आरक्षण से जुड़े 132वें संविधान संशोधन विधेयक पर वोटिंग हुई. इस वोटिंग में विपक्षी गठबंधन के कई सांसदों पर क्रॉस वोटिंग के आरोप लगे हैं.
+
+ममता बनर्जी की टीएमसी, समाजवादी पार्टी, आम आदमी पार्टी ने अपने सांसदों के क्रॉस वोटिंग के आरोप लगाए और उन पर कार्रवाई की बात कही है.
+
+जबकि कांग्रेस ने अपने एक सांसद प्रशांत पडोले को नागपुर हवाई अड्डे पर रोके जाने का आरोप लगाया. समाजवादी पार्टी ने भी अपने एक सांसद को ग़ाज़ियाबाद में रोके जाने का आरोप लगाया.
+
+कांग्रेस ने सरकार पर सांसदों के बड़े पैमाने पर ख़रीद फ़रोख़्त करने और डराने धमकाने का आरोप लगाया.
+
+जिस समय संसद में संविधान संशोधन विधेयक पर चर्चा चल रही थी उसी दौरान बीजेपी के सांसद और कलकत्ता हाई कोर्ट के पूर्व जज अभिजीत गंगोपाध्याय की तबीयत बिगड़ गई और बाद में इलाज के दौरान उनका निधन हो गया.
+
+टीएमसी सांसद महुआ मोइत्रा के अनुसार, मतदान के दौरान सदन में 529 सांसद मौजूद थे और विपक्ष की ओर से 'नो' पर 166 वोट पड़े.
+
+दिनभर की बहस के बाद लोकसभा ने संविधान संशोधन विधेयक पास कर दिया. इसके पक्ष में 363 वोट पड़े जबकि विधेयक पारित होने के लिए कम से कम 353 का समर्थन ज़रूरी था.
+
+वरिष्ठ पत्रकार राजदीप सरदेसाई के अनुसार , मतदान में लगभग 7 सांसद अनुपस्थित थे, जिनमें कांग्रेस, सपा, टीएमसी के सांसद शामिल हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+ममता बनर्जी के दो सांसद अनुपस्थित थे, यह बात पार्टी के ही नेता अभिषेक बनर्जी ने खुद स्वीकार की है.
+
+पार्टी सांसद महुआ मोइत्रा ने दो सांसदों पर 'विश्वासघात' के आरोप लगाए जिनमें एक कीर्ति आज़ाद का नाम लिया, जिन्होंने बाद में स्वीकार किया कि पार्टी व्हिप से उलट जाकर उन्होंने बिल का समर्थन किया था.
+
+महुआ मोइत्रा ने कहा कि पार्टी की एक अन्य सांसद साजिदा अहमद बीमार होने का हवाला देकर वोटिंग से अनुपस्थित रहीं. मोइत्रा ने उन पर विश्वासघात का आरोप लगाया.
+
+पार्टी के सांसद शत्रुघ्न सिन्हा भी वोटिंग के दौरान मौजूद नहीं थी. टीएमसी नेता अभिषेक बनर्जी ने कहा , "हमारे सांसद शत्रुघ्न सिन्हा बीमार हैं और अस्पताल में भर्ती हैं."
+
+समाजवादी पार्टी के अध्यक्ष अखिलेश यादव ने वोटिंग के बाद संसद से बाहर पत्रकारों से बात करते हुए संकेत दिया कि उनकी पार्टी के दो सांसद पार्टी के रुख़ से विपरीत चले गए.
+
+हालांकि उन्होंने बाद में बस इतना कहा, "हमने तो दो खोए."
+
+समाजवादी पार्टी के सांसद आनंद भदौरिया ने कहा , "हमें इस बात से निराशा है कि हमारी पार्टी के दो सदस्य अनुपस्थित रहे. उनमें से एक हमारे बहुत करीबी थे. शायद उनकी कोई मजबूरी रही होगी."
+
+स्थानीय मीडिया में अटकलें लगाई जा रही हैं कि वोटिंग के दौरान कथित रूप से रहस्यमय ढंग से 'ग़ायब' हुए समाजवादी पार्टी के सांसद राम भुवाल निषाद थे. हालांकि इसकी स्वतंत्र पुष्टि नहीं हो पाई है.
+
+अखिलेश यादव ने चर्चा के दौरान भी अपने एक सासंद के मिसिंग होने का मुद्दा स्पीकर के सामने उठाया था.
+
+पूर्णिया के निर्दलीय सांसद पप्पू यादव ने भी दावा किया कि 'सपा के दो सांसदों ने पाला बदल लिया.'
+
+हैदराबाद के सांसद असदुद्दीन ओवैसी ने सदन में चर्चा के दौरान ही घोषणा कर दी थी कि वो मतदान में ग़ैरहाज़िर रहेंगे और उन्होंने किसी को वोट नहीं दिया.
+
+### कांग्रेस सांसद प्रशांत पडोले का एक्सिडेंट और विवाद
+
+भंडारा-गोंडिया सांसद प्रशांत पडोले मंगलवार को संसद में मतदान करने के लिए नागपुर से दिल्ली आ रहे थे. कथित तौर पर एयरपोर्ट जाते वक़्त उनकी कार का एक्सिडेंट हो गया.
+
+उसके बाद उन्हें अस्पताल में भर्ती कराया गया. कांग्रेस ने आरोप लगाया कि पडोले को अस्पताल में रोका गया और फिर नागपुर एयरपोर्ट में भी उन्हें रोक कर रखा गया.
+
+राहुल गांधी ने एक्स पर लिखा , "हमारे भंडारा-गोंदिया के सांसद डॉ. प्रशांत पडोले को गृह मंत्री अमित शाह के कहने पर नागपुर एयरपोर्ट के रनवे पर दो घंटे से अधिक समय तक बंधक बनाकर रखा गया है. यह माननीय सुप्रीम कोर्ट के आदेश की खुली अवमानना है."
+
+दिल्ली पहुंचने पर प्रशांत पडोले ने कहा , "सरकार ने तानाशाही का रास्ता अपना लिया है. आज लोकतंत्र और संविधान की हत्या कर दी गई है... हम चार घंटे तक नागपुर एयरपोर्ट पर फंसे रहे."
+
+वरिष्ठ पत्रकार राजदीप सरदेसाई ने कहा कि सदन में कुल मौजूदा सदस्यों की संख्या 540 है. इनमें 530 ने सदन में बिल पर हुई बहस में हिस्सा लिया. एक सांसद असदुद्दीन ओवैसी ने मतदान में हिस्सा नहीं लिया.
+
+सरदेसाई ने एक्स पर लिखा, "टीएमसी सांसद कल्याण बनर्जी निलंबित हैं. सांसद अमृतपाल सिंह जेल में हैं. सांसद अभिजीत गंगोपाध्याय का आज सुबह निधन हो गया."
+
+"ख़बरों के मुताबिक़, 9-10 सांसदों ने क्रॉस वोटिंग की है. कुल मिलाकर, अप्रैल में वोटों का आंकड़ा 298 बनाम 230 था. छह महीने बाद यह बदलकर 363 बनाम 166 हो गया है. 2 पार्टियों में टूट हुई (टीएमसी और शिवसेना यूबीटी). 2 पार्टियों ने पाला बदला (एनसीपी (शरद पवार) और डीएमके)."
+
+विधेयक पास होने के बाद प्रधानमंत्री नरेंद्र मोदी ने एक्स पर एक वीडियो संदेश में देश की महिलाओं को बधाई देते हुए कहा कि पिछले 30-40 साल से यह विषय राजनीति के गलियारों में विवाद का मुद्दा रहा है. आज लोकसभा ने पूरी शक्ति के साथ इसका समर्थन किया है.
+
+उन्होंने उम्मीद जताई कि राज्यसभा में भी इस विधेयक को उतनी ही ताकत के साथ समर्थन मिलेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqevr818xm94o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल पास होना जिन सांसदों की गैरहाज़िरी की वजह से हुआ 'आसान'`,
+    summary_hi: `मंगलवार को परिसीमन और महिला आरक्षण से जुड़े 132वें संविधान संशोधन विधेयक पर वोटिंग हुई. इस वोटिंग में विपक्षी गठबंधन के कई सांसदों पर क्रॉस वोटिंग के आरोप लगे हैं.`,
+    content_hi: `मंगलवार को परिसीमन और महिला आरक्षण से जुड़े 132वें संविधान संशोधन विधेयक पर वोटिंग हुई. इस वोटिंग में विपक्षी गठबंधन के कई सांसदों पर क्रॉस वोटिंग के आरोप लगे हैं.
+
+ममता बनर्जी की टीएमसी, समाजवादी पार्टी, आम आदमी पार्टी ने अपने सांसदों के क्रॉस वोटिंग के आरोप लगाए और उन पर कार्रवाई की बात कही है.
+
+जबकि कांग्रेस ने अपने एक सांसद प्रशांत पडोले को नागपुर हवाई अड्डे पर रोके जाने का आरोप लगाया. समाजवादी पार्टी ने भी अपने एक सांसद को ग़ाज़ियाबाद में रोके जाने का आरोप लगाया.
+
+कांग्रेस ने सरकार पर सांसदों के बड़े पैमाने पर ख़रीद फ़रोख़्त करने और डराने धमकाने का आरोप लगाया.
+
+जिस समय संसद में संविधान संशोधन विधेयक पर चर्चा चल रही थी उसी दौरान बीजेपी के सांसद और कलकत्ता हाई कोर्ट के पूर्व जज अभिजीत गंगोपाध्याय की तबीयत बिगड़ गई और बाद में इलाज के दौरान उनका निधन हो गया.
+
+टीएमसी सांसद महुआ मोइत्रा के अनुसार, मतदान के दौरान सदन में 529 सांसद मौजूद थे और विपक्ष की ओर से 'नो' पर 166 वोट पड़े.
+
+दिनभर की बहस के बाद लोकसभा ने संविधान संशोधन विधेयक पास कर दिया. इसके पक्ष में 363 वोट पड़े जबकि विधेयक पारित होने के लिए कम से कम 353 का समर्थन ज़रूरी था.
+
+वरिष्ठ पत्रकार राजदीप सरदेसाई के अनुसार , मतदान में लगभग 7 सांसद अनुपस्थित थे, जिनमें कांग्रेस, सपा, टीएमसी के सांसद शामिल हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+ममता बनर्जी के दो सांसद अनुपस्थित थे, यह बात पार्टी के ही नेता अभिषेक बनर्जी ने खुद स्वीकार की है.
+
+पार्टी सांसद महुआ मोइत्रा ने दो सांसदों पर 'विश्वासघात' के आरोप लगाए जिनमें एक कीर्ति आज़ाद का नाम लिया, जिन्होंने बाद में स्वीकार किया कि पार्टी व्हिप से उलट जाकर उन्होंने बिल का समर्थन किया था.
+
+महुआ मोइत्रा ने कहा कि पार्टी की एक अन्य सांसद साजिदा अहमद बीमार होने का हवाला देकर वोटिंग से अनुपस्थित रहीं. मोइत्रा ने उन पर विश्वासघात का आरोप लगाया.
+
+पार्टी के सांसद शत्रुघ्न सिन्हा भी वोटिंग के दौरान मौजूद नहीं थी. टीएमसी नेता अभिषेक बनर्जी ने कहा , "हमारे सांसद शत्रुघ्न सिन्हा बीमार हैं और अस्पताल में भर्ती हैं."
+
+समाजवादी पार्टी के अध्यक्ष अखिलेश यादव ने वोटिंग के बाद संसद से बाहर पत्रकारों से बात करते हुए संकेत दिया कि उनकी पार्टी के दो सांसद पार्टी के रुख़ से विपरीत चले गए.
+
+हालांकि उन्होंने बाद में बस इतना कहा, "हमने तो दो खोए."
+
+समाजवादी पार्टी के सांसद आनंद भदौरिया ने कहा , "हमें इस बात से निराशा है कि हमारी पार्टी के दो सदस्य अनुपस्थित रहे. उनमें से एक हमारे बहुत करीबी थे. शायद उनकी कोई मजबूरी रही होगी."
+
+स्थानीय मीडिया में अटकलें लगाई जा रही हैं कि वोटिंग के दौरान कथित रूप से रहस्यमय ढंग से 'ग़ायब' हुए समाजवादी पार्टी के सांसद राम भुवाल निषाद थे. हालांकि इसकी स्वतंत्र पुष्टि नहीं हो पाई है.
+
+अखिलेश यादव ने चर्चा के दौरान भी अपने एक सासंद के मिसिंग होने का मुद्दा स्पीकर के सामने उठाया था.
+
+पूर्णिया के निर्दलीय सांसद पप्पू यादव ने भी दावा किया कि 'सपा के दो सांसदों ने पाला बदल लिया.'
+
+हैदराबाद के सांसद असदुद्दीन ओवैसी ने सदन में चर्चा के दौरान ही घोषणा कर दी थी कि वो मतदान में ग़ैरहाज़िर रहेंगे और उन्होंने किसी को वोट नहीं दिया.
+
+### कांग्रेस सांसद प्रशांत पडोले का एक्सिडेंट और विवाद
+
+भंडारा-गोंडिया सांसद प्रशांत पडोले मंगलवार को संसद में मतदान करने के लिए नागपुर से दिल्ली आ रहे थे. कथित तौर पर एयरपोर्ट जाते वक़्त उनकी कार का एक्सिडेंट हो गया.
+
+उसके बाद उन्हें अस्पताल में भर्ती कराया गया. कांग्रेस ने आरोप लगाया कि पडोले को अस्पताल में रोका गया और फिर नागपुर एयरपोर्ट में भी उन्हें रोक कर रखा गया.
+
+राहुल गांधी ने एक्स पर लिखा , "हमारे भंडारा-गोंदिया के सांसद डॉ. प्रशांत पडोले को गृह मंत्री अमित शाह के कहने पर नागपुर एयरपोर्ट के रनवे पर दो घंटे से अधिक समय तक बंधक बनाकर रखा गया है. यह माननीय सुप्रीम कोर्ट के आदेश की खुली अवमानना है."
+
+दिल्ली पहुंचने पर प्रशांत पडोले ने कहा , "सरकार ने तानाशाही का रास्ता अपना लिया है. आज लोकतंत्र और संविधान की हत्या कर दी गई है... हम चार घंटे तक नागपुर एयरपोर्ट पर फंसे रहे."
+
+वरिष्ठ पत्रकार राजदीप सरदेसाई ने कहा कि सदन में कुल मौजूदा सदस्यों की संख्या 540 है. इनमें 530 ने सदन में बिल पर हुई बहस में हिस्सा लिया. एक सांसद असदुद्दीन ओवैसी ने मतदान में हिस्सा नहीं लिया.
+
+सरदेसाई ने एक्स पर लिखा, "टीएमसी सांसद कल्याण बनर्जी निलंबित हैं. सांसद अमृतपाल सिंह जेल में हैं. सांसद अभिजीत गंगोपाध्याय का आज सुबह निधन हो गया."
+
+"ख़बरों के मुताबिक़, 9-10 सांसदों ने क्रॉस वोटिंग की है. कुल मिलाकर, अप्रैल में वोटों का आंकड़ा 298 बनाम 230 था. छह महीने बाद यह बदलकर 363 बनाम 166 हो गया है. 2 पार्टियों में टूट हुई (टीएमसी और शिवसेना यूबीटी). 2 पार्टियों ने पाला बदला (एनसीपी (शरद पवार) और डीएमके)."
+
+विधेयक पास होने के बाद प्रधानमंत्री नरेंद्र मोदी ने एक्स पर एक वीडियो संदेश में देश की महिलाओं को बधाई देते हुए कहा कि पिछले 30-40 साल से यह विषय राजनीति के गलियारों में विवाद का मुद्दा रहा है. आज लोकसभा ने पूरी शक्ति के साथ इसका समर्थन किया है.
+
+उन्होंने उम्मीद जताई कि राज्यसभा में भी इस विधेयक को उतनी ही ताकत के साथ समर्थन मिलेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqevr818xm94o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल पास होना जिन सांसदों की गैरहाज़िरी की वजह से हुआ 'आसान' से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 458,
+    title: `Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today | OilPrice.com`,
+    slug: `gulf-oil-exports-plunge-as-glut-talk-grows-crude-oil-prices-today-oilp-2026`,
+    original_title: `Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today | OilPrice.com`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:05:51Z`,
+    updated_at: `2026-12-03T04:05:51Z`,
+    source_name: `Crude Oil Prices Today | OilPrice.com`,
+    source_url: `https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html`,
+    source_courtesy: `Source: Crude Oil Prices Today | OilPrice.com`,
+    image_url: `/images/articles/gulf-oil-exports-plunge-as-glut-talk-grows-crude-oil-prices-today-oilp-2026.jpg`,
+    image_alt: `Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today | OilPrice.com`,
+    image_courtesy: `Image: Crude Oil Prices Today | OilPrice.com (External Source Attribution)`,
+    image_photographer: `Crude Oil Prices Today | OilPrice.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Earlier this week, Rystad Energy predicted a glut of 5 million barrels of crude daily, saying OPEC may need to start cutting production. OPEC, meanwhile, is debating whether to increase production, with some members unhappy with their quota`,
+    content: `Earlier this week, Rystad Energy predicted a glut of 5 million barrels of crude daily, saying OPEC may need to start cutting production. OPEC, meanwhile, is debating whether to increase production, with some members unhappy with their quotas. While this goes on, so does the war. And oil flows just dropped sharply.
+
+Back in September and October, the market rejoiced at weekly data from Kpler and other ship-tracking firms, as it suggested oil exports from the Persian Gulf had recovered to pre-war levels and even exceeded them. Indeed, the week to October 16 reportedly saw oil flows of 23.29 million barrels daily, which actually exceeded the four-week average for February, before the war started.
+
+Unfortunately, this rebound appears to have been unsustainable. Signs of declining exports have been flashing since late October as Kpler and its peers began to revise their earlier estimates and report a squeeze in flows as Iran stepped up attacks on tankers. Since the start of November, Iranian media reports about tankers hitting mines in the Strait of Hormuz have become a daily occurrence, often citing more than one vessel as damaged by mines.
+
+According to Kpler, the last week of November saw average daily export rates of 9.02 million barrels of crude, as cited by Reuters' Clyde Russell. Compared to 23.29 million barrels daily, 9.02 million barrels represents a massive, precipitous drop. The most recent figure is also a reminder about the security situation in the Persian Gulf because it appears many observers and traders have assumed the war, while not over, is not exactly in a hot state.
+
+In case anyone needs a further reminder, Iran just threatened to start bombing pipelines and export terminals in the Gulf. "If we don't export oil, no one else can export oil," Mohammad Baqer Qalibaf, Iran's parliament speaker and chief negotiator with the U.S., said on Tuesday, while Rystad Energy was forecasting a supply overhang of 5 million barrels daily.
+
+The forecast, which exceeds the IEA's 2025 prediction of a global oil glut of 3 million barrels daily, cited demand destruction and the Middle East export rebound as reasons for the expected imbalance. Those of a more skeptical nature, however, have noted that the rebound in exports in September and October does not really constitute a return to pre-war business as usual.
+
+"The rebound in Gulf exports should not be mistaken for a normalization of the oil market," UBS' Giovanni Staunovo said in a note this week, warning that traders had become "too comfortable with the supply outlook," as cited by CNBC. While the sceptic commodity analysts warn against the excess comfort of bearish forecasts, OPEC is busy with the latest round of internal disagreements as Iraq and Kazakhstan want their production quotas adjusted.
+
+Iraq's disgruntlement with the group's production policy appears to be especially pronounced, according to reports from earlier this week, with the country insisting that its quota be revised up to reflect its expanded production capacity. A recent third-party review of member capacity pegged Iraq's at 4.9 million barrels per day, but Baghdad wants its OPEC production quota increased to 5.9 million barrels per day, a sizeable jump from its current allowance of 4.431 million, based on the lower capacity.
+
+What's perhaps more important than the disagreement is that, as Reuters' Russell put it, it is largely irrelevant at the moment. Iraq is OPEC's second-largest oil producer, but it is also the OPEC member most dependent on the Strait of Hormuz to ship its oil abroad. With the recent escalation of attacks and mine hits in the waterway, Iraq may have been forced to suspend shipments, as suggested by a recent Bloomberg report that said state oil marketer SOMO had delayed loadings of crude oil cargoes to the tune of between 20 and 30 million barrels.
+
+"We think there will be more disruptions, more risk and that those surpluses won't materialize next year,"Bob McNally, founder of Rapidan Energy Group, said this week as quoted by CNBC, forecasting a wide range for oil prices for the remainder of President Trump's term. If the situation in the Persian Gulf escalates, oil could top $100 again.
+
+It would probably be safe to say that a few more weeks of single-digit oil flows out of the Gulf could prompt oil prices to climb above $100 as well, as the futures market once again catches up with the physical market. If Iran does begin to bomb pipelines and export terminals, the price rise would only happen sooner rather than later.
+
+The only way prices would drop is if the glut so many like to talk about materializesand this would only happen if the Middle East calms down and everyone who produces oil decides to pump at will to make up for lost revenue this year. OPEC is unlikely to let this happen. By Irina Slav for Oilprice.com
+
+---
+
+**Original Source:** [Crude Oil Prices Today | OilPrice.com](https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html)`,
+    title_en: `Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today | OilPrice.com`,
+    summary_en: `Earlier this week, Rystad Energy predicted a glut of 5 million barrels of crude daily, saying OPEC may need to start cutting production. OPEC, meanwhile, is debating whether to increase production, with some members unhappy with their quota`,
+    content_en: `Earlier this week, Rystad Energy predicted a glut of 5 million barrels of crude daily, saying OPEC may need to start cutting production. OPEC, meanwhile, is debating whether to increase production, with some members unhappy with their quotas. While this goes on, so does the war. And oil flows just dropped sharply.
+
+Back in September and October, the market rejoiced at weekly data from Kpler and other ship-tracking firms, as it suggested oil exports from the Persian Gulf had recovered to pre-war levels and even exceeded them. Indeed, the week to October 16 reportedly saw oil flows of 23.29 million barrels daily, which actually exceeded the four-week average for February, before the war started.
+
+Unfortunately, this rebound appears to have been unsustainable. Signs of declining exports have been flashing since late October as Kpler and its peers began to revise their earlier estimates and report a squeeze in flows as Iran stepped up attacks on tankers. Since the start of November, Iranian media reports about tankers hitting mines in the Strait of Hormuz have become a daily occurrence, often citing more than one vessel as damaged by mines.
+
+According to Kpler, the last week of November saw average daily export rates of 9.02 million barrels of crude, as cited by Reuters' Clyde Russell. Compared to 23.29 million barrels daily, 9.02 million barrels represents a massive, precipitous drop. The most recent figure is also a reminder about the security situation in the Persian Gulf because it appears many observers and traders have assumed the war, while not over, is not exactly in a hot state.
+
+In case anyone needs a further reminder, Iran just threatened to start bombing pipelines and export terminals in the Gulf. "If we don't export oil, no one else can export oil," Mohammad Baqer Qalibaf, Iran's parliament speaker and chief negotiator with the U.S., said on Tuesday, while Rystad Energy was forecasting a supply overhang of 5 million barrels daily.
+
+The forecast, which exceeds the IEA's 2025 prediction of a global oil glut of 3 million barrels daily, cited demand destruction and the Middle East export rebound as reasons for the expected imbalance. Those of a more skeptical nature, however, have noted that the rebound in exports in September and October does not really constitute a return to pre-war business as usual.
+
+"The rebound in Gulf exports should not be mistaken for a normalization of the oil market," UBS' Giovanni Staunovo said in a note this week, warning that traders had become "too comfortable with the supply outlook," as cited by CNBC. While the sceptic commodity analysts warn against the excess comfort of bearish forecasts, OPEC is busy with the latest round of internal disagreements as Iraq and Kazakhstan want their production quotas adjusted.
+
+Iraq's disgruntlement with the group's production policy appears to be especially pronounced, according to reports from earlier this week, with the country insisting that its quota be revised up to reflect its expanded production capacity. A recent third-party review of member capacity pegged Iraq's at 4.9 million barrels per day, but Baghdad wants its OPEC production quota increased to 5.9 million barrels per day, a sizeable jump from its current allowance of 4.431 million, based on the lower capacity.
+
+What's perhaps more important than the disagreement is that, as Reuters' Russell put it, it is largely irrelevant at the moment. Iraq is OPEC's second-largest oil producer, but it is also the OPEC member most dependent on the Strait of Hormuz to ship its oil abroad. With the recent escalation of attacks and mine hits in the waterway, Iraq may have been forced to suspend shipments, as suggested by a recent Bloomberg report that said state oil marketer SOMO had delayed loadings of crude oil cargoes to the tune of between 20 and 30 million barrels.
+
+"We think there will be more disruptions, more risk and that those surpluses won't materialize next year,"Bob McNally, founder of Rapidan Energy Group, said this week as quoted by CNBC, forecasting a wide range for oil prices for the remainder of President Trump's term. If the situation in the Persian Gulf escalates, oil could top $100 again.
+
+It would probably be safe to say that a few more weeks of single-digit oil flows out of the Gulf could prompt oil prices to climb above $100 as well, as the futures market once again catches up with the physical market. If Iran does begin to bomb pipelines and export terminals, the price rise would only happen sooner rather than later.
+
+The only way prices would drop is if the glut so many like to talk about materializesand this would only happen if the Middle East calms down and everyone who produces oil decides to pump at will to make up for lost revenue this year. OPEC is unlikely to let this happen. By Irina Slav for Oilprice.com
+
+---
+
+**Original Source:** [Crude Oil Prices Today | OilPrice.com](https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Crude Oil Prices Today | OilPrice.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today | OilPrice.com.`,
+    primary_source: `Crude Oil Prices Today | OilPrice.com`,
+  },
+  {
+    id: 459,
+    title: `आज से RBI की 3 दिन की मीटिंग: रेपो रेट 0.25% बढ़ सकती है, इससे लोन लेना महंगा होगा; EMI भी बढ़ेगी - Dainik Bhaskar`,
+    slug: `rbi-3-025-emi-dainik-bhaskar-2026`,
+    original_title: `आज से RBI की 3 दिन की मीटिंग: रेपो रेट 0.25% बढ़ सकती है, इससे लोन लेना महंगा होगा; EMI भी बढ़ेगी - Dainik Bhaskar`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:05:55Z`,
+    updated_at: `2026-12-03T04:05:55Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/g/business/news/rbi-monetary-policy-meeting-repo-rate-hike-emi-sanjay-malhotra-139854920.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/rbi-3-025-emi-dainik-bhaskar-2026.jpg`,
+    image_alt: `आज से RBI की 3 दिन की मीटिंग: रेपो रेट 0.25% बढ़ सकती है, इससे लोन लेना महंगा होगा; EMI भी बढ़ेगी - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `RBI की मॉनेटरी पॉलिसी कमेटी की तीन दिन की मीटिंग आज यानी 2 दिसंबर से शुरू हो गई है। एक्सपर्ट्स का मानना है कि इस बार रिजर्व बैंक रेपो रेट में 0.25% की बढ़ोतरी कर सकता है।`,
+    content: `RBI की मॉनेटरी पॉलिसी कमेटी की तीन दिन की मीटिंग आज यानी 2 दिसंबर से शुरू हो गई है। एक्सपर्ट्स का मानना है कि इस बार रिजर्व बैंक रेपो रेट में 0.25% की बढ़ोतरी कर सकता है।
+
+अगर ऐसा होता है, तो रेपो रेट 5.50% से बढ़कर 5.75% पर पहुंच जाएगी। इस मीटिंग में लिए गए फैसलों की जानकारी 4 दिसंबर को RBI गवर्नर संजय मल्होत्रा देंगे।
+
+इससे पहले अक्टूबर में हुई मीटिंग में भी रेपो रेट 0.25% बढ़ी थी। अगर इस बार फिर रेपो रेट बढ़ती है तो आपको लोन लेना और महंगा हो जाएगा।
+
+रेपो रेट क्या है और इसका आपसे क्या संबंध है?
+
+रिजर्व बैंक रेपो रेट बढ़ाता और घटाता क्यों है?
+
+रेपो रेट महंगाई से लड़ने का टूल है। जब महंगाई ज्यादा होती है, तो सेंट्रल बैंक इसे बढ़ाकर इकोनॉमी में मनी फ्लो कम करने की कोशिश करता है। पॉलिसी रेट ज्यादा होगी तो बैंकों को सेंट्रल बैंक से मिलने वाला कर्ज महंगा होगा। बदले में बैंक ग्राहकों के लिए लोन महंगा कर देते हैं। इससे इकोनॉमी में मनी फ्लो कम होता है। मनी फ्लो कम होने पर डिमांड घटती है और महंगाई कम हो जाती है।
+
+जब इकोनॉमी बुरे दौर से गुजरती है, तो रिकवरी के लिए मनी फ्लो बढ़ाने की जरूरत पड़ती है। ऐसे में सेंट्रल बैंक पॉलिसी रेट कम कर देता है। इससे बैंकों को सेंट्रल बैंक से मिलने वाला कर्ज सस्ता हो जाता है और ग्राहकों को भी सस्ती दर पर लोन मिलता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/g/business/news/rbi-monetary-policy-meeting-repo-rate-hike-emi-sanjay-malhotra-139854920.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `आज से RBI की 3 दिन की मीटिंग: रेपो रेट 0.25% बढ़ सकती है, इससे लोन लेना महंगा होगा; EMI भी बढ़ेगी - Dainik Bhaskar`,
+    summary_hi: `RBI की मॉनेटरी पॉलिसी कमेटी की तीन दिन की मीटिंग आज यानी 2 दिसंबर से शुरू हो गई है। एक्सपर्ट्स का मानना है कि इस बार रिजर्व बैंक रेपो रेट में 0.25% की बढ़ोतरी कर सकता है।`,
+    content_hi: `RBI की मॉनेटरी पॉलिसी कमेटी की तीन दिन की मीटिंग आज यानी 2 दिसंबर से शुरू हो गई है। एक्सपर्ट्स का मानना है कि इस बार रिजर्व बैंक रेपो रेट में 0.25% की बढ़ोतरी कर सकता है।
+
+अगर ऐसा होता है, तो रेपो रेट 5.50% से बढ़कर 5.75% पर पहुंच जाएगी। इस मीटिंग में लिए गए फैसलों की जानकारी 4 दिसंबर को RBI गवर्नर संजय मल्होत्रा देंगे।
+
+इससे पहले अक्टूबर में हुई मीटिंग में भी रेपो रेट 0.25% बढ़ी थी। अगर इस बार फिर रेपो रेट बढ़ती है तो आपको लोन लेना और महंगा हो जाएगा।
+
+रेपो रेट क्या है और इसका आपसे क्या संबंध है?
+
+रिजर्व बैंक रेपो रेट बढ़ाता और घटाता क्यों है?
+
+रेपो रेट महंगाई से लड़ने का टूल है। जब महंगाई ज्यादा होती है, तो सेंट्रल बैंक इसे बढ़ाकर इकोनॉमी में मनी फ्लो कम करने की कोशिश करता है। पॉलिसी रेट ज्यादा होगी तो बैंकों को सेंट्रल बैंक से मिलने वाला कर्ज महंगा होगा। बदले में बैंक ग्राहकों के लिए लोन महंगा कर देते हैं। इससे इकोनॉमी में मनी फ्लो कम होता है। मनी फ्लो कम होने पर डिमांड घटती है और महंगाई कम हो जाती है।
+
+जब इकोनॉमी बुरे दौर से गुजरती है, तो रिकवरी के लिए मनी फ्लो बढ़ाने की जरूरत पड़ती है। ऐसे में सेंट्रल बैंक पॉलिसी रेट कम कर देता है। इससे बैंकों को सेंट्रल बैंक से मिलने वाला कर्ज सस्ता हो जाता है और ग्राहकों को भी सस्ती दर पर लोन मिलता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/g/business/news/rbi-monetary-policy-meeting-repo-rate-hike-emi-sanjay-malhotra-139854920.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक आज से RBI की 3 दिन की मीटिंग: रेपो रेट 0.25% बढ़ सकती है, इससे लोन लेना महंगा होगा; EMI भी बढ़ेगी - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 460,
+    title: `GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella - TradingView`,
+    slug: `gta-6-marks-biggest-us-physical-game-launch-since-2023-in-unit-sales-a-2026`,
+    original_title: `GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella - TradingView`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:05:58Z`,
+    updated_at: `2026-12-03T04:05:58Z`,
+    source_name: `TradingView`,
+    source_url: `https://www.tradingview.com/news/stocktwits:4989c2f05094b:0-gta-6-marks-biggest-us-physical-game-launch-since-2023-in-unit-sales-and-revenue-says-veteran-gaming-industry-analyst-mat-piscatella/`,
+    source_courtesy: `Source: TradingView`,
+    image_url: `/images/articles/gta-6-marks-biggest-us-physical-game-launch-since-2023-in-unit-sales-a-2026.jpg`,
+    image_alt: `GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella - TradingView`,
+    image_courtesy: `Image: TradingView (External Source Attribution)`,
+    image_photographer: `TradingView`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Take-Two Interactive Software’s (TTWO) Grand Theft Auto VI (GTA VI) continues to break sales records, with veteran gaming industry analyst and Senior Director at Circana, Mat Piscatella, stating that it has become the best-selling physical `,
+    content: `Take-Two Interactive Software’s (TTWO) Grand Theft Auto VI (GTA VI) continues to break sales records, with veteran gaming industry analyst and Senior Director at Circana, Mat Piscatella, stating that it has become the best-selling physical video game in the U.S. in 2026 after just one week on the market.
+
+On Wednesday, Piscatella said GTA VI recorded the biggest U.S. physical video game launch in both unit and dollar sales since Nintendo’s (NTDOY) The Legend of Zelda: Tears of the Kingdom in 2023.
+
+Gaming research firm Alinea Analytics estimated that GTA VI sold 53 million copies in its first week, generating $4.7 billion in revenue, with PlayStation 5 accounting for nearly 76% of unit sales.
+
+TTWO shares were up marginally at the time of writing, having gained nearly 20% since the launch of the blockbuster game last month.
+
+Developed by Take-Two’s subsidiary Rockstar Games, GTA VI was released on November 19 on Sony’s (SONY) PlayStation 5 and Microsoft’s (MSFT) Xbox Series X/S consoles, more than 13 years after its predecessor was launched.
+
+The game immediately shattered sales records with Take-Two announcing that GTA VI generated an estimated $3.79 billion in worldwide first-day retail sales, “setting a new record for entertainment across any medium, and becoming the biggest entertainment launch in history.”
+
+The game also sold 32.5 million units pre-release, a new record across all platforms.
+
+GTA VI also secured a near-perfect Metascore of 99 on Metacritic, though user reviews have been far less generous, scoring a 6 out of 10, based on more than 120,000 reviews.
+
+Wall Street Bets On GTA VI’s Long-Term Earnings Potential
+
+Earlier this week, Piper Sandler analyst James Callaghan raised Take-Two’s price target to $305 from $290 while maintaining an ‘Overweight’ rating, according to The Fly.
+
+The firm cited third-party data suggesting GTA VI sold around 45 million copies during its opening weekend alone, ‘vs buyside at 45-50M for the quarter.’
+
+Oppenheimer also raised its price target to $300 from $280, projecting sales of 66 million and 52 million units in fiscal 2027 and 2028, respectively. The firm also raised its earnings per share estimates to $11.40 and $12.29 for those years, citing an “optimistic long-term outlook on PC launch and GTA Online.”
+
+Take-Two expects full-year revenue of $7.98 billion to $8.18 billion.
+
+Retail sentiment surrounding TTWO on Stocktwits trended in the ‘bearish’ zone over the past 24 hours.
+
+One user called GTA VI a “generational catalyst”
+
+The stock has declined more than 4% so far in 2026.
+
+---
+
+**Original Source:** [TradingView](https://www.tradingview.com/news/stocktwits:4989c2f05094b:0-gta-6-marks-biggest-us-physical-game-launch-since-2023-in-unit-sales-and-revenue-says-veteran-gaming-industry-analyst-mat-piscatella/)`,
+    title_en: `GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella - TradingView`,
+    summary_en: `Take-Two Interactive Software’s (TTWO) Grand Theft Auto VI (GTA VI) continues to break sales records, with veteran gaming industry analyst and Senior Director at Circana, Mat Piscatella, stating that it has become the best-selling physical `,
+    content_en: `Take-Two Interactive Software’s (TTWO) Grand Theft Auto VI (GTA VI) continues to break sales records, with veteran gaming industry analyst and Senior Director at Circana, Mat Piscatella, stating that it has become the best-selling physical video game in the U.S. in 2026 after just one week on the market.
+
+On Wednesday, Piscatella said GTA VI recorded the biggest U.S. physical video game launch in both unit and dollar sales since Nintendo’s (NTDOY) The Legend of Zelda: Tears of the Kingdom in 2023.
+
+Gaming research firm Alinea Analytics estimated that GTA VI sold 53 million copies in its first week, generating $4.7 billion in revenue, with PlayStation 5 accounting for nearly 76% of unit sales.
+
+TTWO shares were up marginally at the time of writing, having gained nearly 20% since the launch of the blockbuster game last month.
+
+Developed by Take-Two’s subsidiary Rockstar Games, GTA VI was released on November 19 on Sony’s (SONY) PlayStation 5 and Microsoft’s (MSFT) Xbox Series X/S consoles, more than 13 years after its predecessor was launched.
+
+The game immediately shattered sales records with Take-Two announcing that GTA VI generated an estimated $3.79 billion in worldwide first-day retail sales, “setting a new record for entertainment across any medium, and becoming the biggest entertainment launch in history.”
+
+The game also sold 32.5 million units pre-release, a new record across all platforms.
+
+GTA VI also secured a near-perfect Metascore of 99 on Metacritic, though user reviews have been far less generous, scoring a 6 out of 10, based on more than 120,000 reviews.
+
+Wall Street Bets On GTA VI’s Long-Term Earnings Potential
+
+Earlier this week, Piper Sandler analyst James Callaghan raised Take-Two’s price target to $305 from $290 while maintaining an ‘Overweight’ rating, according to The Fly.
+
+The firm cited third-party data suggesting GTA VI sold around 45 million copies during its opening weekend alone, ‘vs buyside at 45-50M for the quarter.’
+
+Oppenheimer also raised its price target to $300 from $280, projecting sales of 66 million and 52 million units in fiscal 2027 and 2028, respectively. The firm also raised its earnings per share estimates to $11.40 and $12.29 for those years, citing an “optimistic long-term outlook on PC launch and GTA Online.”
+
+Take-Two expects full-year revenue of $7.98 billion to $8.18 billion.
+
+Retail sentiment surrounding TTWO on Stocktwits trended in the ‘bearish’ zone over the past 24 hours.
+
+One user called GTA VI a “generational catalyst”
+
+The stock has declined more than 4% so far in 2026.
+
+---
+
+**Original Source:** [TradingView](https://www.tradingview.com/news/stocktwits:4989c2f05094b:0-gta-6-marks-biggest-us-physical-game-launch-since-2023-in-unit-sales-and-revenue-says-veteran-gaming-industry-analyst-mat-piscatella/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to TradingView.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella - TradingView.`,
+    primary_source: `TradingView`,
+  },
+  {
+    id: 461,
+    title: `WhatsApp बदलने जा रहा Android एप की Settings का लुक, बीटा यूजर्स के लिए शुरू हुआ रोलआउट: रिपोर्ट - Jagran`,
+    slug: `whatsapp-android-settings-jagran-2026`,
+    original_title: `WhatsApp बदलने जा रहा Android एप की Settings का लुक, बीटा यूजर्स के लिए शुरू हुआ रोलआउट: रिपोर्ट - Jagran`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:00Z`,
+    updated_at: `2026-12-03T04:06:00Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/technology/tech-news-whatsapp-reportedly-rolling-out-redesigned-settings-menu-based-on-material-design-3-for-android-beta-users-40456117.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/whatsapp-android-settings-jagran-2026.webp`,
+    image_alt: `WhatsApp बदलने जा रहा Android एप की Settings का लुक, बीटा यूजर्स के लिए शुरू हुआ रोलआउट: रिपोर्ट - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `WhatsApp अपने Android एप के Settings मेन्यू में बदलाव रोल आउट कर रहा है, जिससे इस पेज को एक नया और मॉडर्न लुक मिल रहा है। ये जानकारी एक रिपोर्ट के हवाले से मिली है।`,
+    content: `WhatsApp अपने Android एप के Settings मेन्यू में बदलाव रोल आउट कर रहा है, जिससे इस पेज को एक नया और मॉडर्न लुक मिल रहा है। ये जानकारी एक रिपोर्ट के हवाले से मिली है।
+
+WhatsApp Android एप के Settings मेन्यू को मिल रहा नया लुक।
+
+टेक्नोलॉजी डेस्क, नई दिल्ली। WhatsApp कथित तौर पर अपने Android एप के Settings मेन्यू में बदलाव रोल आउट कर रहा है, जिससे इस पेज को एक नया लुक मिल रहा है। उम्मीद है कि इस रीडिजाइन से अलग-अलग ऑप्शन्स को नेविगेट करना ज्यादा आसान हो जाएगा और ये बदलाव Google के Material Design गाइडलाइंस पर बेस्ड हैं। टेस्टिंग के एक शुरुआती राउंड के बाद, अपडेटेड इंटरफेस अब कुछ बीटा टेस्टर्स तक पहुंचना शुरू हो गया है। अभी ये साफ नहीं है कि WhatsApp सभी Android यूजर्स के लिए इन बदलावों को कब अवेलेबल कराएगा।
+
+### Android पर WhatsApp का रीडिजाइन किया गया Settings पेज
+
+WABetaInfo की एक हालिया पोस्ट के मुताबिक, रीडिजाइंड Settings पेज Android के लिए WhatsApp बीटा वर्जन 2.26.47.10 के साथ अवेलेबल है। कहा जा रहा है कि ये अपडेट ऑप्शन्स की फ्लैट लिस्ट की जगह राउंडेड कंटेनर्स लाता है, जो एक जैसी सेटिंग्स को एक साथ ग्रुप करते हैं। फिलहाल ये केवल सीमित संख्या में बीटा टेस्टर्स तक ही पहुंचता दिख रहा है।
+
+रिपोर्ट्स के मुताबिक, ये बदलाव पूरे Settings मेन्यू में लागू किए गए हैं, जहां हर ग्रुप के ऊपर और नीचे राउंडेड कॉर्नर्स हैं, जबकि उनके बीच के ऑप्शन्स फ्लैट लुक में दिखते हैं। नया लेआउट लाइट और डार्क दोनों मोड्स में काम करता है।
+
+ये इंटरफेस Google के Material Design 3 Expressive गाइडलाइंस को फॉलो करता दिख रहा है, जो Android ऐप्स में ऑप्शन्स को ऑर्गनाइज करने के लिए सेगमेंटेड लिस्ट का इस्तेमाल करते हैं। रिपोर्ट्स के मुताबिक, WhatsApp इस डिजाइन को सिर्फ मेन मेन्यू तक सीमित रखने के बजाय अलग-अलग Settings सेक्शन्स में भी लागू कर रहा है।
+
+WhatsApp ने इससे पहले एक पुराने Android बीटा वर्जन 2.26.43.3 में भी इस नए लेआउट की टेस्टिंग की थी। लेटेस्ट वर्जन इसे ज्यादा टेस्टर्स तक लाता हुआ दिख रहा है। WhatsApp ने अभी तक ये शेयर नहीं किया है कि रीडिजाइन किया गया Settings पेज सभी Android यूजर्स तक कब पहुंचेगा।
+
+इसके अलावा, रिपोर्ट्स के मुताबिक WhatsApp एक Travel eSIM फीचर पर भी काम कर रहा है, जो यूजर्स को एप छोड़े बिना विदेश यात्राओं के लिए मोबाइल डेटा प्लान्स ब्राउज करने और खरीदने की सुविधा दे सकता है। उम्मीद है कि इन प्लान्स में फिक्स्ड डेटा लिमिट और अनलिमिटेड ऑप्शन्स शामिल होंगे, और यूजर्स अपनी डेस्टिनेशन के हिसाब से प्लान सर्च कर पाएंगे। वे यात्रा पर निकलने से पहले eSIM इंस्टॉल भी कर सकेंगे और अपनी डेस्टिनेशन पर पहुंचने के बाद इसे एक्टिवेट कर पाएंगे।
+
+यह भी पढ़ें: Snapdragon 8 Elite Extreme Gen 6 और Q4 सुपरकंप्यूटिंग चिप से लैस होगा iQOO 16, भारत में जल्द होगा लॉन्च
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/technology/tech-news-whatsapp-reportedly-rolling-out-redesigned-settings-menu-based-on-material-design-3-for-android-beta-users-40456117.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `WhatsApp बदलने जा रहा Android एप की Settings का लुक, बीटा यूजर्स के लिए शुरू हुआ रोलआउट: रिपोर्ट - Jagran`,
+    summary_hi: `WhatsApp अपने Android एप के Settings मेन्यू में बदलाव रोल आउट कर रहा है, जिससे इस पेज को एक नया और मॉडर्न लुक मिल रहा है। ये जानकारी एक रिपोर्ट के हवाले से मिली है।`,
+    content_hi: `WhatsApp अपने Android एप के Settings मेन्यू में बदलाव रोल आउट कर रहा है, जिससे इस पेज को एक नया और मॉडर्न लुक मिल रहा है। ये जानकारी एक रिपोर्ट के हवाले से मिली है।
+
+WhatsApp Android एप के Settings मेन्यू को मिल रहा नया लुक।
+
+टेक्नोलॉजी डेस्क, नई दिल्ली। WhatsApp कथित तौर पर अपने Android एप के Settings मेन्यू में बदलाव रोल आउट कर रहा है, जिससे इस पेज को एक नया लुक मिल रहा है। उम्मीद है कि इस रीडिजाइन से अलग-अलग ऑप्शन्स को नेविगेट करना ज्यादा आसान हो जाएगा और ये बदलाव Google के Material Design गाइडलाइंस पर बेस्ड हैं। टेस्टिंग के एक शुरुआती राउंड के बाद, अपडेटेड इंटरफेस अब कुछ बीटा टेस्टर्स तक पहुंचना शुरू हो गया है। अभी ये साफ नहीं है कि WhatsApp सभी Android यूजर्स के लिए इन बदलावों को कब अवेलेबल कराएगा।
+
+### Android पर WhatsApp का रीडिजाइन किया गया Settings पेज
+
+WABetaInfo की एक हालिया पोस्ट के मुताबिक, रीडिजाइंड Settings पेज Android के लिए WhatsApp बीटा वर्जन 2.26.47.10 के साथ अवेलेबल है। कहा जा रहा है कि ये अपडेट ऑप्शन्स की फ्लैट लिस्ट की जगह राउंडेड कंटेनर्स लाता है, जो एक जैसी सेटिंग्स को एक साथ ग्रुप करते हैं। फिलहाल ये केवल सीमित संख्या में बीटा टेस्टर्स तक ही पहुंचता दिख रहा है।
+
+रिपोर्ट्स के मुताबिक, ये बदलाव पूरे Settings मेन्यू में लागू किए गए हैं, जहां हर ग्रुप के ऊपर और नीचे राउंडेड कॉर्नर्स हैं, जबकि उनके बीच के ऑप्शन्स फ्लैट लुक में दिखते हैं। नया लेआउट लाइट और डार्क दोनों मोड्स में काम करता है।
+
+ये इंटरफेस Google के Material Design 3 Expressive गाइडलाइंस को फॉलो करता दिख रहा है, जो Android ऐप्स में ऑप्शन्स को ऑर्गनाइज करने के लिए सेगमेंटेड लिस्ट का इस्तेमाल करते हैं। रिपोर्ट्स के मुताबिक, WhatsApp इस डिजाइन को सिर्फ मेन मेन्यू तक सीमित रखने के बजाय अलग-अलग Settings सेक्शन्स में भी लागू कर रहा है।
+
+WhatsApp ने इससे पहले एक पुराने Android बीटा वर्जन 2.26.43.3 में भी इस नए लेआउट की टेस्टिंग की थी। लेटेस्ट वर्जन इसे ज्यादा टेस्टर्स तक लाता हुआ दिख रहा है। WhatsApp ने अभी तक ये शेयर नहीं किया है कि रीडिजाइन किया गया Settings पेज सभी Android यूजर्स तक कब पहुंचेगा।
+
+इसके अलावा, रिपोर्ट्स के मुताबिक WhatsApp एक Travel eSIM फीचर पर भी काम कर रहा है, जो यूजर्स को एप छोड़े बिना विदेश यात्राओं के लिए मोबाइल डेटा प्लान्स ब्राउज करने और खरीदने की सुविधा दे सकता है। उम्मीद है कि इन प्लान्स में फिक्स्ड डेटा लिमिट और अनलिमिटेड ऑप्शन्स शामिल होंगे, और यूजर्स अपनी डेस्टिनेशन के हिसाब से प्लान सर्च कर पाएंगे। वे यात्रा पर निकलने से पहले eSIM इंस्टॉल भी कर सकेंगे और अपनी डेस्टिनेशन पर पहुंचने के बाद इसे एक्टिवेट कर पाएंगे।
+
+यह भी पढ़ें: Snapdragon 8 Elite Extreme Gen 6 और Q4 सुपरकंप्यूटिंग चिप से लैस होगा iQOO 16, भारत में जल्द होगा लॉन्च
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/technology/tech-news-whatsapp-reportedly-rolling-out-redesigned-settings-menu-based-on-material-design-3-for-android-beta-users-40456117.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक WhatsApp बदलने जा रहा Android एप की Settings का लुक, बीटा यूजर्स के लिए शुरू हुआ रोलआउट: रिपोर्ट - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 462,
+    title: `What’s behind Netanyahu’s call for protests against Eisenkot’s coalition? - Al Jazeera`,
+    slug: `whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition-2026`,
+    original_title: `What’s behind Netanyahu’s call for protests against Eisenkot’s coalition? - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:02Z`,
+    updated_at: `2026-12-03T04:06:02Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition-2026.webp`,
+    image_alt: `What’s behind Netanyahu’s call for protests against Eisenkot’s coalition? - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Netanyahu calls for ‘Zionist unity’ as opponents warn against violence.`,
+    content: `Netanyahu calls for ‘Zionist unity’ as opponents warn against violence.
+
+Israeli caretaker Prime Minister Benjamin Netanyahu has called on his supporters to take to the streets as his rival Gadi Eisenkot moves closer to being able to form a government and oust Israel’s longest-serving prime minister.
+
+Thousands of demonstrators gathered outside the Israeli parliament, the Knesset, on Tuesday, a day after Netanyahu called for a rally following the collapse of his negotiations on forming a national unity government with Eisenkot.
+
+Neither Netanyahu’s nor former military chief Eisenkot’s bloc secured a parliamentary majority in October’s elections, prompting weeks of negotiations with smaller parties, including those representing Palestinian citizens of Israel.
+
+President Isaac Herzog asked Eisenkot to form a government rather than Netanyahu.
+
+Netanyahu has also sought to rally opposition to a government that could rely on the support of Arab-led parties.
+
+So what did Netanyahu say, why is he calling for protests and how close is Eisenkot to forming a government?
+
+In a video statement released late on Monday, Netanyahu urged his supporters and political allies to rally outside the Knesset on Tuesday evening.
+
+He has warned against Eisenkot forming any kind of alliance with Arab parties in Israel – which together have 19 seats in the 120-member Knesset – something that could give Eisenkot’s bloc enough seats to form a coalition government.
+
+The caretaker prime minister accused Palestinian legislators of disrespecting Israeli soldiers, suggesting that their involvement in a future government would have negative consequences for Israel.
+
+“We must put an end to this madness, which is only a foretaste of what awaits us,” Netanyahu said, calling for a “Zionist unity government”.
+
+### How have talks for a unity government progressed?
+
+Netanyahu’s remarks came after Eisenkot announced that negotiations with Netanyahu’s right-wing Likud party over forming a unity government had broken down.
+
+Eisenkot accused Likud of repeatedly thwarting efforts to reach an agreement on “substantive issues”, saying, “We tried time and again through several channels. Each time, we reached an impasse.”
+
+“Genuine unity rests on agreement on the issues that matter. My position has not changed. Unfortunately, neither has Netanyahu’s,” Eisenkot added.
+
+### Why is Netanyahu calling for protests?
+
+The prime minister is facing the likely prospect of losing power after nearly three decades of dominating Israeli politics.
+
+Netanyahu also faces several legal and political challenges. The 77-year-old is the subject of an arrest warrant issued by the International Criminal Court in The Hague in 2024 over Israel’s genocidal war on Gaza.
+
+He also faces longstanding corruption charges in Israel.
+
+During a hearing in Jerusalem last week regarding three corruption cases against Netanyahu, judges recommended dropping one, reconsidering another and suggested resolving the third through an agreement, according to Israeli media reports.
+
+In a case in which Netanyahu is accused of bribery , fraud and breach of trust, judges indicated there was little chance of a conviction.
+
+That case is considered to be the most serious one that Netanyahu faces and involves him allegedly offering regulatory favours for a telecommunications company in exchange for favourable media coverage.
+
+Eisenkot’s bloc has also begun efforts to dismantle parts of Netanyahu’s divisive judicial overhaul.
+
+On Monday, legislators advanced a bill to reverse legislation that gives politicians greater influence over judicial appointments. It still has to be passed in a second and third reading before it can take effect.
+
+The Knesset has also advanced legislation to establish a state-led inquiry into the security failures surrounding the Hamas-led attacks on southern Israel on October 7, 2023, something Netanyahu has blocked so far.
+
+About 2,000 Netanyahu supporters gathered outside the Knesset in West Jerusalem on Tuesday evening to protest against the prospect of a government backed by parties representing Palestinian citizens of Israel.
+
+Some demonstrators waved Israeli flags while others carried placards referring to Arab legislators as “terrorists in suits”.
+
+Meanwhile, Netanyahu renewed his calls for a unity government between his bloc and Eisenkot’s in a video statement.
+
+“This unity government will truly bring together all those who are loyal to the State of Israel as the state of the Jewish people,” he said.
+
+### Could Netanyahu’s calls for protests spark violence?
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition)`,
+    title_en: `What’s behind Netanyahu’s call for protests against Eisenkot’s coalition? - Al Jazeera`,
+    summary_en: `Netanyahu calls for ‘Zionist unity’ as opponents warn against violence.`,
+    content_en: `Netanyahu calls for ‘Zionist unity’ as opponents warn against violence.
+
+Israeli caretaker Prime Minister Benjamin Netanyahu has called on his supporters to take to the streets as his rival Gadi Eisenkot moves closer to being able to form a government and oust Israel’s longest-serving prime minister.
+
+Thousands of demonstrators gathered outside the Israeli parliament, the Knesset, on Tuesday, a day after Netanyahu called for a rally following the collapse of his negotiations on forming a national unity government with Eisenkot.
+
+Neither Netanyahu’s nor former military chief Eisenkot’s bloc secured a parliamentary majority in October’s elections, prompting weeks of negotiations with smaller parties, including those representing Palestinian citizens of Israel.
+
+President Isaac Herzog asked Eisenkot to form a government rather than Netanyahu.
+
+Netanyahu has also sought to rally opposition to a government that could rely on the support of Arab-led parties.
+
+So what did Netanyahu say, why is he calling for protests and how close is Eisenkot to forming a government?
+
+In a video statement released late on Monday, Netanyahu urged his supporters and political allies to rally outside the Knesset on Tuesday evening.
+
+He has warned against Eisenkot forming any kind of alliance with Arab parties in Israel – which together have 19 seats in the 120-member Knesset – something that could give Eisenkot’s bloc enough seats to form a coalition government.
+
+The caretaker prime minister accused Palestinian legislators of disrespecting Israeli soldiers, suggesting that their involvement in a future government would have negative consequences for Israel.
+
+“We must put an end to this madness, which is only a foretaste of what awaits us,” Netanyahu said, calling for a “Zionist unity government”.
+
+### How have talks for a unity government progressed?
+
+Netanyahu’s remarks came after Eisenkot announced that negotiations with Netanyahu’s right-wing Likud party over forming a unity government had broken down.
+
+Eisenkot accused Likud of repeatedly thwarting efforts to reach an agreement on “substantive issues”, saying, “We tried time and again through several channels. Each time, we reached an impasse.”
+
+“Genuine unity rests on agreement on the issues that matter. My position has not changed. Unfortunately, neither has Netanyahu’s,” Eisenkot added.
+
+### Why is Netanyahu calling for protests?
+
+The prime minister is facing the likely prospect of losing power after nearly three decades of dominating Israeli politics.
+
+Netanyahu also faces several legal and political challenges. The 77-year-old is the subject of an arrest warrant issued by the International Criminal Court in The Hague in 2024 over Israel’s genocidal war on Gaza.
+
+He also faces longstanding corruption charges in Israel.
+
+During a hearing in Jerusalem last week regarding three corruption cases against Netanyahu, judges recommended dropping one, reconsidering another and suggested resolving the third through an agreement, according to Israeli media reports.
+
+In a case in which Netanyahu is accused of bribery , fraud and breach of trust, judges indicated there was little chance of a conviction.
+
+That case is considered to be the most serious one that Netanyahu faces and involves him allegedly offering regulatory favours for a telecommunications company in exchange for favourable media coverage.
+
+Eisenkot’s bloc has also begun efforts to dismantle parts of Netanyahu’s divisive judicial overhaul.
+
+On Monday, legislators advanced a bill to reverse legislation that gives politicians greater influence over judicial appointments. It still has to be passed in a second and third reading before it can take effect.
+
+The Knesset has also advanced legislation to establish a state-led inquiry into the security failures surrounding the Hamas-led attacks on southern Israel on October 7, 2023, something Netanyahu has blocked so far.
+
+About 2,000 Netanyahu supporters gathered outside the Knesset in West Jerusalem on Tuesday evening to protest against the prospect of a government backed by parties representing Palestinian citizens of Israel.
+
+Some demonstrators waved Israeli flags while others carried placards referring to Arab legislators as “terrorists in suits”.
+
+Meanwhile, Netanyahu renewed his calls for a unity government between his bloc and Eisenkot’s in a video statement.
+
+“This unity government will truly bring together all those who are loyal to the State of Israel as the state of the Jewish people,” he said.
+
+### Could Netanyahu’s calls for protests spark violence?
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for What’s behind Netanyahu’s call for protests against Eisenkot’s coalition? - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 463,
+    title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    slug: `world-breaking-report-27639-463-2026`,
+    original_title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:03Z`,
+    updated_at: `2026-12-03T04:06:03Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqy0e7erl4xzo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-27639-463-2026.jpg`,
+    image_alt: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    summary_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 464,
+    title: `World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead - Chess News | ChessBase`,
+    slug: `world-championship-game-7-gukesh-regains-his-footing-sindarov-retains-2026`,
+    original_title: `World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead - Chess News | ChessBase`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:07Z`,
+    updated_at: `2026-12-03T04:06:07Z`,
+    source_name: `Chess News | ChessBase`,
+    source_url: `https://en.chessbase.com/post/world-championship-2026-7`,
+    source_courtesy: `Source: Chess News | ChessBase`,
+    image_url: `/images/articles/world-championship-game-7-gukesh-regains-his-footing-sindarov-retains-2026.jpg`,
+    image_alt: `World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead - Chess News | ChessBase`,
+    image_courtesy: `Image: Chess News | ChessBase (External Source Attribution)`,
+    image_photographer: `Chess News | ChessBase`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead Chess News | ChessBase Gukesh stays two points behind Sindarov after eventful draw in game 7 of World Chess Championship ESPN India World Chess Champions`,
+    content: `### The Modern Nimzo-Indian: Your Key to Success with Black
+
+The Nimzo-Indian has stood the test of time for over a century: Still a top choice for elite players today, from Magnus Carlsen to Praggnanandhaa, it remains one of Black's most reliable ways to fight for real chances against 1.d4 2.c4 3.Nc3.
+
+### Gukesh stops the challenger's momentum
+
+Javokhir Sindarov maintained his two-point lead in the World Chess Championship match after signing a 48-move draw with defending champion Gukesh Dommaraju in Wednesday's seventh game in Geneva. At the halfway mark of the 14-game encounter, a two-point deficit is quite substantial, particularly given the accuracy with which the challenger has played throughout the match.
+
+One factor in Gukesh's favour is that he will have the white pieces in four of the seven remaining games. Sindarov, on the other hand, can take encouragement from the fact that the greatest comebacks in World Championship history have generally taken place in considerably longer matches.
+
+Master Class Vol. 18: Max Euwe Experts examine the games of Max Euwe. Let them show you which openings Euwe chose to play, where his strength in middlegames were, which tactical abilities he had or how he outplayed his opponents in the endgame. Max Euwe became the fifth World Chess Champion after beating Alexander Alekhine in the 1935 World Championship match. A maths teacher by profession, Euwe remained an amateur throughout his life, but was still the best chess player in the Netherlands, and one of the world's best players. Euwe holds the record for the most Dutch national championships, with twelve. After winning the World Championship, Euwe was also the world's best player for a while. He lost the title again in 1937 in the rematch against Alexander Alekhine. Free video sample: Openings
+
+Bobby Fischer famously came from behind to defeat Boris Spassky in Reykjavik in 1972 , but the American fell behind very early in the match, having lost the first game and forfeited the second. By the halfway mark of what was scheduled to be a 24-game encounter, Fischer was already leading by a 7–5 score.
+
+One of the most remarkable comebacks in the history of World Championship matches was that of Max Euwe against Alexander Alekhine in 1935 . The Dutchman found himself three points behind early in the match and was still trailing by two points after game 19. Euwe went on to claim the world title by a 15½–14½ score in a match whose regulations required the winner to score more than 15 points and obtain at least six victories.
+
+Gukesh, in contrast, knows exactly how many opportunities he has left to make up the deficit.
+
+On his way to a historic comeback? - Gukesh Dommaraju | Photo: Michal Walusza
+
+In Wednesday's game, Gukesh deviated from the 1...e5 he had played the two previous times Sindarov had opened with 1.e4 , opting instead for the French Defence. Sindarov went for the solid Exchange Variation with 3.exd5 , later acknowledging that he had been surprised by his opponent's choice of opening.
+
+Neither player seemed to have anticipated the other's approach. Gukesh spent 12 minutes before playing 6...Ng6 , while Sindarov went into a 20-minute think before already introducing a novelty with 7.a3
+
+Anish Giri, commenting on the game on X , noted that neither contender seemed particularly well-prepared for the position on the board, and neatly summed up the players' intentions:
+
+Sindarov is trying to be safe, while Gukesh is trying to generate a fight over the board.
+
+As the middlegame unfolded, Gukesh's approach became increasingly apparent to the commentators. Peter Svidler noted that the defending champion was looking to reach a difficult endgame, even if that meant accepting an objectively slightly inferior position.
+
+Once the queens were traded (i.e, after 22...Qc4 23.Qxc4 dxc4 ) the asymmetrical pawn structure ensured that there was still plenty to play for despite the absence of the most powerful pieces on the board.
+
+Much as in the first five games of the match, both contenders impressed commentators and spectators alike with the precision of their play. Referring to the position following Sindarov's 30.Ka2 , Gukesh explained at the post-game press conference:
+
+It almost feels like zugzwang because all the pieces for both sides are in ideal places.
+
+By this point, it had become clear that it was the defending champion who was pushing for an advantage - much as he had done in the strategically rich third game of the match, also with the black pieces. The clock situation also favoured Gukesh, who had 17 minutes at his disposal compared to Sindarov's 10, with ten moves still to be made before the time control and no increments.
+
+Once again, though, the challenger demonstrated remarkable composure and positional understanding. Sindarov correctly gave up his bishop to deal with Black's advanced passed pawn: 41...f2 42.Bxf2 Rxf2
+
+Despite the material imbalance, the resulting endgame was objectively drawn. The contenders called it a day on move 48, when White could already get rid of Black's last remaining pawn by playing b2-b4, though other continuations also held the balance.
+
+Top Choice Repertoire: Play the French Defence Vol.1 & 2 In this two-volume video course former world-champion and startrainer Rustam Kasimdzhanov shows you the ins and outs of this hugely complex opening.
+
+Game seven featured both an interesting opening battle and a complex endgame contest | Photo: Michal Walusza
+
+As Peter Leko pointed out, this was an encouraging game for Gukesh. Following two painful consecutive defeats, the defending champion managed to stop Sindarov's momentum and regain a sense of control over proceedings. The fact that he did so with the black pieces makes Wednesday's performance all the more valuable from a psychological standpoint.
+
+Nonetheless, Sindarov has yet to make a major mistake in seven games and finds himself in a very favourable position going into the second half of the match.
+
+The Uzbek grandmaster has already demonstrated his ability to manage a sizeable lead in a high-stakes event this year. At the Candidates in Cyprus, Sindarov had a 1½-point advantage over his closest pursuer, Fabiano Caruana, after seven of fourteen rounds. He subsequently kept matters under control to secure overall victory with a round to spare .
+
+Still, the defending champion's performance on Wednesday was a step in the right direction.
+
+Challenger Javokhir Sindarov remains two points ahead | Photo: Y.E. Nisenbaum
+
+Your Calculation Compass: Know When to Calculate In this insightful video course, Grandmaster David Navara shares practical advice on when to calculate deeply in a position — and just as importantly, when not to. In this insightful video course, Grandmaster David Navara shares practical advice on when to calculate deeply in a position — and just as importantly, when not to. Free sample video: Introduction Free sample video: Invisible moves
+
+A selfie with the youngest-ever classical world chess champion | Photo: Y.E. Nisenbaum
+
+---
+
+**Original Source:** [Chess News | ChessBase](https://en.chessbase.com/post/world-championship-2026-7)`,
+    title_en: `World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead - Chess News | ChessBase`,
+    summary_en: `World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead Chess News | ChessBase Gukesh stays two points behind Sindarov after eventful draw in game 7 of World Chess Championship ESPN India World Chess Champions`,
+    content_en: `### The Modern Nimzo-Indian: Your Key to Success with Black
+
+The Nimzo-Indian has stood the test of time for over a century: Still a top choice for elite players today, from Magnus Carlsen to Praggnanandhaa, it remains one of Black's most reliable ways to fight for real chances against 1.d4 2.c4 3.Nc3.
+
+### Gukesh stops the challenger's momentum
+
+Javokhir Sindarov maintained his two-point lead in the World Chess Championship match after signing a 48-move draw with defending champion Gukesh Dommaraju in Wednesday's seventh game in Geneva. At the halfway mark of the 14-game encounter, a two-point deficit is quite substantial, particularly given the accuracy with which the challenger has played throughout the match.
+
+One factor in Gukesh's favour is that he will have the white pieces in four of the seven remaining games. Sindarov, on the other hand, can take encouragement from the fact that the greatest comebacks in World Championship history have generally taken place in considerably longer matches.
+
+Master Class Vol. 18: Max Euwe Experts examine the games of Max Euwe. Let them show you which openings Euwe chose to play, where his strength in middlegames were, which tactical abilities he had or how he outplayed his opponents in the endgame. Max Euwe became the fifth World Chess Champion after beating Alexander Alekhine in the 1935 World Championship match. A maths teacher by profession, Euwe remained an amateur throughout his life, but was still the best chess player in the Netherlands, and one of the world's best players. Euwe holds the record for the most Dutch national championships, with twelve. After winning the World Championship, Euwe was also the world's best player for a while. He lost the title again in 1937 in the rematch against Alexander Alekhine. Free video sample: Openings
+
+Bobby Fischer famously came from behind to defeat Boris Spassky in Reykjavik in 1972 , but the American fell behind very early in the match, having lost the first game and forfeited the second. By the halfway mark of what was scheduled to be a 24-game encounter, Fischer was already leading by a 7–5 score.
+
+One of the most remarkable comebacks in the history of World Championship matches was that of Max Euwe against Alexander Alekhine in 1935 . The Dutchman found himself three points behind early in the match and was still trailing by two points after game 19. Euwe went on to claim the world title by a 15½–14½ score in a match whose regulations required the winner to score more than 15 points and obtain at least six victories.
+
+Gukesh, in contrast, knows exactly how many opportunities he has left to make up the deficit.
+
+On his way to a historic comeback? - Gukesh Dommaraju | Photo: Michal Walusza
+
+In Wednesday's game, Gukesh deviated from the 1...e5 he had played the two previous times Sindarov had opened with 1.e4 , opting instead for the French Defence. Sindarov went for the solid Exchange Variation with 3.exd5 , later acknowledging that he had been surprised by his opponent's choice of opening.
+
+Neither player seemed to have anticipated the other's approach. Gukesh spent 12 minutes before playing 6...Ng6 , while Sindarov went into a 20-minute think before already introducing a novelty with 7.a3
+
+Anish Giri, commenting on the game on X , noted that neither contender seemed particularly well-prepared for the position on the board, and neatly summed up the players' intentions:
+
+Sindarov is trying to be safe, while Gukesh is trying to generate a fight over the board.
+
+As the middlegame unfolded, Gukesh's approach became increasingly apparent to the commentators. Peter Svidler noted that the defending champion was looking to reach a difficult endgame, even if that meant accepting an objectively slightly inferior position.
+
+Once the queens were traded (i.e, after 22...Qc4 23.Qxc4 dxc4 ) the asymmetrical pawn structure ensured that there was still plenty to play for despite the absence of the most powerful pieces on the board.
+
+Much as in the first five games of the match, both contenders impressed commentators and spectators alike with the precision of their play. Referring to the position following Sindarov's 30.Ka2 , Gukesh explained at the post-game press conference:
+
+It almost feels like zugzwang because all the pieces for both sides are in ideal places.
+
+By this point, it had become clear that it was the defending champion who was pushing for an advantage - much as he had done in the strategically rich third game of the match, also with the black pieces. The clock situation also favoured Gukesh, who had 17 minutes at his disposal compared to Sindarov's 10, with ten moves still to be made before the time control and no increments.
+
+Once again, though, the challenger demonstrated remarkable composure and positional understanding. Sindarov correctly gave up his bishop to deal with Black's advanced passed pawn: 41...f2 42.Bxf2 Rxf2
+
+Despite the material imbalance, the resulting endgame was objectively drawn. The contenders called it a day on move 48, when White could already get rid of Black's last remaining pawn by playing b2-b4, though other continuations also held the balance.
+
+Top Choice Repertoire: Play the French Defence Vol.1 & 2 In this two-volume video course former world-champion and startrainer Rustam Kasimdzhanov shows you the ins and outs of this hugely complex opening.
+
+Game seven featured both an interesting opening battle and a complex endgame contest | Photo: Michal Walusza
+
+As Peter Leko pointed out, this was an encouraging game for Gukesh. Following two painful consecutive defeats, the defending champion managed to stop Sindarov's momentum and regain a sense of control over proceedings. The fact that he did so with the black pieces makes Wednesday's performance all the more valuable from a psychological standpoint.
+
+Nonetheless, Sindarov has yet to make a major mistake in seven games and finds himself in a very favourable position going into the second half of the match.
+
+The Uzbek grandmaster has already demonstrated his ability to manage a sizeable lead in a high-stakes event this year. At the Candidates in Cyprus, Sindarov had a 1½-point advantage over his closest pursuer, Fabiano Caruana, after seven of fourteen rounds. He subsequently kept matters under control to secure overall victory with a round to spare .
+
+Still, the defending champion's performance on Wednesday was a step in the right direction.
+
+Challenger Javokhir Sindarov remains two points ahead | Photo: Y.E. Nisenbaum
+
+Your Calculation Compass: Know When to Calculate In this insightful video course, Grandmaster David Navara shares practical advice on when to calculate deeply in a position — and just as importantly, when not to. In this insightful video course, Grandmaster David Navara shares practical advice on when to calculate deeply in a position — and just as importantly, when not to. Free sample video: Introduction Free sample video: Invisible moves
+
+A selfie with the youngest-ever classical world chess champion | Photo: Y.E. Nisenbaum
+
+---
+
+**Original Source:** [Chess News | ChessBase](https://en.chessbase.com/post/world-championship-2026-7)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Chess News | ChessBase.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead - Chess News | ChessBase.`,
+    primary_source: `Chess News | ChessBase`,
+  },
+  {
+    id: 465,
+    title: `हेड कोच को सलाम...', गौतम गंभीर की बातों पर रवि शास्त्री का पलटवार, हर्षा भोगले ने भी लिए मजे - AajTak`,
+    slug: `sports-breaking-report-15738-465-2026`,
+    original_title: `हेड कोच को सलाम...', गौतम गंभीर की बातों पर रवि शास्त्री का पलटवार, हर्षा भोगले ने भी लिए मजे - AajTak`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:12Z`,
+    updated_at: `2026-12-03T04:06:12Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/sports/cricket/story/ravi-shastri-dig-at-gautam-gambhir-team-india-transition-harsha-bhogle-tspok-dskc-2712113-2026-12-02`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0fae417a3ad-ravi-shastri-gautam-gambhir-023600143.jpg`,
+    image_alt: `हेड कोच को सलाम...', गौतम गंभीर की बातों पर रवि शास्त्री का पलटवार, हर्षा भोगले ने भी लिए मजे - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `'हेड कोच को सलाम...', गौतम गंभीर की बातों पर रवि शास्त्री का पलटवार, हर्षा भोगले ने भी लिए मजे AajTak गंभीर क्यों भड़के, गावस्कर ने क्या कहा था? हर्षा भोगले के सवाल से शुरू हुई पूरी कहानी! AajTak गंभीर के बयान पर भड़का पूर्व भारतीय क्रिकेटर`,
+    content: `### न्यूजीलैंड के खिलाफ टेस्ट सीरीज ड्रॉ होने के बाद टीम इंडिया के हेड कोच गौतम गंभीर पर पूर्व कोच रवि शास्त्री ने तंज कसा है. उन्होंने टीम को हमेशा ट्रांजिशन (बदलाव के दौर) में रहने वाली बताया और अनुभव को वैकल्पिक करार दिया. शास्त्री की यह टिप्पणी गंभीर के पूर्व क्रिकेटरों पर दिए गए तीखे बयान के बाद आई है.
+
+न्यूजीलैंड दौरे पर वनडे और टी20 सीरीज जीतने के बाद भारतीय टीम टेस्ट सीरीज ड्रॉ करवा बैठी. दोनों टेस्ट मुकाबलों का कोई नतीजा नहीं निकल सका. इसके बाद पूर्व भारतीय कप्तान और टीम इंडिया के पूर्व हेड कोच रवि शास्त्री ने मौजूदा कोच गौतम गंभीर पर तीखा कटाक्ष किया है. उन्होंने गंभीर की कोचिंग में टीम के लगातार बदलाव के दौर से गुजरने पर सवाल उठाया.
+
+शास्त्री ने सोशल मीडिया प्लेटफॉर्म X पर लिखा- हेड कोच इंडिया को सलाम! ऐसी टीम के साथ टेस्ट सीरीज ड्रॉ करना जो हमेशा ट्रांजिशन (बदलाव के दौर) में रहती है. क्या उपलब्धि है! अनुभव वैकल्पिक है, ट्रांजिशन स्थायी है. बहुत बढ़िया!"
+
+Hats off to Head Coach India! Drawing a Test series with a team that is PERENNIALLY in transition. Some achievement, that! Experience optional, transition permanent. Well done!
+
+शास्त्री की यह व्यंग्यात्मक टिप्पणी गंभीर के उन बयानों की ओर इशारा करती है, जिनमें वह अक्सर भारतीय टीम के ट्रांजिशन में होने की बात कहते रहे हैं. विराट कोहली, रोहित शर्मा और आर अश्विन जैसे दिग्गजों के टेस्ट क्रिकेट से संन्यास के बाद गंभीर टीम में बदलाव की प्रक्रिया का जिक्र करते रहे हैं.
+
+गंभीर ने पूर्व क्रिकेटरों को दी थी खुली चुनौती शास्त्री की यह कमेंट न्यूजीलैंड के खिलाफ टेस्ट सीरीज के बाद गंभीर की प्रेस कॉन्फ्रेंस में दिए गए तीखे बयानों के बाद आई है. गंभीर ने टीम चयन की आलोचना करने वाले पूर्व क्रिकेटरों और कमेंटेटर्स को निशाने पर लिया था. खास तौर पर टेस्ट मैचों में तेज गेंदबाज मोहम्मद सिराज को बाहर रखने पर हुई आलोचना को लेकर उन्होंने अपनी बात रखी.
+
+गंभीर ने साफ कहा था कि भारतीय ड्रेसिंग रूम के बाहर होने वाली टिप्पणियों से उन्हें खास फर्क नहीं पड़ता.
+
+Gautam Gambhir has openly disrespected Sunil Gavaskar, Harsha Bhogle and other commentators, suggesting that their opinions have no value because they are sitting as NRIs. Maybe that’s exactly why our foreign bowling coach’s opinions have no value either, and our bowlers aren’t performing well. Perhaps nobody even listens to what he has to say.
+
+उन्होंने कहा- अगर आप मुझ पर हमला करना चाहते हैं तो उतना ही करें, जितना आप मेरे पलटवार को झेल सकें. क्योंकि मैं काफी कुछ सह सकता हूं. यह भी पढ़ें: 'सम्मान खोना...', गौतम गंभीर के NRI वाले बयान पर बवाल, सुनील गावस्कर का नाम लेकर मनोज तिवारी ने भी लगा दी क्लास
+
+गंभीर ने आगे कहा- ये कमेंटेटर कौन हैं? जो पिछले 30 साल से एनआरआई (NRI) स्टेटस बनाए हुए हैं. भारतीय ड्रेसिंग रूम में उनकी कोई अहमियत नहीं है. कुछ ऐसे कमेंटेटर हैं जिन्होंने कभी बल्ला तक नहीं पकड़ा. हमें उनके बारे में सोचने की जरूरत नहीं है.
+
+हालांकि, गंभीर ने किसी का नाम नहीं लिया था, लेकिन उनकी टिप्पणी पूर्व भारतीय कप्तान सुनील गावस्कर, रवि शास्त्री और कमेंटेटर हर्षा भोगले की ओर इशारा करती मानी गई. यह भी पढ़ें: गौतम गंभीर के 'NRI कमेंटेटर्स' वाले बयान पर भड़के रोहन गावस्कर, प‍िता के सपोर्ट में उतरे, शेन वॉर्न का पुराना ट्वीट शेयर कर कसा तंज
+
+VIKRANT GUPTA: BAT नहीं पकड़ा तो CRICKET की समझ नहीं? HARSHA BHOGLE पर साधा GAMBHIR ने निशाना? #VikrantGupta #GautamGambhir #HarshaBhogle #GambhirPressConference #IndianCricket #CricketCommentary #CricketNews #TeamIndia #INDvsNZ #SportsTak https://t.co/vbX9nMalC7
+
+हर्षा भोगले ने भी दिया था इशारों में जवाब गंभीर के बयान के बाद हर्षा भोगले ने सीधे तौर पर उनका नाम लिए बिना X पर एक रहस्यमयी पोस्ट साझा की थी. उन्होंने लिखा था कि एक अच्छी और लंबी पारी खेलने के लिए कुछ गेंदों को छोड़ना भी जरूरी होता है.
+
+As all good batsmen know, to play a long innings, you leave some balls outside the off stump. And when you do, the bowler's aggression is wasted. I have had a long innings. Leaving another and marking my guard for the next ball.
+
+भोगले ने कहा- जैसा कि सभी अच्छे बल्लेबाज जानते हैं, लंबी पारी खेलने के लिए ऑफ स्टंप के बाहर की कुछ गेंदों को छोड़ना पड़ता है. ऐसा करने पर गेंदबाज की आक्रामकता बेकार चली जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद के लिए अपना गार्ड ले रहा हूं.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/ravi-shastri-dig-at-gautam-gambhir-team-india-transition-harsha-bhogle-tspok-dskc-2712113-2026-12-02)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `हेड कोच को सलाम...', गौतम गंभीर की बातों पर रवि शास्त्री का पलटवार, हर्षा भोगले ने भी लिए मजे - AajTak`,
+    summary_hi: `'हेड कोच को सलाम...', गौतम गंभीर की बातों पर रवि शास्त्री का पलटवार, हर्षा भोगले ने भी लिए मजे AajTak गंभीर क्यों भड़के, गावस्कर ने क्या कहा था? हर्षा भोगले के सवाल से शुरू हुई पूरी कहानी! AajTak गंभीर के बयान पर भड़का पूर्व भारतीय क्रिकेटर`,
+    content_hi: `### न्यूजीलैंड के खिलाफ टेस्ट सीरीज ड्रॉ होने के बाद टीम इंडिया के हेड कोच गौतम गंभीर पर पूर्व कोच रवि शास्त्री ने तंज कसा है. उन्होंने टीम को हमेशा ट्रांजिशन (बदलाव के दौर) में रहने वाली बताया और अनुभव को वैकल्पिक करार दिया. शास्त्री की यह टिप्पणी गंभीर के पूर्व क्रिकेटरों पर दिए गए तीखे बयान के बाद आई है.
+
+न्यूजीलैंड दौरे पर वनडे और टी20 सीरीज जीतने के बाद भारतीय टीम टेस्ट सीरीज ड्रॉ करवा बैठी. दोनों टेस्ट मुकाबलों का कोई नतीजा नहीं निकल सका. इसके बाद पूर्व भारतीय कप्तान और टीम इंडिया के पूर्व हेड कोच रवि शास्त्री ने मौजूदा कोच गौतम गंभीर पर तीखा कटाक्ष किया है. उन्होंने गंभीर की कोचिंग में टीम के लगातार बदलाव के दौर से गुजरने पर सवाल उठाया.
+
+शास्त्री ने सोशल मीडिया प्लेटफॉर्म X पर लिखा- हेड कोच इंडिया को सलाम! ऐसी टीम के साथ टेस्ट सीरीज ड्रॉ करना जो हमेशा ट्रांजिशन (बदलाव के दौर) में रहती है. क्या उपलब्धि है! अनुभव वैकल्पिक है, ट्रांजिशन स्थायी है. बहुत बढ़िया!"
+
+Hats off to Head Coach India! Drawing a Test series with a team that is PERENNIALLY in transition. Some achievement, that! Experience optional, transition permanent. Well done!
+
+शास्त्री की यह व्यंग्यात्मक टिप्पणी गंभीर के उन बयानों की ओर इशारा करती है, जिनमें वह अक्सर भारतीय टीम के ट्रांजिशन में होने की बात कहते रहे हैं. विराट कोहली, रोहित शर्मा और आर अश्विन जैसे दिग्गजों के टेस्ट क्रिकेट से संन्यास के बाद गंभीर टीम में बदलाव की प्रक्रिया का जिक्र करते रहे हैं.
+
+गंभीर ने पूर्व क्रिकेटरों को दी थी खुली चुनौती शास्त्री की यह कमेंट न्यूजीलैंड के खिलाफ टेस्ट सीरीज के बाद गंभीर की प्रेस कॉन्फ्रेंस में दिए गए तीखे बयानों के बाद आई है. गंभीर ने टीम चयन की आलोचना करने वाले पूर्व क्रिकेटरों और कमेंटेटर्स को निशाने पर लिया था. खास तौर पर टेस्ट मैचों में तेज गेंदबाज मोहम्मद सिराज को बाहर रखने पर हुई आलोचना को लेकर उन्होंने अपनी बात रखी.
+
+गंभीर ने साफ कहा था कि भारतीय ड्रेसिंग रूम के बाहर होने वाली टिप्पणियों से उन्हें खास फर्क नहीं पड़ता.
+
+Gautam Gambhir has openly disrespected Sunil Gavaskar, Harsha Bhogle and other commentators, suggesting that their opinions have no value because they are sitting as NRIs. Maybe that’s exactly why our foreign bowling coach’s opinions have no value either, and our bowlers aren’t performing well. Perhaps nobody even listens to what he has to say.
+
+उन्होंने कहा- अगर आप मुझ पर हमला करना चाहते हैं तो उतना ही करें, जितना आप मेरे पलटवार को झेल सकें. क्योंकि मैं काफी कुछ सह सकता हूं. यह भी पढ़ें: 'सम्मान खोना...', गौतम गंभीर के NRI वाले बयान पर बवाल, सुनील गावस्कर का नाम लेकर मनोज तिवारी ने भी लगा दी क्लास
+
+गंभीर ने आगे कहा- ये कमेंटेटर कौन हैं? जो पिछले 30 साल से एनआरआई (NRI) स्टेटस बनाए हुए हैं. भारतीय ड्रेसिंग रूम में उनकी कोई अहमियत नहीं है. कुछ ऐसे कमेंटेटर हैं जिन्होंने कभी बल्ला तक नहीं पकड़ा. हमें उनके बारे में सोचने की जरूरत नहीं है.
+
+हालांकि, गंभीर ने किसी का नाम नहीं लिया था, लेकिन उनकी टिप्पणी पूर्व भारतीय कप्तान सुनील गावस्कर, रवि शास्त्री और कमेंटेटर हर्षा भोगले की ओर इशारा करती मानी गई. यह भी पढ़ें: गौतम गंभीर के 'NRI कमेंटेटर्स' वाले बयान पर भड़के रोहन गावस्कर, प‍िता के सपोर्ट में उतरे, शेन वॉर्न का पुराना ट्वीट शेयर कर कसा तंज
+
+VIKRANT GUPTA: BAT नहीं पकड़ा तो CRICKET की समझ नहीं? HARSHA BHOGLE पर साधा GAMBHIR ने निशाना? #VikrantGupta #GautamGambhir #HarshaBhogle #GambhirPressConference #IndianCricket #CricketCommentary #CricketNews #TeamIndia #INDvsNZ #SportsTak https://t.co/vbX9nMalC7
+
+हर्षा भोगले ने भी दिया था इशारों में जवाब गंभीर के बयान के बाद हर्षा भोगले ने सीधे तौर पर उनका नाम लिए बिना X पर एक रहस्यमयी पोस्ट साझा की थी. उन्होंने लिखा था कि एक अच्छी और लंबी पारी खेलने के लिए कुछ गेंदों को छोड़ना भी जरूरी होता है.
+
+As all good batsmen know, to play a long innings, you leave some balls outside the off stump. And when you do, the bowler's aggression is wasted. I have had a long innings. Leaving another and marking my guard for the next ball.
+
+भोगले ने कहा- जैसा कि सभी अच्छे बल्लेबाज जानते हैं, लंबी पारी खेलने के लिए ऑफ स्टंप के बाहर की कुछ गेंदों को छोड़ना पड़ता है. ऐसा करने पर गेंदबाज की आक्रामकता बेकार चली जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद के लिए अपना गार्ड ले रहा हूं.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/ravi-shastri-dig-at-gautam-gambhir-team-india-transition-harsha-bhogle-tspok-dskc-2712113-2026-12-02)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक हेड कोच को सलाम...', गौतम गंभीर की बातों पर रवि शास्त्री का पलटवार, हर्षा भोगले ने भी लिए मजे - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 466,
+    title: `Vedang Raina confirms breakup with Khushi Kapoor on 'Koffee With Karan 9', saying, 'We ended things. I’m`,
+    slug: `vedang-raina-confirms-breakup-with-khushi-kapoor-on-koffee-with-karan-2026`,
+    original_title: `Vedang Raina confirms breakup with Khushi Kapoor on 'Koffee With Karan 9', saying, 'We ended things. I’m`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:15Z`,
+    updated_at: `2026-12-03T04:06:15Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vedang-raina-confirms-breakup-with-khushi-kapoor-on-koffee-with-karan-9-saying-we-ended-things-im-single-sharvari-talks-about-being-still-very-good-friends-with-ex-sunny-kaushal/articleshow/136381894.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/vedang-raina-confirms-breakup-with-khushi-kapoor-on-koffee-with-karan-2026.jpg`,
+    image_alt: `Vedang Raina confirms breakup with Khushi Kapoor on 'Koffee With Karan 9', saying, 'We ended things. I’m`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Vedang Raina has confirmed for the first time that he dated Khushi Kapoor and that the two have now split. Speaking on 'Koffee With Karan 9', he also shut down speculation about a romance with his 'Main Vaapas Aaunga' co-star Sharvari.Vedan`,
+    content: `Vedang Raina has confirmed for the first time that he dated Khushi Kapoor and that the two have now split. Speaking on 'Koffee With Karan 9', he also shut down speculation about a romance with his 'Main Vaapas Aaunga' co-star Sharvari.Vedang Raina on his breakupTalking about the split on the chat show, Vedang Raina said, "We ended things.
+
+I’m single."Vedang Raina and Sharvari on dating rumoursKaran Johar wondered if Vedang Raina was seeing Sharvari, who recently parted ways with Sunny, Vicky Kaushal's brother. Vedang said no, and Sharvari explained what happened. She said, “The funny story is that he and I also did not know that we had individually broken up with our respective partners.
+
+And we had read these things online, but we never spoke to each other about it."The awkward meetingShe then recalled a run-in. “And I remember when we bumped into each other; he was shooting for something. I was doing 'Yeh Prem Mol Liya'. We happened to be around the same place, and we were very scared to ask each other.
+
+I was like, ‘Did you?’ And he’s like, ‘Do we even want to talk about something? Did you?’ And it was really awkward between us," Sharvari added.Vedang on life after a breakupAsked whether things became uncomfortable after being part of each other’s daily lives, Vedang shared, “Well, I think that happens in the dynamics of any relationship.
+
+So, that’s something you have to kind of get used to. I mean, you don’t just break it off with the person you’re with. It’s like, you know, this entire world that you were surrounded by. Because it feels like a habit, right, to be around those people and to be around the same company all the time.
+
+So, that part, yeah, it takes a bit of getting used to. But yeah, you get over it."Sharvari on her bond with Sunny Kaushal, Katrina Kaif and Vicky KaushalKaran Johar put the same question to Sharvari, asking whether her equation with Katrina Kaif and Vicky had changed. She replied, “I think there’s zero awkwardness because I’m a people’s person, like I’m a person’s person.
+
+I really enjoy friendships. Of course, I got introduced to a lot of people through my relationship, and I’m also still very good friends with Sunny. But I feel like all of us found individual friendships amongst each other, and I think that will never change. It’s an amazing feeling to be in love, but sometimes things work out and sometimes they don’t, and we learn things.
+
+But I think friendships don’t change. Those things can’t change purely because of a breakup."Vedang Raina and Sharvari shared screen space in Imtiaz Ali's 'Main Vaapas Aaunga'. The film was released in theatres on June 12, 2026.Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vedang-raina-confirms-breakup-with-khushi-kapoor-on-koffee-with-karan-9-saying-we-ended-things-im-single-sharvari-talks-about-being-still-very-good-friends-with-ex-sunny-kaushal/articleshow/136381894.cms)`,
+    title_en: `Vedang Raina confirms breakup with Khushi Kapoor on 'Koffee With Karan 9', saying, 'We ended things. I’m`,
+    summary_en: `Vedang Raina has confirmed for the first time that he dated Khushi Kapoor and that the two have now split. Speaking on 'Koffee With Karan 9', he also shut down speculation about a romance with his 'Main Vaapas Aaunga' co-star Sharvari.Vedan`,
+    content_en: `Vedang Raina has confirmed for the first time that he dated Khushi Kapoor and that the two have now split. Speaking on 'Koffee With Karan 9', he also shut down speculation about a romance with his 'Main Vaapas Aaunga' co-star Sharvari.Vedang Raina on his breakupTalking about the split on the chat show, Vedang Raina said, "We ended things.
+
+I’m single."Vedang Raina and Sharvari on dating rumoursKaran Johar wondered if Vedang Raina was seeing Sharvari, who recently parted ways with Sunny, Vicky Kaushal's brother. Vedang said no, and Sharvari explained what happened. She said, “The funny story is that he and I also did not know that we had individually broken up with our respective partners.
+
+And we had read these things online, but we never spoke to each other about it."The awkward meetingShe then recalled a run-in. “And I remember when we bumped into each other; he was shooting for something. I was doing 'Yeh Prem Mol Liya'. We happened to be around the same place, and we were very scared to ask each other.
+
+I was like, ‘Did you?’ And he’s like, ‘Do we even want to talk about something? Did you?’ And it was really awkward between us," Sharvari added.Vedang on life after a breakupAsked whether things became uncomfortable after being part of each other’s daily lives, Vedang shared, “Well, I think that happens in the dynamics of any relationship.
+
+So, that’s something you have to kind of get used to. I mean, you don’t just break it off with the person you’re with. It’s like, you know, this entire world that you were surrounded by. Because it feels like a habit, right, to be around those people and to be around the same company all the time.
+
+So, that part, yeah, it takes a bit of getting used to. But yeah, you get over it."Sharvari on her bond with Sunny Kaushal, Katrina Kaif and Vicky KaushalKaran Johar put the same question to Sharvari, asking whether her equation with Katrina Kaif and Vicky had changed. She replied, “I think there’s zero awkwardness because I’m a people’s person, like I’m a person’s person.
+
+I really enjoy friendships. Of course, I got introduced to a lot of people through my relationship, and I’m also still very good friends with Sunny. But I feel like all of us found individual friendships amongst each other, and I think that will never change. It’s an amazing feeling to be in love, but sometimes things work out and sometimes they don’t, and we learn things.
+
+But I think friendships don’t change. Those things can’t change purely because of a breakup."Vedang Raina and Sharvari shared screen space in Imtiaz Ali's 'Main Vaapas Aaunga'. The film was released in theatres on June 12, 2026.Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vedang-raina-confirms-breakup-with-khushi-kapoor-on-koffee-with-karan-9-saying-we-ended-things-im-single-sharvari-talks-about-being-still-very-good-friends-with-ex-sunny-kaushal/articleshow/136381894.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Vedang Raina confirms breakup with Khushi Kapoor on 'Koffee With Karan 9', saying, 'We ended things. I’m.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 467,
+    title: `Ramayana box office collection day 27: बॉक्स ऑफिस पर 'रामायण' की सुनामी! भारत में 1000 करोड़ पार कलेक्शन, वर्ल्डवाइड 2000 करोड़ के करीब! - AajTak`,
+    slug: `ramayana-box-office-collection-day-27-1000-2000-aajtak-2026`,
+    original_title: `Ramayana box office collection day 27: बॉक्स ऑफिस पर 'रामायण' की सुनामी! भारत में 1000 करोड़ पार कलेक्शन, वर्ल्डवाइड 2000 करोड़ के करीब! - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:20Z`,
+    updated_at: `2026-12-03T04:06:20Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-collection-day-27-ranbir-kapoor-and-yash-film-crosses-1044-crore-in-india-tmovg-dskc-2711866-2026-12-02`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b0f7843924b8-ramayana-box-office-collection-day-27-024538407.jpg`,
+    image_alt: `Ramayana box office collection day 27: बॉक्स ऑफिस पर 'रामायण' की सुनामी! भारत में 1000 करोड़ पार कलेक्शन, वर्ल्डवाइड 2000 करोड़ के करीब! - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `इंडियन सिनेमा में &#039;रामायण&#039; इस साल की सबसे बड़ी हिट बनकर उभरी है. दर्शकों को बेसब्री से इंतजार था, और यह पौराणिक दिवाली के मौके पर सिनेमाघरों में रिलीज हुई थी, अब यह फिल्म भारत में बॉक्स ऑफिस पर ₹1000 करोड़ का आंकड़ा पार कर चुकी है`,
+    content: `इंडियन सिनेमा में &#039;रामायण&#039; इस साल की सबसे बड़ी हिट बनकर उभरी है. दर्शकों को बेसब्री से इंतजार था, और यह पौराणिक दिवाली के मौके पर सिनेमाघरों में रिलीज हुई थी, अब यह फिल्म भारत में बॉक्स ऑफिस पर ₹1000 करोड़ का आंकड़ा पार कर चुकी है. और पढ़ेंरिलीज़ के पहले दिन भारत में फिल्म ने ₹64.85 करोड़ की कमाई की, जो बॉलीवुड इतिहास की चौथी सबसे बड़ी ओपनिंग रही.
+
+शनिवार को फिल्म की कमाई में उछाल आया और इसने ₹69.80 करोड़ कमाए. इसके बाद सोमवार को फिल्म ने ₹107 करोड़ और मंगलवार को ₹94 करोड़ (नेट) की कमाई की, जो भारतीय सिनेमा के इतिहास में सबसे ज्यादा है.रामायण का बॉक्स ऑफिस कलेक्शन&#039;रामायण&#039; ने अपने पहले हफ्ते में ₹564.60 करोड़, दूसरे हफ्ते में ₹299.15 करोड़ और तीसरे हफ्ते में ₹128.35 करोड़ की कमाई की.
+
+तीसरे हफ्ते में फिल्म की कमाई में कुछ गिरावट आई, जिसे देखते हुए मेकर्स ने पूरे भारत में टिकट की कीमतें कम कर दीं. इसका फिल्म को फायदा मिला और यह वर्किंग डेज (हफ्ते के दिनों) में भी अपनी पकड़ बनाए रखने में कामयाब रही. Advertisement        ट्रेड वेबसाइट &#039;सैकनिल्क&#039; (Sacnilk) के अनुसार, &#039;रामायण&#039; ने मंगलवार को भारत में ₹6.75 करोड़ (नेट) की कमाई की, जिससे इसका कुल घरेलू कलेक्शन ₹1044.90 करोड़ तक पहुंच गया.
+
+मंगलवार की कमाई सोमवार से ज्यादा रही, जो यह दिखाता है कि वर्किंग डेज में भी फिल्म का प्रदर्शन मजबूत बना हुआ है. वहीं 27वें दिन विदेशों में भी 3 करोड़ रुपये की कमाई की, जिससे इसकी कुल विदेशी कमाई 618 करोड़ रुपये हो गई है. अब इसकी दुनिया भर में कुल कमाई 1,865.75 करोड़ रुपये हो गई है.
+
+अपने चौथे हफ्ते में, फिल्म ने भारत में अब तक 62.45 करोड़ रुपये की कमाई की है. अब यह देखना दिलचस्प होगा कि 4 दिसंबर को रिलीज होने वाली दो नई फिल्मों - &#039;ईठा&#039; और &#039;मातृभूमि&#039; - के बीच &#039;रामायण&#039; कैसा प्रदर्शन करती है.रामायण के बारे मेंरणबीर कपूर अभिनीत यह फिल्म बॉक्स ऑफिस पर ₹1000 करोड़ का आंकड़ा पार करने वाली चौथी भारतीय फिल्म बन गई है.
+
+इससे पहले &#039;बाहुबली 2: द कन्क्लूजन&#039;, &#039;पुष्पा 2: द रूल&#039; और &#039;धुरंधर 2: द रिवेंज&#039; ने यह मुकाम हासिल किया था. &#039;धुरंधर 2&#039; (जो इसी साल रिलीज़ हुई थी) के बाद, यह इस मुकाम तक पहुंचने वाली दूसरी बॉलीवुड फिल्म है.नितेश तिवारी के डायरेक्शन में बनी इस पौराणिक महाकाव्य आधारित फिल्म में रणबीर कपूर भगवान राम की, साई पल्लवी सीता की, यश रावण की और रवि दुबे लक्ष्मण की भूमिका निभा रहे हैं.
+
+इनके अलावा, फिल्म में काजल अग्रवाल, लारा दत्ता, अरुण गोविल, रकुल प्रीत सिंह और विवेक ओबेरॉय भी अहम किरदारों में नजर आएंगे. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-collection-day-27-ranbir-kapoor-and-yash-film-crosses-1044-crore-in-india-tmovg-dskc-2711866-2026-12-02)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Ramayana box office collection day 27: बॉक्स ऑफिस पर 'रामायण' की सुनामी! भारत में 1000 करोड़ पार कलेक्शन, वर्ल्डवाइड 2000 करोड़ के करीब! - AajTak`,
+    summary_hi: `इंडियन सिनेमा में &#039;रामायण&#039; इस साल की सबसे बड़ी हिट बनकर उभरी है. दर्शकों को बेसब्री से इंतजार था, और यह पौराणिक दिवाली के मौके पर सिनेमाघरों में रिलीज हुई थी, अब यह फिल्म भारत में बॉक्स ऑफिस पर ₹1000 करोड़ का आंकड़ा पार कर चुकी है`,
+    content_hi: `इंडियन सिनेमा में &#039;रामायण&#039; इस साल की सबसे बड़ी हिट बनकर उभरी है. दर्शकों को बेसब्री से इंतजार था, और यह पौराणिक दिवाली के मौके पर सिनेमाघरों में रिलीज हुई थी, अब यह फिल्म भारत में बॉक्स ऑफिस पर ₹1000 करोड़ का आंकड़ा पार कर चुकी है. और पढ़ेंरिलीज़ के पहले दिन भारत में फिल्म ने ₹64.85 करोड़ की कमाई की, जो बॉलीवुड इतिहास की चौथी सबसे बड़ी ओपनिंग रही.
+
+शनिवार को फिल्म की कमाई में उछाल आया और इसने ₹69.80 करोड़ कमाए. इसके बाद सोमवार को फिल्म ने ₹107 करोड़ और मंगलवार को ₹94 करोड़ (नेट) की कमाई की, जो भारतीय सिनेमा के इतिहास में सबसे ज्यादा है.रामायण का बॉक्स ऑफिस कलेक्शन&#039;रामायण&#039; ने अपने पहले हफ्ते में ₹564.60 करोड़, दूसरे हफ्ते में ₹299.15 करोड़ और तीसरे हफ्ते में ₹128.35 करोड़ की कमाई की.
+
+तीसरे हफ्ते में फिल्म की कमाई में कुछ गिरावट आई, जिसे देखते हुए मेकर्स ने पूरे भारत में टिकट की कीमतें कम कर दीं. इसका फिल्म को फायदा मिला और यह वर्किंग डेज (हफ्ते के दिनों) में भी अपनी पकड़ बनाए रखने में कामयाब रही. Advertisement        ट्रेड वेबसाइट &#039;सैकनिल्क&#039; (Sacnilk) के अनुसार, &#039;रामायण&#039; ने मंगलवार को भारत में ₹6.75 करोड़ (नेट) की कमाई की, जिससे इसका कुल घरेलू कलेक्शन ₹1044.90 करोड़ तक पहुंच गया.
+
+मंगलवार की कमाई सोमवार से ज्यादा रही, जो यह दिखाता है कि वर्किंग डेज में भी फिल्म का प्रदर्शन मजबूत बना हुआ है. वहीं 27वें दिन विदेशों में भी 3 करोड़ रुपये की कमाई की, जिससे इसकी कुल विदेशी कमाई 618 करोड़ रुपये हो गई है. अब इसकी दुनिया भर में कुल कमाई 1,865.75 करोड़ रुपये हो गई है.
+
+अपने चौथे हफ्ते में, फिल्म ने भारत में अब तक 62.45 करोड़ रुपये की कमाई की है. अब यह देखना दिलचस्प होगा कि 4 दिसंबर को रिलीज होने वाली दो नई फिल्मों - &#039;ईठा&#039; और &#039;मातृभूमि&#039; - के बीच &#039;रामायण&#039; कैसा प्रदर्शन करती है.रामायण के बारे मेंरणबीर कपूर अभिनीत यह फिल्म बॉक्स ऑफिस पर ₹1000 करोड़ का आंकड़ा पार करने वाली चौथी भारतीय फिल्म बन गई है.
+
+इससे पहले &#039;बाहुबली 2: द कन्क्लूजन&#039;, &#039;पुष्पा 2: द रूल&#039; और &#039;धुरंधर 2: द रिवेंज&#039; ने यह मुकाम हासिल किया था. &#039;धुरंधर 2&#039; (जो इसी साल रिलीज़ हुई थी) के बाद, यह इस मुकाम तक पहुंचने वाली दूसरी बॉलीवुड फिल्म है.नितेश तिवारी के डायरेक्शन में बनी इस पौराणिक महाकाव्य आधारित फिल्म में रणबीर कपूर भगवान राम की, साई पल्लवी सीता की, यश रावण की और रवि दुबे लक्ष्मण की भूमिका निभा रहे हैं.
+
+इनके अलावा, फिल्म में काजल अग्रवाल, लारा दत्ता, अरुण गोविल, रकुल प्रीत सिंह और विवेक ओबेरॉय भी अहम किरदारों में नजर आएंगे. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-collection-day-27-ranbir-kapoor-and-yash-film-crosses-1044-crore-in-india-tmovg-dskc-2711866-2026-12-02)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Ramayana box office collection day 27: बॉक्स ऑफिस पर 'रामायण' की सुनामी! भारत में 1000 करोड़ पार कलेक्शन, वर्ल्डवाइड 2000 करोड़ के करीब! - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 468,
+    title: `Andaman and Nicobar plans to develop maritime tourism circuits with ASEAN countries: LG Dinesh Sharma - ET Government`,
+    slug: `andaman-and-nicobar-plans-to-develop-maritime-tourism-circuits-with-as-2026`,
+    original_title: `Andaman and Nicobar plans to develop maritime tourism circuits with ASEAN countries: LG Dinesh Sharma - ET Government`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:24Z`,
+    updated_at: `2026-12-03T04:06:24Z`,
+    source_name: `ET Government`,
+    source_url: `https://government.economictimes.indiatimes.com/news/governance/andaman-and-nicobar-plans-to-develop-maritime-tourism-circuits-with-asean-countries-lg-dinesh-sharma/136373404`,
+    source_courtesy: `Source: ET Government`,
+    image_url: `/images/articles/andaman-and-nicobar-plans-to-develop-maritime-tourism-circuits-with-as-2026.jpg`,
+    image_alt: `Andaman and Nicobar plans to develop maritime tourism circuits with ASEAN countries: LG Dinesh Sharma - ET Government`,
+    image_courtesy: `Image: ET Government (External Source Attribution)`,
+    image_photographer: `ET Government`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Andaman and Nicobar plans to develop maritime tourism circuits with ASEAN countries: LG Dinesh Sharma ET Government`,
+    content: `### National PSU Residential Summit 2026
+
+### The 10th edition of the National PSU Residential Summit 2026, scheduled to be held at Crowne Plaza, Kochi, Kerala on 04–06 December, 2026, stands at the absolute vanguard of the nation’s next leg of industrial evolution.
+
+### The Economic Times Skill Conclave 2026
+
+### The Economic Times Skill Conclave 2026 will bring together senior policymakers, government representatives, industry leaders, employers, skilling institutions and ecosystem stakeholders to deliberate on the changing dynamics of India's skill-developm
+
+### India's infrastructure is moving deeper into mountains, complex geology, dense urban environments and environmentally sensitive terrain—pushing tunnelling and underground construction into increasingly demanding conditions.
+
+---
+
+**Original Source:** [ET Government](https://government.economictimes.indiatimes.com/news/governance/andaman-and-nicobar-plans-to-develop-maritime-tourism-circuits-with-asean-countries-lg-dinesh-sharma/136373404)`,
+    title_en: `Andaman and Nicobar plans to develop maritime tourism circuits with ASEAN countries: LG Dinesh Sharma - ET Government`,
+    summary_en: `Andaman and Nicobar plans to develop maritime tourism circuits with ASEAN countries: LG Dinesh Sharma ET Government`,
+    content_en: `### National PSU Residential Summit 2026
+
+### The 10th edition of the National PSU Residential Summit 2026, scheduled to be held at Crowne Plaza, Kochi, Kerala on 04–06 December, 2026, stands at the absolute vanguard of the nation’s next leg of industrial evolution.
+
+### The Economic Times Skill Conclave 2026
+
+### The Economic Times Skill Conclave 2026 will bring together senior policymakers, government representatives, industry leaders, employers, skilling institutions and ecosystem stakeholders to deliberate on the changing dynamics of India's skill-developm
+
+### India's infrastructure is moving deeper into mountains, complex geology, dense urban environments and environmentally sensitive terrain—pushing tunnelling and underground construction into increasingly demanding conditions.
+
+---
+
+**Original Source:** [ET Government](https://government.economictimes.indiatimes.com/news/governance/andaman-and-nicobar-plans-to-develop-maritime-tourism-circuits-with-asean-countries-lg-dinesh-sharma/136373404)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to ET Government.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Andaman and Nicobar plans to develop maritime tourism circuits with ASEAN countries: LG Dinesh Sharma - ET Government.`,
+    primary_source: `ET Government`,
+  },
+  {
+    id: 469,
+    title: `तारज: चार माह से चल रहे अखंड रामायण पाठ का आज होगा समापन - Dainik Bhaskar`,
+    slug: `ramayana-breaking-report-96929-469-2026`,
+    original_title: `तारज: चार माह से चल रहे अखंड रामायण पाठ का आज होगा समापन - Dainik Bhaskar`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T04:06:27Z`,
+    updated_at: `2026-12-03T04:06:27Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/rajasthan/jhalawar/news/taraj-the-continuous-ramayana-recitation-that-has-been-going-on-for-four-months-will-conclude-today-dbp-139869331.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/ramayana-breaking-report-96929-469-2026.jpg`,
+    image_alt: `तारज: चार माह से चल रहे अखंड रामायण पाठ का आज होगा समापन - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `कस्बे के आस्था स्थल झाड़खंड महादेव मंदिर में चार माह से चल रहे अखंड रामायण पाठ के 121 पाठ पूरे होने पर 3 दिसंबर को धार्मिक आयोजन होगा। मंदिर विकास समिति की ओर से इस अवसर पर यज्ञ-हवन किया जाएगा। इसके बाद श्रद्धालुओं को प्रसाद वितरित किया जाए`,
+    content: `कस्बे के आस्था स्थल झाड़खंड महादेव मंदिर में चार माह से चल रहे अखंड रामायण पाठ के 121 पाठ पूरे होने पर 3 दिसंबर को धार्मिक आयोजन होगा। मंदिर विकास समिति की ओर से इस अवसर पर यज्ञ-हवन किया जाएगा। इसके बाद श्रद्धालुओं को प्रसाद वितरित किया जाएगा। संत कृष्णदास निर्मोही ने बताया कि मंदिर में लगातार चार माह से अखंड रामायण पाठ किया जा रहा है। 121 रामायण पाठ पूर्ण होने पर हवन के साथ पूर्णाहुति दी जाएगी। आयोजन को लेकर श्रद्धालुओं में उत्साह है।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+This website follows the DNPA Code of Ethics .
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/rajasthan/jhalawar/news/taraj-the-continuous-ramayana-recitation-that-has-been-going-on-for-four-months-will-conclude-today-dbp-139869331.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `तारज: चार माह से चल रहे अखंड रामायण पाठ का आज होगा समापन - Dainik Bhaskar`,
+    summary_hi: `कस्बे के आस्था स्थल झाड़खंड महादेव मंदिर में चार माह से चल रहे अखंड रामायण पाठ के 121 पाठ पूरे होने पर 3 दिसंबर को धार्मिक आयोजन होगा। मंदिर विकास समिति की ओर से इस अवसर पर यज्ञ-हवन किया जाएगा। इसके बाद श्रद्धालुओं को प्रसाद वितरित किया जाए`,
+    content_hi: `कस्बे के आस्था स्थल झाड़खंड महादेव मंदिर में चार माह से चल रहे अखंड रामायण पाठ के 121 पाठ पूरे होने पर 3 दिसंबर को धार्मिक आयोजन होगा। मंदिर विकास समिति की ओर से इस अवसर पर यज्ञ-हवन किया जाएगा। इसके बाद श्रद्धालुओं को प्रसाद वितरित किया जाएगा। संत कृष्णदास निर्मोही ने बताया कि मंदिर में लगातार चार माह से अखंड रामायण पाठ किया जा रहा है। 121 रामायण पाठ पूर्ण होने पर हवन के साथ पूर्णाहुति दी जाएगी। आयोजन को लेकर श्रद्धालुओं में उत्साह है।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+This website follows the DNPA Code of Ethics .
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/rajasthan/jhalawar/news/taraj-the-continuous-ramayana-recitation-that-has-been-going-on-for-four-months-will-conclude-today-dbp-139869331.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक तारज: चार माह से चल रहे अखंड रामायण पाठ का आज होगा समापन - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+{
     id: 452,
     title: `New Zealand get T20I revival plans going with three-team women's tri-series`,
     slug: `new-zealand-get-t20i-revival-plans-going-with-three-team-womens-t-2026`,
