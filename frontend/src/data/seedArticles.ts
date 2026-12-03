@@ -42,7 +42,1867 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 488,
+    title: `Kayley Knight, Emma McLeod in NZ squad for Bangladesh ODIs`,
+    slug: `kayley-knight-emma-mcleod-in-nz-squad-for-bangladesh-odis-2026`,
+    original_title: `Kayley Knight, Emma McLeod in NZ squad for Bangladesh ODIs`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:49Z`,
+    updated_at: `2026-12-03T05:25:49Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565533.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Kayley Knight, Emma McLeod in NZ squad for Bangladesh ODIs`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Craig McMillan will step in as interim head coach for the white-ball series against Bangladesh`,
+    content: `Craig McMillan will step in as interim head coach for the white-ball series against Bangladesh
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565533.html?ex_cid=OTC-RSS)`,
+    title_en: `Kayley Knight, Emma McLeod in NZ squad for Bangladesh ODIs`,
+    summary_en: `Craig McMillan will step in as interim head coach for the white-ball series against Bangladesh`,
+    content_en: `Craig McMillan will step in as interim head coach for the white-ball series against Bangladesh
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565533.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-488`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Official Squad Announcement`,
+    score_verified_at: `2026-12-03 10:55:49 IST`,
+    detected_at: `2026-12-03T05:25:48Z`,
+    verified_at: `2026-12-03T05:25:49Z`,
+    approved_at: `2026-12-03T05:25:49Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Kayley Knight, Emma McLeod in NZ squad for Bangladesh ODIs.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 489,
+    title: `De Bruyn steps down as Netherlands women's head coach four months into the role`,
+    slug: `de-bruyn-steps-down-as-netherlands-womens-head-coach-four-months-2026`,
+    original_title: `De Bruyn steps down as Netherlands women's head coach four months into the role`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:49Z`,
+    updated_at: `2026-12-03T05:25:49Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565514.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `De Bruyn steps down as Netherlands women's head coach four months into the role`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The former South Africa wicketkeeper-batter took over from Neil McRae in August this year.`,
+    content: `The former South Africa wicketkeeper-batter took over from Neil McRae in August this year.
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565514.html?ex_cid=OTC-RSS)`,
+    title_en: `De Bruyn steps down as Netherlands women's head coach four months into the role`,
+    summary_en: `The former South Africa wicketkeeper-batter took over from Neil McRae in August this year.`,
+    content_en: `The former South Africa wicketkeeper-batter took over from Neil McRae in August this year.
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565514.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-489`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-03 10:55:49 IST`,
+    detected_at: `2026-12-03T05:25:48Z`,
+    verified_at: `2026-12-03T05:25:49Z`,
+    approved_at: `2026-12-03T05:25:49Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding De Bruyn steps down as Netherlands women's head coach four months into the role.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 472,
+    title: `ICMR Survey Finds Lower Anaemia Prevalence Across Age Groups In India - BW Healthcare World`,
+    slug: `icmr-survey-finds-lower-anaemia-prevalence-across-age-groups-in-india-2026`,
+    original_title: `ICMR Survey Finds Lower Anaemia Prevalence Across Age Groups In India - BW Healthcare World`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:24:57Z`,
+    updated_at: `2026-12-03T05:24:57Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://www.bwhealthcareworld.com/article/icmr-survey-finds-lower-anaemia-prevalence-across-age-groups-in-india-636417`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `https://static.businessworld.in/images - 2026-12-03T095436.067_20261203095505_ogImage_40.png`,
+    image_alt: `ICMR Survey Finds Lower Anaemia Prevalence Across Age Groups In India - BW Healthcare World`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `The Indian Council of Medical Research (ICMR) has reported a lower prevalence of anaemia across population groups in India compared with previous national surveys, according to findings from its Survey for Assessment of Markers of Populatio`,
+    content: `The Indian Council of Medical Research (ICMR) has reported a lower prevalence of anaemia across population groups in India compared with previous national surveys, according to findings from its Survey for Assessment of Markers of Population Health, Activity, Diet and Anthropometry (SAMPADA) 2023-2025. The survey covered more than 2 lakh individuals across 183 districts in 35 States and Union Territories, providing national-level evidence to strengthen the government's Anaemia Mukt Bharat programme.
+
+The survey analysed more than 1.7 lakh blood samples collected from over 81,000 households. It used venous blood sampling and automated analysers for haemoglobin estimation, which ICMR identified as a gold-standard approach to improve the accuracy and reproducibility of measurements.
+
+The findings showed anaemia prevalence at 42 per cent among children aged 12-59 months and 46 per cent among adolescent girls aged 10-19 years. Among adolescent boys and men aged 20-59 years, prevalence ranged between 22 per cent and 23 per cent, while women of reproductive age recorded a prevalence of 56 per cent.
+
+Mild Cases Dominate The survey found that mild anaemia accounted for a substantial proportion of cases across population groups, including children, adolescent girls, pregnant and lactating women. Severe anaemia remained below 2 per cent in most age groups, indicating a comparatively smaller proportion of individuals experiencing the most serious form of the condition. The findings also highlighted differences in anaemia prevalence according to age, sex, physiological status and geographical location, underlining the need for population-specific prevention and treatment strategies.
+
+Iron deficiency was identified as a major contributor to anaemia, accounting for approximately half of cases among women, adolescent girls and children. The survey also found that iron deficiency was concentrated among children below five years, adolescent girls and women of reproductive age. Individuals with moderate and severe anaemia showed a higher prevalence of iron deficiency.
+
+However, ICMR noted that infections, haemoglobinopathies and inflammation associated with chronic diseases also contribute to anaemia. Vitamin B12 and folate deficiencies showed similar prevalence among anaemic and non-anaemic individuals, indicating their limited contribution to the overall anaemia burden.
+
+Dr Rajiv Bahl, Secretary, Department of Health Research, and Director General, ICMR, said, "It is encouraging that prevalence of anaemia is lower in SAMPADA compared to previous national surveys." He added that the findings provide an evidence base to strengthen ongoing efforts under Anaemia Mukt Bharat.
+
+Dr Bharati Kulkarni, Director, ICMR-NIN, said the findings support targeted, population-specific and life-course approaches to anaemia prevention and management, while identifying areas requiring further research and improved surveillance. The survey is expected to support more focused interventions under Anaemia Mukt Bharat 2.0, particularly through identifying individuals with moderate and severe anaemia for testing, treatment and follow-up.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://www.bwhealthcareworld.com/article/icmr-survey-finds-lower-anaemia-prevalence-across-age-groups-in-india-636417)`,
+    title_en: `ICMR Survey Finds Lower Anaemia Prevalence Across Age Groups In India - BW Healthcare World`,
+    summary_en: `The Indian Council of Medical Research (ICMR) has reported a lower prevalence of anaemia across population groups in India compared with previous national surveys, according to findings from its Survey for Assessment of Markers of Populatio`,
+    content_en: `The Indian Council of Medical Research (ICMR) has reported a lower prevalence of anaemia across population groups in India compared with previous national surveys, according to findings from its Survey for Assessment of Markers of Population Health, Activity, Diet and Anthropometry (SAMPADA) 2023-2025. The survey covered more than 2 lakh individuals across 183 districts in 35 States and Union Territories, providing national-level evidence to strengthen the government's Anaemia Mukt Bharat programme.
+
+The survey analysed more than 1.7 lakh blood samples collected from over 81,000 households. It used venous blood sampling and automated analysers for haemoglobin estimation, which ICMR identified as a gold-standard approach to improve the accuracy and reproducibility of measurements.
+
+The findings showed anaemia prevalence at 42 per cent among children aged 12-59 months and 46 per cent among adolescent girls aged 10-19 years. Among adolescent boys and men aged 20-59 years, prevalence ranged between 22 per cent and 23 per cent, while women of reproductive age recorded a prevalence of 56 per cent.
+
+Mild Cases Dominate The survey found that mild anaemia accounted for a substantial proportion of cases across population groups, including children, adolescent girls, pregnant and lactating women. Severe anaemia remained below 2 per cent in most age groups, indicating a comparatively smaller proportion of individuals experiencing the most serious form of the condition. The findings also highlighted differences in anaemia prevalence according to age, sex, physiological status and geographical location, underlining the need for population-specific prevention and treatment strategies.
+
+Iron deficiency was identified as a major contributor to anaemia, accounting for approximately half of cases among women, adolescent girls and children. The survey also found that iron deficiency was concentrated among children below five years, adolescent girls and women of reproductive age. Individuals with moderate and severe anaemia showed a higher prevalence of iron deficiency.
+
+However, ICMR noted that infections, haemoglobinopathies and inflammation associated with chronic diseases also contribute to anaemia. Vitamin B12 and folate deficiencies showed similar prevalence among anaemic and non-anaemic individuals, indicating their limited contribution to the overall anaemia burden.
+
+Dr Rajiv Bahl, Secretary, Department of Health Research, and Director General, ICMR, said, "It is encouraging that prevalence of anaemia is lower in SAMPADA compared to previous national surveys." He added that the findings provide an evidence base to strengthen ongoing efforts under Anaemia Mukt Bharat.
+
+Dr Bharati Kulkarni, Director, ICMR-NIN, said the findings support targeted, population-specific and life-course approaches to anaemia prevention and management, while identifying areas requiring further research and improved surveillance. The survey is expected to support more focused interventions under Anaemia Mukt Bharat 2.0, particularly through identifying individuals with moderate and severe anaemia for testing, treatment and follow-up.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://www.bwhealthcareworld.com/article/icmr-survey-finds-lower-anaemia-prevalence-across-age-groups-in-india-636417)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR Survey Finds Lower Anaemia Prevalence Across Age Groups In India - BW Healthcare World.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 473,
+    title: `18 देशों में फैला कोरोना का नया वैरिएंट PJ.2.1, अमेरिका में बढ़े मरीज; सर्दियों में तेजी से संक्रमण बढ़ने का डर - Jagran`,
+    slug: `18-pj21-jagran-2026`,
+    original_title: `18 देशों में फैला कोरोना का नया वैरिएंट PJ.2.1, अमेरिका में बढ़े मरीज; सर्दियों में तेजी से संक्रमण बढ़ने का डर - Jagran`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:24:59Z`,
+    updated_at: `2026-12-03T05:24:59Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/world/other-new-covid-variant-perizov-spreads-to-18-countrie-cases-rise-in-america-40456420.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/18-pj21-jagran-2026.webp`,
+    image_alt: `18 देशों में फैला कोरोना का नया वैरिएंट PJ.2.1, अमेरिका में बढ़े मरीज; सर्दियों में तेजी से संक्रमण बढ़ने का डर - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `दुनिया में कोरोना का नया वेरिएंट PJ.2.1 (पेरिजोव) 18 से अधिक देशों में फैल गया है और अमेरिका में इसके मामले तेजी से बढ़ रहे हैं। इसमें 24 म्यूटेशन पाए गए हैं, जिससे संक्रमण बढ़ने की आशंका है।`,
+    content: `दुनिया में कोरोना का नया वेरिएंट PJ.2.1 (पेरिजोव) 18 से अधिक देशों में फैल गया है और अमेरिका में इसके मामले तेजी से बढ़ रहे हैं। इसमें 24 म्यूटेशन पाए गए हैं, जिससे संक्रमण बढ़ने की आशंका है।
+
+18 देशों में फैला कोरोना का नया वेरिएंट (खबर की प्रस्तुतीकरण के लिए यह तस्वीर AI की मदद से बनाई गई है।)
+
+डिजिटल डेस्क, नई दिल्ली। दुनिया में एक बार फिर कोरोना वायरस का खतरा मंडराने लगा है। अमेरिका में कोरोना के नए वेरिएंट PJ.2.1 (पेरिजोव) के मामले अमेरिका में इसके तेजी से बढ़ रहे हैं। कोरोना का यह नया वेरिएंट अब तक कम से कम 18 देशों में फैल चुका है।
+
+इस नए वैरिएंट में वायरस के बाहरी हिस्से में 24 बदलाव पाए गए हैं, जिससे वैज्ञानिकों को सर्दियों में संक्रमण के तेजी से फैलने की आशंका है। हालांकि, विशेषज्ञों का मानना है कि फिलहाल इससे पहले की तरह बड़ी लहर आने का खतरा कम है, लेकिन बुजुर्गों और कमजोर इम्युनिटी वाले लोगों को सावधानी बरतने की सलाह दी गई है।
+
+विश्व स्वास्थ्य संगठन (WHO) ने कोरोना के इस नए वेरिएंट PJ.2.1 की नवंबर में जांच की थी। इस वैरिएंट को 'पेरिजोव' नाम भी दिया गया है।
+
+### कोरोना के नए वेरिएंट में पाए गए 24 बदलाव
+
+मानव शरीर की कोशिकाओं में दाखिल होने के लिए कोरोना वायरस अपनी बाहरी सतह पर स्थित स्पाइक प्रोटीन का सहारा लेता है। जांच में सामने आया है कि नए वैरिएंट PJ.2.1 के इसी प्रोटीन में 24 अलग-अलग बदलाव मिले हैं।
+
+शोधकर्ताओं के अनुसार, इन परिवर्तनों के कारण वायरस की संक्रमण फैलाने की क्षमता पहले की तुलना में बढ़ सकती है, लेकिन इससे बीमारी के अधिक जानलेवा होने की पुष्टि नहीं हुई है। दूसरी ओर, जर्मनी में किए गए एक शुरुआती रिसर्च ने थोड़ी राहत दी है। इस अध्ययन के अनुसार, लोगों की रोग प्रतिरोधक क्षमता (एंटीबॉडी) इस नए वैरिएंट के असर को खत्म करने में सक्षम है।
+
+### वायरस में हो रहे बदलाव पर नजर रखना जरूरी
+
+कोलंबिया यूनिवर्सिटी के वैज्ञानिक इयान मेलिस के अनुसार, वह इस बात की जांच कर रहे हैं कि कोरोना वैक्सीन लगवा चुके लोगों के शरीर में मौजूद एंटीबॉडी नए वैरिएंट से कितनी सुरक्षा दे सकती हैं। उनके कहना है कि इस वैरिएंट से कोरोना की बड़ी लहर आने का खतरा ना के बराबर है. लेकिन वायरस में हो रहे बदलावों पर नजर रखना जरूरी है।
+
+### बुजुर्गों और कम इम्युनिटी वालों के लिए खास हिदायत
+
+स्वास्थ्य विशेषज्ञों का कहना है कि बुजुर्गों और कमजोर रोग प्रतिरोधक क्षमता (इम्युनिटी) वाले लोगों को इस समय अतिरिक्त सतर्कता बरतने की जरूरत है। वैक्सीनेशन के लगभग 14 दिन बाद शरीर में संक्रमण से मुकाबला करने की क्षमता अपने चरम पर पहुंचती है।
+
+अमेरिकी स्वास्थ्य एजेंसी सीडीसी (CDC) की गाइडलाइंस के अनुसार, जो लोग हाल ही में कोरोना संक्रमण से उबरे हैं, उन्हें वैक्सीन की अगली डोज लेने से पहले कम से कम से कम तीन महीने इंतजार करना चाहिए।
+
+इसके अलावा, अब ऐसे आधुनिक टेस्ट किट भी मौजूद हैं जो एक ही बार में कोविड-19, फ्लू-A, फ्लू-B और आरएसवी (RSV) जैसे श्वसन संक्रमणों की जांच कर सकते हैं। इससे चिकित्सकों को सटीक बीमारी पकड़ने और समय पर सही उपचार शुरू करने में काफी मदद मिलती है।
+
+### कोरोना से दुनिया में 70 लाख से अधिक मौतें
+
+गौरतलब है कि दिसंबर 2019 में चीन के वुहान से शुरू हुआ कोरोना वायरस महज कुछ ही महीनों में पूरी दुनिया के लिए एक बड़ा संकट पैदा कर दिया। जिसे WHO को मार्च 2020 में इसे वैश्विक महामारी घोषित करना पड़ा। भारत में भी जनवरी 2020 में केरलम में पहला मामला सामने आने के बाद संक्रमण को रोकने के लिए मार्च में देशव्यापी लॉकडाउन लगाया गया था।
+
+WHO के अनुसार, दिसंबर 2024 तक दुनिया भर में इस महामारी से 70 लाख से अधिक लोगों की जान जा चुकी है, हालांकि वास्तविक आंकड़ा इससे भी बड़ा हो सकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/world/other-new-covid-variant-perizov-spreads-to-18-countrie-cases-rise-in-america-40456420.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `18 देशों में फैला कोरोना का नया वैरिएंट PJ.2.1, अमेरिका में बढ़े मरीज; सर्दियों में तेजी से संक्रमण बढ़ने का डर - Jagran`,
+    summary_hi: `दुनिया में कोरोना का नया वेरिएंट PJ.2.1 (पेरिजोव) 18 से अधिक देशों में फैल गया है और अमेरिका में इसके मामले तेजी से बढ़ रहे हैं। इसमें 24 म्यूटेशन पाए गए हैं, जिससे संक्रमण बढ़ने की आशंका है।`,
+    content_hi: `दुनिया में कोरोना का नया वेरिएंट PJ.2.1 (पेरिजोव) 18 से अधिक देशों में फैल गया है और अमेरिका में इसके मामले तेजी से बढ़ रहे हैं। इसमें 24 म्यूटेशन पाए गए हैं, जिससे संक्रमण बढ़ने की आशंका है।
+
+18 देशों में फैला कोरोना का नया वेरिएंट (खबर की प्रस्तुतीकरण के लिए यह तस्वीर AI की मदद से बनाई गई है।)
+
+डिजिटल डेस्क, नई दिल्ली। दुनिया में एक बार फिर कोरोना वायरस का खतरा मंडराने लगा है। अमेरिका में कोरोना के नए वेरिएंट PJ.2.1 (पेरिजोव) के मामले अमेरिका में इसके तेजी से बढ़ रहे हैं। कोरोना का यह नया वेरिएंट अब तक कम से कम 18 देशों में फैल चुका है।
+
+इस नए वैरिएंट में वायरस के बाहरी हिस्से में 24 बदलाव पाए गए हैं, जिससे वैज्ञानिकों को सर्दियों में संक्रमण के तेजी से फैलने की आशंका है। हालांकि, विशेषज्ञों का मानना है कि फिलहाल इससे पहले की तरह बड़ी लहर आने का खतरा कम है, लेकिन बुजुर्गों और कमजोर इम्युनिटी वाले लोगों को सावधानी बरतने की सलाह दी गई है।
+
+विश्व स्वास्थ्य संगठन (WHO) ने कोरोना के इस नए वेरिएंट PJ.2.1 की नवंबर में जांच की थी। इस वैरिएंट को 'पेरिजोव' नाम भी दिया गया है।
+
+### कोरोना के नए वेरिएंट में पाए गए 24 बदलाव
+
+मानव शरीर की कोशिकाओं में दाखिल होने के लिए कोरोना वायरस अपनी बाहरी सतह पर स्थित स्पाइक प्रोटीन का सहारा लेता है। जांच में सामने आया है कि नए वैरिएंट PJ.2.1 के इसी प्रोटीन में 24 अलग-अलग बदलाव मिले हैं।
+
+शोधकर्ताओं के अनुसार, इन परिवर्तनों के कारण वायरस की संक्रमण फैलाने की क्षमता पहले की तुलना में बढ़ सकती है, लेकिन इससे बीमारी के अधिक जानलेवा होने की पुष्टि नहीं हुई है। दूसरी ओर, जर्मनी में किए गए एक शुरुआती रिसर्च ने थोड़ी राहत दी है। इस अध्ययन के अनुसार, लोगों की रोग प्रतिरोधक क्षमता (एंटीबॉडी) इस नए वैरिएंट के असर को खत्म करने में सक्षम है।
+
+### वायरस में हो रहे बदलाव पर नजर रखना जरूरी
+
+कोलंबिया यूनिवर्सिटी के वैज्ञानिक इयान मेलिस के अनुसार, वह इस बात की जांच कर रहे हैं कि कोरोना वैक्सीन लगवा चुके लोगों के शरीर में मौजूद एंटीबॉडी नए वैरिएंट से कितनी सुरक्षा दे सकती हैं। उनके कहना है कि इस वैरिएंट से कोरोना की बड़ी लहर आने का खतरा ना के बराबर है. लेकिन वायरस में हो रहे बदलावों पर नजर रखना जरूरी है।
+
+### बुजुर्गों और कम इम्युनिटी वालों के लिए खास हिदायत
+
+स्वास्थ्य विशेषज्ञों का कहना है कि बुजुर्गों और कमजोर रोग प्रतिरोधक क्षमता (इम्युनिटी) वाले लोगों को इस समय अतिरिक्त सतर्कता बरतने की जरूरत है। वैक्सीनेशन के लगभग 14 दिन बाद शरीर में संक्रमण से मुकाबला करने की क्षमता अपने चरम पर पहुंचती है।
+
+अमेरिकी स्वास्थ्य एजेंसी सीडीसी (CDC) की गाइडलाइंस के अनुसार, जो लोग हाल ही में कोरोना संक्रमण से उबरे हैं, उन्हें वैक्सीन की अगली डोज लेने से पहले कम से कम से कम तीन महीने इंतजार करना चाहिए।
+
+इसके अलावा, अब ऐसे आधुनिक टेस्ट किट भी मौजूद हैं जो एक ही बार में कोविड-19, फ्लू-A, फ्लू-B और आरएसवी (RSV) जैसे श्वसन संक्रमणों की जांच कर सकते हैं। इससे चिकित्सकों को सटीक बीमारी पकड़ने और समय पर सही उपचार शुरू करने में काफी मदद मिलती है।
+
+### कोरोना से दुनिया में 70 लाख से अधिक मौतें
+
+गौरतलब है कि दिसंबर 2019 में चीन के वुहान से शुरू हुआ कोरोना वायरस महज कुछ ही महीनों में पूरी दुनिया के लिए एक बड़ा संकट पैदा कर दिया। जिसे WHO को मार्च 2020 में इसे वैश्विक महामारी घोषित करना पड़ा। भारत में भी जनवरी 2020 में केरलम में पहला मामला सामने आने के बाद संक्रमण को रोकने के लिए मार्च में देशव्यापी लॉकडाउन लगाया गया था।
+
+WHO के अनुसार, दिसंबर 2024 तक दुनिया भर में इस महामारी से 70 लाख से अधिक लोगों की जान जा चुकी है, हालांकि वास्तविक आंकड़ा इससे भी बड़ा हो सकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/world/other-new-covid-variant-perizov-spreads-to-18-countrie-cases-rise-in-america-40456420.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक 18 देशों में फैला कोरोना का नया वैरिएंट PJ.2.1, अमेरिका में बढ़े मरीज; सर्दियों में तेजी से संक्रमण बढ़ने का डर - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 474,
+    title: `Sonia, Rahul dialled Lalu, Tejashwi to secure RJD support against Delimitation Bills over reports of potential cross-voting`,
+    slug: `sonia-rahul-dialled-lalu-tejashwi-to-secure-rjd-support-against-delimi-2026`,
+    original_title: `Sonia, Rahul dialled Lalu, Tejashwi to secure RJD support against Delimitation Bills over reports of potential cross-voting`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:02Z`,
+    updated_at: `2026-12-03T05:25:02Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/delimitation-bills-sonia-rahul-dialled-lalu-tejashwi-to-secure-rjd-support-over-reports-of-potential-cross-voting/article71770364.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/sonia-rahul-dialled-lalu-tejashwi-to-secure-rjd-support-against-delimi-2026.jpg`,
+    image_alt: `Sonia, Rahul dialled Lalu, Tejashwi to secure RJD support against Delimitation Bills over reports of potential cross-voting`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Exclusive New Delhi Hours before the Lok Sabha voted on three Bills on Tuesday (December 1, 2026), including the 132nd Constitution Amendment Bill to carry out a fresh delimitation exercise to operationalise women’s reservation, Congress Pa`,
+    content: `Exclusive New Delhi Hours before the Lok Sabha voted on three Bills on Tuesday (December 1, 2026), including the 132nd Constitution Amendment Bill to carry out a fresh delimitation exercise to operationalise women’s reservation, Congress Parliamentary Party chairperson Sonia Gandhi called Rashtriya Janata Dal chief Lalu Prasad seeking the support of the party’s four members in the Lower House.
+
+Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin storyline 1 Delimitation Bill in Lok Sabha: All our MPs voted against it, says Tejashwi Yadav storyline 1 Delimitation Bills: Cross-voting, absentees help Govt. reach two-thirds majority Delimitation Bills: Cross-voting, absentees help Govt.
+
+reach two-thirds majority The effective strength in the Lok Sabha was 539 after the demise of BJP MP from West Bengal Abhijit Gangopadhyay. Of these MPs, 530 members voted, excluding the Speaker, and 363 MPs were in favour of the Bill, while 166 opposed it with one abstention from AIMIM chief Asaduddin Owaisi Delimitation Bills: Cross-voting, absentees help Govt.
+
+reach two-thirds majority storyline 1 The RJD patriarch assured Ms. Gandhi that his party would support the Congress’s position and oppose the three Bills, sources told The Hindu. The sources said the Congress’s top leadership decided to approach its ally after receiving reports that the government was pressuring regional parties and leaders facing cases and investigations by central agencies.
+
+The Yadav family is being investigated in connection with the alleged land-for-jobs scam. RJD MP from Buxar, Sudhakar Singh, who voted against the bills, is said to have alerted the Congress and other INDIA bloc parties about the possibility of cross voting in advance, sources said.
+
+Ms. Gandhi’s phone call was followed by one from Leader of the Opposition in the Lok Sabha Rahul Gandhi to RJD leader Tejashwi Yadav, who heads the Opposition in the Bihar Assembly. Mr. Yadav too assured Mr. Gandhi of his party’s support and wondered why the RJD was under “scrutiny” from its own ally, the sources added.
+
+Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi For all those who habitually trash the Congress party, please note: 97 out of 97 Congress MPs stood unwavering, says Priyanka Gandhi Vadra Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi storyline 1 However, voting details that have emerged indicate that three of the four RJD MPs, including the party patriarch’s daughter Misa Bharti, voted in support of the Bills.
+
+Both Ms. Bharti and Mr. Yadav have denied that their party MPs cross-voted in favour of the three Bills. At a closed-door meeting with Congress Lok Sabha members on Wednesday (December 2, 2026) morning, Mr. Gandhi told his colleagues that some of “our friends became traitors”. He did not name any party or leader at the meeting but said the fight against the government over delimitation was far from over.
+
+He praised the unity of his colleagues and urged them to remain fearless and not be rattled by any setback. “Modi was visibly anxious yesterday. He had to use thousands of crores of filthy stolen money to coerce votes. And yet Amit Shah with all his money and threats could not break a single Congress MP.
+
+There is a message in that for India,” Mr. Gandhi said in a post on X, sharing a video montage put out by the Maharashtra Congress that featured him at an earlier rally. Rahul Gandhi claims Opposition MPs were intimidated; accuses government of ‘seat chori’ Rahul Gandhi claims Opposition MPs were intimidated; accuses government of ‘seat chori’ Leader of Opposition in the Lok Sabha could not complete his speech after commotion over his remarks on Supriya Sule prompts Speaker Om Birla to adjourn House for 25 minutes; he also alleges that Congress MP Prashant Padole was ‘held hostage’ at Nagpur airport, calls it contempt of court Rahul Gandhi claims Opposition MPs were intimidated; accuses government of ‘seat chori’ storyline 1 The meeting, convened by the party’s Deputy Leader in the Lok Sabha Gaurav Gogoi, was attended by senior leaders, including general secretary (organisation) K.C.
+
+Venugopal, Chief Whip K.S. Suresh, and Priyanka Gandhi Vadra. “For all those who habitually trash the Congress party, please note: 97 out of 97 Congress MPs stood unwavering. They voted to protect the Constitution of India and to shield democracy from the BJP’s devious designs despite all manner of pressures, bribes and threats,” Ms.
+
+Vadra said in a post on X, adding, “Every Congressman and woman should be proud. We will fight on!” The Congress has 98 MPs in the Lok Sabha, of whom 97 were present and voted against the Bills. One MP, Prashant Padole from Maharashtra, remained stranded at the Nagpur airport after meeting with an accident on Tuesday (December 1, 2026) morning.
+
+The public praise of party MPs in the face of alleged pressure from the government is significant, as Congress leaders appeared keen to convey a message to their INDIA bloc partners. “I was talking to leaders of various parties for the last two days. The manner in which money was distributed, pressure deployed, people even cried before me… But not one of our MPs budged from their position and stood resolutely to save the country and its Constitution.
+
+The whole country should note who is fighting,” Ms. Vadra said after the meeting on Wednesday (December 2, 2026). Echoing Ms. Vadra, Mr. Venugopal said, “This victory that they are celebrating since yesterday is a combination of ED [Enforcement Directorate], money and the CBI.” “The media narrative is that the Congress couldn’t  manage the situation.
+
+Giving money for votes is not a crime in India anymore? No media is reporting this,” he added. Fgtvtmxi How the Delimitation Bill could change electoral politics | Explained How the Delimitation Bill could change electoral politics | Explained The Hindu 1889 16:9
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bills-sonia-rahul-dialled-lalu-tejashwi-to-secure-rjd-support-over-reports-of-potential-cross-voting/article71770364.ece)`,
+    title_en: `Sonia, Rahul dialled Lalu, Tejashwi to secure RJD support against Delimitation Bills over reports of potential cross-voting`,
+    summary_en: `Exclusive New Delhi Hours before the Lok Sabha voted on three Bills on Tuesday (December 1, 2026), including the 132nd Constitution Amendment Bill to carry out a fresh delimitation exercise to operationalise women’s reservation, Congress Pa`,
+    content_en: `Exclusive New Delhi Hours before the Lok Sabha voted on three Bills on Tuesday (December 1, 2026), including the 132nd Constitution Amendment Bill to carry out a fresh delimitation exercise to operationalise women’s reservation, Congress Parliamentary Party chairperson Sonia Gandhi called Rashtriya Janata Dal chief Lalu Prasad seeking the support of the party’s four members in the Lower House.
+
+Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin storyline 1 Delimitation Bill in Lok Sabha: All our MPs voted against it, says Tejashwi Yadav storyline 1 Delimitation Bills: Cross-voting, absentees help Govt. reach two-thirds majority Delimitation Bills: Cross-voting, absentees help Govt.
+
+reach two-thirds majority The effective strength in the Lok Sabha was 539 after the demise of BJP MP from West Bengal Abhijit Gangopadhyay. Of these MPs, 530 members voted, excluding the Speaker, and 363 MPs were in favour of the Bill, while 166 opposed it with one abstention from AIMIM chief Asaduddin Owaisi Delimitation Bills: Cross-voting, absentees help Govt.
+
+reach two-thirds majority storyline 1 The RJD patriarch assured Ms. Gandhi that his party would support the Congress’s position and oppose the three Bills, sources told The Hindu. The sources said the Congress’s top leadership decided to approach its ally after receiving reports that the government was pressuring regional parties and leaders facing cases and investigations by central agencies.
+
+The Yadav family is being investigated in connection with the alleged land-for-jobs scam. RJD MP from Buxar, Sudhakar Singh, who voted against the bills, is said to have alerted the Congress and other INDIA bloc parties about the possibility of cross voting in advance, sources said.
+
+Ms. Gandhi’s phone call was followed by one from Leader of the Opposition in the Lok Sabha Rahul Gandhi to RJD leader Tejashwi Yadav, who heads the Opposition in the Bihar Assembly. Mr. Yadav too assured Mr. Gandhi of his party’s support and wondered why the RJD was under “scrutiny” from its own ally, the sources added.
+
+Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi For all those who habitually trash the Congress party, please note: 97 out of 97 Congress MPs stood unwavering, says Priyanka Gandhi Vadra Some of our friends became traitors, fight against delimitation far from over: Rahul Gandhi storyline 1 However, voting details that have emerged indicate that three of the four RJD MPs, including the party patriarch’s daughter Misa Bharti, voted in support of the Bills.
+
+Both Ms. Bharti and Mr. Yadav have denied that their party MPs cross-voted in favour of the three Bills. At a closed-door meeting with Congress Lok Sabha members on Wednesday (December 2, 2026) morning, Mr. Gandhi told his colleagues that some of “our friends became traitors”. He did not name any party or leader at the meeting but said the fight against the government over delimitation was far from over.
+
+He praised the unity of his colleagues and urged them to remain fearless and not be rattled by any setback. “Modi was visibly anxious yesterday. He had to use thousands of crores of filthy stolen money to coerce votes. And yet Amit Shah with all his money and threats could not break a single Congress MP.
+
+There is a message in that for India,” Mr. Gandhi said in a post on X, sharing a video montage put out by the Maharashtra Congress that featured him at an earlier rally. Rahul Gandhi claims Opposition MPs were intimidated; accuses government of ‘seat chori’ Rahul Gandhi claims Opposition MPs were intimidated; accuses government of ‘seat chori’ Leader of Opposition in the Lok Sabha could not complete his speech after commotion over his remarks on Supriya Sule prompts Speaker Om Birla to adjourn House for 25 minutes; he also alleges that Congress MP Prashant Padole was ‘held hostage’ at Nagpur airport, calls it contempt of court Rahul Gandhi claims Opposition MPs were intimidated; accuses government of ‘seat chori’ storyline 1 The meeting, convened by the party’s Deputy Leader in the Lok Sabha Gaurav Gogoi, was attended by senior leaders, including general secretary (organisation) K.C.
+
+Venugopal, Chief Whip K.S. Suresh, and Priyanka Gandhi Vadra. “For all those who habitually trash the Congress party, please note: 97 out of 97 Congress MPs stood unwavering. They voted to protect the Constitution of India and to shield democracy from the BJP’s devious designs despite all manner of pressures, bribes and threats,” Ms.
+
+Vadra said in a post on X, adding, “Every Congressman and woman should be proud. We will fight on!” The Congress has 98 MPs in the Lok Sabha, of whom 97 were present and voted against the Bills. One MP, Prashant Padole from Maharashtra, remained stranded at the Nagpur airport after meeting with an accident on Tuesday (December 1, 2026) morning.
+
+The public praise of party MPs in the face of alleged pressure from the government is significant, as Congress leaders appeared keen to convey a message to their INDIA bloc partners. “I was talking to leaders of various parties for the last two days. The manner in which money was distributed, pressure deployed, people even cried before me… But not one of our MPs budged from their position and stood resolutely to save the country and its Constitution.
+
+The whole country should note who is fighting,” Ms. Vadra said after the meeting on Wednesday (December 2, 2026). Echoing Ms. Vadra, Mr. Venugopal said, “This victory that they are celebrating since yesterday is a combination of ED [Enforcement Directorate], money and the CBI.” “The media narrative is that the Congress couldn’t  manage the situation.
+
+Giving money for votes is not a crime in India anymore? No media is reporting this,” he added. Fgtvtmxi How the Delimitation Bill could change electoral politics | Explained How the Delimitation Bill could change electoral politics | Explained The Hindu 1889 16:9
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/delimitation-bills-sonia-rahul-dialled-lalu-tejashwi-to-secure-rjd-support-over-reports-of-potential-cross-voting/article71770364.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Sonia, Rahul dialled Lalu, Tejashwi to secure RJD support against Delimitation Bills over reports of potential cross-voting.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 475,
+    title: `महलों में पैदा होने से नामदार, कामदार और गद्दारों तक', पीएम मोदी ने कांग्रेस पर साधा निशाना - Jagran`,
+    slug: `politics-breaking-report-83442-475-2026`,
+    original_title: `महलों में पैदा होने से नामदार, कामदार और गद्दारों तक', पीएम मोदी ने कांग्रेस पर साधा निशाना - Jagran`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:03Z`,
+    updated_at: `2026-12-03T05:25:03Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/news/national-pm-modi-attacks-congress-in-rajya-sabha-urges-consensus-on-women-reservation-and-delimitation-bills-40455955.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/politics-breaking-report-83442-475-2026.webp`,
+    image_alt: `महलों में पैदा होने से नामदार, कामदार और गद्दारों तक', पीएम मोदी ने कांग्रेस पर साधा निशाना - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `पीएम मोदी ने राज्यसभा में अपने संबोधन के दौरान कांग्रेस पर तीखा हमला बोला, उन्हें 'महलों में पैदा होने वाला' और 'नामदार' बताया।`,
+    content: `पीएम मोदी ने राज्यसभा में अपने संबोधन के दौरान कांग्रेस पर तीखा हमला बोला, उन्हें 'महलों में पैदा होने वाला' और 'नामदार' बताया।
+
+पीएम मोदी ने राज्यसभा में संबोधन के दौरान विपक्ष पर तंज कसा। (फोटो-ANI)
+
+पीएम मोदी ने कांग्रेस को 'महलों में पैदा होने वाला' कहकर निशाना साधा।
+
+राज्यसभा में महिला आरक्षण और परिसीमन विधेयकों पर चर्चा की।
+
+शाह बानो और तीन तलाक कानूनों पर कांग्रेस की आलोचना की।
+
+जागरण ब्यूरो, नई दिल्ली। महिला आरक्षण और परिसीमन से जुड़े संविधान संशोधन विधेयक पर चर्चा के दौरान प्रधानमंत्री नरेन्द्र मोदी राज्य सभा में अपने विचार रखने के लिए पहुंचे तो केंद्र में सिर्फ नारी सशक्तीकरण और महिला आरक्षण ही रहा।
+
+उन्होंने बिल का समर्थन कर दशकों तक देश की आबादी के साथ किए गए अन्याय के पश्चाताप की सलाह तो विपक्ष को दी ही, साथ ही बिना किसी का नाम लिए कांग्रेस नेताओं को उन टिप्पणियों के लिए आईना दिखाया, जिसमें डीएमके और एनसीपी शरद गुट सहित बिल का समर्थन करने वाले सदस्यों को गद्दार कहा गया।
+
+### हमने किसी को गद्दार नहीं कहा-पीएम मोदी
+
+पीएम मोदी ने कहा- 'अप्रैल में हमें सफलता नहीं मिली। मेरे बारह साल के कैरियर में यह पहली विफलता थी, लेकिन हमने किसी को गद्दार नहीं कहा। क्या हमारे देश के सांसदों को इतनी स्वतंत्रता नहीं है कि अपने विचार के अनुसार और खुलेपन से निर्णय ले सकें। वह रातों-रात गद्दार हो जाएं, यह कौन से लोकतांत्रिक संस्कार हैं आपके? किस लोकतंत्र की परिभाषा को जीते हो आप?'
+
+लोकसभा में संविधान संशोधन विधेयक पारित होने के बाद इसे राज्य सभा से पारित कराया जाना है। दोपहर में कानून मंत्री अर्जुन राम मेघवाल ने विधेयक को सदन में प्रस्तुत किया, जिसके बाद उस पर चर्चा शुरू हुई और गुरुवार को मतदान होना है। दिन भर सत्ता पक्ष और विपक्ष के सदस्य अपने विचार रखते रहे और शाम को 6.30 बजे पीएम मोदी राज्य सभा में अपना वक्तव्य देने पहुंचे।
+
+पीएम ने परिसीमन पर कोई राजनीतिक टिप्पणी करने की बजाए महिला आरक्षण और विशेष रूप से कांग्रेस के रवैये पर अपनी बात को केंद्रित रखा। कांग्रेस द्वारा बिल का समर्थन करने वाले विपक्षी सदस्यों पर अनर्गल टिप्पणी पर अप्रसन्नता व्यक्त करते हुए कटाक्ष किया कि जो महलों में पैदा हुए लोग हैं, वह दूसरों का मान-सम्मान करना नहीं जानते।
+
+हम आज भी आपका अपमान नहीं करते। आज भी उस भाषा का उपयोग नहीं करते। इसलिए नहीं कि हमारे में सामर्थ्य नहीं, बल्कि इसलिए कि हमारे संस्कार बहुत बलवान हैं। उन्होंने इस पर संतोष जताया कि अनेक सांसदों ने अपनी राजनीतिक विचारधारा भिन्न होने के बावजूद दलहित से ऊपर उठकर विधेयक का समर्थन किया।
+
+इसके बाद विपक्ष को हल्के माहौल में सलाह दी- कभी कभी गाड़ी छूट जाती है। जिनकी छूट गई है, उनके पास गलतियां सुधारने का कल मौका है। मैं सबको निमंत्रण देता हूं, प्रार्थना करता हूं। आइये यह सदन सर्वसम्मति से निर्णय करे।
+
+पीएम ने कहा कि हम सबको स्वीकार करना होगा कि देश आजाद होने के बाद जो अधिकार हमारी माताओं-बहनों को मिलना चाहिए था, उसमें हम सब कम पड़ गए। इस बिल का समर्थन करके जो कमी रह गई है, उसका पश्चाताप करने का भी अवसर है। दावा किया कि हमने पहली बार कोशिश नहीं की है।
+
+आप सबका साथ लेकर आगे बढ़ने में विलंब हो रहा है। हम जल्दबाजी नहीं करना चाहते थे, लेकिन जब इरादों में शक हुआ। राजनीति आपके निर्णयों पर हावी रही, तब हमें निर्णय करना पड़ा कि अब तो जाना ही होगा और हम चल दिए। देश भी हमारे साथ चल दिया।
+
+मैं विश्वास से कहता हूं कि आगे भी चलेगा। पीएम ने कटाक्ष भी किया कि अप्रैल में हमने विशेष प्रयास किया, हमें सफलता नहीं मिली। खुशियों की लहर फैल गई कि मोदी हार गया, मोदी की पराजय हो गई। अब दिन पूरे हो गए। मिठाइयां बंट रही थीं, लेकिन हम महलों में पैदा नहीं हुए।
+
+हम सामान्य परिवार से आए हैं। जय और पराजय, यश और अपयश सबकुछ झेलते-झेलते निकले हैं। हम उस मिट्टी से निकले हैं, जिसने हमें चुनौतियों से लड़ना और टकराना सिखाया है। हमें चुनौतियों को स्वीकारने में कभी कोई संकोच नहीं होता, क्योंकि हम नामदार नहीं, कामदार हैं।
+
+प्रधानमंत्री मोदी ने कहा कि नारी सशक्तीकरण तब तक अधूरा है, जब तक वह निर्णय प्रक्रिया की भागीदार न बने। उन्हें रोकने का पाप न करें। कांग्रेस को आड़े हाथों लेते हुए बोले कि यहां लंबी-लंबी बातें होती हैं, लेकिन इतिहास की कुछ घटनाओं को भुला नहीं सकते।
+
+कांग्रेस महिला अधिकारों से जुड़ा एक कानून 1986 में संसद में लाई। नाम था मुस्लिम वीमन प्रोटेक्शन आफ राइट आन डायवर्स एक्ट। नाम तो बढ़िया था, लेकिन यह पूरी तरह धोखा था। इस सदन और देश को गुमराह किया गया।
+
+यह कानून इसलिए लाया गया, क्योंकि शाहबानो तलाक के खिलाफ अदालत में लड़ रही थी। अदालत ने शाहबानों के पक्ष में निर्णय दिया था। महिलाओं के प्रति कांग्रेस के क्या भाव है, यह उसका जीता जागता उदाहरण है। यह विचार बीज न होता तो कांग्रेस आज इस बिल का विरोध न करती।
+
+यह भी पढ़ें- 'जिनकी ट्रेन छूट गई थी, उनके पास गलती सुधारने का मौका', परिसीमन पर वोटिंग से गायब सांसदों पर पीएम मोदी का तंज
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/news/national-pm-modi-attacks-congress-in-rajya-sabha-urges-consensus-on-women-reservation-and-delimitation-bills-40455955.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `महलों में पैदा होने से नामदार, कामदार और गद्दारों तक', पीएम मोदी ने कांग्रेस पर साधा निशाना - Jagran`,
+    summary_hi: `पीएम मोदी ने राज्यसभा में अपने संबोधन के दौरान कांग्रेस पर तीखा हमला बोला, उन्हें 'महलों में पैदा होने वाला' और 'नामदार' बताया।`,
+    content_hi: `पीएम मोदी ने राज्यसभा में अपने संबोधन के दौरान कांग्रेस पर तीखा हमला बोला, उन्हें 'महलों में पैदा होने वाला' और 'नामदार' बताया।
+
+पीएम मोदी ने राज्यसभा में संबोधन के दौरान विपक्ष पर तंज कसा। (फोटो-ANI)
+
+पीएम मोदी ने कांग्रेस को 'महलों में पैदा होने वाला' कहकर निशाना साधा।
+
+राज्यसभा में महिला आरक्षण और परिसीमन विधेयकों पर चर्चा की।
+
+शाह बानो और तीन तलाक कानूनों पर कांग्रेस की आलोचना की।
+
+जागरण ब्यूरो, नई दिल्ली। महिला आरक्षण और परिसीमन से जुड़े संविधान संशोधन विधेयक पर चर्चा के दौरान प्रधानमंत्री नरेन्द्र मोदी राज्य सभा में अपने विचार रखने के लिए पहुंचे तो केंद्र में सिर्फ नारी सशक्तीकरण और महिला आरक्षण ही रहा।
+
+उन्होंने बिल का समर्थन कर दशकों तक देश की आबादी के साथ किए गए अन्याय के पश्चाताप की सलाह तो विपक्ष को दी ही, साथ ही बिना किसी का नाम लिए कांग्रेस नेताओं को उन टिप्पणियों के लिए आईना दिखाया, जिसमें डीएमके और एनसीपी शरद गुट सहित बिल का समर्थन करने वाले सदस्यों को गद्दार कहा गया।
+
+### हमने किसी को गद्दार नहीं कहा-पीएम मोदी
+
+पीएम मोदी ने कहा- 'अप्रैल में हमें सफलता नहीं मिली। मेरे बारह साल के कैरियर में यह पहली विफलता थी, लेकिन हमने किसी को गद्दार नहीं कहा। क्या हमारे देश के सांसदों को इतनी स्वतंत्रता नहीं है कि अपने विचार के अनुसार और खुलेपन से निर्णय ले सकें। वह रातों-रात गद्दार हो जाएं, यह कौन से लोकतांत्रिक संस्कार हैं आपके? किस लोकतंत्र की परिभाषा को जीते हो आप?'
+
+लोकसभा में संविधान संशोधन विधेयक पारित होने के बाद इसे राज्य सभा से पारित कराया जाना है। दोपहर में कानून मंत्री अर्जुन राम मेघवाल ने विधेयक को सदन में प्रस्तुत किया, जिसके बाद उस पर चर्चा शुरू हुई और गुरुवार को मतदान होना है। दिन भर सत्ता पक्ष और विपक्ष के सदस्य अपने विचार रखते रहे और शाम को 6.30 बजे पीएम मोदी राज्य सभा में अपना वक्तव्य देने पहुंचे।
+
+पीएम ने परिसीमन पर कोई राजनीतिक टिप्पणी करने की बजाए महिला आरक्षण और विशेष रूप से कांग्रेस के रवैये पर अपनी बात को केंद्रित रखा। कांग्रेस द्वारा बिल का समर्थन करने वाले विपक्षी सदस्यों पर अनर्गल टिप्पणी पर अप्रसन्नता व्यक्त करते हुए कटाक्ष किया कि जो महलों में पैदा हुए लोग हैं, वह दूसरों का मान-सम्मान करना नहीं जानते।
+
+हम आज भी आपका अपमान नहीं करते। आज भी उस भाषा का उपयोग नहीं करते। इसलिए नहीं कि हमारे में सामर्थ्य नहीं, बल्कि इसलिए कि हमारे संस्कार बहुत बलवान हैं। उन्होंने इस पर संतोष जताया कि अनेक सांसदों ने अपनी राजनीतिक विचारधारा भिन्न होने के बावजूद दलहित से ऊपर उठकर विधेयक का समर्थन किया।
+
+इसके बाद विपक्ष को हल्के माहौल में सलाह दी- कभी कभी गाड़ी छूट जाती है। जिनकी छूट गई है, उनके पास गलतियां सुधारने का कल मौका है। मैं सबको निमंत्रण देता हूं, प्रार्थना करता हूं। आइये यह सदन सर्वसम्मति से निर्णय करे।
+
+पीएम ने कहा कि हम सबको स्वीकार करना होगा कि देश आजाद होने के बाद जो अधिकार हमारी माताओं-बहनों को मिलना चाहिए था, उसमें हम सब कम पड़ गए। इस बिल का समर्थन करके जो कमी रह गई है, उसका पश्चाताप करने का भी अवसर है। दावा किया कि हमने पहली बार कोशिश नहीं की है।
+
+आप सबका साथ लेकर आगे बढ़ने में विलंब हो रहा है। हम जल्दबाजी नहीं करना चाहते थे, लेकिन जब इरादों में शक हुआ। राजनीति आपके निर्णयों पर हावी रही, तब हमें निर्णय करना पड़ा कि अब तो जाना ही होगा और हम चल दिए। देश भी हमारे साथ चल दिया।
+
+मैं विश्वास से कहता हूं कि आगे भी चलेगा। पीएम ने कटाक्ष भी किया कि अप्रैल में हमने विशेष प्रयास किया, हमें सफलता नहीं मिली। खुशियों की लहर फैल गई कि मोदी हार गया, मोदी की पराजय हो गई। अब दिन पूरे हो गए। मिठाइयां बंट रही थीं, लेकिन हम महलों में पैदा नहीं हुए।
+
+हम सामान्य परिवार से आए हैं। जय और पराजय, यश और अपयश सबकुछ झेलते-झेलते निकले हैं। हम उस मिट्टी से निकले हैं, जिसने हमें चुनौतियों से लड़ना और टकराना सिखाया है। हमें चुनौतियों को स्वीकारने में कभी कोई संकोच नहीं होता, क्योंकि हम नामदार नहीं, कामदार हैं।
+
+प्रधानमंत्री मोदी ने कहा कि नारी सशक्तीकरण तब तक अधूरा है, जब तक वह निर्णय प्रक्रिया की भागीदार न बने। उन्हें रोकने का पाप न करें। कांग्रेस को आड़े हाथों लेते हुए बोले कि यहां लंबी-लंबी बातें होती हैं, लेकिन इतिहास की कुछ घटनाओं को भुला नहीं सकते।
+
+कांग्रेस महिला अधिकारों से जुड़ा एक कानून 1986 में संसद में लाई। नाम था मुस्लिम वीमन प्रोटेक्शन आफ राइट आन डायवर्स एक्ट। नाम तो बढ़िया था, लेकिन यह पूरी तरह धोखा था। इस सदन और देश को गुमराह किया गया।
+
+यह कानून इसलिए लाया गया, क्योंकि शाहबानो तलाक के खिलाफ अदालत में लड़ रही थी। अदालत ने शाहबानों के पक्ष में निर्णय दिया था। महिलाओं के प्रति कांग्रेस के क्या भाव है, यह उसका जीता जागता उदाहरण है। यह विचार बीज न होता तो कांग्रेस आज इस बिल का विरोध न करती।
+
+यह भी पढ़ें- 'जिनकी ट्रेन छूट गई थी, उनके पास गलती सुधारने का मौका', परिसीमन पर वोटिंग से गायब सांसदों पर पीएम मोदी का तंज
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/news/national-pm-modi-attacks-congress-in-rajya-sabha-urges-consensus-on-women-reservation-and-delimitation-bills-40455955.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक महलों में पैदा होने से नामदार, कामदार और गद्दारों तक', पीएम मोदी ने कांग्रेस पर साधा निशाना - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 476,
+    title: `Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint`,
+    slug: `stock-market-outlook-today-3-decsensex-nifty-prediction-djia-sp-nasdaq-2026`,
+    original_title: `Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:04Z`,
+    updated_at: `2026-12-03T05:25:04Z`,
+    source_name: `Livemint`,
+    source_url: `https://www.livemint.com/market/stock-market-outlook-today-3-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796258349910.html`,
+    source_courtesy: `Source: Livemint`,
+    image_url: `https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Stock market prediction for Thursday, 3 December, 2026: The Indian stock market benchmark indices, Sensex and Nifty 50, are expected to open gap-up today amid overall positive global cues. Asian stocks edged higher in early trade on Thursda`,
+    content: `Stock market prediction for Thursday, 3 December, 2026: The Indian stock market benchmark indices, Sensex and Nifty 50, are expected to open gap-up today amid overall positive global cues. Asian stocks edged higher in early trade on Thursday, following a mixed session on Wall Street, where a rotation away from chipmakers stalled the recovery in artificial intelligence-linked stocks.
+
+Oil prices also moved higher. The MSCI Asia-Pacific index rose 0.4%, with benchmark indices in South Korea and Japan trading modestly higher. The shift away from technology stocks dragged the Nasdaq 100 down 0.6% on Wednesday, while the S&P 500 ended largely unchanged. Caution continued in early Asian trade, with US equity futures falling after Salesforce issued a weaker-than-expected revenue forecast.
+
+The company's shares plunged 11% in extended trading, while Nasdaq 100 futures fell as much as 0.8%. Sensex, Nifty: What happened on Wednesday?Indian benchmark indices declined for the second consecutive session on Wednesday, with the Sensex falling over 850 points and the Nifty 50 slipping below 25,700.
+
+Rising crude oil prices, higher US Treasury yields and caution ahead of the Reserve Bank of India's monetary policy decision on Friday weighed on investor sentiment.The 30-share BSE Sensex plunged 852.39 points, or 1.01%, to close at 83,630.69. During the session, the index fell as much as 1,268.02 points, or 1.50%, to hit an intraday low of 83,215.06.The NSE Nifty 50 declined 223.25 points, or 0.86%, to settle at 25,670.Osho Krishan, Chief Manager – Technical & Derivative Research at Angel One, said 25,500 is the immediate support level for the Nifty 50.
+
+A sustained break below this level could drag the index towards its 20-day exponential moving average (DEMA), placed around 25,200. On the upside, the unfilled bearish gap at 25,800–25,860 is likely to act as the first major hurdle for any recovery, followed by strong resistance at the 26,000 mark.Krishan advised investors to adopt a cautious, level-based approach rather than anticipate an immediate reversal.
+
+With profit-booking continuing and market momentum weakening, he recommended strict risk management, disciplined position sizing, and avoiding aggressive directional bets until the index shows signs of stabilisation.Key Nifty levels to watch:- Support: 25,500–25,200- Resistance: 25,800–25,860, followed by 26,000Sensex, Nifty prediction for today: Sensex, Nifty outlookGIFT Nifty todayThe Gift Nifty Live Chart shows a gap-up start for the Indian stock market today.
+
+At 6:40 AM, the Gift Nifty was trading around the 25,905 level, a premium of 168.4 points from the Nifty futures’ previous close.SensexAccording to PL Capital’s Technical Desk, the Sensex witnessed profit booking near its peak levels, facing resistance around the 85,000 mark. However, with the broader trend remaining strong, the index could extend its upward move in the coming sessions.The brokerage noted that technical indicators are hovering near highly overbought levels, suggesting that some further profit booking cannot be ruled out.
+
+On the downside, 83,000 is the immediate support level, while the major support is placed around 81,300. Holding above these levels will be crucial to keeping the broader uptrend intact.Nifty 50Vatsal Bhuva, Technical Analyst at LKP Securities, said the Nifty 50 is witnessing heightened volatility amid uncertainty over the US–India trade deal, a strengthening US dollar index, rising US 10-year Treasury yields and crude oil prices, along with the upcoming RBI and US Federal Reserve policy decisions.He noted that a negative divergence on the daily chart signals the possibility of profit booking or a healthy retracement following the sharp rally in November, with the index potentially correcting towards 25,300.
+
+However, the broader outlook for December remains positive, with upside targets of 26,200 and 26,500. A break below 25,500 could confirm a retracement, while the immediate support and resistance levels are placed at 25,500 and 25,800, respectively.US markets performanceWall Street ended on a mixed note on Wednesday, as losses in Nvidia and other artificial intelligence-linked stocks weighed on the broader market, while gains in healthcare stocks, led by Amgen, supported the Dow Jones Industrial Average.The Dow closed higher, while the S&P 500 and Nasdaq ended in the red.
+
+Nvidia shares fell 3% ahead of CEO Jensen Huang’s testimony before the US Senate Banking Committee on Thursday.US lawmakers said on Tuesday that they remained unconvinced by Huang’s explanations regarding his alleged links to a Chinese spy. The company, meanwhile, sought to reassure investors that tighter export controls and recent executive changes would not derail its growth.Separately, data released on Wednesday showed that US private payrolls increased moderately in November, ahead of Friday’s official jobs report.Markets are also factoring in the possibility of another interest rate hike by the US Federal Reserve.
+
+Traders are now pricing in an almost certain 25-basis-point rate increase next week, according to the CME FedWatch Tool, Reuters reported.The S&P 500 ended almost flat on Wednesday after fluctuating between modest gains and losses during the session.The Dow Jones Industrial Average advanced 0.6%, while the Nasdaq Composite declined 0.4%.Dow Jones Industrial AverageThe Dow Jones Industrial Average advanced 321.99 points, or 0.6%, to settle at 51,257.32.
+
+The index rose 482.38 points, or 1%, during the week.NasdaqThe Nasdaq Composite declined 111.03 points, or 0.4%, to close at 24,689.01. Despite Wednesday's fall, it posted a weekly gain of 559.51 points, or 2.3%.S&P 500The S&P 500 slipped 2.94 points, or less than 0.1%, to close at 7,401.26.
+
+However, the index gained 103.77 points, or 1.4%, over the week. Despite losses in November, it remains up around 8% so far this year.South Korea's Kospi performanceSouth Korea’s benchmark KOSPI Composite Index was trading 0.87% higher at 5,395.26 in early trade on Thursday, gaining 46.40 points.Japan's Nikkei 225 performanceJapan’s benchmark Nikkei 225 rose 458.89 points, or 0.76%, to trade at 61,091.62 during the morning session on Thursday, 3 December 2026.Taiwan stock market todayTaiwan’s benchmark TAIEX is trading at 41,629.10 during Thursday’s morning session, up 377.09 points (+0.91%).(With inputs from news agencies)Disclaimer: This story is for educational purposes only.
+
+The views and recommendations above are those of individual analysts or broking companies, not Mint. We advise investors to check with certified experts before making any investment decisions.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/market/stock-market-outlook-today-3-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796258349910.html)`,
+    title_en: `Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint`,
+    summary_en: `Stock market prediction for Thursday, 3 December, 2026: The Indian stock market benchmark indices, Sensex and Nifty 50, are expected to open gap-up today amid overall positive global cues. Asian stocks edged higher in early trade on Thursda`,
+    content_en: `Stock market prediction for Thursday, 3 December, 2026: The Indian stock market benchmark indices, Sensex and Nifty 50, are expected to open gap-up today amid overall positive global cues. Asian stocks edged higher in early trade on Thursday, following a mixed session on Wall Street, where a rotation away from chipmakers stalled the recovery in artificial intelligence-linked stocks.
+
+Oil prices also moved higher. The MSCI Asia-Pacific index rose 0.4%, with benchmark indices in South Korea and Japan trading modestly higher. The shift away from technology stocks dragged the Nasdaq 100 down 0.6% on Wednesday, while the S&P 500 ended largely unchanged. Caution continued in early Asian trade, with US equity futures falling after Salesforce issued a weaker-than-expected revenue forecast.
+
+The company's shares plunged 11% in extended trading, while Nasdaq 100 futures fell as much as 0.8%. Sensex, Nifty: What happened on Wednesday?Indian benchmark indices declined for the second consecutive session on Wednesday, with the Sensex falling over 850 points and the Nifty 50 slipping below 25,700.
+
+Rising crude oil prices, higher US Treasury yields and caution ahead of the Reserve Bank of India's monetary policy decision on Friday weighed on investor sentiment.The 30-share BSE Sensex plunged 852.39 points, or 1.01%, to close at 83,630.69. During the session, the index fell as much as 1,268.02 points, or 1.50%, to hit an intraday low of 83,215.06.The NSE Nifty 50 declined 223.25 points, or 0.86%, to settle at 25,670.Osho Krishan, Chief Manager – Technical & Derivative Research at Angel One, said 25,500 is the immediate support level for the Nifty 50.
+
+A sustained break below this level could drag the index towards its 20-day exponential moving average (DEMA), placed around 25,200. On the upside, the unfilled bearish gap at 25,800–25,860 is likely to act as the first major hurdle for any recovery, followed by strong resistance at the 26,000 mark.Krishan advised investors to adopt a cautious, level-based approach rather than anticipate an immediate reversal.
+
+With profit-booking continuing and market momentum weakening, he recommended strict risk management, disciplined position sizing, and avoiding aggressive directional bets until the index shows signs of stabilisation.Key Nifty levels to watch:- Support: 25,500–25,200- Resistance: 25,800–25,860, followed by 26,000Sensex, Nifty prediction for today: Sensex, Nifty outlookGIFT Nifty todayThe Gift Nifty Live Chart shows a gap-up start for the Indian stock market today.
+
+At 6:40 AM, the Gift Nifty was trading around the 25,905 level, a premium of 168.4 points from the Nifty futures’ previous close.SensexAccording to PL Capital’s Technical Desk, the Sensex witnessed profit booking near its peak levels, facing resistance around the 85,000 mark. However, with the broader trend remaining strong, the index could extend its upward move in the coming sessions.The brokerage noted that technical indicators are hovering near highly overbought levels, suggesting that some further profit booking cannot be ruled out.
+
+On the downside, 83,000 is the immediate support level, while the major support is placed around 81,300. Holding above these levels will be crucial to keeping the broader uptrend intact.Nifty 50Vatsal Bhuva, Technical Analyst at LKP Securities, said the Nifty 50 is witnessing heightened volatility amid uncertainty over the US–India trade deal, a strengthening US dollar index, rising US 10-year Treasury yields and crude oil prices, along with the upcoming RBI and US Federal Reserve policy decisions.He noted that a negative divergence on the daily chart signals the possibility of profit booking or a healthy retracement following the sharp rally in November, with the index potentially correcting towards 25,300.
+
+However, the broader outlook for December remains positive, with upside targets of 26,200 and 26,500. A break below 25,500 could confirm a retracement, while the immediate support and resistance levels are placed at 25,500 and 25,800, respectively.US markets performanceWall Street ended on a mixed note on Wednesday, as losses in Nvidia and other artificial intelligence-linked stocks weighed on the broader market, while gains in healthcare stocks, led by Amgen, supported the Dow Jones Industrial Average.The Dow closed higher, while the S&P 500 and Nasdaq ended in the red.
+
+Nvidia shares fell 3% ahead of CEO Jensen Huang’s testimony before the US Senate Banking Committee on Thursday.US lawmakers said on Tuesday that they remained unconvinced by Huang’s explanations regarding his alleged links to a Chinese spy. The company, meanwhile, sought to reassure investors that tighter export controls and recent executive changes would not derail its growth.Separately, data released on Wednesday showed that US private payrolls increased moderately in November, ahead of Friday’s official jobs report.Markets are also factoring in the possibility of another interest rate hike by the US Federal Reserve.
+
+Traders are now pricing in an almost certain 25-basis-point rate increase next week, according to the CME FedWatch Tool, Reuters reported.The S&P 500 ended almost flat on Wednesday after fluctuating between modest gains and losses during the session.The Dow Jones Industrial Average advanced 0.6%, while the Nasdaq Composite declined 0.4%.Dow Jones Industrial AverageThe Dow Jones Industrial Average advanced 321.99 points, or 0.6%, to settle at 51,257.32.
+
+The index rose 482.38 points, or 1%, during the week.NasdaqThe Nasdaq Composite declined 111.03 points, or 0.4%, to close at 24,689.01. Despite Wednesday's fall, it posted a weekly gain of 559.51 points, or 2.3%.S&P 500The S&P 500 slipped 2.94 points, or less than 0.1%, to close at 7,401.26.
+
+However, the index gained 103.77 points, or 1.4%, over the week. Despite losses in November, it remains up around 8% so far this year.South Korea's Kospi performanceSouth Korea’s benchmark KOSPI Composite Index was trading 0.87% higher at 5,395.26 in early trade on Thursday, gaining 46.40 points.Japan's Nikkei 225 performanceJapan’s benchmark Nikkei 225 rose 458.89 points, or 0.76%, to trade at 61,091.62 during the morning session on Thursday, 3 December 2026.Taiwan stock market todayTaiwan’s benchmark TAIEX is trading at 41,629.10 during Thursday’s morning session, up 377.09 points (+0.91%).(With inputs from news agencies)Disclaimer: This story is for educational purposes only.
+
+The views and recommendations above are those of individual analysts or broking companies, not Mint. We advise investors to check with certified experts before making any investment decisions.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/market/stock-market-outlook-today-3-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796258349910.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Livemint.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint.`,
+    primary_source: `Livemint`,
+  },
+  {
+    id: 477,
+    title: `वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान`,
+    slug: `markets-breaking-report-58541-477-2026`,
+    original_title: `वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:09Z`,
+    updated_at: `2026-12-03T05:25:09Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cje39w7ngrp5o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/markets-breaking-report-58541-477-2026.jpg`,
+    image_alt: `वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `अमेरिका के अरबपति बिज़नेस टाइकून और समाजसेवी वॉरेन बफ़ेट का 96 साल की उम्र में निधन हो गया है. उन्हें अक्सर दुनिया का सबसे बड़ा निवेशक कहा जाता था.`,
+    content: `अमेरिका के अरबपति बिज़नेस टाइकून और समाजसेवी वॉरेन बफ़ेट का 96 साल की उम्र में निधन हो गया है. उन्हें अक्सर दुनिया का सबसे बड़ा निवेशक कहा जाता था.
+
+वे निश्चित रूप से अब तक के सबसे सफल निवेशकों में से एक और दुनिया के सबसे अमीर लोगों में से एक थे.
+
+1930 में जन्मे बफ़ेट ने बहुत कम उम्र में ही अपना इन्वेस्टमेंट करियर शुरू कर दिया था; सिर्फ़ 11 साल की उम्र में अपने पहले शेयर खरीदे और 13 साल की उम्र में अपना पहला टैक्स रिटर्न भरा. इसके बाद उन्होंने कभी पीछे मुड़कर नहीं देखा.
+
+अमेरिकी मैगज़ीन फोर्ब्स के अनुसार, जब 2026 में वे रिटायर हुए, तो उनकी कुल संपत्ति 144.6 अरब डॉलर थी.
+
+अपने होमटाउन ओमाहा, नेब्रास्का से काम करते हुए, बफ़ेट ने अपनी कंपनी बर्कशायर हैथवे के इर्द-गिर्द एक विशाल बिज़नेस साम्राज्य खड़ा किया.
+
+कंपनी ने 2 दिसंबर को कहा कि बफ़ेट का "आज 96 साल की उम्र में शांति से निधन हो गया".
+
+कंपनी ने एक बयान में कहा, "बर्कशायर के बोर्ड ऑफ़ डायरेक्टर्स और लीडरशिप टीम की ओर से, हम पूरे बफ़ेट परिवार के साथ-साथ दुनिया भर में वॉरेन के कई दोस्तों और साथियों, और उन लाखों लोगों के प्रति अपनी गहरी संवेदना व्यक्त करते हैं जिन्हें उन्होंने प्रेरित किया और जिनसे वे जुड़े रहे."
+
+बफ़ेट ने लंबे समय के निवेश और "वैल्यू इन्वेस्टिंग" पर ध्यान देकर और शेयरों की तेज़ी से ख़रीद-फ़रोख्त से बचकर (जिसे वे "सट्टेबाज़ी" कहते थे) अपना बिज़नेस चलाने का एक अलग तरीक़ा इज़ाद किया.
+
+उन्होंने 2017 में बर्कशायर हैथवे के शेयरधारकों को लिखे एक सालाना पत्र में कहा, "दूसरे लोग अपने कामकाज में जितनी कम समझदारी दिखाते हैं, हमें अपने कामकाज में भी उतनी ही ज़्यादा समझदारी दिखानी चाहिए."
+
+लंबे समय तक मुनाफ़ा देने वाले मार्केट विनर चुनने की उनकी काबिलियत मशहूर थी और उनके निवेश के फ़ैसलों पर हमेशा बारीक़ी से नज़र रखी जाती थी.
+
+फ़ाइनेंशियल सेक्टर में ज़्यादा आक्रामक खिलाड़ियों के उलट, वे 'हॉस्टाइल टेकओवर' (जबरन अधिग्रहण) में यक़ीन नहीं रखते थे.
+
+हॉस्टाइल टेकओवर ऐसी प्रक्रिया होती है जिसमें कंपनियाँ टार्गेट कंपनी के बोर्ड की सहमति के बिना सीधे शेयरहोल्डर्स से शेयर खरीदने की कोशिश करती हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वे वॉल स्ट्रीट को कभी-कभी मिलने वाले ज़रूरत से ज़्यादा अहमियत लेकर भी शक ज़ाहिर करते थे. 2009 में उन्होंने बीबीसी से कहा था, "यह सोच कि पैसे का लेन-देन करने वाले लोग ख़ास हैं, मुझे उस जगह से काफ़ी दूर ले जाती हुई लगती है जहाँ हमें होना चाहिए."
+
+बाद के सालों में वे एक जाने-माने समाजसेवी बन गए.
+
+2006 में, उन्होंने धीरे-धीरे अपनी 99% संपत्ति दान करने का वादा किया और चार साल बाद अपने दोस्त बिल गेट्स के साथ मिलकर 'गिविंग प्लेज' शुरू किया, जिसमें उन्होंने दूसरे अरबपतियों से अपनी आधी संपत्ति दान करने के लिए सहमत होने को कहा.
+
+बफ़ेट हर साल अपना वादा पूरा करने के लिए अपने कुछ शेयर बेचते थे. उदाहरण के लिए, 2019 में उन्होंने चैरिटी के कामों के लिए 3.6 अरब डॉलर दान किए, जिसमें से ज़्यादातर हिस्सा बिल एंड मेलिंडा गेट्स फ़ाउंडेशन को दिया गया.
+
+'द गिविंग प्लेज' वेबसाइट पर एक बयान में बफ़ेट ने अपनी वजह बताई.
+
+"डॉलर के हिसाब से देखें तो यह योगदान बहुत बड़ा है. लेकिन तुलना करें तो कई लोग हर दिन दूसरों को इससे ज़्यादा देते हैं. लाखों लोग जो चर्च, स्कूल और दूसरी संस्थाओं को नियमित रूप से दान देते हैं, वे असल में उस पैसे का इस्तेमाल छोड़ देते हैं जो उनके अपने परिवार के काम आ सकता था."
+
+"हालांकि, मैं जो कर सकता हूं, वह यह है कि बर्कशायर हैथवे के स्टॉक का एक बड़ा हिस्सा लूं... जिसे कैश में बदलने पर बहुत सारे संसाधन मिल सकते हैं - और उसे उन लोगों की मदद के लिए लगाऊं, जिन्हें किस्मत की वजह से ज़िंदगी में कमतर मौके मिले हैं."
+
+जुलाई 2026 में, बफ़ेट ने गेट्स फ़ाउंडेशन को स्टॉक देना बंद कर दिया और अपने परिवार द्वारा चलाए जा रहे परोपकारी संगठनों के बीच अपना डोनेशन देना शुरू कर दिया.
+
+### एक डूबती हुई कंपनी को अव्वल बनाने की कहानी
+
+1960 के दशक की शुरुआत में, बफ़ेट ने बर्कशायर हैथवे नाम की एक डूबती हुई टेक्सटाइल कंपनी को अपने हाथ में लिया और समय के साथ उसे दुनिया की सबसे बड़ी कंपनियों और होल्डिंग कंपनियों में से एक बना दिया.
+
+उनके रिटायरमेंट के समय, कंपनी का मार्केट कैपिटलाइज़ेशन लगभग 1.07 ट्रिलियन डॉलर था.
+
+उनके रिटायरमेंट के समय, कंपनी की फ्रेट रेल, प्रमुख इंश्योरेंस कंपनियों, प्रॉपर्टी, अखबारों और यूटिलिटी सेक्टर में बड़ी हिस्सेदारी थी - साथ ही एप्पल, बैंक ऑफ़ अमेरिका, ड्रिंक्स बनाने वाली कंपनी कोका-कोला, फाइनेंशियल सर्विस फर्म वेल्स फार्गो और फूड सेक्टर की बड़ी कंपनी क्राफ्ट हेन्ज़ जैसी कंपनियों में भी निवेश था.
+
+एक निवेशक के तौर पर अपने आखिरी सालों में, बफ़ेट ने अपनी निवेश रणनीति बदली और कुछ कंपनियों को पूरी तरह से खरीदना शुरू कर दिया.
+
+बर्कशायर हैथवे ने अमेरिकी कार इंश्योरेंस कंपनी गायको, कपड़े बनाने वाली कंपनी फ्रूट ऑफ़ द लूम, बैटरी बनाने वाली कंपनी ड्यूरासेल और नॉर्दर्न पावरग्रिड की सब्सिडियरी कंपनियों को खरीद लिया; नॉर्दर्न पावरग्रिड की ये कंपनियाँ ब्रिटेन में लगभग 39 लाख ग्राहकों को सेवाएँ देती हैं.
+
+इस कंपनी और इसकी सहायक कंपनियों में दुनिया भर में 3,67,000 से ज़्यादा लोग काम करते हैं. बफ़ेट ने छह दशकों से ज़्यादा समय तक इसे चलाया, जिससे उन्होंने भारी संपत्ति बनाई और वे 'फॉर्च्यून 500' कंपनियों में से सबसे उम्रदराज़ चीफ़ एग्ज़ीक्यूटिव बने.
+
+बफ़ेट के कई आलोचक भी थे, जिन्होंने बर्कशायर हैथवे पर समय-समय पर एक 'फाइनेंशियल प्रीडेटर' की तरह काम करने और अर्थव्यवस्था को नुकसान पहुँचाने वाले सेक्टर में भारी निवेश करने का आरोप लगाया.
+
+लेकिन शुरुआती निवेशकों के लिए औसत सालाना रिटर्न लगभग 20 फ़ीसदी था, जबकि अमेरिका की सबसे बड़ी कंपनियों के बेंचमार्क इंडेक्स, एसएंडपी 500 के लिए यह 10 फ़ीसदी था.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cje39w7ngrp5o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान`,
+    summary_hi: `अमेरिका के अरबपति बिज़नेस टाइकून और समाजसेवी वॉरेन बफ़ेट का 96 साल की उम्र में निधन हो गया है. उन्हें अक्सर दुनिया का सबसे बड़ा निवेशक कहा जाता था.`,
+    content_hi: `अमेरिका के अरबपति बिज़नेस टाइकून और समाजसेवी वॉरेन बफ़ेट का 96 साल की उम्र में निधन हो गया है. उन्हें अक्सर दुनिया का सबसे बड़ा निवेशक कहा जाता था.
+
+वे निश्चित रूप से अब तक के सबसे सफल निवेशकों में से एक और दुनिया के सबसे अमीर लोगों में से एक थे.
+
+1930 में जन्मे बफ़ेट ने बहुत कम उम्र में ही अपना इन्वेस्टमेंट करियर शुरू कर दिया था; सिर्फ़ 11 साल की उम्र में अपने पहले शेयर खरीदे और 13 साल की उम्र में अपना पहला टैक्स रिटर्न भरा. इसके बाद उन्होंने कभी पीछे मुड़कर नहीं देखा.
+
+अमेरिकी मैगज़ीन फोर्ब्स के अनुसार, जब 2026 में वे रिटायर हुए, तो उनकी कुल संपत्ति 144.6 अरब डॉलर थी.
+
+अपने होमटाउन ओमाहा, नेब्रास्का से काम करते हुए, बफ़ेट ने अपनी कंपनी बर्कशायर हैथवे के इर्द-गिर्द एक विशाल बिज़नेस साम्राज्य खड़ा किया.
+
+कंपनी ने 2 दिसंबर को कहा कि बफ़ेट का "आज 96 साल की उम्र में शांति से निधन हो गया".
+
+कंपनी ने एक बयान में कहा, "बर्कशायर के बोर्ड ऑफ़ डायरेक्टर्स और लीडरशिप टीम की ओर से, हम पूरे बफ़ेट परिवार के साथ-साथ दुनिया भर में वॉरेन के कई दोस्तों और साथियों, और उन लाखों लोगों के प्रति अपनी गहरी संवेदना व्यक्त करते हैं जिन्हें उन्होंने प्रेरित किया और जिनसे वे जुड़े रहे."
+
+बफ़ेट ने लंबे समय के निवेश और "वैल्यू इन्वेस्टिंग" पर ध्यान देकर और शेयरों की तेज़ी से ख़रीद-फ़रोख्त से बचकर (जिसे वे "सट्टेबाज़ी" कहते थे) अपना बिज़नेस चलाने का एक अलग तरीक़ा इज़ाद किया.
+
+उन्होंने 2017 में बर्कशायर हैथवे के शेयरधारकों को लिखे एक सालाना पत्र में कहा, "दूसरे लोग अपने कामकाज में जितनी कम समझदारी दिखाते हैं, हमें अपने कामकाज में भी उतनी ही ज़्यादा समझदारी दिखानी चाहिए."
+
+लंबे समय तक मुनाफ़ा देने वाले मार्केट विनर चुनने की उनकी काबिलियत मशहूर थी और उनके निवेश के फ़ैसलों पर हमेशा बारीक़ी से नज़र रखी जाती थी.
+
+फ़ाइनेंशियल सेक्टर में ज़्यादा आक्रामक खिलाड़ियों के उलट, वे 'हॉस्टाइल टेकओवर' (जबरन अधिग्रहण) में यक़ीन नहीं रखते थे.
+
+हॉस्टाइल टेकओवर ऐसी प्रक्रिया होती है जिसमें कंपनियाँ टार्गेट कंपनी के बोर्ड की सहमति के बिना सीधे शेयरहोल्डर्स से शेयर खरीदने की कोशिश करती हैं.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वे वॉल स्ट्रीट को कभी-कभी मिलने वाले ज़रूरत से ज़्यादा अहमियत लेकर भी शक ज़ाहिर करते थे. 2009 में उन्होंने बीबीसी से कहा था, "यह सोच कि पैसे का लेन-देन करने वाले लोग ख़ास हैं, मुझे उस जगह से काफ़ी दूर ले जाती हुई लगती है जहाँ हमें होना चाहिए."
+
+बाद के सालों में वे एक जाने-माने समाजसेवी बन गए.
+
+2006 में, उन्होंने धीरे-धीरे अपनी 99% संपत्ति दान करने का वादा किया और चार साल बाद अपने दोस्त बिल गेट्स के साथ मिलकर 'गिविंग प्लेज' शुरू किया, जिसमें उन्होंने दूसरे अरबपतियों से अपनी आधी संपत्ति दान करने के लिए सहमत होने को कहा.
+
+बफ़ेट हर साल अपना वादा पूरा करने के लिए अपने कुछ शेयर बेचते थे. उदाहरण के लिए, 2019 में उन्होंने चैरिटी के कामों के लिए 3.6 अरब डॉलर दान किए, जिसमें से ज़्यादातर हिस्सा बिल एंड मेलिंडा गेट्स फ़ाउंडेशन को दिया गया.
+
+'द गिविंग प्लेज' वेबसाइट पर एक बयान में बफ़ेट ने अपनी वजह बताई.
+
+"डॉलर के हिसाब से देखें तो यह योगदान बहुत बड़ा है. लेकिन तुलना करें तो कई लोग हर दिन दूसरों को इससे ज़्यादा देते हैं. लाखों लोग जो चर्च, स्कूल और दूसरी संस्थाओं को नियमित रूप से दान देते हैं, वे असल में उस पैसे का इस्तेमाल छोड़ देते हैं जो उनके अपने परिवार के काम आ सकता था."
+
+"हालांकि, मैं जो कर सकता हूं, वह यह है कि बर्कशायर हैथवे के स्टॉक का एक बड़ा हिस्सा लूं... जिसे कैश में बदलने पर बहुत सारे संसाधन मिल सकते हैं - और उसे उन लोगों की मदद के लिए लगाऊं, जिन्हें किस्मत की वजह से ज़िंदगी में कमतर मौके मिले हैं."
+
+जुलाई 2026 में, बफ़ेट ने गेट्स फ़ाउंडेशन को स्टॉक देना बंद कर दिया और अपने परिवार द्वारा चलाए जा रहे परोपकारी संगठनों के बीच अपना डोनेशन देना शुरू कर दिया.
+
+### एक डूबती हुई कंपनी को अव्वल बनाने की कहानी
+
+1960 के दशक की शुरुआत में, बफ़ेट ने बर्कशायर हैथवे नाम की एक डूबती हुई टेक्सटाइल कंपनी को अपने हाथ में लिया और समय के साथ उसे दुनिया की सबसे बड़ी कंपनियों और होल्डिंग कंपनियों में से एक बना दिया.
+
+उनके रिटायरमेंट के समय, कंपनी का मार्केट कैपिटलाइज़ेशन लगभग 1.07 ट्रिलियन डॉलर था.
+
+उनके रिटायरमेंट के समय, कंपनी की फ्रेट रेल, प्रमुख इंश्योरेंस कंपनियों, प्रॉपर्टी, अखबारों और यूटिलिटी सेक्टर में बड़ी हिस्सेदारी थी - साथ ही एप्पल, बैंक ऑफ़ अमेरिका, ड्रिंक्स बनाने वाली कंपनी कोका-कोला, फाइनेंशियल सर्विस फर्म वेल्स फार्गो और फूड सेक्टर की बड़ी कंपनी क्राफ्ट हेन्ज़ जैसी कंपनियों में भी निवेश था.
+
+एक निवेशक के तौर पर अपने आखिरी सालों में, बफ़ेट ने अपनी निवेश रणनीति बदली और कुछ कंपनियों को पूरी तरह से खरीदना शुरू कर दिया.
+
+बर्कशायर हैथवे ने अमेरिकी कार इंश्योरेंस कंपनी गायको, कपड़े बनाने वाली कंपनी फ्रूट ऑफ़ द लूम, बैटरी बनाने वाली कंपनी ड्यूरासेल और नॉर्दर्न पावरग्रिड की सब्सिडियरी कंपनियों को खरीद लिया; नॉर्दर्न पावरग्रिड की ये कंपनियाँ ब्रिटेन में लगभग 39 लाख ग्राहकों को सेवाएँ देती हैं.
+
+इस कंपनी और इसकी सहायक कंपनियों में दुनिया भर में 3,67,000 से ज़्यादा लोग काम करते हैं. बफ़ेट ने छह दशकों से ज़्यादा समय तक इसे चलाया, जिससे उन्होंने भारी संपत्ति बनाई और वे 'फॉर्च्यून 500' कंपनियों में से सबसे उम्रदराज़ चीफ़ एग्ज़ीक्यूटिव बने.
+
+बफ़ेट के कई आलोचक भी थे, जिन्होंने बर्कशायर हैथवे पर समय-समय पर एक 'फाइनेंशियल प्रीडेटर' की तरह काम करने और अर्थव्यवस्था को नुकसान पहुँचाने वाले सेक्टर में भारी निवेश करने का आरोप लगाया.
+
+लेकिन शुरुआती निवेशकों के लिए औसत सालाना रिटर्न लगभग 20 फ़ीसदी था, जबकि अमेरिका की सबसे बड़ी कंपनियों के बेंचमार्क इंडेक्स, एसएंडपी 500 के लिए यह 10 फ़ीसदी था.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cje39w7ngrp5o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक वॉरेन बफ़ेट का निधन; अरबों डॉलर की दौलत बनाई, फिर सब कुछ किया दान से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 478,
+    title: `Samsung Galaxy S27 Colors Leak: Black, White, Blue and Light Pink Tipped for Base Model - BigGo Finance`,
+    slug: `samsung-galaxy-s27-colors-leak-black-white-blue-and-light-pink-tipped-2026`,
+    original_title: `Samsung Galaxy S27 Colors Leak: Black, White, Blue and Light Pink Tipped for Base Model - BigGo Finance`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:15Z`,
+    updated_at: `2026-12-03T05:25:15Z`,
+    source_name: `BigGo Finance`,
+    source_url: `https://finance.biggo.com/news/fcbe8ea7-102d-45e9-b440-2ce27b14bf1d`,
+    source_courtesy: `Source: BigGo Finance`,
+    image_url: `/images/articles/samsung-galaxy-s27-colors-leak-black-white-blue-and-light-pink-tipped-2026.webp`,
+    image_alt: `Samsung Galaxy S27 Colors Leak: Black, White, Blue and Light Pink Tipped for Base Model - BigGo Finance`,
+    image_courtesy: `Image: BigGo Finance (External Source Attribution)`,
+    image_photographer: `BigGo Finance`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Samsung's next flagship lineup is starting to take shape in the rumor mill, and the latest detail to surface concerns something buyers weigh heavily before preordering: color. A database leak points to four finishes for the entry-level Gala`,
+    content: `Samsung's next flagship lineup is starting to take shape in the rumor mill, and the latest detail to surface concerns something buyers weigh heavily before preordering: color. A database leak points to four finishes for the entry-level Galaxy S27, with the larger Galaxy S27 Plus expected to mirror the same palette.
+
+According to a report from SammyGuru, four entries logged under the US model number SM-S952U -- the identifier widely tied to the base Galaxy S27 -- point to black, white, blue and light pink as the likely retail colors. The same report indicates the Plus variant will share that selection rather than offering a separate set.
+
+The entries are tied to a U.S. model number, and Samsung notes that color availability varies by country and region. Galaxy flagships reach Japan through au, NTT docomo and SoftBank as well as Samsung's own online store; the S26 arrived at NTT docomo on March 12, 2026, about two weeks after the global unveiling. The local lineup may not match the American one exactly.
+
+As is customary for Samsung, the four shades are probably not the full picture. The company has a long habit of reserving one or more exclusive finishes for its own online store, so additional options could appear at launch. A burgundy color that circulated in earlier chatter does not appear in the database entries, which leaves open the possibility that it is being held back as a direct-sales exclusive.
+
+Note: Color lists reflect unconfirmed database entries and may change before launch. Samsung has not announced the Galaxy S27 series.
+
+The leaked palette fits a pattern rather than marking a cut. Samsung's base flagships have settled at four standard shades over the past two cycles, down from five on the S24 and S24 Plus, with additional finishes sold through Samsung.com or surfacing in regional retail listings.
+
+Against that history, the S27 list reads as a routine refresh: the black, white and blue family carries over, and light pink takes the accent slot that Cobalt Violet held on the S26.
+
+The color disclosure arrives as the broader shape of the S27 family comes into focus. Samsung is said to be reworking the lineup itself, adding a Galaxy S27 Pro model that did not exist in prior generations. That would produce a four-phone range -- standard, Plus, Pro and Ultra -- a structural change from the three-model approach of recent years.
+
+Specifications are where the leaks get more contentious. Cost pressure across the component supply chain is expected to limit how much Samsung changes on the two cheaper models. The base Galaxy S27 and the Plus are described as modest refreshes built around the Exynos 2700 chip, paired with an AMOLED panel generation that is newer than the one in the Galaxy S26 but not the most advanced available. A handful of software additions, including new camera features, are also expected.
+
+The Pro and Ultra are where the more substantial hardware changes are tipped. Both are reported to be in line for brighter AMOLED displays and larger batteries, along with a redesigned camera housing and two hardware upgrades to the camera system.
+
+Battery capacity has become a pressure point for the industry as Chinese manufacturers push cells toward 10,000mAh. Samsung's top model is rumored to carry a 5,700mAh battery, up from 5,000mAh in the S26 Ultra -- a 14% increase -- and the hope among enthusiasts is that every model in the range clears 5,000mAh.
+
+Not every rumored change points upward. The base Galaxy S27 is said to be positioned closer to a budget tier, with some specifications trimmed. The Ultra, meanwhile, may lose hardware that has defined recent generations. Reports suggest Samsung could drop the laser autofocus sensor in favor of an AI-driven focus system, and that the dedicated 3x telephoto lens may disappear entirely. The S26 Ultra carries both: a laser autofocus module and a 10MP 3x telephoto, alongside its 200MP main sensor and 50MP 5x periscope.
+
+A separate leak adds a visual dimension to the Ultra debate. A nonfunctional dummy unit, shown in hands-on footage from YouTuber Jam Ancheta, displays a wide horizontal camera bar spanning the upper back in place of the individual floating lens rings used on recent Galaxy Ultra models. The mock-up carries four circular cutouts, which sits awkwardly against supply-chain reports of a three-camera rear setup.
+
+The discrepancy has a plausible explanation. Dummy units are produced for case and accessory makers to verify dimensions, button placement and camera cutouts, and an opening can serve as a placeholder for a relocated flash or secondary sensor rather than a fourth lens. The LED flash is absent from its usual standalone position on the mock-up, making one of the four holes a likely stand-in for it. Earlier camera leaks point to a 200-megapixel main sensor, a 50-megapixel ultra-wide and a 50-megapixel telephoto with 5x optical zoom.
+
+Samsung has not confirmed any of the details, and dummy units in particular should be read as an approximation of proportions rather than a final specification sheet.
+
+A separate leak reported in October put preliminary U.S. launch targets at $899 for the base S27, $1,099 for the Plus, $1,299 for the Pro and $1,399 for the Ultra. The first three figures match what the S26, S26 Plus and S26 Ultra cost at launch, which would place the new Pro exactly where the Ultra used to sit while pushing the Ultra $100 higher. The leaker behind the numbers has a mixed track record and described them as targets rather than a final list, and Samsung has not disclosed pricing.
+
+Timing remains the steadiest part of the picture. Samsung has opened each recent year with a Galaxy Unpacked event in late January or February to introduce its mainstream flagship, reserving foldables for a summer unveiling. With the S27 launch roughly two months out on that schedule, the volume of leaks is likely to keep climbing -- and the color list, the lineup structure and the camera hardware are all still open questions until the company takes the stage.
+
+For investors and supply-chain watchers, the more consequential signal is the reported cost discipline on the base and Plus models. A lighter upgrade cycle on the volume drivers would lean on the Pro and Ultra to carry pricing and margin, while the addition of a fourth model raises the question of whether Samsung can expand the range without cannibalizing sales of the Ultra. Component suppliers tied to displays and batteries stand to benefit most if the brighter-panel and larger-cell rumors hold.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/fcbe8ea7-102d-45e9-b440-2ce27b14bf1d)`,
+    title_en: `Samsung Galaxy S27 Colors Leak: Black, White, Blue and Light Pink Tipped for Base Model - BigGo Finance`,
+    summary_en: `Samsung's next flagship lineup is starting to take shape in the rumor mill, and the latest detail to surface concerns something buyers weigh heavily before preordering: color. A database leak points to four finishes for the entry-level Gala`,
+    content_en: `Samsung's next flagship lineup is starting to take shape in the rumor mill, and the latest detail to surface concerns something buyers weigh heavily before preordering: color. A database leak points to four finishes for the entry-level Galaxy S27, with the larger Galaxy S27 Plus expected to mirror the same palette.
+
+According to a report from SammyGuru, four entries logged under the US model number SM-S952U -- the identifier widely tied to the base Galaxy S27 -- point to black, white, blue and light pink as the likely retail colors. The same report indicates the Plus variant will share that selection rather than offering a separate set.
+
+The entries are tied to a U.S. model number, and Samsung notes that color availability varies by country and region. Galaxy flagships reach Japan through au, NTT docomo and SoftBank as well as Samsung's own online store; the S26 arrived at NTT docomo on March 12, 2026, about two weeks after the global unveiling. The local lineup may not match the American one exactly.
+
+As is customary for Samsung, the four shades are probably not the full picture. The company has a long habit of reserving one or more exclusive finishes for its own online store, so additional options could appear at launch. A burgundy color that circulated in earlier chatter does not appear in the database entries, which leaves open the possibility that it is being held back as a direct-sales exclusive.
+
+Note: Color lists reflect unconfirmed database entries and may change before launch. Samsung has not announced the Galaxy S27 series.
+
+The leaked palette fits a pattern rather than marking a cut. Samsung's base flagships have settled at four standard shades over the past two cycles, down from five on the S24 and S24 Plus, with additional finishes sold through Samsung.com or surfacing in regional retail listings.
+
+Against that history, the S27 list reads as a routine refresh: the black, white and blue family carries over, and light pink takes the accent slot that Cobalt Violet held on the S26.
+
+The color disclosure arrives as the broader shape of the S27 family comes into focus. Samsung is said to be reworking the lineup itself, adding a Galaxy S27 Pro model that did not exist in prior generations. That would produce a four-phone range -- standard, Plus, Pro and Ultra -- a structural change from the three-model approach of recent years.
+
+Specifications are where the leaks get more contentious. Cost pressure across the component supply chain is expected to limit how much Samsung changes on the two cheaper models. The base Galaxy S27 and the Plus are described as modest refreshes built around the Exynos 2700 chip, paired with an AMOLED panel generation that is newer than the one in the Galaxy S26 but not the most advanced available. A handful of software additions, including new camera features, are also expected.
+
+The Pro and Ultra are where the more substantial hardware changes are tipped. Both are reported to be in line for brighter AMOLED displays and larger batteries, along with a redesigned camera housing and two hardware upgrades to the camera system.
+
+Battery capacity has become a pressure point for the industry as Chinese manufacturers push cells toward 10,000mAh. Samsung's top model is rumored to carry a 5,700mAh battery, up from 5,000mAh in the S26 Ultra -- a 14% increase -- and the hope among enthusiasts is that every model in the range clears 5,000mAh.
+
+Not every rumored change points upward. The base Galaxy S27 is said to be positioned closer to a budget tier, with some specifications trimmed. The Ultra, meanwhile, may lose hardware that has defined recent generations. Reports suggest Samsung could drop the laser autofocus sensor in favor of an AI-driven focus system, and that the dedicated 3x telephoto lens may disappear entirely. The S26 Ultra carries both: a laser autofocus module and a 10MP 3x telephoto, alongside its 200MP main sensor and 50MP 5x periscope.
+
+A separate leak adds a visual dimension to the Ultra debate. A nonfunctional dummy unit, shown in hands-on footage from YouTuber Jam Ancheta, displays a wide horizontal camera bar spanning the upper back in place of the individual floating lens rings used on recent Galaxy Ultra models. The mock-up carries four circular cutouts, which sits awkwardly against supply-chain reports of a three-camera rear setup.
+
+The discrepancy has a plausible explanation. Dummy units are produced for case and accessory makers to verify dimensions, button placement and camera cutouts, and an opening can serve as a placeholder for a relocated flash or secondary sensor rather than a fourth lens. The LED flash is absent from its usual standalone position on the mock-up, making one of the four holes a likely stand-in for it. Earlier camera leaks point to a 200-megapixel main sensor, a 50-megapixel ultra-wide and a 50-megapixel telephoto with 5x optical zoom.
+
+Samsung has not confirmed any of the details, and dummy units in particular should be read as an approximation of proportions rather than a final specification sheet.
+
+A separate leak reported in October put preliminary U.S. launch targets at $899 for the base S27, $1,099 for the Plus, $1,299 for the Pro and $1,399 for the Ultra. The first three figures match what the S26, S26 Plus and S26 Ultra cost at launch, which would place the new Pro exactly where the Ultra used to sit while pushing the Ultra $100 higher. The leaker behind the numbers has a mixed track record and described them as targets rather than a final list, and Samsung has not disclosed pricing.
+
+Timing remains the steadiest part of the picture. Samsung has opened each recent year with a Galaxy Unpacked event in late January or February to introduce its mainstream flagship, reserving foldables for a summer unveiling. With the S27 launch roughly two months out on that schedule, the volume of leaks is likely to keep climbing -- and the color list, the lineup structure and the camera hardware are all still open questions until the company takes the stage.
+
+For investors and supply-chain watchers, the more consequential signal is the reported cost discipline on the base and Plus models. A lighter upgrade cycle on the volume drivers would lean on the Pro and Ultra to carry pricing and margin, while the addition of a fourth model raises the question of whether Samsung can expand the range without cannibalizing sales of the Ultra. Component suppliers tied to displays and batteries stand to benefit most if the brighter-panel and larger-cell rumors hold.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/fcbe8ea7-102d-45e9-b440-2ce27b14bf1d)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BigGo Finance.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Samsung Galaxy S27 Colors Leak: Black, White, Blue and Light Pink Tipped for Base Model - BigGo Finance.`,
+    primary_source: `BigGo Finance`,
+  },
+  {
+    id: 479,
+    title: `Google Maps: बिना फीते के नापें कोई भी प्लॉट, फोन में यह ऐप आएगी काम - ABP News`,
+    slug: `google-maps-abp-news-2026`,
+    original_title: `Google Maps: बिना फीते के नापें कोई भी प्लॉट, फोन में यह ऐप आएगी काम - ABP News`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:19Z`,
+    updated_at: `2026-12-03T05:25:19Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/technology/measure-any-plot-without-a-measuring-tape-this-google-maps-app-on-your-phone-3222449`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/google-maps-abp-news-2026.jpg`,
+    image_alt: `Google Maps: बिना फीते के नापें कोई भी प्लॉट, फोन में यह ऐप आएगी काम - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Google Maps Tool: स्मार्टफोन साल दर साल और स्मार्ट होते जा रहे हैं. और इनमें आने वाली ऐप्स भी बेहतर से बेहतर होते जा रहे हैं. रोजमर्रा के कामों के अलावा आप अब कुछ अलग काम भी फोन में आने वाली ऐप्स के जरिए कर सकते हैं.&nbsp;जमीन या प्लॉट की प`,
+    content: `Google Maps Tool: स्मार्टफोन साल दर साल और स्मार्ट होते जा रहे हैं. और इनमें आने वाली ऐप्स भी बेहतर से बेहतर होते जा रहे हैं. रोजमर्रा के कामों के अलावा आप अब कुछ अलग काम भी फोन में आने वाली ऐप्स के जरिए कर सकते हैं.&nbsp;जमीन या प्लॉट की पैमाइश के लिए आज भी लोग पारंपरिक फीते या सर्वे इक्विपमेंट पर निर्भर रहते हैं.&nbsp;
+अगर आप टेक-फ्रेंडली हैं तो आपका स्मार्टफोन की एक ऐप ही सर्वे टूल बन सकता है.&nbsp;&nbsp;Google Maps में एक ऐसा एडवांस जियोस्पेशल फीचर मौजूद है.
+
+जिसकी मदद से आप घर बैठे किसी भी प्लॉट, खेत या ओपन स्पेस का एकदम सही एरिया निकाल सकते हैं. चलिए आपको बताते हैं कैसे काम करेगा गूगल मैप का यह फीचर? Google Maps का जियोस्पेशल इंजन&nbsp;
+Google Maps सिर्फ रास्ता दिखाने वाला ऐप नहीं है. बल्कि यह हाई-रेजोल्यूशन सैटेलाइट इमेजरी, एरियल फोटोग्राफी और एडवांस मैपिंग एल्गोरिदम इन सबका काम करता है.
+
+इस ऐप के अंदर Measure Distance नाम का एक इन-बिल्ट टूल दिया गया है. जो धरती की सतह पर मौजूद दो या उससे ज्यादा लैटिट्यूड और लॉन्गिट्यूड पॉइंट्स के बीच की दूरी को कैलकुलेट करता है.&nbsp;
+Measure Distance टूल
+जब आप इस टूल की मदद से किसी प्लॉट के चारों कोनों को आपस में जोड़कर एक बंद घेरा यानी क्लोज्ड पॉलीगॉन बनाते हैं.
+
+तो ऐप का बैकएंड एल्गोरिदम तुरंत उस पूरे हिस्से का एरिया निकाल देता है. फोन के कैमरे और LiDAR सेंसर पर आधारित AR मेजरिंग ऐप्स जहां बड़े प्लॉट नापने में फेल हो जाते हैं. वहीं गूगल मैप्स का यह सैटेलाइट-बेस्ड फीचर बड़े से बड़े एरिया का हिसाब चंद सेकंड में लगा देता है. स्मार्टफोन पर प्लॉट नापने का स्टेप-बाय-स्टेप प्रोसेस
+इस फीचर को इस्तेमाल करने का यूजर इंटरफेस बेहद आसान रखा गया है और यह एंड्रॉयड व iOS दोनों प्लेटफॉर्म पर एक जैसा काम करता है.
+
+सबसे पहले अपने फोन में Google Maps ओपन करें और ऊपर दाईं ओर दिए गए लेयर्स आइकन पर टैप करके मैप व्यू को Satellite मोड में स्विच करें जिससे जमीन की बाउंड्री और दीवारें साफ नजर आएं. अब प्लॉट के किसी एक कोने पर लॉन्ग-प्रेस करके एक रेड पिन ड्रॉप करें.&nbsp;
+इसके बाद स्क्रीन के निचले हिस्से में खुलने वाले लोकेशन कार्ड को ऊपर स्वाइप करें और Measure distance ऑप्शन को चुनें.
+
+स्क्रीन पर एक टारगेट सर्कल और प्लस आइकन दिखाई देगा. मैप को ड्रैग करके इस सर्कल को प्लॉट के दूसरे कोने पर ले जाएं और नीचे दाईं तरफ Add point पर टैप करें. इसी तरह सभी कोनों पर पॉइंट मार्क करते हुए आखिरी पॉइंट को शुरुआती पिन से मिला दें. लूप पूरा होते ही स्क्रीन पर कुल एरिया स्क्वायर फीट, स्क्वायर मीटर और किलोमीटर में फ्लैश होने लगेगा.
+
+यह भी पढ़ें: TRAI Outage Rules: Jio-Airtel यूजर्स की मौज, नेटवर्क डाउन होने पर फ्री में बढ़ेगी वैलिडिटी
+इन बातों को जान लें
+किसी भी डिजिटल मैपिंग टूल से एकदम सही डेटा निकालने के लिए कुछ बातों को जान लेना जरूरी है. गूगल मैप्स पर प्लॉट नापते समय मैप को मैक्सिमम लेवल तक जूम-इन करें क्योंकि जूम कम होने पर एक पिक्सल का अंतर भी स्क्वायर फीट के आंकड़े में बड़ा बदलाव कर सकता है.
+
+अगर आप और ज्यादा सटीकता चाहते हैं तो स्मार्टफोन के बजाय डेस्कटॉप या लैपटॉप ब्राउजर पर Google Maps खोलकर माउस कर्सर की मदद से पॉइंट्स सेट करें.&nbsp;
+इसके अलावा सैटेलाइट इमेज में कई बार ऊंची इमारतों की परछाई, घने पेड़ों की कैनोपी या फिर बादलों की वजह से जमीन के कोने स्पष्ट नहीं दिखते जिससे पैरलैक्स एरर आ सकता है.
+
+इसलिए यह फीचर किसी प्रॉपर्टी डील से पहले शुरुआती वेरिफिकेशन और प्लॉट के साइज का सही अंदाजा लगाने के लिए एक बेहतरीन टेक टूल है, लेकिन फाइनल रजिस्ट्री से पहले फिजिकल पैमाइश कराना ही सही रहेगा. यह भी पढ़ें: Sim Binding Rules: नए साल से सिम बाइंडिंग पर नया नियम, क्या बढ़ेगा रिचार्ज का खर्च?
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/measure-any-plot-without-a-measuring-tape-this-google-maps-app-on-your-phone-3222449)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Google Maps: बिना फीते के नापें कोई भी प्लॉट, फोन में यह ऐप आएगी काम - ABP News`,
+    summary_hi: `Google Maps Tool: स्मार्टफोन साल दर साल और स्मार्ट होते जा रहे हैं. और इनमें आने वाली ऐप्स भी बेहतर से बेहतर होते जा रहे हैं. रोजमर्रा के कामों के अलावा आप अब कुछ अलग काम भी फोन में आने वाली ऐप्स के जरिए कर सकते हैं.&nbsp;जमीन या प्लॉट की प`,
+    content_hi: `Google Maps Tool: स्मार्टफोन साल दर साल और स्मार्ट होते जा रहे हैं. और इनमें आने वाली ऐप्स भी बेहतर से बेहतर होते जा रहे हैं. रोजमर्रा के कामों के अलावा आप अब कुछ अलग काम भी फोन में आने वाली ऐप्स के जरिए कर सकते हैं.&nbsp;जमीन या प्लॉट की पैमाइश के लिए आज भी लोग पारंपरिक फीते या सर्वे इक्विपमेंट पर निर्भर रहते हैं.&nbsp;
+अगर आप टेक-फ्रेंडली हैं तो आपका स्मार्टफोन की एक ऐप ही सर्वे टूल बन सकता है.&nbsp;&nbsp;Google Maps में एक ऐसा एडवांस जियोस्पेशल फीचर मौजूद है.
+
+जिसकी मदद से आप घर बैठे किसी भी प्लॉट, खेत या ओपन स्पेस का एकदम सही एरिया निकाल सकते हैं. चलिए आपको बताते हैं कैसे काम करेगा गूगल मैप का यह फीचर? Google Maps का जियोस्पेशल इंजन&nbsp;
+Google Maps सिर्फ रास्ता दिखाने वाला ऐप नहीं है. बल्कि यह हाई-रेजोल्यूशन सैटेलाइट इमेजरी, एरियल फोटोग्राफी और एडवांस मैपिंग एल्गोरिदम इन सबका काम करता है.
+
+इस ऐप के अंदर Measure Distance नाम का एक इन-बिल्ट टूल दिया गया है. जो धरती की सतह पर मौजूद दो या उससे ज्यादा लैटिट्यूड और लॉन्गिट्यूड पॉइंट्स के बीच की दूरी को कैलकुलेट करता है.&nbsp;
+Measure Distance टूल
+जब आप इस टूल की मदद से किसी प्लॉट के चारों कोनों को आपस में जोड़कर एक बंद घेरा यानी क्लोज्ड पॉलीगॉन बनाते हैं.
+
+तो ऐप का बैकएंड एल्गोरिदम तुरंत उस पूरे हिस्से का एरिया निकाल देता है. फोन के कैमरे और LiDAR सेंसर पर आधारित AR मेजरिंग ऐप्स जहां बड़े प्लॉट नापने में फेल हो जाते हैं. वहीं गूगल मैप्स का यह सैटेलाइट-बेस्ड फीचर बड़े से बड़े एरिया का हिसाब चंद सेकंड में लगा देता है. स्मार्टफोन पर प्लॉट नापने का स्टेप-बाय-स्टेप प्रोसेस
+इस फीचर को इस्तेमाल करने का यूजर इंटरफेस बेहद आसान रखा गया है और यह एंड्रॉयड व iOS दोनों प्लेटफॉर्म पर एक जैसा काम करता है.
+
+सबसे पहले अपने फोन में Google Maps ओपन करें और ऊपर दाईं ओर दिए गए लेयर्स आइकन पर टैप करके मैप व्यू को Satellite मोड में स्विच करें जिससे जमीन की बाउंड्री और दीवारें साफ नजर आएं. अब प्लॉट के किसी एक कोने पर लॉन्ग-प्रेस करके एक रेड पिन ड्रॉप करें.&nbsp;
+इसके बाद स्क्रीन के निचले हिस्से में खुलने वाले लोकेशन कार्ड को ऊपर स्वाइप करें और Measure distance ऑप्शन को चुनें.
+
+स्क्रीन पर एक टारगेट सर्कल और प्लस आइकन दिखाई देगा. मैप को ड्रैग करके इस सर्कल को प्लॉट के दूसरे कोने पर ले जाएं और नीचे दाईं तरफ Add point पर टैप करें. इसी तरह सभी कोनों पर पॉइंट मार्क करते हुए आखिरी पॉइंट को शुरुआती पिन से मिला दें. लूप पूरा होते ही स्क्रीन पर कुल एरिया स्क्वायर फीट, स्क्वायर मीटर और किलोमीटर में फ्लैश होने लगेगा.
+
+यह भी पढ़ें: TRAI Outage Rules: Jio-Airtel यूजर्स की मौज, नेटवर्क डाउन होने पर फ्री में बढ़ेगी वैलिडिटी
+इन बातों को जान लें
+किसी भी डिजिटल मैपिंग टूल से एकदम सही डेटा निकालने के लिए कुछ बातों को जान लेना जरूरी है. गूगल मैप्स पर प्लॉट नापते समय मैप को मैक्सिमम लेवल तक जूम-इन करें क्योंकि जूम कम होने पर एक पिक्सल का अंतर भी स्क्वायर फीट के आंकड़े में बड़ा बदलाव कर सकता है.
+
+अगर आप और ज्यादा सटीकता चाहते हैं तो स्मार्टफोन के बजाय डेस्कटॉप या लैपटॉप ब्राउजर पर Google Maps खोलकर माउस कर्सर की मदद से पॉइंट्स सेट करें.&nbsp;
+इसके अलावा सैटेलाइट इमेज में कई बार ऊंची इमारतों की परछाई, घने पेड़ों की कैनोपी या फिर बादलों की वजह से जमीन के कोने स्पष्ट नहीं दिखते जिससे पैरलैक्स एरर आ सकता है.
+
+इसलिए यह फीचर किसी प्रॉपर्टी डील से पहले शुरुआती वेरिफिकेशन और प्लॉट के साइज का सही अंदाजा लगाने के लिए एक बेहतरीन टेक टूल है, लेकिन फाइनल रजिस्ट्री से पहले फिजिकल पैमाइश कराना ही सही रहेगा. यह भी पढ़ें: Sim Binding Rules: नए साल से सिम बाइंडिंग पर नया नियम, क्या बढ़ेगा रिचार्ज का खर्च?
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/measure-any-plot-without-a-measuring-tape-this-google-maps-app-on-your-phone-3222449)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Google Maps: बिना फीते के नापें कोई भी प्लॉट, फोन में यह ऐप आएगी काम - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 480,
+    title: `US Congress passes a new Epstein files bill. What would it do? - Al Jazeera`,
+    slug: `us-congress-passes-a-new-epstein-files-bill-what-would-it-do-al-jazeer-2026`,
+    original_title: `US Congress passes a new Epstein files bill. What would it do? - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:21Z`,
+    updated_at: `2026-12-03T05:25:21Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/us-congress-passes-a-new-epstein-files-bill-what-would-it-do-al-jazeer-2026.webp`,
+    image_alt: `US Congress passes a new Epstein files bill. What would it do? - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.`,
+    content: `Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.
+
+The United States Senate passed a bill on Wednesday that would allow survivors of Jeffrey Epstein’s abuse to sue the US attorney general in federal court over records they believe were unlawfully withheld or redacted.
+
+The bill now heads to President Donald Trump. The White House has given no firm indication of whether he will sign it.
+
+The House of Representatives passed the bill 419–4 on Tuesday, just over a year after the US Congress passed the original Epstein Files Transparency Act. Representative Thomas Massie, a Kentucky Republican, used a discharge petition to bring the new bill to the House floor.
+
+The first act, Epstein Files Transparency Act I, was enacted on November 19, 2025. It called on the Department of Justice (DOJ) to release all unclassified records relating to Epstein and his partner and collaborator, Ghislaine Maxwell, who is now being held at a prison in Bryan, Texas.
+
+### What would the new Epstein files bill do?
+
+Epstein was a wealthy financier who pleaded guilty to Florida state charges in 2008, including soliciting a minor for prostitution. He died in federal custody in New York in August 2019 while awaiting trial on federal sex-trafficking charges.
+
+The Epstein Files Transparency Act II would give survivors, state attorneys general, other authorised state officials, and members of the US Congress a way to challenge the DOJ in federal court over its handling of the records.
+
+A convicted sex offender, Epstein was a wealthy financier who floated in elite circles, friendly with Norwegian diplomats and close associates of Trump. He died in his prison cell in August 2019, though forensic analysts have recently found that autopsy reports suggest he may have been killed.
+
+Many still seek accountability for his crimes and those associated with the convicted sex offender.
+
+Although the first bill almost passed by a landslide in both the House and Senate, forcing the release of the case’s files, communications, and additional investigations into Epstein’s death in prison, some lawmakers argue the DOJ failed to comply with the conditions.
+
+In a news briefing held after the House’s forced vote, Representative Massie said the bill is about making law enforcement “do their job,” and called out some of President Trump’s “mistakes” that have had a long-term impact on survivors.
+
+“People keep asking me when I’ll be satisfied or why we need another bill,” Massie said. “I will not be satisfied until the survivors are satisfied.”
+
+### Why did Congress pass a second bill?
+
+Trump signed the original Epstein Files Transparency Act into law in November 2025, after the House passed it 427–1 and the Senate approved it by unanimous consent.
+
+The law gave the DOJ 30 days to publish unclassified records in its possession relating to Epstein and Maxwell, subject to specified exceptions. It also covered records from investigations into Epstein’s death. Subsequently, the DOJ released nearly 3.5 million pages in January, along with thousands of videos and images.
+
+Yet Massie and other lawmakers say the department still withheld records and redacted too much.
+
+A November report by Republicans on the House Oversight Committee also documented complaints that some redactions concealed information about people in Epstein’s orbit while other records exposed survivors’ personal information.
+
+In a statement to Al Jazeera, the DOJ called the new legislation “deeply flawed”, claiming it would require the administration to “violate court orders and unredact victims’ names”.
+
+Survivors, as well as members of the public, have expressed disappointment at the slow pace of justice and accountability regarding the Epstein files.
+
+Sharlene Rochard, a Canadian-American Epstein survivor, spoke on Wednesday after the second bill passed, arguing for additional transparency into the Epstein files.
+
+“Justice should work for everyone, not just those with the right connections,” she said. “We’re at a crossroads in American history. The question now is, ‘Do we have the courage to do something about [what has happened]?'”
+
+Rochard credited Massie and Democratic Representative Ro Khanna with pressing for the release of the records and keeping attention on survivors’ calls for accountability.
+
+Ashley Rubright, another survivor, said the demand for accountability has spanned multiple US administrations.
+
+“It’s been five administrations, but there’s been no accountability,” she said. “Everyone’s tired of hearing about the Epstein files. Well, we’re tired, too.”
+
+Although more than three million documents have been released , the files were disorganised, and redactions were inconsistent.
+
+Nonetheless, several public figures were revealed to have had some affiliation, tie, or encounter with Epstein, including links to Trump. Prince Andrew, Elon Musk, and former US President Bill Clinton were among some of the people mentioned in the files.
+
+Bill and Hillary Clinton were questioned in February for their ties to the convicted sex offender . Bill Clinton reiterated that he did not know about Epstein’s crimes at the time of their friendship.
+
+Britain’s former Prince Andrew lost his title in October 2025, and was arrested and released in February on grounds of his misconduct during his time as a trade envoy, as a result of his relationship with Epstein. He is now known as Andrew Mountbatten-Windsor.
+
+Steve Tisch, co-owner of the American football team the New York Giants, was mentioned more than 400 times, specifically for inquiries about connecting with women. Tisch, 76, was never charged with any crime connected to the investigation.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do)`,
+    title_en: `US Congress passes a new Epstein files bill. What would it do? - Al Jazeera`,
+    summary_en: `Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.`,
+    content_en: `Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.
+
+The United States Senate passed a bill on Wednesday that would allow survivors of Jeffrey Epstein’s abuse to sue the US attorney general in federal court over records they believe were unlawfully withheld or redacted.
+
+The bill now heads to President Donald Trump. The White House has given no firm indication of whether he will sign it.
+
+The House of Representatives passed the bill 419–4 on Tuesday, just over a year after the US Congress passed the original Epstein Files Transparency Act. Representative Thomas Massie, a Kentucky Republican, used a discharge petition to bring the new bill to the House floor.
+
+The first act, Epstein Files Transparency Act I, was enacted on November 19, 2025. It called on the Department of Justice (DOJ) to release all unclassified records relating to Epstein and his partner and collaborator, Ghislaine Maxwell, who is now being held at a prison in Bryan, Texas.
+
+### What would the new Epstein files bill do?
+
+Epstein was a wealthy financier who pleaded guilty to Florida state charges in 2008, including soliciting a minor for prostitution. He died in federal custody in New York in August 2019 while awaiting trial on federal sex-trafficking charges.
+
+The Epstein Files Transparency Act II would give survivors, state attorneys general, other authorised state officials, and members of the US Congress a way to challenge the DOJ in federal court over its handling of the records.
+
+A convicted sex offender, Epstein was a wealthy financier who floated in elite circles, friendly with Norwegian diplomats and close associates of Trump. He died in his prison cell in August 2019, though forensic analysts have recently found that autopsy reports suggest he may have been killed.
+
+Many still seek accountability for his crimes and those associated with the convicted sex offender.
+
+Although the first bill almost passed by a landslide in both the House and Senate, forcing the release of the case’s files, communications, and additional investigations into Epstein’s death in prison, some lawmakers argue the DOJ failed to comply with the conditions.
+
+In a news briefing held after the House’s forced vote, Representative Massie said the bill is about making law enforcement “do their job,” and called out some of President Trump’s “mistakes” that have had a long-term impact on survivors.
+
+“People keep asking me when I’ll be satisfied or why we need another bill,” Massie said. “I will not be satisfied until the survivors are satisfied.”
+
+### Why did Congress pass a second bill?
+
+Trump signed the original Epstein Files Transparency Act into law in November 2025, after the House passed it 427–1 and the Senate approved it by unanimous consent.
+
+The law gave the DOJ 30 days to publish unclassified records in its possession relating to Epstein and Maxwell, subject to specified exceptions. It also covered records from investigations into Epstein’s death. Subsequently, the DOJ released nearly 3.5 million pages in January, along with thousands of videos and images.
+
+Yet Massie and other lawmakers say the department still withheld records and redacted too much.
+
+A November report by Republicans on the House Oversight Committee also documented complaints that some redactions concealed information about people in Epstein’s orbit while other records exposed survivors’ personal information.
+
+In a statement to Al Jazeera, the DOJ called the new legislation “deeply flawed”, claiming it would require the administration to “violate court orders and unredact victims’ names”.
+
+Survivors, as well as members of the public, have expressed disappointment at the slow pace of justice and accountability regarding the Epstein files.
+
+Sharlene Rochard, a Canadian-American Epstein survivor, spoke on Wednesday after the second bill passed, arguing for additional transparency into the Epstein files.
+
+“Justice should work for everyone, not just those with the right connections,” she said. “We’re at a crossroads in American history. The question now is, ‘Do we have the courage to do something about [what has happened]?'”
+
+Rochard credited Massie and Democratic Representative Ro Khanna with pressing for the release of the records and keeping attention on survivors’ calls for accountability.
+
+Ashley Rubright, another survivor, said the demand for accountability has spanned multiple US administrations.
+
+“It’s been five administrations, but there’s been no accountability,” she said. “Everyone’s tired of hearing about the Epstein files. Well, we’re tired, too.”
+
+Although more than three million documents have been released , the files were disorganised, and redactions were inconsistent.
+
+Nonetheless, several public figures were revealed to have had some affiliation, tie, or encounter with Epstein, including links to Trump. Prince Andrew, Elon Musk, and former US President Bill Clinton were among some of the people mentioned in the files.
+
+Bill and Hillary Clinton were questioned in February for their ties to the convicted sex offender . Bill Clinton reiterated that he did not know about Epstein’s crimes at the time of their friendship.
+
+Britain’s former Prince Andrew lost his title in October 2025, and was arrested and released in February on grounds of his misconduct during his time as a trade envoy, as a result of his relationship with Epstein. He is now known as Andrew Mountbatten-Windsor.
+
+Steve Tisch, co-owner of the American football team the New York Giants, was mentioned more than 400 times, specifically for inquiries about connecting with women. Tisch, 76, was never charged with any crime connected to the investigation.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for US Congress passes a new Epstein files bill. What would it do? - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 481,
+    title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    slug: `world-breaking-report-94732-481-2026`,
+    original_title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:24Z`,
+    updated_at: `2026-12-03T05:25:24Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqy0e7erl4xzo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-94732-481-2026.jpg`,
+    image_alt: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    summary_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 482,
+    title: `When Did India's WTC Final Hopes Begin To Fade?`,
+    slug: `when-did-indias-wtc-final-hopes-begin-to-fade-2026`,
+    original_title: `When Did India's WTC Final Hopes Begin To Fade?`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:29Z`,
+    updated_at: `2026-12-03T05:25:29Z`,
+    source_name: `Rediff.com`,
+    source_url: `https://m.rediff.com/cricket/report/when-did-indias-wtc-final-hopes-begin-to-fade/20261202.htm`,
+    source_courtesy: `Source: Rediff.com`,
+    image_url: `/images/articles/when-did-indias-wtc-final-hopes-begin-to-fade-2026.webp`,
+    image_alt: `When Did India's WTC Final Hopes Begin To Fade?`,
+    image_courtesy: `Image: Rediff.com (External Source Attribution)`,
+    image_photographer: `Rediff.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Indias aspirations for the 2027 World Test Championship final face significant hurdles, with cricket experts like Ajay Jadeja highlighting the crucial home series defeat to South Africa in November 2025 as a major setback.IMAGE: Ajay Jadeja`,
+    content: `Indias aspirations for the 2027 World Test Championship final face significant hurdles, with cricket experts like Ajay Jadeja highlighting the crucial home series defeat to South Africa in November 2025 as a major setback.IMAGE: Ajay Jadeja believes Indias 2-0 home series defeat to South Africa dealt a decisive blow to their hopes of reaching the 2027 World Test Championship final.
+
+Photograph: BCCIKey PointsIndias 2027 World Test Championship final bid is difficult, currently placing them fourth after a draw with New Zealand.Former India batter Ajay Jadeja identifies the 2-0 home series defeat to South Africa in November 2025 as the decisive blow to Indias WTC campaign.The South Africa series included Indias heaviest Test defeat by runs and marked South Africas first Test series victory in India since 2000.Ajinkya Rahane also noted the costly missed opportunity in the second Test against Sri Lanka in Colombo in August 2026.Even a 5-0 sweep against Australia might not guarantee India a WTC final spot, as their qualification hopes are no longer in their own hands.Indias bid to reach the 2027 World Test Championship final has become increasingly difficult, with their recent draw against New Zealand leaving them fourth in the standings.Former India batter Ajay Jadeja, however, believes their campaign was dealt a decisive blow much earlier, when they suffered a 2-0 home series defeat to South Africa in November 2025.&nbsp;Indias two-Test series against New Zealand ended in a 0-0 draw on December 1 after rain washed out the final day in Christchurch.
+
+The result left India fourth in the WTC standings with a points percentage of 48.72 from 13 Tests.Jadejas Assessment Of Indias WTC CampaignThey have only a five-match home series against Australia remaining in the current cycle.Speaking on Sony Sports Network, Jadeja said Indias chances of making the final had taken a decisive hit with the home series defeat to South Africa.India let it slip away at home.
+
+When you lose to South Africa at home, how can you believe that youll finish in the top two? Its already a challenge playing abroad. So to still believe when you lose at home is more emotion than reality. But the shop was closed the moment India lost to South Africa at home, Jadeja said.South Africa began the series with a 30-run win in the opening Test in Kolkata before handing India a crushing 408-run defeat in Guwahati.The Impact Of Home Series DefeatsThe latter remains Indias heaviest defeat by runs in Test cricket.
+
+It also sealed South Africas first Test series victory in India since 2000.The series defeat was a huge setback for India, who had a chance to build a strong points tally at home.Instead, they lost all 24 points on offer and left themselves with little room for further slip-ups. The defeats also exposed Indias struggles to respond under pressure on home pitches.Former India captain Ajinkya Rahane shared Jadejas assessment, pointing to another costly missed opportunity in the second Test against Sri Lanka in Colombo in August 2026.Indias Road Ahead In The WTCIndia should focus on the Australia series without having the WTC final in mind.
+
+But when you lose at home, it really hurts. And the points lost through the inability to finish off the second Test in Sri Lanka were crucial. India actually played well in England and New Zealand, but the home loss really hurt them, Rahane said.India are still in the race for the WTC final, but even a 5-0 sweep against Australia would take them to a maximum points percentage of 62.96.Their qualification hopes are no longer in their own hands, leaving them to rue the points dropped against South Africa and Sri Lanka.
+
+---
+
+**Original Source:** [Rediff.com](https://m.rediff.com/cricket/report/when-did-indias-wtc-final-hopes-begin-to-fade/20261202.htm)`,
+    title_en: `When Did India's WTC Final Hopes Begin To Fade?`,
+    summary_en: `Indias aspirations for the 2027 World Test Championship final face significant hurdles, with cricket experts like Ajay Jadeja highlighting the crucial home series defeat to South Africa in November 2025 as a major setback.IMAGE: Ajay Jadeja`,
+    content_en: `Indias aspirations for the 2027 World Test Championship final face significant hurdles, with cricket experts like Ajay Jadeja highlighting the crucial home series defeat to South Africa in November 2025 as a major setback.IMAGE: Ajay Jadeja believes Indias 2-0 home series defeat to South Africa dealt a decisive blow to their hopes of reaching the 2027 World Test Championship final.
+
+Photograph: BCCIKey PointsIndias 2027 World Test Championship final bid is difficult, currently placing them fourth after a draw with New Zealand.Former India batter Ajay Jadeja identifies the 2-0 home series defeat to South Africa in November 2025 as the decisive blow to Indias WTC campaign.The South Africa series included Indias heaviest Test defeat by runs and marked South Africas first Test series victory in India since 2000.Ajinkya Rahane also noted the costly missed opportunity in the second Test against Sri Lanka in Colombo in August 2026.Even a 5-0 sweep against Australia might not guarantee India a WTC final spot, as their qualification hopes are no longer in their own hands.Indias bid to reach the 2027 World Test Championship final has become increasingly difficult, with their recent draw against New Zealand leaving them fourth in the standings.Former India batter Ajay Jadeja, however, believes their campaign was dealt a decisive blow much earlier, when they suffered a 2-0 home series defeat to South Africa in November 2025.&nbsp;Indias two-Test series against New Zealand ended in a 0-0 draw on December 1 after rain washed out the final day in Christchurch.
+
+The result left India fourth in the WTC standings with a points percentage of 48.72 from 13 Tests.Jadejas Assessment Of Indias WTC CampaignThey have only a five-match home series against Australia remaining in the current cycle.Speaking on Sony Sports Network, Jadeja said Indias chances of making the final had taken a decisive hit with the home series defeat to South Africa.India let it slip away at home.
+
+When you lose to South Africa at home, how can you believe that youll finish in the top two? Its already a challenge playing abroad. So to still believe when you lose at home is more emotion than reality. But the shop was closed the moment India lost to South Africa at home, Jadeja said.South Africa began the series with a 30-run win in the opening Test in Kolkata before handing India a crushing 408-run defeat in Guwahati.The Impact Of Home Series DefeatsThe latter remains Indias heaviest defeat by runs in Test cricket.
+
+It also sealed South Africas first Test series victory in India since 2000.The series defeat was a huge setback for India, who had a chance to build a strong points tally at home.Instead, they lost all 24 points on offer and left themselves with little room for further slip-ups. The defeats also exposed Indias struggles to respond under pressure on home pitches.Former India captain Ajinkya Rahane shared Jadejas assessment, pointing to another costly missed opportunity in the second Test against Sri Lanka in Colombo in August 2026.Indias Road Ahead In The WTCIndia should focus on the Australia series without having the WTC final in mind.
+
+But when you lose at home, it really hurts. And the points lost through the inability to finish off the second Test in Sri Lanka were crucial. India actually played well in England and New Zealand, but the home loss really hurt them, Rahane said.India are still in the race for the WTC final, but even a 5-0 sweep against Australia would take them to a maximum points percentage of 62.96.Their qualification hopes are no longer in their own hands, leaving them to rue the points dropped against South Africa and Sri Lanka.
+
+---
+
+**Original Source:** [Rediff.com](https://m.rediff.com/cricket/report/when-did-indias-wtc-final-hopes-begin-to-fade/20261202.htm)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Rediff.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for When Did India's WTC Final Hopes Begin To Fade?.`,
+    primary_source: `Rediff.com`,
+  },
+  {
+    id: 483,
+    title: `ब्रिटेन में ईरान के लिए जासूसी करने के शक में दो लोग गिरफ्तार`,
+    slug: `sports-breaking-report-86340-483-2026`,
+    original_title: `ब्रिटेन में ईरान के लिए जासूसी करने के शक में दो लोग गिरफ्तार`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:33Z`,
+    updated_at: `2026-12-03T05:25:33Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/live/cq62p3p7kg6vt`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-86340-483-2026.png`,
+    image_alt: `ब्रिटेन में ईरान के लिए जासूसी करने के शक में दो लोग गिरफ्तार`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `ब्रिटेन में ईरान के लिए जासूसी करने के शक में दो लोग गिरफ्तार BBC अभिषेक शर्मा ने क्रिस गेल को छोड़ा पीछे, T20 में एक साल में सबसे ज्यादा छक्के लगाने वाले बने दूसरे खिलाड़ी India TV Hindi T20 क्रिकेट का वर्ल्ड र‍िकॉर्ड, एक ही मैच में बने 58`,
+    content: `### 32 मिनट पहले राशिद अल्वी ने क़ुरान को लेकर अमित शाह के लिए क्या कहा
+
+बुधवार को राज्यसभा में अमित शाह और मल्लिकार्जुन खड़गे के बीच बहस पर कांग्रेस के वरिष्ठ नेता राशिद अल्वी ने प्रतिक्रिया दी है.
+
+राशिद अल्वी ने बुधवार को न्यूज़ एजेंसी एएनआई से कहा, "अगर सवाल खड़गे साहब उठा रहे हैं, तो वो भी एक हिंदू नेता हैं, जो अपने धर्म के मामले में कोई बात कर रहे हैं. आप भी एक हिंदू नेता हैं. इसमें क़ुरान बीच में कहां से आ गया?"
+
+उन्होंने कहा कि किसी मुस्लिम नेता ने कभी हिंदू धर्म के शास्त्रों या धार्मिक किताबों पर टिप्पणी नहीं की है. अल्वी ने कहा, "हम तो इज़्ज़त करते हैं."
+
+राशिद अल्वी ने अमित शाह से कहा, "यह तो हम जानते थे कि आप मुसलमानों के दुश्मन हैं, लेकिन आपसे बड़े अदब से कहना चाहता हूं कि क़ुरान को बीच में मत लाइए."
+
+उन्होंने आगे कहा कि अगर कोई मुस्लिम नेता हिंदू धर्म की किताबों पर सवाल उठाता है, तब अमित शाह को इस पर सवाल उठाने का हक़ है.
+
+राज्यसभा में मल्लिकार्जुन खड़गे के बयान का जवाब देते हुए अमित शाह ने बुधवार को कहा, "क्या गाली देने के लिए उनके पास सिर्फ़ हिंदू धर्मग्रंथ ही बचे हैं?"
+
+अमित शाह ने कहा कि मनुस्मृति की बात करने से पहले शरिया का भी ज़िक्र किया जाना चाहिए.
+
+इसके बाद मल्लिकार्जुन खड़गे ने कहा, "मुझे क़ुरान और बाइबिल पढ़ने के लिए मत कहिए. मैं हिंदू हूं, मैं अपने धर्म की ग़लतियां बताऊंगा."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/cq62p3p7kg6vt)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ब्रिटेन में ईरान के लिए जासूसी करने के शक में दो लोग गिरफ्तार`,
+    summary_hi: `ब्रिटेन में ईरान के लिए जासूसी करने के शक में दो लोग गिरफ्तार BBC अभिषेक शर्मा ने क्रिस गेल को छोड़ा पीछे, T20 में एक साल में सबसे ज्यादा छक्के लगाने वाले बने दूसरे खिलाड़ी India TV Hindi T20 क्रिकेट का वर्ल्ड र‍िकॉर्ड, एक ही मैच में बने 58`,
+    content_hi: `### 32 मिनट पहले राशिद अल्वी ने क़ुरान को लेकर अमित शाह के लिए क्या कहा
+
+बुधवार को राज्यसभा में अमित शाह और मल्लिकार्जुन खड़गे के बीच बहस पर कांग्रेस के वरिष्ठ नेता राशिद अल्वी ने प्रतिक्रिया दी है.
+
+राशिद अल्वी ने बुधवार को न्यूज़ एजेंसी एएनआई से कहा, "अगर सवाल खड़गे साहब उठा रहे हैं, तो वो भी एक हिंदू नेता हैं, जो अपने धर्म के मामले में कोई बात कर रहे हैं. आप भी एक हिंदू नेता हैं. इसमें क़ुरान बीच में कहां से आ गया?"
+
+उन्होंने कहा कि किसी मुस्लिम नेता ने कभी हिंदू धर्म के शास्त्रों या धार्मिक किताबों पर टिप्पणी नहीं की है. अल्वी ने कहा, "हम तो इज़्ज़त करते हैं."
+
+राशिद अल्वी ने अमित शाह से कहा, "यह तो हम जानते थे कि आप मुसलमानों के दुश्मन हैं, लेकिन आपसे बड़े अदब से कहना चाहता हूं कि क़ुरान को बीच में मत लाइए."
+
+उन्होंने आगे कहा कि अगर कोई मुस्लिम नेता हिंदू धर्म की किताबों पर सवाल उठाता है, तब अमित शाह को इस पर सवाल उठाने का हक़ है.
+
+राज्यसभा में मल्लिकार्जुन खड़गे के बयान का जवाब देते हुए अमित शाह ने बुधवार को कहा, "क्या गाली देने के लिए उनके पास सिर्फ़ हिंदू धर्मग्रंथ ही बचे हैं?"
+
+अमित शाह ने कहा कि मनुस्मृति की बात करने से पहले शरिया का भी ज़िक्र किया जाना चाहिए.
+
+इसके बाद मल्लिकार्जुन खड़गे ने कहा, "मुझे क़ुरान और बाइबिल पढ़ने के लिए मत कहिए. मैं हिंदू हूं, मैं अपने धर्म की ग़लतियां बताऊंगा."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/cq62p3p7kg6vt)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ब्रिटेन में ईरान के लिए जासूसी करने के शक में दो लोग गिरफ्तार से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 484,
+    title: `Bhuvan Bam issues heartfelt apology after backlash over alleged objectionable jokes and gestures at unive`,
+    slug: `bhuvan-bam-issues-heartfelt-apology-after-backlash-over-alleged-object-2026`,
+    original_title: `Bhuvan Bam issues heartfelt apology after backlash over alleged objectionable jokes and gestures at unive`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:36Z`,
+    updated_at: `2026-12-03T05:25:36Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bhuvan-bam-issues-heartfelt-apology-after-backlash-over-alleged-objectionable-jokes-and-gestures-at-university-event-my-actions-have-hurt-some-people-aur-uske-liye-dil-se-maafi/articleshow/136383097.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/bhuvan-bam-issues-heartfelt-apology-after-backlash-over-alleged-object-2026.jpg`,
+    image_alt: `Bhuvan Bam issues heartfelt apology after backlash over alleged objectionable jokes and gestures at unive`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Actor and comedian Bhuvan Bam has issued an apology on social media following heavy criticism of his alleged jokes and gestures at a recent show in Gujarat. He said he never expected a spontaneous act to draw such a strong response.Bhuvan B`,
+    content: `Actor and comedian Bhuvan Bam has issued an apology on social media following heavy criticism of his alleged jokes and gestures at a recent show in Gujarat. He said he never expected a spontaneous act to draw such a strong response.Bhuvan Bam's Instagram apologyBhuvan Bam shared a note on his official Instagram account.
+
+He wrote, "The last few days have been very overwhelming for me. I never imagined that a dialogue delivered in character and an impromptu mime act would receive so much attention."He stressed that his work and his followers matter greatly to him and promised not to repeat such behaviour.
+
+He added, "Those who know me understand how much my audience, my work and my conduct mean to me. I would never want to disappoint the people who have supported me all these years. I assure you that something like this will not happen again. I understand that my actions have hurt some people, aur uske liye dil se maafi."What happened at 'The Lavari Show'?The controversy stems from 'The Lavari Show', held at Parul University on November 25, 2026.
+
+During the event, actress Sanjeeda Shaikh reportedly said she was being pushed towards marriage. Bhuvan, performing as his character 'Titu Mama', allegedly responded, “Come under me, and no one will bother you for nine months.” He then reportedly used a water bottle on stage to mimic urination, a moment that drew sharp criticism online.FIRs registeredOn November 29, the university's security head lodged an FIR with the Vadodara Rural Police under Section 296 of the Bharatiya Nyaya Sanhita (BNS), which deals with obscene acts.
+
+A second FIR was also reportedly registered after a complaint by actress Ambika Soni.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bhuvan-bam-issues-heartfelt-apology-after-backlash-over-alleged-objectionable-jokes-and-gestures-at-university-event-my-actions-have-hurt-some-people-aur-uske-liye-dil-se-maafi/articleshow/136383097.cms)`,
+    title_en: `Bhuvan Bam issues heartfelt apology after backlash over alleged objectionable jokes and gestures at unive`,
+    summary_en: `Actor and comedian Bhuvan Bam has issued an apology on social media following heavy criticism of his alleged jokes and gestures at a recent show in Gujarat. He said he never expected a spontaneous act to draw such a strong response.Bhuvan B`,
+    content_en: `Actor and comedian Bhuvan Bam has issued an apology on social media following heavy criticism of his alleged jokes and gestures at a recent show in Gujarat. He said he never expected a spontaneous act to draw such a strong response.Bhuvan Bam's Instagram apologyBhuvan Bam shared a note on his official Instagram account.
+
+He wrote, "The last few days have been very overwhelming for me. I never imagined that a dialogue delivered in character and an impromptu mime act would receive so much attention."He stressed that his work and his followers matter greatly to him and promised not to repeat such behaviour.
+
+He added, "Those who know me understand how much my audience, my work and my conduct mean to me. I would never want to disappoint the people who have supported me all these years. I assure you that something like this will not happen again. I understand that my actions have hurt some people, aur uske liye dil se maafi."What happened at 'The Lavari Show'?The controversy stems from 'The Lavari Show', held at Parul University on November 25, 2026.
+
+During the event, actress Sanjeeda Shaikh reportedly said she was being pushed towards marriage. Bhuvan, performing as his character 'Titu Mama', allegedly responded, “Come under me, and no one will bother you for nine months.” He then reportedly used a water bottle on stage to mimic urination, a moment that drew sharp criticism online.FIRs registeredOn November 29, the university's security head lodged an FIR with the Vadodara Rural Police under Section 296 of the Bharatiya Nyaya Sanhita (BNS), which deals with obscene acts.
+
+A second FIR was also reportedly registered after a complaint by actress Ambika Soni.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bhuvan-bam-issues-heartfelt-apology-after-backlash-over-alleged-objectionable-jokes-and-gestures-at-university-event-my-actions-have-hurt-some-people-aur-uske-liye-dil-se-maafi/articleshow/136383097.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Bhuvan Bam issues heartfelt apology after backlash over alleged objectionable jokes and gestures at unive.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 485,
+    title: `Aamir Khan Son Azad Transformation: 15 साल का हुआ आमिर खान-किरण राव का बेटे, ट्रांसफॉर्मेशन देख चौंके लोग - AajTak`,
+    slug: `aamir-khan-son-azad-transformation-15-aajtak-2026`,
+    original_title: `Aamir Khan Son Azad Transformation: 15 साल का हुआ आमिर खान-किरण राव का बेटे, ट्रांसफॉर्मेशन देख चौंके लोग - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:41Z`,
+    updated_at: `2026-12-03T05:25:41Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/photo/aamir-khan-kiran-rao-son-azad-celebrate-15th-birthday-transformation-emotional-post-fans-shocking-reaction-tmovb-2712928-2026-12-03`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b10ed5ad453d-azad-15th-birthday-031729631.jpg`,
+    image_alt: `Aamir Khan Son Azad Transformation: 15 साल का हुआ आमिर खान-किरण राव का बेटे, ट्रांसफॉर्मेशन देख चौंके लोग - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `आमिर खान और किरण राव के बेटे आजाद 2 दिसंबर को 15 साल के हो गए. इस मौके पर फिल्ममेकर किरण ने इंस्टाग्राम पर पुरानी तस्वीरों की एक सीरीज शेयर की.`,
+    content: `आमिर खान और किरण राव के बेटे आजाद 2 दिसंबर को 15 साल के हो गए. इस मौके पर फिल्ममेकर किरण ने इंस्टाग्राम पर पुरानी तस्वीरों की एक सीरीज शेयर की.
+
+इन तस्वीरों में आजाद के बचपन के अलग-अलग पड़ाव दिखे. ये भी देखने को मिला कि छोटे से आजाद देखते ही देखते कितने बड़े हो गए.
+
+इस निजी कलेक्शन में परिवार के कई प्यारे पल थे. एक तस्वीर में आमिर खान अपने छोटे बेटे के गाल पर किस करते नजर आए.
+
+बेटे के लिए किरण का जन्मदिन मैसेज प्यार भरा भी था और मजेदार भी. उन्होंने बेटे को प्यारा, मजाकिया और थोड़ा सनकी बताया. साथ ही माना कि ये तस्वीरें उसे शर्मिंदा कर सकती हैं.
+
+किरण राव ने फोटो शेयर करते हुए लिखा- मेरा प्यारा, समझदार, सनकी, स्वीट बंदर 15 साल का हो गया. मैं कितनी खुशनसीब हूं कि मैं उसकी मम्मी हूं. इसके लिए डॉ. फिरोजा पारिख का हमेशा शुक्रिया.
+
+वो लिखती हैं कि हम तुमसे प्यार करते हैं, आजाद! ये रहीं कुछ तस्वीरें, तुम्हें शर्मिंदा करने के लिए, तुम्हारे पसंदीदा कलाकार के गाने के साथ… अच्छा, अब होमवर्क कर लो.
+
+किरण की पोस्ट पर फराह खान, काजोल, सुजैन खान और ऋचा चड्ढा जैसे तमाम सेलिब्रिटीज ने रिएक्ट किया और उनके बेटे पर प्यार लुटाया.
+
+आमिर और किरण के बेटे की फोटोज देख फैंस हैरान है. फैंस का कहना है कि यकीन नहीं होता कि छोटे से आजाद इतने बड़े हो गए. उनका ट्रांसफॉर्मेशन कमाल का है.
+
+बता दें कि आमिर और किरण ने दिसंबर 2005 में शादी की थी. दोनों की मुलाकात 'लगान' के सेट पर हुई थी, जहां किरण असिस्टेंट डायरेक्टर थीं. जुलाई 2021 में 15 साल की शादी के बाद दोनों ने अलग होने की घोषणा की, लेकिन आजाद की परवरिश साथ मिलकर कर रहे हैं.
+
+तलाक के बाद भी आमिर और किरण का रिश्ता बरकरार है. उन्होंने जिस तरह अपने बच्चों की परवरिश की है और कर रहे हैं, वो काबिल-ए-तारीफ है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/photo/aamir-khan-kiran-rao-son-azad-celebrate-15th-birthday-transformation-emotional-post-fans-shocking-reaction-tmovb-2712928-2026-12-03)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Aamir Khan Son Azad Transformation: 15 साल का हुआ आमिर खान-किरण राव का बेटे, ट्रांसफॉर्मेशन देख चौंके लोग - AajTak`,
+    summary_hi: `आमिर खान और किरण राव के बेटे आजाद 2 दिसंबर को 15 साल के हो गए. इस मौके पर फिल्ममेकर किरण ने इंस्टाग्राम पर पुरानी तस्वीरों की एक सीरीज शेयर की.`,
+    content_hi: `आमिर खान और किरण राव के बेटे आजाद 2 दिसंबर को 15 साल के हो गए. इस मौके पर फिल्ममेकर किरण ने इंस्टाग्राम पर पुरानी तस्वीरों की एक सीरीज शेयर की.
+
+इन तस्वीरों में आजाद के बचपन के अलग-अलग पड़ाव दिखे. ये भी देखने को मिला कि छोटे से आजाद देखते ही देखते कितने बड़े हो गए.
+
+इस निजी कलेक्शन में परिवार के कई प्यारे पल थे. एक तस्वीर में आमिर खान अपने छोटे बेटे के गाल पर किस करते नजर आए.
+
+बेटे के लिए किरण का जन्मदिन मैसेज प्यार भरा भी था और मजेदार भी. उन्होंने बेटे को प्यारा, मजाकिया और थोड़ा सनकी बताया. साथ ही माना कि ये तस्वीरें उसे शर्मिंदा कर सकती हैं.
+
+किरण राव ने फोटो शेयर करते हुए लिखा- मेरा प्यारा, समझदार, सनकी, स्वीट बंदर 15 साल का हो गया. मैं कितनी खुशनसीब हूं कि मैं उसकी मम्मी हूं. इसके लिए डॉ. फिरोजा पारिख का हमेशा शुक्रिया.
+
+वो लिखती हैं कि हम तुमसे प्यार करते हैं, आजाद! ये रहीं कुछ तस्वीरें, तुम्हें शर्मिंदा करने के लिए, तुम्हारे पसंदीदा कलाकार के गाने के साथ… अच्छा, अब होमवर्क कर लो.
+
+किरण की पोस्ट पर फराह खान, काजोल, सुजैन खान और ऋचा चड्ढा जैसे तमाम सेलिब्रिटीज ने रिएक्ट किया और उनके बेटे पर प्यार लुटाया.
+
+आमिर और किरण के बेटे की फोटोज देख फैंस हैरान है. फैंस का कहना है कि यकीन नहीं होता कि छोटे से आजाद इतने बड़े हो गए. उनका ट्रांसफॉर्मेशन कमाल का है.
+
+बता दें कि आमिर और किरण ने दिसंबर 2005 में शादी की थी. दोनों की मुलाकात 'लगान' के सेट पर हुई थी, जहां किरण असिस्टेंट डायरेक्टर थीं. जुलाई 2021 में 15 साल की शादी के बाद दोनों ने अलग होने की घोषणा की, लेकिन आजाद की परवरिश साथ मिलकर कर रहे हैं.
+
+तलाक के बाद भी आमिर और किरण का रिश्ता बरकरार है. उन्होंने जिस तरह अपने बच्चों की परवरिश की है और कर रहे हैं, वो काबिल-ए-तारीफ है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/photo/aamir-khan-kiran-rao-son-azad-celebrate-15th-birthday-transformation-emotional-post-fans-shocking-reaction-tmovb-2712928-2026-12-03)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Aamir Khan Son Azad Transformation: 15 साल का हुआ आमिर खान-किरण राव का बेटे, ट्रांसफॉर्मेशन देख चौंके लोग - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 486,
+    title: `BGS Vijnatham School Celebrates Annual Day 2026 'Setubandh - A Bridge of Cultures'`,
+    slug: `bgs-vijnatham-school-celebrates-annual-day-2026-setubandh-a-bridge-of-2026`,
+    original_title: `BGS Vijnatham School Celebrates Annual Day 2026 'Setubandh - A Bridge of Cultures'`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:45Z`,
+    updated_at: `2026-12-03T05:25:45Z`,
+    source_name: `Business Standard`,
+    source_url: `https://www.business-standard.com/content/press-releases-ani/bgs-vijnatham-school-celebrates-annual-day-2026-setubandh-a-bridge-of-cultures-126112700023_1.html`,
+    source_courtesy: `Source: Business Standard`,
+    image_url: `/images/articles/bgs-vijnatham-school-celebrates-annual-day-2026-setubandh-a-bridge-of-2026.jpg`,
+    image_alt: `BGS Vijnatham School Celebrates Annual Day 2026 'Setubandh - A Bridge of Cultures'`,
+    image_courtesy: `Image: Business Standard (External Source Attribution)`,
+    image_photographer: `Business Standard`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `PNNGreater Noida (Uttar Pradesh) [India], November 26: In an evening that beautifully harmonised India's timeless cultural heritage with the richness of global traditions, BGS Vijnatham School, Greater Noida West, celebrated its Annual Day `,
+    content: `PNNGreater Noida (Uttar Pradesh) [India], November 26: In an evening that beautifully harmonised India's timeless cultural heritage with the richness of global traditions, BGS Vijnatham School, Greater Noida West, celebrated its Annual Day 2026 under the inspiring theme "Setubandh - A Bridge of Cultures".
+
+Rooted in the enduring wisdom of the Ramayana, the celebration emerged as a magnificent confluence of spirituality, artistic expression, cultural exploration and educational excellence.Conceived around the symbolic significance of Setubandh, the legendary bridge constructed to reach Lanka in the Ramayana, the theme represented the power of shared values to transcend geographical, linguistic and cultural boundaries.
+
+The celebration sought to convey that just as the epic's legendary bridge connected distant shores, education, culture and human values create meaningful connections between people, communities and generations. Through a thoughtfully curated sequence of musical, theatrical and dance presentations, the school explored the universal relevance of the Ramayana and its remarkable journey across Asia.The prestigious occasion was graced by His Holiness JagatGuru Sri Sri Sri Dr.
+
+Nirmalanandanatha Mahaswamiji, President of Sri Adichunchanagiri Shikshana Trust, and Mr. Ravi Chandra, Executive Director.The programme commenced on an auspicious note with Ved Ghosha, featuring sacred selections from the Shiksha Valli of the Taittiriya Upanishad. The recitation offered a profound reflection on India's ancient educational philosophy, emphasising truth, discipline, reverence for teachers, ethical conduct and the pursuit of knowledge.
+
+A melodious welcome song followed, creating an atmosphere of warmth and celebration, while the ceremonial lighting of the lamp by the revered dignitaries symbolised the triumph of knowledge over ignorance and the illumination of minds through wisdom and understanding.Adding an international dimension to the celebration, students presented an Indonesian welcome dance, reflecting the evening's underlying message of cultural appreciation and interconnectedness.
+
+This was followed by a graceful Kathak presentation of Ganesh Vandana, in which devotion, rhythm and intricate choreography came together to invoke the blessings of Lord Ganesha.A special audiovisual presentation traced the inspiring legacy of Sri Adichunchanagiri Mahasamsthana Math and Sri Adichunchanagiri Shikshana Trust, highlighting their enduring commitment to spirituality, education and selfless service.
+
+The presentation offered a glimpse into the institution's guiding philosophy, which continues to inspire BGS Vijnatham School in its endeavour to harmonise traditional Indian values with contemporary educational aspirations.Leadership Addresses and Academic FelicitationsThe school's Principal, Mrs.
+
+Shilpashree T. R., delivered the welcome address, acknowledging the distinguished guests and appreciating the collective commitment of students, teachers and parents. The gathering was further enriched by the addresses of the distinguished dignitaries, whose perspectives and guidance added depth to the occasion.
+
+Their presence and words of encouragement reinforced the importance of education, leadership, cultural values and character-building in shaping the future generation.An important segment of the celebration was dedicated to acknowledging student achievement and perseverance. Meritorious students of Grades 10 and 12 were felicitated for their academic accomplishments, determination and commitment to excellence.
+
+The honours became even more meaningful through the blessings and encouragement of the revered Mahaswamijis.A particularly significant moment of the evening was the Aashirvachana of His Holiness Sri Sri Sri Dr. Nirmalanandanatha Swamiji. His spiritual guidance reinforced the profound belief that education must extend beyond intellectual attainment to nurture humility, compassion, moral responsibility and a spirit of service.
+
+His blessings served as an enduring source of inspiration for the students and the entire school community.Cultural Highlight: Kechak Ramayana in Indonesian StyleThe cultural segment brought the central theme to its most vibrant expression through a spectacular interpretation of the Ramayana.
+
+Revered across generations, the epic has travelled far beyond the Indian subcontinent, finding distinctive expressions in the artistic traditions of several Asian countries. Its characters, narratives and ethical ideals have continued to inspire diverse communities, demonstrating the remarkable universality of its message.The highlight of the evening was "Kechak Ramayana - A Musical Depiction of Ramayana in Indonesian Style." Inspired by Indonesia's distinctive Kechak performance tradition, the production presented the epic through powerful collective chants, synchronised rhythmic patterns, dramatic expressions and captivating theatrical movements.
+
+Directed by Mr. Janardhan Raj Urs, the presentation offered an immersive cultural experience, bringing together the narrative richness of the Ramayana and the distinctive artistic vocabulary of Indonesia. It demonstrated how the same timeless story can find diverse cultural expressions while preserving its essential message of righteousness, devotion, courage and the ultimate triumph of good over evil.Beyond its spectacular performances, the celebration reflected the school's commitment to experiential learning and holistic education.
+
+The extensive preparation behind every presentation involved countless hours of practice, creative collaboration, discipline and teamwork. The dedication of the students, coupled with the meticulous guidance of teachers and coordinators, transformed the occasion into a vibrant showcase of artistic excellence, confidence and collective endeavour.Through Setubandh - A Bridge of Cultures, BGS Vijnatham School reaffirmed its vision of nurturing individuals who are academically accomplished, culturally conscious, creatively empowered and socially responsible.
+
+The celebration beautifully illustrated that education is not confined to the acquisition of knowledge; it is also about understanding one's heritage, respecting diversity, appreciating different perspectives and developing the wisdom to contribute meaningfully to society.As the evening drew to a close, Setubandh left the audience with a thought that extended far beyond the celebration itself: the most enduring bridges are those built through knowledge, mutual respect, shared values and humanity.
+
+The Annual Day 2026 thus stood as a memorable reflection of BGS Vijnatham School's commitment to preserving its cultural roots while preparing its learners to embrace an interconnected and ever-evolving world.For more details about admissions and school initiatives, visit the official website of BGS Vijnatham School.Website: https://www.bgsvijnatham.com(ADVERTORIAL DISCLAIMER: The above press release has been provided by PNN.
+
+ANI will not be responsible in any way for the content of the same.)
+
+---
+
+**Original Source:** [Business Standard](https://www.business-standard.com/content/press-releases-ani/bgs-vijnatham-school-celebrates-annual-day-2026-setubandh-a-bridge-of-cultures-126112700023_1.html)`,
+    title_en: `BGS Vijnatham School Celebrates Annual Day 2026 'Setubandh - A Bridge of Cultures'`,
+    summary_en: `PNNGreater Noida (Uttar Pradesh) [India], November 26: In an evening that beautifully harmonised India's timeless cultural heritage with the richness of global traditions, BGS Vijnatham School, Greater Noida West, celebrated its Annual Day `,
+    content_en: `PNNGreater Noida (Uttar Pradesh) [India], November 26: In an evening that beautifully harmonised India's timeless cultural heritage with the richness of global traditions, BGS Vijnatham School, Greater Noida West, celebrated its Annual Day 2026 under the inspiring theme "Setubandh - A Bridge of Cultures".
+
+Rooted in the enduring wisdom of the Ramayana, the celebration emerged as a magnificent confluence of spirituality, artistic expression, cultural exploration and educational excellence.Conceived around the symbolic significance of Setubandh, the legendary bridge constructed to reach Lanka in the Ramayana, the theme represented the power of shared values to transcend geographical, linguistic and cultural boundaries.
+
+The celebration sought to convey that just as the epic's legendary bridge connected distant shores, education, culture and human values create meaningful connections between people, communities and generations. Through a thoughtfully curated sequence of musical, theatrical and dance presentations, the school explored the universal relevance of the Ramayana and its remarkable journey across Asia.The prestigious occasion was graced by His Holiness JagatGuru Sri Sri Sri Dr.
+
+Nirmalanandanatha Mahaswamiji, President of Sri Adichunchanagiri Shikshana Trust, and Mr. Ravi Chandra, Executive Director.The programme commenced on an auspicious note with Ved Ghosha, featuring sacred selections from the Shiksha Valli of the Taittiriya Upanishad. The recitation offered a profound reflection on India's ancient educational philosophy, emphasising truth, discipline, reverence for teachers, ethical conduct and the pursuit of knowledge.
+
+A melodious welcome song followed, creating an atmosphere of warmth and celebration, while the ceremonial lighting of the lamp by the revered dignitaries symbolised the triumph of knowledge over ignorance and the illumination of minds through wisdom and understanding.Adding an international dimension to the celebration, students presented an Indonesian welcome dance, reflecting the evening's underlying message of cultural appreciation and interconnectedness.
+
+This was followed by a graceful Kathak presentation of Ganesh Vandana, in which devotion, rhythm and intricate choreography came together to invoke the blessings of Lord Ganesha.A special audiovisual presentation traced the inspiring legacy of Sri Adichunchanagiri Mahasamsthana Math and Sri Adichunchanagiri Shikshana Trust, highlighting their enduring commitment to spirituality, education and selfless service.
+
+The presentation offered a glimpse into the institution's guiding philosophy, which continues to inspire BGS Vijnatham School in its endeavour to harmonise traditional Indian values with contemporary educational aspirations.Leadership Addresses and Academic FelicitationsThe school's Principal, Mrs.
+
+Shilpashree T. R., delivered the welcome address, acknowledging the distinguished guests and appreciating the collective commitment of students, teachers and parents. The gathering was further enriched by the addresses of the distinguished dignitaries, whose perspectives and guidance added depth to the occasion.
+
+Their presence and words of encouragement reinforced the importance of education, leadership, cultural values and character-building in shaping the future generation.An important segment of the celebration was dedicated to acknowledging student achievement and perseverance. Meritorious students of Grades 10 and 12 were felicitated for their academic accomplishments, determination and commitment to excellence.
+
+The honours became even more meaningful through the blessings and encouragement of the revered Mahaswamijis.A particularly significant moment of the evening was the Aashirvachana of His Holiness Sri Sri Sri Dr. Nirmalanandanatha Swamiji. His spiritual guidance reinforced the profound belief that education must extend beyond intellectual attainment to nurture humility, compassion, moral responsibility and a spirit of service.
+
+His blessings served as an enduring source of inspiration for the students and the entire school community.Cultural Highlight: Kechak Ramayana in Indonesian StyleThe cultural segment brought the central theme to its most vibrant expression through a spectacular interpretation of the Ramayana.
+
+Revered across generations, the epic has travelled far beyond the Indian subcontinent, finding distinctive expressions in the artistic traditions of several Asian countries. Its characters, narratives and ethical ideals have continued to inspire diverse communities, demonstrating the remarkable universality of its message.The highlight of the evening was "Kechak Ramayana - A Musical Depiction of Ramayana in Indonesian Style." Inspired by Indonesia's distinctive Kechak performance tradition, the production presented the epic through powerful collective chants, synchronised rhythmic patterns, dramatic expressions and captivating theatrical movements.
+
+Directed by Mr. Janardhan Raj Urs, the presentation offered an immersive cultural experience, bringing together the narrative richness of the Ramayana and the distinctive artistic vocabulary of Indonesia. It demonstrated how the same timeless story can find diverse cultural expressions while preserving its essential message of righteousness, devotion, courage and the ultimate triumph of good over evil.Beyond its spectacular performances, the celebration reflected the school's commitment to experiential learning and holistic education.
+
+The extensive preparation behind every presentation involved countless hours of practice, creative collaboration, discipline and teamwork. The dedication of the students, coupled with the meticulous guidance of teachers and coordinators, transformed the occasion into a vibrant showcase of artistic excellence, confidence and collective endeavour.Through Setubandh - A Bridge of Cultures, BGS Vijnatham School reaffirmed its vision of nurturing individuals who are academically accomplished, culturally conscious, creatively empowered and socially responsible.
+
+The celebration beautifully illustrated that education is not confined to the acquisition of knowledge; it is also about understanding one's heritage, respecting diversity, appreciating different perspectives and developing the wisdom to contribute meaningfully to society.As the evening drew to a close, Setubandh left the audience with a thought that extended far beyond the celebration itself: the most enduring bridges are those built through knowledge, mutual respect, shared values and humanity.
+
+The Annual Day 2026 thus stood as a memorable reflection of BGS Vijnatham School's commitment to preserving its cultural roots while preparing its learners to embrace an interconnected and ever-evolving world.For more details about admissions and school initiatives, visit the official website of BGS Vijnatham School.Website: https://www.bgsvijnatham.com(ADVERTORIAL DISCLAIMER: The above press release has been provided by PNN.
+
+ANI will not be responsible in any way for the content of the same.)
+
+---
+
+**Original Source:** [Business Standard](https://www.business-standard.com/content/press-releases-ani/bgs-vijnatham-school-celebrates-annual-day-2026-setubandh-a-bridge-of-cultures-126112700023_1.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Business Standard.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for BGS Vijnatham School Celebrates Annual Day 2026 'Setubandh - A Bridge of Cultures'.`,
+    primary_source: `Business Standard`,
+  },
+  {
+    id: 487,
+    title: `दंगल' का रिकॉर्ड तोड़ने के लिए 'रामायण' को चाहिए बस इतने करोड़, 28वें दिन भी बरकरार है रफ्तार - Navbharat Live`,
+    slug: `28-navbharat-live-2026`,
+    original_title: `दंगल' का रिकॉर्ड तोड़ने के लिए 'रामायण' को चाहिए बस इतने करोड़, 28वें दिन भी बरकरार है रफ्तार - Navbharat Live`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-03T05:25:47Z`,
+    updated_at: `2026-12-03T05:25:47Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/entertainment/ranbir-kapoor-film-ramayana-day-28-collection-dangal-record-suj05`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/28-navbharat-live-2026.jpg`,
+    image_alt: `दंगल' का रिकॉर्ड तोड़ने के लिए 'रामायण' को चाहिए बस इतने करोड़, 28वें दिन भी बरकरार है रफ्तार - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Highlights'रामायण पार्ट 1' ने 28वें दिन भारत में 5.05 करोड़ रुपये की नेट कमाई की।फिल्म का भारत में कुल नेट कलेक्शन 1,049.95 करोड़ रुपये पहुंच गया है।आमिर खान की 'दंगल' का रिकॉर्ड तोड़ने के लिए फिल्म को अभी करीब 93.80 करोड़ रुपये और कमाने है`,
+    content: `Highlights'रामायण पार्ट 1' ने 28वें दिन भारत में 5.05 करोड़ रुपये की नेट कमाई की।फिल्म का भारत में कुल नेट कलेक्शन 1,049.95 करोड़ रुपये पहुंच गया है।आमिर खान की 'दंगल' का रिकॉर्ड तोड़ने के लिए फिल्म को अभी करीब 93.80 करोड़ रुपये और कमाने हैं।.Ramayana box office collection Day 28: रणबीर कपूर, साई पल्लवी और यश स्टारर फिल्म 'रामायण पार्ट 1' बॉक्स ऑफिस पर लगातार शानदार प्रदर्शन कर रही है।
+
+रिलीज के 28 दिन बाद भी फिल्म की कमाई का सिलसिला थमा नहीं है। फिल्म ने दुनियाभर में कई बड़ी फिल्मों के रिकॉर्ड पीछे छोड़ दिए हैं और अब इसकी नजर आमिर खान की ब्लॉकबस्टर फिल्म 'दंगल' पर है। खास बात यह है कि 'रामायण' बिना चीन में रिलीज हुए ही इस बड़े मुकाम के करीब पहुंच गई है। आइए जानते हैं कि फिल्म ने 28वें दिन कितनी कमाई की और अब 'दंगल' का रिकॉर्ड तोड़ने से कितनी दूर है।सैकनिल्क के शुरुआती आंकड़ों के मुताबिक, फिल्म रामायण ने रिलीज के 28वें दिन भारत में 7,851 शोज से करीब 5.05 करोड़ रुपये की नेट कमाई की।
+
+इसमें हिंदी भाषा के 6,064 शोज से 3.25 करोड़ रुपये आए। वहीं मलयालम में 65 लाख, तमिल में 60 लाख, कन्नड़ में 45 लाख और तेलुगु में 10 लाख रुपये का कलेक्शन हुआ।.रामायण की कमाई इसके साथ ही फिल्म की भारत में कुल नेट कमाई 1,049.95 करोड़ रुपये और ग्रॉस कलेक्शन 1,253.70 करोड़ रुपये तक पहुंच गया है।
+
+वहीं विदेशों में 28वें दिन फिल्म ने करीब 2.50 करोड़ रुपये कमाए। इसके बाद ओवरसीज ग्रॉस कलेक्शन 620.50 करोड़ रुपये हो गया है। इस तरह फिल्म की वर्ल्डवाइड कमाई 1,874.20 करोड़ रुपये तक पहुंच चुकी है।.Bhuvan Bam Apology: विवाद बढ़ा तो झुके भुवन बाम, सोशल मीडिया पर माफी मांगकर किया दोबारा गलती न करने का वादा.दंगल का रिकॉर्ड तोड़ने से कितनी दूर है फिल्मअब 'रामायण पार्ट 1' के सामने आमिर खान की फिल्म 'दंगल' का रिकॉर्ड है।
+
+'दंगल' ने चीन में रिलीज के बाद दुनियाभर में करीब 1,968 से 2,054 करोड़ रुपये का कारोबार किया था। वहीं 'रामायण' की कमाई 1,874.20 करोड़ रुपये हो चुकी है। यानी आंकड़ों के निचले अनुमान के मुताबिक भी फिल्म को 'दंगल' से आगे निकलने के लिए करीब 93.80 करोड़ रुपये और कमाने होंगे।.इन बड़ी फिल्मों को छोड़ चुकी है पीछे'रामायण' ने वर्ल्डवाइड कमाई के मामले में 'धुरंधर: द रिवेंज', 'बाहुबली 2', 'पुष्पा 2', 'धुरंधर' और 'आरआरआर' जैसी फिल्मों को पीछे छोड़ दिया है।
+
+अब देखना होगा कि रणबीर कपूर की यह फिल्म आने वाले दिनों में 'दंगल' का रिकॉर्ड तोड़कर भारतीय सिनेमा की सबसे ज्यादा कमाई करने वाली फिल्म बन पाती है या नहीं।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ranbir-kapoor-film-ramayana-day-28-collection-dangal-record-suj05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `दंगल' का रिकॉर्ड तोड़ने के लिए 'रामायण' को चाहिए बस इतने करोड़, 28वें दिन भी बरकरार है रफ्तार - Navbharat Live`,
+    summary_hi: `Highlights'रामायण पार्ट 1' ने 28वें दिन भारत में 5.05 करोड़ रुपये की नेट कमाई की।फिल्म का भारत में कुल नेट कलेक्शन 1,049.95 करोड़ रुपये पहुंच गया है।आमिर खान की 'दंगल' का रिकॉर्ड तोड़ने के लिए फिल्म को अभी करीब 93.80 करोड़ रुपये और कमाने है`,
+    content_hi: `Highlights'रामायण पार्ट 1' ने 28वें दिन भारत में 5.05 करोड़ रुपये की नेट कमाई की।फिल्म का भारत में कुल नेट कलेक्शन 1,049.95 करोड़ रुपये पहुंच गया है।आमिर खान की 'दंगल' का रिकॉर्ड तोड़ने के लिए फिल्म को अभी करीब 93.80 करोड़ रुपये और कमाने हैं।.Ramayana box office collection Day 28: रणबीर कपूर, साई पल्लवी और यश स्टारर फिल्म 'रामायण पार्ट 1' बॉक्स ऑफिस पर लगातार शानदार प्रदर्शन कर रही है।
+
+रिलीज के 28 दिन बाद भी फिल्म की कमाई का सिलसिला थमा नहीं है। फिल्म ने दुनियाभर में कई बड़ी फिल्मों के रिकॉर्ड पीछे छोड़ दिए हैं और अब इसकी नजर आमिर खान की ब्लॉकबस्टर फिल्म 'दंगल' पर है। खास बात यह है कि 'रामायण' बिना चीन में रिलीज हुए ही इस बड़े मुकाम के करीब पहुंच गई है। आइए जानते हैं कि फिल्म ने 28वें दिन कितनी कमाई की और अब 'दंगल' का रिकॉर्ड तोड़ने से कितनी दूर है।सैकनिल्क के शुरुआती आंकड़ों के मुताबिक, फिल्म रामायण ने रिलीज के 28वें दिन भारत में 7,851 शोज से करीब 5.05 करोड़ रुपये की नेट कमाई की।
+
+इसमें हिंदी भाषा के 6,064 शोज से 3.25 करोड़ रुपये आए। वहीं मलयालम में 65 लाख, तमिल में 60 लाख, कन्नड़ में 45 लाख और तेलुगु में 10 लाख रुपये का कलेक्शन हुआ।.रामायण की कमाई इसके साथ ही फिल्म की भारत में कुल नेट कमाई 1,049.95 करोड़ रुपये और ग्रॉस कलेक्शन 1,253.70 करोड़ रुपये तक पहुंच गया है।
+
+वहीं विदेशों में 28वें दिन फिल्म ने करीब 2.50 करोड़ रुपये कमाए। इसके बाद ओवरसीज ग्रॉस कलेक्शन 620.50 करोड़ रुपये हो गया है। इस तरह फिल्म की वर्ल्डवाइड कमाई 1,874.20 करोड़ रुपये तक पहुंच चुकी है।.Bhuvan Bam Apology: विवाद बढ़ा तो झुके भुवन बाम, सोशल मीडिया पर माफी मांगकर किया दोबारा गलती न करने का वादा.दंगल का रिकॉर्ड तोड़ने से कितनी दूर है फिल्मअब 'रामायण पार्ट 1' के सामने आमिर खान की फिल्म 'दंगल' का रिकॉर्ड है।
+
+'दंगल' ने चीन में रिलीज के बाद दुनियाभर में करीब 1,968 से 2,054 करोड़ रुपये का कारोबार किया था। वहीं 'रामायण' की कमाई 1,874.20 करोड़ रुपये हो चुकी है। यानी आंकड़ों के निचले अनुमान के मुताबिक भी फिल्म को 'दंगल' से आगे निकलने के लिए करीब 93.80 करोड़ रुपये और कमाने होंगे।.इन बड़ी फिल्मों को छोड़ चुकी है पीछे'रामायण' ने वर्ल्डवाइड कमाई के मामले में 'धुरंधर: द रिवेंज', 'बाहुबली 2', 'पुष्पा 2', 'धुरंधर' और 'आरआरआर' जैसी फिल्मों को पीछे छोड़ दिया है।
+
+अब देखना होगा कि रणबीर कपूर की यह फिल्म आने वाले दिनों में 'दंगल' का रिकॉर्ड तोड़कर भारतीय सिनेमा की सबसे ज्यादा कमाई करने वाली फिल्म बन पाती है या नहीं।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ranbir-kapoor-film-ramayana-day-28-collection-dangal-record-suj05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक दंगल' का रिकॉर्ड तोड़ने के लिए 'रामायण' को चाहिए बस इतने करोड़, 28वें दिन भी बरकरार है रफ्तार - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+{
     id: 470,
     title: `Mandhana eyes 'lot more role clarity' and 'accountability' in T20Is ahead of CT'27`,
     slug: `mandhana-eyes-lot-more-role-clarity-and-accountability-in-t20is-a-2026`,
