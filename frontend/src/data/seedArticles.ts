@@ -48,7 +48,1739 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 542,
+    title: `India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs`,
+    slug: `india-leave-out-samson-in-t20is-against-sri-lanka-retain-siraj-fo-2026`,
+    original_title: `India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:38Z`,
+    updated_at: `2026-12-04T15:12:38Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565639.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `KL Rahul has been handed the vice-captaincy of the ODI side from Shreyas Iyer`,
+    content: `KL Rahul has been handed the vice-captaincy of the ODI side from Shreyas Iyer
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565639.html?ex_cid=OTC-RSS)`,
+    title_en: `India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs`,
+    summary_en: `KL Rahul has been handed the vice-captaincy of the ODI side from Shreyas Iyer`,
+    content_en: `KL Rahul has been handed the vice-captaincy of the ODI side from Shreyas Iyer
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565639.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-india-vs-sri-lanka-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-04 20:42:38 IST`,
+    detected_at: `2026-12-04T15:12:37Z`,
+    verified_at: `2026-12-04T15:12:38Z`,
+    approved_at: `2026-12-04T15:12:38Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 543,
+    title: `Webster unable to build on start as tight contest unfolds`,
+    slug: `webster-unable-to-build-on-start-as-tight-contest-unfolds-2026`,
+    original_title: `Webster unable to build on start as tight contest unfolds`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:38Z`,
+    updated_at: `2026-12-04T15:12:38Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565609.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Webster unable to build on start as tight contest unfolds`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Two late wickets for South Australia tilted the game back their way after a 99-run stand between Tim Ward and Jake Doran`,
+    content: `Two late wickets for South Australia tilted the game back their way after a 99-run stand between Tim Ward and Jake Doran
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565609.html?ex_cid=OTC-RSS)`,
+    title_en: `Webster unable to build on start as tight contest unfolds`,
+    summary_en: `Two late wickets for South Australia tilted the game back their way after a 99-run stand between Tim Ward and Jake Doran`,
+    content_en: `Two late wickets for South Australia tilted the game back their way after a 99-run stand between Tim Ward and Jake Doran
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565609.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-543`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-04 20:42:38 IST`,
+    detected_at: `2026-12-04T15:12:37Z`,
+    verified_at: `2026-12-04T15:12:38Z`,
+    approved_at: `2026-12-04T15:12:38Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Webster unable to build on start as tight contest unfolds.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 526,
+    title: `One Health centre of excellence proposed at ICMR-NIHR`,
+    slug: `one-health-centre-of-excellence-proposed-at-icmr-nihr-2026`,
+    original_title: `One Health centre of excellence proposed at ICMR-NIHR`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:11:48Z`,
+    updated_at: `2026-12-04T15:11:48Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://timesofindia.indiatimes.com/city/bhubaneswar/one-health-centre-of-excellence-proposed-at-icmr-nihr/articleshow/136421314.cms`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/one-health-centre-of-excellence-proposed-at-icmr-nihr-2026.jpg`,
+    image_alt: `One Health centre of excellence proposed at ICMR-NIHR`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and `,
+    content: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and digital tools to detect, track and predict outbreaks.NIHR director Sanghamitra Pati said the centre, discussed at a stakeholders’ conference on Tuesday, is expected to come up next year on a hub-and-spoke model, with other institutions as partners.
+
+“It is expected to generate evidence for national policy and programme implementation and strengthen preparedness for future pandemics,” she said.Priority areas include zoonotic diseases such as anthrax, Japanese encephalitis, scrub typhus, rabies and avian influenza, besides antimicrobial resistance, snakebite, water- and food-borne diseases, climate-linked health risks and environmentally associated chronic kidney disease, sources said.An integrated surveillance platform will cover humans, animals, wildlife, environment, food systems and wastewater, backed by genomic and digital surveillance, climate-linked disease prediction and laboratories for molecular diagnostics, sequencing and bioinformatics.A Digital One Health Innovation Hub will offer AI-assisted outbreak prediction and GIS-based disease mapping.The centre will be developed over five years: infrastructure and surveillance network in year one; implementation research, district surveillance and workforce training in years two and three; and policy translation and national scaling in the last two.Under the Odisha 2030 One Health Vision, it aims to set up eastern India’s first integrated One Health surveillance network, an AI-enabled outbreak forecasting platform, national reference laboratories for zoonotic diseases and training for over 10,000 professionals, officials said.You Can Also Check: Gold Rate in Bhubaneswar | Silver Rate in Bhubaneswar | Bank Holidays in Bhubaneswar | Public Holidays in Bhubaneswar | Petrol Price in Bhubaneswar | Diesel Price in Bhubaneswar | CNG Price in Bhubaneswar | LPG Price in BhubaneswarStay updated with the latest Bhubaneswar news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/bhubaneswar/one-health-centre-of-excellence-proposed-at-icmr-nihr/articleshow/136421314.cms)`,
+    title_en: `One Health centre of excellence proposed at ICMR-NIHR`,
+    summary_en: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and `,
+    content_en: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and digital tools to detect, track and predict outbreaks.NIHR director Sanghamitra Pati said the centre, discussed at a stakeholders’ conference on Tuesday, is expected to come up next year on a hub-and-spoke model, with other institutions as partners.
+
+“It is expected to generate evidence for national policy and programme implementation and strengthen preparedness for future pandemics,” she said.Priority areas include zoonotic diseases such as anthrax, Japanese encephalitis, scrub typhus, rabies and avian influenza, besides antimicrobial resistance, snakebite, water- and food-borne diseases, climate-linked health risks and environmentally associated chronic kidney disease, sources said.An integrated surveillance platform will cover humans, animals, wildlife, environment, food systems and wastewater, backed by genomic and digital surveillance, climate-linked disease prediction and laboratories for molecular diagnostics, sequencing and bioinformatics.A Digital One Health Innovation Hub will offer AI-assisted outbreak prediction and GIS-based disease mapping.The centre will be developed over five years: infrastructure and surveillance network in year one; implementation research, district surveillance and workforce training in years two and three; and policy translation and national scaling in the last two.Under the Odisha 2030 One Health Vision, it aims to set up eastern India’s first integrated One Health surveillance network, an AI-enabled outbreak forecasting platform, national reference laboratories for zoonotic diseases and training for over 10,000 professionals, officials said.You Can Also Check: Gold Rate in Bhubaneswar | Silver Rate in Bhubaneswar | Bank Holidays in Bhubaneswar | Public Holidays in Bhubaneswar | Petrol Price in Bhubaneswar | Diesel Price in Bhubaneswar | CNG Price in Bhubaneswar | LPG Price in BhubaneswarStay updated with the latest Bhubaneswar news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/bhubaneswar/one-health-centre-of-excellence-proposed-at-icmr-nihr/articleshow/136421314.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for One Health centre of excellence proposed at ICMR-NIHR.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 527,
+    title: `महिमा की मौत के बाद स्वास्थ्य टीम मालीटोला पहुंची: बच्चों की जांच की, खून के नमूने लिए और दवाएं बांटीं; - Dainik Bhaskar`,
+    slug: `health-breaking-report-12596-527-2026`,
+    original_title: `महिमा की मौत के बाद स्वास्थ्य टीम मालीटोला पहुंची: बच्चों की जांच की, खून के नमूने लिए और दवाएं बांटीं; - Dainik Bhaskar`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:11:52Z`,
+    updated_at: `2026-12-04T15:11:52Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/uttar-pradesh/basti/nagarbazar/news/malitola-health-team-visit-child-death-investigation-medication-139884985.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/health-breaking-report-12596-527-2026.jpg`,
+    image_alt: `महिमा की मौत के बाद स्वास्थ्य टीम मालीटोला पहुंची: बच्चों की जांच की, खून के नमूने लिए और दवाएं बांटीं; - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `नगर पंचायत नगर बाजार के राजकोट गांव के मालीटोला में महिमा की मौत के बाद स्वास्थ्य विभाग की टीम शुक्रवार को पहुंची। टीम ने घर-घर जाकर बच्चों की जांच की, खसरे के लक्षण वाले बच्चों के खून के नमूने लिए और दवाएं बांटीं। बच्चों को विटामिन की खुरा`,
+    content: `नगर पंचायत नगर बाजार के राजकोट गांव के मालीटोला में महिमा की मौत के बाद स्वास्थ्य विभाग की टीम शुक्रवार को पहुंची। टीम ने घर-घर जाकर बच्चों की जांच की, खसरे के लक्षण वाले बच्चों के खून के नमूने लिए और दवाएं बांटीं। बच्चों को विटामिन की खुराक भी दी गई
+
+परिजनों के मुताबिक, महिमा को पहले बुखार आया और फिर शरीर पर लाल दाने निकले। परिवार के लोग स्थानीय मेडिकल स्टोर से दवा लाकर उसका इलाज कराते रहे, लेकिन उसे अस्पताल में भर्ती नहीं कराया जा सका। बाद में उसकी मौत हो गई। इसकी जानकारी मिलने के बाद स्वास्थ्य विभाग ने मोहल्ले में जांच शुरू की।
+
+टीम ने दिव्यांशी, शिवांशी, अमन, अनुष्का और आयुषी समेत कई बच्चों की जांच की। स्वास्थ्य विभाग के मुताबिक, मोहल्ले के कुछ अन्य बच्चों को भी दवा दी गई।
+
+ग्रामीणों ने मोहल्ले में गंदगी और नालियों की सफाई नहीं होने पर नाराजगी जताई। उनका आरोप है कि नियमित सफाई और छिड़काव नहीं होने से बीमारी फैलने का खतरा बढ़ा है। कुछ परिवारों ने बुखार और दानों को चेचक समझकर घरेलू उपाय और पूजा-पाठ शुरू कर दिया था। इससे इलाज में देरी हुई।
+
+मेडिकल ऑफिसर डॉ. नीरज कुमार यादव ने बताया कि महिमा की मौत की जानकारी मिलने के बाद टीम भेजी गई। वहां जांच, दवा बांटने और बच्चों की निगरानी का काम किया जा रहा है। उन्होंने लोगों से कहा कि बच्चों को बुखार या दाने होने पर झाड़-फूंक के बजाय तुरंत स्वास्थ्य केंद्र ले जाएं।
+
+इस दौरान डॉ. शिवा श्रीवास्तव, डॉ. उमेश श्रीवास्तव, एएनएम अंजलि, स्वास्थ्य पर्यवेक्षक शुभम यादव, लैब टेक्नीशियन अभय पांडेय और आशा कार्यकर्ता प्रेमा समेत स्वास्थ्य विभाग की टीम मौजूद रही।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/basti/nagarbazar/news/malitola-health-team-visit-child-death-investigation-medication-139884985.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `महिमा की मौत के बाद स्वास्थ्य टीम मालीटोला पहुंची: बच्चों की जांच की, खून के नमूने लिए और दवाएं बांटीं; - Dainik Bhaskar`,
+    summary_hi: `नगर पंचायत नगर बाजार के राजकोट गांव के मालीटोला में महिमा की मौत के बाद स्वास्थ्य विभाग की टीम शुक्रवार को पहुंची। टीम ने घर-घर जाकर बच्चों की जांच की, खसरे के लक्षण वाले बच्चों के खून के नमूने लिए और दवाएं बांटीं। बच्चों को विटामिन की खुरा`,
+    content_hi: `नगर पंचायत नगर बाजार के राजकोट गांव के मालीटोला में महिमा की मौत के बाद स्वास्थ्य विभाग की टीम शुक्रवार को पहुंची। टीम ने घर-घर जाकर बच्चों की जांच की, खसरे के लक्षण वाले बच्चों के खून के नमूने लिए और दवाएं बांटीं। बच्चों को विटामिन की खुराक भी दी गई
+
+परिजनों के मुताबिक, महिमा को पहले बुखार आया और फिर शरीर पर लाल दाने निकले। परिवार के लोग स्थानीय मेडिकल स्टोर से दवा लाकर उसका इलाज कराते रहे, लेकिन उसे अस्पताल में भर्ती नहीं कराया जा सका। बाद में उसकी मौत हो गई। इसकी जानकारी मिलने के बाद स्वास्थ्य विभाग ने मोहल्ले में जांच शुरू की।
+
+टीम ने दिव्यांशी, शिवांशी, अमन, अनुष्का और आयुषी समेत कई बच्चों की जांच की। स्वास्थ्य विभाग के मुताबिक, मोहल्ले के कुछ अन्य बच्चों को भी दवा दी गई।
+
+ग्रामीणों ने मोहल्ले में गंदगी और नालियों की सफाई नहीं होने पर नाराजगी जताई। उनका आरोप है कि नियमित सफाई और छिड़काव नहीं होने से बीमारी फैलने का खतरा बढ़ा है। कुछ परिवारों ने बुखार और दानों को चेचक समझकर घरेलू उपाय और पूजा-पाठ शुरू कर दिया था। इससे इलाज में देरी हुई।
+
+मेडिकल ऑफिसर डॉ. नीरज कुमार यादव ने बताया कि महिमा की मौत की जानकारी मिलने के बाद टीम भेजी गई। वहां जांच, दवा बांटने और बच्चों की निगरानी का काम किया जा रहा है। उन्होंने लोगों से कहा कि बच्चों को बुखार या दाने होने पर झाड़-फूंक के बजाय तुरंत स्वास्थ्य केंद्र ले जाएं।
+
+इस दौरान डॉ. शिवा श्रीवास्तव, डॉ. उमेश श्रीवास्तव, एएनएम अंजलि, स्वास्थ्य पर्यवेक्षक शुभम यादव, लैब टेक्नीशियन अभय पांडेय और आशा कार्यकर्ता प्रेमा समेत स्वास्थ्य विभाग की टीम मौजूद रही।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/basti/nagarbazar/news/malitola-health-team-visit-child-death-investigation-medication-139884985.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक महिमा की मौत के बाद स्वास्थ्य टीम मालीटोला पहुंची: बच्चों की जांच की, खून के नमूने लिए और दवाएं बांटीं; - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 528,
+    title: `Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress`,
+    slug: `former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress-2026`,
+    original_title: `Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:11:53Z`,
+    updated_at: `2026-12-04T15:11:53Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress-2026.jpg`,
+    image_alt: `Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `CHANDIGARH Days after Congress leader Rahul Gandhi named him as his favourite politician from the BJP, former Punjab Chief Minister Captain Amarinder Singh on Friday (December 4, 2026) quit the BJP and rejoined the Congress party. https://w`,
+    content: `CHANDIGARH Days after Congress leader Rahul Gandhi named him as his favourite politician from the BJP, former Punjab Chief Minister Captain Amarinder Singh on Friday (December 4, 2026) quit the BJP and rejoined the Congress party. https://www.thehindu.com/news/national/A-‘Captain’-for-Congress-and-country/article17056567.ece Speculations surrounding Captain Amarinder’s rejoining the Congress were rife after he attended senior Congress leader and Lok Sabha MP Sonia Gandhi’s memoir launch on November 16.
+
+At his joining, Congress General Secretary K.C. Venugopal said Captain Amarinder’s joining has come at a critical moment. “The timing of his decision is very significant, especially as we witness how the BJP - Modi and Shah are hijacking our democracy,” he said at the Press conference.
+
+Captain Amarinder said he will not contest the Assembly election due in early 2027 and will instead work to help the Congress win. He did not, however, rule out becoming Chief Minister. Asked whether he could be the party’s CM face, he said the decision rested with the Congress party.
+
+BJP leader Amarinder Singh calls BJP ‘rigid,’ praises Congress’s flexibility BJP leader Amarinder Singh calls BJP ‘rigid,’ praises Congress’s flexibility Punjab is a different area. Look at it, everywhere the BJP is pulling through, why not in Punjab? See previous elections, how many seats have some, hardly any, says Captain Amarinder BJP leader Amarinder Singh calls BJP ‘rigid,’ praises Congress’s flexibility storyline 1 “..It’s good that once again I’ll have an opportunity to work in my own State which I’m concerned about as in the last six years lot has gone down the drain in Punjab, he said.
+
+Hitting out at the Aam Aadmi Party (AAP) government, Captain Amarinder said Punjab has suffered immensely over the past six years, with drug addiction and gangsterism still among its biggest challenges. “Over the last six years, Punjab has suffered immensely. Drug addiction and gangsterism remain major challenges, while many promises made to the people remain unfulfilled.
+
+During my tenure as Chief Minister, we took strong action against gangsters, bringing them back from Georgia, Dubai and other places to face justice. Today, the situation remains serious. The people of Punjab are suffering, while the state government is focused on its own interests,” he said.
+
+Captain Amarinder Singh’s return to the Congress fold is being seen as a boost ahead of the Assembly polls. His experience and standing could give the party a seasoned face as it tries to regroup under its new state chief, Pargat Singh. Yet some in political circles fear his entry could create yet another power centre in a unit where power struggle among State leaders was on public display in the past months.
+
+Captain Amarinder (84), who remained Punjab’s Chief Minister twice (2002 to 2007) during the Congress regime, joined the BJP in 2022 after merging his party, the Punjab Lok Congress (PLC). He left the Indian National Congress in 2021 on the pretext that he was hurt by the conduct of the party leader Sonia Gandhi and her children, Rahul Gandhi and Priyanka Vadra Gandhi.
+
+Amarinder Singh merges his party with BJP to ‘fight for Punjab’ storyline 1 In December 2025, Captain Amarinder had stated that he finds the BJP rigid in its approach, even as the Congress party is more flexible and has a consultative outlook. His remark created a significant political furore in Punjab.
+
+Since then, there have been numerous occasions when his remarks expressed his unhappiness over being sidelined in the BJP. Welcome home, Captain Sahab. ਜੀ ਆਇਆਂ ਨੂੰ! You have fought for Punjab all your life - for its waters, for its farmers, for its pride. Together, we will give Punjab the government and the future its people deserve.
+
+https://t.co/Msy6tCbzMs&mdash; Rahul Gandhi (@RahulGandhi) December 4, 2026  Responding to a question about when he realised he should leave the BJP, Captain Amarinder said: “From day one”. Meanwhile, Preneet Kaur, wife of Captain Amarinder, said that she and her children would stay with the BJP.
+
+She added that “My children and I have worked hard for the BJP over the past two to three years and would continue to do so.” Welcome home, Captain Sahab. ਜੀ ਆਇਆਂ ਨੂੰ! You have fought for Punjab all your life - for its waters, for its farmers, for its pride. Together, we will give Punjab the government and the future its people deserve.
+
+https://t.co/Msy6tCbzMs&mdash; Rahul Gandhi (@RahulGandhi) December 4, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece)`,
+    title_en: `Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress`,
+    summary_en: `CHANDIGARH Days after Congress leader Rahul Gandhi named him as his favourite politician from the BJP, former Punjab Chief Minister Captain Amarinder Singh on Friday (December 4, 2026) quit the BJP and rejoined the Congress party. https://w`,
+    content_en: `CHANDIGARH Days after Congress leader Rahul Gandhi named him as his favourite politician from the BJP, former Punjab Chief Minister Captain Amarinder Singh on Friday (December 4, 2026) quit the BJP and rejoined the Congress party. https://www.thehindu.com/news/national/A-‘Captain’-for-Congress-and-country/article17056567.ece Speculations surrounding Captain Amarinder’s rejoining the Congress were rife after he attended senior Congress leader and Lok Sabha MP Sonia Gandhi’s memoir launch on November 16.
+
+At his joining, Congress General Secretary K.C. Venugopal said Captain Amarinder’s joining has come at a critical moment. “The timing of his decision is very significant, especially as we witness how the BJP - Modi and Shah are hijacking our democracy,” he said at the Press conference.
+
+Captain Amarinder said he will not contest the Assembly election due in early 2027 and will instead work to help the Congress win. He did not, however, rule out becoming Chief Minister. Asked whether he could be the party’s CM face, he said the decision rested with the Congress party.
+
+BJP leader Amarinder Singh calls BJP ‘rigid,’ praises Congress’s flexibility BJP leader Amarinder Singh calls BJP ‘rigid,’ praises Congress’s flexibility Punjab is a different area. Look at it, everywhere the BJP is pulling through, why not in Punjab? See previous elections, how many seats have some, hardly any, says Captain Amarinder BJP leader Amarinder Singh calls BJP ‘rigid,’ praises Congress’s flexibility storyline 1 “..It’s good that once again I’ll have an opportunity to work in my own State which I’m concerned about as in the last six years lot has gone down the drain in Punjab, he said.
+
+Hitting out at the Aam Aadmi Party (AAP) government, Captain Amarinder said Punjab has suffered immensely over the past six years, with drug addiction and gangsterism still among its biggest challenges. “Over the last six years, Punjab has suffered immensely. Drug addiction and gangsterism remain major challenges, while many promises made to the people remain unfulfilled.
+
+During my tenure as Chief Minister, we took strong action against gangsters, bringing them back from Georgia, Dubai and other places to face justice. Today, the situation remains serious. The people of Punjab are suffering, while the state government is focused on its own interests,” he said.
+
+Captain Amarinder Singh’s return to the Congress fold is being seen as a boost ahead of the Assembly polls. His experience and standing could give the party a seasoned face as it tries to regroup under its new state chief, Pargat Singh. Yet some in political circles fear his entry could create yet another power centre in a unit where power struggle among State leaders was on public display in the past months.
+
+Captain Amarinder (84), who remained Punjab’s Chief Minister twice (2002 to 2007) during the Congress regime, joined the BJP in 2022 after merging his party, the Punjab Lok Congress (PLC). He left the Indian National Congress in 2021 on the pretext that he was hurt by the conduct of the party leader Sonia Gandhi and her children, Rahul Gandhi and Priyanka Vadra Gandhi.
+
+Amarinder Singh merges his party with BJP to ‘fight for Punjab’ storyline 1 In December 2025, Captain Amarinder had stated that he finds the BJP rigid in its approach, even as the Congress party is more flexible and has a consultative outlook. His remark created a significant political furore in Punjab.
+
+Since then, there have been numerous occasions when his remarks expressed his unhappiness over being sidelined in the BJP. Welcome home, Captain Sahab. ਜੀ ਆਇਆਂ ਨੂੰ! You have fought for Punjab all your life - for its waters, for its farmers, for its pride. Together, we will give Punjab the government and the future its people deserve.
+
+https://t.co/Msy6tCbzMs&mdash; Rahul Gandhi (@RahulGandhi) December 4, 2026  Responding to a question about when he realised he should leave the BJP, Captain Amarinder said: “From day one”. Meanwhile, Preneet Kaur, wife of Captain Amarinder, said that she and her children would stay with the BJP.
+
+She added that “My children and I have worked hard for the BJP over the past two to three years and would continue to do so.” Welcome home, Captain Sahab. ਜੀ ਆਇਆਂ ਨੂੰ! You have fought for Punjab all your life - for its waters, for its farmers, for its pride. Together, we will give Punjab the government and the future its people deserve.
+
+https://t.co/Msy6tCbzMs&mdash; Rahul Gandhi (@RahulGandhi) December 4, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 529,
+    title: `ममता गुट को बड़ा झटका, बंगाल व‍िधानसभा में फिर नेता प्रतिपक्ष बने ऋतब्रत बनर्जी - Jagran`,
+    slug: `politics-breaking-report-21283-529-2026`,
+    original_title: `ममता गुट को बड़ा झटका, बंगाल व‍िधानसभा में फिर नेता प्रतिपक्ष बने ऋतब्रत बनर्जी - Jagran`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:11:56Z`,
+    updated_at: `2026-12-04T15:11:56Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/west-bengal/kolkata-ritabrata-banerjee-reappointed-west-bengal-opposition-leader-news-in-hindi-40457541.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/politics-breaking-report-21283-529-2026.webp`,
+    image_alt: `ममता गुट को बड़ा झटका, बंगाल व‍िधानसभा में फिर नेता प्रतिपक्ष बने ऋतब्रत बनर्जी - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `बंगाल विधानसभा अध्यक्ष ने ऋतब्रत बनर्जी को फिर से नेता प्रतिपक्ष घोषित किया। यह फैसला कलकत्ता हाई कोर्ट के निर्देश के बाद आया है, जिससे ममता समर्थक गुट नाराज है और अदालत जाने की तैयारी में है।`,
+    content: `बंगाल विधानसभा अध्यक्ष ने ऋतब्रत बनर्जी को फिर से नेता प्रतिपक्ष घोषित किया। यह फैसला कलकत्ता हाई कोर्ट के निर्देश के बाद आया है, जिससे ममता समर्थक गुट नाराज है और अदालत जाने की तैयारी में है।
+
+बंगाल में एक बार फिर नेता प्रतिपक्ष बने ऋतब्रत बनर्जी (File Photo)
+
+ऋतब्रत बनर्जी फिर से बंगाल के नेता प्रतिपक्ष घोषित।
+
+अखरुज्जमान को मुख्य विपक्षी सचेतक पद पर नियुक्त किया।
+
+कलकत्ता हाई कोर्ट के आदेश पर यह नया फैसला हुआ।
+
+राज्य ब्यूरो, कोलकाता। बंगाल विधानसभा में नेता प्रतिपक्ष को लेकर चल रहा विवाद शुक्रवार को समाप्त हो गया। विधानसभा अध्यक्ष रथींद्रनाथ बोस ने शीतकालीन सत्र के पहले दिन तृणमूल कांग्रेस के बागी गूट के नेता ऋतब्रत बनर्जी को फिर से 18वीं विधानसभा का नेता प्रतिपक्ष घोषित कर दिया। वहीं, अखरुज्जमान को भी फिर से विपक्ष का मुख्य सचेतक बनाया गया है।
+
+इस फैसले के साथ ही ममता बनर्जी समर्थक तृणमूल गुट को बड़ा झटका लगा है। स्पीकर की घोषणा के साथ ही सदन में हंगामा शुरू हो गया। ममता तृणमूल कांग्रेस गुट के वरिष्ठ विधायक शोभनदेव चट्टोपाध्याय ने इस फैसले का कड़ा विरोध किया। इस दौरान मुख्यमंत्री शुभेंदु अधिकारी ने उनसे बैठने को कहा। मुख्यमंत्री ने ममता बनर्जी पर निशाना साधते हुए कहा कि अगले 100 वर्षों तक उनका कोई नामोनिशान नहीं रहेगा।
+
+### अदालत के आदेश के बाद नए सिरे से हुआ फैसला
+
+दरअसल, नेता प्रतिपक्ष की नियुक्ति को लेकर विवाद कलकत्ता हाई कोर्ट तक पहुंच गया था। 27 नवंबर को न्यायमूर्ति कृष्ण राव की एकल पीठ ने ऋतब्रत बनर्जी को नेता प्रतिपक्ष और अखरुज्जमान को मुख्य विपक्षी सचेतक नियुक्त करने के विधानसभा अध्यक्ष के पुराने फैसले को निरस्त कर दिया था। अदालत ने विधानसभा अध्यक्ष को दोनों पदों पर सात दिसंबर के भीतर नए सिरे से निर्णय लेने का निर्देश दिया था।
+
+इसके बाद दोनों गुटों ने अपने-अपने दावे पेश किए। ऋतब्रत बनर्जी के नेतृत्व वाले डेमोक्रेटिक तृणमूल कांग्रेस गुट ने दावा किया कि उसे तृणमूल के 80 प्रतिशत विधायकों का समर्थन हासिल है।
+
+वहीं, ममता बनर्जी समर्थक गुट की ओर से वरिष्ठ विधायक शोभनदेव चट्टोपाध्याय ने अपना पक्ष रखा। गुरुवार को विधानसभा अध्यक्ष ने दोनों पक्षों को सुनने के बाद अपना फैसला सुरक्षित रख लिया था। शुक्रवार को शीतकालीन सत्र की शुरुआत के साथ उन्होंने ऋतब्रत के नाम की घोषणा कर दी।
+
+उधर, विधानसभा अध्यक्ष के फैसले से नाराज ममता समर्थक तृणमूल गुट ने इसे चुनौती देने के लिए कलकत्ता हाई कोर्ट जाने की बात कही है। ऐसे में नेता प्रतिपक्ष की नियुक्ति को लेकर तृणमूल कांग्रेस के दोनों गुटों के बीच राजनीतिक और कानूनी लड़ाई आगे भी जारी रहने के आसार हैं।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/west-bengal/kolkata-ritabrata-banerjee-reappointed-west-bengal-opposition-leader-news-in-hindi-40457541.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ममता गुट को बड़ा झटका, बंगाल व‍िधानसभा में फिर नेता प्रतिपक्ष बने ऋतब्रत बनर्जी - Jagran`,
+    summary_hi: `बंगाल विधानसभा अध्यक्ष ने ऋतब्रत बनर्जी को फिर से नेता प्रतिपक्ष घोषित किया। यह फैसला कलकत्ता हाई कोर्ट के निर्देश के बाद आया है, जिससे ममता समर्थक गुट नाराज है और अदालत जाने की तैयारी में है।`,
+    content_hi: `बंगाल विधानसभा अध्यक्ष ने ऋतब्रत बनर्जी को फिर से नेता प्रतिपक्ष घोषित किया। यह फैसला कलकत्ता हाई कोर्ट के निर्देश के बाद आया है, जिससे ममता समर्थक गुट नाराज है और अदालत जाने की तैयारी में है।
+
+बंगाल में एक बार फिर नेता प्रतिपक्ष बने ऋतब्रत बनर्जी (File Photo)
+
+ऋतब्रत बनर्जी फिर से बंगाल के नेता प्रतिपक्ष घोषित।
+
+अखरुज्जमान को मुख्य विपक्षी सचेतक पद पर नियुक्त किया।
+
+कलकत्ता हाई कोर्ट के आदेश पर यह नया फैसला हुआ।
+
+राज्य ब्यूरो, कोलकाता। बंगाल विधानसभा में नेता प्रतिपक्ष को लेकर चल रहा विवाद शुक्रवार को समाप्त हो गया। विधानसभा अध्यक्ष रथींद्रनाथ बोस ने शीतकालीन सत्र के पहले दिन तृणमूल कांग्रेस के बागी गूट के नेता ऋतब्रत बनर्जी को फिर से 18वीं विधानसभा का नेता प्रतिपक्ष घोषित कर दिया। वहीं, अखरुज्जमान को भी फिर से विपक्ष का मुख्य सचेतक बनाया गया है।
+
+इस फैसले के साथ ही ममता बनर्जी समर्थक तृणमूल गुट को बड़ा झटका लगा है। स्पीकर की घोषणा के साथ ही सदन में हंगामा शुरू हो गया। ममता तृणमूल कांग्रेस गुट के वरिष्ठ विधायक शोभनदेव चट्टोपाध्याय ने इस फैसले का कड़ा विरोध किया। इस दौरान मुख्यमंत्री शुभेंदु अधिकारी ने उनसे बैठने को कहा। मुख्यमंत्री ने ममता बनर्जी पर निशाना साधते हुए कहा कि अगले 100 वर्षों तक उनका कोई नामोनिशान नहीं रहेगा।
+
+### अदालत के आदेश के बाद नए सिरे से हुआ फैसला
+
+दरअसल, नेता प्रतिपक्ष की नियुक्ति को लेकर विवाद कलकत्ता हाई कोर्ट तक पहुंच गया था। 27 नवंबर को न्यायमूर्ति कृष्ण राव की एकल पीठ ने ऋतब्रत बनर्जी को नेता प्रतिपक्ष और अखरुज्जमान को मुख्य विपक्षी सचेतक नियुक्त करने के विधानसभा अध्यक्ष के पुराने फैसले को निरस्त कर दिया था। अदालत ने विधानसभा अध्यक्ष को दोनों पदों पर सात दिसंबर के भीतर नए सिरे से निर्णय लेने का निर्देश दिया था।
+
+इसके बाद दोनों गुटों ने अपने-अपने दावे पेश किए। ऋतब्रत बनर्जी के नेतृत्व वाले डेमोक्रेटिक तृणमूल कांग्रेस गुट ने दावा किया कि उसे तृणमूल के 80 प्रतिशत विधायकों का समर्थन हासिल है।
+
+वहीं, ममता बनर्जी समर्थक गुट की ओर से वरिष्ठ विधायक शोभनदेव चट्टोपाध्याय ने अपना पक्ष रखा। गुरुवार को विधानसभा अध्यक्ष ने दोनों पक्षों को सुनने के बाद अपना फैसला सुरक्षित रख लिया था। शुक्रवार को शीतकालीन सत्र की शुरुआत के साथ उन्होंने ऋतब्रत के नाम की घोषणा कर दी।
+
+उधर, विधानसभा अध्यक्ष के फैसले से नाराज ममता समर्थक तृणमूल गुट ने इसे चुनौती देने के लिए कलकत्ता हाई कोर्ट जाने की बात कही है। ऐसे में नेता प्रतिपक्ष की नियुक्ति को लेकर तृणमूल कांग्रेस के दोनों गुटों के बीच राजनीतिक और कानूनी लड़ाई आगे भी जारी रहने के आसार हैं।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/west-bengal/kolkata-ritabrata-banerjee-reappointed-west-bengal-opposition-leader-news-in-hindi-40457541.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ममता गुट को बड़ा झटका, बंगाल व‍िधानसभा में फिर नेता प्रतिपक्ष बने ऋतब्रत बनर्जी - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 530,
+    title: `RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor`,
+    slug: `rbi-mpc-meeting-highlights-economy-demonstrates-resilience-amid-global-2026`,
+    original_title: `RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:11:58Z`,
+    updated_at: `2026-12-04T15:11:58Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/rbi-mpc-meeting-highlights-economy-demonstrates-resilience-amid-global-2026.jpg`,
+    image_alt: `RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `You don’t have any Active Subscription.`,
+    content: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News December 4, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### The Monetary Policy Committee announces its decision today after a three-day review, with GDP growth at 7.9% and retail inflation above the RBI's 6% tolerance limit
+
+Updated - December 04, 2026 01:09 pm IST
+
+RBI Governor Sanjay Malhotra. 
+                                                  | Photo Credit:  
+                          ANI
+
+The Reserve Bank of India (RBI), led by Governor Sanjay Malhotra, announced a series of monetary policy measures, including a revision in its growth and inflation outlook, proposals to ease investment norms for overseas investors and steps to strengthen the banking and financial system. The central bank raised its FY27 GDP growth forecast to 7.5%, while projecting CPI inflation at 5.3%, citing persistent food price pressures and an uncertain global economic environment.
+
+The RBI highlighted the resilience of the Indian economy and its external sector amid geopolitical tensions and global uncertainty. It noted that credit growth remained strong and broad-based, while the financial health of banks and NBFCs continued to be robust. The central bank also highlighted improved foreign investment flows, adequate forex reserves and the narrowing of the merchandise trade deficit.
+
+Among the key announcements, the RBI proposed expanding the account aggregator framework, introducing a streamlined route for foreign portfolio investments in corporate debt, easing debt investment norms for NRIs, OCIs and other overseas residents, and allowing banks to raise funds through general-purpose bonds. It will also make FDI-related records electronically accessible and establish a mechanism to address forex-related queries and grievances. The RBI reiterated its commitment to price stability and bringing inflation towards its target while supporting sustainable economic growth.
+
+The Reserve Bank of India’s Monetary Policy Committee (MPC), chaired by Governor Sanjay Malhotra, announces its decision on the benchmark repo rate following a three-day review meeting from December 2 to 4, 2026.​ ​
+
+The RBI’s decision to increase the repo rate by 50 basis points to curb inflation will add to the hardships faced by industries and the common man, said Sanjay K Jain, Senior Vice-President, FICCI CMSME. He said the current inflation was not driven by excessive demand but by supply shocks triggered by the West Asia war, which higher interest rates would not be able to address.
+
+The rate hike could further worsen conditions for the manufacturing sector, with micro, small and medium enterprises (MSMEs) likely to bear the biggest impact, he added.
+
+The Reserve Bank of India (RBI) announced a series of regulatory changes aimed at improving the ease of investment for foreign portfolio investors (FPIs), attracting foreign capital into Indian debt markets and strengthening the financial ecosystem.
+
+The RBI’s decision to raise the repo rate by 50 basis points reflects its assessment of inflation trends and the need to maintain price stability, said Anshuman Magazine, Chairman and CEO, India, South-East Asia and MENA, CBRE. The impact on the real estate sector will unfold over time through borrowing costs, financing decisions and homebuyer sentiment. The extent of the impact on housing affordability will depend on how quickly lenders transmit the rate hike and the resilience of end-user demand.
+
+He added that developers would need to factor in higher capital costs while evaluating project launches, funding strategies and investments. Maintaining financial discipline and aligning supply with genuine demand will be crucial, while India’s real estate fundamentals remain resilient and well positioned to benefit from the country’s broader growth trajectory.
+
+The RBI’s decision to raise the repo rate by 50 basis points to 6% could increase borrowing costs for consumers, adding to the pressure on household budgets, said Sarbvir Singh, Joint Group CEO of PB Fintech. Home, personal and vehicle loans linked to external benchmarks could become more expensive through higher EMIs or extended loan tenures.
+
+However, depositors could benefit if banks increase fixed deposit rates. Singh said households should reassess their borrowing commitments, interest-rate exposure and savings strategies amid elevated living costs.
+
+The 50-basis-point hike in the repo rate to 6% is sharper than expected and could have ripple effects on the housing market, which had only recently regained momentum, Anarock Group Chairman Anuj Puri said.
+
+The cumulative 75-basis-point increase since October could push up borrowing costs for homebuyers and developers, with the mid-income and affordable housing segments likely to face greater affordability pressures. However, he does not expect any significant slowdown in residential demand in the immediate term.
+
+The Reserve Bank of India on Friday (December 4, 2026) raised the key benchmark policy repo rate by 50 basis points to 6% in a bid to tame rising inflation, hovering above its upper tolerance level triggered by geopolitical uncertainties.
+
+Despite an extremely volatile and uncertain external environment, the Indian economy has demonstrated resilience and is poised to register high growth, RBI Governor Sanjay Malhotra said.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece)`,
+    title_en: `RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor`,
+    summary_en: `You don’t have any Active Subscription.`,
+    content_en: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News December 4, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### The Monetary Policy Committee announces its decision today after a three-day review, with GDP growth at 7.9% and retail inflation above the RBI's 6% tolerance limit
+
+Updated - December 04, 2026 01:09 pm IST
+
+RBI Governor Sanjay Malhotra. 
+                                                  | Photo Credit:  
+                          ANI
+
+The Reserve Bank of India (RBI), led by Governor Sanjay Malhotra, announced a series of monetary policy measures, including a revision in its growth and inflation outlook, proposals to ease investment norms for overseas investors and steps to strengthen the banking and financial system. The central bank raised its FY27 GDP growth forecast to 7.5%, while projecting CPI inflation at 5.3%, citing persistent food price pressures and an uncertain global economic environment.
+
+The RBI highlighted the resilience of the Indian economy and its external sector amid geopolitical tensions and global uncertainty. It noted that credit growth remained strong and broad-based, while the financial health of banks and NBFCs continued to be robust. The central bank also highlighted improved foreign investment flows, adequate forex reserves and the narrowing of the merchandise trade deficit.
+
+Among the key announcements, the RBI proposed expanding the account aggregator framework, introducing a streamlined route for foreign portfolio investments in corporate debt, easing debt investment norms for NRIs, OCIs and other overseas residents, and allowing banks to raise funds through general-purpose bonds. It will also make FDI-related records electronically accessible and establish a mechanism to address forex-related queries and grievances. The RBI reiterated its commitment to price stability and bringing inflation towards its target while supporting sustainable economic growth.
+
+The Reserve Bank of India’s Monetary Policy Committee (MPC), chaired by Governor Sanjay Malhotra, announces its decision on the benchmark repo rate following a three-day review meeting from December 2 to 4, 2026.​ ​
+
+The RBI’s decision to increase the repo rate by 50 basis points to curb inflation will add to the hardships faced by industries and the common man, said Sanjay K Jain, Senior Vice-President, FICCI CMSME. He said the current inflation was not driven by excessive demand but by supply shocks triggered by the West Asia war, which higher interest rates would not be able to address.
+
+The rate hike could further worsen conditions for the manufacturing sector, with micro, small and medium enterprises (MSMEs) likely to bear the biggest impact, he added.
+
+The Reserve Bank of India (RBI) announced a series of regulatory changes aimed at improving the ease of investment for foreign portfolio investors (FPIs), attracting foreign capital into Indian debt markets and strengthening the financial ecosystem.
+
+The RBI’s decision to raise the repo rate by 50 basis points reflects its assessment of inflation trends and the need to maintain price stability, said Anshuman Magazine, Chairman and CEO, India, South-East Asia and MENA, CBRE. The impact on the real estate sector will unfold over time through borrowing costs, financing decisions and homebuyer sentiment. The extent of the impact on housing affordability will depend on how quickly lenders transmit the rate hike and the resilience of end-user demand.
+
+He added that developers would need to factor in higher capital costs while evaluating project launches, funding strategies and investments. Maintaining financial discipline and aligning supply with genuine demand will be crucial, while India’s real estate fundamentals remain resilient and well positioned to benefit from the country’s broader growth trajectory.
+
+The RBI’s decision to raise the repo rate by 50 basis points to 6% could increase borrowing costs for consumers, adding to the pressure on household budgets, said Sarbvir Singh, Joint Group CEO of PB Fintech. Home, personal and vehicle loans linked to external benchmarks could become more expensive through higher EMIs or extended loan tenures.
+
+However, depositors could benefit if banks increase fixed deposit rates. Singh said households should reassess their borrowing commitments, interest-rate exposure and savings strategies amid elevated living costs.
+
+The 50-basis-point hike in the repo rate to 6% is sharper than expected and could have ripple effects on the housing market, which had only recently regained momentum, Anarock Group Chairman Anuj Puri said.
+
+The cumulative 75-basis-point increase since October could push up borrowing costs for homebuyers and developers, with the mid-income and affordable housing segments likely to face greater affordability pressures. However, he does not expect any significant slowdown in residential demand in the immediate term.
+
+The Reserve Bank of India on Friday (December 4, 2026) raised the key benchmark policy repo rate by 50 basis points to 6% in a bid to tame rising inflation, hovering above its upper tolerance level triggered by geopolitical uncertainties.
+
+Despite an extremely volatile and uncertain external environment, the Indian economy has demonstrated resilience and is poised to register high growth, RBI Governor Sanjay Malhotra said.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 531,
+    title: `RBI ने 0.50% बढ़ाया रेपो रेट, 5.50 से बढ़कर 6% हुआ ब्याज, होम, कार और पर्सनल लोन लेने वालों पर पड़ेगा असर - Navbharat Live`,
+    slug: `rbi-050-550-6-navbharat-live-2026`,
+    original_title: `RBI ने 0.50% बढ़ाया रेपो रेट, 5.50 से बढ़कर 6% हुआ ब्याज, होम, कार और पर्सनल लोन लेने वालों पर पड़ेगा असर - Navbharat Live`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:00Z`,
+    updated_at: `2026-12-04T15:12:00Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/business/rbi-hikes-repo-rate-by-50-basis-points-to-6-percent-home-and-car-loan-emis-set-to-rise-aks03`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/rbi-050-550-6-navbharat-live-2026.jpg`,
+    image_alt: `RBI ने 0.50% बढ़ाया रेपो रेट, 5.50 से बढ़कर 6% हुआ ब्याज, होम, कार और पर्सनल लोन लेने वालों पर पड़ेगा असर - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Highlights:भारतीय रिजर्व बैंक ने ब्याज दरों में 50 बेसिस पॉइंट यानी 0.50 फीसदी की बढ़ोतरी की।इस फैसले के बाद रेपो रेट 5.50 फीसदी से बढ़कर 6.00 फीसदी हो गया है।RBI गवर्नर संजय मल्होत्रा की अध्यक्षता में MPC ने सर्वसम्मति से यह निर्णय लिया।.R`,
+    content: `Highlights:भारतीय रिजर्व बैंक ने ब्याज दरों में 50 बेसिस पॉइंट यानी 0.50 फीसदी की बढ़ोतरी की।इस फैसले के बाद रेपो रेट 5.50 फीसदी से बढ़कर 6.00 फीसदी हो गया है।RBI गवर्नर संजय मल्होत्रा की अध्यक्षता में MPC ने सर्वसम्मति से यह निर्णय लिया।.RBI Repo Rate Hike:&nbsp;भारतीय रिजर्व बैंक (RBI) ने ब्याज दरों में 50 बेसिस पॉइंट यानी 0.50 फीसदी की बढ़ोतरी का ऐलान किया है।
+
+इस फैसले के बाद रेपो रेट 5.50 फीसदी से बढ़कर 6.00 फीसदी हो गया है। RBI गवर्नर संजय मल्होत्रा की अध्यक्षता में हुई मौद्रिक नीति समिति (MPC) की बैठक में आर्थिक और वित्तीय हालात की समीक्षा के बाद सर्वसम्मति से यह निर्णय लिया गया।.महंगाई पर काबू पाने और अर्थव्यवस्था में स्थिरता बनाए रखने के उद्देश्य से उठाए गए इस कदम का सीधा असर आम लोगों पर पड़ सकता है।
+
+खासतौर पर होम लोन, कार लोन और पर्सनल लोन की EMI बढ़ने की आशंका है।.महंगाई को लेकर RBI की चिंता बढ़ीगवर्नर संजय मल्होत्रा के मुताबिक, बाजार में चीजों की कीमतें बढ़ने का दबाव लगातार मजबूत हो रहा है। कोर महंगाई, जिसमें खाद्य और ईंधन जैसी कुछ चीजें शामिल नहीं होतीं, साल की शुरुआत में 3.7 फीसदी थी।
+
+अक्टूबर तक यह बढ़कर 4.5 फीसदी हो गई। RBI का अनुमान है कि अगले तीन तिमाहियों में खुदरा महंगाई करीब 6 फीसदी या उससे ऊपर रह सकती है।.Stock Market Today: RBI की पॉलिसी से पहले बाजार में सतर्कता, IT इंडेक्स में सबसे ज्यादा तेजी.हालांकि, वित्त वर्ष 2027 की आखिरी तिमाही से महंगाई में कुछ कमी आने की उम्मीद है।
+
+गवर्नर ने कहा कि लोगों की महंगाई को लेकर बढ़ती आशंकाएं, अल नीनो का लंबे समय तक बने रहना, तेज आर्थिक गतिविधियां और बाजार में कर्ज व पैसे की बढ़ती उपलब्धता कीमतों को और ऊपर ले जा सकती है।.अगले दो साल के लिए महंगाई का अनुमानRBI ने वित्त वर्ष 2027 में खुदरा महंगाई 5.3 फीसदी रहने का अनुमान लगाया है।
+
+तीसरी तिमाही में इसके 6.3 फीसदी और चौथी तिमाही में 6.1 फीसदी रहने की संभावना जताई गई है। वित्त वर्ष 2028 की पहली दो तिमाहियों के लिए यह अनुमान क्रमशः 5.8 और 5.3 फीसदी है। वहीं, वित्त वर्ष 2027 में कोर महंगाई 4.3 फीसदी रहने का अनुमान है।.GDP ग्रोथ को लेकर उम्मीद बढ़ीमहंगाई की चिंता के बीच RBI ने देश की आर्थिक विकास दर का अनुमान बढ़ाया है।
+
+वित्त वर्ष 2027 के लिए GDP ग्रोथ का लक्ष्य 7.1 फीसदी से बढ़ाकर 7.5 फीसदी कर दिया गया है। वित्त वर्ष 2028 की पहली तिमाही के लिए भी विकास दर का अनुमान बढ़ाकर 7.2 फीसदी किया गया है। गवर्नर के अनुसार, कुछ क्षेत्रों में सुस्ती के संकेत हैं, लेकिन कुल मिलाकर अर्थव्यवस्था की रफ्तार बनी हुई है।उन्होंने बताया कि निजी कंपनियां नए कारोबार और परियोजनाओं में निवेश बढ़ा रही हैं।
+
+हालांकि, खेती के मोर्चे पर चिंता है। शुरुआती अनुमानों के मुताबिक, पिछले साल की तुलना में खरीफ और रबी, दोनों मौसम की फसलों का उत्पादन कम रह सकता है।.Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट जारी, जानें 4 दिसंबर को देश के प्रमुख शहरों का भाव.आने वाली तिमाहियों में विकास दर का अनुमानRBI के मुताबिक, वित्त वर्ष 2027 की तीसरी तिमाही में GDP ग्रोथ 7.5 फीसदी और चौथी तिमाही में 7.1 फीसदी रह सकती है।
+
+वित्त वर्ष 2028 की पहली तिमाही में इसके 7.2 फीसदी और दूसरी तिमाही में 7.3 फीसदी रहने का अनुमान है। गवर्नर ने कहा कि फिलहाल आर्थिक विकास की संभावनाओं से जुड़े जोखिम संतुलित दिखाई दे रहे हैं। -एजेंसी इनपुट के साथ
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/rbi-hikes-repo-rate-by-50-basis-points-to-6-percent-home-and-car-loan-emis-set-to-rise-aks03)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `RBI ने 0.50% बढ़ाया रेपो रेट, 5.50 से बढ़कर 6% हुआ ब्याज, होम, कार और पर्सनल लोन लेने वालों पर पड़ेगा असर - Navbharat Live`,
+    summary_hi: `Highlights:भारतीय रिजर्व बैंक ने ब्याज दरों में 50 बेसिस पॉइंट यानी 0.50 फीसदी की बढ़ोतरी की।इस फैसले के बाद रेपो रेट 5.50 फीसदी से बढ़कर 6.00 फीसदी हो गया है।RBI गवर्नर संजय मल्होत्रा की अध्यक्षता में MPC ने सर्वसम्मति से यह निर्णय लिया।.R`,
+    content_hi: `Highlights:भारतीय रिजर्व बैंक ने ब्याज दरों में 50 बेसिस पॉइंट यानी 0.50 फीसदी की बढ़ोतरी की।इस फैसले के बाद रेपो रेट 5.50 फीसदी से बढ़कर 6.00 फीसदी हो गया है।RBI गवर्नर संजय मल्होत्रा की अध्यक्षता में MPC ने सर्वसम्मति से यह निर्णय लिया।.RBI Repo Rate Hike:&nbsp;भारतीय रिजर्व बैंक (RBI) ने ब्याज दरों में 50 बेसिस पॉइंट यानी 0.50 फीसदी की बढ़ोतरी का ऐलान किया है।
+
+इस फैसले के बाद रेपो रेट 5.50 फीसदी से बढ़कर 6.00 फीसदी हो गया है। RBI गवर्नर संजय मल्होत्रा की अध्यक्षता में हुई मौद्रिक नीति समिति (MPC) की बैठक में आर्थिक और वित्तीय हालात की समीक्षा के बाद सर्वसम्मति से यह निर्णय लिया गया।.महंगाई पर काबू पाने और अर्थव्यवस्था में स्थिरता बनाए रखने के उद्देश्य से उठाए गए इस कदम का सीधा असर आम लोगों पर पड़ सकता है।
+
+खासतौर पर होम लोन, कार लोन और पर्सनल लोन की EMI बढ़ने की आशंका है।.महंगाई को लेकर RBI की चिंता बढ़ीगवर्नर संजय मल्होत्रा के मुताबिक, बाजार में चीजों की कीमतें बढ़ने का दबाव लगातार मजबूत हो रहा है। कोर महंगाई, जिसमें खाद्य और ईंधन जैसी कुछ चीजें शामिल नहीं होतीं, साल की शुरुआत में 3.7 फीसदी थी।
+
+अक्टूबर तक यह बढ़कर 4.5 फीसदी हो गई। RBI का अनुमान है कि अगले तीन तिमाहियों में खुदरा महंगाई करीब 6 फीसदी या उससे ऊपर रह सकती है।.Stock Market Today: RBI की पॉलिसी से पहले बाजार में सतर्कता, IT इंडेक्स में सबसे ज्यादा तेजी.हालांकि, वित्त वर्ष 2027 की आखिरी तिमाही से महंगाई में कुछ कमी आने की उम्मीद है।
+
+गवर्नर ने कहा कि लोगों की महंगाई को लेकर बढ़ती आशंकाएं, अल नीनो का लंबे समय तक बने रहना, तेज आर्थिक गतिविधियां और बाजार में कर्ज व पैसे की बढ़ती उपलब्धता कीमतों को और ऊपर ले जा सकती है।.अगले दो साल के लिए महंगाई का अनुमानRBI ने वित्त वर्ष 2027 में खुदरा महंगाई 5.3 फीसदी रहने का अनुमान लगाया है।
+
+तीसरी तिमाही में इसके 6.3 फीसदी और चौथी तिमाही में 6.1 फीसदी रहने की संभावना जताई गई है। वित्त वर्ष 2028 की पहली दो तिमाहियों के लिए यह अनुमान क्रमशः 5.8 और 5.3 फीसदी है। वहीं, वित्त वर्ष 2027 में कोर महंगाई 4.3 फीसदी रहने का अनुमान है।.GDP ग्रोथ को लेकर उम्मीद बढ़ीमहंगाई की चिंता के बीच RBI ने देश की आर्थिक विकास दर का अनुमान बढ़ाया है।
+
+वित्त वर्ष 2027 के लिए GDP ग्रोथ का लक्ष्य 7.1 फीसदी से बढ़ाकर 7.5 फीसदी कर दिया गया है। वित्त वर्ष 2028 की पहली तिमाही के लिए भी विकास दर का अनुमान बढ़ाकर 7.2 फीसदी किया गया है। गवर्नर के अनुसार, कुछ क्षेत्रों में सुस्ती के संकेत हैं, लेकिन कुल मिलाकर अर्थव्यवस्था की रफ्तार बनी हुई है।उन्होंने बताया कि निजी कंपनियां नए कारोबार और परियोजनाओं में निवेश बढ़ा रही हैं।
+
+हालांकि, खेती के मोर्चे पर चिंता है। शुरुआती अनुमानों के मुताबिक, पिछले साल की तुलना में खरीफ और रबी, दोनों मौसम की फसलों का उत्पादन कम रह सकता है।.Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट जारी, जानें 4 दिसंबर को देश के प्रमुख शहरों का भाव.आने वाली तिमाहियों में विकास दर का अनुमानRBI के मुताबिक, वित्त वर्ष 2027 की तीसरी तिमाही में GDP ग्रोथ 7.5 फीसदी और चौथी तिमाही में 7.1 फीसदी रह सकती है।
+
+वित्त वर्ष 2028 की पहली तिमाही में इसके 7.2 फीसदी और दूसरी तिमाही में 7.3 फीसदी रहने का अनुमान है। गवर्नर ने कहा कि फिलहाल आर्थिक विकास की संभावनाओं से जुड़े जोखिम संतुलित दिखाई दे रहे हैं। -एजेंसी इनपुट के साथ
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/rbi-hikes-repo-rate-by-50-basis-points-to-6-percent-home-and-car-loan-emis-set-to-rise-aks03)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक RBI ने 0.50% बढ़ाया रेपो रेट, 5.50 से बढ़कर 6% हुआ ब्याज, होम, कार और पर्सनल लोन लेने वालों पर पड़ेगा असर - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 532,
+    title: `Microsoft confirms Windows 11 updates trigger PC boot loops - Notebookcheck`,
+    slug: `microsoft-confirms-windows-11-updates-trigger-pc-boot-loops-notebookch-2026`,
+    original_title: `Microsoft confirms Windows 11 updates trigger PC boot loops - Notebookcheck`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:02Z`,
+    updated_at: `2026-12-04T15:12:02Z`,
+    source_name: `Notebookcheck`,
+    source_url: `https://www.notebookcheck.net/Microsoft-confirms-Windows-11-updates-trigger-PC-boot-loops.1466720.0.html`,
+    source_courtesy: `Source: Notebookcheck`,
+    image_url: `/images/articles/microsoft-confirms-windows-11-updates-trigger-pc-boot-loops-notebookch-2026.jpg`,
+    image_alt: `Microsoft confirms Windows 11 updates trigger PC boot loops - Notebookcheck`,
+    image_courtesy: `Image: Notebookcheck (External Source Attribution)`,
+    image_photographer: `Notebookcheck`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Microsoft has confirmed that Windows 11 updates released since late October can leave some PCs unable to start. The company added the known issue to its Windows release health dashboard on December 2, linking the failures to an old disc-bur`,
+    content: `Microsoft has confirmed that Windows 11 updates released since late October can leave some PCs unable to start. The company added the known issue to its Windows release health dashboard on December 2, linking the failures to an old disc-burning driver that cannot load when virtualization-based security (VBS) is enabled.
+
+According to Microsoft, affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen after installing an update and restarting. The issue is marked as confirmed.
+
+### Old Roxio and Corel software at the center
+
+The problem involves PxHlpa64.sys version 3.1.16 or earlier, a driver installed by Adobe Photoshop Elements 9 and older versions of Roxio and Corel disc-burning software. Version 3.1.17 and later are not affected. The driver has a long history of conflicts with Windows 11, and Corel has previously said it is incompatible with memory integrity, the VBS-based protection that Microsoft began enabling on more devices in October 2026.
+
+Microsoft names the October 28 preview update KB5127936 (OS Build 26300.9818) as the originating release, with Windows 11 versions 24H2, 25H2, 26H1 and 26H2 affected. Windows Server is not affected. KB5127936 itself shipped only for versions 25H2 and 26H2, as the September preview was the last non-security preview update for 24H2. On 24H2, the problem therefore applies to updates released after October 28.
+
+Users and repair shops had reported PCs stuck in restart loops for over a week before Microsoft confirmed the issue, with several cases traced to older Dell, Fujitsu and NEC systems that still carried the driver.
+
+Microsoft recommends that users check the driver's version before installing updates and either update or uninstall the associated software if it is 3.1.16 or earlier. For PCs that already fail to start, the company has published recovery steps using the Windows Recovery Environment, which can be found in Microsoft's known issue entry for Windows 11.
+
+Microsoft says it is working on a resolution, which it plans to release in the coming days. The company has not yet said which update will carry the fix.
+
+---
+
+**Original Source:** [Notebookcheck](https://www.notebookcheck.net/Microsoft-confirms-Windows-11-updates-trigger-PC-boot-loops.1466720.0.html)`,
+    title_en: `Microsoft confirms Windows 11 updates trigger PC boot loops - Notebookcheck`,
+    summary_en: `Microsoft has confirmed that Windows 11 updates released since late October can leave some PCs unable to start. The company added the known issue to its Windows release health dashboard on December 2, linking the failures to an old disc-bur`,
+    content_en: `Microsoft has confirmed that Windows 11 updates released since late October can leave some PCs unable to start. The company added the known issue to its Windows release health dashboard on December 2, linking the failures to an old disc-burning driver that cannot load when virtualization-based security (VBS) is enabled.
+
+According to Microsoft, affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen after installing an update and restarting. The issue is marked as confirmed.
+
+### Old Roxio and Corel software at the center
+
+The problem involves PxHlpa64.sys version 3.1.16 or earlier, a driver installed by Adobe Photoshop Elements 9 and older versions of Roxio and Corel disc-burning software. Version 3.1.17 and later are not affected. The driver has a long history of conflicts with Windows 11, and Corel has previously said it is incompatible with memory integrity, the VBS-based protection that Microsoft began enabling on more devices in October 2026.
+
+Microsoft names the October 28 preview update KB5127936 (OS Build 26300.9818) as the originating release, with Windows 11 versions 24H2, 25H2, 26H1 and 26H2 affected. Windows Server is not affected. KB5127936 itself shipped only for versions 25H2 and 26H2, as the September preview was the last non-security preview update for 24H2. On 24H2, the problem therefore applies to updates released after October 28.
+
+Users and repair shops had reported PCs stuck in restart loops for over a week before Microsoft confirmed the issue, with several cases traced to older Dell, Fujitsu and NEC systems that still carried the driver.
+
+Microsoft recommends that users check the driver's version before installing updates and either update or uninstall the associated software if it is 3.1.16 or earlier. For PCs that already fail to start, the company has published recovery steps using the Windows Recovery Environment, which can be found in Microsoft's known issue entry for Windows 11.
+
+Microsoft says it is working on a resolution, which it plans to release in the coming days. The company has not yet said which update will carry the fix.
+
+---
+
+**Original Source:** [Notebookcheck](https://www.notebookcheck.net/Microsoft-confirms-Windows-11-updates-trigger-PC-boot-loops.1466720.0.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Notebookcheck.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Microsoft confirms Windows 11 updates trigger PC boot loops - Notebookcheck.`,
+    primary_source: `Notebookcheck`,
+  },
+  {
+    id: 533,
+    title: `Year Ender 2026: प्राइवेसी स्क्रीन से AI चश्मों तक, इन 7 गैजेट्स ने बदला 2026 में टेक्नोलॉजी का अनुभव - Navbharat Live`,
+    slug: `year-ender-2026-ai-7-2026-navbharat-live-2026`,
+    original_title: `Year Ender 2026: प्राइवेसी स्क्रीन से AI चश्मों तक, इन 7 गैजेट्स ने बदला 2026 में टेक्नोलॉजी का अनुभव - Navbharat Live`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:04Z`,
+    updated_at: `2026-12-04T15:12:04Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/technology/year-ender-2026-privacy-screens-to-ai-glasses-7-gadgets-transformed-the-technology-srs13`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/year-ender-2026-ai-7-2026-navbharat-live-2026.jpg`,
+    image_alt: `Year Ender 2026: प्राइवेसी स्क्रीन से AI चश्मों तक, इन 7 गैजेट्स ने बदला 2026 में टेक्नोलॉजी का अनुभव - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Highlight:Samsung Galaxy S26 Ultra कि खास सुविधा इसका बिल्ट-इन Privacy Display है।Apple iPhone Duo को HardwareZone Tech Awards 2026 में Best Wide Foldable Phone का खिताब मिला है।OPPO Find X9 Ultra में Snapdragon 8 Elite Gen 5 प्रोसेसर है।.B`,
+    content: `Highlight:Samsung Galaxy S26 Ultra कि खास सुविधा इसका बिल्ट-इन Privacy Display है।Apple iPhone Duo को HardwareZone Tech Awards 2026 में Best Wide Foldable Phone का खिताब मिला है।OPPO Find X9 Ultra में Snapdragon 8 Elite Gen 5 प्रोसेसर है।.Best Gadgets 2026: साल 2026 में टेक्नोलॉजी की दुनिया में इनोवेशन का मतलब सिर्फ तेज प्रोसेसर या बेहतर कैमरा नहीं रहा।
+
+इस साल स्मार्टफोन में प्राइवेसी, फोल्डेबल डिजाइन और रोजमर्रा के काम आसान बनाने वाले AI गैजेट्स चर्चा में रहे। वहीं Samsung Galaxy S26 Ultra की प्राइवेसी स्क्रीन से लेकर Ray-Ban Meta के स्मार्ट चश्मों तक कई डिवाइस ने नई सुविधाओं की ओर ध्यान खींचा है। ऐसे में आइए जानते हैं 2026 के कुछ खास गैजेट्स और उनकी उपयोगिता है।.Samsung और Apple के फोन में दिखा नया इनोवेशनSamsung Galaxy S26 Ultra के बारे में बताए तो इसकी सबसे खास सुविधा इसका बिल्ट-इन Privacy Display है।
+
+इसे चालू करने पर स्क्रीन को साइड से देखने वाले लोगों के लिए कंटेंट कम दिखाई देता है। वहीं यूजर चाहें तो इसे पूरी स्क्रीन या चुनिंदा नोटिफिकेशन और पासवर्ड जैसी जानकारी के लिए इस्तेमाल कर सकते हैं। साथ ही Gizmodo ने इसे अपने Best Tech of 2026 अवॉर्ड में बेस्ट एंड्रॉयड फोन चुना है।Apple iPhone Duo को HardwareZone Tech Awards 2026 में Best Wide Foldable Phone का खिताब मिला है।
+
+इसका चौड़ा फोल्डेबल डिस्प्ले वीडियो देखने, पढ़ने और एक साथ कई काम करने के लिहाज से उपयोगी है।.OPPO का दमदार फोन और स्मार्ट रिंगOPPO Find X9 Ultra को देखे तो इसमें Snapdragon 8 Elite Gen 5 प्रोसेसर और 7,050mAh की बैटरी दी गई है। कंपनी ने इसको लेकर बताया है कि इसमें 200MP का मुख्य कैमरा और 100W फास्ट चार्जिंग भी मिलती है।
+
+यह उन लोगों के लिए दिलचस्प विकल्प है जिन्हें कैमरा और बैटरी दोनों की जरूरत है।वहीं वियरेबल्स में Gabit Smart Ring ध्यान खींचती है। टाइटेनियम से बनी यह रिंग नींद, हार्ट रेट और तनाव जैसे हेल्थ संकेतों को ट्रैक करती है। कंपनी ने इसको लेकर बताया है कि इसकी बैटरी 7 से 10 दिन तक चल सकती है और रिंग के डेटा के लिए अलग मासिक सब्सक्रिप्शन जरूरी नहीं है।.iPhone Duo की स्क्रीन टूटने पर भी नहीं मिलेगी तुरंत राहत?
+
+Apple के पास रिपेयर पार्ट्स की कमी.AI चश्मे और वॉयस रिकॉर्डर से आसान होंगे कामRay-Ban Meta Gen 2 स्मार्ट चश्मों में 3K वीडियो रिकॉर्डिंग और AI फीचर्स मिलते हैं। Meta ने जानकारी में बताया है कि इनमें लाइव ट्रांसलेशन की सुविधा भी है और बैटरी 8 घंटे तक चल सकती है।दूसरी ओर Plaud NotePin एक छोटा AI वॉयस रिकॉर्डर है जिसे पिन या नेकलेस की तरह पहना जा सकता है।
+
+यह 112 भाषाओं में बातचीत ट्रांसक्राइब करने और मीटिंग का सारांश बनाने में सक्षम है। Rabbit R1 भी वॉयस कमांड, AI जवाब, अनुवाद और नोट्स जैसे काम कर सकता है।.Year Ender 2026: AI समिट से भारत को मिले 20 हजार नए GPU, 250 अरब डॉलर का निवेश और स्वदेशी AI मॉडल की सौगात.खरीदने से पहले इन बातों का रखें ध्यानAI गैजेट खरीदते समय सिर्फ फीचर्स नहीं, डेटा प्राइवेसी और सब्सक्रिप्शन भी देखें।
+
+कैमरा और माइक्रोफोन वाले डिवाइस इस्तेमाल करते समय रिकॉर्डिंग की अनुमति और डेटा स्टोरेज की शर्तें समझना जरूरी है। स्मार्ट रिंग खरीदने से पहले साइजिंग किट से सही नाप लें। वहीं AI रिकॉर्डर में मुफ्त ट्रांसक्रिप्शन की सीमा जांचें क्योंकि एडवांस सुविधाओं के लिए भुगतान करना पड़ सकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/technology/year-ender-2026-privacy-screens-to-ai-glasses-7-gadgets-transformed-the-technology-srs13)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Year Ender 2026: प्राइवेसी स्क्रीन से AI चश्मों तक, इन 7 गैजेट्स ने बदला 2026 में टेक्नोलॉजी का अनुभव - Navbharat Live`,
+    summary_hi: `Highlight:Samsung Galaxy S26 Ultra कि खास सुविधा इसका बिल्ट-इन Privacy Display है।Apple iPhone Duo को HardwareZone Tech Awards 2026 में Best Wide Foldable Phone का खिताब मिला है।OPPO Find X9 Ultra में Snapdragon 8 Elite Gen 5 प्रोसेसर है।.B`,
+    content_hi: `Highlight:Samsung Galaxy S26 Ultra कि खास सुविधा इसका बिल्ट-इन Privacy Display है।Apple iPhone Duo को HardwareZone Tech Awards 2026 में Best Wide Foldable Phone का खिताब मिला है।OPPO Find X9 Ultra में Snapdragon 8 Elite Gen 5 प्रोसेसर है।.Best Gadgets 2026: साल 2026 में टेक्नोलॉजी की दुनिया में इनोवेशन का मतलब सिर्फ तेज प्रोसेसर या बेहतर कैमरा नहीं रहा।
+
+इस साल स्मार्टफोन में प्राइवेसी, फोल्डेबल डिजाइन और रोजमर्रा के काम आसान बनाने वाले AI गैजेट्स चर्चा में रहे। वहीं Samsung Galaxy S26 Ultra की प्राइवेसी स्क्रीन से लेकर Ray-Ban Meta के स्मार्ट चश्मों तक कई डिवाइस ने नई सुविधाओं की ओर ध्यान खींचा है। ऐसे में आइए जानते हैं 2026 के कुछ खास गैजेट्स और उनकी उपयोगिता है।.Samsung और Apple के फोन में दिखा नया इनोवेशनSamsung Galaxy S26 Ultra के बारे में बताए तो इसकी सबसे खास सुविधा इसका बिल्ट-इन Privacy Display है।
+
+इसे चालू करने पर स्क्रीन को साइड से देखने वाले लोगों के लिए कंटेंट कम दिखाई देता है। वहीं यूजर चाहें तो इसे पूरी स्क्रीन या चुनिंदा नोटिफिकेशन और पासवर्ड जैसी जानकारी के लिए इस्तेमाल कर सकते हैं। साथ ही Gizmodo ने इसे अपने Best Tech of 2026 अवॉर्ड में बेस्ट एंड्रॉयड फोन चुना है।Apple iPhone Duo को HardwareZone Tech Awards 2026 में Best Wide Foldable Phone का खिताब मिला है।
+
+इसका चौड़ा फोल्डेबल डिस्प्ले वीडियो देखने, पढ़ने और एक साथ कई काम करने के लिहाज से उपयोगी है।.OPPO का दमदार फोन और स्मार्ट रिंगOPPO Find X9 Ultra को देखे तो इसमें Snapdragon 8 Elite Gen 5 प्रोसेसर और 7,050mAh की बैटरी दी गई है। कंपनी ने इसको लेकर बताया है कि इसमें 200MP का मुख्य कैमरा और 100W फास्ट चार्जिंग भी मिलती है।
+
+यह उन लोगों के लिए दिलचस्प विकल्प है जिन्हें कैमरा और बैटरी दोनों की जरूरत है।वहीं वियरेबल्स में Gabit Smart Ring ध्यान खींचती है। टाइटेनियम से बनी यह रिंग नींद, हार्ट रेट और तनाव जैसे हेल्थ संकेतों को ट्रैक करती है। कंपनी ने इसको लेकर बताया है कि इसकी बैटरी 7 से 10 दिन तक चल सकती है और रिंग के डेटा के लिए अलग मासिक सब्सक्रिप्शन जरूरी नहीं है।.iPhone Duo की स्क्रीन टूटने पर भी नहीं मिलेगी तुरंत राहत?
+
+Apple के पास रिपेयर पार्ट्स की कमी.AI चश्मे और वॉयस रिकॉर्डर से आसान होंगे कामRay-Ban Meta Gen 2 स्मार्ट चश्मों में 3K वीडियो रिकॉर्डिंग और AI फीचर्स मिलते हैं। Meta ने जानकारी में बताया है कि इनमें लाइव ट्रांसलेशन की सुविधा भी है और बैटरी 8 घंटे तक चल सकती है।दूसरी ओर Plaud NotePin एक छोटा AI वॉयस रिकॉर्डर है जिसे पिन या नेकलेस की तरह पहना जा सकता है।
+
+यह 112 भाषाओं में बातचीत ट्रांसक्राइब करने और मीटिंग का सारांश बनाने में सक्षम है। Rabbit R1 भी वॉयस कमांड, AI जवाब, अनुवाद और नोट्स जैसे काम कर सकता है।.Year Ender 2026: AI समिट से भारत को मिले 20 हजार नए GPU, 250 अरब डॉलर का निवेश और स्वदेशी AI मॉडल की सौगात.खरीदने से पहले इन बातों का रखें ध्यानAI गैजेट खरीदते समय सिर्फ फीचर्स नहीं, डेटा प्राइवेसी और सब्सक्रिप्शन भी देखें।
+
+कैमरा और माइक्रोफोन वाले डिवाइस इस्तेमाल करते समय रिकॉर्डिंग की अनुमति और डेटा स्टोरेज की शर्तें समझना जरूरी है। स्मार्ट रिंग खरीदने से पहले साइजिंग किट से सही नाप लें। वहीं AI रिकॉर्डर में मुफ्त ट्रांसक्रिप्शन की सीमा जांचें क्योंकि एडवांस सुविधाओं के लिए भुगतान करना पड़ सकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/technology/year-ender-2026-privacy-screens-to-ai-glasses-7-gadgets-transformed-the-technology-srs13)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Year Ender 2026: प्राइवेसी स्क्रीन से AI चश्मों तक, इन 7 गैजेट्स ने बदला 2026 में टेक्नोलॉजी का अनुभव - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 534,
+    title: `Nvidia CEO says he had sex with suspected Chinese spy but was 'not in love' - Korea JoongAng Daily`,
+    slug: `nvidia-ceo-says-he-had-sex-with-suspected-chinese-spy-but-was-not-in-l-2026`,
+    original_title: `Nvidia CEO says he had sex with suspected Chinese spy but was 'not in love' - Korea JoongAng Daily`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:07Z`,
+    updated_at: `2026-12-04T15:12:07Z`,
+    source_name: `Korea JoongAng Daily`,
+    source_url: `https://www.koreajoongangdaily.com/world/nvidia-ceo-says-he-had-sex-with-suspected-chinese-spy-but-was-not-in-love/13006161`,
+    source_courtesy: `Source: Korea JoongAng Daily`,
+    image_url: `/images/articles/nvidia-ceo-says-he-had-sex-with-suspected-chinese-spy-but-was-not-in-l-2026.jpg`,
+    image_alt: `Nvidia CEO says he had sex with suspected Chinese spy but was 'not in love' - Korea JoongAng Daily`,
+    image_courtesy: `Image: Korea JoongAng Daily (External Source Attribution)`,
+    image_photographer: `Korea JoongAng Daily`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Jensen Huang said the relationship with a former Megaspeed executive overlapped with scrutiny of alleged chip smuggling to China.`,
+    content: `Jensen Huang said the relationship with a former Megaspeed executive overlapped with scrutiny of alleged chip smuggling to China.
+
+Nvidia CEO Jensen Huang testified that his extramarital affair with Alice Huang, a former executive at Megaspeed suspected of being a Chinese spy, lasted from the second half of 2024 to early this year.
+
+Appearing at a public hearing of the Senate Banking Committee on Thursday, Jensen Huang was asked by Democratic Sen. Chris Van Hollen when his sexual relationship with Alice Huang began and ended. The CEO replied that it began in the second half of 2024 or toward the end of that year and continued until late last year or early this year.
+
+The U.S. Department of Commerce launched an investigation into Megaspeed, the Singapore-based company where Alice Huang served as an executive, in 2024, and Nvidia placed the company on its "no sell" list in June last year. The affair between the two thus continued during this period.
+
+### Chinese AI firms build makeshift clusters from Nvidia desktop chips
+
+### Alice Huang sought Nvidia job, company's general counsel testifies
+
+### Nvidia executive Kimberly Powell takes leave after reports of relationship with Jensen Huang: Report
+
+### Nvidia CFO says 'everything is intact' as Jensen Huang denies sharing secrets
+
+Jensen Huang maintained his relationship with Alice Huang even as the U.S. government suspected that Nvidia chips were being smuggled into China through Megaspeed and Nvidia itself took measures against the company.
+
+When Republican Sen. Kevin Cramer said that he would give the Nvidia CEO the benefit of the doubt that the two were “really crazy in love," Jensen Huang denied it by interrupting the senator.
+
+"We were not in love,” Jensen Huang said.
+
+Jensen Huang claimed that the possibility of Alice Huang having ties to Chinese intelligence agencies had never occurred to him during their affair and that he only became aware of the allegations through a New York Times report last month.
+
+Asked about Nvidia's response to the New York Times in late October that his relationship with Alice Huang was a routine one, the CEO said, "I did not share that I had sex with Alice."
+
+When pressed on whether he had deliberately misled the company, Jensen Huang repeatedly gave the same answer.
+
+The CEO also publicly acknowledged on Thursday that he had engaged in an extramarital affair with a senior employee, reportedly to be Kimberly Powell, Nvidia's vice president of healthcare.
+
+Jensen Huang explained that he had submitted his resignation because his affair with an employee violated Nvidia's code of conduct.
+
+"I violated the code of conduct. I took it very seriously," he said. "I submitted my resignation. The board did not ask me to leave. I submitted my resignation because of that."
+
+Jensen Huang stepped down on Nov. 12 after widespread media coverage of his extramarital relationships with the senior employee, following allegations of his affair with Alice Huang. Just 11 days later, on Nov. 23, Nvidia's board unanimously reinstated him as CEO.
+
+BY JANG GU-SEUL [kim.jiye@joongang.co.kr]
+
+### This article was originally written in Korean and translated by a bilingual reporter with the help of generative AI tools. It was then edited by a native English-speaking editor. All AI-assisted translations are reviewed and refined by our newsroom.
+
+---
+
+**Original Source:** [Korea JoongAng Daily](https://www.koreajoongangdaily.com/world/nvidia-ceo-says-he-had-sex-with-suspected-chinese-spy-but-was-not-in-love/13006161)`,
+    title_en: `Nvidia CEO says he had sex with suspected Chinese spy but was 'not in love' - Korea JoongAng Daily`,
+    summary_en: `Jensen Huang said the relationship with a former Megaspeed executive overlapped with scrutiny of alleged chip smuggling to China.`,
+    content_en: `Jensen Huang said the relationship with a former Megaspeed executive overlapped with scrutiny of alleged chip smuggling to China.
+
+Nvidia CEO Jensen Huang testified that his extramarital affair with Alice Huang, a former executive at Megaspeed suspected of being a Chinese spy, lasted from the second half of 2024 to early this year.
+
+Appearing at a public hearing of the Senate Banking Committee on Thursday, Jensen Huang was asked by Democratic Sen. Chris Van Hollen when his sexual relationship with Alice Huang began and ended. The CEO replied that it began in the second half of 2024 or toward the end of that year and continued until late last year or early this year.
+
+The U.S. Department of Commerce launched an investigation into Megaspeed, the Singapore-based company where Alice Huang served as an executive, in 2024, and Nvidia placed the company on its "no sell" list in June last year. The affair between the two thus continued during this period.
+
+### Chinese AI firms build makeshift clusters from Nvidia desktop chips
+
+### Alice Huang sought Nvidia job, company's general counsel testifies
+
+### Nvidia executive Kimberly Powell takes leave after reports of relationship with Jensen Huang: Report
+
+### Nvidia CFO says 'everything is intact' as Jensen Huang denies sharing secrets
+
+Jensen Huang maintained his relationship with Alice Huang even as the U.S. government suspected that Nvidia chips were being smuggled into China through Megaspeed and Nvidia itself took measures against the company.
+
+When Republican Sen. Kevin Cramer said that he would give the Nvidia CEO the benefit of the doubt that the two were “really crazy in love," Jensen Huang denied it by interrupting the senator.
+
+"We were not in love,” Jensen Huang said.
+
+Jensen Huang claimed that the possibility of Alice Huang having ties to Chinese intelligence agencies had never occurred to him during their affair and that he only became aware of the allegations through a New York Times report last month.
+
+Asked about Nvidia's response to the New York Times in late October that his relationship with Alice Huang was a routine one, the CEO said, "I did not share that I had sex with Alice."
+
+When pressed on whether he had deliberately misled the company, Jensen Huang repeatedly gave the same answer.
+
+The CEO also publicly acknowledged on Thursday that he had engaged in an extramarital affair with a senior employee, reportedly to be Kimberly Powell, Nvidia's vice president of healthcare.
+
+Jensen Huang explained that he had submitted his resignation because his affair with an employee violated Nvidia's code of conduct.
+
+"I violated the code of conduct. I took it very seriously," he said. "I submitted my resignation. The board did not ask me to leave. I submitted my resignation because of that."
+
+Jensen Huang stepped down on Nov. 12 after widespread media coverage of his extramarital relationships with the senior employee, following allegations of his affair with Alice Huang. Just 11 days later, on Nov. 23, Nvidia's board unanimously reinstated him as CEO.
+
+BY JANG GU-SEUL [kim.jiye@joongang.co.kr]
+
+### This article was originally written in Korean and translated by a bilingual reporter with the help of generative AI tools. It was then edited by a native English-speaking editor. All AI-assisted translations are reviewed and refined by our newsroom.
+
+---
+
+**Original Source:** [Korea JoongAng Daily](https://www.koreajoongangdaily.com/world/nvidia-ceo-says-he-had-sex-with-suspected-chinese-spy-but-was-not-in-love/13006161)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Korea JoongAng Daily.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Nvidia CEO says he had sex with suspected Chinese spy but was 'not in love' - Korea JoongAng Daily.`,
+    primary_source: `Korea JoongAng Daily`,
+  },
+  {
+    id: 535,
+    title: `रूस के परमाणु रिसर्च सेंटर में बड़ा हादसा, पांच लोगों की मौत - AajTak`,
+    slug: `world-breaking-report-11921-535-2026`,
+    original_title: `रूस के परमाणु रिसर्च सेंटर में बड़ा हादसा, पांच लोगों की मौत - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:12Z`,
+    updated_at: `2026-12-04T15:12:12Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/defence-news/story/five-reported-dead-in-serious-incident-at-russian-nuclear-centre-dskc-2714089-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b12850835ba4-russia-nuclear-centre-04165536.jpg`,
+    image_alt: `रूस के परमाणु रिसर्च सेंटर में बड़ा हादसा, पांच लोगों की मौत - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `रूस के एक महत्वपूर्ण परमाणु अनुसंधान केंद्र में हुए गंभीर हादसे में पांच लोगों की मौत हो गई है. यह दुर्घटना मध्य रूस के निजनी नोवगोरोड क्षेत्र के सारोव शहर में स्थित रूसी फेडरल न्यूक्लियर सेंटर में हुई. आपातकालीन अधिकारियों ने पांच लोगों की`,
+    content: `रूस के एक महत्वपूर्ण परमाणु अनुसंधान केंद्र में हुए गंभीर हादसे में पांच लोगों की मौत हो गई है. यह दुर्घटना मध्य रूस के निजनी नोवगोरोड क्षेत्र के सारोव शहर में स्थित रूसी फेडरल न्यूक्लियर सेंटर में हुई. आपातकालीन अधिकारियों ने पांच लोगों की मौत की पुष्टि की है. हादसा किस वजह से हुआ और इसमें किस तरह की तकनीकी खराबी या दुर्घटना शामिल थी, इसकी विस्तृत जानकारी अभी सामने नहीं आई है.
+
+और पढ़ेंकेंद्र का संचालन करने वाली संस्था ने इसे गंभीर परिणामों वाला हादसा बताया है. शुरुआती जानकारी के मुताबिक, दुर्घटना केंद्र की गैर-परमाणु उत्पादन इकाई में हुई थी. अधिकारियों ने स्पष्ट किया है कि इस घटना से परमाणु सामग्री, आम लोगों या पर्यावरण को कोई खतरा नहीं है. सारोव स्थित यह केंद्र रूस के सबसे महत्वपूर्ण परमाणु अनुसंधान संस्थानों में गिना जाता है.
+
+इसका आधिकारिक नाम ऑल-रशियन साइंटिफिक रिसर्च इंस्टीट्यूट ऑफ एक्सपेरिमेंटल फिजिक्स (VNIIEF) है. यह रूस की सरकारी परमाणु कंपनी Rosatom के अंतर्गत काम करता है. इस संस्थान का इतिहास सोवियत संघ के परमाणु हथियार कार्यक्रम से जुड़ा हुआ है. सारोव को सोवियत परमाणु बम का जन्मस्थान भी कहा जाता है.यह भी पढ़ें: ईरान की लंबी दूरी की मिसाइल क्षमता बढ़ाने में रूस की मदद, ICBM इंजन तकनीक पर सहयोग से क्यों बढ़ी अमेरिका की चिंता?
+
+Advertisement        शीत युद्ध के दौरान यहां परमाणु हथियारों के विकास और परीक्षण से संबंधित वैज्ञानिक अनुसंधान किया जाता था. आज भी यह रूस की परमाणु तकनीक और रक्षा अनुसंधान व्यवस्था का महत्वपूर्ण हिस्सा है. इसकी रणनीतिक अहमियत के कारण सारोव को एक बंद शहर का दर्जा प्राप्त है, जहां आम लोगों और बाहरी व्यक्तियों की आवाजाही पर कड़े प्रतिबंध हैं.An emergency was reported during maintenance work at an industrial site of the Russian Federal Nuclear Center in Sarov on Thursday, posing no threat to the population or the environment, the All-Russian Research Institute of Experimental Physics said in a statement: https://t.co/ZuqObpg9tw— TASS (@tassagency_en) December 4, 2026गैर-परमाणु उत्पादन इकाई में हुआ हादसा, क्या है इसका मतलब?इस दुर्घटना का सबसे महत्वपूर्ण पहलू यह है कि यह केंद्र की गैर-परमाणु उत्पादन इकाई में हुई.
+
+इसका मतलब है कि शुरुआती आधिकारिक जानकारी के अनुसार हादसा उस हिस्से में हुआ, जहां परमाणु विखंडनीय सामग्री से संबंधित गतिविधियां नहीं चल रही थीं. परमाणु अनुसंधान केंद्रों में कई तरह की इकाइयां होती हैं. इनमें वैज्ञानिक अनुसंधान, उपकरण निर्माण, तकनीकी परीक्षण और औद्योगिक उत्पादन से जुड़े विभाग शामिल होते हैं.
+
+इन सभी इकाइयों में दुर्घटना होने का जोखिम अलग-अलग हो सकता है. गैर-परमाणु इकाई में हादसा होने का अर्थ यह नहीं है कि घटना सामान्य या मामूली थी. पांच लोगों की मौत बताती है कि दुर्घटना गंभीर थी. जब तक जांच पूरी नहीं होती, तब तक इसके वास्तविक कारणों के बारे में निष्कर्ष निकालना जल्दबाजी होगी.यह भी पढ़ें: साइबेरिया में सड़क पर दिखा रूस का परमाणु मिसाइल काफिला, क्या है यार्स की ताकत और इसके पीछे की रणनीति?
+
+Advertisement        Rosatom का दावा- रेडियोधर्मी रिसाव का खतरा नहींहादसे के बाद संस्थान ने सोशल मीडिया प्लेटफॉर्म VKontakte पर बयान जारी किया. इसमें बताया गया कि दुर्घटना निर्धारित कार्यों के दौरान शाम के समय एक उत्पादन इकाई में हुई. कंपनी ने गंभीर परिणामों की बात स्वीकार की, लेकिन साथ ही कहा कि विखंडनीय परमाणु सामग्री से जुड़ी किसी इकाई को खतरा नहीं पहुंचा है.
+
+संस्था के मुताबिक, दुर्घटना के प्रभावों को साफ कर दिया गया है और लोगों तथा पर्यावरण के लिए कोई खतरा नहीं है. स्थानीय अधिकारियों ने भी नागरिकों से चिंता नहीं करने की अपील की है. हालांकि, इन दावों की स्वतंत्र पुष्टि और हादसे की तकनीकी जांच के नतीजे सामने आना महत्वपूर्ण होगा.यह घटना रूस के परमाणु अनुसंधान ढांचे में औद्योगिक सुरक्षा और आपातकालीन प्रबंधन को लेकर महत्वपूर्ण सवाल खड़े करती है.
+
+परमाणु केंद्रों में केवल रेडियोधर्मी सामग्री से जुड़े खतरे ही नहीं होते, बल्कि सामान्य औद्योगिक उत्पादन, मशीनों, बिजली व्यवस्था और तकनीकी प्रक्रियाओं से भी गंभीर दुर्घटनाएं हो सकती हैं. ऐसी घटनाओं में कर्मचारियों की सुरक्षा, आपातकालीन प्रतिक्रिया और दुर्घटना के कारणों की पारदर्शी जांच बेहद जरूरी होती है.फिलहाल हादसे की वजह, मृतकों की पहचान और दुर्घटना के दौरान काम कर रहे उपकरणों की जानकारी सार्वजनिक नहीं की गई है.
+
+इसलिए यह स्पष्ट होना बाकी है कि यह मानवीय गलती, तकनीकी खराबी या किसी अन्य कारण से हुआ. जांच के निष्कर्ष ही बताएंगे कि रूस के इस संवेदनशील परमाणु अनुसंधान केंद्र में सुरक्षा व्यवस्था को लेकर क्या बदलाव करने की जरूरत है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/defence-news/story/five-reported-dead-in-serious-incident-at-russian-nuclear-centre-dskc-2714089-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `रूस के परमाणु रिसर्च सेंटर में बड़ा हादसा, पांच लोगों की मौत - AajTak`,
+    summary_hi: `रूस के एक महत्वपूर्ण परमाणु अनुसंधान केंद्र में हुए गंभीर हादसे में पांच लोगों की मौत हो गई है. यह दुर्घटना मध्य रूस के निजनी नोवगोरोड क्षेत्र के सारोव शहर में स्थित रूसी फेडरल न्यूक्लियर सेंटर में हुई. आपातकालीन अधिकारियों ने पांच लोगों की`,
+    content_hi: `रूस के एक महत्वपूर्ण परमाणु अनुसंधान केंद्र में हुए गंभीर हादसे में पांच लोगों की मौत हो गई है. यह दुर्घटना मध्य रूस के निजनी नोवगोरोड क्षेत्र के सारोव शहर में स्थित रूसी फेडरल न्यूक्लियर सेंटर में हुई. आपातकालीन अधिकारियों ने पांच लोगों की मौत की पुष्टि की है. हादसा किस वजह से हुआ और इसमें किस तरह की तकनीकी खराबी या दुर्घटना शामिल थी, इसकी विस्तृत जानकारी अभी सामने नहीं आई है.
+
+और पढ़ेंकेंद्र का संचालन करने वाली संस्था ने इसे गंभीर परिणामों वाला हादसा बताया है. शुरुआती जानकारी के मुताबिक, दुर्घटना केंद्र की गैर-परमाणु उत्पादन इकाई में हुई थी. अधिकारियों ने स्पष्ट किया है कि इस घटना से परमाणु सामग्री, आम लोगों या पर्यावरण को कोई खतरा नहीं है. सारोव स्थित यह केंद्र रूस के सबसे महत्वपूर्ण परमाणु अनुसंधान संस्थानों में गिना जाता है.
+
+इसका आधिकारिक नाम ऑल-रशियन साइंटिफिक रिसर्च इंस्टीट्यूट ऑफ एक्सपेरिमेंटल फिजिक्स (VNIIEF) है. यह रूस की सरकारी परमाणु कंपनी Rosatom के अंतर्गत काम करता है. इस संस्थान का इतिहास सोवियत संघ के परमाणु हथियार कार्यक्रम से जुड़ा हुआ है. सारोव को सोवियत परमाणु बम का जन्मस्थान भी कहा जाता है.यह भी पढ़ें: ईरान की लंबी दूरी की मिसाइल क्षमता बढ़ाने में रूस की मदद, ICBM इंजन तकनीक पर सहयोग से क्यों बढ़ी अमेरिका की चिंता?
+
+Advertisement        शीत युद्ध के दौरान यहां परमाणु हथियारों के विकास और परीक्षण से संबंधित वैज्ञानिक अनुसंधान किया जाता था. आज भी यह रूस की परमाणु तकनीक और रक्षा अनुसंधान व्यवस्था का महत्वपूर्ण हिस्सा है. इसकी रणनीतिक अहमियत के कारण सारोव को एक बंद शहर का दर्जा प्राप्त है, जहां आम लोगों और बाहरी व्यक्तियों की आवाजाही पर कड़े प्रतिबंध हैं.An emergency was reported during maintenance work at an industrial site of the Russian Federal Nuclear Center in Sarov on Thursday, posing no threat to the population or the environment, the All-Russian Research Institute of Experimental Physics said in a statement: https://t.co/ZuqObpg9tw— TASS (@tassagency_en) December 4, 2026गैर-परमाणु उत्पादन इकाई में हुआ हादसा, क्या है इसका मतलब?इस दुर्घटना का सबसे महत्वपूर्ण पहलू यह है कि यह केंद्र की गैर-परमाणु उत्पादन इकाई में हुई.
+
+इसका मतलब है कि शुरुआती आधिकारिक जानकारी के अनुसार हादसा उस हिस्से में हुआ, जहां परमाणु विखंडनीय सामग्री से संबंधित गतिविधियां नहीं चल रही थीं. परमाणु अनुसंधान केंद्रों में कई तरह की इकाइयां होती हैं. इनमें वैज्ञानिक अनुसंधान, उपकरण निर्माण, तकनीकी परीक्षण और औद्योगिक उत्पादन से जुड़े विभाग शामिल होते हैं.
+
+इन सभी इकाइयों में दुर्घटना होने का जोखिम अलग-अलग हो सकता है. गैर-परमाणु इकाई में हादसा होने का अर्थ यह नहीं है कि घटना सामान्य या मामूली थी. पांच लोगों की मौत बताती है कि दुर्घटना गंभीर थी. जब तक जांच पूरी नहीं होती, तब तक इसके वास्तविक कारणों के बारे में निष्कर्ष निकालना जल्दबाजी होगी.यह भी पढ़ें: साइबेरिया में सड़क पर दिखा रूस का परमाणु मिसाइल काफिला, क्या है यार्स की ताकत और इसके पीछे की रणनीति?
+
+Advertisement        Rosatom का दावा- रेडियोधर्मी रिसाव का खतरा नहींहादसे के बाद संस्थान ने सोशल मीडिया प्लेटफॉर्म VKontakte पर बयान जारी किया. इसमें बताया गया कि दुर्घटना निर्धारित कार्यों के दौरान शाम के समय एक उत्पादन इकाई में हुई. कंपनी ने गंभीर परिणामों की बात स्वीकार की, लेकिन साथ ही कहा कि विखंडनीय परमाणु सामग्री से जुड़ी किसी इकाई को खतरा नहीं पहुंचा है.
+
+संस्था के मुताबिक, दुर्घटना के प्रभावों को साफ कर दिया गया है और लोगों तथा पर्यावरण के लिए कोई खतरा नहीं है. स्थानीय अधिकारियों ने भी नागरिकों से चिंता नहीं करने की अपील की है. हालांकि, इन दावों की स्वतंत्र पुष्टि और हादसे की तकनीकी जांच के नतीजे सामने आना महत्वपूर्ण होगा.यह घटना रूस के परमाणु अनुसंधान ढांचे में औद्योगिक सुरक्षा और आपातकालीन प्रबंधन को लेकर महत्वपूर्ण सवाल खड़े करती है.
+
+परमाणु केंद्रों में केवल रेडियोधर्मी सामग्री से जुड़े खतरे ही नहीं होते, बल्कि सामान्य औद्योगिक उत्पादन, मशीनों, बिजली व्यवस्था और तकनीकी प्रक्रियाओं से भी गंभीर दुर्घटनाएं हो सकती हैं. ऐसी घटनाओं में कर्मचारियों की सुरक्षा, आपातकालीन प्रतिक्रिया और दुर्घटना के कारणों की पारदर्शी जांच बेहद जरूरी होती है.फिलहाल हादसे की वजह, मृतकों की पहचान और दुर्घटना के दौरान काम कर रहे उपकरणों की जानकारी सार्वजनिक नहीं की गई है.
+
+इसलिए यह स्पष्ट होना बाकी है कि यह मानवीय गलती, तकनीकी खराबी या किसी अन्य कारण से हुआ. जांच के निष्कर्ष ही बताएंगे कि रूस के इस संवेदनशील परमाणु अनुसंधान केंद्र में सुरक्षा व्यवस्था को लेकर क्या बदलाव करने की जरूरत है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/defence-news/story/five-reported-dead-in-serious-incident-at-russian-nuclear-centre-dskc-2714089-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक रूस के परमाणु रिसर्च सेंटर में बड़ा हादसा, पांच लोगों की मौत - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 536,
+    title: `India announce white-ball squads for Sri Lanka series - ICC`,
+    slug: `india-announce-white-ball-squads-for-sri-lanka-series-icc-2026`,
+    original_title: `India announce white-ball squads for Sri Lanka series - ICC`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:15Z`,
+    updated_at: `2026-12-04T15:12:15Z`,
+    source_name: `ICC`,
+    source_url: `https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series`,
+    source_courtesy: `Source: ICC`,
+    image_url: `/images/articles/india-announce-white-ball-squads-for-sri-lanka-series-icc-2026.webp`,
+    image_alt: `India announce white-ball squads for Sri Lanka series - ICC`,
+    image_courtesy: `Image: ICC (External Source Attribution)`,
+    image_photographer: `ICC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `India have announced their squads for the upcoming white-ball series against Sri Lanka at home, featuring three ODIs and three T20Is as preparations for the [ICC Men's Cricket World Cup 2027](https://www.icc-cricket.com/tournaments/icc-cric`,
+    content: `India have announced their squads for the upcoming white-ball series against Sri Lanka at home, featuring three ODIs and three T20Is as preparations for the [ICC Men's Cricket World Cup 2027](https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027) continue. Shubman Gill will captain the ODI side, with KL Rahul named as his deputy.
+
+Pacer Jasprit Bumrah returns to the ODI squad after being rested for the New Zealand tour, with his workload managed ahead of the [ICC World Test Championship](https://www.icc-cricket.com/tournaments/world-test-championship) series. The remainder of the ODI squad remains largely unchanged.
+
+Ravindra Jadeja is another notable name welcomed back into the 50-over side. Axar Patel is the notable omission from the side. The T20I squad includes all-rounder Shahbaz Ahmed and wicketkeeper-batter Prabhsimran Singh, while Sanju Samson is left out. Mohammed Siraj, whose last T20I appearance came in India's opening fixture against the USA at the [ICC Men's T20 World Cup](https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026) in February 2026, has also been named in the squad.
+
+### India squad to face Sri Lanka
+
+**ODI squad:** Shubman Gill (captain), Rohit Sharma, Virat Kohli, Shreyas Iyer, KL Rahul, Ishan Kishan, Ruturaj Gaikwad, Washington Sundar, Ravindra Jadeja, Nitish Kumar Reddy, Kuldeep Yadav, Jasprit Bumrah, Arshdeep Singh, Gurnoor Brar, Mohammed Siraj 
+
+**T20I squad:**  Shreyas Iyer (captain), Abhishek Sharma, Vaibhav Sooryavanshi, Tilak Varma, Axar Patel, Shahbaz Ahmed, Naman Dhir, Shivam Dube, Ishan Kishan, Prabhsimran Singh, Varun Chakaravarthy, Arshdeep Singh, Prince Yadav, Mohammed Siraj, Gurnoor Brar
+
+India head into the series following a strong run in white-ball cricket, having recently beaten New Zealand 3-2 in the T20I series and 3-1 in the ODIs.
+
+Earlier, they secured a 2-1 ODI series win against West Indies at home, while the T20I series between the sides ended level at 2-2. ### **Series schedule:**
+
+**First ODI:** 13 December, Visakhapatnam   
+**Second ODI:** 16 December, Bengaluru  
+**Third ODI:** 19 December, Ahmedabad
+
+**First T20I:** 22 December, Rajkot  
+**Second T20I:** 24 December, Cuttack  
+**Third T20I:** 27 December, Pune
+
+---
+
+**Original Source:** [ICC](https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series)`,
+    title_en: `India announce white-ball squads for Sri Lanka series - ICC`,
+    summary_en: `India have announced their squads for the upcoming white-ball series against Sri Lanka at home, featuring three ODIs and three T20Is as preparations for the [ICC Men's Cricket World Cup 2027](https://www.icc-cricket.com/tournaments/icc-cric`,
+    content_en: `India have announced their squads for the upcoming white-ball series against Sri Lanka at home, featuring three ODIs and three T20Is as preparations for the [ICC Men's Cricket World Cup 2027](https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027) continue. Shubman Gill will captain the ODI side, with KL Rahul named as his deputy.
+
+Pacer Jasprit Bumrah returns to the ODI squad after being rested for the New Zealand tour, with his workload managed ahead of the [ICC World Test Championship](https://www.icc-cricket.com/tournaments/world-test-championship) series. The remainder of the ODI squad remains largely unchanged.
+
+Ravindra Jadeja is another notable name welcomed back into the 50-over side. Axar Patel is the notable omission from the side. The T20I squad includes all-rounder Shahbaz Ahmed and wicketkeeper-batter Prabhsimran Singh, while Sanju Samson is left out. Mohammed Siraj, whose last T20I appearance came in India's opening fixture against the USA at the [ICC Men's T20 World Cup](https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026) in February 2026, has also been named in the squad.
+
+### India squad to face Sri Lanka
+
+**ODI squad:** Shubman Gill (captain), Rohit Sharma, Virat Kohli, Shreyas Iyer, KL Rahul, Ishan Kishan, Ruturaj Gaikwad, Washington Sundar, Ravindra Jadeja, Nitish Kumar Reddy, Kuldeep Yadav, Jasprit Bumrah, Arshdeep Singh, Gurnoor Brar, Mohammed Siraj 
+
+**T20I squad:**  Shreyas Iyer (captain), Abhishek Sharma, Vaibhav Sooryavanshi, Tilak Varma, Axar Patel, Shahbaz Ahmed, Naman Dhir, Shivam Dube, Ishan Kishan, Prabhsimran Singh, Varun Chakaravarthy, Arshdeep Singh, Prince Yadav, Mohammed Siraj, Gurnoor Brar
+
+India head into the series following a strong run in white-ball cricket, having recently beaten New Zealand 3-2 in the T20I series and 3-1 in the ODIs.
+
+Earlier, they secured a 2-1 ODI series win against West Indies at home, while the T20I series between the sides ended level at 2-2. ### **Series schedule:**
+
+**First ODI:** 13 December, Visakhapatnam   
+**Second ODI:** 16 December, Bengaluru  
+**Third ODI:** 19 December, Ahmedabad
+
+**First T20I:** 22 December, Rajkot  
+**Second T20I:** 24 December, Cuttack  
+**Third T20I:** 27 December, Pune
+
+---
+
+**Original Source:** [ICC](https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to ICC.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for India announce white-ball squads for Sri Lanka series - ICC.`,
+    primary_source: `ICC`,
+  },
+  {
+    id: 537,
+    title: `India Squad Announcement Live: आज होगा भारतीय टीम का ऐलान, किसे मिलेगा मौका? - Navbharat Live`,
+    slug: `india-squad-announcement-live-navbharat-live-2026`,
+    original_title: `India Squad Announcement Live: आज होगा भारतीय टीम का ऐलान, किसे मिलेगा मौका? - Navbharat Live`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:17Z`,
+    updated_at: `2026-12-04T15:12:17Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/sports/cricket/bcci-selection-committee-meeting-live-updates-squad-announcement-for-india-vs-sri-lanka-t20i-odi-series-ars24`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/india-squad-announcement-live-navbharat-live-2026.jpg`,
+    image_alt: `India Squad Announcement Live: आज होगा भारतीय टीम का ऐलान, किसे मिलेगा मौका? - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `IND vs SL Squad Announcement Live: श्रीलंका के खिलाफ वनडे और टी-20 सीरीज के लिए भारतीय टीम का ऐलान कर दिया गया है। भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) ने दोनों फॉर्मेट के लिए अलग-अलग टीम चुनी है। शुभमन गिल वनडे टीम की कप्तानी करेंगे, जबकि क`,
+    content: `IND vs SL Squad Announcement Live: श्रीलंका के खिलाफ वनडे और टी-20 सीरीज के लिए भारतीय टीम का ऐलान कर दिया गया है। भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) ने दोनों फॉर्मेट के लिए अलग-अलग टीम चुनी है। शुभमन गिल वनडे टीम की कप्तानी करेंगे, जबकि केएल राहुल को उपकप्तान बनाया गया है। वहीं, टी-20 टीम की कमान श्रेयस अय्यर को सौंपी गई है और तिलक वर्मा उपकप्तान होंगे।टीम  किन खिलाड़ियों को मिला मौका और किनकी हुई छुट्टी, जानें हर अपडेट....भारतीय वनडे टीम में तेज गेंदबाज जसप्रीत बुमराह की वापसी हुई है।
+
+मोहम्मद सिराज भी टीम का हिस्सा बने हैं। बुमराह और सिराज के साथ वनडे सीरीज में गुरनूर बरार और अर्शदीप सिंह भारत के अन्य तेज गेंदबाज होंगे।.विराट कोहली ने श्रीलंका के खिलाफ 56 मुकाबले खेले हैं, जिसकी 54 पारियों में उन्होंने 60.27 के औसत और 93.68 की स्ट्राइक रेट के साथ उन्होंने 2652 रन बनाए हैं.
+
+कोहली ने श्रीलंका के खिलाफ 10 शतक और 12 अर्धशतक जड़े हैं।.श्रीलंका के खिलाफ वनडे सीरीज में केएल राहुल को भारत का उपकप्तान बनाया जा सकता है। श्रेयस अय्यर की जगह ईशान किशन को टीम में शामिल किया जा सकता है। यदि ऐसा होता है, तो केएल राहुल को उपकप्तानी सौंपी जा सकती है।.भारत के प्रमुख ऑलराउंडर हार्दिक पांड्या पिछले नौ महीनों से अंतरराष्ट्रीय क्रिकेट से दूर हैं।
+
+उन्होंने आखिरी बार 8 मार्च 2026 को अहमदाबाद में न्यूजीलैंड के खिलाफ T20 वर्ल्ड कप फाइनल में भारत का प्रतिनिधित्व किया था। आईपीएल के बाद से उन्होंने कोई प्रतिस्पर्धी क्रिकेट नहीं खेला है। चयनकर्ता हार्दिक पांड्या से जुड़ी ताजा जानकारी भी साझा कर सकते हैं।.न्यूजीलैंड में खराब प्रदर्शन के चलते भारतीय T20I टीम में भुवनेश्वर कुमार की स्थिति को लेकर संशय बना हुआ है।
+
+भुवनेश्वर कुमार ने न्यूजीलैंड में खेले गए चार मैचों में 180 रन दिए और केवल एक ही विकेट लिया।.मयंक यादव चोट के चलते श्रीलंका सीरीज में हिस्सा नहीं ले पाएंगे। उन्हें संभवतः मांसपेशी फटने की समस्या है, जिसके लिए सर्जरी की आवश्यकता हो सकती है। वहीं, नितीश कुमार रेड्डी को श्रीलंका के खिलाफ वनडे सीरीज में शामिल करने के बजाय आगामी विजय हजारे ट्रॉफी में आंध्र का प्रतिनिधित्व करने के लिए रिलीज किया जा सकता है।.भारत और श्रीलंका के बीच वनडे सीरीज 13 दिसंबर से शुरू होगी।
+
+इस दौरान रोहित शर्मा और विराट कोहली पर सभी की निगाहें होंगी। दोनों खिलाड़ी अब केवल वनडे खेलते नजर आएंगे, क्योंकि उन्होंने टेस्ट और टी20 खेलना छोड़ दिया है। न्यूजीलैंड सीरीज के बाद अब वे श्रीलंका के खिलाफ खेलते दिखेंगे।.बॉर्डर-गावस्कर ट्रॉफी को ध्यान में रखते हुए जसप्रीत बुमराह को आराम दिया जा सकता है।
+
+मोहम्मद सिराज की स्थिति भी स्पष्ट नहीं है। हालांकि, भारत के पास कई विकल्प उपलब्ध हैं। अर्शदीप सिंह बाएं हाथ के तेज गेंदबाज के रूप में विकल्प प्रदान करते हैं, जबकि गुरनूर बराड़, प्रसिद्ध कृष्णा और अंशुल कंबोज को 2027 विश्व कप के लिए तैयार किया जा रहा है। हर्षित राणा भी चयन की दौड़ में शामिल हो गए हैं।.13 दिसंबर: पहला वनडे, विशाखापत्तनम16 दिसंबर: दूसरा वनडे, बेंगलुरु19 दिसंबर: तीसरा वनडे, अहमदाबाद22 दिसंबर: पहला T20I, राजकोट24 दिसंबर: दूसरा T20I, कटक27 दिसंबर: तीसरा T20I, पुणे.मीडिया रिपोर्ट्स के मुताबिक प्रज्ञान ओझा की अगुवाई वाली चयन समिति आज शाम 5 बजे बैठक करेगी।
+
+इस मीटिंग में हार्दिक पांड्या की उपलब्धता, जसप्रीत बुमराह के वर्कलोड का प्रबंधन और वनडे टीम के मध्य क्रम और तेज गेंदबाजी आक्रमण पर मुख्य चर्चा हो सकती है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/sports/cricket/bcci-selection-committee-meeting-live-updates-squad-announcement-for-india-vs-sri-lanka-t20i-odi-series-ars24)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `India Squad Announcement Live: आज होगा भारतीय टीम का ऐलान, किसे मिलेगा मौका? - Navbharat Live`,
+    summary_hi: `IND vs SL Squad Announcement Live: श्रीलंका के खिलाफ वनडे और टी-20 सीरीज के लिए भारतीय टीम का ऐलान कर दिया गया है। भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) ने दोनों फॉर्मेट के लिए अलग-अलग टीम चुनी है। शुभमन गिल वनडे टीम की कप्तानी करेंगे, जबकि क`,
+    content_hi: `IND vs SL Squad Announcement Live: श्रीलंका के खिलाफ वनडे और टी-20 सीरीज के लिए भारतीय टीम का ऐलान कर दिया गया है। भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) ने दोनों फॉर्मेट के लिए अलग-अलग टीम चुनी है। शुभमन गिल वनडे टीम की कप्तानी करेंगे, जबकि केएल राहुल को उपकप्तान बनाया गया है। वहीं, टी-20 टीम की कमान श्रेयस अय्यर को सौंपी गई है और तिलक वर्मा उपकप्तान होंगे।टीम  किन खिलाड़ियों को मिला मौका और किनकी हुई छुट्टी, जानें हर अपडेट....भारतीय वनडे टीम में तेज गेंदबाज जसप्रीत बुमराह की वापसी हुई है।
+
+मोहम्मद सिराज भी टीम का हिस्सा बने हैं। बुमराह और सिराज के साथ वनडे सीरीज में गुरनूर बरार और अर्शदीप सिंह भारत के अन्य तेज गेंदबाज होंगे।.विराट कोहली ने श्रीलंका के खिलाफ 56 मुकाबले खेले हैं, जिसकी 54 पारियों में उन्होंने 60.27 के औसत और 93.68 की स्ट्राइक रेट के साथ उन्होंने 2652 रन बनाए हैं.
+
+कोहली ने श्रीलंका के खिलाफ 10 शतक और 12 अर्धशतक जड़े हैं।.श्रीलंका के खिलाफ वनडे सीरीज में केएल राहुल को भारत का उपकप्तान बनाया जा सकता है। श्रेयस अय्यर की जगह ईशान किशन को टीम में शामिल किया जा सकता है। यदि ऐसा होता है, तो केएल राहुल को उपकप्तानी सौंपी जा सकती है।.भारत के प्रमुख ऑलराउंडर हार्दिक पांड्या पिछले नौ महीनों से अंतरराष्ट्रीय क्रिकेट से दूर हैं।
+
+उन्होंने आखिरी बार 8 मार्च 2026 को अहमदाबाद में न्यूजीलैंड के खिलाफ T20 वर्ल्ड कप फाइनल में भारत का प्रतिनिधित्व किया था। आईपीएल के बाद से उन्होंने कोई प्रतिस्पर्धी क्रिकेट नहीं खेला है। चयनकर्ता हार्दिक पांड्या से जुड़ी ताजा जानकारी भी साझा कर सकते हैं।.न्यूजीलैंड में खराब प्रदर्शन के चलते भारतीय T20I टीम में भुवनेश्वर कुमार की स्थिति को लेकर संशय बना हुआ है।
+
+भुवनेश्वर कुमार ने न्यूजीलैंड में खेले गए चार मैचों में 180 रन दिए और केवल एक ही विकेट लिया।.मयंक यादव चोट के चलते श्रीलंका सीरीज में हिस्सा नहीं ले पाएंगे। उन्हें संभवतः मांसपेशी फटने की समस्या है, जिसके लिए सर्जरी की आवश्यकता हो सकती है। वहीं, नितीश कुमार रेड्डी को श्रीलंका के खिलाफ वनडे सीरीज में शामिल करने के बजाय आगामी विजय हजारे ट्रॉफी में आंध्र का प्रतिनिधित्व करने के लिए रिलीज किया जा सकता है।.भारत और श्रीलंका के बीच वनडे सीरीज 13 दिसंबर से शुरू होगी।
+
+इस दौरान रोहित शर्मा और विराट कोहली पर सभी की निगाहें होंगी। दोनों खिलाड़ी अब केवल वनडे खेलते नजर आएंगे, क्योंकि उन्होंने टेस्ट और टी20 खेलना छोड़ दिया है। न्यूजीलैंड सीरीज के बाद अब वे श्रीलंका के खिलाफ खेलते दिखेंगे।.बॉर्डर-गावस्कर ट्रॉफी को ध्यान में रखते हुए जसप्रीत बुमराह को आराम दिया जा सकता है।
+
+मोहम्मद सिराज की स्थिति भी स्पष्ट नहीं है। हालांकि, भारत के पास कई विकल्प उपलब्ध हैं। अर्शदीप सिंह बाएं हाथ के तेज गेंदबाज के रूप में विकल्प प्रदान करते हैं, जबकि गुरनूर बराड़, प्रसिद्ध कृष्णा और अंशुल कंबोज को 2027 विश्व कप के लिए तैयार किया जा रहा है। हर्षित राणा भी चयन की दौड़ में शामिल हो गए हैं।.13 दिसंबर: पहला वनडे, विशाखापत्तनम16 दिसंबर: दूसरा वनडे, बेंगलुरु19 दिसंबर: तीसरा वनडे, अहमदाबाद22 दिसंबर: पहला T20I, राजकोट24 दिसंबर: दूसरा T20I, कटक27 दिसंबर: तीसरा T20I, पुणे.मीडिया रिपोर्ट्स के मुताबिक प्रज्ञान ओझा की अगुवाई वाली चयन समिति आज शाम 5 बजे बैठक करेगी।
+
+इस मीटिंग में हार्दिक पांड्या की उपलब्धता, जसप्रीत बुमराह के वर्कलोड का प्रबंधन और वनडे टीम के मध्य क्रम और तेज गेंदबाजी आक्रमण पर मुख्य चर्चा हो सकती है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/sports/cricket/bcci-selection-committee-meeting-live-updates-squad-announcement-for-india-vs-sri-lanka-t20i-odi-series-ars24)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक India Squad Announcement Live: आज होगा भारतीय टीम का ऐलान, किसे मिलेगा मौका? - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 538,
+    title: `O Saathi Re' Series Review: Avinash Tiwary Almost Rescues An Overwrought Divorce Story - The Hollywood Reporter India`,
+    slug: `o-saathi-re-series-review-avinash-tiwary-almost-rescues-an-overwrought-2026`,
+    original_title: `O Saathi Re' Series Review: Avinash Tiwary Almost Rescues An Overwrought Divorce Story - The Hollywood Reporter India`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `7 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:20Z`,
+    updated_at: `2026-12-04T15:12:20Z`,
+    source_name: `The Hollywood Reporter India`,
+    source_url: `https://www.hollywoodreporterindia.com/reviews/streaming/o-saathi-re-series-review-avinash-tiwary-almost-rescues-an-overwrought-divorce-story-2`,
+    source_courtesy: `Source: The Hollywood Reporter India`,
+    image_url: `/images/articles/o-saathi-re-series-review-avinash-tiwary-almost-rescues-an-overwrought-2026.jpg`,
+    image_alt: `O Saathi Re' Series Review: Avinash Tiwary Almost Rescues An Overwrought Divorce Story - The Hollywood Reporter India`,
+    image_courtesy: `Image: The Hollywood Reporter India (External Source Attribution)`,
+    image_photographer: `The Hollywood Reporter India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Out beyond ideas of OTT algorithms and ambient viewing, there is a field. Imtiaz Ali’s O Saathi Re will meet you there — or at least try its darndest to. The six-episode series, directed by his brother Arif Ali (Lekar Hum Deewana Dil), is a`,
+    content: `Out beyond ideas of OTT algorithms and ambient viewing, there is a field. Imtiaz Ali’s O Saathi Re will meet you there — or at least try its darndest to. The six-episode series, directed by his brother Arif Ali (Lekar Hum Deewana Dil), is anything but box-able: a pretty marriage story about divorce, an ugly divorce story about marriage, a love story about adultery, a romantic drama about heartbreak, a coming-of-age drama about consequences, and a happily-ever-after where happiness is a myth.
+
+Complexity is its aesthetic: she cheats, he knows, she goes back and forth, everyone suffers.Somewhere in O Saathi Re, there are uncomfortable answers to the questions: What if Laila and Majnu actually ended up together and the madness turned inward? What if Tamasha was about a woman caught between convention and desire?
+
+What if Heer from Rockstar never fell sick? Somewhere in it, there’s a curious investigation of stories that see love as a bridge that cuts through caste and class barriers; stories that see marriage as a democratic dynamic; stories that romanticise inequality as the currency of passion.Somewhere in this show, there’s a pulpy love triangle where each heart struggles to confront the ‘joy’ of getting someone beyond their reach and social strata: Karan (Avinash Tiwary) can’t believe he’s with Roshni (Aditi Rao Hydari), who in turn can’t believe that she’s landed Pradyuman (Arjun Rampal).
+
+Somewhere in this, there’s a bloodless tale about a woman who frees herself from the shackles of a sheltered upbringing by blurring the lines between agency and rebellion; identity and belonging; living and reacting. Somewhere in it, there’s a narrative about a girl who’s sick of conforming to the images bestowed upon her by conservative parents and simping partners.
+
+Somewhere, there’s a film about an ‘interfaith’ marriage where faith is not religion or reciprocity, but conviction in a partner’s aura. But that’s the thing about O Saathi Re — all its endlessly fertile ideas remain somewhere, not everywhere..Interview | Arjun Rampal on 25 Years In The Movies, 'Satluj' Censorship And a Missing Shot from 'Dhurandhar: The Revenge'.The series upends all the rules and genres, but also upends itself in the process.
+
+It’s so busy excavating the big and complicated emotions that the simpler ones are fluffed. It operates in extremes: great scenes and corny moments, terrific acting and poor performances, intense feelings and annoyingly poetic voice-overs, fascinating themes and spoon-fed subtext.
+
+Suspense and moral ambiguity are its badges — you seldom know what a character will say, do or feel next. The textual tension is a character; it extends to the tinier details, too, like the sound of a vibrating phone (a covert ping) and GSM buzz ‘added’ to the Kishore Kumar-sung title track in the opening credits sequence.
+
+You can rarely expect desire, hope and trust to behave in a prescribed way..Take this scene, for example. Karan looks devastated once he discovers Roshni’s infidelity and her alibis. But he lets it happen, acting normal in the interim. As a viewer, you’re led to expect a couple of possibilities: either he’s twisted enough to enable some spice (read: cuckolding or threeways) in their literature-coded marriage, or he’s accumulating the rage of betrayal for that inevitable explosion.
+
+When he does catch her red-handed, though, even she is stunned by the purism of the hurt he chooses: Karan is disappointed not because she cheated, but because she sold herself short by pursuing a man — any man — who should be pursuing her. He cannot accept that the woman he worships has ‘lowered’ herself to the demands of a real-world affair; his bone of contention is that she’s traveling all the way to meet him when it should be the other way around.
+
+“Tu Roshni hai,” he chants, like a disenchanted devotee whose god has turned out to be human, like an obsessive cinephile whose favourite director resorts to mass storytelling. Do better, he begs, almost as if she’s shattered the illusion of the social chasm that he often leans on to justify his own inadequacies.
+
+He felt so fortunate to be with her that his reality was dismantled by the dream he lived. And now he’s woken up.This is the core premise, and it’s undeniably seductive: the husband wants to help the wife ‘thrive’ at any cost. He insists he was never enough. This is also a scene in which Avinash Tiwary recaptures the magic of Laila Majnu after years: the sickness on his face, the tonal inflections, the withering physicality, the intuitive understanding of a self-tortured Imtiaz Ali hero.
+
+It’s such a flesh-and-blood moment that the rest of the series is impaled on the anticipation it generates. The Sufi-core artifice makes most episodes look like life stranded between fantasy and truth. The concept of love getting enslaved by our rose-tinted perceptions of it is ambitious in theory, yet the filmmaking doesn’t quite know where to go with it and how to dress it up.
+
+It happened a bit with She, too, the Ali-created series whose body was defeated by the promise of the one-liner (a female constable goes undercover only to experience a sexual awakening)..‘Yeh Prem Mol Liya’ Movie Review: Sooraj Barjatya's Drama is Torn Between Tradition and Progression.One of the main problems in O Saathi Re is the writing and portrayal of Roshni.
+
+She appears to be a fetishised version of a porcelain-doll-like figure whose beauty almost insulates her from moral scrutiny; a girl liberating herself from the very fiction that mythologises women like her. But she unfolds like the figment of a Rumi-reading and porn-watching teenager.
+
+The point of the character is that she resents her own performance in the roles that society imposes on her. So it’s ironic that she sounds like she’s role-playing every time she follows her own impulses. Dialogue like “Main ek ideal ladki hu, yaar (I’m an ideal girl, yaar)” and “I’m a good girl, ask anyone, let’s break up!” when she arrives at Pradyuman’s doorstep is not natural; it is essentially how men eroticise married women who derive pleasure from being ‘disarmed’ by bad decisions.The male-gaze-ish lines aren’t surprising, but Aditi Rao Hydari is a Rockstar-and-Jab-Harry-Met-Sejal-sized misfit.
+
+There’s a massive dissonance between the old-world fragility she exudes and the messy mysticism that Roshni is supposed to have. It’s one thing to sell uncertainty as a character, but it’s another when the series itself is uncertain of her spell. If the intent is to stage a woman so desperate to not be romanticised that causing pain becomes a selfhood, then the intent remains on paper.I’m all for Arjun Rampal as the sinful heir who draws Roshni (“light”) with his drawling 50-Shades-of-Grey-esque presence, but again, Pradyuman often looks like he’s modeling for a fashion label called Nonchalant, a sexy-voice-artist advert, and a boutique cigarette brand at once.
+
+At some point, Pradyuman demystifies himself in words during a casual chat; he spells out his wonder about Roshni like a privileged townie exoticising a virginal Andheri connection (think Taal’s Akshaye Khanna besotted with mountain belle Aishwarya Rai). The suave millionaire assumes he’s in control, but he’s getting pulled into a marriage that invites death to feel alive.
+
+He’s given this scene so that we understand him, and recognise that each of them are protagonists of stories that have collided. But it undermines the show’s relationship with an audience that’s wired to judge them through the lens of right and wrong..Exclusive | Imtiaz Ali on 'O Saathi Re,' Divorce and Heartbreaks: 'Staying in Love is Not Dramatic Enough'.There are other treatment issues, like the framing device of Karan and Roshni ‘discussing’ their breakup in flashbacks during their divorce proceedings on a court bench.
+
+Or the characters’ thoughts serving as slam-poetry-like voiceovers (I’ve mentioned this before, but it’s a waste of rhyme). Or people conversing with each other in lyrics that are usually mentioned as script notes. Or Roshni’s determination to be someone impossible to empathise with.
+
+Amidst all the rubble of what could have been, there is the concrete foundation of what is: Tiwary as Karan, a lover who can no longer afford to be held hostage by luck. If the other two are aesthetics disguised as humans, he’s a human resisting the semantics of soulmates. The scenery-chewing performance reframes a romance that books are written about into a companionship that unwrites memories.
+
+It’s only when he’s on screen that the spiritual chaos of O Saathi Re acquires meaning. Given the masculinity infecting Indian cinema today, imagine playing a man so grateful that the DNA of attachment is altered. Imagine loving as an adoring audience, not an equal participant. Imagine putting the “less” in selfless.
+
+And imagine waiting in a field where nobody — not even the story you’re in — meets you.
+
+---
+
+**Original Source:** [The Hollywood Reporter India](https://www.hollywoodreporterindia.com/reviews/streaming/o-saathi-re-series-review-avinash-tiwary-almost-rescues-an-overwrought-divorce-story-2)`,
+    title_en: `O Saathi Re' Series Review: Avinash Tiwary Almost Rescues An Overwrought Divorce Story - The Hollywood Reporter India`,
+    summary_en: `Out beyond ideas of OTT algorithms and ambient viewing, there is a field. Imtiaz Ali’s O Saathi Re will meet you there — or at least try its darndest to. The six-episode series, directed by his brother Arif Ali (Lekar Hum Deewana Dil), is a`,
+    content_en: `Out beyond ideas of OTT algorithms and ambient viewing, there is a field. Imtiaz Ali’s O Saathi Re will meet you there — or at least try its darndest to. The six-episode series, directed by his brother Arif Ali (Lekar Hum Deewana Dil), is anything but box-able: a pretty marriage story about divorce, an ugly divorce story about marriage, a love story about adultery, a romantic drama about heartbreak, a coming-of-age drama about consequences, and a happily-ever-after where happiness is a myth.
+
+Complexity is its aesthetic: she cheats, he knows, she goes back and forth, everyone suffers.Somewhere in O Saathi Re, there are uncomfortable answers to the questions: What if Laila and Majnu actually ended up together and the madness turned inward? What if Tamasha was about a woman caught between convention and desire?
+
+What if Heer from Rockstar never fell sick? Somewhere in it, there’s a curious investigation of stories that see love as a bridge that cuts through caste and class barriers; stories that see marriage as a democratic dynamic; stories that romanticise inequality as the currency of passion.Somewhere in this show, there’s a pulpy love triangle where each heart struggles to confront the ‘joy’ of getting someone beyond their reach and social strata: Karan (Avinash Tiwary) can’t believe he’s with Roshni (Aditi Rao Hydari), who in turn can’t believe that she’s landed Pradyuman (Arjun Rampal).
+
+Somewhere in this, there’s a bloodless tale about a woman who frees herself from the shackles of a sheltered upbringing by blurring the lines between agency and rebellion; identity and belonging; living and reacting. Somewhere in it, there’s a narrative about a girl who’s sick of conforming to the images bestowed upon her by conservative parents and simping partners.
+
+Somewhere, there’s a film about an ‘interfaith’ marriage where faith is not religion or reciprocity, but conviction in a partner’s aura. But that’s the thing about O Saathi Re — all its endlessly fertile ideas remain somewhere, not everywhere..Interview | Arjun Rampal on 25 Years In The Movies, 'Satluj' Censorship And a Missing Shot from 'Dhurandhar: The Revenge'.The series upends all the rules and genres, but also upends itself in the process.
+
+It’s so busy excavating the big and complicated emotions that the simpler ones are fluffed. It operates in extremes: great scenes and corny moments, terrific acting and poor performances, intense feelings and annoyingly poetic voice-overs, fascinating themes and spoon-fed subtext.
+
+Suspense and moral ambiguity are its badges — you seldom know what a character will say, do or feel next. The textual tension is a character; it extends to the tinier details, too, like the sound of a vibrating phone (a covert ping) and GSM buzz ‘added’ to the Kishore Kumar-sung title track in the opening credits sequence.
+
+You can rarely expect desire, hope and trust to behave in a prescribed way..Take this scene, for example. Karan looks devastated once he discovers Roshni’s infidelity and her alibis. But he lets it happen, acting normal in the interim. As a viewer, you’re led to expect a couple of possibilities: either he’s twisted enough to enable some spice (read: cuckolding or threeways) in their literature-coded marriage, or he’s accumulating the rage of betrayal for that inevitable explosion.
+
+When he does catch her red-handed, though, even she is stunned by the purism of the hurt he chooses: Karan is disappointed not because she cheated, but because she sold herself short by pursuing a man — any man — who should be pursuing her. He cannot accept that the woman he worships has ‘lowered’ herself to the demands of a real-world affair; his bone of contention is that she’s traveling all the way to meet him when it should be the other way around.
+
+“Tu Roshni hai,” he chants, like a disenchanted devotee whose god has turned out to be human, like an obsessive cinephile whose favourite director resorts to mass storytelling. Do better, he begs, almost as if she’s shattered the illusion of the social chasm that he often leans on to justify his own inadequacies.
+
+He felt so fortunate to be with her that his reality was dismantled by the dream he lived. And now he’s woken up.This is the core premise, and it’s undeniably seductive: the husband wants to help the wife ‘thrive’ at any cost. He insists he was never enough. This is also a scene in which Avinash Tiwary recaptures the magic of Laila Majnu after years: the sickness on his face, the tonal inflections, the withering physicality, the intuitive understanding of a self-tortured Imtiaz Ali hero.
+
+It’s such a flesh-and-blood moment that the rest of the series is impaled on the anticipation it generates. The Sufi-core artifice makes most episodes look like life stranded between fantasy and truth. The concept of love getting enslaved by our rose-tinted perceptions of it is ambitious in theory, yet the filmmaking doesn’t quite know where to go with it and how to dress it up.
+
+It happened a bit with She, too, the Ali-created series whose body was defeated by the promise of the one-liner (a female constable goes undercover only to experience a sexual awakening)..‘Yeh Prem Mol Liya’ Movie Review: Sooraj Barjatya's Drama is Torn Between Tradition and Progression.One of the main problems in O Saathi Re is the writing and portrayal of Roshni.
+
+She appears to be a fetishised version of a porcelain-doll-like figure whose beauty almost insulates her from moral scrutiny; a girl liberating herself from the very fiction that mythologises women like her. But she unfolds like the figment of a Rumi-reading and porn-watching teenager.
+
+The point of the character is that she resents her own performance in the roles that society imposes on her. So it’s ironic that she sounds like she’s role-playing every time she follows her own impulses. Dialogue like “Main ek ideal ladki hu, yaar (I’m an ideal girl, yaar)” and “I’m a good girl, ask anyone, let’s break up!” when she arrives at Pradyuman’s doorstep is not natural; it is essentially how men eroticise married women who derive pleasure from being ‘disarmed’ by bad decisions.The male-gaze-ish lines aren’t surprising, but Aditi Rao Hydari is a Rockstar-and-Jab-Harry-Met-Sejal-sized misfit.
+
+There’s a massive dissonance between the old-world fragility she exudes and the messy mysticism that Roshni is supposed to have. It’s one thing to sell uncertainty as a character, but it’s another when the series itself is uncertain of her spell. If the intent is to stage a woman so desperate to not be romanticised that causing pain becomes a selfhood, then the intent remains on paper.I’m all for Arjun Rampal as the sinful heir who draws Roshni (“light”) with his drawling 50-Shades-of-Grey-esque presence, but again, Pradyuman often looks like he’s modeling for a fashion label called Nonchalant, a sexy-voice-artist advert, and a boutique cigarette brand at once.
+
+At some point, Pradyuman demystifies himself in words during a casual chat; he spells out his wonder about Roshni like a privileged townie exoticising a virginal Andheri connection (think Taal’s Akshaye Khanna besotted with mountain belle Aishwarya Rai). The suave millionaire assumes he’s in control, but he’s getting pulled into a marriage that invites death to feel alive.
+
+He’s given this scene so that we understand him, and recognise that each of them are protagonists of stories that have collided. But it undermines the show’s relationship with an audience that’s wired to judge them through the lens of right and wrong..Exclusive | Imtiaz Ali on 'O Saathi Re,' Divorce and Heartbreaks: 'Staying in Love is Not Dramatic Enough'.There are other treatment issues, like the framing device of Karan and Roshni ‘discussing’ their breakup in flashbacks during their divorce proceedings on a court bench.
+
+Or the characters’ thoughts serving as slam-poetry-like voiceovers (I’ve mentioned this before, but it’s a waste of rhyme). Or people conversing with each other in lyrics that are usually mentioned as script notes. Or Roshni’s determination to be someone impossible to empathise with.
+
+Amidst all the rubble of what could have been, there is the concrete foundation of what is: Tiwary as Karan, a lover who can no longer afford to be held hostage by luck. If the other two are aesthetics disguised as humans, he’s a human resisting the semantics of soulmates. The scenery-chewing performance reframes a romance that books are written about into a companionship that unwrites memories.
+
+It’s only when he’s on screen that the spiritual chaos of O Saathi Re acquires meaning. Given the masculinity infecting Indian cinema today, imagine playing a man so grateful that the DNA of attachment is altered. Imagine loving as an adoring audience, not an equal participant. Imagine putting the “less” in selfless.
+
+And imagine waiting in a field where nobody — not even the story you’re in — meets you.
+
+---
+
+**Original Source:** [The Hollywood Reporter India](https://www.hollywoodreporterindia.com/reviews/streaming/o-saathi-re-series-review-avinash-tiwary-almost-rescues-an-overwrought-divorce-story-2)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hollywood Reporter India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for O Saathi Re' Series Review: Avinash Tiwary Almost Rescues An Overwrought Divorce Story - The Hollywood Reporter India.`,
+    primary_source: `The Hollywood Reporter India`,
+  },
+  {
+    id: 539,
+    title: `Eetha Movie Screening: ईठा में छाईं श्रद्धा कपूर, बहन का काम देख छलके भाई के आंसू, एक्ट्रेस ने संभाला, Video - AajTak`,
+    slug: `eetha-movie-screening-video-aajtak-2026`,
+    original_title: `Eetha Movie Screening: ईठा में छाईं श्रद्धा कपूर, बहन का काम देख छलके भाई के आंसू, एक्ट्रेस ने संभाला, Video - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:25Z`,
+    updated_at: `2026-12-04T15:12:25Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/shraddha-kapoor-wipes-brother-siddhanth-kapoor-tears-after-watching-eetha-viral-video-tmovj-dskc-2714144-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1291f02a6dc-siddhanth-kapoor-emotional-reaction-after-watching-eetha-041158645.jpg`,
+    image_alt: `Eetha Movie Screening: ईठा में छाईं श्रद्धा कपूर, बहन का काम देख छलके भाई के आंसू, एक्ट्रेस ने संभाला, Video - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `श्रद्धा कपूर की मूवी ईठा सिनेमाघरों में लग चुकी है. इसकी स्टोरी महाराष्ट्र की तमाशा क्वीन विठाबाई नारायणगांवकर से प्रेरित बताई गई. आज ये देशभर में हर जगह रिलीज हो गई है, मगर बीते दिन महाराष्ट्र में फिल्म की स्पेशल स्क्रीनिंग रखी गई थी जहां `,
+    content: `श्रद्धा कपूर की मूवी ईठा सिनेमाघरों में लग चुकी है. इसकी स्टोरी महाराष्ट्र की तमाशा क्वीन विठाबाई नारायणगांवकर से प्रेरित बताई गई. आज ये देशभर में हर जगह रिलीज हो गई है, मगर बीते दिन महाराष्ट्र में फिल्म की स्पेशल स्क्रीनिंग रखी गई थी जहां ऑडियंस भी पहुंची. उन्होंने श्रद्धा और फिल्म की स्टारकास्ट संग ईठा को देखा.
+
+और पढ़ेंफिल्म ईठा को लेकर सोशल मीडिया पर ज्यादातर पॉजिटिव रिएक्शन देखने मिले हैं. हालांकि सबसे पॉजिटिव रिएक्शन श्रद्धा के भाई सिद्धांत कपूर की ओर से सामने आया है. कल ईठा की स्क्रीनिंग में वो भी अपनी बहन संग मौजूद थे. फिल्म देखकर सिद्धांत को कैसा लगा, इसकी भी एक झलक दिखी. बहन का काम देखकर रोए सिद्धांत कपूरश्रद्धा कपूर और सिद्धांत कपूर का एक वीडियो सोशल मीडिया पर इस समय तेजी से वायरल है, जिसमें सिद्धांत अपनी बहन को गले लगाकर रो रहे हैं.
+
+वो श्रद्धा की परफॉर्मेंस देखकर इतने इंप्रेस हुए कि अपने इमोशन्स पर काबू नहीं पा सके. अपनी बहन को स्क्रीन पर छाते हुए देखकर सिद्धांत कपूर को काफी गर्व महसूस हुआ. उनकी खुशी के आंसुओं को श्रद्धा ने भी अपने हाथों से पोछा. सिद्धांत इसके बाद रणदीप हुड्डा को भी गले लगाने पहुंचे. उनके चेहरे पर फिल्म देखने के बाद काफी खुशी नजर आई.
+
+Advertisement        The way Siddhanth couldn&#039;t hold back his emotions. He&#039;s genuinely so proud of his sister. This bond is too precious🧿❤ #ShraddhaKapoor #Eetha #Eethaondec4th https://t.co/IjVZUGFotG— ᥫ᭡ 𝙍𝙖𝙮𝙖 (@prettyyylilac) December 4, 2026ईठा की रिलीज के बाद, सिद्धांत कपूर ने अपनी बहन श्रद्धा की तारीफ में भी कुछ बातें लिखीं.
+
+अपने बचपन की फोटो शेयर करते हुए एक्टर ने लिखा- 3 दिसंबर का दिन मेरी जिंदगी के सबसे खास दिनों में से एक रहेगा. इस दिन मैंने अपनी छोटी बहन को ऐसी शानदार परफॉर्मेंस देते देखा, जिसने मुझे पूरी तरह हैरान कर दिया. मैं आज तक किसी चीज को देखकर इस तरह नहीं रोया. खुशी हो, दुख हो या कोई और एहसास, मैंने पहले कभी किसी परफॉर्मेंस को देखकर इतनी भावनाएं महसूस नहीं कीं.
+
+तुम्हें सलाम क्वीन! मुझे तुम्हारा भाई होने पर गर्व है. View this post on Instagram           A post shared by Siddhanth Kapoor (@siddhanthkapoor)बात करें फिल्म ईठा की, तो इसे छावा बनाने वाले लक्ष्मण उतेकर ने डायरेक्ट किया है. श्रद्धा कपूर, रणदीप हुड्डा के अलावा इसमें सिद्धार्थ जाधव, मोहम्मद जीशान आयुब, अक्षरा सिंह जैसे जाने-माने कलाकार भी हैं.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/shraddha-kapoor-wipes-brother-siddhanth-kapoor-tears-after-watching-eetha-viral-video-tmovj-dskc-2714144-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Eetha Movie Screening: ईठा में छाईं श्रद्धा कपूर, बहन का काम देख छलके भाई के आंसू, एक्ट्रेस ने संभाला, Video - AajTak`,
+    summary_hi: `श्रद्धा कपूर की मूवी ईठा सिनेमाघरों में लग चुकी है. इसकी स्टोरी महाराष्ट्र की तमाशा क्वीन विठाबाई नारायणगांवकर से प्रेरित बताई गई. आज ये देशभर में हर जगह रिलीज हो गई है, मगर बीते दिन महाराष्ट्र में फिल्म की स्पेशल स्क्रीनिंग रखी गई थी जहां `,
+    content_hi: `श्रद्धा कपूर की मूवी ईठा सिनेमाघरों में लग चुकी है. इसकी स्टोरी महाराष्ट्र की तमाशा क्वीन विठाबाई नारायणगांवकर से प्रेरित बताई गई. आज ये देशभर में हर जगह रिलीज हो गई है, मगर बीते दिन महाराष्ट्र में फिल्म की स्पेशल स्क्रीनिंग रखी गई थी जहां ऑडियंस भी पहुंची. उन्होंने श्रद्धा और फिल्म की स्टारकास्ट संग ईठा को देखा.
+
+और पढ़ेंफिल्म ईठा को लेकर सोशल मीडिया पर ज्यादातर पॉजिटिव रिएक्शन देखने मिले हैं. हालांकि सबसे पॉजिटिव रिएक्शन श्रद्धा के भाई सिद्धांत कपूर की ओर से सामने आया है. कल ईठा की स्क्रीनिंग में वो भी अपनी बहन संग मौजूद थे. फिल्म देखकर सिद्धांत को कैसा लगा, इसकी भी एक झलक दिखी. बहन का काम देखकर रोए सिद्धांत कपूरश्रद्धा कपूर और सिद्धांत कपूर का एक वीडियो सोशल मीडिया पर इस समय तेजी से वायरल है, जिसमें सिद्धांत अपनी बहन को गले लगाकर रो रहे हैं.
+
+वो श्रद्धा की परफॉर्मेंस देखकर इतने इंप्रेस हुए कि अपने इमोशन्स पर काबू नहीं पा सके. अपनी बहन को स्क्रीन पर छाते हुए देखकर सिद्धांत कपूर को काफी गर्व महसूस हुआ. उनकी खुशी के आंसुओं को श्रद्धा ने भी अपने हाथों से पोछा. सिद्धांत इसके बाद रणदीप हुड्डा को भी गले लगाने पहुंचे. उनके चेहरे पर फिल्म देखने के बाद काफी खुशी नजर आई.
+
+Advertisement        The way Siddhanth couldn&#039;t hold back his emotions. He&#039;s genuinely so proud of his sister. This bond is too precious🧿❤ #ShraddhaKapoor #Eetha #Eethaondec4th https://t.co/IjVZUGFotG— ᥫ᭡ 𝙍𝙖𝙮𝙖 (@prettyyylilac) December 4, 2026ईठा की रिलीज के बाद, सिद्धांत कपूर ने अपनी बहन श्रद्धा की तारीफ में भी कुछ बातें लिखीं.
+
+अपने बचपन की फोटो शेयर करते हुए एक्टर ने लिखा- 3 दिसंबर का दिन मेरी जिंदगी के सबसे खास दिनों में से एक रहेगा. इस दिन मैंने अपनी छोटी बहन को ऐसी शानदार परफॉर्मेंस देते देखा, जिसने मुझे पूरी तरह हैरान कर दिया. मैं आज तक किसी चीज को देखकर इस तरह नहीं रोया. खुशी हो, दुख हो या कोई और एहसास, मैंने पहले कभी किसी परफॉर्मेंस को देखकर इतनी भावनाएं महसूस नहीं कीं.
+
+तुम्हें सलाम क्वीन! मुझे तुम्हारा भाई होने पर गर्व है. View this post on Instagram           A post shared by Siddhanth Kapoor (@siddhanthkapoor)बात करें फिल्म ईठा की, तो इसे छावा बनाने वाले लक्ष्मण उतेकर ने डायरेक्ट किया है. श्रद्धा कपूर, रणदीप हुड्डा के अलावा इसमें सिद्धार्थ जाधव, मोहम्मद जीशान आयुब, अक्षरा सिंह जैसे जाने-माने कलाकार भी हैं.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/shraddha-kapoor-wipes-brother-siddhanth-kapoor-tears-after-watching-eetha-viral-video-tmovj-dskc-2714144-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Eetha Movie Screening: ईठा में छाईं श्रद्धा कपूर, बहन का काम देख छलके भाई के आंसू, एक्ट्रेस ने संभाला, Video - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 540,
+    title: `Discovery India premieres ‘Itihasa: Ramayana…’ with Tharoor Dec 7 - Indian Broadcasting World`,
+    slug: `discovery-india-premieres-itihasa-ramayana-with-tharoor-dec-7-indian-b-2026`,
+    original_title: `Discovery India premieres ‘Itihasa: Ramayana…’ with Tharoor Dec 7 - Indian Broadcasting World`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:31Z`,
+    updated_at: `2026-12-04T15:12:31Z`,
+    source_name: `Indian Broadcasting World`,
+    source_url: `https://www.indianbroadcastingworld.com/discovery-india-premieres-itiha/`,
+    source_courtesy: `Source: Indian Broadcasting World`,
+    image_url: `/images/articles/discovery-india-premieres-itihasa-ramayana-with-tharoor-dec-7-indian-b-2026.png`,
+    image_alt: `Discovery India premieres ‘Itihasa: Ramayana…’ with Tharoor Dec 7 - Indian Broadcasting World`,
+    image_courtesy: `Image: Indian Broadcasting World (External Source Attribution)`,
+    image_photographer: `Indian Broadcasting World`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Discovery India premieres ‘Itihasa: Ramayana…’ with Tharoor Dec 7 Indian Broadcasting World`,
+    content: `### Discovery India premieres ‘Itihasa: Ramayana…’ with Tharoor Dec 7
+
+New Delhi, 03 Dec 2026, By IBW Team
+
+Discovery India is set to premiere ‘ Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ on December 7, bringing a global perspective to the Ramayana through a four-part documentary series exploring how the epic has travelled across cultures and evolved through centuries.
+
+Hosted by historian, bestselling author and parliamentarian Dr. Shashi Tharoor, the series will premiere at 9 pm on Discovery and discovery+.
+
+The docuseries traces the Ramayana’s journey from its origins in India to Sri Lanka and Southeast Asia, examining the different interpretations and traditions that have shaped its legacy across borders. It will release one episode every week and will be available in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.
+
+The series also marks Dr. Tharoor’s first appearance as the host of a Ramayana-focused docuseries. Speaking about the project, he said the epic’s journey across countries and cultures has been particularly fascinating, as different societies have embraced its stories and adapted them to their own traditions. He expressed hope that the series would encourage audiences to rediscover the Ramayana and its global cultural legacy.
+
+Sai Abishek, Head of Factual Entertainment, Lifestyle & Kids, South Asia, Skydance, said the series reflects Discovery’s focus on factual storytelling rooted in India but relevant to audiences worldwide. He noted that the Ramayana’s journey across Asia offers an opportunity to explore the wider cultural influence of Indian storytelling.
+
+Structured across four episodes, the series focuses on four central characters – Rama, Sita, Hanuman and Ravana – examining how their identities and portrayals differ across regions. It begins with their familiar representations in India before exploring the ways in which other cultures have interpreted their stories.
+
+Rama, revered in India for his ideals of duty and righteous rule, is portrayed as Preah Ream, a compassionate Bodhisattva in Cambodia, while Thailand’s Phra Ram represents the ideals of kingship. Sita, remembered for her strength and perseverance in India, appears as a fearless warrior in Indonesia and as a woman who determines her own destiny in Cambodia.
+
+Hanuman, traditionally celebrated for his devotion and service to Rama, takes on the characteristics of a fearless general and resourceful hero in Thailand. Ravana, widely recognised as the principal antagonist in Indian interpretations, is explored through different cultural perspectives, including that of a learned ruler in Sri Lanka and a tragic patriarch in Cambodia.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, the series combines historical insights with immersive visuals of landscapes, ancient temple art and living cultural traditions. It features perspectives from historians, scholars and cultural practitioners across India, Sri Lanka, Cambodia, Indonesia and the Philippines, offering insights into the historical and cultural influences behind the epic’s varied interpretations.
+
+‘Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ is the first title under Discovery’s Itihasa franchise, which aims to bring culturally significant stories to audiences through factual storytelling. The launch will be supported by a multi-platform campaign across television, digital and social media, along with on-ground activations highlighting the Ramayana’s journey across cultures. Dr. Tharoor will also anchor the social media campaign to encourage audience conversations around the series.
+
+The four-part docuseries premieres on December 7, 2026, at 9 pm on Discovery and discovery+.
+
+---
+
+**Original Source:** [Indian Broadcasting World](https://www.indianbroadcastingworld.com/discovery-india-premieres-itiha/)`,
+    title_en: `Discovery India premieres ‘Itihasa: Ramayana…’ with Tharoor Dec 7 - Indian Broadcasting World`,
+    summary_en: `Discovery India premieres ‘Itihasa: Ramayana…’ with Tharoor Dec 7 Indian Broadcasting World`,
+    content_en: `### Discovery India premieres ‘Itihasa: Ramayana…’ with Tharoor Dec 7
+
+New Delhi, 03 Dec 2026, By IBW Team
+
+Discovery India is set to premiere ‘ Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ on December 7, bringing a global perspective to the Ramayana through a four-part documentary series exploring how the epic has travelled across cultures and evolved through centuries.
+
+Hosted by historian, bestselling author and parliamentarian Dr. Shashi Tharoor, the series will premiere at 9 pm on Discovery and discovery+.
+
+The docuseries traces the Ramayana’s journey from its origins in India to Sri Lanka and Southeast Asia, examining the different interpretations and traditions that have shaped its legacy across borders. It will release one episode every week and will be available in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.
+
+The series also marks Dr. Tharoor’s first appearance as the host of a Ramayana-focused docuseries. Speaking about the project, he said the epic’s journey across countries and cultures has been particularly fascinating, as different societies have embraced its stories and adapted them to their own traditions. He expressed hope that the series would encourage audiences to rediscover the Ramayana and its global cultural legacy.
+
+Sai Abishek, Head of Factual Entertainment, Lifestyle & Kids, South Asia, Skydance, said the series reflects Discovery’s focus on factual storytelling rooted in India but relevant to audiences worldwide. He noted that the Ramayana’s journey across Asia offers an opportunity to explore the wider cultural influence of Indian storytelling.
+
+Structured across four episodes, the series focuses on four central characters – Rama, Sita, Hanuman and Ravana – examining how their identities and portrayals differ across regions. It begins with their familiar representations in India before exploring the ways in which other cultures have interpreted their stories.
+
+Rama, revered in India for his ideals of duty and righteous rule, is portrayed as Preah Ream, a compassionate Bodhisattva in Cambodia, while Thailand’s Phra Ram represents the ideals of kingship. Sita, remembered for her strength and perseverance in India, appears as a fearless warrior in Indonesia and as a woman who determines her own destiny in Cambodia.
+
+Hanuman, traditionally celebrated for his devotion and service to Rama, takes on the characteristics of a fearless general and resourceful hero in Thailand. Ravana, widely recognised as the principal antagonist in Indian interpretations, is explored through different cultural perspectives, including that of a learned ruler in Sri Lanka and a tragic patriarch in Cambodia.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, the series combines historical insights with immersive visuals of landscapes, ancient temple art and living cultural traditions. It features perspectives from historians, scholars and cultural practitioners across India, Sri Lanka, Cambodia, Indonesia and the Philippines, offering insights into the historical and cultural influences behind the epic’s varied interpretations.
+
+‘Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ is the first title under Discovery’s Itihasa franchise, which aims to bring culturally significant stories to audiences through factual storytelling. The launch will be supported by a multi-platform campaign across television, digital and social media, along with on-ground activations highlighting the Ramayana’s journey across cultures. Dr. Tharoor will also anchor the social media campaign to encourage audience conversations around the series.
+
+The four-part docuseries premieres on December 7, 2026, at 9 pm on Discovery and discovery+.
+
+---
+
+**Original Source:** [Indian Broadcasting World](https://www.indianbroadcastingworld.com/discovery-india-premieres-itiha/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Broadcasting World.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Discovery India premieres ‘Itihasa: Ramayana…’ with Tharoor Dec 7 - Indian Broadcasting World.`,
+    primary_source: `Indian Broadcasting World`,
+  },
+  {
+    id: 541,
+    title: `Live: सलमान खान की मातृभूमि से ज्यादा कमा रही श्रद्धा कपूर की ईठा, जानें 7 बजे तक - ABP News`,
+    slug: `live-7-abp-news-2026`,
+    original_title: `Live: सलमान खान की मातृभूमि से ज्यादा कमा रही श्रद्धा कपूर की ईठा, जानें 7 बजे तक - ABP News`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T15:12:36Z`,
+    updated_at: `2026-12-04T15:12:36Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/entertainment/bollywood/friday-box-office-live-updates-4-december-maatrubhumi-eetha-ramayana-part-1-collection-net-in-india-and-occupancy-3222924`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/live-7-abp-news-2026.webp`,
+    image_alt: `Live: सलमान खान की मातृभूमि से ज्यादा कमा रही श्रद्धा कपूर की ईठा, जानें 7 बजे तक - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `सिनेमाघरों में 4 दिसंबर, शुक्रवार को बॉलीवुड की दो बड़ी फिल्में रिलीज हुई हैं. इनमें से एक सलमान खान की मच अवेटेड वॉर ड्रामा'मातृभूमि: मे वॉर रेस्ट इन पीस' है और दूसरी श्रद्धा कपूर की बायोग्राफिकल ड्रामा 'ईठा' है. दोनों ही फिल्मों को लेकर फ`,
+    content: `सिनेमाघरों में 4 दिसंबर, शुक्रवार को बॉलीवुड की दो बड़ी फिल्में रिलीज हुई हैं. इनमें से एक सलमान खान की मच अवेटेड वॉर ड्रामा'मातृभूमि: मे वॉर रेस्ट इन पीस' है और दूसरी श्रद्धा कपूर की बायोग्राफिकल ड्रामा 'ईठा' है. दोनों ही फिल्मों को लेकर फैंस में काफी एक्साइटमेंट हैं. वहीं इन्हें सिनेमाघरों में पिछले एक महीने से धमाल मचा रही 'रामायण' से भी मुकाबला करना पड़ा है.
+
+ऐसे में जानते हैं कि फ्राइडे को ये फिल्में कितना कलेक्शन कर रही हैं और इनकी ऑक्यूपेंसी भी जानेंगे.&nbsp;
+'मातृभूमि' बॉक्स ऑफिस कलेक्शन डे 1 ( Maatrubhumi Box Office Live Updates Day 1)सलमान खान की 'मातृभूमि' काफी डिले के बाद फाइनली आज सिनेमाघरों में पहुंच चुकी है. फिल्म में सलमान खान के साथ चित्रांगदा सिंह सहित कई कलाकार हैं और इसे अपूर्व लखिया ने निर्देशित किया है.
+
+ये फिल्म एक वॉर ड्रामा है और इसे दर्शकों से शुरुआती ठीक रिस्पॉन्स मिल रहा है. इन सबके बीच इसकी ओपनिंग डे की कमाई की बात करें तो&nbsp;
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'मातृभूमि' ने रिलीज के पहले दिन 8.30 बजे तक 5.05 करोड़ की कमाई की है. मातृभूमि
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 1
+5.05 करोड़ रुपये (8.30 बजे तक)
+15.0%
+
+
+कुल कलेक्शन&nbsp;
+5.05 करोड़ रुपये
+&nbsp;
+
+
+
+ 'ईठा' बॉक्स ऑफिस कलेक्शन डे 1 ( Eetha Box Office Live Updates Day 1)श्रद्धा कपूर की 'ईठा' मशहूर लावणी और तमाशा कलाकार विठाबाई नारायणगांवकर की लाइफ पर बेस्ड है और इसे लक्ष्मण उटेकर ने निर्देशित किया है.
+
+फिल्म के अन्य कलाकारों में रणदीप हुड्डा, नाना पाटेकर सहित कई शामिल हैं. इसके ओपनिंग डे कलेक्शन की बात करें तो
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'ईठा' ने रिलीज के पहले दिन 8.30 बजे तक 4.60 करोड़ की कमाई की है. ईठा
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 1
+4.60 करोड़ रुपये (8.30 बजे तक)
+14.0%
+
+
+कुल कलेक्शन&nbsp;
+4.60 करोड़ रुपये
+&nbsp;
+
+
+
+'रामायण' बॉक्स ऑफिस कलेक्शन डे 30 (Ramayana Box Office Live Updates Day 30)रणबीर कपूर की 'रामायण' ने सिनेमाघरों में एक महीना पूरा कर लिया है और ये अब भी करोड़ों में ही कमा रही है हालांकि अब इसके कलेक्शन का ग्राफ नीचे गिर गया है.
+
+इसने रिलीज के 29वें दिन भी 4.50 करोड़ कमाए थे. वहीं 30वें दिन नई फिल्मों संग मुकाबले के बीच इसकी कमाई की बात करें तो
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'रामायण' ने रिलीज के 30वें दिन 8.30 बजे तक 2.02 करोड़ की कमाई की है. इसका भारत में 30 दिनों का नेट कलेक्शन अब 1,056.37 करोड़ रुपये हो गया है
+
+
+
+
+रामायण
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 30
+2.02 करोड़ रुपये (8.30 बजे तक)
+-
+
+
+कुल कलेक्शन&nbsp;
+1,056.37 करोड रुपये
+&nbsp;
+
+
+
+नोट:- ये आंकड़े सैकनिल्क से लिए गए हैं और रात 10.30 बजे के बाद ही फाइनल आंकड़े पता चल पाएंगे.&nbsp;
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/bollywood/friday-box-office-live-updates-4-december-maatrubhumi-eetha-ramayana-part-1-collection-net-in-india-and-occupancy-3222924)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Live: सलमान खान की मातृभूमि से ज्यादा कमा रही श्रद्धा कपूर की ईठा, जानें 7 बजे तक - ABP News`,
+    summary_hi: `सिनेमाघरों में 4 दिसंबर, शुक्रवार को बॉलीवुड की दो बड़ी फिल्में रिलीज हुई हैं. इनमें से एक सलमान खान की मच अवेटेड वॉर ड्रामा'मातृभूमि: मे वॉर रेस्ट इन पीस' है और दूसरी श्रद्धा कपूर की बायोग्राफिकल ड्रामा 'ईठा' है. दोनों ही फिल्मों को लेकर फ`,
+    content_hi: `सिनेमाघरों में 4 दिसंबर, शुक्रवार को बॉलीवुड की दो बड़ी फिल्में रिलीज हुई हैं. इनमें से एक सलमान खान की मच अवेटेड वॉर ड्रामा'मातृभूमि: मे वॉर रेस्ट इन पीस' है और दूसरी श्रद्धा कपूर की बायोग्राफिकल ड्रामा 'ईठा' है. दोनों ही फिल्मों को लेकर फैंस में काफी एक्साइटमेंट हैं. वहीं इन्हें सिनेमाघरों में पिछले एक महीने से धमाल मचा रही 'रामायण' से भी मुकाबला करना पड़ा है.
+
+ऐसे में जानते हैं कि फ्राइडे को ये फिल्में कितना कलेक्शन कर रही हैं और इनकी ऑक्यूपेंसी भी जानेंगे.&nbsp;
+'मातृभूमि' बॉक्स ऑफिस कलेक्शन डे 1 ( Maatrubhumi Box Office Live Updates Day 1)सलमान खान की 'मातृभूमि' काफी डिले के बाद फाइनली आज सिनेमाघरों में पहुंच चुकी है. फिल्म में सलमान खान के साथ चित्रांगदा सिंह सहित कई कलाकार हैं और इसे अपूर्व लखिया ने निर्देशित किया है.
+
+ये फिल्म एक वॉर ड्रामा है और इसे दर्शकों से शुरुआती ठीक रिस्पॉन्स मिल रहा है. इन सबके बीच इसकी ओपनिंग डे की कमाई की बात करें तो&nbsp;
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'मातृभूमि' ने रिलीज के पहले दिन 8.30 बजे तक 5.05 करोड़ की कमाई की है. मातृभूमि
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 1
+5.05 करोड़ रुपये (8.30 बजे तक)
+15.0%
+
+
+कुल कलेक्शन&nbsp;
+5.05 करोड़ रुपये
+&nbsp;
+
+
+
+ 'ईठा' बॉक्स ऑफिस कलेक्शन डे 1 ( Eetha Box Office Live Updates Day 1)श्रद्धा कपूर की 'ईठा' मशहूर लावणी और तमाशा कलाकार विठाबाई नारायणगांवकर की लाइफ पर बेस्ड है और इसे लक्ष्मण उटेकर ने निर्देशित किया है.
+
+फिल्म के अन्य कलाकारों में रणदीप हुड्डा, नाना पाटेकर सहित कई शामिल हैं. इसके ओपनिंग डे कलेक्शन की बात करें तो
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'ईठा' ने रिलीज के पहले दिन 8.30 बजे तक 4.60 करोड़ की कमाई की है. ईठा
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 1
+4.60 करोड़ रुपये (8.30 बजे तक)
+14.0%
+
+
+कुल कलेक्शन&nbsp;
+4.60 करोड़ रुपये
+&nbsp;
+
+
+
+'रामायण' बॉक्स ऑफिस कलेक्शन डे 30 (Ramayana Box Office Live Updates Day 30)रणबीर कपूर की 'रामायण' ने सिनेमाघरों में एक महीना पूरा कर लिया है और ये अब भी करोड़ों में ही कमा रही है हालांकि अब इसके कलेक्शन का ग्राफ नीचे गिर गया है.
+
+इसने रिलीज के 29वें दिन भी 4.50 करोड़ कमाए थे. वहीं 30वें दिन नई फिल्मों संग मुकाबले के बीच इसकी कमाई की बात करें तो
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'रामायण' ने रिलीज के 30वें दिन 8.30 बजे तक 2.02 करोड़ की कमाई की है. इसका भारत में 30 दिनों का नेट कलेक्शन अब 1,056.37 करोड़ रुपये हो गया है
+
+
+
+
+रामायण
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 30
+2.02 करोड़ रुपये (8.30 बजे तक)
+-
+
+
+कुल कलेक्शन&nbsp;
+1,056.37 करोड रुपये
+&nbsp;
+
+
+
+नोट:- ये आंकड़े सैकनिल्क से लिए गए हैं और रात 10.30 बजे के बाद ही फाइनल आंकड़े पता चल पाएंगे.&nbsp;
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/bollywood/friday-box-office-live-updates-4-december-maatrubhumi-eetha-ramayana-part-1-collection-net-in-india-and-occupancy-3222924)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Live: सलमान खान की मातृभूमि से ज्यादा कमा रही श्रद्धा कपूर की ईठा, जानें 7 बजे तक - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+{
     id: 524,
     title: `Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up`,
     slug: `nissanka-hasaranga-return-for-odis-against-india-uncapped-dinusha-2026`,
