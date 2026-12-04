@@ -46,7 +46,2127 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 524,
+    title: `Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up`,
+    slug: `nissanka-hasaranga-return-for-odis-against-india-uncapped-dinusha-2026`,
+    original_title: `Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:49Z`,
+    updated_at: `2026-12-04T06:15:49Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565569.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `While Nissanka has been picked in the T20I squad as well, Hasaranga has been left out`,
+    content: `While Nissanka has been picked in the T20I squad as well, Hasaranga has been left out
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565569.html?ex_cid=OTC-RSS)`,
+    title_en: `Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up`,
+    summary_en: `While Nissanka has been picked in the T20I squad as well, Hasaranga has been left out`,
+    content_en: `While Nissanka has been picked in the T20I squad as well, Hasaranga has been left out
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565569.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-524`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Official Squad Announcement`,
+    score_verified_at: `2026-12-04 11:45:49 IST`,
+    detected_at: `2026-12-04T06:15:48Z`,
+    verified_at: `2026-12-04T06:15:49Z`,
+    approved_at: `2026-12-04T06:15:49Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Nissanka, Hasaranga return for ODIs against India; uncapped Dinusha called up.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 525,
+    title: `International cricket still most important, but Tests lose ground in player survey`,
+    slug: `international-cricket-still-most-important-but-tests-lose-ground-2026`,
+    original_title: `International cricket still most important, but Tests lose ground in player survey`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:49Z`,
+    updated_at: `2026-12-04T06:15:49Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565546.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `International cricket still most important, but Tests lose ground in player survey`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The World Cricketers' Association released its report on the state of the game on Thursday`,
+    content: `The World Cricketers' Association released its report on the state of the game on Thursday
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565546.html?ex_cid=OTC-RSS)`,
+    title_en: `International cricket still most important, but Tests lose ground in player survey`,
+    summary_en: `The World Cricketers' Association released its report on the state of the game on Thursday`,
+    content_en: `The World Cricketers' Association released its report on the state of the game on Thursday
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565546.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-525`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-04 11:45:49 IST`,
+    detected_at: `2026-12-04T06:15:48Z`,
+    verified_at: `2026-12-04T06:15:49Z`,
+    approved_at: `2026-12-04T06:15:49Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding International cricket still most important, but Tests lose ground in player survey.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 508,
+    title: `ICMR Crosses 100 Technology Transfers, Signs 20 Licensing Agreements at Health Research Summit`,
+    slug: `icmr-crosses-100-technology-transfers-signs-20-licensing-agreements-at-2026`,
+    original_title: `ICMR Crosses 100 Technology Transfers, Signs 20 Licensing Agreements at Health Research Summit`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:13Z`,
+    updated_at: `2026-12-04T06:15:13Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://ddnews.gov.in/en/icmr-crosses-100-technology-transfers-signs-20-licensing-agreements-at-health-research-summit/`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `ICMR Crosses 100 Technology Transfers, Signs 20 Licensing Agreements at Health Research Summit`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `18/11/26 | 4:30 pm							| 100 technology transfer deals | 20 licensing agreements | DHR-ICMR Health Research Excellence Summit 2026 | ICMR | Indian Council of Medical Research | Medical Innovations Patent Mitra`,
+    content: `18/11/26 | 4:30 pm							| 100 technology transfer deals | 20 licensing agreements | DHR-ICMR Health Research Excellence Summit 2026 | ICMR | Indian Council of Medical Research | Medical Innovations Patent Mitra
+
+### ICMR Crosses 100 Technology Transfers, Signs 20 Licensing Agreements at Health Research Summit
+
+The Indian Council of Medical Research (ICMR) has crossed 100 successful technology transfer deals, including 20 licensing agreements covering eight technologies with nine Indian companies, marking a significant milestone in translating indigenous health research into practical applications.
+
+The achievement was announced at the 3rd Department of Health Research (DHR)-ICMR Health Research Excellence Summit, which concluded at Bharat Mandapam in New Delhi on Tuesday.
+
+Organised by the DHR and ICMR on November 16 and 17, the two-day summit brought together more than 600 scientists, researchers, innovators, administrators and policymakers from ICMR institutes, partner institutions, government organisations and academia. The event also marked 115 years of ICMR’s contribution to biomedical and health research in India.
+
+The technology transfer milestone was achieved in less than two years of the launch of ICMR’s Medical Innovations Patent Mitra initiative, launched by Union Health and Family Welfare Minister J P Nadda in March 2025.
+
+At the technology transfer ceremony, ICMR exchanged 20 licensing agreements covering eight technologies with nine Indian companies. The development reflects the council’s efforts to promote industry partnerships and facilitate the commercialisation and wider application of indigenous research innovations.
+
+An innovation exhibition showcased 17 technologies developed by ICMR institutes and extramural partner institutions. Another 10 technologies and eight patents were presented during a dedicated session on technologies and patents.
+
+Three new initiatives were also launched at the summit to strengthen health research, disease surveillance and the use of scientific evidence in policymaking.
+
+The DHR’s new Research to Action Vertical will focus on translating research evidence into decision-ready inputs for policies and programmes.
+
+Under the DHR Virus Research and Diagnostic Laboratories (VRDL) Scheme, the Syndromic Surveillance initiative will establish an early-warning network for disease outbreaks across 70 VRDLs and Infectious Disease Research and Diagnostic Laboratories (IRDLs).
+
+The Dr M K Bhan Young Medical Faculty PhD Portal was also launched as a centralised digital platform providing information for prospective applicants.
+
+ICMR released its Antimicrobial Resistance (AMR) Annual Report and Standard Operating Procedures, consolidating national evidence on antimicrobial resistance and providing standardised laboratory procedures. The ICMR Compendium, featuring 25 stories of research translated into tangible outcomes for people, was also unveiled.
+
+The summit featured a Research Excellence Showcase of shortlisted publications and an Innovation Excellence Showcase highlighting selected technologies and patents.
+
+A dedicated session on research administration and finance discussed measures to streamline grant management, procurement and financial processes. Another special session commemorated the golden jubilee of the ICMR-National Institute of Malaria Research (ICMR-NIMR), marking 50 years of its contribution to malaria research.
+
+Outstanding contributions to the health research ecosystem were recognised through the Research, Innovation and Institutional Excellence Recognition. Researchers and institutions were honoured across nine categories for achievements in publications, technologies, patents and institutional performance.
+
+The ICMR Research Management Excellence Recognition acknowledged the contributions of reviewers involved in project selection, the Indian Journal of Medical Research, scientific divisions, scientific support units, and administration and finance teams in strengthening the research ecosystem and supporting high-quality research.
+
+The summit also recognised the top 100 school students selected through the SHINE National Competition for their contributions and scientific thinking in public health.
+
+SHINE, or Science and Health Innovation for the NextGen Explorers, is an ICMR initiative for students in Grades 9 to 12 from government, government-aided and private schools across the country. The programme aims to foster scientific temper, encourage curiosity and inspire students to pursue careers in biomedical and health research.
+
+The summit reaffirmed the importance of a collaborative and innovation-driven health research ecosystem in addressing national health priorities and advancing India’s efforts to ensure accessible, affordable and quality healthcare.
+
+Established in 1911 and headquartered in New Delhi, ICMR is India’s apex body for the formulation, coordination and promotion of biomedical research. It is one of the oldest medical research organisations in the world and functions under the Department of Health Research, Ministry of Health and Family Welfare.
+
+### RBI raises inflation forecast; retail inflation seen near 6% for next three quarters
+
+The Reserve Bank of India (RBI) on Friday raised its inflation projections, expecting headline retail inflation to remain above or close to its 6 per cent upper tolerance limit over the next three quarters, amid rising food prices and firming core in...
+
+32 mins ago | 7.5 Per Cent GDP Growth
+
+### RBI raises FY27 GDP growth forecast to 7.5%, cites strong domestic demand
+
+The Reserve Bank of India (RBI) on Friday raised its GDP growth forecast for the current financial year to 7.5 per cent, citing resilient domestic demand, robust manufacturing activity and a recovery in private investment, while flagging geopolitical...
+
+### Four more cheetah cubs born at Kuno on International Cheetah Day; India’s population rises to 66
+
+India’s cheetah conservation programme reached another milestone on International Cheetah Day, with the birth of four healthy cubs at Madhya Pradesh’s Kuno National Park on December 4, taking the country’s total cheetah population to 66, includ...
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://ddnews.gov.in/en/icmr-crosses-100-technology-transfers-signs-20-licensing-agreements-at-health-research-summit/)`,
+    title_en: `ICMR Crosses 100 Technology Transfers, Signs 20 Licensing Agreements at Health Research Summit`,
+    summary_en: `18/11/26 | 4:30 pm							| 100 technology transfer deals | 20 licensing agreements | DHR-ICMR Health Research Excellence Summit 2026 | ICMR | Indian Council of Medical Research | Medical Innovations Patent Mitra`,
+    content_en: `18/11/26 | 4:30 pm							| 100 technology transfer deals | 20 licensing agreements | DHR-ICMR Health Research Excellence Summit 2026 | ICMR | Indian Council of Medical Research | Medical Innovations Patent Mitra
+
+### ICMR Crosses 100 Technology Transfers, Signs 20 Licensing Agreements at Health Research Summit
+
+The Indian Council of Medical Research (ICMR) has crossed 100 successful technology transfer deals, including 20 licensing agreements covering eight technologies with nine Indian companies, marking a significant milestone in translating indigenous health research into practical applications.
+
+The achievement was announced at the 3rd Department of Health Research (DHR)-ICMR Health Research Excellence Summit, which concluded at Bharat Mandapam in New Delhi on Tuesday.
+
+Organised by the DHR and ICMR on November 16 and 17, the two-day summit brought together more than 600 scientists, researchers, innovators, administrators and policymakers from ICMR institutes, partner institutions, government organisations and academia. The event also marked 115 years of ICMR’s contribution to biomedical and health research in India.
+
+The technology transfer milestone was achieved in less than two years of the launch of ICMR’s Medical Innovations Patent Mitra initiative, launched by Union Health and Family Welfare Minister J P Nadda in March 2025.
+
+At the technology transfer ceremony, ICMR exchanged 20 licensing agreements covering eight technologies with nine Indian companies. The development reflects the council’s efforts to promote industry partnerships and facilitate the commercialisation and wider application of indigenous research innovations.
+
+An innovation exhibition showcased 17 technologies developed by ICMR institutes and extramural partner institutions. Another 10 technologies and eight patents were presented during a dedicated session on technologies and patents.
+
+Three new initiatives were also launched at the summit to strengthen health research, disease surveillance and the use of scientific evidence in policymaking.
+
+The DHR’s new Research to Action Vertical will focus on translating research evidence into decision-ready inputs for policies and programmes.
+
+Under the DHR Virus Research and Diagnostic Laboratories (VRDL) Scheme, the Syndromic Surveillance initiative will establish an early-warning network for disease outbreaks across 70 VRDLs and Infectious Disease Research and Diagnostic Laboratories (IRDLs).
+
+The Dr M K Bhan Young Medical Faculty PhD Portal was also launched as a centralised digital platform providing information for prospective applicants.
+
+ICMR released its Antimicrobial Resistance (AMR) Annual Report and Standard Operating Procedures, consolidating national evidence on antimicrobial resistance and providing standardised laboratory procedures. The ICMR Compendium, featuring 25 stories of research translated into tangible outcomes for people, was also unveiled.
+
+The summit featured a Research Excellence Showcase of shortlisted publications and an Innovation Excellence Showcase highlighting selected technologies and patents.
+
+A dedicated session on research administration and finance discussed measures to streamline grant management, procurement and financial processes. Another special session commemorated the golden jubilee of the ICMR-National Institute of Malaria Research (ICMR-NIMR), marking 50 years of its contribution to malaria research.
+
+Outstanding contributions to the health research ecosystem were recognised through the Research, Innovation and Institutional Excellence Recognition. Researchers and institutions were honoured across nine categories for achievements in publications, technologies, patents and institutional performance.
+
+The ICMR Research Management Excellence Recognition acknowledged the contributions of reviewers involved in project selection, the Indian Journal of Medical Research, scientific divisions, scientific support units, and administration and finance teams in strengthening the research ecosystem and supporting high-quality research.
+
+The summit also recognised the top 100 school students selected through the SHINE National Competition for their contributions and scientific thinking in public health.
+
+SHINE, or Science and Health Innovation for the NextGen Explorers, is an ICMR initiative for students in Grades 9 to 12 from government, government-aided and private schools across the country. The programme aims to foster scientific temper, encourage curiosity and inspire students to pursue careers in biomedical and health research.
+
+The summit reaffirmed the importance of a collaborative and innovation-driven health research ecosystem in addressing national health priorities and advancing India’s efforts to ensure accessible, affordable and quality healthcare.
+
+Established in 1911 and headquartered in New Delhi, ICMR is India’s apex body for the formulation, coordination and promotion of biomedical research. It is one of the oldest medical research organisations in the world and functions under the Department of Health Research, Ministry of Health and Family Welfare.
+
+### RBI raises inflation forecast; retail inflation seen near 6% for next three quarters
+
+The Reserve Bank of India (RBI) on Friday raised its inflation projections, expecting headline retail inflation to remain above or close to its 6 per cent upper tolerance limit over the next three quarters, amid rising food prices and firming core in...
+
+32 mins ago | 7.5 Per Cent GDP Growth
+
+### RBI raises FY27 GDP growth forecast to 7.5%, cites strong domestic demand
+
+The Reserve Bank of India (RBI) on Friday raised its GDP growth forecast for the current financial year to 7.5 per cent, citing resilient domestic demand, robust manufacturing activity and a recovery in private investment, while flagging geopolitical...
+
+### Four more cheetah cubs born at Kuno on International Cheetah Day; India’s population rises to 66
+
+India’s cheetah conservation programme reached another milestone on International Cheetah Day, with the birth of four healthy cubs at Madhya Pradesh’s Kuno National Park on December 4, taking the country’s total cheetah population to 66, includ...
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://ddnews.gov.in/en/icmr-crosses-100-technology-transfers-signs-20-licensing-agreements-at-health-research-summit/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR Crosses 100 Technology Transfers, Signs 20 Licensing Agreements at Health Research Summit.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 509,
+    title: `कोविड-19 का एक नया प्रकार तेजी से विकसित हुआ है और अब कम से कम 18 देशों में मौजूद है। - Vietnam.vn`,
+    slug: `19-18-vietnamvn-2026`,
+    original_title: `कोविड-19 का एक नया प्रकार तेजी से विकसित हुआ है और अब कम से कम 18 देशों में मौजूद है। - Vietnam.vn`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:15Z`,
+    updated_at: `2026-12-04T06:15:15Z`,
+    source_name: `Vietnam.vn`,
+    source_url: `https://www.vietnam.vn/hi/bien-the-moi-covid-19-nhay-vot-ve-tien-hoa-da-co-o-it-nhat-18-nuoc`,
+    source_courtesy: `Source: Vietnam.vn`,
+    image_url: `/images/articles/19-18-vietnamvn-2026.webp`,
+    image_alt: `कोविड-19 का एक नया प्रकार तेजी से विकसित हुआ है और अब कम से कम 18 देशों में मौजूद है। - Vietnam.vn`,
+    image_courtesy: `Image: Vietnam.vn (External Source Attribution)`,
+    image_photographer: `Vietnam.vn`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `कोविड-19 का नया वेरिएंट पीजे.2.1, जो कम से कम 18 देशों में पाया गया है और जिसमें स्पाइक प्रोटीन में कई उत्परिवर्तन हैं, वैज्ञानिक समुदाय का ध्यान आकर्षित कर रहा है।`,
+    content: `कोविड-19 का नया वेरिएंट पीजे.2.1, जो कम से कम 18 देशों में पाया गया है और जिसमें स्पाइक प्रोटीन में कई उत्परिवर्तन हैं, वैज्ञानिक समुदाय का ध्यान आकर्षित कर रहा है।
+
+कोविड-19 नामक तीव्र श्वसन रोग पैदा करने वाले कोरोनावायरस की छवि। फोटो साभार: वीएनए (वियतनाम समाचार एजेंसी)।
+
+हालांकि अभी तक इस बात का कोई सबूत नहीं है कि यह प्रकार अधिक गंभीर बीमारी का कारण बनता है, लेकिन विशेषज्ञ लोगों को सलाह देते हैं कि वे सर्दियों के मौसम में बीमारी के प्रकोप के बढ़ते जोखिम के प्रति लापरवाह न हों।
+
+सीएनएन के अनुसार, अमेरिका में मौसमी इन्फ्लूएंजा के शुरुआती प्रकोप और बढ़ते रुझान के बीच, कोविड-19 का प्रसार भी जारी है, जिसमें कई उत्परिवर्तनों वाला एक नया प्रकार सामने आया है। इस प्रकार, जिसे PJ.2.1 नाम दिया गया है, को वायरस ट्रैकिंग विशेषज्ञों द्वारा "पेरिजोव" उपनाम दिया गया है, जो बृहस्पति के चारों ओर स्थित एक खगोलीय पिंड की कक्षा में सबसे निकटतम बिंदु को संदर्भित करता है।
+
+विश्व स्वास्थ्य संगठन (WHO) द्वारा नवंबर 2026 में प्रकाशित एक जोखिम मूल्यांकन के अनुसार, PJ.2.1 कम से कम 18 देशों में पाया गया है और इसके निकटतम पूर्वज स्ट्रेन की तुलना में इसके स्पाइक प्रोटीन में 24 परिवर्तन हैं। WHO इस वेरिएंट को निगरानी की आवश्यकता वाली श्रेणी में रखता है।
+
+स्पाइक प्रोटीन मानव कोशिकाओं में वायरल आक्रमण की प्रक्रिया में महत्वपूर्ण भूमिका निभाते हैं और संक्रमण या टीकाकरण के बाद प्रतिरक्षा प्रणाली द्वारा उत्पादित एंटीबॉडी के प्राथमिक लक्ष्य भी होते हैं।
+
+अमेरिका के मैसाचुसेट्स राज्य के वॉर्सेस्टर शहर के एक अस्पताल में चिकित्सा कर्मी कोविड-19 रोगियों का इलाज कर रहे हैं। (छवि स्रोत: एएफपी/वीएनए - तृतीय पक्षों द्वारा अनधिकृत साझाकरण या उपयोग)।
+
+वैज्ञानिकों के अनुसार, PJ.2.1 एक विकासवादी छलांग के बाद उभरा, जिसका अर्थ है कि वायरस ने प्रत्येक संचरण के साथ धीरे-धीरे बदलने के बजाय अपेक्षाकृत कम समय में कई परिवर्तन संचित कर लिए। इसी तरह की अचानक विकासवादी छलांगों ने अत्यधिक संक्रामक वेरिएंट के उद्भव में योगदान दिया है, जिनमें सबसे प्रमुख ओमिक्रॉन है।
+
+प्रारंभिक अध्ययनों से पता चलता है कि PJ.2.1 मानव कोशिकाओं पर मौजूद ACE2 रिसेप्टर से मज़बूती से जुड़ता है। यह वही संरचना है जिसका उपयोग वायरस कोशिकाओं में प्रवेश करने के लिए करता है, इसलिए यह विशेषता संक्रमण के दौरान वायरस को लाभ पहुंचा सकती है। हालांकि, ACE2 रिसेप्टर से मज़बूती से जुड़ने का मतलब यह नहीं है कि यह वेरिएंट तेज़ी से फैलता है या अधिक गंभीर बीमारी का कारण बनता है।
+
+एक और महत्वपूर्ण बात यह है कि अनेक उत्परिवर्तनों के बावजूद, PJ.2.1 को प्रतिरक्षा प्रणाली अपेक्षाकृत आसानी से पहचान लेती है। जर्मनी में मानव रक्त के नमूनों पर किए गए प्रारंभिक परीक्षणों से पता चला कि एंटीबॉडी अभी भी इस वेरिएंट को बेअसर करने में सक्षम हैं, विशेष रूप से उन लोगों में जिन्होंने 2026 में कोविड-19 का अद्यतन टीका लगवाया था।
+
+यह टीका XFG वेरिएंट को लक्षित करने के लिए डिज़ाइन किया गया है, जिसे स्ट्रैटस के नाम से भी जाना जाता है, जो ओमिक्रॉन के विकास में PJ.2.1 से निकटता से संबंधित एक वायरस स्ट्रेन है।
+
+### इस बात के कोई संकेत नहीं हैं कि कोई वेरिएंट अधिक गंभीर बीमारी का कारण बन रहा है।
+
+कई संरचनात्मक भिन्नताओं के बावजूद, प्रारंभिक शोध डेटा यह सुझाव नहीं देता है कि पीजे.2.1 प्रतिरक्षा प्रणाली से पूरी तरह से बचने में सक्षम है या प्रचलन में मौजूद वेरिएंट की तुलना में अधिक गंभीर खतरा पैदा करता है।
+
+कोलंबिया विश्वविद्यालय (यूएसए) में पैथोलॉजी और सेल बायोलॉजी के एसोसिएट प्रोफेसर डॉ. इयान मेलिस ने कहा कि विश्वविद्यालय के वैज्ञानिक नवीनतम कोविड-19 टीके प्राप्त कर चुके अमेरिकियों के रक्त के नमूनों पर पीजे.2.1 परीक्षण करेंगे ताकि इस प्रकार के टीकों द्वारा प्रदान की जाने वाली सुरक्षा के स्तर का आकलन किया जा सके।
+
+मेलिस के अनुसार, इसकी वर्तमान विशेषताओं को देखते हुए, PJ.2.1 से कोविड-19 संक्रमण की व्यापक लहर फैलने की संभावना नहीं है। हालांकि, उन्होंने कहा कि नए वेरिएंट की निगरानी अब उतनी सख्ती से नहीं की जा रही है जितनी महामारी के शुरुआती वर्षों में की जाती थी, जिससे जोखिम के स्तर का सटीक आकलन करना अधिक कठिन हो गया है।
+
+विशेषज्ञों का यह भी मानना ​​है कि मानव प्रतिरक्षा प्रणाली ने पिछले संक्रमणों और टीकाकरण के माध्यम से SARS-CoV-2 वायरस को पहचानने की क्षमता विकसित कर ली है। इसलिए, भले ही कई उत्परिवर्तनों वाला एक नया प्रकार सामने आए, शरीर पहले से स्थापित रक्षा तंत्रों को सक्रिय कर सकता है।
+
+ब्राउन विश्वविद्यालय के महामारी केंद्र की निदेशक डॉ. जेनिफर नुज़ो ने कहा कि संक्रमित लोगों की संख्या में वृद्धि हो सकती है, लेकिन अस्पताल में भर्ती होने की आवश्यकता वाले गंभीर मामलों की संख्या महामारी के शुरुआती चरणों की तुलना में कम रहने की संभावना है। उन्होंने कहा कि वर्तमान आंकड़े अचानक वृद्धि नहीं दिखाते हैं, बल्कि एक धीमी और स्थिर वृद्धि का रुझान दर्शाते हैं।
+
+डॉ. जेनिफर नुज़ो ने बताया कि इस शरद ऋतु में एक महत्वपूर्ण घटनाक्रम कोविड-19 और इन्फ्लूएंजा का एक साथ उभरना है, जबकि पहले इन दोनों बीमारियों के प्रकोप आमतौर पर अधिक स्पष्ट रूप से अलग-अलग होते थे।
+
+अमेरिका में अपशिष्ट जल निगरानी डेटा से यह भी पता चलता है कि देश भर में कई नमूना बिंदुओं पर SARS-CoV-2 वायरस की उच्च सांद्रता पाई गई है।
+
+सीडीसी के अनुसार, इन्फ्लूएंजा और कोविड-19 के अलावा, राइनोवायरस और एंटरोवायरस भी अब संयुक्त राज्य अमेरिका में खांसी, गले में खराश और नाक बंद होने जैसे श्वसन संबंधी लक्षणों के सामान्य कारण हैं।
+
+विशेषज्ञों का कहना है कि एक साथ कई श्वसन संबंधी वायरसों के फैलने से केवल लक्षणों के आधार पर बीमारियों में अंतर करना मुश्किल हो सकता है। इससे साल के अंत में छुट्टियों के मौसम में भीड़-भाड़ वाली जगहों पर संक्रमण का खतरा भी बढ़ जाता है।
+
+### टीके सुरक्षा का एक महत्वपूर्ण साधन बने हुए हैं।
+
+नए-नए प्रकार सामने आते रहने के बावजूद, गंभीर बीमारी और अस्पताल में भर्ती होने के जोखिम को कम करने के लिए टीकाकरण एक महत्वपूर्ण उपाय बना हुआ है।
+
+सीडीसी के नवीनतम आंकड़ों के अनुसार, इस वर्ष अमेरिका में कोविड-19 टीकाकरण दर अपेक्षाकृत कम बनी हुई है, जिसमें लगभग 8% गर्भवती महिलाओं और बच्चों और लगभग 14% वयस्कों को टीका लगाया गया है।
+
+जॉन्स हॉपकिंस विश्वविद्यालय के ब्लूमबर्ग स्कूल ऑफ पब्लिक हेल्थ में आणविक जीव विज्ञान और प्रतिरक्षा विज्ञान के प्रोफेसर डॉ. एंड्रयू पेकोज़ ने कहा कि उन्होंने कोविड-19 के मामलों में वास्तविक वृद्धि देखी है। यहां तक ​​कि उनकी 94 वर्षीय सास भी थैंक्सगिविंग के दौरान इस बीमारी से संक्रमित हो गईं, हालांकि उनके लक्षण अपेक्षाकृत हल्के थे और वे जल्दी ठीक हो गईं।
+
+पेकोज़ के अनुसार, टीके एंटीबॉडी के स्तर को बढ़ाने में मदद करते हैं, जिससे प्रतिरक्षा प्रणाली वायरस के संपर्क में आने पर प्रतिक्रिया करने के लिए तैयार हो जाती है। उन्होंने इस बात पर जोर दिया कि टीका लगवाने और इस सुरक्षात्मक उपाय से लाभ उठाने में अभी देर नहीं हुई है।
+
+हालांकि, वैक्सीन से अधिकतम सुरक्षा मिलने में लगभग दो सप्ताह का समय लगता है। सीडीसी की सिफारिशों के अनुसार, जिन लोगों को हाल ही में कोविड-19 हुआ है, वे कम से कम तीन महीने के लिए टीकाकरण को टालने पर विचार कर सकते हैं।
+
+टीकाकरण के अलावा, विशेषज्ञ सलाह देते हैं कि लोगों को, विशेष रूप से बुजुर्गों और कमजोर प्रतिरक्षा प्रणाली वाले लोगों को, भीड़-भाड़ वाली गतिविधियों में भाग लेते समय बीमारी से बचाव के लिए सावधानी बरतनी चाहिए।
+
+### हनोई में कई दिनों तक प्रदूषित हवा के संपर्क में रहने के बाद मेरे चेहरे पर जलन हो रही है।
+
+### आधुनिक तकनीक की मदद से बचपन की आंखों की बीमारियों के निदान में आने वाली चुनौतियों पर काबू पाना।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/bien-the-moi-covid-19-nhay-vot-ve-tien-hoa-da-co-o-it-nhat-18-nuoc)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `कोविड-19 का एक नया प्रकार तेजी से विकसित हुआ है और अब कम से कम 18 देशों में मौजूद है। - Vietnam.vn`,
+    summary_hi: `कोविड-19 का नया वेरिएंट पीजे.2.1, जो कम से कम 18 देशों में पाया गया है और जिसमें स्पाइक प्रोटीन में कई उत्परिवर्तन हैं, वैज्ञानिक समुदाय का ध्यान आकर्षित कर रहा है।`,
+    content_hi: `कोविड-19 का नया वेरिएंट पीजे.2.1, जो कम से कम 18 देशों में पाया गया है और जिसमें स्पाइक प्रोटीन में कई उत्परिवर्तन हैं, वैज्ञानिक समुदाय का ध्यान आकर्षित कर रहा है।
+
+कोविड-19 नामक तीव्र श्वसन रोग पैदा करने वाले कोरोनावायरस की छवि। फोटो साभार: वीएनए (वियतनाम समाचार एजेंसी)।
+
+हालांकि अभी तक इस बात का कोई सबूत नहीं है कि यह प्रकार अधिक गंभीर बीमारी का कारण बनता है, लेकिन विशेषज्ञ लोगों को सलाह देते हैं कि वे सर्दियों के मौसम में बीमारी के प्रकोप के बढ़ते जोखिम के प्रति लापरवाह न हों।
+
+सीएनएन के अनुसार, अमेरिका में मौसमी इन्फ्लूएंजा के शुरुआती प्रकोप और बढ़ते रुझान के बीच, कोविड-19 का प्रसार भी जारी है, जिसमें कई उत्परिवर्तनों वाला एक नया प्रकार सामने आया है। इस प्रकार, जिसे PJ.2.1 नाम दिया गया है, को वायरस ट्रैकिंग विशेषज्ञों द्वारा "पेरिजोव" उपनाम दिया गया है, जो बृहस्पति के चारों ओर स्थित एक खगोलीय पिंड की कक्षा में सबसे निकटतम बिंदु को संदर्भित करता है।
+
+विश्व स्वास्थ्य संगठन (WHO) द्वारा नवंबर 2026 में प्रकाशित एक जोखिम मूल्यांकन के अनुसार, PJ.2.1 कम से कम 18 देशों में पाया गया है और इसके निकटतम पूर्वज स्ट्रेन की तुलना में इसके स्पाइक प्रोटीन में 24 परिवर्तन हैं। WHO इस वेरिएंट को निगरानी की आवश्यकता वाली श्रेणी में रखता है।
+
+स्पाइक प्रोटीन मानव कोशिकाओं में वायरल आक्रमण की प्रक्रिया में महत्वपूर्ण भूमिका निभाते हैं और संक्रमण या टीकाकरण के बाद प्रतिरक्षा प्रणाली द्वारा उत्पादित एंटीबॉडी के प्राथमिक लक्ष्य भी होते हैं।
+
+अमेरिका के मैसाचुसेट्स राज्य के वॉर्सेस्टर शहर के एक अस्पताल में चिकित्सा कर्मी कोविड-19 रोगियों का इलाज कर रहे हैं। (छवि स्रोत: एएफपी/वीएनए - तृतीय पक्षों द्वारा अनधिकृत साझाकरण या उपयोग)।
+
+वैज्ञानिकों के अनुसार, PJ.2.1 एक विकासवादी छलांग के बाद उभरा, जिसका अर्थ है कि वायरस ने प्रत्येक संचरण के साथ धीरे-धीरे बदलने के बजाय अपेक्षाकृत कम समय में कई परिवर्तन संचित कर लिए। इसी तरह की अचानक विकासवादी छलांगों ने अत्यधिक संक्रामक वेरिएंट के उद्भव में योगदान दिया है, जिनमें सबसे प्रमुख ओमिक्रॉन है।
+
+प्रारंभिक अध्ययनों से पता चलता है कि PJ.2.1 मानव कोशिकाओं पर मौजूद ACE2 रिसेप्टर से मज़बूती से जुड़ता है। यह वही संरचना है जिसका उपयोग वायरस कोशिकाओं में प्रवेश करने के लिए करता है, इसलिए यह विशेषता संक्रमण के दौरान वायरस को लाभ पहुंचा सकती है। हालांकि, ACE2 रिसेप्टर से मज़बूती से जुड़ने का मतलब यह नहीं है कि यह वेरिएंट तेज़ी से फैलता है या अधिक गंभीर बीमारी का कारण बनता है।
+
+एक और महत्वपूर्ण बात यह है कि अनेक उत्परिवर्तनों के बावजूद, PJ.2.1 को प्रतिरक्षा प्रणाली अपेक्षाकृत आसानी से पहचान लेती है। जर्मनी में मानव रक्त के नमूनों पर किए गए प्रारंभिक परीक्षणों से पता चला कि एंटीबॉडी अभी भी इस वेरिएंट को बेअसर करने में सक्षम हैं, विशेष रूप से उन लोगों में जिन्होंने 2026 में कोविड-19 का अद्यतन टीका लगवाया था।
+
+यह टीका XFG वेरिएंट को लक्षित करने के लिए डिज़ाइन किया गया है, जिसे स्ट्रैटस के नाम से भी जाना जाता है, जो ओमिक्रॉन के विकास में PJ.2.1 से निकटता से संबंधित एक वायरस स्ट्रेन है।
+
+### इस बात के कोई संकेत नहीं हैं कि कोई वेरिएंट अधिक गंभीर बीमारी का कारण बन रहा है।
+
+कई संरचनात्मक भिन्नताओं के बावजूद, प्रारंभिक शोध डेटा यह सुझाव नहीं देता है कि पीजे.2.1 प्रतिरक्षा प्रणाली से पूरी तरह से बचने में सक्षम है या प्रचलन में मौजूद वेरिएंट की तुलना में अधिक गंभीर खतरा पैदा करता है।
+
+कोलंबिया विश्वविद्यालय (यूएसए) में पैथोलॉजी और सेल बायोलॉजी के एसोसिएट प्रोफेसर डॉ. इयान मेलिस ने कहा कि विश्वविद्यालय के वैज्ञानिक नवीनतम कोविड-19 टीके प्राप्त कर चुके अमेरिकियों के रक्त के नमूनों पर पीजे.2.1 परीक्षण करेंगे ताकि इस प्रकार के टीकों द्वारा प्रदान की जाने वाली सुरक्षा के स्तर का आकलन किया जा सके।
+
+मेलिस के अनुसार, इसकी वर्तमान विशेषताओं को देखते हुए, PJ.2.1 से कोविड-19 संक्रमण की व्यापक लहर फैलने की संभावना नहीं है। हालांकि, उन्होंने कहा कि नए वेरिएंट की निगरानी अब उतनी सख्ती से नहीं की जा रही है जितनी महामारी के शुरुआती वर्षों में की जाती थी, जिससे जोखिम के स्तर का सटीक आकलन करना अधिक कठिन हो गया है।
+
+विशेषज्ञों का यह भी मानना ​​है कि मानव प्रतिरक्षा प्रणाली ने पिछले संक्रमणों और टीकाकरण के माध्यम से SARS-CoV-2 वायरस को पहचानने की क्षमता विकसित कर ली है। इसलिए, भले ही कई उत्परिवर्तनों वाला एक नया प्रकार सामने आए, शरीर पहले से स्थापित रक्षा तंत्रों को सक्रिय कर सकता है।
+
+ब्राउन विश्वविद्यालय के महामारी केंद्र की निदेशक डॉ. जेनिफर नुज़ो ने कहा कि संक्रमित लोगों की संख्या में वृद्धि हो सकती है, लेकिन अस्पताल में भर्ती होने की आवश्यकता वाले गंभीर मामलों की संख्या महामारी के शुरुआती चरणों की तुलना में कम रहने की संभावना है। उन्होंने कहा कि वर्तमान आंकड़े अचानक वृद्धि नहीं दिखाते हैं, बल्कि एक धीमी और स्थिर वृद्धि का रुझान दर्शाते हैं।
+
+डॉ. जेनिफर नुज़ो ने बताया कि इस शरद ऋतु में एक महत्वपूर्ण घटनाक्रम कोविड-19 और इन्फ्लूएंजा का एक साथ उभरना है, जबकि पहले इन दोनों बीमारियों के प्रकोप आमतौर पर अधिक स्पष्ट रूप से अलग-अलग होते थे।
+
+अमेरिका में अपशिष्ट जल निगरानी डेटा से यह भी पता चलता है कि देश भर में कई नमूना बिंदुओं पर SARS-CoV-2 वायरस की उच्च सांद्रता पाई गई है।
+
+सीडीसी के अनुसार, इन्फ्लूएंजा और कोविड-19 के अलावा, राइनोवायरस और एंटरोवायरस भी अब संयुक्त राज्य अमेरिका में खांसी, गले में खराश और नाक बंद होने जैसे श्वसन संबंधी लक्षणों के सामान्य कारण हैं।
+
+विशेषज्ञों का कहना है कि एक साथ कई श्वसन संबंधी वायरसों के फैलने से केवल लक्षणों के आधार पर बीमारियों में अंतर करना मुश्किल हो सकता है। इससे साल के अंत में छुट्टियों के मौसम में भीड़-भाड़ वाली जगहों पर संक्रमण का खतरा भी बढ़ जाता है।
+
+### टीके सुरक्षा का एक महत्वपूर्ण साधन बने हुए हैं।
+
+नए-नए प्रकार सामने आते रहने के बावजूद, गंभीर बीमारी और अस्पताल में भर्ती होने के जोखिम को कम करने के लिए टीकाकरण एक महत्वपूर्ण उपाय बना हुआ है।
+
+सीडीसी के नवीनतम आंकड़ों के अनुसार, इस वर्ष अमेरिका में कोविड-19 टीकाकरण दर अपेक्षाकृत कम बनी हुई है, जिसमें लगभग 8% गर्भवती महिलाओं और बच्चों और लगभग 14% वयस्कों को टीका लगाया गया है।
+
+जॉन्स हॉपकिंस विश्वविद्यालय के ब्लूमबर्ग स्कूल ऑफ पब्लिक हेल्थ में आणविक जीव विज्ञान और प्रतिरक्षा विज्ञान के प्रोफेसर डॉ. एंड्रयू पेकोज़ ने कहा कि उन्होंने कोविड-19 के मामलों में वास्तविक वृद्धि देखी है। यहां तक ​​कि उनकी 94 वर्षीय सास भी थैंक्सगिविंग के दौरान इस बीमारी से संक्रमित हो गईं, हालांकि उनके लक्षण अपेक्षाकृत हल्के थे और वे जल्दी ठीक हो गईं।
+
+पेकोज़ के अनुसार, टीके एंटीबॉडी के स्तर को बढ़ाने में मदद करते हैं, जिससे प्रतिरक्षा प्रणाली वायरस के संपर्क में आने पर प्रतिक्रिया करने के लिए तैयार हो जाती है। उन्होंने इस बात पर जोर दिया कि टीका लगवाने और इस सुरक्षात्मक उपाय से लाभ उठाने में अभी देर नहीं हुई है।
+
+हालांकि, वैक्सीन से अधिकतम सुरक्षा मिलने में लगभग दो सप्ताह का समय लगता है। सीडीसी की सिफारिशों के अनुसार, जिन लोगों को हाल ही में कोविड-19 हुआ है, वे कम से कम तीन महीने के लिए टीकाकरण को टालने पर विचार कर सकते हैं।
+
+टीकाकरण के अलावा, विशेषज्ञ सलाह देते हैं कि लोगों को, विशेष रूप से बुजुर्गों और कमजोर प्रतिरक्षा प्रणाली वाले लोगों को, भीड़-भाड़ वाली गतिविधियों में भाग लेते समय बीमारी से बचाव के लिए सावधानी बरतनी चाहिए।
+
+### हनोई में कई दिनों तक प्रदूषित हवा के संपर्क में रहने के बाद मेरे चेहरे पर जलन हो रही है।
+
+### आधुनिक तकनीक की मदद से बचपन की आंखों की बीमारियों के निदान में आने वाली चुनौतियों पर काबू पाना।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/bien-the-moi-covid-19-nhay-vot-ve-tien-hoa-da-co-o-it-nhat-18-nuoc)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Vietnam.vn के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक कोविड-19 का एक नया प्रकार तेजी से विकसित हुआ है और अब कम से कम 18 देशों में मौजूद है। - Vietnam.vn से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Vietnam.vn`,
+  },
+  {
+    id: 510,
+    title: `Delimitation: Rajya Sabha passes Modi government's bills to expand parliament`,
+    slug: `delimitation-rajya-sabha-passes-modi-governments-bills-to-expand-parli-2026`,
+    original_title: `Delimitation: Rajya Sabha passes Modi government's bills to expand parliament`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:17Z`,
+    updated_at: `2026-12-04T06:15:17Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/news/articles/c6d91e88kv40o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/delimitation-rajya-sabha-passes-modi-governments-bills-to-expand-parli-2026.jpg`,
+    image_alt: `Delimitation: Rajya Sabha passes Modi government's bills to expand parliament`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `The upper House of India's parliament has passed a package of bills to expand the size of the national and state legislatures and redraw the country's electoral map.`,
+    content: `The upper House of India's parliament has passed a package of bills to expand the size of the national and state legislatures and redraw the country's electoral map.
+
+The bills, considered one of the most significant electoral reforms in decades, got the required two-thirds majority with 177 voting in favour and 65 against.
+
+They seek to expand the lower house by 50%, from 543 to up to 850 seats, and fast-track plans to reserve a third of seats for women.
+
+The bills, which were passed by the lower house on Tuesday, will now have to be ratified by at least 14 Indian state legislatures before being sent for presidential assent.
+
+Thursday's vote came after a stormy two-day debate in the upper House, or Rajya Sabha. Some opposition parties including the Congress have alleged that Prime Minister Narendra Modi's party has pushed through the reform in haste to redraw electoral boundaries in its favour - a charge it denies.
+
+They fear the Bharatiya Janata Party (BJP) could use the process to gain an advantage ahead of the 2029 general election and weaken the electoral influence of minorities, especially Muslims. The BJP denies this.
+
+The government argues the expansion of parliament and delimitation - redrawing of constituency borders - are necessary to reflect India's growing population and improve political representation.
+
+The Rajya Sabha will not see any increase in its membership and will remain at its current strength of 245 seats.
+
+Like the lower House, or Lok Sabha, the Rajya Sabha also saw a war of words between lawmakers as they debated the bills.
+
+Congress president Mallikarjun Kharge, who is also the leader of opposition in the upper House, accused the government of "manufacturing a two-thirds majority" in the lower house to pass the bill.
+
+Congress leader Rahul Gandhi had earlier alleged that some opposition MPs faced threats and pressure and were prevented from participating in Tuesday's vote. The government has denied this.
+
+Speaking in the House ahead of the vote, federal Home Minister Amit Shah said the government did not "manufacture mandates", accusing the Congress of making such allegations because of its own "culture".
+
+He also said that those who supported the bill had done so in support of women - a key bill to reserve 33% of parliamentary seats was also linked to the delimitation bill.
+
+The vote brings to an end a dramatic week in parliament, marked by chaos and divisions within the opposition as some lawmakers broke ranks with their parties to vote in favour of the bills - commonly known as cross-voting in India.
+
+It has exposed deep divisions within the opposition ranks, which will worry them ahead of crucial state elections next year. Some opposition parties, like the DMK and the NCP (SP), have supported the bill.
+
+The parliamentary approval comes after an earlier attempt by the government in April, when a similar constitutional amendment bill failed to secure the required two-thirds support in the lower house. The two accompanying bills were not taken up and were subsequently withdrawn.
+
+Delimitation is meant to be a routine exercise to redraw constituency boundaries to reflect the growth in India's population. But India's constituency boundaries have been redrawn only four times to reflect this growth. The distribution of parliamentary seats among states had also been frozen according to data from the 1971 census.
+
+When the April proposal was first introduced, southern states raised concerns that a population-based seat allocation exercise could favour northern states, which have larger populations, and reduce their relative influence in parliament.
+
+They argue that states which have successfully controlled population growth should not be penalised for doing so.
+
+The revised bill aims to address these concerns by increasing each state's number of seats by 50%, while keeping each state's share of seats in the Lok Sabha unchanged until 2051.
+
+However, questions remain about how constituencies will be redrawn and who will oversee the process.
+
+Speaking in the upper house on Wednesday, PM Modi called the April setback his "first failure" in 12 years.
+
+He also criticised the backlash against lawmakers who broke ranks with their parties by supporting the bill or abstaining from the vote.
+
+"Do MPs in my country not have the freedom to express their own views openly, without being branded as traitors overnight?"
+
+Tensions also spilled onto the streets on Wednesday, when members of the Congress party's youth wing staged protests in several cities - including capital Delhi - against the bills.
+
+Some protesters targeted the home of DMK lawmaker K Kanimozhi, vandalising her nameplate and writing "traitor" outside her residence after her party's lawmakers supported the legislation.
+
+---
+
+**Original Source:** [BBC](https://www.bbc.com/news/articles/c6d91e88kv40o)`,
+    title_en: `Delimitation: Rajya Sabha passes Modi government's bills to expand parliament`,
+    summary_en: `The upper House of India's parliament has passed a package of bills to expand the size of the national and state legislatures and redraw the country's electoral map.`,
+    content_en: `The upper House of India's parliament has passed a package of bills to expand the size of the national and state legislatures and redraw the country's electoral map.
+
+The bills, considered one of the most significant electoral reforms in decades, got the required two-thirds majority with 177 voting in favour and 65 against.
+
+They seek to expand the lower house by 50%, from 543 to up to 850 seats, and fast-track plans to reserve a third of seats for women.
+
+The bills, which were passed by the lower house on Tuesday, will now have to be ratified by at least 14 Indian state legislatures before being sent for presidential assent.
+
+Thursday's vote came after a stormy two-day debate in the upper House, or Rajya Sabha. Some opposition parties including the Congress have alleged that Prime Minister Narendra Modi's party has pushed through the reform in haste to redraw electoral boundaries in its favour - a charge it denies.
+
+They fear the Bharatiya Janata Party (BJP) could use the process to gain an advantage ahead of the 2029 general election and weaken the electoral influence of minorities, especially Muslims. The BJP denies this.
+
+The government argues the expansion of parliament and delimitation - redrawing of constituency borders - are necessary to reflect India's growing population and improve political representation.
+
+The Rajya Sabha will not see any increase in its membership and will remain at its current strength of 245 seats.
+
+Like the lower House, or Lok Sabha, the Rajya Sabha also saw a war of words between lawmakers as they debated the bills.
+
+Congress president Mallikarjun Kharge, who is also the leader of opposition in the upper House, accused the government of "manufacturing a two-thirds majority" in the lower house to pass the bill.
+
+Congress leader Rahul Gandhi had earlier alleged that some opposition MPs faced threats and pressure and were prevented from participating in Tuesday's vote. The government has denied this.
+
+Speaking in the House ahead of the vote, federal Home Minister Amit Shah said the government did not "manufacture mandates", accusing the Congress of making such allegations because of its own "culture".
+
+He also said that those who supported the bill had done so in support of women - a key bill to reserve 33% of parliamentary seats was also linked to the delimitation bill.
+
+The vote brings to an end a dramatic week in parliament, marked by chaos and divisions within the opposition as some lawmakers broke ranks with their parties to vote in favour of the bills - commonly known as cross-voting in India.
+
+It has exposed deep divisions within the opposition ranks, which will worry them ahead of crucial state elections next year. Some opposition parties, like the DMK and the NCP (SP), have supported the bill.
+
+The parliamentary approval comes after an earlier attempt by the government in April, when a similar constitutional amendment bill failed to secure the required two-thirds support in the lower house. The two accompanying bills were not taken up and were subsequently withdrawn.
+
+Delimitation is meant to be a routine exercise to redraw constituency boundaries to reflect the growth in India's population. But India's constituency boundaries have been redrawn only four times to reflect this growth. The distribution of parliamentary seats among states had also been frozen according to data from the 1971 census.
+
+When the April proposal was first introduced, southern states raised concerns that a population-based seat allocation exercise could favour northern states, which have larger populations, and reduce their relative influence in parliament.
+
+They argue that states which have successfully controlled population growth should not be penalised for doing so.
+
+The revised bill aims to address these concerns by increasing each state's number of seats by 50%, while keeping each state's share of seats in the Lok Sabha unchanged until 2051.
+
+However, questions remain about how constituencies will be redrawn and who will oversee the process.
+
+Speaking in the upper house on Wednesday, PM Modi called the April setback his "first failure" in 12 years.
+
+He also criticised the backlash against lawmakers who broke ranks with their parties by supporting the bill or abstaining from the vote.
+
+"Do MPs in my country not have the freedom to express their own views openly, without being branded as traitors overnight?"
+
+Tensions also spilled onto the streets on Wednesday, when members of the Congress party's youth wing staged protests in several cities - including capital Delhi - against the bills.
+
+Some protesters targeted the home of DMK lawmaker K Kanimozhi, vandalising her nameplate and writing "traitor" outside her residence after her party's lawmakers supported the legislation.
+
+---
+
+**Original Source:** [BBC](https://www.bbc.com/news/articles/c6d91e88kv40o)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BBC.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Delimitation: Rajya Sabha passes Modi government's bills to expand parliament.`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 511,
+    title: `RBI MPC Meeting Live: आरबीआई ने किया रेपो रेट में 50 बेसिस प्वाइंट्स का इजाफा, बढ़ेगी आपकी EMI! महंगाई को लेकर दी चेतावनी - Jagran`,
+    slug: `rbi-mpc-meeting-live-50-emi-jagran-2026`,
+    original_title: `RBI MPC Meeting Live: आरबीआई ने किया रेपो रेट में 50 बेसिस प्वाइंट्स का इजाफा, बढ़ेगी आपकी EMI! महंगाई को लेकर दी चेतावनी - Jagran`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `9 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:18Z`,
+    updated_at: `2026-12-04T06:15:18Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/business/biz-rbi-monetary-policy-meeting-live-updates-repo-rate-decision-today-lb-30000862.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/rbi-mpc-meeting-live-50-emi-jagran-2026.webp`,
+    image_alt: `RBI MPC Meeting Live: आरबीआई ने किया रेपो रेट में 50 बेसिस प्वाइंट्स का इजाफा, बढ़ेगी आपकी EMI! महंगाई को लेकर दी चेतावनी - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `RBI Monetary Policy Live Updates: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी।`,
+    content: `RBI Monetary Policy Live Updates: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी।
+
+RBI MPC Meeting Live: 10 बजे आरबीआई करेगा पॉलिसी रेट का एलान
+
+बिजनेस डेस्क, नई दिल्ली: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट (Repo Rate) में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी। आरबीआई गवर्नर ने सुबह 10 बजे मौद्रिक नीति के फैसलों की आधिकारिक घोषणा की। इससे पहले जानकारों का मानना था कि हालिया महंगाई के आंकड़ों और वैश्विक आर्थिक परिस्थितियों को देखते हुए केंद्रीय बैंक सख्त रुख अपना सकता है। इसी वजह से इस बार रेपो रेट में बढ़ोतरी की प्रबल संभावना जताई जा रही थी। कैसे पड़ेगा आप पर असर? रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+आरबीआई गवर्नर ने सुबह 10 बजे मौद्रिक नीति के फैसलों की आधिकारिक घोषणा की। इससे पहले जानकारों का मानना था कि हालिया महंगाई के आंकड़ों और वैश्विक आर्थिक परिस्थितियों को देखते हुए केंद्रीय बैंक सख्त रुख अपना सकता है। इसी वजह से इस बार रेपो रेट में बढ़ोतरी की प्रबल संभावना जताई जा रही थी। कैसे पड़ेगा आप पर असर? रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+### नवंबर में विदेशी निवेशकों ने भारतीय बाजारों में 17.8 अरब डॉलर का निवेश किया
+
+RBI MPC LIVE Updates: RBI गवर्नर संजय मल्होत्रा ने शुक्रवार को बताया कि वित्त वर्ष 2027 की पहली छमाही में नेट फॉरेन डायरेक्ट इन्वेस्टमेंट (FDI) बढ़कर 9.5 अरब डॉलर हो गया, जो एक साल पहले 8.1 अरब डॉलर था। इसमें कुल निवेश (ग्रॉस इनफ्लो) में बढ़ोतरी का बड़ा योगदान रहा। नवंबर में विदेशी पोर्टफोलियो निवेशक भी नेट खरीदार बन गए और उन्होंने 17.8 अरब डॉलर का निवेश किया।
+
+### घर खरीदने का फैसला हो सकता है प्रभावित - BASIC होम लोन के सीईओ
+
+BASIC होम लोन के सीईओ अतुल मोंगा के मुताबिक RBI के इस फैसले के बाद, उनकी भविष्य की गाइडेंस (forward guidance) और भी महत्वपूर्ण हो जाती है। घर खरीदार और कर्ज देने वाले बैंक, महंगाई, आर्थिक विकास और भविष्य में और अधिक मौद्रिक सख्ती की संभावनाओं पर RBI के आकलन पर कड़ी नजर रखेंगे। ब्याज दरों की दिशा के बारे में अधिक स्पष्टता मिलने से परिवारों को लोन लेने की योजना बनाने में मदद मिलेगी, और बैंकों को क्रेडिट की मांग तथा लोन चुकाने की क्षमता का आकलन करने में आसानी होगी। हाउसिंग मार्केट के नजरिए से देखें तो, लोन लेने की लागत में लगातार बढ़ोतरी घर खरीदने के फैसलों को प्रभावित कर सकती है, खासकर 'किफायती हाउसिंग सेगमेंट' में पहली बार घर खरीदने वालों के लिए। हालांकि, भारत में घरों की मांग को कई संरचनात्मक कारकों का समर्थन मिल रहा है, जैसे कि शहरीकरण, बढ़ती आय, इंफ्रास्ट्रक्चर डेवलपमेंट और अपना घर होने की बढ़ती आकांक्षाएं। हाउसिंग फाइनेंस इकोसिस्टम के लिए मुख्य प्राथमिकता यह सुनिश्चित करना होगा कि कर्ज की उपलब्धता, उधार लेने वालों की कर्ज चुकाने की क्षमता और लंबे समय तक खर्च उठाने की उनकी सामर्थ्य के अनुरूप बनी रहे।
+
+### 'घर खरीदारों का फैसला हो सकता है प्रभावित' - BASIC होम लोन के सीईओ
+
+BASIC होम लोन के सीईओ अतुल मोंगा के मुताबिक EMI पर पड़ने वाले तुरंत असर के अलावा, लोन लेने की बढ़ती लागत घर खरीदारों के फैसले को भी प्रभावित कर सकती है। कुछ संभावित खरीदार अपने बजट पर फिर से विचार कर सकते हैं, छोटी या सस्ती प्रॉपर्टी चुन सकते हैं, या फिर लोन की लागत के स्थिर होने तक अपना घर खरीदने का फैसला टाल सकते हैं। इसका असर 'किफायती' और 'मिड-इनकम' हाउसिंग सेगमेंट की मांग पर पड़ सकता है, जहां घर का किफायती होना खरीदारी का सबसे मुख्य आधार होता है। जिन लोगों ने पहले से ही लोन ले रखा है, उनके लिए अब वित्तीय योजना बनाना और लोन का भुगतान अनुशासित तरीके से करना और भी जरूरी हो गया है। उन्हें अपने बकाया मूलधन, लोन की बची हुई अवधि और मासिक देनदारियों का आकलन करना चाहिए। साथ ही, वे लोन का कुछ हिस्सा पहले चुकाने या अन्य लोन विकल्पों पर विचार कर सकते हैं, जहां उन्हें कुछ बचत होने की संभावना हो। ऐसा कोई भी फैसला लेते समय, उससे जुड़ी लागतों और अपने पास पर्याप्त वित्तीय बचत बनाए रखने की जरूरत को भी ध्यान में रखना चाहिए।
+
+### 'EMI में हो सकती है बढ़ोतरी' - BASIC होम लोन के सीईओ
+
+RBI MPC LIVE Updates: आरबीआई के रेपो रेट बढ़ाने पर अतुल मोंगा (BASIC होम लोन के CEO और को-फाउंडर) ने कहा है कि RBI द्वारा रेपो रेट में 50 बेसिस पॉइंट की बढ़ोतरी करके इसे 6% करना, महंगाई के दबाव को नियंत्रित करने पर उनके लगातार फोकस को दर्शाता है। हालांकि आर्थिक स्थिरता बनाए रखने के लिए मौद्रिक सख्ती एक महत्वपूर्ण उपाय है, लेकिन हाउसिंग फाइनेंस सेक्टर पर इसके असर पर बारीकी से ध्यान देने की जरूरत है। खासकर ऐसे समय में, जब भारत में अपना घर खरीदने की चाह रखने वालों के लिए 'किफायती होना'सबसे अहम बात है।
+
+मोंगा ने कहा कि लंबे समय तक चलने वाले लोन रीपेमेंट के दौरान इसका असर और भी ज्यादा हो जाता है। 30 साल की अवधि वाले ₹50 लाख के होम लोन के मामले में, 50 बेसिस पॉइंट की कुल बढ़ोतरी से मासिक EMI में लगभग ₹1,727 (PSU बैंक में) या ₹1,764 (प्राइवेट बैंक में) की वृद्धि हो सकती है। भले ही मासिक EMI में होने वाली यह बढ़ोतरी देखने में छोटी लगे, लेकिन पूरे लोन चुकाने की अवधि के दौरान इसका कुल असर काफी बड़ा हो सकता है।
+
+### RBI MPC LIVE Updates: ग्रामीण मांग पर दबाव की चिंता
+
+आरबीआई गवर्नर ने कहा है कि आगे चलकर, जलाशयों में कम जल स्तर और मजबूत अल नीनो की स्थिति खरीफ फसल के उत्पादन और ग्रामीण मांग पर दबाव डाल सकती है।
+
+### RBI MPC LIVE: आगे भी रेपो रेट में बढ़ोतरी की गुंजाइश
+
+भारत के केंद्रीय बैंक ने आगे और मौद्रिक सख्ती (monetary tightening) की गुंजाइश बनाए रखी है। बैंक का कहना है कि ब्याज दरें बढ़ाने के क्रम की गति और अवधि, आने वाले आंकड़ों पर निर्भर करेगी। मौद्रिक नीति समिति (MPC) ने कहा कि हाल के संकेतक बताते हैं कि आर्थिक गतिविधियां काफी हद तक मजबूत बनी हुई हैं, जबकि समिति महंगाई के परिदृश्य का आकलन करना जारी रखे हुए है।
+
+### RBI MPC Meeting LIVE Updates: ये हैं आरबीआई एमपीसी की 10 मुख्य बातें
+
+1. रेपो रेट में 50 bps की बढ़ोतरी 2. FY27 के लिए GDP ग्रोथ का अनुमान बढ़ाकर 7.5% किया गया 3. FY27 के लिए महंगाई का अनुमान बढ़ाकर 5.3% किया गया 4. नेट FDI इनफ्लो में सुधार 5. फॉरेन पोर्टफोलियो इन्वेस्टर्स (FPI) की वापसी 6. ट्रेड डेफिसिट (व्यापार घाटा) में कमी 7. बाहरी क्षेत्र (External sector) मजबूत बना हुआ है 8. अकाउंट एग्रीगेटर फ्रेमवर्क का विस्तार 9. विदेशी निवेश नियमों को सरल बनाया जाएगा 10. बैंक जारी करेंगे 'जनरल-परपज बॉन्ड'
+
+### RBI MPC LIVE: अकाउंट एग्रीगेटर फ्रेमवर्क का दायरा बढ़ा
+
+भारतीय रिजर्व बैंक (RBI) अकाउंट एग्रीगेटर फ्रेमवर्क का दायरा बढ़ाने जा रहा है, जिसमें अब जॉइंट डिपॉजिट अकाउंट और कानूनी इकाइयों (लीगल एंटिटीज) के खाते भी शामिल होंगे। शुक्रवार को गवर्नर संजय मल्होत्रा ने बताया कि विदेशी मुद्रा और सीमा-पार (क्रॉस-बॉर्डर) लेन-देन से जुड़े सवालों, स्पष्टीकरणों और शिकायतों के समाधान के लिए एक व्यवस्थित सिस्टम भी लाया जाएगा।
+
+### RBI MPC LIVE: RBI ने विदेशी निवेश को आसान बनाने के लिए कदम उठाए
+
+RBI गवर्नर संजय मल्होत्रा ने भारत में विदेशी निवेश को सरल बनाने के लिए चार उपायों की घोषणा की। इनमें विदेशी पोर्टफोलियो निवेश (FPI) के लिए सिंगल रूट, NRI और OCI के लिए निवेश की सुविधा, भारत के बाहर रहने वाले अन्य व्यक्तियों को सभी पात्र डेट इंस्ट्रूमेंट्स में निवेश करने की अनुमति होगी और FPI से जुड़े रिकॉर्ड इलेक्ट्रॉनिक रूप में उपलब्ध कराया जाना शामिल है।
+
+### RBI MPC LIVE: ' एक्सचेंज रेट में अत्यधिक उतार-चढ़ाव को रोकने के लिए प्रतिबद्ध'
+
+आरबीआई गर्वनर संजय मल्होत्रा ने कहा कि RBI विनिमय दर (एक्सचेंज रेट) में अत्यधिक उतार-चढ़ाव को रोकने के लिए प्रतिबद्ध है। विनिमय दर में व्यवस्थित उतार-चढ़ाव सुनिश्चित करने के लिए केंद्रीय बैंक की प्रतिबद्धता को दोहराया। मल्होत्रा ने कहा, "हम विनिमय दर में अत्यधिक उतार-चढ़ाव को रोककर, उसमें ऐसे व्यवस्थित बदलाव सुनिश्चित करने के लिए प्रतिबद्ध हैं, जो व्यापक आर्थिक बुनियादी कारकों (मैक्रोइकॉनॉमिक फंडामेंटल्स) के अनुरूप हों।"
+
+### RBI MPC LIVE Updates: नेट फॉरेन डायरेक्ट इन्वेस्टमेंट में हुआ इजाफा
+
+RBI गवर्नर संजय मल्होत्रा ने शुक्रवार को बताया कि वित्त वर्ष 2027 की पहली छमाही में नेट फॉरेन डायरेक्ट इन्वेस्टमेंट (FDI) का प्रवाह बढ़कर 9.5 अरब डॉलर हो गया, जो एक साल पहले 8.1 अरब डॉलर था। इसमें कुल आवक (ग्रॉस इनफ्लो) में बढ़ोतरी का बड़ा योगदान रहा। नवंबर में विदेशी पोर्टफोलियो निवेशक भी नेट खरीदार बन गए और उन्होंने 17.8 अरब डॉलर का निवेश किया। मजबूत कॉर्पोरेट नतीजों, कच्चे तेल की कीमतों में नरमी और बाजार के बेहतर सेंटीमेंट ने इस निवेश को बढ़ावा दिया। इसके अलावा, वैश्विक निवेशकों ने AI से जुड़े शेयरों से हटकर अपने निवेश में विविधता (डाइवर्सिफिकेशन) लाई।
+
+### RBI MPC Meeting LIVE: भारत का वस्तु व्यापार घाटा हुआ कम
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/business/biz-rbi-monetary-policy-meeting-live-updates-repo-rate-decision-today-lb-30000862.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `RBI MPC Meeting Live: आरबीआई ने किया रेपो रेट में 50 बेसिस प्वाइंट्स का इजाफा, बढ़ेगी आपकी EMI! महंगाई को लेकर दी चेतावनी - Jagran`,
+    summary_hi: `RBI Monetary Policy Live Updates: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी।`,
+    content_hi: `RBI Monetary Policy Live Updates: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी।
+
+RBI MPC Meeting Live: 10 बजे आरबीआई करेगा पॉलिसी रेट का एलान
+
+बिजनेस डेस्क, नई दिल्ली: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट (Repo Rate) में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी। आरबीआई गवर्नर ने सुबह 10 बजे मौद्रिक नीति के फैसलों की आधिकारिक घोषणा की। इससे पहले जानकारों का मानना था कि हालिया महंगाई के आंकड़ों और वैश्विक आर्थिक परिस्थितियों को देखते हुए केंद्रीय बैंक सख्त रुख अपना सकता है। इसी वजह से इस बार रेपो रेट में बढ़ोतरी की प्रबल संभावना जताई जा रही थी। कैसे पड़ेगा आप पर असर? रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+आरबीआई गवर्नर ने सुबह 10 बजे मौद्रिक नीति के फैसलों की आधिकारिक घोषणा की। इससे पहले जानकारों का मानना था कि हालिया महंगाई के आंकड़ों और वैश्विक आर्थिक परिस्थितियों को देखते हुए केंद्रीय बैंक सख्त रुख अपना सकता है। इसी वजह से इस बार रेपो रेट में बढ़ोतरी की प्रबल संभावना जताई जा रही थी। कैसे पड़ेगा आप पर असर? रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+### नवंबर में विदेशी निवेशकों ने भारतीय बाजारों में 17.8 अरब डॉलर का निवेश किया
+
+RBI MPC LIVE Updates: RBI गवर्नर संजय मल्होत्रा ने शुक्रवार को बताया कि वित्त वर्ष 2027 की पहली छमाही में नेट फॉरेन डायरेक्ट इन्वेस्टमेंट (FDI) बढ़कर 9.5 अरब डॉलर हो गया, जो एक साल पहले 8.1 अरब डॉलर था। इसमें कुल निवेश (ग्रॉस इनफ्लो) में बढ़ोतरी का बड़ा योगदान रहा। नवंबर में विदेशी पोर्टफोलियो निवेशक भी नेट खरीदार बन गए और उन्होंने 17.8 अरब डॉलर का निवेश किया।
+
+### घर खरीदने का फैसला हो सकता है प्रभावित - BASIC होम लोन के सीईओ
+
+BASIC होम लोन के सीईओ अतुल मोंगा के मुताबिक RBI के इस फैसले के बाद, उनकी भविष्य की गाइडेंस (forward guidance) और भी महत्वपूर्ण हो जाती है। घर खरीदार और कर्ज देने वाले बैंक, महंगाई, आर्थिक विकास और भविष्य में और अधिक मौद्रिक सख्ती की संभावनाओं पर RBI के आकलन पर कड़ी नजर रखेंगे। ब्याज दरों की दिशा के बारे में अधिक स्पष्टता मिलने से परिवारों को लोन लेने की योजना बनाने में मदद मिलेगी, और बैंकों को क्रेडिट की मांग तथा लोन चुकाने की क्षमता का आकलन करने में आसानी होगी। हाउसिंग मार्केट के नजरिए से देखें तो, लोन लेने की लागत में लगातार बढ़ोतरी घर खरीदने के फैसलों को प्रभावित कर सकती है, खासकर 'किफायती हाउसिंग सेगमेंट' में पहली बार घर खरीदने वालों के लिए। हालांकि, भारत में घरों की मांग को कई संरचनात्मक कारकों का समर्थन मिल रहा है, जैसे कि शहरीकरण, बढ़ती आय, इंफ्रास्ट्रक्चर डेवलपमेंट और अपना घर होने की बढ़ती आकांक्षाएं। हाउसिंग फाइनेंस इकोसिस्टम के लिए मुख्य प्राथमिकता यह सुनिश्चित करना होगा कि कर्ज की उपलब्धता, उधार लेने वालों की कर्ज चुकाने की क्षमता और लंबे समय तक खर्च उठाने की उनकी सामर्थ्य के अनुरूप बनी रहे।
+
+### 'घर खरीदारों का फैसला हो सकता है प्रभावित' - BASIC होम लोन के सीईओ
+
+BASIC होम लोन के सीईओ अतुल मोंगा के मुताबिक EMI पर पड़ने वाले तुरंत असर के अलावा, लोन लेने की बढ़ती लागत घर खरीदारों के फैसले को भी प्रभावित कर सकती है। कुछ संभावित खरीदार अपने बजट पर फिर से विचार कर सकते हैं, छोटी या सस्ती प्रॉपर्टी चुन सकते हैं, या फिर लोन की लागत के स्थिर होने तक अपना घर खरीदने का फैसला टाल सकते हैं। इसका असर 'किफायती' और 'मिड-इनकम' हाउसिंग सेगमेंट की मांग पर पड़ सकता है, जहां घर का किफायती होना खरीदारी का सबसे मुख्य आधार होता है। जिन लोगों ने पहले से ही लोन ले रखा है, उनके लिए अब वित्तीय योजना बनाना और लोन का भुगतान अनुशासित तरीके से करना और भी जरूरी हो गया है। उन्हें अपने बकाया मूलधन, लोन की बची हुई अवधि और मासिक देनदारियों का आकलन करना चाहिए। साथ ही, वे लोन का कुछ हिस्सा पहले चुकाने या अन्य लोन विकल्पों पर विचार कर सकते हैं, जहां उन्हें कुछ बचत होने की संभावना हो। ऐसा कोई भी फैसला लेते समय, उससे जुड़ी लागतों और अपने पास पर्याप्त वित्तीय बचत बनाए रखने की जरूरत को भी ध्यान में रखना चाहिए।
+
+### 'EMI में हो सकती है बढ़ोतरी' - BASIC होम लोन के सीईओ
+
+RBI MPC LIVE Updates: आरबीआई के रेपो रेट बढ़ाने पर अतुल मोंगा (BASIC होम लोन के CEO और को-फाउंडर) ने कहा है कि RBI द्वारा रेपो रेट में 50 बेसिस पॉइंट की बढ़ोतरी करके इसे 6% करना, महंगाई के दबाव को नियंत्रित करने पर उनके लगातार फोकस को दर्शाता है। हालांकि आर्थिक स्थिरता बनाए रखने के लिए मौद्रिक सख्ती एक महत्वपूर्ण उपाय है, लेकिन हाउसिंग फाइनेंस सेक्टर पर इसके असर पर बारीकी से ध्यान देने की जरूरत है। खासकर ऐसे समय में, जब भारत में अपना घर खरीदने की चाह रखने वालों के लिए 'किफायती होना'सबसे अहम बात है।
+
+मोंगा ने कहा कि लंबे समय तक चलने वाले लोन रीपेमेंट के दौरान इसका असर और भी ज्यादा हो जाता है। 30 साल की अवधि वाले ₹50 लाख के होम लोन के मामले में, 50 बेसिस पॉइंट की कुल बढ़ोतरी से मासिक EMI में लगभग ₹1,727 (PSU बैंक में) या ₹1,764 (प्राइवेट बैंक में) की वृद्धि हो सकती है। भले ही मासिक EMI में होने वाली यह बढ़ोतरी देखने में छोटी लगे, लेकिन पूरे लोन चुकाने की अवधि के दौरान इसका कुल असर काफी बड़ा हो सकता है।
+
+### RBI MPC LIVE Updates: ग्रामीण मांग पर दबाव की चिंता
+
+आरबीआई गवर्नर ने कहा है कि आगे चलकर, जलाशयों में कम जल स्तर और मजबूत अल नीनो की स्थिति खरीफ फसल के उत्पादन और ग्रामीण मांग पर दबाव डाल सकती है।
+
+### RBI MPC LIVE: आगे भी रेपो रेट में बढ़ोतरी की गुंजाइश
+
+भारत के केंद्रीय बैंक ने आगे और मौद्रिक सख्ती (monetary tightening) की गुंजाइश बनाए रखी है। बैंक का कहना है कि ब्याज दरें बढ़ाने के क्रम की गति और अवधि, आने वाले आंकड़ों पर निर्भर करेगी। मौद्रिक नीति समिति (MPC) ने कहा कि हाल के संकेतक बताते हैं कि आर्थिक गतिविधियां काफी हद तक मजबूत बनी हुई हैं, जबकि समिति महंगाई के परिदृश्य का आकलन करना जारी रखे हुए है।
+
+### RBI MPC Meeting LIVE Updates: ये हैं आरबीआई एमपीसी की 10 मुख्य बातें
+
+1. रेपो रेट में 50 bps की बढ़ोतरी 2. FY27 के लिए GDP ग्रोथ का अनुमान बढ़ाकर 7.5% किया गया 3. FY27 के लिए महंगाई का अनुमान बढ़ाकर 5.3% किया गया 4. नेट FDI इनफ्लो में सुधार 5. फॉरेन पोर्टफोलियो इन्वेस्टर्स (FPI) की वापसी 6. ट्रेड डेफिसिट (व्यापार घाटा) में कमी 7. बाहरी क्षेत्र (External sector) मजबूत बना हुआ है 8. अकाउंट एग्रीगेटर फ्रेमवर्क का विस्तार 9. विदेशी निवेश नियमों को सरल बनाया जाएगा 10. बैंक जारी करेंगे 'जनरल-परपज बॉन्ड'
+
+### RBI MPC LIVE: अकाउंट एग्रीगेटर फ्रेमवर्क का दायरा बढ़ा
+
+भारतीय रिजर्व बैंक (RBI) अकाउंट एग्रीगेटर फ्रेमवर्क का दायरा बढ़ाने जा रहा है, जिसमें अब जॉइंट डिपॉजिट अकाउंट और कानूनी इकाइयों (लीगल एंटिटीज) के खाते भी शामिल होंगे। शुक्रवार को गवर्नर संजय मल्होत्रा ने बताया कि विदेशी मुद्रा और सीमा-पार (क्रॉस-बॉर्डर) लेन-देन से जुड़े सवालों, स्पष्टीकरणों और शिकायतों के समाधान के लिए एक व्यवस्थित सिस्टम भी लाया जाएगा।
+
+### RBI MPC LIVE: RBI ने विदेशी निवेश को आसान बनाने के लिए कदम उठाए
+
+RBI गवर्नर संजय मल्होत्रा ने भारत में विदेशी निवेश को सरल बनाने के लिए चार उपायों की घोषणा की। इनमें विदेशी पोर्टफोलियो निवेश (FPI) के लिए सिंगल रूट, NRI और OCI के लिए निवेश की सुविधा, भारत के बाहर रहने वाले अन्य व्यक्तियों को सभी पात्र डेट इंस्ट्रूमेंट्स में निवेश करने की अनुमति होगी और FPI से जुड़े रिकॉर्ड इलेक्ट्रॉनिक रूप में उपलब्ध कराया जाना शामिल है।
+
+### RBI MPC LIVE: ' एक्सचेंज रेट में अत्यधिक उतार-चढ़ाव को रोकने के लिए प्रतिबद्ध'
+
+आरबीआई गर्वनर संजय मल्होत्रा ने कहा कि RBI विनिमय दर (एक्सचेंज रेट) में अत्यधिक उतार-चढ़ाव को रोकने के लिए प्रतिबद्ध है। विनिमय दर में व्यवस्थित उतार-चढ़ाव सुनिश्चित करने के लिए केंद्रीय बैंक की प्रतिबद्धता को दोहराया। मल्होत्रा ने कहा, "हम विनिमय दर में अत्यधिक उतार-चढ़ाव को रोककर, उसमें ऐसे व्यवस्थित बदलाव सुनिश्चित करने के लिए प्रतिबद्ध हैं, जो व्यापक आर्थिक बुनियादी कारकों (मैक्रोइकॉनॉमिक फंडामेंटल्स) के अनुरूप हों।"
+
+### RBI MPC LIVE Updates: नेट फॉरेन डायरेक्ट इन्वेस्टमेंट में हुआ इजाफा
+
+RBI गवर्नर संजय मल्होत्रा ने शुक्रवार को बताया कि वित्त वर्ष 2027 की पहली छमाही में नेट फॉरेन डायरेक्ट इन्वेस्टमेंट (FDI) का प्रवाह बढ़कर 9.5 अरब डॉलर हो गया, जो एक साल पहले 8.1 अरब डॉलर था। इसमें कुल आवक (ग्रॉस इनफ्लो) में बढ़ोतरी का बड़ा योगदान रहा। नवंबर में विदेशी पोर्टफोलियो निवेशक भी नेट खरीदार बन गए और उन्होंने 17.8 अरब डॉलर का निवेश किया। मजबूत कॉर्पोरेट नतीजों, कच्चे तेल की कीमतों में नरमी और बाजार के बेहतर सेंटीमेंट ने इस निवेश को बढ़ावा दिया। इसके अलावा, वैश्विक निवेशकों ने AI से जुड़े शेयरों से हटकर अपने निवेश में विविधता (डाइवर्सिफिकेशन) लाई।
+
+### RBI MPC Meeting LIVE: भारत का वस्तु व्यापार घाटा हुआ कम
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/business/biz-rbi-monetary-policy-meeting-live-updates-repo-rate-decision-today-lb-30000862.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक RBI MPC Meeting Live: आरबीआई ने किया रेपो रेट में 50 बेसिस प्वाइंट्स का इजाफा, बढ़ेगी आपकी EMI! महंगाई को लेकर दी चेतावनी - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 512,
+    title: `Security agencies and big tech accelerate transition to new encryption methods - GSMArena.com news - GSMArena.com`,
+    slug: `security-agencies-and-big-tech-accelerate-transition-to-new-encryption-2026`,
+    original_title: `Security agencies and big tech accelerate transition to new encryption methods - GSMArena.com news - GSMArena.com`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:20Z`,
+    updated_at: `2026-12-04T06:15:20Z`,
+    source_name: `GSMArena.com`,
+    source_url: `https://www.gsmarena.com/security_agencies_and_big_tech_want_to_accelerate_transition_toward_new_encryption_methods-news-75755.php`,
+    source_courtesy: `Source: GSMArena.com`,
+    image_url: `/images/articles/security-agencies-and-big-tech-accelerate-transition-to-new-encryption-2026.jpg`,
+    image_alt: `Security agencies and big tech accelerate transition to new encryption methods - GSMArena.com news - GSMArena.com`,
+    image_courtesy: `Image: GSMArena.com (External Source Attribution)`,
+    image_photographer: `GSMArena.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `With recent AI advancements, government agencies, along with the tech industry as a whole, are issuing a warning that current encryption standards may be vulnerable. The NSA, CISA, the National Cyber Director and major tech companies issued`,
+    content: `With recent AI advancements, government agencies, along with the tech industry as a whole, are issuing a warning that current encryption standards may be vulnerable. The NSA, CISA, the National Cyber Director and major tech companies issued a joint statement in which they recommend accelerating the migration from the current encryption security systems to new ones.
+
+The statement comes after Anthropic announced that it made significant advancements in cracking structured lattice cryptography. That doesn't mean AI can crack cryptography-based security systems, and even Anthropic admits that the findings from the internal tests don't have practical, real-world implications. Experts believe that quantum computing remains the biggest threat to modern encryption systems.
+
+Still, the industry believes in moving to post-quantum cryptography as soon as possible, with government agencies giving deadlines until 2035. Some critical infrastructure will likely migrate to PQC even sooner.
+
+We are probably decades away from quantum computers being practical. On the other hand, the speed of AI development might accelerate the process.
+
+Market manipulation. Gotta secure a nice fat bonus. 
+AI has nothing to do with quantum computing. Quantum resilience isn't something they started working on this year. For instance, Samsung's phones has had this fully integrated since almo...
+
+Home News Reviews Compare Coverage Glossary FAQ RSS Youtube Instagram TikTok Facebook Twitter
+
+© 2000-2026 GSMArena.com Mobile version Android app Tools Contact us Merch store Privacy Terms of use
+
+---
+
+**Original Source:** [GSMArena.com](https://www.gsmarena.com/security_agencies_and_big_tech_want_to_accelerate_transition_toward_new_encryption_methods-news-75755.php)`,
+    title_en: `Security agencies and big tech accelerate transition to new encryption methods - GSMArena.com news - GSMArena.com`,
+    summary_en: `With recent AI advancements, government agencies, along with the tech industry as a whole, are issuing a warning that current encryption standards may be vulnerable. The NSA, CISA, the National Cyber Director and major tech companies issued`,
+    content_en: `With recent AI advancements, government agencies, along with the tech industry as a whole, are issuing a warning that current encryption standards may be vulnerable. The NSA, CISA, the National Cyber Director and major tech companies issued a joint statement in which they recommend accelerating the migration from the current encryption security systems to new ones.
+
+The statement comes after Anthropic announced that it made significant advancements in cracking structured lattice cryptography. That doesn't mean AI can crack cryptography-based security systems, and even Anthropic admits that the findings from the internal tests don't have practical, real-world implications. Experts believe that quantum computing remains the biggest threat to modern encryption systems.
+
+Still, the industry believes in moving to post-quantum cryptography as soon as possible, with government agencies giving deadlines until 2035. Some critical infrastructure will likely migrate to PQC even sooner.
+
+We are probably decades away from quantum computers being practical. On the other hand, the speed of AI development might accelerate the process.
+
+Market manipulation. Gotta secure a nice fat bonus. 
+AI has nothing to do with quantum computing. Quantum resilience isn't something they started working on this year. For instance, Samsung's phones has had this fully integrated since almo...
+
+Home News Reviews Compare Coverage Glossary FAQ RSS Youtube Instagram TikTok Facebook Twitter
+
+© 2000-2026 GSMArena.com Mobile version Android app Tools Contact us Merch store Privacy Terms of use
+
+---
+
+**Original Source:** [GSMArena.com](https://www.gsmarena.com/security_agencies_and_big_tech_want_to_accelerate_transition_toward_new_encryption_methods-news-75755.php)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to GSMArena.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Security agencies and big tech accelerate transition to new encryption methods - GSMArena.com news - GSMArena.com.`,
+    primary_source: `GSMArena.com`,
+  },
+  {
+    id: 513,
+    title: `Gold Rate Today 3 December 2026: आज सोना सस्ता हुआ या महंगा? देखें आपके शहर में 24, 22, 18 कैरेट के दाम - Jagran Josh`,
+    slug: `gold-rate-today-3-december-2026-24-22-18-jagran-josh-2026`,
+    original_title: `Gold Rate Today 3 December 2026: आज सोना सस्ता हुआ या महंगा? देखें आपके शहर में 24, 22, 18 कैरेट के दाम - Jagran Josh`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:22Z`,
+    updated_at: `2026-12-04T06:15:22Z`,
+    source_name: `Jagran Josh`,
+    source_url: `https://www.jagranjosh.com/general-knowledge/gold-rate-today-3-december-2026-check-24k-22k-gold-prices-kya-hai-sone-ka-bhav-city-wise-in-lucknow-mumbai-noida-delhi-chennai-kolkata-bihar-varanasi-1820014394-2`,
+    source_courtesy: `Source: Jagran Josh`,
+    image_url: `/images/articles/gold-rate-today-3-december-2026-24-22-18-jagran-josh-2026.webp`,
+    image_alt: `Gold Rate Today 3 December 2026: आज सोना सस्ता हुआ या महंगा? देखें आपके शहर में 24, 22, 18 कैरेट के दाम - Jagran Josh`,
+    image_courtesy: `Image: Jagran Josh (External Source Attribution)`,
+    image_photographer: `Jagran Josh`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Gold Rate Today 3 December 2026 Kitna hai aaj sone ka daam: यदि आप आज सोना खरीदने की योजना बना रहे हैं तो बाजार के ताजा भाव जरूर जान लें। दिसंबर की शुरुआत से ही सोने की कीमतों में उतार-चढ़ाव देखने को मिल रहा है। कभी घरेलू बाजार में सोना तेज`,
+    content: `Gold Rate Today 3 December 2026 Kitna hai aaj sone ka daam: यदि आप आज सोना खरीदने की योजना बना रहे हैं तो बाजार के ताजा भाव जरूर जान लें। दिसंबर की शुरुआत से ही सोने की कीमतों में उतार-चढ़ाव देखने को मिल रहा है। कभी घरेलू बाजार में सोना तेजी पकड़ रहा है तो कभी अंतरराष्ट्रीय बाजार के दबाव में इसकी कीमतों में गिरावट आ रही है।
+
+गुरुवार, 3 दिसंबर को भी सोने के भाव अलग-अलग शहरों में अलग स्तर पर दर्ज किए गए हैं। ऐसे में गहने खरीदने से पहले अपने शहर में 24 कैरेट, 22 कैरेट और 18 कैरेट गोल्ड की कीमत चेक करना जरूरी है।आज सोने का भाव कितना है?Gold Rate Today 3 December 2026: 3 दिसंबर 2026 को भारत में सोने की कीमतों को लेकर अलग-अलग बुलियन ट्रैकर्स और शहरों के आंकड़ों में अंतर देखने को मिल रहा है।
+
+उपलब्ध आंकड़ों के मुताबिक, 24 कैरेट सोने का भाव करीब 1,25,990 रुपये से 1,27,070 रुपये प्रति 10 ग्राम के बीच है। वहीं, 22 कैरेट सोने की कीमत लगभग 1,15,400 रुपये से 1,20,800 रुपये प्रति 10 ग्राम के आसपास दर्ज की गई है।शहर24 कैरेट सोना (₹/10 ग्राम)22 कैरेट सोना (₹/10 ग्राम)मुंबई₹1,26,840₹1,16,270दिल्ली₹1,26,620₹1,16,068चेन्नई₹1,27,200₹1,16,600कोलकाता₹1,26,670₹1,16,114बेंगलुरु₹1,26,940₹1,16,362हैदराबाद₹1,27,040₹1,16,453हालांकि, अलग-अलग स्रोतों में कीमतों का अंतर हो सकता है।
+
+इन दरों में GST और ज्वेलरी की मेकिंग चार्ज शामिल नहीं हैं।दिल्ली में सोने का भाव (Gold Rate in Delhi)दिल्ली में 3 दिसंबर को सोने की कीमतों में बढ़त दर्ज की गई। उपलब्ध आंकड़ों के मुताबिक, 24 कैरेट सोने का भाव 1,30,188.30 रुपये प्रति 10 ग्राम और 22 कैरेट सोने की कीमत 1,19,851.70 रुपये प्रति 10 ग्राम रही।
+
+दोनों कैरेट के भाव में करीब 0.7 फीसदी की तेजी देखने को मिली।सोने की शुद्धता 10 ग्राम का भाव24 कैरेट ₹1,30,188.3022 कैरेट ₹1,19,851.70नोएडा में आज सोने की कीमत (Gold Rate in Noida)उत्तर प्रदेश के नोएडा में भी 3 दिसंबर को सोने के ताजा भाव जारी किए गए हैं। यहां 24 कैरेट गोल्ड की कीमत 12,686 रुपये प्रति ग्राम है।
+
+वहीं, 22 कैरेट सोना 11,629 रुपये और 18 कैरेट गोल्ड 9,515 रुपये प्रति ग्राम पर मिल रहा है।नोएडा में 3 दिसंबर 2026 को सोने का भावशुद्धता 1 ग्राम 8 ग्राम 10 ग्राम24 कैरेट ₹12,686 ₹1,01,488 ₹1,26,86022 कैरेट ₹11,629 ₹93,032 ₹1,16,29018 कैरेट ₹9,515 ₹76,120 ₹95,150देश के शहरों में Aaj ka Gold Price Kya Hai देखें लिस्ट शहर24 कैरेट सोना (10 ग्राम)22 कैरेट सोना (10 ग्राम)18 कैरेट सोना (10 ग्राम)पटना₹125400₹114950₹94060लखनऊ₹125500₹115050₹94160मेरठ₹125500₹115050₹94160अयोध्या₹125500₹115050₹94160कानपुर₹125500₹115050₹94160अलीगढ़₹125500₹115050₹94160मुरादाबाद₹125500₹115050₹94160मिर्जापुर₹125500₹115050₹94160झांसी₹125500₹115050₹94160मथुरा₹125500₹115050₹94160आगरा₹125500₹115050₹94160गोरखपुर₹125500₹115050₹94160बरेली₹125500₹115050₹94160प्रयागराज₹125500₹115050₹94160वाराणसी₹125500₹115050₹94160गाजियाबाद₹125500₹115050₹94160नोएडा₹125500₹115050₹94160गुरुग्राम₹125500₹115050₹94160चंडीगढ़₹125500₹115050₹94160जयपुर₹125500₹115050₹94160लुधियाना₹125500₹115050₹94160गुवाहाटी₹125350₹114900₹94010सूरत₹125400₹114950₹94060इंदौर₹125400₹114950₹94060भोपाल₹125400₹114950₹94060अहमदाबाद₹125400₹114950₹94060वडोदरा₹125400₹114950₹94060मुंबई में सोने का भाव कितना है?मुंबई के सर्राफा बाजार में बुधवार को सोने की कीमतों में गिरावट दर्ज की गई।
+
+बुलियन मार्केट के आंकड़ों के अनुसार, 99.5 फीसदी शुद्धता वाला स्टैंडर्ड गोल्ड 1,24,433 रुपये प्रति 10 ग्राम पर रहा। वहीं, 99.9 फीसदी शुद्धता वाले प्योर गोल्ड का भाव 1,24,933 रुपये प्रति 10 ग्राम दर्ज किया गया।MCX पर सोने-चांदी की कीमतों में हलचलघरेलू वायदा बाजार यानी मल्टी कमोडिटी एक्सचेंज (MCX) पर बुधवार को सोने की कीमतों में रिकवरी देखने को मिली।
+
+दिसंबर डिलीवरी वाले गोल्ड फ्यूचर का भाव 1.6 फीसदी बढ़कर 1,24,767 रुपये प्रति 10 ग्राम पर बंद हुआ।दूसरी ओर, चांदी ने सोने से बेहतर प्रदर्शन किया। चांदी के वायदा भाव में 3.35 फीसदी की तेजी आई और यह 1,54,510 रुपये प्रति किलोग्राम पर पहुंच गई।आखिर क्यों बदल रहे हैं सोने के दाम?सोने की कीमतों में उतार-चढ़ाव के पीछे अमेरिकी अर्थव्यवस्था से जुड़े आंकड़े और फेडरल रिजर्व की ब्याज दरों को लेकर बाजार की उम्मीदें अहम भूमिका निभा रही हैं।
+
+कमजोर अमेरिकी रोजगार आंकड़ों से कीमती धातुओं की मांग को समर्थन मिला है। हालांकि, मजबूत डॉलर और अमेरिकी बॉन्ड यील्ड के कारण अंतरराष्ट्रीय बाजार में सोने पर दबाव भी बना हुआ है।नोट: सोने के ऊपर दिए गए भाव अलग-अलग बाजार स्रोतों से प्राप्त आंकड़ों पर आधारित हैं। शहर, ज्वेलर और शुद्धता के हिसाब से कीमतों में अंतर हो सकता है।
+
+गहने खरीदते समय GST, मेकिंग चार्ज और हॉलमार्किंग शुल्क अलग से देना पड़ सकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran Josh](https://www.jagranjosh.com/general-knowledge/gold-rate-today-3-december-2026-check-24k-22k-gold-prices-kya-hai-sone-ka-bhav-city-wise-in-lucknow-mumbai-noida-delhi-chennai-kolkata-bihar-varanasi-1820014394-2)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold Rate Today 3 December 2026: आज सोना सस्ता हुआ या महंगा? देखें आपके शहर में 24, 22, 18 कैरेट के दाम - Jagran Josh`,
+    summary_hi: `Gold Rate Today 3 December 2026 Kitna hai aaj sone ka daam: यदि आप आज सोना खरीदने की योजना बना रहे हैं तो बाजार के ताजा भाव जरूर जान लें। दिसंबर की शुरुआत से ही सोने की कीमतों में उतार-चढ़ाव देखने को मिल रहा है। कभी घरेलू बाजार में सोना तेज`,
+    content_hi: `Gold Rate Today 3 December 2026 Kitna hai aaj sone ka daam: यदि आप आज सोना खरीदने की योजना बना रहे हैं तो बाजार के ताजा भाव जरूर जान लें। दिसंबर की शुरुआत से ही सोने की कीमतों में उतार-चढ़ाव देखने को मिल रहा है। कभी घरेलू बाजार में सोना तेजी पकड़ रहा है तो कभी अंतरराष्ट्रीय बाजार के दबाव में इसकी कीमतों में गिरावट आ रही है।
+
+गुरुवार, 3 दिसंबर को भी सोने के भाव अलग-अलग शहरों में अलग स्तर पर दर्ज किए गए हैं। ऐसे में गहने खरीदने से पहले अपने शहर में 24 कैरेट, 22 कैरेट और 18 कैरेट गोल्ड की कीमत चेक करना जरूरी है।आज सोने का भाव कितना है?Gold Rate Today 3 December 2026: 3 दिसंबर 2026 को भारत में सोने की कीमतों को लेकर अलग-अलग बुलियन ट्रैकर्स और शहरों के आंकड़ों में अंतर देखने को मिल रहा है।
+
+उपलब्ध आंकड़ों के मुताबिक, 24 कैरेट सोने का भाव करीब 1,25,990 रुपये से 1,27,070 रुपये प्रति 10 ग्राम के बीच है। वहीं, 22 कैरेट सोने की कीमत लगभग 1,15,400 रुपये से 1,20,800 रुपये प्रति 10 ग्राम के आसपास दर्ज की गई है।शहर24 कैरेट सोना (₹/10 ग्राम)22 कैरेट सोना (₹/10 ग्राम)मुंबई₹1,26,840₹1,16,270दिल्ली₹1,26,620₹1,16,068चेन्नई₹1,27,200₹1,16,600कोलकाता₹1,26,670₹1,16,114बेंगलुरु₹1,26,940₹1,16,362हैदराबाद₹1,27,040₹1,16,453हालांकि, अलग-अलग स्रोतों में कीमतों का अंतर हो सकता है।
+
+इन दरों में GST और ज्वेलरी की मेकिंग चार्ज शामिल नहीं हैं।दिल्ली में सोने का भाव (Gold Rate in Delhi)दिल्ली में 3 दिसंबर को सोने की कीमतों में बढ़त दर्ज की गई। उपलब्ध आंकड़ों के मुताबिक, 24 कैरेट सोने का भाव 1,30,188.30 रुपये प्रति 10 ग्राम और 22 कैरेट सोने की कीमत 1,19,851.70 रुपये प्रति 10 ग्राम रही।
+
+दोनों कैरेट के भाव में करीब 0.7 फीसदी की तेजी देखने को मिली।सोने की शुद्धता 10 ग्राम का भाव24 कैरेट ₹1,30,188.3022 कैरेट ₹1,19,851.70नोएडा में आज सोने की कीमत (Gold Rate in Noida)उत्तर प्रदेश के नोएडा में भी 3 दिसंबर को सोने के ताजा भाव जारी किए गए हैं। यहां 24 कैरेट गोल्ड की कीमत 12,686 रुपये प्रति ग्राम है।
+
+वहीं, 22 कैरेट सोना 11,629 रुपये और 18 कैरेट गोल्ड 9,515 रुपये प्रति ग्राम पर मिल रहा है।नोएडा में 3 दिसंबर 2026 को सोने का भावशुद्धता 1 ग्राम 8 ग्राम 10 ग्राम24 कैरेट ₹12,686 ₹1,01,488 ₹1,26,86022 कैरेट ₹11,629 ₹93,032 ₹1,16,29018 कैरेट ₹9,515 ₹76,120 ₹95,150देश के शहरों में Aaj ka Gold Price Kya Hai देखें लिस्ट शहर24 कैरेट सोना (10 ग्राम)22 कैरेट सोना (10 ग्राम)18 कैरेट सोना (10 ग्राम)पटना₹125400₹114950₹94060लखनऊ₹125500₹115050₹94160मेरठ₹125500₹115050₹94160अयोध्या₹125500₹115050₹94160कानपुर₹125500₹115050₹94160अलीगढ़₹125500₹115050₹94160मुरादाबाद₹125500₹115050₹94160मिर्जापुर₹125500₹115050₹94160झांसी₹125500₹115050₹94160मथुरा₹125500₹115050₹94160आगरा₹125500₹115050₹94160गोरखपुर₹125500₹115050₹94160बरेली₹125500₹115050₹94160प्रयागराज₹125500₹115050₹94160वाराणसी₹125500₹115050₹94160गाजियाबाद₹125500₹115050₹94160नोएडा₹125500₹115050₹94160गुरुग्राम₹125500₹115050₹94160चंडीगढ़₹125500₹115050₹94160जयपुर₹125500₹115050₹94160लुधियाना₹125500₹115050₹94160गुवाहाटी₹125350₹114900₹94010सूरत₹125400₹114950₹94060इंदौर₹125400₹114950₹94060भोपाल₹125400₹114950₹94060अहमदाबाद₹125400₹114950₹94060वडोदरा₹125400₹114950₹94060मुंबई में सोने का भाव कितना है?मुंबई के सर्राफा बाजार में बुधवार को सोने की कीमतों में गिरावट दर्ज की गई।
+
+बुलियन मार्केट के आंकड़ों के अनुसार, 99.5 फीसदी शुद्धता वाला स्टैंडर्ड गोल्ड 1,24,433 रुपये प्रति 10 ग्राम पर रहा। वहीं, 99.9 फीसदी शुद्धता वाले प्योर गोल्ड का भाव 1,24,933 रुपये प्रति 10 ग्राम दर्ज किया गया।MCX पर सोने-चांदी की कीमतों में हलचलघरेलू वायदा बाजार यानी मल्टी कमोडिटी एक्सचेंज (MCX) पर बुधवार को सोने की कीमतों में रिकवरी देखने को मिली।
+
+दिसंबर डिलीवरी वाले गोल्ड फ्यूचर का भाव 1.6 फीसदी बढ़कर 1,24,767 रुपये प्रति 10 ग्राम पर बंद हुआ।दूसरी ओर, चांदी ने सोने से बेहतर प्रदर्शन किया। चांदी के वायदा भाव में 3.35 फीसदी की तेजी आई और यह 1,54,510 रुपये प्रति किलोग्राम पर पहुंच गई।आखिर क्यों बदल रहे हैं सोने के दाम?सोने की कीमतों में उतार-चढ़ाव के पीछे अमेरिकी अर्थव्यवस्था से जुड़े आंकड़े और फेडरल रिजर्व की ब्याज दरों को लेकर बाजार की उम्मीदें अहम भूमिका निभा रही हैं।
+
+कमजोर अमेरिकी रोजगार आंकड़ों से कीमती धातुओं की मांग को समर्थन मिला है। हालांकि, मजबूत डॉलर और अमेरिकी बॉन्ड यील्ड के कारण अंतरराष्ट्रीय बाजार में सोने पर दबाव भी बना हुआ है।नोट: सोने के ऊपर दिए गए भाव अलग-अलग बाजार स्रोतों से प्राप्त आंकड़ों पर आधारित हैं। शहर, ज्वेलर और शुद्धता के हिसाब से कीमतों में अंतर हो सकता है।
+
+गहने खरीदते समय GST, मेकिंग चार्ज और हॉलमार्किंग शुल्क अलग से देना पड़ सकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran Josh](https://www.jagranjosh.com/general-knowledge/gold-rate-today-3-december-2026-check-24k-22k-gold-prices-kya-hai-sone-ka-bhav-city-wise-in-lucknow-mumbai-noida-delhi-chennai-kolkata-bihar-varanasi-1820014394-2)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Jagran Josh के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold Rate Today 3 December 2026: आज सोना सस्ता हुआ या महंगा? देखें आपके शहर में 24, 22, 18 कैरेट के दाम - Jagran Josh से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran Josh`,
+  },
+  {
+    id: 514,
+    title: `Apple Stores Face Repair-Parts Crunch as iPhone Duo Screen Complaints Linger - BigGo Finance`,
+    slug: `apple-stores-face-repair-parts-crunch-as-iphone-duo-screen-complaints-2026`,
+    original_title: `Apple Stores Face Repair-Parts Crunch as iPhone Duo Screen Complaints Linger - BigGo Finance`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:25Z`,
+    updated_at: `2026-12-04T06:15:25Z`,
+    source_name: `BigGo Finance`,
+    source_url: `https://finance.biggo.com/news/097abea8-2c93-4c3f-82aa-370a1c604c5b`,
+    source_courtesy: `Source: BigGo Finance`,
+    image_url: `/images/articles/apple-stores-face-repair-parts-crunch-as-iphone-duo-screen-complaints-2026.webp`,
+    image_alt: `Apple Stores Face Repair-Parts Crunch as iPhone Duo Screen Complaints Linger - BigGo Finance`,
+    image_courtesy: `Image: BigGo Finance (External Source Attribution)`,
+    image_photographer: `BigGo Finance`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Apple Inc.'s retail stores are running short of replacement parts for the iPhone Duo, including display assemblies, as owners of the company's first foldable phone keep bringing in units with cracked inner screens, people familiar with the `,
+    content: `Apple Inc.'s retail stores are running short of replacement parts for the iPhone Duo, including display assemblies, as owners of the company's first foldable phone keep bringing in units with cracked inner screens, people familiar with the matter said.
+
+The component squeeze, disclosed to store employees in an internal memo this week, marks a shift in the problem Apple is managing: the constraint has moved from finished devices to service inventory. The memo said the shortages would be resolved soon, and it outlined a revised sequence of options for handling damaged units.
+
+Under the new guidance, staff are told to attempt a repair first when parts are on hand. If no components are available, stores should offer a dedicated replacement device; failing that, a new retail unit if one is in stock. If none of those options can be met, employees are to order a replacement device and place the customer on a waiting list. Some owners are now queued at stores for parts or swap units.
+
+That is a change from the approach Apple took when the cracking reports first surfaced in October. At the time, with no repair stock or service-only handsets on hand, the company swapped affected phones for new retail-boxed devices. As parts arrived in recent weeks, it moved to repairing the units instead. A cracked Duo requires a new inner display assembly, a component that bundles the hinge, the inner panel and the cover layer, and the repair also involves replacing both batteries.
+
+Apple has played down the scope of the problem. Chief Executive John Ternus told Reuters last month that "a very small percentage" of iPhone Duo units had been returned over display issues, adding that the company was replacing the returned phones and remained unable to keep up with demand, with no timeline for closing the gap. Apple did not respond to a request for comment on the parts situation.
+
+Beyond the hairline fractures running down the middle of the screen, owners have reported what appears to be bubbling or a protrusion at the hinge beneath the display, along with enclosures that come loose or sit misaligned, according to the report.
+
+The Duo, which starts at $1,999, went on sale in late October and sold out online within hours of preorders opening, with estimated delivery dates quickly slipping into 2027. Availability has since improved: a check of Apple's website put shipping at mid-to-late December, and larger retail locations are now receiving roughly 100 units a day without selling out immediately.
+
+Note: Figures as reported; retail stock levels refer to Apple's larger store locations.
+
+Despite the hardware complaints, demand has held up. Recent research indicates the Duo is outselling the foldables sold by Samsung Electronics Co. Ltd. (005930.KS), the category's longtime leader, giving Apple a strong entry into a segment it had long avoided.
+
+The repair backlog carries consequences beyond customer inconvenience. Foldables are more service-intensive than slab phones, and a shortage of display assemblies ties up inventory and store labor while putting pressure on Apple's service margins during the crucial holiday quarter. For investors, the more closely watched question is whether the component constraints stay confined to after-sales operations or begin to weigh on sales momentum for a product Apple is counting on to revive hardware growth.
+
+The company is under pressure to open new revenue streams as a memory-chip price surge tied to the artificial-intelligence buildout raises component costs. It has rolled out a slate of products in recent months, none of which has drawn the attention given to the Duo.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/097abea8-2c93-4c3f-82aa-370a1c604c5b)`,
+    title_en: `Apple Stores Face Repair-Parts Crunch as iPhone Duo Screen Complaints Linger - BigGo Finance`,
+    summary_en: `Apple Inc.'s retail stores are running short of replacement parts for the iPhone Duo, including display assemblies, as owners of the company's first foldable phone keep bringing in units with cracked inner screens, people familiar with the `,
+    content_en: `Apple Inc.'s retail stores are running short of replacement parts for the iPhone Duo, including display assemblies, as owners of the company's first foldable phone keep bringing in units with cracked inner screens, people familiar with the matter said.
+
+The component squeeze, disclosed to store employees in an internal memo this week, marks a shift in the problem Apple is managing: the constraint has moved from finished devices to service inventory. The memo said the shortages would be resolved soon, and it outlined a revised sequence of options for handling damaged units.
+
+Under the new guidance, staff are told to attempt a repair first when parts are on hand. If no components are available, stores should offer a dedicated replacement device; failing that, a new retail unit if one is in stock. If none of those options can be met, employees are to order a replacement device and place the customer on a waiting list. Some owners are now queued at stores for parts or swap units.
+
+That is a change from the approach Apple took when the cracking reports first surfaced in October. At the time, with no repair stock or service-only handsets on hand, the company swapped affected phones for new retail-boxed devices. As parts arrived in recent weeks, it moved to repairing the units instead. A cracked Duo requires a new inner display assembly, a component that bundles the hinge, the inner panel and the cover layer, and the repair also involves replacing both batteries.
+
+Apple has played down the scope of the problem. Chief Executive John Ternus told Reuters last month that "a very small percentage" of iPhone Duo units had been returned over display issues, adding that the company was replacing the returned phones and remained unable to keep up with demand, with no timeline for closing the gap. Apple did not respond to a request for comment on the parts situation.
+
+Beyond the hairline fractures running down the middle of the screen, owners have reported what appears to be bubbling or a protrusion at the hinge beneath the display, along with enclosures that come loose or sit misaligned, according to the report.
+
+The Duo, which starts at $1,999, went on sale in late October and sold out online within hours of preorders opening, with estimated delivery dates quickly slipping into 2027. Availability has since improved: a check of Apple's website put shipping at mid-to-late December, and larger retail locations are now receiving roughly 100 units a day without selling out immediately.
+
+Note: Figures as reported; retail stock levels refer to Apple's larger store locations.
+
+Despite the hardware complaints, demand has held up. Recent research indicates the Duo is outselling the foldables sold by Samsung Electronics Co. Ltd. (005930.KS), the category's longtime leader, giving Apple a strong entry into a segment it had long avoided.
+
+The repair backlog carries consequences beyond customer inconvenience. Foldables are more service-intensive than slab phones, and a shortage of display assemblies ties up inventory and store labor while putting pressure on Apple's service margins during the crucial holiday quarter. For investors, the more closely watched question is whether the component constraints stay confined to after-sales operations or begin to weigh on sales momentum for a product Apple is counting on to revive hardware growth.
+
+The company is under pressure to open new revenue streams as a memory-chip price surge tied to the artificial-intelligence buildout raises component costs. It has rolled out a slate of products in recent months, none of which has drawn the attention given to the Duo.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/097abea8-2c93-4c3f-82aa-370a1c604c5b)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BigGo Finance.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Apple Stores Face Repair-Parts Crunch as iPhone Duo Screen Complaints Linger - BigGo Finance.`,
+    primary_source: `BigGo Finance`,
+  },
+  {
+    id: 515,
+    title: `41MP सेंसर के साथ आया Nikon Z70, जानें कीमत और फीचर्स - ABP News`,
+    slug: `41mp-nikon-z70-abp-news-2026`,
+    original_title: `41MP सेंसर के साथ आया Nikon Z70, जानें कीमत और फीचर्स - ABP News`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:29Z`,
+    updated_at: `2026-12-04T06:15:29Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/technology/nikon-z70-aps-c-mirrorless-camera-launch-in-india-with-41-mp-sensor-know-its-price-and-specifications-3222810`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/41mp-nikon-z70-abp-news-2026.jpg`,
+    image_alt: `41MP सेंसर के साथ आया Nikon Z70, जानें कीमत और फीचर्स - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Nikon Z70 Mirrorless Camera : फोटोग्राफी और वीडियोग्राफी के शौकीनों के लिए कैमरा चुनते समय मेगापिक्सल देखना काफी नहीं होता है. तेजी से मूव करने वाले सब्जेक्ट की फोटो लेना, कम समय में कई शॉट कैप्चर करना और हाई क्वालिटी वीडियो रिकॉर्ड करना भी`,
+    content: `Nikon Z70 Mirrorless Camera : फोटोग्राफी और वीडियोग्राफी के शौकीनों के लिए कैमरा चुनते समय मेगापिक्सल देखना काफी नहीं होता है. तेजी से मूव करने वाले सब्जेक्ट की फोटो लेना, कम समय में कई शॉट कैप्चर करना और हाई क्वालिटी वीडियो रिकॉर्ड करना भी जरूरी है. इसी बदलते यूज के बीच Nikon ने भारतीय बाजार में अपना नया मिररलेस कैमरा Nikon Z70 लॉन्च किया है.
+
+कंपनी ने इसे ऐसे फोटोग्राफर्स और वीडियोग्राफर्स के लिए पेश किया है, जिन्हें हाई रेजोल्यूशन इमेज के साथ तेज शूटिंग की सुविधा चाहिए. इस कैमरे में 41 मेगापिक्सल का नया सेंसर दिया गया है. तो आइए जानते हैं कि इसकी कीमत, फीचर्स और उपलब्धता क्या है.&nbsp;
+Nikon Z70 के खास फीचर्स क्या हैं?
+
+इस कैमरे की सबसे बड़ी खासियत इसका 41 मेगापिक्सल का बैक-इल्यूमिनेटेड CMOS सेंसर है. इसे Nikon के EXPEED 7 इमेज प्रोसेसिंग इंजन के साथ जोड़ा गया है. कंपनी के मुताबिक, यह कॉम्बिनेशन फोटो में बारीक डिटेल और हाई रेजोल्यूशन देने में मदद करता है. इसमें 1.4x और 2.0x डिजिटल टेलीफोटो कन्वर्टर का ऑप्शन भी मिलता है.
+
+Nikon ने नए रिमोट कंट्रोलर और अल्ट्रा-वाइड एंगल लेंस की भी घोषणा की है, जो एक साथ कई कैमरों से शूटिंग और लैंडस्केप साथ ही कम रोशनी में फोटोग्राफी को आसान बनाएंगे.&nbsp;Nikon Z70 से फोटोग्राफी और वीडियोग्राफी में कैसे मिलेगी मदद? Nikon Z70 में इन-बॉडी इमेज स्टेबलाइजेशन दिया गया है.
+
+यह सेंटर में 7.5 स्टॉप और फोटो के किनारों पर 6.5 स्टॉप तक स्टेबलाइजेशन देने के लिए रेटेड है. वीडियो बनाने वालों के लिए इसमें इंटरनल 8K/60p 12-bit RAW रिकॉर्डिंग का सपोर्ट मिलता है. इसके अलावा 120p तक वीडियो रिकॉर्ड करके स्लो-मोशन फुटेज भी तैयार किया जा सकता है. यह भी पढ़ें - Vivo X500 Price: आज से शुरू होगी Vivo X500 की बिक्री, जानें भारत में इसकी कीमत
+Nikon Z70 में 120fps शूटिंग और ऑटोफोकस कैसे करता है काम?
+
+तेजी से होने वाली एक्टिविटी को कैमरे में कैप्चर करने के लिए इसमें High-Speed Frame Capture+ मोड दिया गया है. इसकी मदद से 120fps तक लगातार फोटो ली जा सकती हैं, हालांकि इस मोड में 2.4x क्रॉप के साथ करीब 6.9 मेगापिक्सल की फोटो मिलती हैं. इसमें Pre-Release Capture फीचर भी है, जो शटर बटन पूरी तरह दबाने से पहले एक सेकंड तक फोटो को बफर कर सकता है.
+
+कैमरा हर सेकंड 120 ऑटोफोकस कैलकुलेशन भी करता है और सब्जेक्ट की पहचान के साथ उसकी ट्रैकिंग कर सकता है. Nikon Z70 की कीमत कितनी है? Nikon Z70 की भारत में शुरुआती कीमत 2,19,995 रुपये रखी गई है. यह कीमत सिर्फ कैमरा बॉडी की है. कंपनी इसे दो लेंस ऑप्शन NIKKOR Z DX 16-50mm और NIKKOR Z DX 18-140mm के साथ भी उपलब्ध कराएगी, हालांकि इन लेंस किट की कीमतों का खुलासा अभी नहीं किया गया है.
+
+यूजर इस कैमरे को Nikon India कीआधिकारिक वेबसाइट से खरीद सकते हैं. यह भी पढ़ें - GTA 6 Records : बिना गेम डिस्क के GTA 6 कैसे बना नंबर-1? बिक्री ने चौंकाया
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/nikon-z70-aps-c-mirrorless-camera-launch-in-india-with-41-mp-sensor-know-its-price-and-specifications-3222810)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `41MP सेंसर के साथ आया Nikon Z70, जानें कीमत और फीचर्स - ABP News`,
+    summary_hi: `Nikon Z70 Mirrorless Camera : फोटोग्राफी और वीडियोग्राफी के शौकीनों के लिए कैमरा चुनते समय मेगापिक्सल देखना काफी नहीं होता है. तेजी से मूव करने वाले सब्जेक्ट की फोटो लेना, कम समय में कई शॉट कैप्चर करना और हाई क्वालिटी वीडियो रिकॉर्ड करना भी`,
+    content_hi: `Nikon Z70 Mirrorless Camera : फोटोग्राफी और वीडियोग्राफी के शौकीनों के लिए कैमरा चुनते समय मेगापिक्सल देखना काफी नहीं होता है. तेजी से मूव करने वाले सब्जेक्ट की फोटो लेना, कम समय में कई शॉट कैप्चर करना और हाई क्वालिटी वीडियो रिकॉर्ड करना भी जरूरी है. इसी बदलते यूज के बीच Nikon ने भारतीय बाजार में अपना नया मिररलेस कैमरा Nikon Z70 लॉन्च किया है.
+
+कंपनी ने इसे ऐसे फोटोग्राफर्स और वीडियोग्राफर्स के लिए पेश किया है, जिन्हें हाई रेजोल्यूशन इमेज के साथ तेज शूटिंग की सुविधा चाहिए. इस कैमरे में 41 मेगापिक्सल का नया सेंसर दिया गया है. तो आइए जानते हैं कि इसकी कीमत, फीचर्स और उपलब्धता क्या है.&nbsp;
+Nikon Z70 के खास फीचर्स क्या हैं?
+
+इस कैमरे की सबसे बड़ी खासियत इसका 41 मेगापिक्सल का बैक-इल्यूमिनेटेड CMOS सेंसर है. इसे Nikon के EXPEED 7 इमेज प्रोसेसिंग इंजन के साथ जोड़ा गया है. कंपनी के मुताबिक, यह कॉम्बिनेशन फोटो में बारीक डिटेल और हाई रेजोल्यूशन देने में मदद करता है. इसमें 1.4x और 2.0x डिजिटल टेलीफोटो कन्वर्टर का ऑप्शन भी मिलता है.
+
+Nikon ने नए रिमोट कंट्रोलर और अल्ट्रा-वाइड एंगल लेंस की भी घोषणा की है, जो एक साथ कई कैमरों से शूटिंग और लैंडस्केप साथ ही कम रोशनी में फोटोग्राफी को आसान बनाएंगे.&nbsp;Nikon Z70 से फोटोग्राफी और वीडियोग्राफी में कैसे मिलेगी मदद? Nikon Z70 में इन-बॉडी इमेज स्टेबलाइजेशन दिया गया है.
+
+यह सेंटर में 7.5 स्टॉप और फोटो के किनारों पर 6.5 स्टॉप तक स्टेबलाइजेशन देने के लिए रेटेड है. वीडियो बनाने वालों के लिए इसमें इंटरनल 8K/60p 12-bit RAW रिकॉर्डिंग का सपोर्ट मिलता है. इसके अलावा 120p तक वीडियो रिकॉर्ड करके स्लो-मोशन फुटेज भी तैयार किया जा सकता है. यह भी पढ़ें - Vivo X500 Price: आज से शुरू होगी Vivo X500 की बिक्री, जानें भारत में इसकी कीमत
+Nikon Z70 में 120fps शूटिंग और ऑटोफोकस कैसे करता है काम?
+
+तेजी से होने वाली एक्टिविटी को कैमरे में कैप्चर करने के लिए इसमें High-Speed Frame Capture+ मोड दिया गया है. इसकी मदद से 120fps तक लगातार फोटो ली जा सकती हैं, हालांकि इस मोड में 2.4x क्रॉप के साथ करीब 6.9 मेगापिक्सल की फोटो मिलती हैं. इसमें Pre-Release Capture फीचर भी है, जो शटर बटन पूरी तरह दबाने से पहले एक सेकंड तक फोटो को बफर कर सकता है.
+
+कैमरा हर सेकंड 120 ऑटोफोकस कैलकुलेशन भी करता है और सब्जेक्ट की पहचान के साथ उसकी ट्रैकिंग कर सकता है. Nikon Z70 की कीमत कितनी है? Nikon Z70 की भारत में शुरुआती कीमत 2,19,995 रुपये रखी गई है. यह कीमत सिर्फ कैमरा बॉडी की है. कंपनी इसे दो लेंस ऑप्शन NIKKOR Z DX 16-50mm और NIKKOR Z DX 18-140mm के साथ भी उपलब्ध कराएगी, हालांकि इन लेंस किट की कीमतों का खुलासा अभी नहीं किया गया है.
+
+यूजर इस कैमरे को Nikon India कीआधिकारिक वेबसाइट से खरीद सकते हैं. यह भी पढ़ें - GTA 6 Records : बिना गेम डिस्क के GTA 6 कैसे बना नंबर-1? बिक्री ने चौंकाया
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/nikon-z70-aps-c-mirrorless-camera-launch-in-india-with-41-mp-sensor-know-its-price-and-specifications-3222810)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक 41MP सेंसर के साथ आया Nikon Z70, जानें कीमत और फीचर्स - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 516,
+    title: `Venezuelan opposition figure Edmundo Gonzalez returns from exile - Al Jazeera`,
+    slug: `venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile-al-ja-2026`,
+    original_title: `Venezuelan opposition figure Edmundo Gonzalez returns from exile - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:30Z`,
+    updated_at: `2026-12-04T06:15:30Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile-al-ja-2026.webp`,
+    image_alt: `Venezuelan opposition figure Edmundo Gonzalez returns from exile - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.`,
+    content: `Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.
+
+Former diplomat and presidential candidate Edmundo Gonzalez is returning to his home country of Venezuela, more than two years after he went into exile.
+
+Ahead of his arrival on Thursday, Gonzalez issued a statement on social media reiterating the widely held view that he is the rightful winner of Venezuela’s 2024 presidential race.
+
+“I am the custodian of a mandate that belongs to the Venezuelan people,” Gonzalez said.
+
+“Under the present circumstances, that responsibility means contributing to Venezuela’s progress toward a democracy that is both consolidated and enduring.”
+
+He captioned his video post with the line: “Finally, I’m coming home.”
+
+A former ambassador and high-level employee in Venezuela’s Ministry of Foreign Affairs, Gonzalez was catapulted into the international spotlight during the 2024 race against then-President Nicolas Maduro.
+
+Gonzalez had long been a representative of Venezuela’s opposition coalition, which formed in response to the consolidation of power under the governing United Socialist Party of Venezuela (PSUV).
+
+The PSUV has been in power since 2007. Its leader, the late Hugo Chavez, had governed Venezuela as president since 1999.
+
+Chavez and Maduro, his handpicked successor, have been criticised for the deterioration of human rights in Venezuela. Under Maduro’s leadership, for instance, opposition figures have reportedly been subject to arbitrary arrest, torture and imprisonment.
+
+Maduro was seeking a third consecutive term in 2024. At first, it appeared as if his opponent would be Maria Corina Machado, who won the opposition’s primary by a landslide margin of 93 percent.
+
+But Maduro’s government banned her from running. Her replacement, professor Corina Yoris, was also disqualified.
+
+In April 2024, less than four months before the July 28 presidential vote, Gonzalez was tapped as the opposition candidate.
+
+In the hours after the polls closed, Venezuela’s election council declared that Maduro had won the election with 51 percent of the vote.
+
+But it failed to release the usual breakdown of the voting tallies, and the opposition coalition published an online database of tally sheets indicating that Gonzalez, in fact, had won the contest by a landslide.
+
+Election monitors also deemed that the vote had fallen short of democratic standards.
+
+Multiple governments, including those in the United States, Argentina and Europe, agreed with the opposition’s claims and refused to recognise Maduro as the legitimate leader of Venezuela.
+
+The post-election period was also marked by a deadly government crackdown on opposition-led protests, with several prominent figures detained.
+
+In September 2024, Venezuelan authorities also issued an arrest warrant for Gonzalez, accusing him of conspiracy against the government. He fled the country that same month, fleeing into exile in Spain.
+
+Still, the Maduro government continued to seek his arrest.
+
+In the days leading up to Maduro’s third inauguration on January 10, 2025, the government issued a $100,000 reward for information leading to Gonzalez’s capture, and his son-in-law Rafael Tudares was arrested in Venezuela while accompanying his children to school.
+
+Tudares was held in detention for more than a year, after what rights groups called a sham trial on charges that included criminal incitement and plotting against the state.
+
+He was released, however, this year, after the administration of United States President Donald Trump abducted Maduro in a military operation on January 3.
+
+Maduro was flown to New York City, where he and his wife face charges of narcotics trafficking, weapons possession and torture.
+
+Since then, the Trump administration has outlined a three-stage plan for Venezuela, beginning with restoring stability to the country and economic recovery. The third step, it said, would be a “transition” of its political system.
+
+The US has also made it a priority to secure access to Venezuela’s oil and minerals . It has not openly pushed for new elections to be set in the near future.
+
+Still, the opposition has advocated for a new vote to be held, and it has maintained it has a mandate to lead the country.
+
+Currently, Maduro’s former vice president, Delcy Rodriguez, serves as interim president. She has authorised several prisoner releases this year.
+
+Last month, her brother, National Assembly leader Jorge Rodriguez, also said the country would repeal a 2024 law barring political figures who had called for foreign sanctions from running for elected office.
+
+Machado, now a Nobel laureate, returned from exile in October . In a statement on social media on Thursday, she said Gonzalez was “returning to our homeland following a cruel and ruthless persecution directed at him and his family”.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile)`,
+    title_en: `Venezuelan opposition figure Edmundo Gonzalez returns from exile - Al Jazeera`,
+    summary_en: `Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.`,
+    content_en: `Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.
+
+Former diplomat and presidential candidate Edmundo Gonzalez is returning to his home country of Venezuela, more than two years after he went into exile.
+
+Ahead of his arrival on Thursday, Gonzalez issued a statement on social media reiterating the widely held view that he is the rightful winner of Venezuela’s 2024 presidential race.
+
+“I am the custodian of a mandate that belongs to the Venezuelan people,” Gonzalez said.
+
+“Under the present circumstances, that responsibility means contributing to Venezuela’s progress toward a democracy that is both consolidated and enduring.”
+
+He captioned his video post with the line: “Finally, I’m coming home.”
+
+A former ambassador and high-level employee in Venezuela’s Ministry of Foreign Affairs, Gonzalez was catapulted into the international spotlight during the 2024 race against then-President Nicolas Maduro.
+
+Gonzalez had long been a representative of Venezuela’s opposition coalition, which formed in response to the consolidation of power under the governing United Socialist Party of Venezuela (PSUV).
+
+The PSUV has been in power since 2007. Its leader, the late Hugo Chavez, had governed Venezuela as president since 1999.
+
+Chavez and Maduro, his handpicked successor, have been criticised for the deterioration of human rights in Venezuela. Under Maduro’s leadership, for instance, opposition figures have reportedly been subject to arbitrary arrest, torture and imprisonment.
+
+Maduro was seeking a third consecutive term in 2024. At first, it appeared as if his opponent would be Maria Corina Machado, who won the opposition’s primary by a landslide margin of 93 percent.
+
+But Maduro’s government banned her from running. Her replacement, professor Corina Yoris, was also disqualified.
+
+In April 2024, less than four months before the July 28 presidential vote, Gonzalez was tapped as the opposition candidate.
+
+In the hours after the polls closed, Venezuela’s election council declared that Maduro had won the election with 51 percent of the vote.
+
+But it failed to release the usual breakdown of the voting tallies, and the opposition coalition published an online database of tally sheets indicating that Gonzalez, in fact, had won the contest by a landslide.
+
+Election monitors also deemed that the vote had fallen short of democratic standards.
+
+Multiple governments, including those in the United States, Argentina and Europe, agreed with the opposition’s claims and refused to recognise Maduro as the legitimate leader of Venezuela.
+
+The post-election period was also marked by a deadly government crackdown on opposition-led protests, with several prominent figures detained.
+
+In September 2024, Venezuelan authorities also issued an arrest warrant for Gonzalez, accusing him of conspiracy against the government. He fled the country that same month, fleeing into exile in Spain.
+
+Still, the Maduro government continued to seek his arrest.
+
+In the days leading up to Maduro’s third inauguration on January 10, 2025, the government issued a $100,000 reward for information leading to Gonzalez’s capture, and his son-in-law Rafael Tudares was arrested in Venezuela while accompanying his children to school.
+
+Tudares was held in detention for more than a year, after what rights groups called a sham trial on charges that included criminal incitement and plotting against the state.
+
+He was released, however, this year, after the administration of United States President Donald Trump abducted Maduro in a military operation on January 3.
+
+Maduro was flown to New York City, where he and his wife face charges of narcotics trafficking, weapons possession and torture.
+
+Since then, the Trump administration has outlined a three-stage plan for Venezuela, beginning with restoring stability to the country and economic recovery. The third step, it said, would be a “transition” of its political system.
+
+The US has also made it a priority to secure access to Venezuela’s oil and minerals . It has not openly pushed for new elections to be set in the near future.
+
+Still, the opposition has advocated for a new vote to be held, and it has maintained it has a mandate to lead the country.
+
+Currently, Maduro’s former vice president, Delcy Rodriguez, serves as interim president. She has authorised several prisoner releases this year.
+
+Last month, her brother, National Assembly leader Jorge Rodriguez, also said the country would repeal a 2024 law barring political figures who had called for foreign sanctions from running for elected office.
+
+Machado, now a Nobel laureate, returned from exile in October . In a statement on social media on Thursday, she said Gonzalez was “returning to our homeland following a cruel and ruthless persecution directed at him and his family”.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Venezuelan opposition figure Edmundo Gonzalez returns from exile - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 517,
+    title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    slug: `world-breaking-report-4621-517-2026`,
+    original_title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:31Z`,
+    updated_at: `2026-12-04T06:15:31Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqy0e7erl4xzo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-4621-517-2026.jpg`,
+    image_alt: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    summary_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 518,
+    title: `Gautam Gambhir ruined Virat Kohli's Test career': Ex-India captain tells Shubman Gill to call the shots`,
+    slug: `gautam-gambhir-ruined-virat-kohlis-test-career-ex-india-captain-tells-2026`,
+    original_title: `Gautam Gambhir ruined Virat Kohli's Test career': Ex-India captain tells Shubman Gill to call the shots`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:32Z`,
+    updated_at: `2026-12-04T06:15:32Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/sports/cricket/news/gautam-gambhir-ruined-virat-kohlis-test-career-ex-india-captain-tells-shubman-gill-to-keep-coach-in-check/articleshow/136437051.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/gautam-gambhir-ruined-virat-kohlis-test-career-ex-india-captain-tells-2026.jpg`,
+    image_alt: `Gautam Gambhir ruined Virat Kohli's Test career': Ex-India captain tells Shubman Gill to call the shots`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Former India cricketer Krishnamachari Srikkanth has launched a scathing attack on head coach Gautam Gambhir, accusing him of playing a major role in bringing Virat Kohli's Test career to an end. Srikkanth also expressed disappointment over `,
+    content: `Former India cricketer Krishnamachari Srikkanth has launched a scathing attack on head coach Gautam Gambhir, accusing him of playing a major role in bringing Virat Kohli's Test career to an end. Srikkanth also expressed disappointment over the manner in which Kohli's departure from the longest format was handled, saying the former India captain was denied a fitting farewell despite his immense contribution to Indian cricket.Kohli called time on his Test career last year following India's 1-3 defeat in the Border-Gavaskar Trophy against Australia.
+
+However, Srikkanth, a member of India's 1983 World Cup-winning side, questioned the circumstances surrounding the batting great's retirement and alleged that Gambhir's approach had affected his place in the Test team.Although there has been no concrete evidence to substantiate the allegations, Kohli's remarks earlier this year about not wanting to remain in a place where he had to keep proving himself had triggered speculation about possible tensions within the dressing room.Speaking on his YouTube channel, Srikkanth did not hold back in his criticism of Gambhir and questioned how a player of Kohli's stature could be dropped without receiving a proper send-off.“Gambhir ruined Virat Kohli’s Test career and finished him.
+
+We could not even give a proper send-off to a great player like Virat Kohli in Tests. You literally dropped Kohli," Srikkanth said.He further argued that Kohli was unfairly made a scapegoat for India's disappointing campaign in Australia, pointing out that the team's batting struggles were not limited to the former skipper.
+
+According to Srikkanth, Kohli was among the few Indian batters who managed to make a contribution during the tour.“How can you drop a guy like Virat Kohli? No one scored in Australia, when you were beaten. Apart from KL Rahul and Yashasvi Jaiswal, only Virat Kohli scored," he said.Srikkanth also turned his attention to India's leadership structure, urging Test and ODI captain Shubman Gill to take greater ownership of cricketing decisions rather than allowing the head coach to have an overwhelming influence.While acknowledging Gill's development as a leader, particularly after India managed to draw series in England and New Zealand with relatively inexperienced teams, Srikkanth stressed that the captain must have the final say on matters concerning the team.He advised Gill to consider Gambhir's inputs but ultimately trust his own judgement when making decisions on the field and in team selection.“I advise Gill to take cricketing decisions on his own.
+
+You take suggestions from Gambhir, but at the end of the day, you are the captain. You have to decide what is best for the team," Srikkanth said.Get the latest Sports News and Live updates. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/gautam-gambhir-ruined-virat-kohlis-test-career-ex-india-captain-tells-shubman-gill-to-keep-coach-in-check/articleshow/136437051.cms)`,
+    title_en: `Gautam Gambhir ruined Virat Kohli's Test career': Ex-India captain tells Shubman Gill to call the shots`,
+    summary_en: `Former India cricketer Krishnamachari Srikkanth has launched a scathing attack on head coach Gautam Gambhir, accusing him of playing a major role in bringing Virat Kohli's Test career to an end. Srikkanth also expressed disappointment over `,
+    content_en: `Former India cricketer Krishnamachari Srikkanth has launched a scathing attack on head coach Gautam Gambhir, accusing him of playing a major role in bringing Virat Kohli's Test career to an end. Srikkanth also expressed disappointment over the manner in which Kohli's departure from the longest format was handled, saying the former India captain was denied a fitting farewell despite his immense contribution to Indian cricket.Kohli called time on his Test career last year following India's 1-3 defeat in the Border-Gavaskar Trophy against Australia.
+
+However, Srikkanth, a member of India's 1983 World Cup-winning side, questioned the circumstances surrounding the batting great's retirement and alleged that Gambhir's approach had affected his place in the Test team.Although there has been no concrete evidence to substantiate the allegations, Kohli's remarks earlier this year about not wanting to remain in a place where he had to keep proving himself had triggered speculation about possible tensions within the dressing room.Speaking on his YouTube channel, Srikkanth did not hold back in his criticism of Gambhir and questioned how a player of Kohli's stature could be dropped without receiving a proper send-off.“Gambhir ruined Virat Kohli’s Test career and finished him.
+
+We could not even give a proper send-off to a great player like Virat Kohli in Tests. You literally dropped Kohli," Srikkanth said.He further argued that Kohli was unfairly made a scapegoat for India's disappointing campaign in Australia, pointing out that the team's batting struggles were not limited to the former skipper.
+
+According to Srikkanth, Kohli was among the few Indian batters who managed to make a contribution during the tour.“How can you drop a guy like Virat Kohli? No one scored in Australia, when you were beaten. Apart from KL Rahul and Yashasvi Jaiswal, only Virat Kohli scored," he said.Srikkanth also turned his attention to India's leadership structure, urging Test and ODI captain Shubman Gill to take greater ownership of cricketing decisions rather than allowing the head coach to have an overwhelming influence.While acknowledging Gill's development as a leader, particularly after India managed to draw series in England and New Zealand with relatively inexperienced teams, Srikkanth stressed that the captain must have the final say on matters concerning the team.He advised Gill to consider Gambhir's inputs but ultimately trust his own judgement when making decisions on the field and in team selection.“I advise Gill to take cricketing decisions on his own.
+
+You take suggestions from Gambhir, but at the end of the day, you are the captain. You have to decide what is best for the team," Srikkanth said.Get the latest Sports News and Live updates. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/gautam-gambhir-ruined-virat-kohlis-test-career-ex-india-captain-tells-shubman-gill-to-keep-coach-in-check/articleshow/136437051.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Gautam Gambhir ruined Virat Kohli's Test career': Ex-India captain tells Shubman Gill to call the shots.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 519,
+    title: `PUMA से डील के बाद वैभव सूर्यवंशी की नेटवर्थ में कितना इजाफा? एक क्लिक में जानें - ABP News`,
+    slug: `puma-abp-news-2026`,
+    original_title: `PUMA से डील के बाद वैभव सूर्यवंशी की नेटवर्थ में कितना इजाफा? एक क्लिक में जानें - ABP News`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:35Z`,
+    updated_at: `2026-12-04T06:15:35Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/sports/cricket/vaibhav-sooryavanshi-signed-deal-with-puma-for-three-years-know-deal-price-3222685`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/puma-abp-news-2026.jpg`,
+    image_alt: `PUMA से डील के बाद वैभव सूर्यवंशी की नेटवर्थ में कितना इजाफा? एक क्लिक में जानें - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय क्रिकेट टीम के युवा स्टार बल्लेबाज वैभव सूर्यवंशी ने स्पोर्ट्सवियर ब्रांड PUMA के साथ नई पारी की शुरुआत की है. गुरुवार (03 दिसंबर) को कंपनी ने वैभव के साथ डील की जानकारी सार्वजनिक रूप से साझा की. टीनएज वैभव कंपनी के क्रिकेट एंबेसडरों`,
+    content: `भारतीय क्रिकेट टीम के युवा स्टार बल्लेबाज वैभव सूर्यवंशी ने स्पोर्ट्सवियर ब्रांड PUMA के साथ नई पारी की शुरुआत की है. गुरुवार (03 दिसंबर) को कंपनी ने वैभव के साथ डील की जानकारी सार्वजनिक रूप से साझा की. टीनएज वैभव कंपनी के क्रिकेट एंबेसडरों के खास समूह में शामिल हो गए हैं. कथित तौर पर यह डील 3 साल के लिए हुई है.
+
+अब सवाल यह है कि इस डील के लिए वैभव को कितनी रकम मिली है.&nbsp;
+वैसे आधिकारिक तौर पर डील की रकम का खुलासा नहीं किया गया है. मीडिया रिपोर्ट्स के मुताबिक, 15 साल के वैभव ने तकरीबन 28 करोड़ रुपये में 3 साल की डील साइन की है. उन्हें करीब 9 करोड़ रुपये सालाना मिलेंगे. वैभव ने हाल ही में सबसे तेज लिस्ट-ए दोहरा शतक लगाकर सुर्खियां बटोरी थीं.
+
+उन्होंने सिर्फ 52 गेंद में डबल सेंचुरी का आंकड़ा छुआ था. अब उन्हें बड़ी डील मिली है.&nbsp;
+डील से वैभव सूर्यवंशी की नेटवर्थ में कितना इजाफा? मीडिया रिपोर्ट्स के मुताबिक, 2026 में वैभव की नेटवर्थ 7 से 10 करोड़ रुपये के बीच में है. अब प्यूमा से डील के बाद सालाना उनकी नेटवर्थ में करीब 9 करोड़ रुपये का इजाफा हो जाएगा.&nbsp;
+ब्रांड के क्रिकेट एंबेसडर की लिस्ट में शामिल सूर्यवंशी
+वैभव ब्रांड के क्रिकेट एंबेसडर में शामिल हो गए हैं, इस लिस्ट में हरमनप्रीत कौर, दीप्ति शर्मा, रियान पराग, नीतीश कुमार रेड्डी, ऋचा घोष, रवि बिश्नोई, मानव सुथार और निकी प्रसाद शामिल हैं.
+
+इस साझेदारी के तहत सूर्यवंशी को प्यूमा के वैश्विक खिलाड़ियों के साथ जुड़ने का भी मौका मिलेगा. जिसमें- फुटबॉलर नेमार जूनियर, पोल वॉल्टर आर्मंड डुप्लांटिस, फॉर्मूला वन ड्राइवर चार्ल्स लेक्लेर और स्प्रिंटर उसेन बोल्ट शामिल हैं. &nbsp;
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+View this post on Instagram
+
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+
+
+&nbsp;
+&nbsp;
+
+A post shared by PUMA India (@pumaindia)
+
+
+
+
+
+वैभव सूर्यवंशी करियर&nbsp;
+वैभव भारत के लिए अभी सिर्फ टी20 इंटरनेशनल क्रिकेट खेल रहे हैं.
+
+उन्होंने अब तक 10 मुकाबले खेल लिए हैं, जिनकी 10 पारियों में बैटिंग करते हुए 29.50 की औसत और 185.53 के ताबड़तोड़ स्ट्राइक रेट से 295 रन बना लिए हैं. इस दौरान उनके बल्ले से 2 अर्धशतक निकले, जिसमें हाई स्कोर 81 रन का रहा. इसके अलावा वह 11 फर्स्ट क्लास, 17 लिस्ट-ए और 45 टी20 मैच खेल लिए हैं.
+
+फर्स्ट क्लास की 17 पारियों में उन्होंने 399 रन बनाए. लिस्ट-ए की 17 पारियों में उनके बल्ले से 845 रन निकल चुके हैं. बाकी टी20 की 45 पारियों में 1790 रन बना चुके हैं.&nbsp;
+&nbsp;
+यह भी पढ़ें: किसी महल से कम नहीं अलीगढ़ में रिंकू सिंह का 3.5 करोड़ का घर, लग्जरी सुविधाओं से लैस
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/sports/cricket/vaibhav-sooryavanshi-signed-deal-with-puma-for-three-years-know-deal-price-3222685)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `PUMA से डील के बाद वैभव सूर्यवंशी की नेटवर्थ में कितना इजाफा? एक क्लिक में जानें - ABP News`,
+    summary_hi: `भारतीय क्रिकेट टीम के युवा स्टार बल्लेबाज वैभव सूर्यवंशी ने स्पोर्ट्सवियर ब्रांड PUMA के साथ नई पारी की शुरुआत की है. गुरुवार (03 दिसंबर) को कंपनी ने वैभव के साथ डील की जानकारी सार्वजनिक रूप से साझा की. टीनएज वैभव कंपनी के क्रिकेट एंबेसडरों`,
+    content_hi: `भारतीय क्रिकेट टीम के युवा स्टार बल्लेबाज वैभव सूर्यवंशी ने स्पोर्ट्सवियर ब्रांड PUMA के साथ नई पारी की शुरुआत की है. गुरुवार (03 दिसंबर) को कंपनी ने वैभव के साथ डील की जानकारी सार्वजनिक रूप से साझा की. टीनएज वैभव कंपनी के क्रिकेट एंबेसडरों के खास समूह में शामिल हो गए हैं. कथित तौर पर यह डील 3 साल के लिए हुई है.
+
+अब सवाल यह है कि इस डील के लिए वैभव को कितनी रकम मिली है.&nbsp;
+वैसे आधिकारिक तौर पर डील की रकम का खुलासा नहीं किया गया है. मीडिया रिपोर्ट्स के मुताबिक, 15 साल के वैभव ने तकरीबन 28 करोड़ रुपये में 3 साल की डील साइन की है. उन्हें करीब 9 करोड़ रुपये सालाना मिलेंगे. वैभव ने हाल ही में सबसे तेज लिस्ट-ए दोहरा शतक लगाकर सुर्खियां बटोरी थीं.
+
+उन्होंने सिर्फ 52 गेंद में डबल सेंचुरी का आंकड़ा छुआ था. अब उन्हें बड़ी डील मिली है.&nbsp;
+डील से वैभव सूर्यवंशी की नेटवर्थ में कितना इजाफा? मीडिया रिपोर्ट्स के मुताबिक, 2026 में वैभव की नेटवर्थ 7 से 10 करोड़ रुपये के बीच में है. अब प्यूमा से डील के बाद सालाना उनकी नेटवर्थ में करीब 9 करोड़ रुपये का इजाफा हो जाएगा.&nbsp;
+ब्रांड के क्रिकेट एंबेसडर की लिस्ट में शामिल सूर्यवंशी
+वैभव ब्रांड के क्रिकेट एंबेसडर में शामिल हो गए हैं, इस लिस्ट में हरमनप्रीत कौर, दीप्ति शर्मा, रियान पराग, नीतीश कुमार रेड्डी, ऋचा घोष, रवि बिश्नोई, मानव सुथार और निकी प्रसाद शामिल हैं.
+
+इस साझेदारी के तहत सूर्यवंशी को प्यूमा के वैश्विक खिलाड़ियों के साथ जुड़ने का भी मौका मिलेगा. जिसमें- फुटबॉलर नेमार जूनियर, पोल वॉल्टर आर्मंड डुप्लांटिस, फॉर्मूला वन ड्राइवर चार्ल्स लेक्लेर और स्प्रिंटर उसेन बोल्ट शामिल हैं. &nbsp;
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+View this post on Instagram
+
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+
+
+&nbsp;
+&nbsp;
+
+A post shared by PUMA India (@pumaindia)
+
+
+
+
+
+वैभव सूर्यवंशी करियर&nbsp;
+वैभव भारत के लिए अभी सिर्फ टी20 इंटरनेशनल क्रिकेट खेल रहे हैं.
+
+उन्होंने अब तक 10 मुकाबले खेल लिए हैं, जिनकी 10 पारियों में बैटिंग करते हुए 29.50 की औसत और 185.53 के ताबड़तोड़ स्ट्राइक रेट से 295 रन बना लिए हैं. इस दौरान उनके बल्ले से 2 अर्धशतक निकले, जिसमें हाई स्कोर 81 रन का रहा. इसके अलावा वह 11 फर्स्ट क्लास, 17 लिस्ट-ए और 45 टी20 मैच खेल लिए हैं.
+
+फर्स्ट क्लास की 17 पारियों में उन्होंने 399 रन बनाए. लिस्ट-ए की 17 पारियों में उनके बल्ले से 845 रन निकल चुके हैं. बाकी टी20 की 45 पारियों में 1790 रन बना चुके हैं.&nbsp;
+&nbsp;
+यह भी पढ़ें: किसी महल से कम नहीं अलीगढ़ में रिंकू सिंह का 3.5 करोड़ का घर, लग्जरी सुविधाओं से लैस
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/sports/cricket/vaibhav-sooryavanshi-signed-deal-with-puma-for-three-years-know-deal-price-3222685)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक PUMA से डील के बाद वैभव सूर्यवंशी की नेटवर्थ में कितना इजाफा? एक क्लिक में जानें - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 520,
+    title: `Michael Caine's India connection`,
+    slug: `michael-caines-india-connection-2026`,
+    original_title: `Michael Caine's India connection`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:37Z`,
+    updated_at: `2026-12-04T06:15:37Z`,
+    source_name: `Rediff.com`,
+    source_url: `https://m.rediff.com/news/commentary/2026/dec/03/michael-caines-india-connection/bbd112b0f0e46ad50c7f489c26e62d00`,
+    source_courtesy: `Source: Rediff.com`,
+    image_url: `/images/articles/michael-caines-india-connection-2026.webp`,
+    image_alt: `Michael Caine's India connection`,
+    image_courtesy: `Image: Rediff.com (External Source Attribution)`,
+    image_photographer: `Rediff.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Michael Caine fell in love with Shakira Baksh after seeing her in a Maxwell House coffee commercial on television in 1971. He thought she was Brazilian and wanted to fly to Brazil the next morning to find her, but he was saved the trip when`,
+    content: `Michael Caine fell in love with Shakira Baksh after seeing her in a Maxwell House coffee commercial on television in 1971. He thought she was Brazilian and wanted to fly to Brazil the next morning to find her, but he was saved the trip when a friend at an ad agency told him that she lived just a few streets away from his home in London!The two met on a date -- and it turned out to be a love story for the ages!
+
+In an interview to People magazine, Caine said Shakira, born to Indian Muslim parents in Guyana (where cricket legends Rohan Kanhai and Shivnarine Chanderpaul also hail from), was the most beautiful girl he had seen.Shakira found him very gentle, charming and everything she didnt expect, she told People.The couple married in 1973 and were together till Sir Michaels passing on December 1.
+
+He called Lady Shakira his better half and said that they would always be in love with each other.They also featured in a film together -- The Man Who Would Be King.Caine was Christian, Shakira was Muslim. The actor told The Guardian newspaper in 2009: My wife is a Muslim and she does Muslim stuff; Im a Christian and I do Christian stuff, and no questions ever come up.Their daughter Natasha, a real estate developer, gave Caine three grandchildren he doted on -- Michael and Shakira even moved to Wimbledon, where Natasha lived, so they could be close to their grandkids.-- REDIFF MOVIES
+
+---
+
+**Original Source:** [Rediff.com](https://m.rediff.com/news/commentary/2026/dec/03/michael-caines-india-connection/bbd112b0f0e46ad50c7f489c26e62d00)`,
+    title_en: `Michael Caine's India connection`,
+    summary_en: `Michael Caine fell in love with Shakira Baksh after seeing her in a Maxwell House coffee commercial on television in 1971. He thought she was Brazilian and wanted to fly to Brazil the next morning to find her, but he was saved the trip when`,
+    content_en: `Michael Caine fell in love with Shakira Baksh after seeing her in a Maxwell House coffee commercial on television in 1971. He thought she was Brazilian and wanted to fly to Brazil the next morning to find her, but he was saved the trip when a friend at an ad agency told him that she lived just a few streets away from his home in London!The two met on a date -- and it turned out to be a love story for the ages!
+
+In an interview to People magazine, Caine said Shakira, born to Indian Muslim parents in Guyana (where cricket legends Rohan Kanhai and Shivnarine Chanderpaul also hail from), was the most beautiful girl he had seen.Shakira found him very gentle, charming and everything she didnt expect, she told People.The couple married in 1973 and were together till Sir Michaels passing on December 1.
+
+He called Lady Shakira his better half and said that they would always be in love with each other.They also featured in a film together -- The Man Who Would Be King.Caine was Christian, Shakira was Muslim. The actor told The Guardian newspaper in 2009: My wife is a Muslim and she does Muslim stuff; Im a Christian and I do Christian stuff, and no questions ever come up.Their daughter Natasha, a real estate developer, gave Caine three grandchildren he doted on -- Michael and Shakira even moved to Wimbledon, where Natasha lived, so they could be close to their grandkids.-- REDIFF MOVIES
+
+---
+
+**Original Source:** [Rediff.com](https://m.rediff.com/news/commentary/2026/dec/03/michael-caines-india-connection/bbd112b0f0e46ad50c7f489c26e62d00)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Rediff.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Michael Caine's India connection.`,
+    primary_source: `Rediff.com`,
+  },
+  {
+    id: 521,
+    title: `पंचायत का सीजन 5 हुआ रिलीज, जानें- कहां कर सकते हैं स्ट्रीम? - ABP News`,
+    slug: `5-abp-news-2026`,
+    original_title: `पंचायत का सीजन 5 हुआ रिलीज, जानें- कहां कर सकते हैं स्ट्रीम? - ABP News`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:40Z`,
+    updated_at: `2026-12-04T06:15:40Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/entertainment/ott/panchayat-season-5-released-on-prime-video-tvf-series-jitendra-kumar-neena-gupta-raghuvir-yadav-3222504`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/5-abp-news-2026.jpg`,
+    image_alt: `पंचायत का सीजन 5 हुआ रिलीज, जानें- कहां कर सकते हैं स्ट्रीम? - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `ओटीटी की मोस्ट पॉपुलर सीरीज 'पंचायत' अपने पांचवें सीजन के साथ वापस आ गई है. ये सीजन एक बार फिर दर्शकों को फुलेरा गांव ले जाएगा. जहां अब सत्ता बदलाव से नई राजनीतिक खींचतान और निजी उलझनें पैदा होने की उम्मीद है. चलिए जानते हैं 'पंचायत 5' कहां`,
+    content: `ओटीटी की मोस्ट पॉपुलर सीरीज 'पंचायत' अपने पांचवें सीजन के साथ वापस आ गई है. ये सीजन एक बार फिर दर्शकों को फुलेरा गांव ले जाएगा. जहां अब सत्ता बदलाव से नई राजनीतिक खींचतान और निजी उलझनें पैदा होने की उम्मीद है. चलिए जानते हैं 'पंचायत 5' कहां देख सकते हैं?&nbsp;
+'पंचायत' का सीजन 5 कहां देखें?&nbsp;&nbsp;'पंचायत' का सीजन 5, 3 दिसंबर, गुरुवार से ओटीटी के प्लेटफॉर्म प्राइम वीडियो पर स्ट्रीम होना शुरू हो गया है.
+
+आप प्राइम सब्सक्रिप्शन के साथ 'पंचायत' सीजन 5 स्ट्रीम कर सकते हैं हालांकि, एड फ्री देखने के लिए आपको इसे ऐड-फ्री वर्जन पर अपग्रेड करना होगा. वहीं टीवीएफ ने 'पंचायत 5' का नया पोस्टर जारी करते हुए इसके स्ट्रीम होने की अनाउंटमेंट की. पोस्ट के कैप्शन में लिखा गया है, "अतरंगी किस्सो की होने वाली है भरमार, तो फुलेरा में मिलने के लिए हो जाइए तैयार, क्योंकि पंचायत बैठ चुकी है फिर एक बार!
+
+पंचायत का नया सीजन प्राइम पर, वॉच नाऊ."&nbsp;
+&nbsp;
+
+
+
+&nbsp;
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+View this post on Instagram
+
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+
+
+&nbsp;
+&nbsp;
+
+A post shared by TVF | The Viral Fever (@theviralfever)
+
+
+
+
+
+'पंचायत सीजन 5' अभिषेक और रिंकी के रोमांस पर फोकस्ड हैचौथा सीजन फुलेरा में एक बड़े राजनीतिक बदलाव के साथ खत्म हुआ था.
+
+गांव के चुनावों में क्रांति देवी (सुनीता राजवार) ने मंजू देवी (नीना गुप्ता) को हरा दिया, जिससे उनके पति भूषण उर्फ ​​बनराकस (दुर्गेश कुमार) नए 'प्रधानपति' बन गए। इस हार के बाद, कई सालों तक पद पर रहे बृज भूषण दुबे उर्फ ​​प्रधान जी (रघुबीर यादव) के लिए अपनी हार को स्वीकार करना मुश्किल हो रहा है.
+
+फुलेरा में अब नया नेतृत्व आ गया है, जिसके बाद उम्मीद थी की गांव में नई राइवलरी और ढेर सारा राजनीतिक ड्रामा देखने को मिलेगा.&nbsp;
+हालांकि नया सीजन उस राजनीतिक राइवलरी से हटकर है, जो पिछली कहानी के कुछ हिस्सों में छाई हुई थी. इसके बजाय, अभिषेक त्रिपाठी (जिन्हें 'सचिव जी' के नाम से जाना जाता है) और रिंकी के रिश्ते पर ज्यादा ध्यान दिया गया है.
+
+कहानी के अन्य किरदार भी उनके इस रोमांटिक सफर का हिस्सा बनते हैं, जिससे नए एपिसोड्स में रिश्तों और निजी भावनाओं पर ज्यादा जोर दिखाई देता है.&nbsp;
+'पंचायत सीजन 5' कास्ट और क्रूTVF के चंदन कुमार और अरुणभ कुमार द्वारा निर्मित, 'पंचायत सीजन 5' का निर्देशन दीपक कुमार मिश्रा ने किया है.
+
+इस सीरीज में जितेंद्र कुमार मुख्य भूमिका में हैं और उन्होंने अभिषेक त्रिपाठी का किरदार निभाया है, जबकि रघुबीर यादव पूर्व प्रधान यानी बृजभूषण दुबे का किरदार निभा रहे हैं,&nbsp; फैसल मलिक प्रह्लाद पांडे (प्रह्लाद चा) की भूमिका में हैं, वहीं, चंदन रॉय विकास शुक्ला (सहायक) के रोल में नजर आएंगे.&nbsp;
+&nbsp;
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/ott/panchayat-season-5-released-on-prime-video-tvf-series-jitendra-kumar-neena-gupta-raghuvir-yadav-3222504)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पंचायत का सीजन 5 हुआ रिलीज, जानें- कहां कर सकते हैं स्ट्रीम? - ABP News`,
+    summary_hi: `ओटीटी की मोस्ट पॉपुलर सीरीज 'पंचायत' अपने पांचवें सीजन के साथ वापस आ गई है. ये सीजन एक बार फिर दर्शकों को फुलेरा गांव ले जाएगा. जहां अब सत्ता बदलाव से नई राजनीतिक खींचतान और निजी उलझनें पैदा होने की उम्मीद है. चलिए जानते हैं 'पंचायत 5' कहां`,
+    content_hi: `ओटीटी की मोस्ट पॉपुलर सीरीज 'पंचायत' अपने पांचवें सीजन के साथ वापस आ गई है. ये सीजन एक बार फिर दर्शकों को फुलेरा गांव ले जाएगा. जहां अब सत्ता बदलाव से नई राजनीतिक खींचतान और निजी उलझनें पैदा होने की उम्मीद है. चलिए जानते हैं 'पंचायत 5' कहां देख सकते हैं?&nbsp;
+'पंचायत' का सीजन 5 कहां देखें?&nbsp;&nbsp;'पंचायत' का सीजन 5, 3 दिसंबर, गुरुवार से ओटीटी के प्लेटफॉर्म प्राइम वीडियो पर स्ट्रीम होना शुरू हो गया है.
+
+आप प्राइम सब्सक्रिप्शन के साथ 'पंचायत' सीजन 5 स्ट्रीम कर सकते हैं हालांकि, एड फ्री देखने के लिए आपको इसे ऐड-फ्री वर्जन पर अपग्रेड करना होगा. वहीं टीवीएफ ने 'पंचायत 5' का नया पोस्टर जारी करते हुए इसके स्ट्रीम होने की अनाउंटमेंट की. पोस्ट के कैप्शन में लिखा गया है, "अतरंगी किस्सो की होने वाली है भरमार, तो फुलेरा में मिलने के लिए हो जाइए तैयार, क्योंकि पंचायत बैठ चुकी है फिर एक बार!
+
+पंचायत का नया सीजन प्राइम पर, वॉच नाऊ."&nbsp;
+&nbsp;
+
+
+
+&nbsp;
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+View this post on Instagram
+
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+
+
+&nbsp;
+&nbsp;
+
+A post shared by TVF | The Viral Fever (@theviralfever)
+
+
+
+
+
+'पंचायत सीजन 5' अभिषेक और रिंकी के रोमांस पर फोकस्ड हैचौथा सीजन फुलेरा में एक बड़े राजनीतिक बदलाव के साथ खत्म हुआ था.
+
+गांव के चुनावों में क्रांति देवी (सुनीता राजवार) ने मंजू देवी (नीना गुप्ता) को हरा दिया, जिससे उनके पति भूषण उर्फ ​​बनराकस (दुर्गेश कुमार) नए 'प्रधानपति' बन गए। इस हार के बाद, कई सालों तक पद पर रहे बृज भूषण दुबे उर्फ ​​प्रधान जी (रघुबीर यादव) के लिए अपनी हार को स्वीकार करना मुश्किल हो रहा है.
+
+फुलेरा में अब नया नेतृत्व आ गया है, जिसके बाद उम्मीद थी की गांव में नई राइवलरी और ढेर सारा राजनीतिक ड्रामा देखने को मिलेगा.&nbsp;
+हालांकि नया सीजन उस राजनीतिक राइवलरी से हटकर है, जो पिछली कहानी के कुछ हिस्सों में छाई हुई थी. इसके बजाय, अभिषेक त्रिपाठी (जिन्हें 'सचिव जी' के नाम से जाना जाता है) और रिंकी के रिश्ते पर ज्यादा ध्यान दिया गया है.
+
+कहानी के अन्य किरदार भी उनके इस रोमांटिक सफर का हिस्सा बनते हैं, जिससे नए एपिसोड्स में रिश्तों और निजी भावनाओं पर ज्यादा जोर दिखाई देता है.&nbsp;
+'पंचायत सीजन 5' कास्ट और क्रूTVF के चंदन कुमार और अरुणभ कुमार द्वारा निर्मित, 'पंचायत सीजन 5' का निर्देशन दीपक कुमार मिश्रा ने किया है.
+
+इस सीरीज में जितेंद्र कुमार मुख्य भूमिका में हैं और उन्होंने अभिषेक त्रिपाठी का किरदार निभाया है, जबकि रघुबीर यादव पूर्व प्रधान यानी बृजभूषण दुबे का किरदार निभा रहे हैं,&nbsp; फैसल मलिक प्रह्लाद पांडे (प्रह्लाद चा) की भूमिका में हैं, वहीं, चंदन रॉय विकास शुक्ला (सहायक) के रोल में नजर आएंगे.&nbsp;
+&nbsp;
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/ott/panchayat-season-5-released-on-prime-video-tvf-series-jitendra-kumar-neena-gupta-raghuvir-yadav-3222504)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पंचायत का सीजन 5 हुआ रिलीज, जानें- कहां कर सकते हैं स्ट्रीम? - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 522,
+    title: `Discovery India to premiere ‘Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ on December 7 - MediaNews4U`,
+    slug: `discovery-india-to-premiere-itihasa-ramayana-beyond-borders-with-shash-2026`,
+    original_title: `Discovery India to premiere ‘Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ on December 7 - MediaNews4U`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:41Z`,
+    updated_at: `2026-12-04T06:15:41Z`,
+    source_name: `MediaNews4U`,
+    source_url: `https://www.medianews4u.com/discovery-india-to-premiere-itihasa-ramayana-beyond-borders-with-shashi-tharoor-on-december-7/`,
+    source_courtesy: `Source: MediaNews4U`,
+    image_url: `/images/articles/discovery-india-to-premiere-itihasa-ramayana-beyond-borders-with-shash-2026.jpg`,
+    image_alt: `Discovery India to premiere ‘Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ on December 7 - MediaNews4U`,
+    image_courtesy: `Image: MediaNews4U (External Source Attribution)`,
+    image_photographer: `MediaNews4U`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Discovery India to premiere ‘Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ on December 7 MediaNews4U`,
+    content: `### The four-part docuseries will explore the Ramayana’s interpretations across India, Sri Lanka and Southeast Asia through historical insights, living traditions and immersive storytelling
+
+Mumbai: Discovery India is set to premiere Itihasa: Ramayana Beyond Borders with Shashi Tharoor, a four-part docuseries exploring the journey of the Ramayana across India, Sri Lanka and Southeast Asia. Hosted by historian, best-selling author and parliamentarian Dr. Shashi Tharoor, the series will debut on December 7, 2026, at 9:00 PM on Discovery and discovery+.
+
+The series will trace how the epic has travelled across centuries and geographical boundaries, inspiring diverse interpretations across cultures. It will air one episode every week and will be available in seven languages: Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada. The docuseries also marks Dr. Tharoor’s first appearance as the host of a Ramayana-focused series.
+
+Sharing his thoughts on the project, Dr. Shashi Tharoor said, “ What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures. Its journey is one of transformation, with different societies embracing its stories and making the epic their own. This series offered an opportunity to explore the many cultural interpretations of the Ramayana across the world. It has been wonderful to see the team bring together diverse perspectives. I hope Itihasa: Ramayana Beyond Borders inspires audiences to rediscover this timeless epic and its remarkable global legacy.”
+
+Sai Abishek, Head of Factual Entertainment, Lifestyle & Kids, South Asia, Skydance, said, “Itihasa: Ramayana Beyond Borders with Shashi Tharoor perfectly represents the kind of factual storytelling we want to champion at Discovery – stories deeply rooted in India, yet with the scale and relevance to resonate far beyond it. The Ramayana’s journey across Asia offers an extraordinary opportunity to explore the cultural influence of Indian storytelling. ”
+
+Structured around four episodes, each dedicated to one of the Ramayana’s central characters, the series will begin with their familiar portrayals in India before examining how their identities and stories have evolved across different cultures.
+
+Rama, revered in India for his ideals of duty and righteous rule, is portrayed as Preah Ream, a compassionate Bodhisattva in Cambodia, and as Phra Ram, embodying the ideals of kingship in Thailand. Sita, remembered in India for her strength and perseverance, emerges as a fearless warrior in Indonesia and a woman who determines her own destiny in Cambodia. Hanuman, traditionally celebrated for his devotion and service to Rama, takes on the characteristics of a fearless general and resourceful hero in Thailand. Ravana, widely recognised as the epic’s principal antagonist in India, is explored through different cultural perspectives, including that of a learned ruler in Sri Lanka and a tragic patriarch in Cambodia.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, Itihasa: Ramayana Beyond Borders with Shashi Tharoor will take viewers through landscapes, ancient temple art and living traditions. The series will also feature insights from historians, scholars and cultural practitioners across India, Sri Lanka, Cambodia, Indonesia and the Philippines, examining the historical and cultural influences that have shaped the epic’s interpretations.
+
+The docuseries is the first title in Discovery’s Itihasa franchise, which is dedicated to bringing culturally significant stories to audiences through factual storytelling. The launch will be supported by a 360-degree, multi-platform campaign across television, digital and social media, along with high-impact activations highlighting the Ramayana’s journey across cultures. Dr. Tharoor will also anchor the campaign on social media to drive conversations and engagement around the series.
+
+Itihasa: Ramayana Beyond Borders with Shashi Tharoor will premiere on December 7, 2026, at 9:00 PM on Discovery and discovery+.
+
+### Instagram to Bring Reels and Creator Content to TV Screens in India
+
+Meta is bringing Instagram’s creator content experience to television screens in India, with Instagram for TV set to launch on...
+
+### Sony MAX partners with YiFF to spotlight emerging filmmakers and independent cinema
+
+Mumbai: Sony MAX has partnered with the Yellowstone International Film Festival (YiFF) for its seventh edition, which will be held...
+
+### Green Gold Animation Brings ‘Khel Khel Mein’ Featuring Chhota Bheem to Doordarshan National
+
+New Delhi: Green Gold Animation has announced the launch of Khel Khel Mein, a new animated youth and family series...
+
+### Sony AATH Brings Bengali Blockbusters to Television with Sunday World Premieres at 8 PM
+
+Kolkata: Sony AATH, the Bengali entertainment channel from Sony Pictures Networks India (SPNI), has announced a special line-up of World...
+
+### JioStar brings seven Indian TV channels to Fubo in the US
+
+Mumbai: JioStar has launched seven of its linear television channels on Fubo, a live TV streaming platform in the United...
+
+### JioStar launches AR campaign ‘Your Star Moment’ for World Television Day
+
+Mumbai: JioStar is marking World Television Day with an augmented reality (AR) experience that lets viewers interact with characters from...
+
+### Anthropic announces India AI lab to advance public benefit through Frontier AI
+
+### Madison World secures new business mandates worth over ₹350 crore between July and October 2026
+
+### 89% of Gen Z and Millennials want to visit screen destinations: Airbnb
+
+Mumbai: Films and television shows are increasingly influencing travel preferences among Indian consumers, with nearly nine in ten Gen Z...
+
+### Flipkart Group names Rohit Bhagat as Executive Chair and CEO
+
+Bengaluru: Flipkart has appointed Rohit Bhagat as Executive Chair and CEO of Flipkart Group, effective late February 2027. The leadership...
+
+### Angel One launches ‘The Sound of Investing’ to establish its sonic brand identity
+
+Mumbai: Angel One, one of India's leading fintech platforms, has launched ‘The Sound of Investing’, a brand campaign aimed at...
+
+---
+
+**Original Source:** [MediaNews4U](https://www.medianews4u.com/discovery-india-to-premiere-itihasa-ramayana-beyond-borders-with-shashi-tharoor-on-december-7/)`,
+    title_en: `Discovery India to premiere ‘Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ on December 7 - MediaNews4U`,
+    summary_en: `Discovery India to premiere ‘Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ on December 7 MediaNews4U`,
+    content_en: `### The four-part docuseries will explore the Ramayana’s interpretations across India, Sri Lanka and Southeast Asia through historical insights, living traditions and immersive storytelling
+
+Mumbai: Discovery India is set to premiere Itihasa: Ramayana Beyond Borders with Shashi Tharoor, a four-part docuseries exploring the journey of the Ramayana across India, Sri Lanka and Southeast Asia. Hosted by historian, best-selling author and parliamentarian Dr. Shashi Tharoor, the series will debut on December 7, 2026, at 9:00 PM on Discovery and discovery+.
+
+The series will trace how the epic has travelled across centuries and geographical boundaries, inspiring diverse interpretations across cultures. It will air one episode every week and will be available in seven languages: Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada. The docuseries also marks Dr. Tharoor’s first appearance as the host of a Ramayana-focused series.
+
+Sharing his thoughts on the project, Dr. Shashi Tharoor said, “ What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures. Its journey is one of transformation, with different societies embracing its stories and making the epic their own. This series offered an opportunity to explore the many cultural interpretations of the Ramayana across the world. It has been wonderful to see the team bring together diverse perspectives. I hope Itihasa: Ramayana Beyond Borders inspires audiences to rediscover this timeless epic and its remarkable global legacy.”
+
+Sai Abishek, Head of Factual Entertainment, Lifestyle & Kids, South Asia, Skydance, said, “Itihasa: Ramayana Beyond Borders with Shashi Tharoor perfectly represents the kind of factual storytelling we want to champion at Discovery – stories deeply rooted in India, yet with the scale and relevance to resonate far beyond it. The Ramayana’s journey across Asia offers an extraordinary opportunity to explore the cultural influence of Indian storytelling. ”
+
+Structured around four episodes, each dedicated to one of the Ramayana’s central characters, the series will begin with their familiar portrayals in India before examining how their identities and stories have evolved across different cultures.
+
+Rama, revered in India for his ideals of duty and righteous rule, is portrayed as Preah Ream, a compassionate Bodhisattva in Cambodia, and as Phra Ram, embodying the ideals of kingship in Thailand. Sita, remembered in India for her strength and perseverance, emerges as a fearless warrior in Indonesia and a woman who determines her own destiny in Cambodia. Hanuman, traditionally celebrated for his devotion and service to Rama, takes on the characteristics of a fearless general and resourceful hero in Thailand. Ravana, widely recognised as the epic’s principal antagonist in India, is explored through different cultural perspectives, including that of a learned ruler in Sri Lanka and a tragic patriarch in Cambodia.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, Itihasa: Ramayana Beyond Borders with Shashi Tharoor will take viewers through landscapes, ancient temple art and living traditions. The series will also feature insights from historians, scholars and cultural practitioners across India, Sri Lanka, Cambodia, Indonesia and the Philippines, examining the historical and cultural influences that have shaped the epic’s interpretations.
+
+The docuseries is the first title in Discovery’s Itihasa franchise, which is dedicated to bringing culturally significant stories to audiences through factual storytelling. The launch will be supported by a 360-degree, multi-platform campaign across television, digital and social media, along with high-impact activations highlighting the Ramayana’s journey across cultures. Dr. Tharoor will also anchor the campaign on social media to drive conversations and engagement around the series.
+
+Itihasa: Ramayana Beyond Borders with Shashi Tharoor will premiere on December 7, 2026, at 9:00 PM on Discovery and discovery+.
+
+### Instagram to Bring Reels and Creator Content to TV Screens in India
+
+Meta is bringing Instagram’s creator content experience to television screens in India, with Instagram for TV set to launch on...
+
+### Sony MAX partners with YiFF to spotlight emerging filmmakers and independent cinema
+
+Mumbai: Sony MAX has partnered with the Yellowstone International Film Festival (YiFF) for its seventh edition, which will be held...
+
+### Green Gold Animation Brings ‘Khel Khel Mein’ Featuring Chhota Bheem to Doordarshan National
+
+New Delhi: Green Gold Animation has announced the launch of Khel Khel Mein, a new animated youth and family series...
+
+### Sony AATH Brings Bengali Blockbusters to Television with Sunday World Premieres at 8 PM
+
+Kolkata: Sony AATH, the Bengali entertainment channel from Sony Pictures Networks India (SPNI), has announced a special line-up of World...
+
+### JioStar brings seven Indian TV channels to Fubo in the US
+
+Mumbai: JioStar has launched seven of its linear television channels on Fubo, a live TV streaming platform in the United...
+
+### JioStar launches AR campaign ‘Your Star Moment’ for World Television Day
+
+Mumbai: JioStar is marking World Television Day with an augmented reality (AR) experience that lets viewers interact with characters from...
+
+### Anthropic announces India AI lab to advance public benefit through Frontier AI
+
+### Madison World secures new business mandates worth over ₹350 crore between July and October 2026
+
+### 89% of Gen Z and Millennials want to visit screen destinations: Airbnb
+
+Mumbai: Films and television shows are increasingly influencing travel preferences among Indian consumers, with nearly nine in ten Gen Z...
+
+### Flipkart Group names Rohit Bhagat as Executive Chair and CEO
+
+Bengaluru: Flipkart has appointed Rohit Bhagat as Executive Chair and CEO of Flipkart Group, effective late February 2027. The leadership...
+
+### Angel One launches ‘The Sound of Investing’ to establish its sonic brand identity
+
+Mumbai: Angel One, one of India's leading fintech platforms, has launched ‘The Sound of Investing’, a brand campaign aimed at...
+
+---
+
+**Original Source:** [MediaNews4U](https://www.medianews4u.com/discovery-india-to-premiere-itihasa-ramayana-beyond-borders-with-shashi-tharoor-on-december-7/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to MediaNews4U.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Discovery India to premiere ‘Itihasa: Ramayana Beyond Borders with Shashi Tharoor’ on December 7 - MediaNews4U.`,
+    primary_source: `MediaNews4U`,
+  },
+  {
+    id: 523,
+    title: `Ramayana vs Dangal: 2,000 करोड़ की दहलीज पर 'रामायण', क्या टूटेगा 'दंगल' का रिकॉर्ड? - AajTak`,
+    slug: `ramayana-vs-dangal-2000-aajtak-2026`,
+    original_title: `Ramayana vs Dangal: 2,000 करोड़ की दहलीज पर 'रामायण', क्या टूटेगा 'दंगल' का रिकॉर्ड? - AajTak`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T06:15:47Z`,
+    updated_at: `2026-12-04T06:15:47Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-day-28-collection-rupees-200-crore-short-to-beat-dangal-tmovg-dskc-2712805-2026-12-03`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b10d962efc1b-ramayana-box-office-collection-day-28-035217881.jpg`,
+    image_alt: `Ramayana vs Dangal: 2,000 करोड़ की दहलीज पर 'रामायण', क्या टूटेगा 'दंगल' का रिकॉर्ड? - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `रणबीर कपूर और यश की &#039;रामायण&#039; सिनेमाघरों में अपने पहले महीने के अंत के करीब है, लेकिन फिल्म के सामने अभी भी बॉक्स ऑफिस का एक बड़ा लक्ष्य हासिल करना बाकी है. यह पौराणिक ड्रामा फिलहाल दुनिया भर में सबसे ज्यादा कमाई करने वाली दूसरी भा`,
+    content: `रणबीर कपूर और यश की &#039;रामायण&#039; सिनेमाघरों में अपने पहले महीने के अंत के करीब है, लेकिन फिल्म के सामने अभी भी बॉक्स ऑफिस का एक बड़ा लक्ष्य हासिल करना बाकी है. यह पौराणिक ड्रामा फिलहाल दुनिया भर में सबसे ज्यादा कमाई करने वाली दूसरी भारतीय फिल्म है, जो आमिर खान की &#039;दंगल&#039; के बाद दूसरे नंबर पर है.
+
+और पढ़ें&#039;रामायण: राइज ऑफ अ लेजेंड&#039; बुधवार 2 दिसंबर को भारत में नेट 5.05 करोड़ रुपये की कमाई की. अब इसकी वर्ल्डवाइड ग्रॉस कमाई 1,874.20 करोड़ रुपये तक पहुंच गई है, जो इसे 2,000 करोड़ रुपये के करीब ले आई है.सैकनिल्क (Sacnilk) के अनुसार, फिल्म की भारत में नेट कमाई में पिछले दिन बुधवार के 6.75 करोड़ रुपये के मुकाबले 25.2% की गिरावट देखी गई.
+
+भारत में इसकी कुल नेट कमाई 1,049.95 करोड़ रुपये हो गई है, जबकि भारत में कुल ग्रॉस कमाई 1,253.70 करोड़ रुपये है. बुधवार को विदेशी बाजार से 2.50 करोड़ रुपये की कमाई हुई, जिससे इसकी इंटरनेशनल ग्रॉस कमाई 620.50 करोड़ रुपये तक पहुंच गई है. दंगल का टूटेगा रिकॉर्ड?हालिया कलेक्शन से पता चलता है कि पांचवें हफ्ते में फिल्म की रोज़ाना की कमाई धीमी हो गई है.
+
+हालांकि, इसका कुल वर्ल्डवाइड कलेक्शन 2,000 करोड़ रुपये के आंकड़े के करीब पहुंच रहा है. Advertisement        नीतेश तिवारी के निर्देशन में बनी आमिर खान की फिल्म &#039;दंगल&#039; 2016 में रिलीज़ हुई थी और इसने दुनिया भर में लगभग 2,070.3 करोड़ रुपये की कमाई की थी. चीन में फिल्म के शानदार प्रदर्शन ने इसके कुल कलेक्शन को 2,000 करोड़ रुपये के पार पहुंचाने में अहम भूमिका निभाई थी.&#039;रामायण&#039; ने अब तक दुनिया भर में 1,874 करोड़ रुपये से ज्यादा की कमाई कर ली है.
+
+इसका मतलब यह है कि रणबीर कपूर और यश स्टारर इस फिल्म को &#039;दंगल&#039; से आगे निकलने और वर्ल्डवाइड बॉक्स ऑफिस पर भारतीय फिल्मों में टॉप पर पहुंचने के लिए लगभग 200 करोड़ रुपये और कमाने की जरूरत है.फिलहाल, &#039;रामायण&#039; की वर्ल्डवाइड कमाई &#039;दंगल&#039; के कलेक्शन से लगभग 200 करोड़ रुपये पीछे है.
+
+अगर यह फिल्म लंबे समय तक सिनेमाघरों में टिकी रहती है, तो इस अंतर को कम करने में मदद मिल सकती है, लेकिन इसकी घटती हुई रोज़ाना कमाई इस चुनौती को मुश्किल बना रही है. अब यह देखना दिलचस्प होगा कि क्या यह फिल्म आमिर खान की ब्लॉकबस्टर फिल्म को पछाड़ने के लिए लंबे समय तक सिनेमाघरों में बनी रह पाती है या नहीं.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-day-28-collection-rupees-200-crore-short-to-beat-dangal-tmovg-dskc-2712805-2026-12-03)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Ramayana vs Dangal: 2,000 करोड़ की दहलीज पर 'रामायण', क्या टूटेगा 'दंगल' का रिकॉर्ड? - AajTak`,
+    summary_hi: `रणबीर कपूर और यश की &#039;रामायण&#039; सिनेमाघरों में अपने पहले महीने के अंत के करीब है, लेकिन फिल्म के सामने अभी भी बॉक्स ऑफिस का एक बड़ा लक्ष्य हासिल करना बाकी है. यह पौराणिक ड्रामा फिलहाल दुनिया भर में सबसे ज्यादा कमाई करने वाली दूसरी भा`,
+    content_hi: `रणबीर कपूर और यश की &#039;रामायण&#039; सिनेमाघरों में अपने पहले महीने के अंत के करीब है, लेकिन फिल्म के सामने अभी भी बॉक्स ऑफिस का एक बड़ा लक्ष्य हासिल करना बाकी है. यह पौराणिक ड्रामा फिलहाल दुनिया भर में सबसे ज्यादा कमाई करने वाली दूसरी भारतीय फिल्म है, जो आमिर खान की &#039;दंगल&#039; के बाद दूसरे नंबर पर है.
+
+और पढ़ें&#039;रामायण: राइज ऑफ अ लेजेंड&#039; बुधवार 2 दिसंबर को भारत में नेट 5.05 करोड़ रुपये की कमाई की. अब इसकी वर्ल्डवाइड ग्रॉस कमाई 1,874.20 करोड़ रुपये तक पहुंच गई है, जो इसे 2,000 करोड़ रुपये के करीब ले आई है.सैकनिल्क (Sacnilk) के अनुसार, फिल्म की भारत में नेट कमाई में पिछले दिन बुधवार के 6.75 करोड़ रुपये के मुकाबले 25.2% की गिरावट देखी गई.
+
+भारत में इसकी कुल नेट कमाई 1,049.95 करोड़ रुपये हो गई है, जबकि भारत में कुल ग्रॉस कमाई 1,253.70 करोड़ रुपये है. बुधवार को विदेशी बाजार से 2.50 करोड़ रुपये की कमाई हुई, जिससे इसकी इंटरनेशनल ग्रॉस कमाई 620.50 करोड़ रुपये तक पहुंच गई है. दंगल का टूटेगा रिकॉर्ड?हालिया कलेक्शन से पता चलता है कि पांचवें हफ्ते में फिल्म की रोज़ाना की कमाई धीमी हो गई है.
+
+हालांकि, इसका कुल वर्ल्डवाइड कलेक्शन 2,000 करोड़ रुपये के आंकड़े के करीब पहुंच रहा है. Advertisement        नीतेश तिवारी के निर्देशन में बनी आमिर खान की फिल्म &#039;दंगल&#039; 2016 में रिलीज़ हुई थी और इसने दुनिया भर में लगभग 2,070.3 करोड़ रुपये की कमाई की थी. चीन में फिल्म के शानदार प्रदर्शन ने इसके कुल कलेक्शन को 2,000 करोड़ रुपये के पार पहुंचाने में अहम भूमिका निभाई थी.&#039;रामायण&#039; ने अब तक दुनिया भर में 1,874 करोड़ रुपये से ज्यादा की कमाई कर ली है.
+
+इसका मतलब यह है कि रणबीर कपूर और यश स्टारर इस फिल्म को &#039;दंगल&#039; से आगे निकलने और वर्ल्डवाइड बॉक्स ऑफिस पर भारतीय फिल्मों में टॉप पर पहुंचने के लिए लगभग 200 करोड़ रुपये और कमाने की जरूरत है.फिलहाल, &#039;रामायण&#039; की वर्ल्डवाइड कमाई &#039;दंगल&#039; के कलेक्शन से लगभग 200 करोड़ रुपये पीछे है.
+
+अगर यह फिल्म लंबे समय तक सिनेमाघरों में टिकी रहती है, तो इस अंतर को कम करने में मदद मिल सकती है, लेकिन इसकी घटती हुई रोज़ाना कमाई इस चुनौती को मुश्किल बना रही है. अब यह देखना दिलचस्प होगा कि क्या यह फिल्म आमिर खान की ब्लॉकबस्टर फिल्म को पछाड़ने के लिए लंबे समय तक सिनेमाघरों में बनी रह पाती है या नहीं.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-day-28-collection-rupees-200-crore-short-to-beat-dangal-tmovg-dskc-2712805-2026-12-03)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Ramayana vs Dangal: 2,000 करोड़ की दहलीज पर 'रामायण', क्या टूटेगा 'दंगल' का रिकॉर्ड? - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+{
     id: 506,
     title: `Gardner eyes ultimate reward after historic WBBL campaign`,
     slug: `gardner-eyes-ultimate-reward-after-historic-wbbl-campaign-2026`,
