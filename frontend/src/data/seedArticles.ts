@@ -50,7 +50,1701 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 560,
+    title: `Shoriful Islam set to be ruled out of the South Africa ODI series`,
+    slug: `shoriful-islam-set-to-be-ruled-out-of-the-south-africa-odi-series-2026`,
+    original_title: `Shoriful Islam set to be ruled out of the South Africa ODI series`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:41:31Z`,
+    updated_at: `2026-12-04T22:41:31Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Shoriful Islam set to be ruled out of the South Africa ODI series`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `"Looks like he has a side strain," Bangladesh physio says after the fast bowler could deliver only 4.2 overs on Friday`,
+    content: `"Looks like he has a side strain," Bangladesh physio says after the fast bowler could deliver only 4.2 overs on Friday
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS)`,
+    title_en: `Shoriful Islam set to be ruled out of the South Africa ODI series`,
+    summary_en: `"Looks like he has a side strain," Bangladesh physio says after the fast bowler could deliver only 4.2 overs on Friday`,
+    content_en: `"Looks like he has a side strain," Bangladesh physio says after the fast bowler could deliver only 4.2 overs on Friday
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-south-africa-vs-bangladesh-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 04:11:31 IST`,
+    detected_at: `2026-12-04T22:41:30Z`,
+    verified_at: `2026-12-04T22:41:31Z`,
+    approved_at: `2026-12-04T22:41:31Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Shoriful Islam set to be ruled out of the South Africa ODI series.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 561,
+    title: `Labuschagne left fuming by dismissal as lean run continues`,
+    slug: `labuschagne-left-fuming-by-dismissal-as-lean-run-continues-2026`,
+    original_title: `Labuschagne left fuming by dismissal as lean run continues`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:41:31Z`,
+    updated_at: `2026-12-04T22:41:31Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565608.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Labuschagne left fuming by dismissal as lean run continues`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Offspinner Todd Murphy claimed the key wicket during a miserly spell while Mitchell Perry was warned after a send-off`,
+    content: `Offspinner Todd Murphy claimed the key wicket during a miserly spell while Mitchell Perry was warned after a send-off
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565608.html?ex_cid=OTC-RSS)`,
+    title_en: `Labuschagne left fuming by dismissal as lean run continues`,
+    summary_en: `Offspinner Todd Murphy claimed the key wicket during a miserly spell while Mitchell Perry was warned after a send-off`,
+    content_en: `Offspinner Todd Murphy claimed the key wicket during a miserly spell while Mitchell Perry was warned after a send-off
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565608.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-561`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 04:11:31 IST`,
+    detected_at: `2026-12-04T22:41:30Z`,
+    verified_at: `2026-12-04T22:41:31Z`,
+    approved_at: `2026-12-04T22:41:31Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Labuschagne left fuming by dismissal as lean run continues.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 544,
+    title: `How ICMR’s HIV-2 testing kit helps in fight against infection | Explained`,
+    slug: `how-icmrs-hiv-2-testing-kit-helps-in-fight-against-infection-explained-2026`,
+    original_title: `How ICMR’s HIV-2 testing kit helps in fight against infection | Explained`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:04Z`,
+    updated_at: `2026-12-04T22:40:04Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://www.thehindu.com/sci-tech/health/how-icmrs-hiv-2-testing-kit-helps-in-fight-against-infection-explained/article71778023.ece`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/how-icmrs-hiv-2-testing-kit-helps-in-fight-against-infection-explained-2026.jpg`,
+    image_alt: `How ICMR’s HIV-2 testing kit helps in fight against infection | Explained`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `You don’t have any Active Subscription.`,
+    content: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News December 4, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### The results will be highly sensitive and specific, ICMR officials confirmed. It will also be more affordable, since it is made in India
+
+Updated - December 04, 2026 10:27 pm IST
+
+HIV-2 is transmitted the same way as HIV-1 — via bodily fluids including blood, semen, vaginal fluids, during pregnancy, from the mother to the baby during labour and delivery, or breastfeeding, but scientific literature says this happens at lower rates than HIV-1. (Representational image)
+                                          | Photo Credit: Getty Images/iStockphoto
+
+The story so far: The Indian Council of Medical Research (ICMR), through its Pune institute, the National Institute of Translational Virology and AIDS Research, has developed a specific test for detecting HIV-2. The institute will be transferring the technology to Indian biotechnology firms for commercialisation.
+
+HIV-2 is one of the two main types of HIV, far less common than HIV-1. Characteristically, it causes a slower decline in immune cells and does not spread as rapidly as HIV-1.
+
+Published - December 04, 2026 08:37 pm IST
+
+Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.
+
+We have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://www.thehindu.com/sci-tech/health/how-icmrs-hiv-2-testing-kit-helps-in-fight-against-infection-explained/article71778023.ece)`,
+    title_en: `How ICMR’s HIV-2 testing kit helps in fight against infection | Explained`,
+    summary_en: `You don’t have any Active Subscription.`,
+    content_en: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News December 4, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### The results will be highly sensitive and specific, ICMR officials confirmed. It will also be more affordable, since it is made in India
+
+Updated - December 04, 2026 10:27 pm IST
+
+HIV-2 is transmitted the same way as HIV-1 — via bodily fluids including blood, semen, vaginal fluids, during pregnancy, from the mother to the baby during labour and delivery, or breastfeeding, but scientific literature says this happens at lower rates than HIV-1. (Representational image)
+                                          | Photo Credit: Getty Images/iStockphoto
+
+The story so far: The Indian Council of Medical Research (ICMR), through its Pune institute, the National Institute of Translational Virology and AIDS Research, has developed a specific test for detecting HIV-2. The institute will be transferring the technology to Indian biotechnology firms for commercialisation.
+
+HIV-2 is one of the two main types of HIV, far less common than HIV-1. Characteristically, it causes a slower decline in immune cells and does not spread as rapidly as HIV-1.
+
+Published - December 04, 2026 08:37 pm IST
+
+Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments.
+
+We have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://www.thehindu.com/sci-tech/health/how-icmrs-hiv-2-testing-kit-helps-in-fight-against-infection-explained/article71778023.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for How ICMR’s HIV-2 testing kit helps in fight against infection | Explained.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 545,
+    title: `Panipat News: ठंड बढ़ने से थमा डेंगू का प्रकोप, 10 दिन से नहीं मिला कोई नया मरीज - Amar Ujala`,
+    slug: `panipat-news-10-amar-ujala-2026`,
+    original_title: `Panipat News: ठंड बढ़ने से थमा डेंगू का प्रकोप, 10 दिन से नहीं मिला कोई नया मरीज - Amar Ujala`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:07Z`,
+    updated_at: `2026-12-04T22:40:07Z`,
+    source_name: `Amar Ujala`,
+    source_url: `https://www.amarujala.com/haryana/panipat/dengue-outbreak-subsides-as-temperatures-drop-no-new-cases-reported-in-the-last-10-days-panipat-news-c-244-1-pnp1007-168699-2026-12-05`,
+    source_courtesy: `Source: Amar Ujala`,
+    image_url: `/images/articles/panipat-news-10-amar-ujala-2026.jpg`,
+    image_alt: `Panipat News: ठंड बढ़ने से थमा डेंगू का प्रकोप, 10 दिन से नहीं मिला कोई नया मरीज - Amar Ujala`,
+    image_courtesy: `Image: Amar Ujala (External Source Attribution)`,
+    image_photographer: `Amar Ujala`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `इस साल डेंगू के 75, मलेरिया के 13 और चिकनगुनिया के चार मामले आए सामने, स्वास्थ्य विभाग की निगरानी जारीसंवाद न्यूज एजेंसीपानीपत। सुबह-शाम के साथ अब दिन में भी ठंड का असर बढ़ने लगा है। मौसम में ठंडक बढ़ने से डेंगू और मलेरिया के मामलों में भी `,
+    content: `इस साल डेंगू के 75, मलेरिया के 13 और चिकनगुनिया के चार मामले आए सामने, स्वास्थ्य विभाग की निगरानी जारीसंवाद न्यूज एजेंसीपानीपत। सुबह-शाम के साथ अब दिन में भी ठंड का असर बढ़ने लगा है। मौसम में ठंडक बढ़ने से डेंगू और मलेरिया के मामलों में भी कमी आई है। पिछले 10 दिनों में जिले में डेंगू और मलेरिया का कोई नया मामला सामने नहीं आया है।
+
+इससे स्वास्थ्य विभाग ने राहत की सांस ली है। इस साल अब तक जिले में डेंगू के 75, मलेरिया के 13 और चिकनगुनिया के चार मामले मिल चुके हैं। स्वास्थ्य विभाग की ओर से अभी भी 45 ब्रीडिंग चेकर के माध्यम से लार्वा की जांच और लोगों को जागरूक करने का अभियान चलाया जा रहा है।स्वास्थ्य विभाग हर साल छह महीने के लिए ब्रीडिंग चेकर नियुक्त करता है।
+
+ये घर-घर जाकर लार्वा की जांच करते हैं और नुक्कड़ सभाओं व पंपलेट के माध्यम से लोगों को डेंगू-मलेरिया से बचाव के प्रति जागरूक करते हैं। पिछले साल जिले में डेंगू के 91 मामले सामने आए थे, जबकि इस साल अब तक 75 मरीज मिले हैं।स्वास्थ्य निरीक्षक जसमेर सिंह ने बताया कि डेंगू का आखिरी मामला 24 नवंबर को सामने आया था।
+
+इसके बाद कोई नया मरीज नहीं मिला है। ठंड बढ़ने से मच्छरों की सक्रियता कम हो जाती है, लेकिन विभाग की ओर से दिसंबर में भी लार्वा जांच और जागरूकता अभियान जारी रखा गया है। उन्होंने बताया कि डेंगू-मलेरिया के प्रमुख लक्षणों में बुखार, ठंड लगना, सिरदर्द, शरीर और मांसपेशियों में दर्द तथा उल्टी शामिल हैं।
+
+बचाव के लिए सप्ताह में एक दिन सूखा दिवस मनाना चाहिए। बुखार या अन्य लक्षण दिखाई देने पर नजदीकी स्वास्थ्य केंद्र में जांच करानी चाहिए।जनवरी से अब तक टीम ने इतनी जांच की -स्थान जांच             लार्वा मिलाघर             240403 1708कूलर 63756             439टंकी 117138             95हौदी 21779             58फ्रीज ट्रे 110237             256कंटेनर 324950             427छत 60612             11आउट साइड 12095 426नोटिस 271ब्रीडिंग चेकर 45वर्जन :विभाग की टीम फील्ड में लार्वा एक्टिविटी कर रही है और डेंगू-मलेरिया संक्रमित मिलने वाले स्थानों पर फॉगिंग कराई जाती है।
+
+इसीलिए साल दर साल डेंगू-मलेरिया के मामले घट रहे हैं।डॉ. बिजेंद्र हुड्डा, जिला मलेरिया अधिकारी।
+
+---
+
+**मूल स्रोत (Original Source):** [Amar Ujala](https://www.amarujala.com/haryana/panipat/dengue-outbreak-subsides-as-temperatures-drop-no-new-cases-reported-in-the-last-10-days-panipat-news-c-244-1-pnp1007-168699-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Panipat News: ठंड बढ़ने से थमा डेंगू का प्रकोप, 10 दिन से नहीं मिला कोई नया मरीज - Amar Ujala`,
+    summary_hi: `इस साल डेंगू के 75, मलेरिया के 13 और चिकनगुनिया के चार मामले आए सामने, स्वास्थ्य विभाग की निगरानी जारीसंवाद न्यूज एजेंसीपानीपत। सुबह-शाम के साथ अब दिन में भी ठंड का असर बढ़ने लगा है। मौसम में ठंडक बढ़ने से डेंगू और मलेरिया के मामलों में भी `,
+    content_hi: `इस साल डेंगू के 75, मलेरिया के 13 और चिकनगुनिया के चार मामले आए सामने, स्वास्थ्य विभाग की निगरानी जारीसंवाद न्यूज एजेंसीपानीपत। सुबह-शाम के साथ अब दिन में भी ठंड का असर बढ़ने लगा है। मौसम में ठंडक बढ़ने से डेंगू और मलेरिया के मामलों में भी कमी आई है। पिछले 10 दिनों में जिले में डेंगू और मलेरिया का कोई नया मामला सामने नहीं आया है।
+
+इससे स्वास्थ्य विभाग ने राहत की सांस ली है। इस साल अब तक जिले में डेंगू के 75, मलेरिया के 13 और चिकनगुनिया के चार मामले मिल चुके हैं। स्वास्थ्य विभाग की ओर से अभी भी 45 ब्रीडिंग चेकर के माध्यम से लार्वा की जांच और लोगों को जागरूक करने का अभियान चलाया जा रहा है।स्वास्थ्य विभाग हर साल छह महीने के लिए ब्रीडिंग चेकर नियुक्त करता है।
+
+ये घर-घर जाकर लार्वा की जांच करते हैं और नुक्कड़ सभाओं व पंपलेट के माध्यम से लोगों को डेंगू-मलेरिया से बचाव के प्रति जागरूक करते हैं। पिछले साल जिले में डेंगू के 91 मामले सामने आए थे, जबकि इस साल अब तक 75 मरीज मिले हैं।स्वास्थ्य निरीक्षक जसमेर सिंह ने बताया कि डेंगू का आखिरी मामला 24 नवंबर को सामने आया था।
+
+इसके बाद कोई नया मरीज नहीं मिला है। ठंड बढ़ने से मच्छरों की सक्रियता कम हो जाती है, लेकिन विभाग की ओर से दिसंबर में भी लार्वा जांच और जागरूकता अभियान जारी रखा गया है। उन्होंने बताया कि डेंगू-मलेरिया के प्रमुख लक्षणों में बुखार, ठंड लगना, सिरदर्द, शरीर और मांसपेशियों में दर्द तथा उल्टी शामिल हैं।
+
+बचाव के लिए सप्ताह में एक दिन सूखा दिवस मनाना चाहिए। बुखार या अन्य लक्षण दिखाई देने पर नजदीकी स्वास्थ्य केंद्र में जांच करानी चाहिए।जनवरी से अब तक टीम ने इतनी जांच की -स्थान जांच             लार्वा मिलाघर             240403 1708कूलर 63756             439टंकी 117138             95हौदी 21779             58फ्रीज ट्रे 110237             256कंटेनर 324950             427छत 60612             11आउट साइड 12095 426नोटिस 271ब्रीडिंग चेकर 45वर्जन :विभाग की टीम फील्ड में लार्वा एक्टिविटी कर रही है और डेंगू-मलेरिया संक्रमित मिलने वाले स्थानों पर फॉगिंग कराई जाती है।
+
+इसीलिए साल दर साल डेंगू-मलेरिया के मामले घट रहे हैं।डॉ. बिजेंद्र हुड्डा, जिला मलेरिया अधिकारी।
+
+---
+
+**मूल स्रोत (Original Source):** [Amar Ujala](https://www.amarujala.com/haryana/panipat/dengue-outbreak-subsides-as-temperatures-drop-no-new-cases-reported-in-the-last-10-days-panipat-news-c-244-1-pnp1007-168699-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Amar Ujala के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Panipat News: ठंड बढ़ने से थमा डेंगू का प्रकोप, 10 दिन से नहीं मिला कोई नया मरीज - Amar Ujala से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Amar Ujala`,
+  },
+  {
+    id: 546,
+    title: `BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission... - Live Law`,
+    slug: `breaking-supreme-court-constitutes-5-judge-constitution-bench-to-hear-2026`,
+    original_title: `BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission... - Live Law`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:10Z`,
+    updated_at: `2026-12-04T22:40:10Z`,
+    source_name: `Live Law`,
+    source_url: `https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278`,
+    source_courtesy: `Source: Live Law`,
+    image_url: `/images/articles/breaking-supreme-court-constitutes-5-judge-constitution-bench-to-hear-2026.jpg`,
+    image_alt: `BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission... - Live Law`,
+    image_courtesy: `Image: Live Law (External Source Attribution)`,
+    image_photographer: `Live Law`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `The Supreme Court has constituted a five-judge Constitution Bench to examine the constitutional validity of the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023.T`,
+    content: `The Supreme Court has constituted a five-judge Constitution Bench to examine the constitutional validity of the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023.The Bench will be headed by Justice MM Sundresh and will consist of Justice Manoj Misra, Justice Prasanna B Varale, Justice Vijay Bishnoi and Justice Devendra Kumar Upadhyaya.
+
+The matter is scheduled to be heard on December 8, 2026.The development follows the Supreme Court's September 2026 decision to refer the batch of petitions challenging the 2023 Act to a larger Bench. On September 23, a bench comprising Justice Dipankar Datta and Justice Satish Chandra Sharma had decided to refer the matter to a 5-judge bench, although Justice Datta and Justice Sharma did not essentially agree on the need for reference.
+
+While Justice Datta opined that reference was unnecessary, Justice Sharma held otherwise. Nevertheless, the bench ultimately agreed to refer to avoid further delay. .desktop-ad   { display: block; }  .mobile-ad  { display: none;  }      @media (max-width: 767px) {      .desktop-ad { display: none;  }      .mobile-ad  { display: block; }  }          .ad_unit_wrapper {      text-align: center;      margin-top: 10px;  }    .insidecontent-ad-img {      width: 728px;      height: 220px;      max-width: 100%;      object-fit: cover;      display: block;      margin: 0 auto;  }    @media only screen and (max-width: 768px) {      .insidecontent-ad-img {          width: 100%;          height: auto;      }  }  Earlier, CJI Surya Kant had recused from hearing the matter, pointing out that the petitioners were challenging the exclusion of the CJI from the selection committee.
+
+He indicated that the matter would be listed before a bench which will not consist of a Judge who is likely to become a CJI.The petitions challenge the validity of the legislation which provides for the appointment of the Chief Election Commissioner (CEC) and Election Commissioners (ECs), contending that its provisions undermine the independence of the Election Commission of India.The 2023 Act provides for a selection committee comprising the Prime Minister, a Union Cabinet Minister nominated by the Prime Minister, and the Leader of Opposition in the Lok Sabha (or the leader of the largest opposition party).The legislation replaced the framework laid down by the Supreme Court in its March 2023 judgment in Anoop Baranwal v.
+
+Union of India. In that judgment, a Constitution Bench had directed that appointments to the posts of CEC and Election Commissioners would be made on the recommendation of a committee comprising the Prime Minister, the Leader of Opposition in the Lok Sabha and the Chief Justice of India, until Parliament enacted a law governing the appointments.The petitioners have questioned the exclusion of the Chief Justice of India from the selection committee under the 2023 Act, arguing that the new mechanism compromises the independence of the Election Commission.
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278)`,
+    title_en: `BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission... - Live Law`,
+    summary_en: `The Supreme Court has constituted a five-judge Constitution Bench to examine the constitutional validity of the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023.T`,
+    content_en: `The Supreme Court has constituted a five-judge Constitution Bench to examine the constitutional validity of the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023.The Bench will be headed by Justice MM Sundresh and will consist of Justice Manoj Misra, Justice Prasanna B Varale, Justice Vijay Bishnoi and Justice Devendra Kumar Upadhyaya.
+
+The matter is scheduled to be heard on December 8, 2026.The development follows the Supreme Court's September 2026 decision to refer the batch of petitions challenging the 2023 Act to a larger Bench. On September 23, a bench comprising Justice Dipankar Datta and Justice Satish Chandra Sharma had decided to refer the matter to a 5-judge bench, although Justice Datta and Justice Sharma did not essentially agree on the need for reference.
+
+While Justice Datta opined that reference was unnecessary, Justice Sharma held otherwise. Nevertheless, the bench ultimately agreed to refer to avoid further delay. .desktop-ad   { display: block; }  .mobile-ad  { display: none;  }      @media (max-width: 767px) {      .desktop-ad { display: none;  }      .mobile-ad  { display: block; }  }          .ad_unit_wrapper {      text-align: center;      margin-top: 10px;  }    .insidecontent-ad-img {      width: 728px;      height: 220px;      max-width: 100%;      object-fit: cover;      display: block;      margin: 0 auto;  }    @media only screen and (max-width: 768px) {      .insidecontent-ad-img {          width: 100%;          height: auto;      }  }  Earlier, CJI Surya Kant had recused from hearing the matter, pointing out that the petitioners were challenging the exclusion of the CJI from the selection committee.
+
+He indicated that the matter would be listed before a bench which will not consist of a Judge who is likely to become a CJI.The petitions challenge the validity of the legislation which provides for the appointment of the Chief Election Commissioner (CEC) and Election Commissioners (ECs), contending that its provisions undermine the independence of the Election Commission of India.The 2023 Act provides for a selection committee comprising the Prime Minister, a Union Cabinet Minister nominated by the Prime Minister, and the Leader of Opposition in the Lok Sabha (or the leader of the largest opposition party).The legislation replaced the framework laid down by the Supreme Court in its March 2023 judgment in Anoop Baranwal v.
+
+Union of India. In that judgment, a Constitution Bench had directed that appointments to the posts of CEC and Election Commissioners would be made on the recommendation of a committee comprising the Prime Minister, the Leader of Opposition in the Lok Sabha and the Chief Justice of India, until Parliament enacted a law governing the appointments.The petitioners have questioned the exclusion of the Chief Justice of India from the selection committee under the 2023 Act, arguing that the new mechanism compromises the independence of the Election Commission.
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Live Law.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission... - Live Law.`,
+    primary_source: `Live Law`,
+  },
+  {
+    id: 547,
+    title: `रोहिणी आचार्य ने छोड़ा पिता का घर, बोलीं- लालू जी की इज्जत मिट्टी में मिला दी; मीसा भारती के बयान पर भड़कीं - AajTak`,
+    slug: `politics-breaking-report-85968-547-2026`,
+    original_title: `रोहिणी आचार्य ने छोड़ा पिता का घर, बोलीं- लालू जी की इज्जत मिट्टी में मिला दी; मीसा भारती के बयान पर भड़कीं - AajTak`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:17Z`,
+    updated_at: `2026-12-04T22:40:17Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/bihar/story/rohini-acharya-leaves-patna-lalu-house-attacks-tejashwi-misa-sanjay-yadav-lcln-strc-2714454-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b12eed184834-rohini-acharya-leaves-lalu-house-044816121.jpg`,
+    image_alt: `रोहिणी आचार्य ने छोड़ा पिता का घर, बोलीं- लालू जी की इज्जत मिट्टी में मिला दी; मीसा भारती के बयान पर भड़कीं - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `बिहार के पूर्व मुख्यमंत्री और राजद सुप्रीमो लालू प्रसाद यादव के परिवार में एक बार फिर विवाद खुलकर सामने आ गया है. लालू यादव की बेटी रोहिणी आचार्य ने पटना के कौटिल्य नगर स्थित आवास छोड़ दिया है. घर छोड़ने की पुष्टि करते हुए रोहिणी ने तेजस्वी`,
+    content: `बिहार के पूर्व मुख्यमंत्री और राजद सुप्रीमो लालू प्रसाद यादव के परिवार में एक बार फिर विवाद खुलकर सामने आ गया है. लालू यादव की बेटी रोहिणी आचार्य ने पटना के कौटिल्य नगर स्थित आवास छोड़ दिया है. घर छोड़ने की पुष्टि करते हुए रोहिणी ने तेजस्वी यादव, मीसा भारती और राजद के कुछ नेताओं पर तीखा हमला बोला.
+
+उन्होंने पार्टी के राज्यसभा सांसद संजय यादव को इस पूरे विवाद का &#039;मेन कलप्रिट&#039; बताया. और पढ़ेंरोहिणी आचार्य ने कहा कि अगर मीसा भारती और दूसरे सांसदों ने परिसीमन बिल का समर्थन किया था, तो उन्हें वोटिंग के तुरंत बाद खुलकर अपनी बात रखनी चाहिए थी. दो-तीन दिन तक चुप रहने और फिर सफाई देने की क्या जरूरत थी?
+
+उन्होंने सवाल उठाया कि पहले किसके इशारे पर चुप्पी साधी गई थी और अब अचानक जमीर कैसे जाग गया?&#039;चोरी पकड़ी गई तो जमीर जाग गया&#039;रोहिणी ने मीसा भारती के बदले हुए बयान पर नाराजगी जताते हुए कहा कि जब वोटिंग हुई, उसी समय स्पष्ट कर देना चाहिए था कि उन्होंने भाजपा का नहीं, बल्कि बिल का समर्थन किया है.
+
+उन्होंने आरोप लगाया कि अब सफाई देकर पूरे मामले पर पर्दा डालने की कोशिश की जा रही है.रोहिणी ने कहा कि लालू यादव ने 12 दिन का समय दिया है, ताकि लीपापोती की जा सके. उनके मुताबिक, इन लोगों का झूठ सामने आ गया है. उन्होंने आरोप लगाया कि इन लोगों ने लालू यादव के खून-पसीने से सींची गई पार्टी की इज्जत मिट्टी में मिला दी है.
+
+देखें VIDEO:-  Advertisement        &#039;मेन कलप्रिट संजय यादव हैं&#039;रोहिणी आचार्य ने राजद सांसद संजय यादव पर भी गंभीर आरोप लगाए. उन्होंने कहा, &#039;कुछ चंद संघी संजय यादव पार्टी में घुस गए हैं. जब जीत होती है तो संजय यादव वाहवाही लेते हैं. उनको सामने आना चाहिए. मेन कलप्रिट संजय यादव हैं.&#039;उन्होंने मीसा भारती पर निशाना साधते हुए कहा कि सामने आकर सफाई देने से क्या होगा?
+
+पार्टी के कार्यकर्ताओं को ये लोग कैसे मुंह दिखाएंगे? रोहिणी ने कहा कि उन्होंने ममता बनर्जी के बयान का समर्थन किया है. उनके मुताबिक, अगर सांसदों ने बिल का समर्थन किया था तो उन्हें खुलकर यह बात स्वीकार करनी चाहिए थी और माफी मांगनी चाहिए थी.&#039;मैं भी लालू जी की बेटी हूं, आवाज बुलंद करती रहूंगी&#039;घर छोड़ने के सवाल पर रोहिणी ने साफ कहा कि उन्होंने घर छोड़ दिया है और यह बात सही है.
+
+उन्होंने कहा, &#039;मैं भी लालू जी की बेटी हूं. मैं आवाज बुलंद करती रहूंगी.&#039;रोहिणी ने यह भी कहा कि उनके परिवार में उन्हें सिर्फ अपने माता-पिता से मतलब है. उन्होंने विवाद के बीच अपने माता-पिता के प्रति अपनी भावनाएं जाहिर करते हुए कहा कि लालू यादव की बनाई राजनीतिक विरासत और उनकी प्रतिष्ठा को नुकसान पहुंचाने वालों के खिलाफ वह बोलती रहेंगी.
+
+Advertisement        क्या है पूरा मामला?लोकसभा सचिवालय की ओर से सार्वजनिक किए गए मतदान के रिकॉर्ड के अनुसार, पाटलिपुत्र से सांसद मीसा भारती के अलावा औरंगाबाद के सांसद अभय कुशवाहा और जहानाबाद के सांसद सुरेंद्र प्रसाद यादव के नाम भी उन सदस्यों की सूची में शामिल थे, जिन्होंने महिला आरक्षण और परिसीमन सहित तीन विधेयकों के पक्ष में मतदान किया था.इन सांसदों ने हालांकि ऐसा करने से इनकार करते हुए दावा किया था कि उन्होंने विधेयकों के खिलाफ मतदान किया था.
+
+गुरुवार देर शाम मीसा भारती ने मीडिया से बातचीत में कहा था, &#039;&#039;हमने कभी भाजपा का समर्थन नहीं किया, लेकिन हम इस विधेयक का समर्थन करते हैं, क्योंकि हम महिला आरक्षण के पक्ष में हैं.&#039;&#039;सांसद मीसा भारती के इस बयान के बाद राजद और लालू परिवार के भीतर चल रहा विवाद एक बार फिर चर्चा में आ गया है.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/bihar/story/rohini-acharya-leaves-patna-lalu-house-attacks-tejashwi-misa-sanjay-yadav-lcln-strc-2714454-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `रोहिणी आचार्य ने छोड़ा पिता का घर, बोलीं- लालू जी की इज्जत मिट्टी में मिला दी; मीसा भारती के बयान पर भड़कीं - AajTak`,
+    summary_hi: `बिहार के पूर्व मुख्यमंत्री और राजद सुप्रीमो लालू प्रसाद यादव के परिवार में एक बार फिर विवाद खुलकर सामने आ गया है. लालू यादव की बेटी रोहिणी आचार्य ने पटना के कौटिल्य नगर स्थित आवास छोड़ दिया है. घर छोड़ने की पुष्टि करते हुए रोहिणी ने तेजस्वी`,
+    content_hi: `बिहार के पूर्व मुख्यमंत्री और राजद सुप्रीमो लालू प्रसाद यादव के परिवार में एक बार फिर विवाद खुलकर सामने आ गया है. लालू यादव की बेटी रोहिणी आचार्य ने पटना के कौटिल्य नगर स्थित आवास छोड़ दिया है. घर छोड़ने की पुष्टि करते हुए रोहिणी ने तेजस्वी यादव, मीसा भारती और राजद के कुछ नेताओं पर तीखा हमला बोला.
+
+उन्होंने पार्टी के राज्यसभा सांसद संजय यादव को इस पूरे विवाद का &#039;मेन कलप्रिट&#039; बताया. और पढ़ेंरोहिणी आचार्य ने कहा कि अगर मीसा भारती और दूसरे सांसदों ने परिसीमन बिल का समर्थन किया था, तो उन्हें वोटिंग के तुरंत बाद खुलकर अपनी बात रखनी चाहिए थी. दो-तीन दिन तक चुप रहने और फिर सफाई देने की क्या जरूरत थी?
+
+उन्होंने सवाल उठाया कि पहले किसके इशारे पर चुप्पी साधी गई थी और अब अचानक जमीर कैसे जाग गया?&#039;चोरी पकड़ी गई तो जमीर जाग गया&#039;रोहिणी ने मीसा भारती के बदले हुए बयान पर नाराजगी जताते हुए कहा कि जब वोटिंग हुई, उसी समय स्पष्ट कर देना चाहिए था कि उन्होंने भाजपा का नहीं, बल्कि बिल का समर्थन किया है.
+
+उन्होंने आरोप लगाया कि अब सफाई देकर पूरे मामले पर पर्दा डालने की कोशिश की जा रही है.रोहिणी ने कहा कि लालू यादव ने 12 दिन का समय दिया है, ताकि लीपापोती की जा सके. उनके मुताबिक, इन लोगों का झूठ सामने आ गया है. उन्होंने आरोप लगाया कि इन लोगों ने लालू यादव के खून-पसीने से सींची गई पार्टी की इज्जत मिट्टी में मिला दी है.
+
+देखें VIDEO:-  Advertisement        &#039;मेन कलप्रिट संजय यादव हैं&#039;रोहिणी आचार्य ने राजद सांसद संजय यादव पर भी गंभीर आरोप लगाए. उन्होंने कहा, &#039;कुछ चंद संघी संजय यादव पार्टी में घुस गए हैं. जब जीत होती है तो संजय यादव वाहवाही लेते हैं. उनको सामने आना चाहिए. मेन कलप्रिट संजय यादव हैं.&#039;उन्होंने मीसा भारती पर निशाना साधते हुए कहा कि सामने आकर सफाई देने से क्या होगा?
+
+पार्टी के कार्यकर्ताओं को ये लोग कैसे मुंह दिखाएंगे? रोहिणी ने कहा कि उन्होंने ममता बनर्जी के बयान का समर्थन किया है. उनके मुताबिक, अगर सांसदों ने बिल का समर्थन किया था तो उन्हें खुलकर यह बात स्वीकार करनी चाहिए थी और माफी मांगनी चाहिए थी.&#039;मैं भी लालू जी की बेटी हूं, आवाज बुलंद करती रहूंगी&#039;घर छोड़ने के सवाल पर रोहिणी ने साफ कहा कि उन्होंने घर छोड़ दिया है और यह बात सही है.
+
+उन्होंने कहा, &#039;मैं भी लालू जी की बेटी हूं. मैं आवाज बुलंद करती रहूंगी.&#039;रोहिणी ने यह भी कहा कि उनके परिवार में उन्हें सिर्फ अपने माता-पिता से मतलब है. उन्होंने विवाद के बीच अपने माता-पिता के प्रति अपनी भावनाएं जाहिर करते हुए कहा कि लालू यादव की बनाई राजनीतिक विरासत और उनकी प्रतिष्ठा को नुकसान पहुंचाने वालों के खिलाफ वह बोलती रहेंगी.
+
+Advertisement        क्या है पूरा मामला?लोकसभा सचिवालय की ओर से सार्वजनिक किए गए मतदान के रिकॉर्ड के अनुसार, पाटलिपुत्र से सांसद मीसा भारती के अलावा औरंगाबाद के सांसद अभय कुशवाहा और जहानाबाद के सांसद सुरेंद्र प्रसाद यादव के नाम भी उन सदस्यों की सूची में शामिल थे, जिन्होंने महिला आरक्षण और परिसीमन सहित तीन विधेयकों के पक्ष में मतदान किया था.इन सांसदों ने हालांकि ऐसा करने से इनकार करते हुए दावा किया था कि उन्होंने विधेयकों के खिलाफ मतदान किया था.
+
+गुरुवार देर शाम मीसा भारती ने मीडिया से बातचीत में कहा था, &#039;&#039;हमने कभी भाजपा का समर्थन नहीं किया, लेकिन हम इस विधेयक का समर्थन करते हैं, क्योंकि हम महिला आरक्षण के पक्ष में हैं.&#039;&#039;सांसद मीसा भारती के इस बयान के बाद राजद और लालू परिवार के भीतर चल रहा विवाद एक बार फिर चर्चा में आ गया है.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/bihar/story/rohini-acharya-leaves-patna-lalu-house-attacks-tejashwi-misa-sanjay-yadav-lcln-strc-2714454-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक रोहिणी आचार्य ने छोड़ा पिता का घर, बोलीं- लालू जी की इज्जत मिट्टी में मिला दी; मीसा भारती के बयान पर भड़कीं - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 548,
+    title: `Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers - BusinessLine`,
+    slug: `stock-market-highlights-dec-4-sensex-ends-429-pts-higher-at-83796-nift-2026`,
+    original_title: `Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers - BusinessLine`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:18Z`,
+    updated_at: `2026-12-04T22:40:18Z`,
+    source_name: `BusinessLine`,
+    source_url: `https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece`,
+    source_courtesy: `Source: BusinessLine`,
+    image_url: `/images/articles/stock-market-highlights-dec-4-sensex-ends-429-pts-higher-at-83796-nift-2026.webp`,
+    image_alt: `Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers - BusinessLine`,
+    image_courtesy: `Image: BusinessLine (External Source Attribution)`,
+    image_photographer: `BusinessLine`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers BusinessLine Trade body expresses concern over rise in repo rate The Hindu RBI delivers `,
+    content: `### Sensex, Nifty, Share Prices Highlights: Equity benchmarks Sensex and Nifty ended their 3-day losing run on Friday as bank stocks led the rally after RBI's rate hike
+
+S ensex Today, Nifty 50 | Stock Market Highlights: Market benchmark indices snapped their three-day losing streak on Friday, with the Sensex rallying over 400 points and the Nifty rising to 25,698.90, shrugging off the RBI’s larger-than-expected rate tightening led by bank stocks and easing crude oil prices.
+
+The 30-share BSE Sensex tanked 405.12 points to hit the day’s low of 82,962.25 soon after the RBI hiked the repo rate by 50 basis points. The 50-share NSE Nifty also dropped 191.35 points to 25,457.15.
+
+But within minutes, both benchmark indices bounced back and traded in positive territory throughout the day.
+
+The Sensex jumped 429.57 points, or 0.52 per cent, to settle at 83,796.94, and the Nifty climbed 50.40 points, or 0.20 per cent, to end at 25,698.90.
+
+From the Sensex pack, HCL Tech, Kotak Mahindra Bank, Axis Bank, Hindustan Unilever, Tech Mahindra and Tata Consultancy Services were among the biggest winners.
+
+Trent, Bajaj Finance, UltraTech Cement and Bajaj Finserv were among the laggards.
+
+### Manish Shah, MD & CEO, Godrej Capital, on the RBI's rate hike decision
+
+“The RBI’s 50-basis-point increase is a decisive response to broadening inflationary pressures. At the same time, the upward revision of the FY27 growth forecast to 7.5% underscores the resilience of the domestic economy and its ability to absorb tighter financial conditions.
+
+As the increase transmits through the system, borrowing costs are likely to rise in the near term, affecting household repayments and MSME cash flows. However, resilient economic activity and the underlying demand for housing and business credit should continue to support credit demand. For lenders, the priority must remain prudent underwriting and responsible growth through the interest-rate cycle.”
+
+### HCC secures ₹204 crore repeat order from Hindalco
+
+Hindustan Construction Company Limited (HCC) secured a ₹204.50 crore contract from Hindalco Industries Limited for specialised fabrication, supply and erection works for Phase II of the Aditya Aluminium Smelter Expansion Project at Lapanga, Odisha.
+
+### Salee S Nair, MD & CEO, Tamilnad Mercantile Bank, on the RBI's rate hike
+
+“The RBI’s front-loaded 50-basis-point hike and calibrated tightening stance underscore that price stability must anchor durable credit growth, giving banks and borrowers clearer visibility for capital planning. With geopolitical tensions, volatile crude oil prices, and tighter global liquidity persisting, banks must prioritize balance-sheet discipline over chasing loan growth. Stable deposits, accurate risk pricing, and firm underwriting will be vital, while borrowers should manage working capital prudently and preserve liquidity buffers.
+
+The real test lies in MSME and semi-urban portfolios navigating higher borrowing costs, export headwinds, and El Niño-led rural risks. At Tamilnad Mercantile Bank, we are focusing on proactive handholding combining centralized credit oversight, early-warning monitoring, disciplined asset liability management, and secured gold-backed liquidity to keep MSMEs resilient.”
+
+### Umesh Sharma, CIO- Debt, The Wealth Company Mutual Fund, on the repo rate hike
+
+The RBI MPC raised the repo rate by 50 bps to 6% and kept its calibrated tightening stance. Both decisions passed by a 5–1 majority, and both dissents were dovish. Growth and inflation projections were revised higher, with the RBI flagging rising core inflation and food price pressure across a wide range of items. The Governor committed to supplying liquidity to align the call rate with the repo rate. Bond yields rose 5–10 bps, as markets had mostly priced 25 bps with increasing odds of a 50 bps increase.
+
+The external backdrop has improved. Crude has eased off its October peak despite continued attacks on shipping in the Strait of Hormuz, and FPIs invested net $17.7 bn in November as global investors rotated away from AI-linked stocks. Today’s removal of limits on FPI investment in corporate debt should support these flows.
+
+By front-loading, the RBI has reduced the risk of a prolonged cycle. We expect the cycle to end in H1CY27 at a terminal repo rate of 6.5%, broadly what the market is pricing. In fact, in case RBI projections remain on track, the terminal rate could end lower than what we and the market is expecting. Short-end investors should stay with their allocations, while an opportunity is building at the long end, as yields tend to peak around the end of a tightening cycle.
+
+### Alexander George Muthoot, Managing Director, Muthoot Finance on the RBI MPC announcement today
+
+“The RBI’s decision to raise the repo rate by 50 basis points reflects the need to address emerging inflationary pressures while remaining cognisant of India’s resilient growth trajectory. With the FY27 GDP growth forecast revised upwards to 7.5%, the underlying strength of domestic consumption and economic activity continues to provide a supportive environment for credit demand. For NBFCs, the evolving interest-rate environment brings greater focus on managing funding costs, maintaining liquidity and ensuring efficient credit delivery. Balancing prudent lending practices with continued access to credit for households, small businesses and entrepreneurs will be important in sustaining financial inclusion and supporting India’s growth ambitions. Ultimately, the sustainability of credit growth will be as important as its pace.”
+
+### Apoorva Javadekar, Chief Economist, Shriram Group and CEO, Shriram Research, on the repo rate hike
+
+The RBI raised the repo rate by 50 bps to 6% and revised both its inflation and growth forecasts upwards. Notably, it lowered its core inflation forecast, suggesting future price pressures will be largely food-driven. The muted market reaction suggests a hike was widely expected, as also reflected in OIS pricing. We maintain that 25 bps was enough to anchor inflation expectations. With call rates already running above repo, the effective tightening over two months is closer to 90 bps, and the focus now must shift to restoring ample liquidity. A 50 bps hike risks slowing capex, which is sensitive to both rates and expected demand. Consumption is also likely to be more rate-sensitive this time, with household debt at 50% of GDP. We expect growth to undershoot the RBI’s projection by 10–15 bps over the next two quarters
+
+### Ankit Jain, Co-Founder and Chief Investment Officer (CIO) of Growthvine Capital, on the RBI rate hike
+
+The RBI had three things in view: inflation, the rupee and GDP growth. Retail inflation at 6.09% is above the tolerance band. With the war in West Asia still far from over, we cannot assume crude will return to pre-war levels any time soon. GDP growth of 7.9% in the September quarter gives the RBI room to focus on prices. A larger hike also helps protect the rupee’s recent gains ahead of an expected US Fed hike next week.
+
+Banks may see a short-term boost to margins as loans will be repriced faster than deposits, but it will narrow as deposit costs catch up. Credit growth has been running ahead of deposit growth, so banks will compete harder for term deposits. Banks with a strong base of current and savings account deposits will be in a better position.
+
+NBFCs margins will be hit as their funding costs will rise. Lenders focused on unsecured personal loans and small-ticket credit will find it hardest to pass on the higher cost without hurting demand.
+
+Home loan borrowers will feel the impact through longer tenures or higher EMIs, and some first-time buyers may delay purchases. Corporate credit demand should hold up because growth is strong. There would be pressure on unsecured retail loans and MSME borrowers.
+
+If inflation stays high, lenders should plan for borrowing costs to stay elevated for longer than markets currently expect.
+
+### Basant Bafna, Head – Fixed Income, Mirae Asset Mutual Fund, on MPC meeting outcome today
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece)`,
+    title_en: `Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers - BusinessLine`,
+    summary_en: `Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers BusinessLine Trade body expresses concern over rise in repo rate The Hindu RBI delivers `,
+    content_en: `### Sensex, Nifty, Share Prices Highlights: Equity benchmarks Sensex and Nifty ended their 3-day losing run on Friday as bank stocks led the rally after RBI's rate hike
+
+S ensex Today, Nifty 50 | Stock Market Highlights: Market benchmark indices snapped their three-day losing streak on Friday, with the Sensex rallying over 400 points and the Nifty rising to 25,698.90, shrugging off the RBI’s larger-than-expected rate tightening led by bank stocks and easing crude oil prices.
+
+The 30-share BSE Sensex tanked 405.12 points to hit the day’s low of 82,962.25 soon after the RBI hiked the repo rate by 50 basis points. The 50-share NSE Nifty also dropped 191.35 points to 25,457.15.
+
+But within minutes, both benchmark indices bounced back and traded in positive territory throughout the day.
+
+The Sensex jumped 429.57 points, or 0.52 per cent, to settle at 83,796.94, and the Nifty climbed 50.40 points, or 0.20 per cent, to end at 25,698.90.
+
+From the Sensex pack, HCL Tech, Kotak Mahindra Bank, Axis Bank, Hindustan Unilever, Tech Mahindra and Tata Consultancy Services were among the biggest winners.
+
+Trent, Bajaj Finance, UltraTech Cement and Bajaj Finserv were among the laggards.
+
+### Manish Shah, MD & CEO, Godrej Capital, on the RBI's rate hike decision
+
+“The RBI’s 50-basis-point increase is a decisive response to broadening inflationary pressures. At the same time, the upward revision of the FY27 growth forecast to 7.5% underscores the resilience of the domestic economy and its ability to absorb tighter financial conditions.
+
+As the increase transmits through the system, borrowing costs are likely to rise in the near term, affecting household repayments and MSME cash flows. However, resilient economic activity and the underlying demand for housing and business credit should continue to support credit demand. For lenders, the priority must remain prudent underwriting and responsible growth through the interest-rate cycle.”
+
+### HCC secures ₹204 crore repeat order from Hindalco
+
+Hindustan Construction Company Limited (HCC) secured a ₹204.50 crore contract from Hindalco Industries Limited for specialised fabrication, supply and erection works for Phase II of the Aditya Aluminium Smelter Expansion Project at Lapanga, Odisha.
+
+### Salee S Nair, MD & CEO, Tamilnad Mercantile Bank, on the RBI's rate hike
+
+“The RBI’s front-loaded 50-basis-point hike and calibrated tightening stance underscore that price stability must anchor durable credit growth, giving banks and borrowers clearer visibility for capital planning. With geopolitical tensions, volatile crude oil prices, and tighter global liquidity persisting, banks must prioritize balance-sheet discipline over chasing loan growth. Stable deposits, accurate risk pricing, and firm underwriting will be vital, while borrowers should manage working capital prudently and preserve liquidity buffers.
+
+The real test lies in MSME and semi-urban portfolios navigating higher borrowing costs, export headwinds, and El Niño-led rural risks. At Tamilnad Mercantile Bank, we are focusing on proactive handholding combining centralized credit oversight, early-warning monitoring, disciplined asset liability management, and secured gold-backed liquidity to keep MSMEs resilient.”
+
+### Umesh Sharma, CIO- Debt, The Wealth Company Mutual Fund, on the repo rate hike
+
+The RBI MPC raised the repo rate by 50 bps to 6% and kept its calibrated tightening stance. Both decisions passed by a 5–1 majority, and both dissents were dovish. Growth and inflation projections were revised higher, with the RBI flagging rising core inflation and food price pressure across a wide range of items. The Governor committed to supplying liquidity to align the call rate with the repo rate. Bond yields rose 5–10 bps, as markets had mostly priced 25 bps with increasing odds of a 50 bps increase.
+
+The external backdrop has improved. Crude has eased off its October peak despite continued attacks on shipping in the Strait of Hormuz, and FPIs invested net $17.7 bn in November as global investors rotated away from AI-linked stocks. Today’s removal of limits on FPI investment in corporate debt should support these flows.
+
+By front-loading, the RBI has reduced the risk of a prolonged cycle. We expect the cycle to end in H1CY27 at a terminal repo rate of 6.5%, broadly what the market is pricing. In fact, in case RBI projections remain on track, the terminal rate could end lower than what we and the market is expecting. Short-end investors should stay with their allocations, while an opportunity is building at the long end, as yields tend to peak around the end of a tightening cycle.
+
+### Alexander George Muthoot, Managing Director, Muthoot Finance on the RBI MPC announcement today
+
+“The RBI’s decision to raise the repo rate by 50 basis points reflects the need to address emerging inflationary pressures while remaining cognisant of India’s resilient growth trajectory. With the FY27 GDP growth forecast revised upwards to 7.5%, the underlying strength of domestic consumption and economic activity continues to provide a supportive environment for credit demand. For NBFCs, the evolving interest-rate environment brings greater focus on managing funding costs, maintaining liquidity and ensuring efficient credit delivery. Balancing prudent lending practices with continued access to credit for households, small businesses and entrepreneurs will be important in sustaining financial inclusion and supporting India’s growth ambitions. Ultimately, the sustainability of credit growth will be as important as its pace.”
+
+### Apoorva Javadekar, Chief Economist, Shriram Group and CEO, Shriram Research, on the repo rate hike
+
+The RBI raised the repo rate by 50 bps to 6% and revised both its inflation and growth forecasts upwards. Notably, it lowered its core inflation forecast, suggesting future price pressures will be largely food-driven. The muted market reaction suggests a hike was widely expected, as also reflected in OIS pricing. We maintain that 25 bps was enough to anchor inflation expectations. With call rates already running above repo, the effective tightening over two months is closer to 90 bps, and the focus now must shift to restoring ample liquidity. A 50 bps hike risks slowing capex, which is sensitive to both rates and expected demand. Consumption is also likely to be more rate-sensitive this time, with household debt at 50% of GDP. We expect growth to undershoot the RBI’s projection by 10–15 bps over the next two quarters
+
+### Ankit Jain, Co-Founder and Chief Investment Officer (CIO) of Growthvine Capital, on the RBI rate hike
+
+The RBI had three things in view: inflation, the rupee and GDP growth. Retail inflation at 6.09% is above the tolerance band. With the war in West Asia still far from over, we cannot assume crude will return to pre-war levels any time soon. GDP growth of 7.9% in the September quarter gives the RBI room to focus on prices. A larger hike also helps protect the rupee’s recent gains ahead of an expected US Fed hike next week.
+
+Banks may see a short-term boost to margins as loans will be repriced faster than deposits, but it will narrow as deposit costs catch up. Credit growth has been running ahead of deposit growth, so banks will compete harder for term deposits. Banks with a strong base of current and savings account deposits will be in a better position.
+
+NBFCs margins will be hit as their funding costs will rise. Lenders focused on unsecured personal loans and small-ticket credit will find it hardest to pass on the higher cost without hurting demand.
+
+Home loan borrowers will feel the impact through longer tenures or higher EMIs, and some first-time buyers may delay purchases. Corporate credit demand should hold up because growth is strong. There would be pressure on unsecured retail loans and MSME borrowers.
+
+If inflation stays high, lenders should plan for borrowing costs to stay elevated for longer than markets currently expect.
+
+### Basant Bafna, Head – Fixed Income, Mirae Asset Mutual Fund, on MPC meeting outcome today
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BusinessLine.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers - BusinessLine.`,
+    primary_source: `BusinessLine`,
+  },
+  {
+    id: 549,
+    title: `Gold-Silver Crash: अचानक 9000 रुपये टूटी चांदी, सोना भी बिखरा, जानें नए रेट - AajTak`,
+    slug: `gold-silver-crash-9000-aajtak-2026`,
+    original_title: `Gold-Silver Crash: अचानक 9000 रुपये टूटी चांदी, सोना भी बिखरा, जानें नए रेट - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:23Z`,
+    updated_at: `2026-12-04T22:40:23Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/business/utility/story/gold-silver-price-crash-after-rbi-repo-rate-hike-tutd-dskc-2713931-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1266f8a6eb9-gold-falls-46-this-week--silver-slips-too-144034616.png`,
+    image_alt: `Gold-Silver Crash: अचानक 9000 रुपये टूटी चांदी, सोना भी बिखरा, जानें नए रेट - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `रिजर्व बैंक ऑफ इंडिया की ओर से रेपो रेट में 50 बेसिस पॉइंट बढ़ोतरी के ऐलान के बाद सोने और चांदी की कीमतों में जबरदस्‍त गिरावट देखने को मिली है. मल्‍टी कमोडिटी मार्केट में सोने और चांदी के भाव 5.50 फीसदी तक गिर चुके हैं. वहीं इस बड़ी गिरावट `,
+    content: `रिजर्व बैंक ऑफ इंडिया की ओर से रेपो रेट में 50 बेसिस पॉइंट बढ़ोतरी के ऐलान के बाद सोने और चांदी की कीमतों में जबरदस्‍त गिरावट देखने को मिली है. मल्‍टी कमोडिटी मार्केट में सोने और चांदी के भाव 5.50 फीसदी तक गिर चुके हैं. वहीं इस बड़ी गिरावट के बीच एक्‍सपर्ट्स और बड़ी गिरावट की आशंका जता रहे हैं.
+
+और पढ़ेंशुक्रवार को MCX पर फ्यूचर गोल्‍ड 3200 रुपये गिरकर 1,26,631 रुपये प्रति 10 ग्राम पर आ गया. वहीं फ्यूचर चांदी 9000 रुपये गिरकर 1,54,055 रुपये प्रति किलो पर कारोबार कर रही थी. सोने और चांदी की कीमतों में यह बड़ी गिरावट कई दिनों से लगातार तेजी के बाद आई है. रिकॉर्ड हाई से कितने सस्‍ते हुए सोना-चांदी?
+
+इस भारी गिरावट के बाद सोना रिकॉर्ड हाई 1.93 लाख रुपये से 67000 रुपये सस्‍ता होकर 1.26 लाख रुपये पर आ चुका है. जबकि चांदी  4.20 लाख रुपये से 2.66 लाख रुपये कम होकर 1.54 लाख रुपये प्रति किलो पर आ चुकी है. क्‍यों आई सोने-चांदी की कीमतों में गिरावट? 3 दिसंबर को आई सोने और चांदी की कीमतों में तेज उछाल के बाद सोने और चांदी से ट्रेडर्स और निवेशकों ने मुनाफावसूली की है.
+
+मजबूत डॉलर और अमेरिकी बॉन्‍ड यील्‍ड में तेजी के कारण सोने और चांदी की कीमतों में गिरावट देखी गई है. निवेशक अमेरिकी रोजगार डेटा और आगामी फेडरल रिजर्व बैठक से पहले सतर्क दिखाई दे रहे हैं. RBI की नीतिगत हलचलों को लेकर बाजार की सतर्कता भी सेंटीमेंट पर असर डाला है. आरबीआई के रेपो रेट बढ़ाने से अब फेड के ब्‍याज दर बढ़ाने का भी सेंटिमेंट हावी हो रहा है, जिस कारण सोने और चांदी पर दबाव दिखाई दे रहा है.
+
+इंटरनेशनल स्‍तर पर सोने-चांदी के दामग्‍लोबल स्‍तर पर भी सोने और चांदी की कीमतों में भारी दबाव दिखाई दे रहा है. यहां सोना 2.68%  टूटकर 3,669 डॉलर प्रति औंस पर कारोबार कर रहा है. दूसरी ओर, चांदी की बात करें तो  यह 6.26 फीसदी गिरकर 43.48 डॉलर प्रति औंस पर है. Advertisement        (नोट- सोने और चांदी में निवेश से पहले अपने वित्तीय सलाहकार की मदद जरूर लें.) ---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/gold-silver-price-crash-after-rbi-repo-rate-hike-tutd-dskc-2713931-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold-Silver Crash: अचानक 9000 रुपये टूटी चांदी, सोना भी बिखरा, जानें नए रेट - AajTak`,
+    summary_hi: `रिजर्व बैंक ऑफ इंडिया की ओर से रेपो रेट में 50 बेसिस पॉइंट बढ़ोतरी के ऐलान के बाद सोने और चांदी की कीमतों में जबरदस्‍त गिरावट देखने को मिली है. मल्‍टी कमोडिटी मार्केट में सोने और चांदी के भाव 5.50 फीसदी तक गिर चुके हैं. वहीं इस बड़ी गिरावट `,
+    content_hi: `रिजर्व बैंक ऑफ इंडिया की ओर से रेपो रेट में 50 बेसिस पॉइंट बढ़ोतरी के ऐलान के बाद सोने और चांदी की कीमतों में जबरदस्‍त गिरावट देखने को मिली है. मल्‍टी कमोडिटी मार्केट में सोने और चांदी के भाव 5.50 फीसदी तक गिर चुके हैं. वहीं इस बड़ी गिरावट के बीच एक्‍सपर्ट्स और बड़ी गिरावट की आशंका जता रहे हैं.
+
+और पढ़ेंशुक्रवार को MCX पर फ्यूचर गोल्‍ड 3200 रुपये गिरकर 1,26,631 रुपये प्रति 10 ग्राम पर आ गया. वहीं फ्यूचर चांदी 9000 रुपये गिरकर 1,54,055 रुपये प्रति किलो पर कारोबार कर रही थी. सोने और चांदी की कीमतों में यह बड़ी गिरावट कई दिनों से लगातार तेजी के बाद आई है. रिकॉर्ड हाई से कितने सस्‍ते हुए सोना-चांदी?
+
+इस भारी गिरावट के बाद सोना रिकॉर्ड हाई 1.93 लाख रुपये से 67000 रुपये सस्‍ता होकर 1.26 लाख रुपये पर आ चुका है. जबकि चांदी  4.20 लाख रुपये से 2.66 लाख रुपये कम होकर 1.54 लाख रुपये प्रति किलो पर आ चुकी है. क्‍यों आई सोने-चांदी की कीमतों में गिरावट? 3 दिसंबर को आई सोने और चांदी की कीमतों में तेज उछाल के बाद सोने और चांदी से ट्रेडर्स और निवेशकों ने मुनाफावसूली की है.
+
+मजबूत डॉलर और अमेरिकी बॉन्‍ड यील्‍ड में तेजी के कारण सोने और चांदी की कीमतों में गिरावट देखी गई है. निवेशक अमेरिकी रोजगार डेटा और आगामी फेडरल रिजर्व बैठक से पहले सतर्क दिखाई दे रहे हैं. RBI की नीतिगत हलचलों को लेकर बाजार की सतर्कता भी सेंटीमेंट पर असर डाला है. आरबीआई के रेपो रेट बढ़ाने से अब फेड के ब्‍याज दर बढ़ाने का भी सेंटिमेंट हावी हो रहा है, जिस कारण सोने और चांदी पर दबाव दिखाई दे रहा है.
+
+इंटरनेशनल स्‍तर पर सोने-चांदी के दामग्‍लोबल स्‍तर पर भी सोने और चांदी की कीमतों में भारी दबाव दिखाई दे रहा है. यहां सोना 2.68%  टूटकर 3,669 डॉलर प्रति औंस पर कारोबार कर रहा है. दूसरी ओर, चांदी की बात करें तो  यह 6.26 फीसदी गिरकर 43.48 डॉलर प्रति औंस पर है. Advertisement        (नोट- सोने और चांदी में निवेश से पहले अपने वित्तीय सलाहकार की मदद जरूर लें.) ---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/gold-silver-price-crash-after-rbi-repo-rate-hike-tutd-dskc-2713931-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold-Silver Crash: अचानक 9000 रुपये टूटी चांदी, सोना भी बिखरा, जानें नए रेट - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 550,
+    title: `Play the Deep Freeze on December 8 - Minecraft`,
+    slug: `play-the-deep-freeze-on-december-8-minecraft-2026`,
+    original_title: `Play the Deep Freeze on December 8 - Minecraft`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:24Z`,
+    updated_at: `2026-12-04T22:40:24Z`,
+    source_name: `Minecraft`,
+    source_url: `https://www.minecraft.net/en-us/article/deep-freeze-official-release-date`,
+    source_courtesy: `Source: Minecraft`,
+    image_url: `/images/articles/play-the-deep-freeze-on-december-8-minecraft-2026.webp`,
+    image_alt: `Play the Deep Freeze on December 8 - Minecraft`,
+    image_courtesy: `Image: Minecraft (External Source Attribution)`,
+    image_photographer: `Minecraft`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `It’s almost time to face off with your frozen foes!`,
+    content: `It’s almost time to face off with your frozen foes!
+
+The temperature is about to drop in the Overworld, are you ready? Have you filled your bundles with everything you need to bundle up? Do you have spare chests ready for all the ice you’re going to bring back for bricks? Is your throwing arm warm enough for all the ice balls that need tossing, and are your legs even warmer for the frostbites you need to flee? I have done NONE of these things, so it’s up to you to be ready because on December 8, The Deep Freeze drops! As are the icicles, so watch out!
+
+The new frozen zombie variant, the frostbite, lurks in the new ice cave biome. Watch out or they’ll hit you with an ice ball! The ice caves are filled with less dangerous things like icicles and ice crystals, too. There’s brittle ice that is totally safe, unless you stand on it too long. Then it cracks and you risk falling through a crevasse! But otherwise it’s fine! Except for the baby frostbites. Brrr! GRRRRR! Errrrr… maybe we should run now?
+
+You don’t have to build a castle, but the opportunity for alliteration was there and I took it! With two new brick sets – packed ice and snow – and a full set of calcite blocks – including pillars!!! – the Overworld is your ice-cold oyster. I envision frozen moats surrounding ca– there I go with the castles again. Let me try again. There could be snowy strongholds, which I now realize is another type of castle. OK, one more try. Huge mansion-like buildings in the beautifully blue ice brick hue, with towering calcite pillar towers and a throne room made of snow. OK, FINE, IT’S A CASTLE! You got me. What can I say, the cold makes me feel regal.
+
+Now that we’ve moved on from castle-gate (ooooh… I should add some icicle gates to my castle!), we can focus on the musical part of The Deep Freeze: the new music disc and jukebox playlist! Music aficionados and anyone who feels like it can add the new music disc, composed by Hyper Potions, to their collection. That collection can now be more curated than ever thanks to the new jukebox playlist function! Pop a chest over a jukebox block, fill it with different music discs – or the same one for the brave, repeat pioneers – and enjoy multiple tunes playing one after another. Revolutionary!
+
+Circle Square December 8 in your calendar and get ready for the Deep Freeze – and the temperature! – to drop!
+
+---
+
+**Original Source:** [Minecraft](https://www.minecraft.net/en-us/article/deep-freeze-official-release-date)`,
+    title_en: `Play the Deep Freeze on December 8 - Minecraft`,
+    summary_en: `It’s almost time to face off with your frozen foes!`,
+    content_en: `It’s almost time to face off with your frozen foes!
+
+The temperature is about to drop in the Overworld, are you ready? Have you filled your bundles with everything you need to bundle up? Do you have spare chests ready for all the ice you’re going to bring back for bricks? Is your throwing arm warm enough for all the ice balls that need tossing, and are your legs even warmer for the frostbites you need to flee? I have done NONE of these things, so it’s up to you to be ready because on December 8, The Deep Freeze drops! As are the icicles, so watch out!
+
+The new frozen zombie variant, the frostbite, lurks in the new ice cave biome. Watch out or they’ll hit you with an ice ball! The ice caves are filled with less dangerous things like icicles and ice crystals, too. There’s brittle ice that is totally safe, unless you stand on it too long. Then it cracks and you risk falling through a crevasse! But otherwise it’s fine! Except for the baby frostbites. Brrr! GRRRRR! Errrrr… maybe we should run now?
+
+You don’t have to build a castle, but the opportunity for alliteration was there and I took it! With two new brick sets – packed ice and snow – and a full set of calcite blocks – including pillars!!! – the Overworld is your ice-cold oyster. I envision frozen moats surrounding ca– there I go with the castles again. Let me try again. There could be snowy strongholds, which I now realize is another type of castle. OK, one more try. Huge mansion-like buildings in the beautifully blue ice brick hue, with towering calcite pillar towers and a throne room made of snow. OK, FINE, IT’S A CASTLE! You got me. What can I say, the cold makes me feel regal.
+
+Now that we’ve moved on from castle-gate (ooooh… I should add some icicle gates to my castle!), we can focus on the musical part of The Deep Freeze: the new music disc and jukebox playlist! Music aficionados and anyone who feels like it can add the new music disc, composed by Hyper Potions, to their collection. That collection can now be more curated than ever thanks to the new jukebox playlist function! Pop a chest over a jukebox block, fill it with different music discs – or the same one for the brave, repeat pioneers – and enjoy multiple tunes playing one after another. Revolutionary!
+
+Circle Square December 8 in your calendar and get ready for the Deep Freeze – and the temperature! – to drop!
+
+---
+
+**Original Source:** [Minecraft](https://www.minecraft.net/en-us/article/deep-freeze-official-release-date)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Minecraft.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Play the Deep Freeze on December 8 - Minecraft.`,
+    primary_source: `Minecraft`,
+  },
+  {
+    id: 551,
+    title: `itel Nano Pro फीचर फोन भारत में हुआ लॉन्च, मेटल फ्रेम के साथ मिलेगा कार्ड जैसा कॉम्पैक्ट डिजाइन - 91Mobiles`,
+    slug: `itel-nano-pro-91mobiles-2026`,
+    original_title: `itel Nano Pro फीचर फोन भारत में हुआ लॉन्च, मेटल फ्रेम के साथ मिलेगा कार्ड जैसा कॉम्पैक्ट डिजाइन - 91Mobiles`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:26Z`,
+    updated_at: `2026-12-04T22:40:26Z`,
+    source_name: `91Mobiles`,
+    source_url: `https://www.91mobiles.com/hindi/itel-nano-pro-feature-phone-launched-in-india/`,
+    source_courtesy: `Source: 91Mobiles`,
+    image_url: `/images/articles/itel-nano-pro-91mobiles-2026.jpg`,
+    image_alt: `itel Nano Pro फीचर फोन भारत में हुआ लॉन्च, मेटल फ्रेम के साथ मिलेगा कार्ड जैसा कॉम्पैक्ट डिजाइन - 91Mobiles`,
+    image_courtesy: `Image: 91Mobiles (External Source Attribution)`,
+    image_photographer: `91Mobiles`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `itel ने भारत में Inno सीरीज का नया कॉम्पैक्ट फीचर फोन itel Nano Pro (मॉडल नंबर IT2111) लॉन्च कर दिया है। पतले मेटल फ्रेम और कार्ड जैसे बेहद छोटे साइज के साथ डिजाइन किया गया यह 2G फोन उन ग्राहकों को ध्यान में रखकर लाया गया है जो कॉलिंग के लि`,
+    content: `itel ने भारत में Inno सीरीज का नया कॉम्पैक्ट फीचर फोन itel Nano Pro (मॉडल नंबर IT2111) लॉन्च कर दिया है। पतले मेटल फ्रेम और कार्ड जैसे बेहद छोटे साइज के साथ डिजाइन किया गया यह 2G फोन उन ग्राहकों को ध्यान में रखकर लाया गया है जो कॉलिंग के लिए एक हल्का फोन या अपने प्राइमरी स्मार्टफोन के साथ एक सेकेंडरी फोन चाहते हैं। कंपनी ने फिलहाल इसकी आधिकारिक कीमत का खुलासा नहीं किया है, जो जल्द ही ऑफलाइन रिटेल चैनल्स के जरिए सामने आएगी। आइए, आगे फोन के बारे में विस्तार से जानते हैं।
+
+फीचर्स और हार्डवेयर की बात करें तो itel Nano Pro में 1.44-इंच का QQVGA डिस्प्ले (128 × 128 पिक्सल) दिया गया है। जो ब्लैक और वाइट कलर ऑप्शन में उपलब्ध होगा। परफॉरमेंस के लिए इसमें MediaTek MT6261D प्रोसेसर, 4MB RAM और 4MB ROM मिलती है। जिसे माइक्रोएसडी कार्ड के जरिए 32GB तक बढ़ाया जा सकता है। इसकी सबसे खास बात Bluetooth कॉलिंग और स्मार्टफोन सिंक फीचर है। जिससे आप अपने बड़े स्मार्टफोन को जेब से निकाले बिना ही इस छोटे फोन से कॉल, कॉन्टैक्ट्स, कॉल लॉग और म्यूजिक कंट्रोल कर सकते हैं। इसमें 1,000 कॉन्टैक्ट्स और 500 एसएमएस सेव करने की क्षमता मिलती है।
+
+बैटरी और अन्य यूटिलिटी फीचर्स के लिहाज से इस फोन में 450mAh की बैटरी दी गई है। जो Super Battery Mode के साथ आती है। चार्जिंग के लिए इसमें आधुनिक USB Type-C पोर्ट मिलता है। यानी इसे स्मार्टफोन के चार्जर से भी आसानी से चार्ज किया जा सकता है।
+
+मनोरंजन के लिए इसमें बिना ईयरफोन के चलने वाला वायरलेस FM रेडियो, 3.5mm ऑडियो जैक और 2-इन-1 स्पीकर दिया गया है। इसके अलावा, 0.08MP रियर कैमरा (0.3MP इंटरपोलेटेड) के साथ एलईडी फ्लैश (जो टॉर्च का काम भी करता है), 6 आइस-व्हाइट एलईडी वाली कीपैड बैकलाइट, SOS बटन और King Talker फीचर मिलता है। जो हिंदी और अंग्रेजी में डायल किए गए नंबर व समय बोलकर सुनाता है। यह 10 इनपुट भाषाओं और 22 भारतीय डिस्प्ले भाषाओं को सपोर्ट करता है।
+
+कंपनी की ब्रांड स्ट्रैटेजी और इंडस्ट्री ट्रेंड्स पर नजर डालें तो आइटेल अपने 1.3 लाख से ज्यादा रिटेल आउटलेट्स और 1,000+ सर्विस सेंटर्स के मजबूत नेटवर्क के दम पर ग्रामीण व छोटे शहरों के ग्राहकों को पकड़ बनाए रखना चाहता है। हालिया इंडस्ट्री ट्रेंड्स के अनुसार अब बेसिक फीचर फोंस में भी टाइप-सी चार्जिंग और ब्लूटूथ कॉलिंग जैसे आधुनिक फीचर्स की मांग बढ़ी है।
+
+एक आम यूजर और खासकर बुजुर्गों के लिए इसके बड़े डायल-पैड फॉन्ट, King Talker और 1 साल की काउंटर रिप्लेसमेंट (OTCR) वारंटी बड़ी सुविधा साबित होंगे।
+
+हालांकि, 450mAh की बैटरी सामान्य 1,000mAh या 2,000mAh वाले कीपैड फोंस के मुकाबले छोटी लग सकती है। इसलिए ज्यादा कॉलिंग करने वालों को इसे जल्दी चार्ज करना पड़ सकता है। साथ ही यह केवल 2G नेटवर्क पर काम करता है। यदि आप जेब में आसानी से आने वाला स्टाइलिश सेकेंडरी कॉलिंग डिवाइस चाहते हैं, तो ऑफलाइन स्टोर्स पर इसकी कीमत सामने आने के बाद इस पर विचार कर सकते हैं। उम्मीद करते हैं यह जानकारी आपके काम आएगी। ऐसी ही और टेक से जुड़ी खबरों के लिए 91मोबाइल्स के साथ जुड़े रहें।
+
+---
+
+**मूल स्रोत (Original Source):** [91Mobiles](https://www.91mobiles.com/hindi/itel-nano-pro-feature-phone-launched-in-india/)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `itel Nano Pro फीचर फोन भारत में हुआ लॉन्च, मेटल फ्रेम के साथ मिलेगा कार्ड जैसा कॉम्पैक्ट डिजाइन - 91Mobiles`,
+    summary_hi: `itel ने भारत में Inno सीरीज का नया कॉम्पैक्ट फीचर फोन itel Nano Pro (मॉडल नंबर IT2111) लॉन्च कर दिया है। पतले मेटल फ्रेम और कार्ड जैसे बेहद छोटे साइज के साथ डिजाइन किया गया यह 2G फोन उन ग्राहकों को ध्यान में रखकर लाया गया है जो कॉलिंग के लि`,
+    content_hi: `itel ने भारत में Inno सीरीज का नया कॉम्पैक्ट फीचर फोन itel Nano Pro (मॉडल नंबर IT2111) लॉन्च कर दिया है। पतले मेटल फ्रेम और कार्ड जैसे बेहद छोटे साइज के साथ डिजाइन किया गया यह 2G फोन उन ग्राहकों को ध्यान में रखकर लाया गया है जो कॉलिंग के लिए एक हल्का फोन या अपने प्राइमरी स्मार्टफोन के साथ एक सेकेंडरी फोन चाहते हैं। कंपनी ने फिलहाल इसकी आधिकारिक कीमत का खुलासा नहीं किया है, जो जल्द ही ऑफलाइन रिटेल चैनल्स के जरिए सामने आएगी। आइए, आगे फोन के बारे में विस्तार से जानते हैं।
+
+फीचर्स और हार्डवेयर की बात करें तो itel Nano Pro में 1.44-इंच का QQVGA डिस्प्ले (128 × 128 पिक्सल) दिया गया है। जो ब्लैक और वाइट कलर ऑप्शन में उपलब्ध होगा। परफॉरमेंस के लिए इसमें MediaTek MT6261D प्रोसेसर, 4MB RAM और 4MB ROM मिलती है। जिसे माइक्रोएसडी कार्ड के जरिए 32GB तक बढ़ाया जा सकता है। इसकी सबसे खास बात Bluetooth कॉलिंग और स्मार्टफोन सिंक फीचर है। जिससे आप अपने बड़े स्मार्टफोन को जेब से निकाले बिना ही इस छोटे फोन से कॉल, कॉन्टैक्ट्स, कॉल लॉग और म्यूजिक कंट्रोल कर सकते हैं। इसमें 1,000 कॉन्टैक्ट्स और 500 एसएमएस सेव करने की क्षमता मिलती है।
+
+बैटरी और अन्य यूटिलिटी फीचर्स के लिहाज से इस फोन में 450mAh की बैटरी दी गई है। जो Super Battery Mode के साथ आती है। चार्जिंग के लिए इसमें आधुनिक USB Type-C पोर्ट मिलता है। यानी इसे स्मार्टफोन के चार्जर से भी आसानी से चार्ज किया जा सकता है।
+
+मनोरंजन के लिए इसमें बिना ईयरफोन के चलने वाला वायरलेस FM रेडियो, 3.5mm ऑडियो जैक और 2-इन-1 स्पीकर दिया गया है। इसके अलावा, 0.08MP रियर कैमरा (0.3MP इंटरपोलेटेड) के साथ एलईडी फ्लैश (जो टॉर्च का काम भी करता है), 6 आइस-व्हाइट एलईडी वाली कीपैड बैकलाइट, SOS बटन और King Talker फीचर मिलता है। जो हिंदी और अंग्रेजी में डायल किए गए नंबर व समय बोलकर सुनाता है। यह 10 इनपुट भाषाओं और 22 भारतीय डिस्प्ले भाषाओं को सपोर्ट करता है।
+
+कंपनी की ब्रांड स्ट्रैटेजी और इंडस्ट्री ट्रेंड्स पर नजर डालें तो आइटेल अपने 1.3 लाख से ज्यादा रिटेल आउटलेट्स और 1,000+ सर्विस सेंटर्स के मजबूत नेटवर्क के दम पर ग्रामीण व छोटे शहरों के ग्राहकों को पकड़ बनाए रखना चाहता है। हालिया इंडस्ट्री ट्रेंड्स के अनुसार अब बेसिक फीचर फोंस में भी टाइप-सी चार्जिंग और ब्लूटूथ कॉलिंग जैसे आधुनिक फीचर्स की मांग बढ़ी है।
+
+एक आम यूजर और खासकर बुजुर्गों के लिए इसके बड़े डायल-पैड फॉन्ट, King Talker और 1 साल की काउंटर रिप्लेसमेंट (OTCR) वारंटी बड़ी सुविधा साबित होंगे।
+
+हालांकि, 450mAh की बैटरी सामान्य 1,000mAh या 2,000mAh वाले कीपैड फोंस के मुकाबले छोटी लग सकती है। इसलिए ज्यादा कॉलिंग करने वालों को इसे जल्दी चार्ज करना पड़ सकता है। साथ ही यह केवल 2G नेटवर्क पर काम करता है। यदि आप जेब में आसानी से आने वाला स्टाइलिश सेकेंडरी कॉलिंग डिवाइस चाहते हैं, तो ऑफलाइन स्टोर्स पर इसकी कीमत सामने आने के बाद इस पर विचार कर सकते हैं। उम्मीद करते हैं यह जानकारी आपके काम आएगी। ऐसी ही और टेक से जुड़ी खबरों के लिए 91मोबाइल्स के साथ जुड़े रहें।
+
+---
+
+**मूल स्रोत (Original Source):** [91Mobiles](https://www.91mobiles.com/hindi/itel-nano-pro-feature-phone-launched-in-india/)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट 91Mobiles के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक itel Nano Pro फीचर फोन भारत में हुआ लॉन्च, मेटल फ्रेम के साथ मिलेगा कार्ड जैसा कॉम्पैक्ट डिजाइन - 91Mobiles से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `91Mobiles`,
+  },
+  {
+    id: 552,
+    title: `Emergency at Russia's main nuclear research centre leaves five dead`,
+    slug: `emergency-at-russias-main-nuclear-research-centre-leaves-five-dead-2026`,
+    original_title: `Emergency at Russia's main nuclear research centre leaves five dead`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:27Z`,
+    updated_at: `2026-12-04T22:40:27Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead-2026.jpg`,
+    image_alt: `Emergency at Russia's main nuclear research centre leaves five dead`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Moscow An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the country's Emergency Ministry said Friday (December 4, 2026). The emergency occurred at an industrial site unrelated to th`,
+    content: `Moscow An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the country's Emergency Ministry said Friday (December 4, 2026). The emergency occurred at an industrial site unrelated to the nuclear cycle, and “there was no threat to people and the environment,” the research centre said.
+
+It said in a statement that its operation remained unhindered by the incident. Authorities didn't immediately specify what caused the emergency or provide any further details. The centre is located in Sarov, which is about 350 kilometres east of Moscow in the Nizhny Novgorod region.
+
+It's the main hub for nuclear weapons research and production and is operated by the state nuclear corporation Rosatom.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece)`,
+    title_en: `Emergency at Russia's main nuclear research centre leaves five dead`,
+    summary_en: `Moscow An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the country's Emergency Ministry said Friday (December 4, 2026). The emergency occurred at an industrial site unrelated to th`,
+    content_en: `Moscow An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the country's Emergency Ministry said Friday (December 4, 2026). The emergency occurred at an industrial site unrelated to the nuclear cycle, and “there was no threat to people and the environment,” the research centre said.
+
+It said in a statement that its operation remained unhindered by the incident. Authorities didn't immediately specify what caused the emergency or provide any further details. The centre is located in Sarov, which is about 350 kilometres east of Moscow in the Nizhny Novgorod region.
+
+It's the main hub for nuclear weapons research and production and is operated by the state nuclear corporation Rosatom.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Emergency at Russia's main nuclear research centre leaves five dead.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 553,
+    title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    slug: `world-breaking-report-80117-553-2026`,
+    original_title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:30Z`,
+    updated_at: `2026-12-04T22:40:30Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqy0e7erl4xzo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-80117-553-2026.jpg`,
+    image_alt: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    summary_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 554,
+    title: `Syed Mushtaq Ali Trophy 2026 super league match report Andhra and Baroda reach SMAT 2026 final - Cricbuzz`,
+    slug: `syed-mushtaq-ali-trophy-2026-super-league-match-report-andhra-and-baro-2026`,
+    original_title: `Syed Mushtaq Ali Trophy 2026 super league match report Andhra and Baroda reach SMAT 2026 final - Cricbuzz`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `7 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:40:51Z`,
+    updated_at: `2026-12-04T22:40:51Z`,
+    source_name: `Cricbuzz`,
+    source_url: `https://www.cricbuzz.com/cricket-news/141162/syed-mushtaq-ali-trophy-2026-super-league-match-report-andhra-and-baroda-reach-smat-2026-final-cricbuzzcom`,
+    source_courtesy: `Source: Cricbuzz`,
+    image_url: `/images/articles/syed-mushtaq-ali-trophy-2026-super-league-match-report-andhra-and-baro-2026.webp`,
+    image_alt: `Syed Mushtaq Ali Trophy 2026 super league match report Andhra and Baroda reach SMAT 2026 final - Cricbuzz`,
+    image_courtesy: `Image: Cricbuzz (External Source Attribution)`,
+    image_photographer: `Cricbuzz`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `<a href="/live-cricket-scorecard/165401/pun-vs-ap-9th-match-super-league-group-b-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Punjab vs Andhra</a> Ashwin Hebbar (66 off 28) and Shaik Rasheed (78* off 58) helped Andhra defy a `,
+    content: `<a href="/live-cricket-scorecard/165401/pun-vs-ap-9th-match-super-league-group-b-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Punjab vs Andhra</a> Ashwin Hebbar (66 off 28) and Shaik Rasheed (78* off 58) helped Andhra defy a star-studded Punjab side to take their team to their maiden domestic final.
+
+The batting duo spearheaded a steep chase, with Rasheed hitting the winning runs on the first ball of the final over. Asked to bat first, Punjab typically flew off the blocks via Abhishek Sharma and Prabhsimran Singh. They took 12 off Nitish Reddy in the opening over and then went after Tripurana Vijay, Satyanarayana Raju and Bailapudi Yeshwanth to reach 49/0 in just four overs.
+
+Raju then dismissed Prabhsimran but not before conceding 14 in the fifth over. Punjab exited the Powerplay with a solid base: 71/1. Anmolpreet Singh and Salil Arora ensured Punjab didn't squander the momentum, taking their side to 115/2 at the halfway stage. Yeshwanth then rocked the Punjab boat sideways with a double-wicket over where he conceded just two runs.
+
+Punjab lost wickets in a heap, to reach 136/6 in 13 overs. But Naman Dhir and Ramandeep Singh took over from there to deliver a high-flying finish that saw Punjab score 55 runs in the last five overs. There were early signs that Punjab had got more than enough to canter into the final.
+
+Andhra lost three of their top-four batters in the Powerplay, and then Nitish Reddy in the seventh over to languish at 70/4. Just when it looked like Rasheed was running out of batting partners, Hebbar stepped up. The pair put on 115 off 65 balls, ransacking the middle-overs to keep Andhra on course.
+
+Umesh Yadav and Abhishek Sharma bore the brunt, conceding a combined 79 in six overs. All that ensured Andhra needed 47 more heading into the death overs. Both Hebbar and Rasheed laid into Emanjot Chahal and Sukhdeep Singh Bajwa to take out 28 from the target in just two overs. Though Ramandeep had Hebbar caught following an exceptional knock with seven fours and three sixes, it was too little too late for Punjab.
+
+Rasheed tonked Umesh for a six in the 19th over and then finished the chase with one off Ramandeep in the last. <b>Brief Scores</b>: Punjab 203/8 in 20 overs (Abhishek Sharma 45, Naman Dhir 45, Salil Arora 32, Ramandeep Singh 28; Bailapudi Yeswanth 3-32, Satyanarayana Raju 2-47) lost to Andhra 204/5 in 19.1 overs (Shaik Rasheed 78*, Ashwin Hebbar 66, Nitish Kumar Reddy 30; Sukhdeep Bajwa 3-37) by 5 wickets <a href="/live-cricket-scores/165411/vid-vs-brd-10th-match-super-league-group-a-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Vidarbha vs Baroda</a> Vidarbha captain, and SMAT 2026's leading run-scorer, Atharva Taide was among the runs once more, taking his tally for the tournament past 500 runs.
+
+But that's all he can take home as Baroda pulled off a successful run-chase against his side to reach the final where they meet Andhra. Baroda too had a consistent performer show up for them: Jitesh Sharma smashed his third successive half-century - a 51* off 17 that had only one four but seven sixes.
+
+Baroda made short work of Vidarbha's 161/7 with a combined top-order effort that saw them snare down the target in just the 15th over. Vishnu Solanki fell for a duck but rest of the top-five all chipped in and did it at a fair clip. Opener Shivalik Sharma set the chase up with a 27-ball 48, hitting five fours and three sixes in his stay.
+
+No.3 batter Shashwat Rawat kept Jitesh company to the finish line, walking off with an undefeated 39 off 28. Rasikh Salam showed once more his batting potency with a 13-ball 23 that made sure Baroda didn't waver in chase. Before Rasikh could provide with the bat, he returned figures of 2-26, including the wicket of Taide who fell for a 50-ball 65.
+
+Unfortunately for him and his side, none of the other batters stepped up when it mattered most as the Nachiket Bhute's 19 from No. 8 was the next best score. For Baroda, Atit Sheth (2-26) and Safvan Patel (2-28) were among the wickets too. <b>Brief Scores</b>: Vidarbha 161/7 in 20 overs (Atharva Taide 65; Rasikh Salam 2-26) lost to Baroda 167/3 in 14.4 overs (Jitesh Sharma 51*, Shivalik Sharma 48, Shashwat Rawat 39*, Rasikh Salam 23) by 7 wickets <a href="/live-cricket-scorecard/165421/raj-vs-mum-11th-match-super-league-group-b-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Rajasthan vs Mumbai</a> Rajasthan captain Manav Suthar (4-26), Kartik Sharma (56 off 24, 2x4, 7x6) and Mahipal Lomror (45* off 28, 4x4, 2x6) starred in their team's victory over Mumbai, signing off from the tournament in style.
+
+Mumbai's essay - worth 206 - had wobbles and solidity in patches. They lost opener Hardik Tarmore early, captain Suryakumar Yadav for 7 and Sarfaraz Khan for a first-ball duck and Suryansh Shedge for just four. However, they were carried by two partnerships. Musheer Khan and Shivam Dube broke the early rut with a counter-attacking alliance of 52 from 25.
+
+Then Dube combined with Sairaj Patil for 60 off 32. Mumbai lost wickets at the death but Tushar Deshpande's cameo where he took 20 off Himanshu Nehra powered Mumbai past 200. Rajasthan lost both openers Ajayraj Singh and Abhijeet Tomar inside the Powerplay but were then driven ahead by Kartik Sharma.
+
+He found an able ally in Kunal Singh Rathore, adding 67 off 27 with him. In that, Kartik accounted for 55. Kartik departed in the ninth over but thanks to his innings, Rajasthan were well ahead of the eight-ball. Lomror then ensured they remained ahead, as he went after Patil in a 17-run over.
+
+Rajasthan headed into the death needing 45 off 30 balls, which Lomror reduced to just 15 off 12. He and Ajay Singh got a four each off Shardul Thakur in the 19th over, with the latter wrapping up the chase with another off the first ball of the 20th. <b>Brief Scores</b>: Mumbai 206 in 19.4 overs (Shivam Dube 58, Angkrish Raghuvanshi 47, Sairaj Patil 32; Manav Suthar 4-26) lost to Rajasthan 208/7 in 19.1 overs (Kartik Sharma 56, Mahipal Lomror 45*; Tushar Deshpande 2-27) by 3 wickets  <a href="/live-cricket-scorecard/165431/del-vs-ker-12th-match-super-league-group-a-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Delhi vs Kerala</a> Yash Dhull and Ayush Badoni made short work of Kerala's 173/8, chasing it down in just 14.4 overs in Nagpur.
+
+Captain Badoni starred with both ball and bat - he first returned figures of 2-7 in two overs, picking the wickets of Sanju Samson and Salman Nizar, and then returned to smash an unbeaten 69 off 37 balls. This fixture featured a lot of the season's consistent performers shine for one last time: Mohammed Azharuddeen and Dhull, the openers on the opposite sides have had 400-plus seasons and finished with identical knocks: the Kerala opener powered his side with 45-ball 73, including three fours and five sixes, and Dhull made 69 off  32 - with seven fours and four sixes, to lay the platform for Badoni.
+
+Krishna Devan's 49 was one other vital knock for Kerala as they couldn't build on the start provided by Azharuddeen. Prince Yadav, who retained his place in the T20I squad for the upcoming Sri Lanka series, returned three wickets. Delhi lost Priyansh Arya cheaply but that didn't matter as Dhull and Badoni combined forced to add 122 off just 57 balls.
+
+Between them, they tonked eight sixes and 14 fours, to hasten their victory. The pair turbocharged Delhi's jump from 70/2 in eight overs to 98/2 at the halfway stage, giving a glimpse of what was left to come in chase. Kerala pacer KM Asif was then taken to the cleaners by Dhull, who hit two sixes and three fours in a 26-run over.
+
+At the other end, Badoni tonked back-to-back sixes off Vaisakh Chandran but the bowler managed to dismiss Dhull in the same over. Tejaswi Dahiya arrived swinging for the fences, going after MD Nidheesh before being dismissed by him, for a 9-ball 19. In the 15th over, Badoni and Himmat Singh cracked a four each to complete the comprehensive victory.
+
+<b>Brief Scores</b>: Kerala 173/8 in 20 overs (Mohammed Azharuddeen 73, Krishna Devan 49; Prince Yadav 3-30, Ayush Badoni 2-7) lost to Delhi 175/4 in 14.4 overs (Yash Dhull 69, Ayush Badoni 69*; MD Nidheesh 3-34) by 6 wickets
+
+---
+
+**Original Source:** [Cricbuzz](https://www.cricbuzz.com/cricket-news/141162/syed-mushtaq-ali-trophy-2026-super-league-match-report-andhra-and-baroda-reach-smat-2026-final-cricbuzzcom)`,
+    title_en: `Syed Mushtaq Ali Trophy 2026 super league match report Andhra and Baroda reach SMAT 2026 final - Cricbuzz`,
+    summary_en: `<a href="/live-cricket-scorecard/165401/pun-vs-ap-9th-match-super-league-group-b-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Punjab vs Andhra</a> Ashwin Hebbar (66 off 28) and Shaik Rasheed (78* off 58) helped Andhra defy a `,
+    content_en: `<a href="/live-cricket-scorecard/165401/pun-vs-ap-9th-match-super-league-group-b-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Punjab vs Andhra</a> Ashwin Hebbar (66 off 28) and Shaik Rasheed (78* off 58) helped Andhra defy a star-studded Punjab side to take their team to their maiden domestic final.
+
+The batting duo spearheaded a steep chase, with Rasheed hitting the winning runs on the first ball of the final over. Asked to bat first, Punjab typically flew off the blocks via Abhishek Sharma and Prabhsimran Singh. They took 12 off Nitish Reddy in the opening over and then went after Tripurana Vijay, Satyanarayana Raju and Bailapudi Yeshwanth to reach 49/0 in just four overs.
+
+Raju then dismissed Prabhsimran but not before conceding 14 in the fifth over. Punjab exited the Powerplay with a solid base: 71/1. Anmolpreet Singh and Salil Arora ensured Punjab didn't squander the momentum, taking their side to 115/2 at the halfway stage. Yeshwanth then rocked the Punjab boat sideways with a double-wicket over where he conceded just two runs.
+
+Punjab lost wickets in a heap, to reach 136/6 in 13 overs. But Naman Dhir and Ramandeep Singh took over from there to deliver a high-flying finish that saw Punjab score 55 runs in the last five overs. There were early signs that Punjab had got more than enough to canter into the final.
+
+Andhra lost three of their top-four batters in the Powerplay, and then Nitish Reddy in the seventh over to languish at 70/4. Just when it looked like Rasheed was running out of batting partners, Hebbar stepped up. The pair put on 115 off 65 balls, ransacking the middle-overs to keep Andhra on course.
+
+Umesh Yadav and Abhishek Sharma bore the brunt, conceding a combined 79 in six overs. All that ensured Andhra needed 47 more heading into the death overs. Both Hebbar and Rasheed laid into Emanjot Chahal and Sukhdeep Singh Bajwa to take out 28 from the target in just two overs. Though Ramandeep had Hebbar caught following an exceptional knock with seven fours and three sixes, it was too little too late for Punjab.
+
+Rasheed tonked Umesh for a six in the 19th over and then finished the chase with one off Ramandeep in the last. <b>Brief Scores</b>: Punjab 203/8 in 20 overs (Abhishek Sharma 45, Naman Dhir 45, Salil Arora 32, Ramandeep Singh 28; Bailapudi Yeswanth 3-32, Satyanarayana Raju 2-47) lost to Andhra 204/5 in 19.1 overs (Shaik Rasheed 78*, Ashwin Hebbar 66, Nitish Kumar Reddy 30; Sukhdeep Bajwa 3-37) by 5 wickets <a href="/live-cricket-scores/165411/vid-vs-brd-10th-match-super-league-group-a-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Vidarbha vs Baroda</a> Vidarbha captain, and SMAT 2026's leading run-scorer, Atharva Taide was among the runs once more, taking his tally for the tournament past 500 runs.
+
+But that's all he can take home as Baroda pulled off a successful run-chase against his side to reach the final where they meet Andhra. Baroda too had a consistent performer show up for them: Jitesh Sharma smashed his third successive half-century - a 51* off 17 that had only one four but seven sixes.
+
+Baroda made short work of Vidarbha's 161/7 with a combined top-order effort that saw them snare down the target in just the 15th over. Vishnu Solanki fell for a duck but rest of the top-five all chipped in and did it at a fair clip. Opener Shivalik Sharma set the chase up with a 27-ball 48, hitting five fours and three sixes in his stay.
+
+No.3 batter Shashwat Rawat kept Jitesh company to the finish line, walking off with an undefeated 39 off 28. Rasikh Salam showed once more his batting potency with a 13-ball 23 that made sure Baroda didn't waver in chase. Before Rasikh could provide with the bat, he returned figures of 2-26, including the wicket of Taide who fell for a 50-ball 65.
+
+Unfortunately for him and his side, none of the other batters stepped up when it mattered most as the Nachiket Bhute's 19 from No. 8 was the next best score. For Baroda, Atit Sheth (2-26) and Safvan Patel (2-28) were among the wickets too. <b>Brief Scores</b>: Vidarbha 161/7 in 20 overs (Atharva Taide 65; Rasikh Salam 2-26) lost to Baroda 167/3 in 14.4 overs (Jitesh Sharma 51*, Shivalik Sharma 48, Shashwat Rawat 39*, Rasikh Salam 23) by 7 wickets <a href="/live-cricket-scorecard/165421/raj-vs-mum-11th-match-super-league-group-b-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Rajasthan vs Mumbai</a> Rajasthan captain Manav Suthar (4-26), Kartik Sharma (56 off 24, 2x4, 7x6) and Mahipal Lomror (45* off 28, 4x4, 2x6) starred in their team's victory over Mumbai, signing off from the tournament in style.
+
+Mumbai's essay - worth 206 - had wobbles and solidity in patches. They lost opener Hardik Tarmore early, captain Suryakumar Yadav for 7 and Sarfaraz Khan for a first-ball duck and Suryansh Shedge for just four. However, they were carried by two partnerships. Musheer Khan and Shivam Dube broke the early rut with a counter-attacking alliance of 52 from 25.
+
+Then Dube combined with Sairaj Patil for 60 off 32. Mumbai lost wickets at the death but Tushar Deshpande's cameo where he took 20 off Himanshu Nehra powered Mumbai past 200. Rajasthan lost both openers Ajayraj Singh and Abhijeet Tomar inside the Powerplay but were then driven ahead by Kartik Sharma.
+
+He found an able ally in Kunal Singh Rathore, adding 67 off 27 with him. In that, Kartik accounted for 55. Kartik departed in the ninth over but thanks to his innings, Rajasthan were well ahead of the eight-ball. Lomror then ensured they remained ahead, as he went after Patil in a 17-run over.
+
+Rajasthan headed into the death needing 45 off 30 balls, which Lomror reduced to just 15 off 12. He and Ajay Singh got a four each off Shardul Thakur in the 19th over, with the latter wrapping up the chase with another off the first ball of the 20th. <b>Brief Scores</b>: Mumbai 206 in 19.4 overs (Shivam Dube 58, Angkrish Raghuvanshi 47, Sairaj Patil 32; Manav Suthar 4-26) lost to Rajasthan 208/7 in 19.1 overs (Kartik Sharma 56, Mahipal Lomror 45*; Tushar Deshpande 2-27) by 3 wickets  <a href="/live-cricket-scorecard/165431/del-vs-ker-12th-match-super-league-group-a-syed-mushtaq-ali-trophy-elite-2026" class="text-cbTextLink">Delhi vs Kerala</a> Yash Dhull and Ayush Badoni made short work of Kerala's 173/8, chasing it down in just 14.4 overs in Nagpur.
+
+Captain Badoni starred with both ball and bat - he first returned figures of 2-7 in two overs, picking the wickets of Sanju Samson and Salman Nizar, and then returned to smash an unbeaten 69 off 37 balls. This fixture featured a lot of the season's consistent performers shine for one last time: Mohammed Azharuddeen and Dhull, the openers on the opposite sides have had 400-plus seasons and finished with identical knocks: the Kerala opener powered his side with 45-ball 73, including three fours and five sixes, and Dhull made 69 off  32 - with seven fours and four sixes, to lay the platform for Badoni.
+
+Krishna Devan's 49 was one other vital knock for Kerala as they couldn't build on the start provided by Azharuddeen. Prince Yadav, who retained his place in the T20I squad for the upcoming Sri Lanka series, returned three wickets. Delhi lost Priyansh Arya cheaply but that didn't matter as Dhull and Badoni combined forced to add 122 off just 57 balls.
+
+Between them, they tonked eight sixes and 14 fours, to hasten their victory. The pair turbocharged Delhi's jump from 70/2 in eight overs to 98/2 at the halfway stage, giving a glimpse of what was left to come in chase. Kerala pacer KM Asif was then taken to the cleaners by Dhull, who hit two sixes and three fours in a 26-run over.
+
+At the other end, Badoni tonked back-to-back sixes off Vaisakh Chandran but the bowler managed to dismiss Dhull in the same over. Tejaswi Dahiya arrived swinging for the fences, going after MD Nidheesh before being dismissed by him, for a 9-ball 19. In the 15th over, Badoni and Himmat Singh cracked a four each to complete the comprehensive victory.
+
+<b>Brief Scores</b>: Kerala 173/8 in 20 overs (Mohammed Azharuddeen 73, Krishna Devan 49; Prince Yadav 3-30, Ayush Badoni 2-7) lost to Delhi 175/4 in 14.4 overs (Yash Dhull 69, Ayush Badoni 69*; MD Nidheesh 3-34) by 6 wickets
+
+---
+
+**Original Source:** [Cricbuzz](https://www.cricbuzz.com/cricket-news/141162/syed-mushtaq-ali-trophy-2026-super-league-match-report-andhra-and-baroda-reach-smat-2026-final-cricbuzzcom)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Cricbuzz.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Syed Mushtaq Ali Trophy 2026 super league match report Andhra and Baroda reach SMAT 2026 final - Cricbuzz.`,
+    primary_source: `Cricbuzz`,
+  },
+  {
+    id: 555,
+    title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    slug: `sports-breaking-report-76611-555-2026`,
+    original_title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:41:09Z`,
+    updated_at: `2026-12-04T22:41:09Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqglr89jlzg1o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-76611-555-2026.jpg`,
+    image_alt: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    summary_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 556,
+    title: `Glorified Drinking' : P&H High Court Restrains Exhibition Of "Madirapan" Song From Salman Khan's... - Live Law`,
+    slug: `glorified-drinking-ph-high-court-restrains-exhibition-of-madirapan-son-2026`,
+    original_title: `Glorified Drinking' : P&H High Court Restrains Exhibition Of "Madirapan" Song From Salman Khan's... - Live Law`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:41:12Z`,
+    updated_at: `2026-12-04T22:41:12Z`,
+    source_name: `Live Law`,
+    source_url: `https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-restrains-exhibition-of-madirapan-song-from-salman-khans-matrabhumi-movie-561235`,
+    source_courtesy: `Source: Live Law`,
+    image_url: `/images/articles/glorified-drinking-ph-high-court-restrains-exhibition-of-madirapan-son-2026.jpg`,
+    image_alt: `Glorified Drinking' : P&H High Court Restrains Exhibition Of "Madirapan" Song From Salman Khan's... - Live Law`,
+    image_courtesy: `Image: Live Law (External Source Attribution)`,
+    image_photographer: `Live Law`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `The Punjab and Haryana High Court on Friday restrained the exhibition of the song "Madirapan" from the film Maatrubhumi: May War Rest in Peace, holding prima facie that its depiction of soldiers is not in consonance with the Cinematograph A`,
+    content: `The Punjab and Haryana High Court on Friday restrained the exhibition of the song "Madirapan" from the film Maatrubhumi: May War Rest in Peace, holding prima facie that its depiction of soldiers is not in consonance with the Cinematograph Act, 1952 and the guidelines framed under it.A bench of Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor directed the film's producer, to ensure the song is not displayed through any platform or medium until the next hearing.
+
+“In the meantime, it shall be the absolute responsibility of respondent No.5 to ensure that the song 'madirapan karenge saare' is not displayed/exhibited, through any platform or medium. In case, it is technically not possible to edit the song in isolation, the said respondent shall ensure that the movie in question is not displayed/exhibited through any platform or medium, till the next date of hearing,”the Court said.
+
+.desktop-ad   { display: block; }  .mobile-ad  { display: none;  }      @media (max-width: 767px) {      .desktop-ad { display: none;  }      .mobile-ad  { display: block; }  }          .ad_unit_wrapper {      text-align: center;      margin-top: 10px;  }    .insidecontent-ad-img {      width: 728px;      height: 220px;      max-width: 100%;      object-fit: cover;      display: block;      margin: 0 auto;  }    @media only screen and (max-width: 768px) {      .insidecontent-ad-img {          width: 100%;          height: auto;      }  }  The bench also said, “we are inclined to grant time to the respondents to file replies and place before the Court the relevant record pertaining to the grant of Central Board of Film Certification (CBFC), especially insofar as it permits the inclusion/exhibition of the song in question, however, in view of the specific stand taken by the learned Senior Counsel for respondent No.5 that he does not have instructions regarding editing/restricting the display of the song, during the interregnum, we are constrained to pass appropriate orders, which shall remain operative till the next date of hearing.”It also highlighted that, “Undisputedly, the theme of the movie is based upon a real incident that occurred near the Line of Actual Control (LAC) in the region known as the 'Galwan Valley'.
+
+In what was admittedly, one of the deadliest clashes after 45 years, 20 brave Indian soldiers laid down their lives and made the supreme sacrifice, while protecting the sovereignty and integrity of the nation. What is also undisputed is that the Government of India, Ministry of Information and Broadcasting, has issued guidelines dated 16.09.2026, in exercise of the powers conferred by sub-section (2) of Section 5(b) of the Act of 1952, in supersession of an earlier notification dated 06.12.1991.”The Court said that, “In pursuance to the objectives of film certification, an obligation is cast upon the Board of Film Certification to inter alia ensure that 'scenes which have the effect of justifying or glorifying drinking are not shown'.
+
+Further, paragraph 3 enjoins upon the Board to judge the film in its entirety from the point of view of its overall impact; and that same is examined in the light of the period depicted in the film and the contemporary standards of the country and the people to which the film relates, provided that the film does not deprave the morality of the audience.”The PIL was filed by an Associate Professor of Sociology at a Government College in Sector 46, Chandigarh, who appeared in person.
+
+He objected to a song in which soldiers in uniform, posted at a remote border camp, celebrate the birth of a colleague's son by dancing with liquor bottles around them.He argued that this glorifies drinking, contrary to the Ministry of Information and Broadcasting guidelines dated 16.09.2026, which require the Board to ensure that scenes justifying or glorifying drinking are not shown.
+
+He also said it shows soldiers in low esteem and hurts public sentiment, given the hardships and discipline of their service. The film is based on the 2020 Galwan Valley clash.Senior Advocate Akshay Bhan, for the producer, opposed the plea. He argued the soldiers were merely celebrating a new arrival in the family, since the soldier could not go home.
+
+Relying on Swami Agnivesh v. Union of India (Delhi High Court, affirmed by the Supreme Court) and Viacom 18 Media Pvt. Ltd. v. Union of India (2018) 1 SCC 761, he submitted that the Board's satisfaction cannot be interfered with when the statute vests that authority in it.He added that the film carries a UA 16+ certificate, granted keeping in view the depiction of alcohol, so the Board had already addressed the concern.
+
+The song has been public since 19.11.2026, he said, and the film was scheduled for worldwide release on Friday. He also stated that the respondents could work out edits within a reasonable time if given an opportunity, but later said he had no instructions on editing or restricting the song.Senior...
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-restrains-exhibition-of-madirapan-song-from-salman-khans-matrabhumi-movie-561235)`,
+    title_en: `Glorified Drinking' : P&H High Court Restrains Exhibition Of "Madirapan" Song From Salman Khan's... - Live Law`,
+    summary_en: `The Punjab and Haryana High Court on Friday restrained the exhibition of the song "Madirapan" from the film Maatrubhumi: May War Rest in Peace, holding prima facie that its depiction of soldiers is not in consonance with the Cinematograph A`,
+    content_en: `The Punjab and Haryana High Court on Friday restrained the exhibition of the song "Madirapan" from the film Maatrubhumi: May War Rest in Peace, holding prima facie that its depiction of soldiers is not in consonance with the Cinematograph Act, 1952 and the guidelines framed under it.A bench of Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor directed the film's producer, to ensure the song is not displayed through any platform or medium until the next hearing.
+
+“In the meantime, it shall be the absolute responsibility of respondent No.5 to ensure that the song 'madirapan karenge saare' is not displayed/exhibited, through any platform or medium. In case, it is technically not possible to edit the song in isolation, the said respondent shall ensure that the movie in question is not displayed/exhibited through any platform or medium, till the next date of hearing,”the Court said.
+
+.desktop-ad   { display: block; }  .mobile-ad  { display: none;  }      @media (max-width: 767px) {      .desktop-ad { display: none;  }      .mobile-ad  { display: block; }  }          .ad_unit_wrapper {      text-align: center;      margin-top: 10px;  }    .insidecontent-ad-img {      width: 728px;      height: 220px;      max-width: 100%;      object-fit: cover;      display: block;      margin: 0 auto;  }    @media only screen and (max-width: 768px) {      .insidecontent-ad-img {          width: 100%;          height: auto;      }  }  The bench also said, “we are inclined to grant time to the respondents to file replies and place before the Court the relevant record pertaining to the grant of Central Board of Film Certification (CBFC), especially insofar as it permits the inclusion/exhibition of the song in question, however, in view of the specific stand taken by the learned Senior Counsel for respondent No.5 that he does not have instructions regarding editing/restricting the display of the song, during the interregnum, we are constrained to pass appropriate orders, which shall remain operative till the next date of hearing.”It also highlighted that, “Undisputedly, the theme of the movie is based upon a real incident that occurred near the Line of Actual Control (LAC) in the region known as the 'Galwan Valley'.
+
+In what was admittedly, one of the deadliest clashes after 45 years, 20 brave Indian soldiers laid down their lives and made the supreme sacrifice, while protecting the sovereignty and integrity of the nation. What is also undisputed is that the Government of India, Ministry of Information and Broadcasting, has issued guidelines dated 16.09.2026, in exercise of the powers conferred by sub-section (2) of Section 5(b) of the Act of 1952, in supersession of an earlier notification dated 06.12.1991.”The Court said that, “In pursuance to the objectives of film certification, an obligation is cast upon the Board of Film Certification to inter alia ensure that 'scenes which have the effect of justifying or glorifying drinking are not shown'.
+
+Further, paragraph 3 enjoins upon the Board to judge the film in its entirety from the point of view of its overall impact; and that same is examined in the light of the period depicted in the film and the contemporary standards of the country and the people to which the film relates, provided that the film does not deprave the morality of the audience.”The PIL was filed by an Associate Professor of Sociology at a Government College in Sector 46, Chandigarh, who appeared in person.
+
+He objected to a song in which soldiers in uniform, posted at a remote border camp, celebrate the birth of a colleague's son by dancing with liquor bottles around them.He argued that this glorifies drinking, contrary to the Ministry of Information and Broadcasting guidelines dated 16.09.2026, which require the Board to ensure that scenes justifying or glorifying drinking are not shown.
+
+He also said it shows soldiers in low esteem and hurts public sentiment, given the hardships and discipline of their service. The film is based on the 2020 Galwan Valley clash.Senior Advocate Akshay Bhan, for the producer, opposed the plea. He argued the soldiers were merely celebrating a new arrival in the family, since the soldier could not go home.
+
+Relying on Swami Agnivesh v. Union of India (Delhi High Court, affirmed by the Supreme Court) and Viacom 18 Media Pvt. Ltd. v. Union of India (2018) 1 SCC 761, he submitted that the Board's satisfaction cannot be interfered with when the statute vests that authority in it.He added that the film carries a UA 16+ certificate, granted keeping in view the depiction of alcohol, so the Board had already addressed the concern.
+
+The song has been public since 19.11.2026, he said, and the film was scheduled for worldwide release on Friday. He also stated that the respondents could work out edits within a reasonable time if given an opportunity, but later said he had no instructions on editing or restricting the song.Senior...
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-restrains-exhibition-of-madirapan-song-from-salman-khans-matrabhumi-movie-561235)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Live Law.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Glorified Drinking' : P&H High Court Restrains Exhibition Of "Madirapan" Song From Salman Khan's... - Live Law.`,
+    primary_source: `Live Law`,
+  },
+  {
+    id: 557,
+    title: `Irfan Pathan Wife: सलमान, नोरा, शिल्पा शेट्टी के बीच इरफान पठान की पत्नी ने लूटी लाइमलाइट, लॉन्ग ड्रेस में दिखीं, सिर पर ओढ़ा दुपट्टा - AajTak`,
+    slug: `irfan-pathan-wife-aajtak-2026`,
+    original_title: `Irfan Pathan Wife: सलमान, नोरा, शिल्पा शेट्टी के बीच इरफान पठान की पत्नी ने लूटी लाइमलाइट, लॉन्ग ड्रेस में दिखीं, सिर पर ओढ़ा दुपट्टा - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:41:19Z`,
+    updated_at: `2026-12-04T22:41:19Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/photo/irfan-pathan-wife-safa-all-black-stunning-look-failed-shilpa-shetty-nora-fatehi-salman-khan-maatrubhumi-tmovh-2714473-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b12f36f4abee-irfan-pathan--safa-baig-04075813.jpg`,
+    image_alt: `Irfan Pathan Wife: सलमान, नोरा, शिल्पा शेट्टी के बीच इरफान पठान की पत्नी ने लूटी लाइमलाइट, लॉन्ग ड्रेस में दिखीं, सिर पर ओढ़ा दुपट्टा - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `मुंबई में शुक्रवार को एक लग्जरी वॉच के स्टोर का लॉन्च इवेंट रखा गया. यहां फिल्म, फैशन और क्रिकेट जगत के नामी सितारे पहुंचे.`,
+    content: `मुंबई में शुक्रवार को एक लग्जरी वॉच के स्टोर का लॉन्च इवेंट रखा गया. यहां फिल्म, फैशन और क्रिकेट जगत के नामी सितारे पहुंचे.
+
+यहां सलमान खान ने भी हाजिरी लगाई. मातृभूमि फिल्म के प्रमोशन से वक्त निकालकर वो इवेंट में पहुंचे. पैप्स को पोज दिए.
+
+फिल्मी डीवा ग्लैमरस आउटफिट में नजर आईं. लेकिन इरफान पठान की पत्नी सफा बेग ने अपनी खूबसूरती से लाइमलाइट लूट ली.
+
+सफा पति इरफान के साथ ऑल ब्लैक लुक में दिखीं. उन्होंने ब्लैक लॉन्ग ड्रेस के साथ मैचिंग कलर का दुपट्टा कैरी किया.
+
+सफा ने अपने लुक को ग्लोइंग मेकअप, डायमंड नेकलेस और ब्रेसलेट संग टीमअप किया. पैप्स को इरफान और सफा ने मुस्कुराते हुए पोज दिए.
+
+सफा अक्सर लूज लॉन्ग ड्रेसेज और दुपट्टे में नजर आती हैं. बावजूद इसके उनकी अपीयरेंस में ग्रेस और क्लास झलकता है.
+
+कुल मिलाकर कहें तो सफा का ये लुक बॉलीवुड की हसीनाओं पर भारी पड़ा. फैंस ने सफा को फैशनिस्टा कहा.
+
+इरफान और सफा के 3 बच्चे हैं. उनकी फिटनेस को देखकर कोई नहीं कहेगा वो तीन बच्चों की मां हैं. सफा जेद्दा में मॉडल, जर्नलिस्ट और नेल आर्टिस्ट रह चुकी हैं.
+
+बाकी सेलेब्स के लुक की बात करें तो मातृभूमि में सलमान की हीरोइन चित्रागंदा मल्टीकलर ड्रेस में स्टनिंग लगीं.
+
+सिजलिंग नोरा फतेही को ऑल व्हाइट लुक में देखा गया. लेकिन खूबसूरती और लुक्स के मामले में वो सफा को मात नहीं दे पाईं.
+
+शिल्पा शेट्टी का ऑल व्हाइट लुक शानदार है. लेकिन सफा के लुक के सामने फैंस को फीका लगा.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/photo/irfan-pathan-wife-safa-all-black-stunning-look-failed-shilpa-shetty-nora-fatehi-salman-khan-maatrubhumi-tmovh-2714473-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Irfan Pathan Wife: सलमान, नोरा, शिल्पा शेट्टी के बीच इरफान पठान की पत्नी ने लूटी लाइमलाइट, लॉन्ग ड्रेस में दिखीं, सिर पर ओढ़ा दुपट्टा - AajTak`,
+    summary_hi: `मुंबई में शुक्रवार को एक लग्जरी वॉच के स्टोर का लॉन्च इवेंट रखा गया. यहां फिल्म, फैशन और क्रिकेट जगत के नामी सितारे पहुंचे.`,
+    content_hi: `मुंबई में शुक्रवार को एक लग्जरी वॉच के स्टोर का लॉन्च इवेंट रखा गया. यहां फिल्म, फैशन और क्रिकेट जगत के नामी सितारे पहुंचे.
+
+यहां सलमान खान ने भी हाजिरी लगाई. मातृभूमि फिल्म के प्रमोशन से वक्त निकालकर वो इवेंट में पहुंचे. पैप्स को पोज दिए.
+
+फिल्मी डीवा ग्लैमरस आउटफिट में नजर आईं. लेकिन इरफान पठान की पत्नी सफा बेग ने अपनी खूबसूरती से लाइमलाइट लूट ली.
+
+सफा पति इरफान के साथ ऑल ब्लैक लुक में दिखीं. उन्होंने ब्लैक लॉन्ग ड्रेस के साथ मैचिंग कलर का दुपट्टा कैरी किया.
+
+सफा ने अपने लुक को ग्लोइंग मेकअप, डायमंड नेकलेस और ब्रेसलेट संग टीमअप किया. पैप्स को इरफान और सफा ने मुस्कुराते हुए पोज दिए.
+
+सफा अक्सर लूज लॉन्ग ड्रेसेज और दुपट्टे में नजर आती हैं. बावजूद इसके उनकी अपीयरेंस में ग्रेस और क्लास झलकता है.
+
+कुल मिलाकर कहें तो सफा का ये लुक बॉलीवुड की हसीनाओं पर भारी पड़ा. फैंस ने सफा को फैशनिस्टा कहा.
+
+इरफान और सफा के 3 बच्चे हैं. उनकी फिटनेस को देखकर कोई नहीं कहेगा वो तीन बच्चों की मां हैं. सफा जेद्दा में मॉडल, जर्नलिस्ट और नेल आर्टिस्ट रह चुकी हैं.
+
+बाकी सेलेब्स के लुक की बात करें तो मातृभूमि में सलमान की हीरोइन चित्रागंदा मल्टीकलर ड्रेस में स्टनिंग लगीं.
+
+सिजलिंग नोरा फतेही को ऑल व्हाइट लुक में देखा गया. लेकिन खूबसूरती और लुक्स के मामले में वो सफा को मात नहीं दे पाईं.
+
+शिल्पा शेट्टी का ऑल व्हाइट लुक शानदार है. लेकिन सफा के लुक के सामने फैंस को फीका लगा.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/photo/irfan-pathan-wife-safa-all-black-stunning-look-failed-shilpa-shetty-nora-fatehi-salman-khan-maatrubhumi-tmovh-2714473-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Irfan Pathan Wife: सलमान, नोरा, शिल्पा शेट्टी के बीच इरफान पठान की पत्नी ने लूटी लाइमलाइट, लॉन्ग ड्रेस में दिखीं, सिर पर ओढ़ा दुपट्टा - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 558,
+    title: `Shashi Tharoor to host Discovery India’s docuseries ‘Itihasa: Ramayana Beyond Borders’`,
+    slug: `shashi-tharoor-to-host-discovery-indias-docuseries-itihasa-ramayana-be-2026`,
+    original_title: `Shashi Tharoor to host Discovery India’s docuseries ‘Itihasa: Ramayana Beyond Borders’`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:41:23Z`,
+    updated_at: `2026-12-04T22:41:23Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/entertainment/movies/shashi-tharoor-to-host-discovery-indias-docuseries-itihasa-ramayana-beyond-borders/article71775825.ece/amp/`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/shashi-tharoor-to-host-discovery-indias-docuseries-itihasa-ramayana-be-2026.jpg`,
+    image_alt: `Shashi Tharoor to host Discovery India’s docuseries ‘Itihasa: Ramayana Beyond Borders’`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Congress MP and author Shashi Tharoor is set to host an upcoming Discovery India docuseries titled Itihasa: Ramayana Beyond Borders, it was announced on December 3, 2026. Shashi Tharoor alleges 115 Bharat Summit speakers barred entry to Ind`,
+    content: `Congress MP and author Shashi Tharoor is set to host an upcoming Discovery India docuseries titled Itihasa: Ramayana Beyond Borders, it was announced on December 3, 2026. Shashi Tharoor alleges 115 Bharat Summit speakers barred entry to India, their visas cancelled storyline 1 The four-part series will showcase different interpretations of the epic, airing one episode every week and will be available in Hindi, English, Tamil, Telugu, Bengali, Malayalam, and Kannada.
+
+It marks Tharoor’s first appearance as a host of a docuseries. As per a press release, it is the first title in Discovery’s Itihasa franchise, dedicated to bringing culturally significant stories to life through immersive factual storytelling. India must secure its strategic space in West Asia India must secure its strategic space in West Asia New Delhi must deepen security partnerships to protect its interests in West Asia and secure its standing as a major Asian power India must secure its strategic space in West Asia opinion 1 Speaking about his association with the docuseries, Tharoor said in a statement, “What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures.
+
+Its journey is one of transformation, with different societies embracing its stories and making the epic their own. This series offered an opportunity to explore the many cultural interpretations of the Ramayana across the world.” The series is directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films and “takes viewers on an immersive journey through breathtaking landscapes, ancient temple art and living traditions”.
+
+The series will also feature insights from historians, scholars and cultural practitioners from across India, Sri Lanka, Cambodia, Indonesia, and the Philippines. Itihasa: Ramayana Beyond Borders with Shashi Tharoor will premiere on December 7 at 9:00 PM on Discovery and discovery+
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/entertainment/movies/shashi-tharoor-to-host-discovery-indias-docuseries-itihasa-ramayana-beyond-borders/article71775825.ece/amp/)`,
+    title_en: `Shashi Tharoor to host Discovery India’s docuseries ‘Itihasa: Ramayana Beyond Borders’`,
+    summary_en: `Congress MP and author Shashi Tharoor is set to host an upcoming Discovery India docuseries titled Itihasa: Ramayana Beyond Borders, it was announced on December 3, 2026. Shashi Tharoor alleges 115 Bharat Summit speakers barred entry to Ind`,
+    content_en: `Congress MP and author Shashi Tharoor is set to host an upcoming Discovery India docuseries titled Itihasa: Ramayana Beyond Borders, it was announced on December 3, 2026. Shashi Tharoor alleges 115 Bharat Summit speakers barred entry to India, their visas cancelled storyline 1 The four-part series will showcase different interpretations of the epic, airing one episode every week and will be available in Hindi, English, Tamil, Telugu, Bengali, Malayalam, and Kannada.
+
+It marks Tharoor’s first appearance as a host of a docuseries. As per a press release, it is the first title in Discovery’s Itihasa franchise, dedicated to bringing culturally significant stories to life through immersive factual storytelling. India must secure its strategic space in West Asia India must secure its strategic space in West Asia New Delhi must deepen security partnerships to protect its interests in West Asia and secure its standing as a major Asian power India must secure its strategic space in West Asia opinion 1 Speaking about his association with the docuseries, Tharoor said in a statement, “What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures.
+
+Its journey is one of transformation, with different societies embracing its stories and making the epic their own. This series offered an opportunity to explore the many cultural interpretations of the Ramayana across the world.” The series is directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films and “takes viewers on an immersive journey through breathtaking landscapes, ancient temple art and living traditions”.
+
+The series will also feature insights from historians, scholars and cultural practitioners from across India, Sri Lanka, Cambodia, Indonesia, and the Philippines. Itihasa: Ramayana Beyond Borders with Shashi Tharoor will premiere on December 7 at 9:00 PM on Discovery and discovery+
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/entertainment/movies/shashi-tharoor-to-host-discovery-indias-docuseries-itihasa-ramayana-beyond-borders/article71775825.ece/amp/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Shashi Tharoor to host Discovery India’s docuseries ‘Itihasa: Ramayana Beyond Borders’.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 559,
+    title: `मुकेश खन्ना ने AI से बना डाली रामायण, शेयर किया 1 घंटे का महाएपिसोड, रणबीर कपूर की फिल्म पर भी कसा तंज - AajTak`,
+    slug: `ai-1-aajtak-2026`,
+    original_title: `मुकेश खन्ना ने AI से बना डाली रामायण, शेयर किया 1 घंटे का महाएपिसोड, रणबीर कपूर की फिल्म पर भी कसा तंज - AajTak`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T22:41:29Z`,
+    updated_at: `2026-12-04T22:41:29Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/technology/tech-news/story/mukesh-khanna-ai-ramayan-one-hour-maha-episode-ranbir-kapoor-prym-dskc-2712789-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b12b1f2290fe-mukesh-khanna-comments-on-cjp-protest-and-paper-leak-issue-315637861.jpg`,
+    image_alt: `मुकेश खन्ना ने AI से बना डाली रामायण, शेयर किया 1 घंटे का महाएपिसोड, रणबीर कपूर की फिल्म पर भी कसा तंज - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `मुकेश खन्ना ने AI से बना डाली रामायण, शेयर किया 1 घंटे का महाएपिसोड, रणबीर कपूर की फिल्म पर भी कसा तंज AajTak`,
+    content: `### मुकेश खन्ना ने AI की मदद से रामायण का करीब एक घंटे का महाएपिसोड तैयार किया है. उन्होंने इसका वीडियो सोशल मीडिया पर शेयर करते हुए रणबीर कपूर की रामायण से तुलना की है. साथ ही उन्होंने अपनी रामायण को आस्था और परंपरा से जुड़ा बताया है.
+
+रामायण की कहानी आपने कई बार देखी होगी. कभी टीवी पर तो कभी बड़े पर्दे पर. लेकिन अब इस कहानी को AI यानी आर्टिफिशियल इंटेलिजेंस की मदद से नए अंदाज में पेश किया गया है. खास बात यह है कि इसे किसी और ने नहीं, बल्कि शक्तिमान के किरदार से घर-घर में पहचान बनाने वाले एक्टर मुकेश खन्ना ने तैयार करवाया है.
+
+उन्होंने सोशल मीडिया पर AI से बनी रामायण का करीब एक घंटे का महाएपिसोड शेयर किया है. इसके साथ ही उन्होंने रणबीर कपूर की आने वाली रामायण को लेकर भी अपनी बात रखी है.
+
+मुकेश खन्ना ने अपने इंस्टाग्राम अकाउंट पर AI से तैयार की गई रामायण का वीडियो शेयर किया है. उन्होंने इस वीडियो के साथ बताया कि उनकी रामायण में कहानी और किरदारों को पारंपरिक तरीके से दिखाया गया है. यानी भगवान राम को राम, माता सीता को सीता और रावण को रावण के रूप में ही पेश किया गया है.
+
+मुकेश खन्ना ने सिर्फ वीडियो ही शेयर नहीं किया, बल्कि अपनी रामायण की तुलना रणबीर कपूर की फिल्म रामायण से भी की है. उन्होंने एक पोस्टर शेयर किया है, जिसमें एक तरफ रणबीर कपूर की रामायण और दूसरी तरफ उनकी AI वाली रामायण दिखाई गई है.
+
+इस पोस्टर पर उन्होंने अपनी रामायण को 'भाव और आस्था' से जुड़ा बताया है. वहीं, रणबीर कपूर की फिल्म के पोस्टर के साथ 'भव्यता और छेड़छाड़' लिखा है. इससे साफ है कि मुकेश खन्ना दोनों फिल्मों की प्रस्तुति को लेकर अपनी अलग राय रखते हैं.
+
+मुकेश खन्ना ने अपने पोस्ट के कैप्शन में लिखा कि दर्शक ऑस्कर के लिए बनी रामायण देख चुके हैं. अब उन्हें आस्था के साथ बनी रामायण भी देखनी चाहिए. उन्होंने दावा किया कि उनकी रामायण में ऑस्कर के नाम पर कोई बदलाव नहीं किया गया है.
+
+उन्होंने आगे लिखा कि इसमें स्वयंवर को स्वयंवर की तरह ही दिखाया गया है, न कि एशियाड के किसी एरिना की तरह. उनके मुताबिक, इसमें न तो माता सीता को तलवारबाजी करते दिखाया गया है और न ही रावण का महिमामंडन किया गया है.
+
+यह भी पढ़ें: इंतजार खत्म! WhatsApp में आया नया लुक, मॉडर्न हुआ डिजाइन
+
+AI से रामायण बनाने की क्या है खास बात?
+
+आज AI की मदद से वीडियो और तस्वीरें बनाना काफी आसान हो गया है. अब इसी तकनीक का इस्तेमाल पौराणिक कहानियों को दिखाने के लिए भी किया जा रहा है. मुकेश खन्ना की यह कोशिश भी इसी का एक उदाहरण है. हालांकि, दर्शकों को यह कितना पसंद आता है, यह देखना दिलचस्प होगा.
+
+फिलहाल मुकेश खन्ना का करीब एक घंटे का यह वीडियो सोशल मीडिया पर चर्चा में है. अब देखना होगा कि दर्शक उनकी AI वाली रामायण को कितना पसंद करते हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-news/story/mukesh-khanna-ai-ramayan-one-hour-maha-episode-ranbir-kapoor-prym-dskc-2712789-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `मुकेश खन्ना ने AI से बना डाली रामायण, शेयर किया 1 घंटे का महाएपिसोड, रणबीर कपूर की फिल्म पर भी कसा तंज - AajTak`,
+    summary_hi: `मुकेश खन्ना ने AI से बना डाली रामायण, शेयर किया 1 घंटे का महाएपिसोड, रणबीर कपूर की फिल्म पर भी कसा तंज AajTak`,
+    content_hi: `### मुकेश खन्ना ने AI की मदद से रामायण का करीब एक घंटे का महाएपिसोड तैयार किया है. उन्होंने इसका वीडियो सोशल मीडिया पर शेयर करते हुए रणबीर कपूर की रामायण से तुलना की है. साथ ही उन्होंने अपनी रामायण को आस्था और परंपरा से जुड़ा बताया है.
+
+रामायण की कहानी आपने कई बार देखी होगी. कभी टीवी पर तो कभी बड़े पर्दे पर. लेकिन अब इस कहानी को AI यानी आर्टिफिशियल इंटेलिजेंस की मदद से नए अंदाज में पेश किया गया है. खास बात यह है कि इसे किसी और ने नहीं, बल्कि शक्तिमान के किरदार से घर-घर में पहचान बनाने वाले एक्टर मुकेश खन्ना ने तैयार करवाया है.
+
+उन्होंने सोशल मीडिया पर AI से बनी रामायण का करीब एक घंटे का महाएपिसोड शेयर किया है. इसके साथ ही उन्होंने रणबीर कपूर की आने वाली रामायण को लेकर भी अपनी बात रखी है.
+
+मुकेश खन्ना ने अपने इंस्टाग्राम अकाउंट पर AI से तैयार की गई रामायण का वीडियो शेयर किया है. उन्होंने इस वीडियो के साथ बताया कि उनकी रामायण में कहानी और किरदारों को पारंपरिक तरीके से दिखाया गया है. यानी भगवान राम को राम, माता सीता को सीता और रावण को रावण के रूप में ही पेश किया गया है.
+
+मुकेश खन्ना ने सिर्फ वीडियो ही शेयर नहीं किया, बल्कि अपनी रामायण की तुलना रणबीर कपूर की फिल्म रामायण से भी की है. उन्होंने एक पोस्टर शेयर किया है, जिसमें एक तरफ रणबीर कपूर की रामायण और दूसरी तरफ उनकी AI वाली रामायण दिखाई गई है.
+
+इस पोस्टर पर उन्होंने अपनी रामायण को 'भाव और आस्था' से जुड़ा बताया है. वहीं, रणबीर कपूर की फिल्म के पोस्टर के साथ 'भव्यता और छेड़छाड़' लिखा है. इससे साफ है कि मुकेश खन्ना दोनों फिल्मों की प्रस्तुति को लेकर अपनी अलग राय रखते हैं.
+
+मुकेश खन्ना ने अपने पोस्ट के कैप्शन में लिखा कि दर्शक ऑस्कर के लिए बनी रामायण देख चुके हैं. अब उन्हें आस्था के साथ बनी रामायण भी देखनी चाहिए. उन्होंने दावा किया कि उनकी रामायण में ऑस्कर के नाम पर कोई बदलाव नहीं किया गया है.
+
+उन्होंने आगे लिखा कि इसमें स्वयंवर को स्वयंवर की तरह ही दिखाया गया है, न कि एशियाड के किसी एरिना की तरह. उनके मुताबिक, इसमें न तो माता सीता को तलवारबाजी करते दिखाया गया है और न ही रावण का महिमामंडन किया गया है.
+
+यह भी पढ़ें: इंतजार खत्म! WhatsApp में आया नया लुक, मॉडर्न हुआ डिजाइन
+
+AI से रामायण बनाने की क्या है खास बात?
+
+आज AI की मदद से वीडियो और तस्वीरें बनाना काफी आसान हो गया है. अब इसी तकनीक का इस्तेमाल पौराणिक कहानियों को दिखाने के लिए भी किया जा रहा है. मुकेश खन्ना की यह कोशिश भी इसी का एक उदाहरण है. हालांकि, दर्शकों को यह कितना पसंद आता है, यह देखना दिलचस्प होगा.
+
+फिलहाल मुकेश खन्ना का करीब एक घंटे का यह वीडियो सोशल मीडिया पर चर्चा में है. अब देखना होगा कि दर्शक उनकी AI वाली रामायण को कितना पसंद करते हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-news/story/mukesh-khanna-ai-ramayan-one-hour-maha-episode-ranbir-kapoor-prym-dskc-2712789-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक मुकेश खन्ना ने AI से बना डाली रामायण, शेयर किया 1 घंटे का महाएपिसोड, रणबीर कपूर की फिल्म पर भी कसा तंज - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+{
     id: 542,
     title: `India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs`,
     slug: `india-leave-out-samson-in-t20is-against-sri-lanka-retain-siraj-fo-2026`,
