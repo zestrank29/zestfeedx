@@ -44,7 +44,1785 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 506,
+    title: `Gardner eyes ultimate reward after historic WBBL campaign`,
+    slug: `gardner-eyes-ultimate-reward-after-historic-wbbl-campaign-2026`,
+    original_title: `Gardner eyes ultimate reward after historic WBBL campaign`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:27:00Z`,
+    updated_at: `2026-12-04T05:27:00Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565540.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Gardner eyes ultimate reward after historic WBBL campaign`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The allrounder has produced one of the great T20 tournament performances, with her batting especially going to a new level`,
+    content: `The allrounder has produced one of the great T20 tournament performances, with her batting especially going to a new level
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565540.html?ex_cid=OTC-RSS)`,
+    title_en: `Gardner eyes ultimate reward after historic WBBL campaign`,
+    summary_en: `The allrounder has produced one of the great T20 tournament performances, with her batting especially going to a new level`,
+    content_en: `The allrounder has produced one of the great T20 tournament performances, with her batting especially going to a new level
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565540.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-506`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-04 10:57:00 IST`,
+    detected_at: `2026-12-04T05:26:59Z`,
+    verified_at: `2026-12-04T05:27:00Z`,
+    approved_at: `2026-12-04T05:27:00Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Gardner eyes ultimate reward after historic WBBL campaign.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 507,
+    title: `IPL 2027 auction - 282 players set to go under the hammer for 66 available slots`,
+    slug: `ipl-2027-auction-282-players-set-to-go-under-the-hammer-for-66-av-2026`,
+    original_title: `IPL 2027 auction - 282 players set to go under the hammer for 66 available slots`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:27:00Z`,
+    updated_at: `2026-12-04T05:27:00Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565595.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `IPL 2027 auction - 282 players set to go under the hammer for 66 available slots`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `A total of 208 Indians and 74 overseas players are part of the auction in Goa on December 16`,
+    content: `A total of 208 Indians and 74 overseas players are part of the auction in Goa on December 16
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565595.html?ex_cid=OTC-RSS)`,
+    title_en: `IPL 2027 auction - 282 players set to go under the hammer for 66 available slots`,
+    summary_en: `A total of 208 Indians and 74 overseas players are part of the auction in Goa on December 16`,
+    content_en: `A total of 208 Indians and 74 overseas players are part of the auction in Goa on December 16
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565595.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `ipl-2027-tournament-hub`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-04 10:57:00 IST`,
+    detected_at: `2026-12-04T05:26:59Z`,
+    verified_at: `2026-12-04T05:27:00Z`,
+    approved_at: `2026-12-04T05:27:00Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding IPL 2027 auction - 282 players set to go under the hammer for 66 available slots.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 490,
+    title: `ICMR-NIHR, Bhubaneswar Organized Stakeholders’ Consultation on Frontier Technologies in One Health - pib.gov.in`,
+    slug: `icmr-nihr-bhubaneswar-organized-stakeholders-consultation-on-frontier-2026`,
+    original_title: `ICMR-NIHR, Bhubaneswar Organized Stakeholders’ Consultation on Frontier Technologies in One Health - pib.gov.in`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:11Z`,
+    updated_at: `2026-12-04T05:26:11Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://pib.gov.in/PressReleasePage.aspx?PRID=2345082`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/icmr-nihr-bhubaneswar-organized-stakeholders-consultation-on-frontier-2026.jpg`,
+    image_alt: `ICMR-NIHR, Bhubaneswar Organized Stakeholders’ Consultation on Frontier Technologies in One Health - pib.gov.in`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `The ICMR–National Institute of Health Research (ICMR-NIHR), Bhubaneswar, and the Science & Technology Department, Government of Odisha, jointly organized a stakeholders’ consultation on “Frontier Technologies in One Health” and the setting `,
+    content: `The ICMR–National Institute of Health Research (ICMR-NIHR), Bhubaneswar, and the Science & Technology Department, Government of Odisha, jointly organized a stakeholders’ consultation on “Frontier Technologies in One Health” and the setting up of a Centre of Excellence (CoE) in One Health at the ICMR-NIHR campus in Bhubaneswar. The consultation brought together 52 participants—including policymakers, eminent domain experts, senior government officials, and representatives from research institutions and stakeholder organizations to deliberate on strengthening One Health research, surveillance, and technological innovation at the human–animal–environment interface.
+
+Inaugurating the meeting with a welcome address, Dr. Sanghamitra Pati, Director, ICMR-NIHR, Bhubaneswar, underscored the vision of developing a strategic framework for the proposed Centre of Excellence. Special addresses were delivered by a distinguished panel of dignitaries and experts, including Dr. Charudatta Panigrahi, Advisor, AHPI and Member, GIFT, State NITI; Dr. Soumya Swaminathan, Chair, M.S. Swaminathan Research Foundation (MSSRF); Dr. Simmi Tiwari, Joint Director and Head, Centre for One Health, National Centre for Disease Control (NCDC), Ministry of Health and Family Welfare, Government of India; Prof. (Dr.) Ashutosh Biswas, Executive Director and CEO, AIIMS Bhubaneswar; Dr. Debashis Dash, Director, BRICS-ILS, Bhubaneswar; Dr. Sanjoy Kumar Mahapatra, Director of Public Health, Health and Family Welfare Department, Government of Odisha; Professor A.K. Das Mohapatra, Honourable Vice Chancellor, Ravenshaw University, Cuttack; Surgeon Commander Madhuri Matta, Commanding Officer, INS Nivarini; and Smt. Chithra Arumugam, IAS, Additional Chief Secretary, Science and Technology Department, Government of Odisha.
+
+During the technical deliberations, Dr. Debdutta Bhattacharya, Scientist-E, presented an overview of ongoing and emerging One Health research initiatives at ICMR-NIHR, Bhubaneswar, highlighting the Institute’s contributions toward addressing regional and national public health priorities through an integrated One Health approach. Interactive discussions and institutional presentations throughout the day emphasized harnessing genomics, advanced molecular diagnostics, bioinformatics, artificial intelligence (AI), digital surveillance, and wastewater-based epidemiology, alongside developing a digital dashboard to strengthen integrated disease surveillance across human, animal, and environmental sectors.
+
+Participants also deliberated extensively on pressing One Health challenges, including zoonotic diseases, antimicrobial resistance (AMR), snakebite, and the health impacts of climate change. The experts underscored the urgent need to strengthen laboratory networks, promote antibiotic stewardship, conduct prescription audits, and establish robust mechanisms for data integration and sharing. Developing standard operating procedures (SOPs), data-sharing protocols, a central data repository, and a unified digital dashboard was highlighted as vital for enabling coordinated surveillance, collaborative research, and timely public health responses.
+
+The consultation concluded with a broad consensus on adopting a multidisciplinary and collaborative ecosystem to advance One Health research, innovation, and surveillance across Odisha. Under the leadership of Dr. Sanghamitra Pati, Director, ICMR-NIHR, Bhubaneswar, the Institute will consolidate all stakeholder inputs and recommendations into a detailed report to guide the establishment of the proposed Centre of Excellence, which will be shared with all participating stakeholders for further consultations and collaborative action. Affirming the state government’s commitment, Smt. Chithra Arumugam, IAS, Additional Chief Secretary, Science and Technology Department, Government of Odisha, assured full support to ensure the initiative's success. Envisaged as a multidisciplinary hub for frontier technology-driven research, integrated surveillance, capacity building, and evidence-based policy support, the proposed Centre of Excellence aims to bolster preparedness and response to emerging health threats while advancing regional and national One Health priorities.
+
+Swadhin Shakti Prasad/Manoj Kumar Jali
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://pib.gov.in/PressReleasePage.aspx?PRID=2345082)`,
+    title_en: `ICMR-NIHR, Bhubaneswar Organized Stakeholders’ Consultation on Frontier Technologies in One Health - pib.gov.in`,
+    summary_en: `The ICMR–National Institute of Health Research (ICMR-NIHR), Bhubaneswar, and the Science & Technology Department, Government of Odisha, jointly organized a stakeholders’ consultation on “Frontier Technologies in One Health” and the setting `,
+    content_en: `The ICMR–National Institute of Health Research (ICMR-NIHR), Bhubaneswar, and the Science & Technology Department, Government of Odisha, jointly organized a stakeholders’ consultation on “Frontier Technologies in One Health” and the setting up of a Centre of Excellence (CoE) in One Health at the ICMR-NIHR campus in Bhubaneswar. The consultation brought together 52 participants—including policymakers, eminent domain experts, senior government officials, and representatives from research institutions and stakeholder organizations to deliberate on strengthening One Health research, surveillance, and technological innovation at the human–animal–environment interface.
+
+Inaugurating the meeting with a welcome address, Dr. Sanghamitra Pati, Director, ICMR-NIHR, Bhubaneswar, underscored the vision of developing a strategic framework for the proposed Centre of Excellence. Special addresses were delivered by a distinguished panel of dignitaries and experts, including Dr. Charudatta Panigrahi, Advisor, AHPI and Member, GIFT, State NITI; Dr. Soumya Swaminathan, Chair, M.S. Swaminathan Research Foundation (MSSRF); Dr. Simmi Tiwari, Joint Director and Head, Centre for One Health, National Centre for Disease Control (NCDC), Ministry of Health and Family Welfare, Government of India; Prof. (Dr.) Ashutosh Biswas, Executive Director and CEO, AIIMS Bhubaneswar; Dr. Debashis Dash, Director, BRICS-ILS, Bhubaneswar; Dr. Sanjoy Kumar Mahapatra, Director of Public Health, Health and Family Welfare Department, Government of Odisha; Professor A.K. Das Mohapatra, Honourable Vice Chancellor, Ravenshaw University, Cuttack; Surgeon Commander Madhuri Matta, Commanding Officer, INS Nivarini; and Smt. Chithra Arumugam, IAS, Additional Chief Secretary, Science and Technology Department, Government of Odisha.
+
+During the technical deliberations, Dr. Debdutta Bhattacharya, Scientist-E, presented an overview of ongoing and emerging One Health research initiatives at ICMR-NIHR, Bhubaneswar, highlighting the Institute’s contributions toward addressing regional and national public health priorities through an integrated One Health approach. Interactive discussions and institutional presentations throughout the day emphasized harnessing genomics, advanced molecular diagnostics, bioinformatics, artificial intelligence (AI), digital surveillance, and wastewater-based epidemiology, alongside developing a digital dashboard to strengthen integrated disease surveillance across human, animal, and environmental sectors.
+
+Participants also deliberated extensively on pressing One Health challenges, including zoonotic diseases, antimicrobial resistance (AMR), snakebite, and the health impacts of climate change. The experts underscored the urgent need to strengthen laboratory networks, promote antibiotic stewardship, conduct prescription audits, and establish robust mechanisms for data integration and sharing. Developing standard operating procedures (SOPs), data-sharing protocols, a central data repository, and a unified digital dashboard was highlighted as vital for enabling coordinated surveillance, collaborative research, and timely public health responses.
+
+The consultation concluded with a broad consensus on adopting a multidisciplinary and collaborative ecosystem to advance One Health research, innovation, and surveillance across Odisha. Under the leadership of Dr. Sanghamitra Pati, Director, ICMR-NIHR, Bhubaneswar, the Institute will consolidate all stakeholder inputs and recommendations into a detailed report to guide the establishment of the proposed Centre of Excellence, which will be shared with all participating stakeholders for further consultations and collaborative action. Affirming the state government’s commitment, Smt. Chithra Arumugam, IAS, Additional Chief Secretary, Science and Technology Department, Government of Odisha, assured full support to ensure the initiative's success. Envisaged as a multidisciplinary hub for frontier technology-driven research, integrated surveillance, capacity building, and evidence-based policy support, the proposed Centre of Excellence aims to bolster preparedness and response to emerging health threats while advancing regional and national One Health priorities.
+
+Swadhin Shakti Prasad/Manoj Kumar Jali
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://pib.gov.in/PressReleasePage.aspx?PRID=2345082)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR-NIHR, Bhubaneswar Organized Stakeholders’ Consultation on Frontier Technologies in One Health - pib.gov.in.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 491,
+    title: `45 साल से कम उम्र में हार्ट अटैक पर रिसर्च, उदयपुर-डूंगरपुर के 5 डॉक्टरो की टीम जुटी - ETV Bharat`,
+    slug: `45-5-etv-bharat-2026`,
+    original_title: `45 साल से कम उम्र में हार्ट अटैक पर रिसर्च, उदयपुर-डूंगरपुर के 5 डॉक्टरो की टीम जुटी - ETV Bharat`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:12Z`,
+    updated_at: `2026-12-04T05:26:12Z`,
+    source_name: `ETV Bharat`,
+    source_url: `https://www.etvbharat.com/hi/state/doctors-from-udaipur-and-dungarpur-to-research-on-increasing-cases-of-heart-attacks-among-people-under-age-of-45-rjs26120401130`,
+    source_courtesy: `Source: ETV Bharat`,
+    image_url: `/images/articles/45-5-etv-bharat-2026.jpg`,
+    image_alt: `45 साल से कम उम्र में हार्ट अटैक पर रिसर्च, उदयपुर-डूंगरपुर के 5 डॉक्टरो की टीम जुटी - ETV Bharat`,
+    image_courtesy: `Image: ETV Bharat (External Source Attribution)`,
+    image_photographer: `ETV Bharat`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `डूंगरपुर : 18 से 45 साल की उम्र के युवाओं में बढ़ते हार्ट अटैक की घटनाओं पर अब विशेषज्ञ डॉक्टरों की टीम रिसर्च करेगी. बिना बीपी और शुगर के मरीजों में भी हार्ट अटैक के बढ़ती घटनाओं के कारण तलाशे जाएंगे. डूंगरपुर ओर उदयपुर मेडिकल कॉलेज के 5 ड`,
+    content: `डूंगरपुर : 18 से 45 साल की उम्र के युवाओं में बढ़ते हार्ट अटैक की घटनाओं पर अब विशेषज्ञ डॉक्टरों की टीम रिसर्च करेगी. बिना बीपी और शुगर के मरीजों में भी हार्ट अटैक के बढ़ती घटनाओं के कारण तलाशे जाएंगे. डूंगरपुर ओर उदयपुर मेडिकल कॉलेज के 5 डॉक्टर रिसर्च में शामिल हैं. दोनों जिलों में 100 युवाओं के ब्लड सैंपल लेकर उनकी जांच की जाएगी, जिससे हार्ट अटैक के कारणों का पता लग सकेगा.डूंगरपुर मेडिकल कॉलेज के मेडिसिन विभाग के एचओडी डॉ.
+
+पिंटू अहारी ने बताया कि आजकल 45 साल से कम उम्र के युवाओं में हार्ट अटैक की घटनाएं बढ़ रही हैं. कई मामले ऐसे आए हैं, जिसमें युवक को पहले न तो बीपी और शुगर की शिकायत है और न ही कोलेस्ट्रॉल की. मरीज की सभी रिपोर्ट सामान्य होने के बाद भी उसे अटैक आ रहे हैं. इसके पीछे कौन से जैविक व आनुवंशिक कारण जिम्मेदार हैं, इसकी पड़ताल अब उदयपुर और डूंगरपुर मेडिकल कॉलेज के डॉक्टरों की टीम करेगी.
+
+इसे भी पढे़ं. हार्ट अटैक, कार्डियक अरेस्ट और हार्ट फेल्योर में क्या है अंतर ? जानें सही वजह और बचावये रिसर्च आरएनटी मेडिकल कॉलेज उदयपुर की सीनियर प्रोफेसर डॉ. गुरदीप कौर के साथ डूंगरपुर मेडिकल कॉलेज के वाइस प्रिंसिपल और बायोकेमिस्ट्री विभाग के प्रोफेसर डॉ. प्रभाष भावसार और जनरल मेडिसिन विभाग के एचओडी और एसोसिएट प्रोफेसर डॉ.
+
+पिंटू अहारी की टीम मिलकर करेगी. रिसर्च में धूम्रपान, मधुमेह, उच्च रक्तचाप, पारिवारिक इतिहास, खानपान और शारीरिक गतिविधियों जैसे सामान्य जोखिम कारकों को भी ध्यान में रखा जाएगा.दोनो जिलों से 100 युवाओं के ब्लड सैंपल की जांच होगी : मेडिसिन डिपार्टमेंट के एचओडी डॉ. पिंटू अहारी ने बताया कि इसे लेकर मल्टी-सेंट्रिक रिसर्च किया जाएगा.
+
+इसमें पहली बार हार्ट अटैक का सामना कर चुके 50 मरीजों और 50 स्वस्थ लोगों को शामिल किया जाएगा. दोनों तरह के युवाओं के ब्लड सैंपल की तुलना कर एपीओ ए-1 और एपीओ-बी प्रोटीन के स्तर के साथ जीन एक्सप्रेशन की भूमिका की जांच होगी. इससे कम उम्र में हार्ट अटैक के संभावित कारणों और जोखिम कारकों को बेहतर ढंग से समझ सकेंगे.इसे भी पढे़ं.
+
+Heart disease at age 30: जानें भारतीयों को इतनी कम उम्र में क्यों हो रही है दिल की बीमारीसामान्य कोलेस्ट्रॉल रिपोर्ट से आगे बढ़ेगी जांच : हृदय रोग के जोखिम का आकलन लिपिड प्रोफाइल जांच से किया जाता है. इसमें कुल कोलेस्ट्रॉल, एलडीएल, एचडीएल और ट्राइग्लिसराइड का स्तर देखा जाता है, लेकिन सामान्य लिपिड प्रोफाइल होने के बावजूद कुछ लोगों में हृदय रोग का खतरा बना रह सकता है.
+
+इसी पहलू को समझने के लिए रिसर्च में एपीओ ए-1 और एपीओ-बी प्रोटीन की जांच की जाएगी. एपीओ ए-1 अच्छे कोलेस्ट्रॉल एचडीएल का प्रमुख प्रोटीन है, जबकि एपीओ-बी धमनियों में प्लाक बनने से जुड़े लिपोप्रोटीन कणों में पाया जाता है. इन दोनों की जांच से जोखिम के आकलन में अतिरिक्त जानकारी मिल सकती है.क्यूआरटी-पीसीआर तकनीक से जीन का पता लगेगा : रिसर्च में ब्लड की जांच के साथ जीन एक्सप्रेशन प्रोफाइलिंग भी की जाएगी.
+
+इसके लिए क्यूआरटी-पीसीआर तकनीक का उपयोग होगा. इसके जरिए संबंधित जीन की गतिविधियों का अध्ययन कर यह समझने का प्रयास किया जाएगा कि एपीओ ए-1 और एपीओ-बी से जुड़ी प्रक्रियाओं में आनुवंशिक बदलावों की क्या भूमिका है?.इसे भी पढे़ं. Special : बदलती जीवनशैली, तनाव और खानपान ने बढ़ाया दिल को खतरा...जानिए हार्ट को कैसे रखें दुरस्त?
+
+---
+
+**मूल स्रोत (Original Source):** [ETV Bharat](https://www.etvbharat.com/hi/state/doctors-from-udaipur-and-dungarpur-to-research-on-increasing-cases-of-heart-attacks-among-people-under-age-of-45-rjs26120401130)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `45 साल से कम उम्र में हार्ट अटैक पर रिसर्च, उदयपुर-डूंगरपुर के 5 डॉक्टरो की टीम जुटी - ETV Bharat`,
+    summary_hi: `डूंगरपुर : 18 से 45 साल की उम्र के युवाओं में बढ़ते हार्ट अटैक की घटनाओं पर अब विशेषज्ञ डॉक्टरों की टीम रिसर्च करेगी. बिना बीपी और शुगर के मरीजों में भी हार्ट अटैक के बढ़ती घटनाओं के कारण तलाशे जाएंगे. डूंगरपुर ओर उदयपुर मेडिकल कॉलेज के 5 ड`,
+    content_hi: `डूंगरपुर : 18 से 45 साल की उम्र के युवाओं में बढ़ते हार्ट अटैक की घटनाओं पर अब विशेषज्ञ डॉक्टरों की टीम रिसर्च करेगी. बिना बीपी और शुगर के मरीजों में भी हार्ट अटैक के बढ़ती घटनाओं के कारण तलाशे जाएंगे. डूंगरपुर ओर उदयपुर मेडिकल कॉलेज के 5 डॉक्टर रिसर्च में शामिल हैं. दोनों जिलों में 100 युवाओं के ब्लड सैंपल लेकर उनकी जांच की जाएगी, जिससे हार्ट अटैक के कारणों का पता लग सकेगा.डूंगरपुर मेडिकल कॉलेज के मेडिसिन विभाग के एचओडी डॉ.
+
+पिंटू अहारी ने बताया कि आजकल 45 साल से कम उम्र के युवाओं में हार्ट अटैक की घटनाएं बढ़ रही हैं. कई मामले ऐसे आए हैं, जिसमें युवक को पहले न तो बीपी और शुगर की शिकायत है और न ही कोलेस्ट्रॉल की. मरीज की सभी रिपोर्ट सामान्य होने के बाद भी उसे अटैक आ रहे हैं. इसके पीछे कौन से जैविक व आनुवंशिक कारण जिम्मेदार हैं, इसकी पड़ताल अब उदयपुर और डूंगरपुर मेडिकल कॉलेज के डॉक्टरों की टीम करेगी.
+
+इसे भी पढे़ं. हार्ट अटैक, कार्डियक अरेस्ट और हार्ट फेल्योर में क्या है अंतर ? जानें सही वजह और बचावये रिसर्च आरएनटी मेडिकल कॉलेज उदयपुर की सीनियर प्रोफेसर डॉ. गुरदीप कौर के साथ डूंगरपुर मेडिकल कॉलेज के वाइस प्रिंसिपल और बायोकेमिस्ट्री विभाग के प्रोफेसर डॉ. प्रभाष भावसार और जनरल मेडिसिन विभाग के एचओडी और एसोसिएट प्रोफेसर डॉ.
+
+पिंटू अहारी की टीम मिलकर करेगी. रिसर्च में धूम्रपान, मधुमेह, उच्च रक्तचाप, पारिवारिक इतिहास, खानपान और शारीरिक गतिविधियों जैसे सामान्य जोखिम कारकों को भी ध्यान में रखा जाएगा.दोनो जिलों से 100 युवाओं के ब्लड सैंपल की जांच होगी : मेडिसिन डिपार्टमेंट के एचओडी डॉ. पिंटू अहारी ने बताया कि इसे लेकर मल्टी-सेंट्रिक रिसर्च किया जाएगा.
+
+इसमें पहली बार हार्ट अटैक का सामना कर चुके 50 मरीजों और 50 स्वस्थ लोगों को शामिल किया जाएगा. दोनों तरह के युवाओं के ब्लड सैंपल की तुलना कर एपीओ ए-1 और एपीओ-बी प्रोटीन के स्तर के साथ जीन एक्सप्रेशन की भूमिका की जांच होगी. इससे कम उम्र में हार्ट अटैक के संभावित कारणों और जोखिम कारकों को बेहतर ढंग से समझ सकेंगे.इसे भी पढे़ं.
+
+Heart disease at age 30: जानें भारतीयों को इतनी कम उम्र में क्यों हो रही है दिल की बीमारीसामान्य कोलेस्ट्रॉल रिपोर्ट से आगे बढ़ेगी जांच : हृदय रोग के जोखिम का आकलन लिपिड प्रोफाइल जांच से किया जाता है. इसमें कुल कोलेस्ट्रॉल, एलडीएल, एचडीएल और ट्राइग्लिसराइड का स्तर देखा जाता है, लेकिन सामान्य लिपिड प्रोफाइल होने के बावजूद कुछ लोगों में हृदय रोग का खतरा बना रह सकता है.
+
+इसी पहलू को समझने के लिए रिसर्च में एपीओ ए-1 और एपीओ-बी प्रोटीन की जांच की जाएगी. एपीओ ए-1 अच्छे कोलेस्ट्रॉल एचडीएल का प्रमुख प्रोटीन है, जबकि एपीओ-बी धमनियों में प्लाक बनने से जुड़े लिपोप्रोटीन कणों में पाया जाता है. इन दोनों की जांच से जोखिम के आकलन में अतिरिक्त जानकारी मिल सकती है.क्यूआरटी-पीसीआर तकनीक से जीन का पता लगेगा : रिसर्च में ब्लड की जांच के साथ जीन एक्सप्रेशन प्रोफाइलिंग भी की जाएगी.
+
+इसके लिए क्यूआरटी-पीसीआर तकनीक का उपयोग होगा. इसके जरिए संबंधित जीन की गतिविधियों का अध्ययन कर यह समझने का प्रयास किया जाएगा कि एपीओ ए-1 और एपीओ-बी से जुड़ी प्रक्रियाओं में आनुवंशिक बदलावों की क्या भूमिका है?.इसे भी पढे़ं. Special : बदलती जीवनशैली, तनाव और खानपान ने बढ़ाया दिल को खतरा...जानिए हार्ट को कैसे रखें दुरस्त?
+
+---
+
+**मूल स्रोत (Original Source):** [ETV Bharat](https://www.etvbharat.com/hi/state/doctors-from-udaipur-and-dungarpur-to-research-on-increasing-cases-of-heart-attacks-among-people-under-age-of-45-rjs26120401130)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट ETV Bharat के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक 45 साल से कम उम्र में हार्ट अटैक पर रिसर्च, उदयपुर-डूंगरपुर के 5 डॉक्टरो की टीम जुटी - ETV Bharat से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ETV Bharat`,
+  },
+  {
+    id: 492,
+    title: `India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites - CNBC`,
+    slug: `indias-central-bank-hikes-rates-by-a-sharper-than-expected-50-basis-po-2026`,
+    original_title: `India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites - CNBC`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:14Z`,
+    updated_at: `2026-12-04T05:26:14Z`,
+    source_name: `CNBC`,
+    source_url: `https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html`,
+    source_courtesy: `Source: CNBC`,
+    image_url: `/images/articles/indias-central-bank-hikes-rates-by-a-sharper-than-expected-50-basis-po-2026.jpg`,
+    image_alt: `India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites - CNBC`,
+    image_courtesy: `Image: CNBC (External Source Attribution)`,
+    image_photographer: `CNBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month.`,
+    content: `The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month.
+
+The hike to 6% was 25 basis points higher than expectations of economists polled by Reuters, with strong economic growth allowing the RBI room to tighten policy. The last time the policy rate was at 6% was in April 2025. "Inflationary pressures are becoming more entrenched and broad-based," Sanjay Malholtra, RBI governor, said in his address on Friday, adding that the rise was primarily owed to higher food and fuel prices.
+
+The central bank on Friday revised its headline inflation estimates, forecasting it to "remain above or close to 6% over the next three quarters."
+
+RBI expects retail inflation for this year at 5.3%, rising to 6.3% in the third quarter but moderating to 6.1% in the fourth quarter. Core inflation is projected at 4.3% for the financial year ending March 2027.
+
+India's retail inflation in October reached 6.09%, rising for 12 straight months, and several economists expect it to remain elevated at this level till mid-2027.
+
+The forward inflation outlook is looking worse than what the RBI had earlier expected, Sonal Varma, Nomura's chief economist for India and Asia ex-Japan, told CNBC, flagging "significant acceleration in food prices" in November.
+
+Inflation, which was expected to be around 6% this quarter, is now tracking 6.3%, she said. Nomura expects inflation to be higher than 6% for three consecutive quarters.
+
+HSBC in its report on Tuesday said it expects consumer inflation to average 6% for nine months starting  October, with food prices contributing 50% to inflation.
+
+The November inflation data is expected to be released on Dec. 14.
+
+Even as growth in several major economies has cooled due to high global energy prices, rising geopolitical risks and trade uncertainties, India's economy has exceeded expectations, growing at 7.8% in the June quarter, and 7.9% in the three months to September, supported by strong consumption. The central bank expects growth to "moderate" in the October to March period, "reflecting weak rural demand and cyclical moderation in some sectors," Malholtra said. RBI has forecast the economy to expand at 7.5% in quarter ending December and 7.1 in the quarter ending March.
+
+The International Monetary Fund had raised India's GDP forecast for 2026 to 7% in October from 6.4% in July, noting that the "upward revisions" reflect "growing evidence of stronger growth potential supported by favorable demographic dynamics, a large and expanding domestic market, and continued structural reforms."
+
+---
+
+**Original Source:** [CNBC](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)`,
+    title_en: `India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites - CNBC`,
+    summary_en: `The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month.`,
+    content_en: `The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month.
+
+The hike to 6% was 25 basis points higher than expectations of economists polled by Reuters, with strong economic growth allowing the RBI room to tighten policy. The last time the policy rate was at 6% was in April 2025. "Inflationary pressures are becoming more entrenched and broad-based," Sanjay Malholtra, RBI governor, said in his address on Friday, adding that the rise was primarily owed to higher food and fuel prices.
+
+The central bank on Friday revised its headline inflation estimates, forecasting it to "remain above or close to 6% over the next three quarters."
+
+RBI expects retail inflation for this year at 5.3%, rising to 6.3% in the third quarter but moderating to 6.1% in the fourth quarter. Core inflation is projected at 4.3% for the financial year ending March 2027.
+
+India's retail inflation in October reached 6.09%, rising for 12 straight months, and several economists expect it to remain elevated at this level till mid-2027.
+
+The forward inflation outlook is looking worse than what the RBI had earlier expected, Sonal Varma, Nomura's chief economist for India and Asia ex-Japan, told CNBC, flagging "significant acceleration in food prices" in November.
+
+Inflation, which was expected to be around 6% this quarter, is now tracking 6.3%, she said. Nomura expects inflation to be higher than 6% for three consecutive quarters.
+
+HSBC in its report on Tuesday said it expects consumer inflation to average 6% for nine months starting  October, with food prices contributing 50% to inflation.
+
+The November inflation data is expected to be released on Dec. 14.
+
+Even as growth in several major economies has cooled due to high global energy prices, rising geopolitical risks and trade uncertainties, India's economy has exceeded expectations, growing at 7.8% in the June quarter, and 7.9% in the three months to September, supported by strong consumption. The central bank expects growth to "moderate" in the October to March period, "reflecting weak rural demand and cyclical moderation in some sectors," Malholtra said. RBI has forecast the economy to expand at 7.5% in quarter ending December and 7.1 in the quarter ending March.
+
+The International Monetary Fund had raised India's GDP forecast for 2026 to 7% in October from 6.4% in July, noting that the "upward revisions" reflect "growing evidence of stronger growth potential supported by favorable demographic dynamics, a large and expanding domestic market, and continued structural reforms."
+
+---
+
+**Original Source:** [CNBC](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to CNBC.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites - CNBC.`,
+    primary_source: `CNBC`,
+  },
+  {
+    id: 493,
+    title: `RBI MPC Meeting Live: 10 बजे आरबीआई करेगा पॉलिसी रेट का एलान, इस बार बढ़ोतरी का अनुमान; बढ़ जाएगी आपकी EMI! - Jagran`,
+    slug: `rbi-mpc-meeting-live-10-emi-jagran-2026`,
+    original_title: `RBI MPC Meeting Live: 10 बजे आरबीआई करेगा पॉलिसी रेट का एलान, इस बार बढ़ोतरी का अनुमान; बढ़ जाएगी आपकी EMI! - Jagran`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `7 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:17Z`,
+    updated_at: `2026-12-04T05:26:17Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/business/biz-rbi-monetary-policy-meeting-live-updates-repo-rate-decision-today-lb-30000862.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/rbi-mpc-meeting-live-10-emi-jagran-2026.webp`,
+    image_alt: `RBI MPC Meeting Live: 10 बजे आरबीआई करेगा पॉलिसी रेट का एलान, इस बार बढ़ोतरी का अनुमान; बढ़ जाएगी आपकी EMI! - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `RBI Monetary Policy Live Updates: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी।`,
+    content: `RBI Monetary Policy Live Updates: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी।
+
+RBI MPC Meeting Live: 10 बजे आरबीआई करेगा पॉलिसी रेट का एलान
+
+बिजनेस डेस्क, नई दिल्ली: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट (Repo Rate) में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी। आरबीआई गवर्नर ने सुबह 10 बजे मौद्रिक नीति के फैसलों की आधिकारिक घोषणा की। इससे पहले जानकारों का मानना था कि हालिया महंगाई के आंकड़ों और वैश्विक आर्थिक परिस्थितियों को देखते हुए केंद्रीय बैंक सख्त रुख अपना सकता है। इसी वजह से इस बार रेपो रेट में बढ़ोतरी की प्रबल संभावना जताई जा रही थी। कैसे पड़ेगा आप पर असर? रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+आरबीआई गवर्नर ने सुबह 10 बजे मौद्रिक नीति के फैसलों की आधिकारिक घोषणा की। इससे पहले जानकारों का मानना था कि हालिया महंगाई के आंकड़ों और वैश्विक आर्थिक परिस्थितियों को देखते हुए केंद्रीय बैंक सख्त रुख अपना सकता है। इसी वजह से इस बार रेपो रेट में बढ़ोतरी की प्रबल संभावना जताई जा रही थी। कैसे पड़ेगा आप पर असर? रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+### RBI MPC LIVE Updates: ग्रामीण मांग पर दबाव की चिंता
+
+आरबीआई गवर्नर ने कहा है कि आगे चलकर, जलाशयों में कम जल स्तर और मजबूत अल नीनो की स्थिति खरीफ फसल के उत्पादन और ग्रामीण मांग पर दबाव डाल सकती है।
+
+### RBI MPC LIVE: आगे भी रेपो रेट में बढ़ोतरी की गुंजाइश
+
+भारत के केंद्रीय बैंक ने आगे और मौद्रिक सख्ती (monetary tightening) की गुंजाइश बनाए रखी है। बैंक का कहना है कि ब्याज दरें बढ़ाने के क्रम की गति और अवधि, आने वाले आंकड़ों पर निर्भर करेगी। मौद्रिक नीति समिति (MPC) ने कहा कि हाल के संकेतक बताते हैं कि आर्थिक गतिविधियां काफी हद तक मजबूत बनी हुई हैं, जबकि समिति महंगाई के परिदृश्य का आकलन करना जारी रखे हुए है।
+
+### RBI MPC Meeting LIVE Updates: ये हैं आरबीआई एमपीसी की 10 मुख्य बातें
+
+1. रेपो रेट में 50 bps की बढ़ोतरी 2. FY27 के लिए GDP ग्रोथ का अनुमान बढ़ाकर 7.5% किया गया 3. FY27 के लिए महंगाई का अनुमान बढ़ाकर 5.3% किया गया 4. नेट FDI इनफ्लो में सुधार 5. फॉरेन पोर्टफोलियो इन्वेस्टर्स (FPI) की वापसी 6. ट्रेड डेफिसिट (व्यापार घाटा) में कमी 7. बाहरी क्षेत्र (External sector) मजबूत बना हुआ है 8. अकाउंट एग्रीगेटर फ्रेमवर्क का विस्तार 9. विदेशी निवेश नियमों को सरल बनाया जाएगा 10. बैंक जारी करेंगे 'जनरल-परपज बॉन्ड'
+
+### RBI MPC LIVE: अकाउंट एग्रीगेटर फ्रेमवर्क का दायरा बढ़ा
+
+भारतीय रिजर्व बैंक (RBI) अकाउंट एग्रीगेटर फ्रेमवर्क का दायरा बढ़ाने जा रहा है, जिसमें अब जॉइंट डिपॉजिट अकाउंट और कानूनी इकाइयों (लीगल एंटिटीज) के खाते भी शामिल होंगे। शुक्रवार को गवर्नर संजय मल्होत्रा ने बताया कि विदेशी मुद्रा और सीमा-पार (क्रॉस-बॉर्डर) लेन-देन से जुड़े सवालों, स्पष्टीकरणों और शिकायतों के समाधान के लिए एक व्यवस्थित सिस्टम भी लाया जाएगा।
+
+### RBI MPC LIVE: RBI ने विदेशी निवेश को आसान बनाने के लिए कदम उठाए
+
+RBI गवर्नर संजय मल्होत्रा ने भारत में विदेशी निवेश को सरल बनाने के लिए चार उपायों की घोषणा की। इनमें विदेशी पोर्टफोलियो निवेश (FPI) के लिए सिंगल रूट, NRI और OCI के लिए निवेश की सुविधा, भारत के बाहर रहने वाले अन्य व्यक्तियों को सभी पात्र डेट इंस्ट्रूमेंट्स में निवेश करने की अनुमति होगी और FPI से जुड़े रिकॉर्ड इलेक्ट्रॉनिक रूप में उपलब्ध कराया जाना शामिल है।
+
+### RBI MPC LIVE: ' एक्सचेंज रेट में अत्यधिक उतार-चढ़ाव को रोकने के लिए प्रतिबद्ध'
+
+आरबीआई गर्वनर संजय मल्होत्रा ने कहा कि RBI विनिमय दर (एक्सचेंज रेट) में अत्यधिक उतार-चढ़ाव को रोकने के लिए प्रतिबद्ध है। विनिमय दर में व्यवस्थित उतार-चढ़ाव सुनिश्चित करने के लिए केंद्रीय बैंक की प्रतिबद्धता को दोहराया। मल्होत्रा ने कहा, "हम विनिमय दर में अत्यधिक उतार-चढ़ाव को रोककर, उसमें ऐसे व्यवस्थित बदलाव सुनिश्चित करने के लिए प्रतिबद्ध हैं, जो व्यापक आर्थिक बुनियादी कारकों (मैक्रोइकॉनॉमिक फंडामेंटल्स) के अनुरूप हों।"
+
+### RBI MPC LIVE Updates: नेट फॉरेन डायरेक्ट इन्वेस्टमेंट में हुआ इजाफा
+
+RBI गवर्नर संजय मल्होत्रा ने शुक्रवार को बताया कि वित्त वर्ष 2027 की पहली छमाही में नेट फॉरेन डायरेक्ट इन्वेस्टमेंट (FDI) का प्रवाह बढ़कर 9.5 अरब डॉलर हो गया, जो एक साल पहले 8.1 अरब डॉलर था। इसमें कुल आवक (ग्रॉस इनफ्लो) में बढ़ोतरी का बड़ा योगदान रहा। नवंबर में विदेशी पोर्टफोलियो निवेशक भी नेट खरीदार बन गए और उन्होंने 17.8 अरब डॉलर का निवेश किया। मजबूत कॉर्पोरेट नतीजों, कच्चे तेल की कीमतों में नरमी और बाजार के बेहतर सेंटीमेंट ने इस निवेश को बढ़ावा दिया। इसके अलावा, वैश्विक निवेशकों ने AI से जुड़े शेयरों से हटकर अपने निवेश में विविधता (डाइवर्सिफिकेशन) लाई।
+
+### RBI MPC Meeting LIVE: भारत का वस्तु व्यापार घाटा हुआ कम
+
+भू-राजनीतिक संघर्षों और व्यापार नीति से जुड़े झटकों के बावजूद, भारत का बाहरी क्षेत्र मजबूत बना हुआ है। RBI गवर्नर ने कहा कि दूसरी तिमाही (Q2) में चालू खाता घाटा (current account deficit) थोड़ा बढ़ा है, जो कि एक सामान्य मौसमी रुझान है।
+
+मुख्य रूप से सोने के आयात में कमी के कारण, भारत का वस्तु व्यापार घाटा (merchandise trade deficit) एक साल पहले के 42.6 अरब डॉलर से घटकर अक्टूबर में 39.9 अरब डॉलर रह गया। उम्मीद है कि सेवाओं के व्यापार में लगातार अधिशेष (surplus) और विदेशों से प्राप्त होने वाली रकम (net remittances) बाहरी खाते को और मजबूती प्रदान करेंगे।
+
+### RBI MPC LIVE: ' हेडलाइन महंगाई 6% के आसपास या इससे अधिक रहेगी'
+
+RBI गवर्नर मल्होत्रा ने कहा, "अब यह अनुमान है कि अगले तीन तिमाहियों तक हेडलाइन महंगाई 6% के आसपास या उससे ऊपर बनी रहेगी।"
+
+वित्त वर्ष 2027 की चौथी तिमाही से हेडलाइन महंगाई में कुछ कमी आने का अनुमान है। गवर्नर ने महंगाई के दृष्टिकोण के लिए कुछ जोखिमों की ओर इशारा किया, जिनमें महंगाई को लेकर ऊंची उम्मीदें, लंबे समय तक चलने वाली 'अल नीनो' (El Nino) की स्थिति, मजबूत आर्थिक गतिविधियां, और मौद्रिक व क्रेडिट एग्रीगेट्स (monetary and credit aggregates) में काफी विस्तार शामिल हैं।
+
+### RBI MPC LIVE: ' कुछ क्षेत्रों में कमजोरी के संकेत'
+
+आरबीआई गवर्नर संजय मल्होत्रा ने कहा कि कुछ क्षेत्रों में कमजोरी के संकेत होने के बावजूद, आर्थिक गतिविधियां काफी हद तक मजबूत बनी हुई हैं, जबकि निजी क्षेत्र में पूंजीगत व्यय (कैपिटल एक्सपेंडिचर) का चक्र भी लगातार सुधर रहा है।
+
+हालांकि, कृषि उत्पादन चिंता का विषय बना हुआ है। शुरुआती अनुमानों के अनुसार, पिछले वित्त वर्ष की तुलना में खरीफ फसलों का उत्पादन कम रहने की संभावना है। रबी फसलों का उत्पादन भी पिछले साल के मुकाबले कम रहने की बात कही गई है।
+
+### RBI MPC LIVE: महंगाई को लेकर दी चेतावनी
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/business/biz-rbi-monetary-policy-meeting-live-updates-repo-rate-decision-today-lb-30000862.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `RBI MPC Meeting Live: 10 बजे आरबीआई करेगा पॉलिसी रेट का एलान, इस बार बढ़ोतरी का अनुमान; बढ़ जाएगी आपकी EMI! - Jagran`,
+    summary_hi: `RBI Monetary Policy Live Updates: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी।`,
+    content_hi: `RBI Monetary Policy Live Updates: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी।
+
+RBI MPC Meeting Live: 10 बजे आरबीआई करेगा पॉलिसी रेट का एलान
+
+बिजनेस डेस्क, नई दिल्ली: आरबीआई ने दिसंबर पॉलिसी बैठक में रेपो रेट (Repo Rate) में 50 बेसिस प्वाइंट्स बढ़ाने का एलान कर दिया है। इसके साथ ही रेपो रेट अब बढ़कर 6 फीसदी हो जाएगी। आरबीआई गवर्नर ने सुबह 10 बजे मौद्रिक नीति के फैसलों की आधिकारिक घोषणा की। इससे पहले जानकारों का मानना था कि हालिया महंगाई के आंकड़ों और वैश्विक आर्थिक परिस्थितियों को देखते हुए केंद्रीय बैंक सख्त रुख अपना सकता है। इसी वजह से इस बार रेपो रेट में बढ़ोतरी की प्रबल संभावना जताई जा रही थी। कैसे पड़ेगा आप पर असर? रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+आरबीआई गवर्नर ने सुबह 10 बजे मौद्रिक नीति के फैसलों की आधिकारिक घोषणा की। इससे पहले जानकारों का मानना था कि हालिया महंगाई के आंकड़ों और वैश्विक आर्थिक परिस्थितियों को देखते हुए केंद्रीय बैंक सख्त रुख अपना सकता है। इसी वजह से इस बार रेपो रेट में बढ़ोतरी की प्रबल संभावना जताई जा रही थी। कैसे पड़ेगा आप पर असर? रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+रेपो रेट में इजाफा हुआ है, तो इसका सीधा बोझ होम लोन, कार लोन और पर्सनल लोन लेने वाले ग्राहकों पर पड़ेगा। बैंकों द्वारा ब्याज दरें बढ़ाए जाने से मौजूदा और नए कर्जदारों की मासिक ईएमआई (EMI) बढ़ सकती है। हालांकि, इस फैसले का एक सकारात्मक पहलू यह भी हो सकता है कि फिक्स्ड डिपॉजिट (FD) करने वाले निवेशकों को बैंकों से पहले के मुकाबले बेहतर रिटर्न मिलने की उम्मीद बढ़ जाएगी। यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+यह भी पढ़ें: RBI MPC Meeting: आज बढ़ सकती है आपकी EMI, क्या रिजर्व बैंक रेपो रेट में करेगा 50 bps का इजाफा?
+
+### RBI MPC LIVE Updates: ग्रामीण मांग पर दबाव की चिंता
+
+आरबीआई गवर्नर ने कहा है कि आगे चलकर, जलाशयों में कम जल स्तर और मजबूत अल नीनो की स्थिति खरीफ फसल के उत्पादन और ग्रामीण मांग पर दबाव डाल सकती है।
+
+### RBI MPC LIVE: आगे भी रेपो रेट में बढ़ोतरी की गुंजाइश
+
+भारत के केंद्रीय बैंक ने आगे और मौद्रिक सख्ती (monetary tightening) की गुंजाइश बनाए रखी है। बैंक का कहना है कि ब्याज दरें बढ़ाने के क्रम की गति और अवधि, आने वाले आंकड़ों पर निर्भर करेगी। मौद्रिक नीति समिति (MPC) ने कहा कि हाल के संकेतक बताते हैं कि आर्थिक गतिविधियां काफी हद तक मजबूत बनी हुई हैं, जबकि समिति महंगाई के परिदृश्य का आकलन करना जारी रखे हुए है।
+
+### RBI MPC Meeting LIVE Updates: ये हैं आरबीआई एमपीसी की 10 मुख्य बातें
+
+1. रेपो रेट में 50 bps की बढ़ोतरी 2. FY27 के लिए GDP ग्रोथ का अनुमान बढ़ाकर 7.5% किया गया 3. FY27 के लिए महंगाई का अनुमान बढ़ाकर 5.3% किया गया 4. नेट FDI इनफ्लो में सुधार 5. फॉरेन पोर्टफोलियो इन्वेस्टर्स (FPI) की वापसी 6. ट्रेड डेफिसिट (व्यापार घाटा) में कमी 7. बाहरी क्षेत्र (External sector) मजबूत बना हुआ है 8. अकाउंट एग्रीगेटर फ्रेमवर्क का विस्तार 9. विदेशी निवेश नियमों को सरल बनाया जाएगा 10. बैंक जारी करेंगे 'जनरल-परपज बॉन्ड'
+
+### RBI MPC LIVE: अकाउंट एग्रीगेटर फ्रेमवर्क का दायरा बढ़ा
+
+भारतीय रिजर्व बैंक (RBI) अकाउंट एग्रीगेटर फ्रेमवर्क का दायरा बढ़ाने जा रहा है, जिसमें अब जॉइंट डिपॉजिट अकाउंट और कानूनी इकाइयों (लीगल एंटिटीज) के खाते भी शामिल होंगे। शुक्रवार को गवर्नर संजय मल्होत्रा ने बताया कि विदेशी मुद्रा और सीमा-पार (क्रॉस-बॉर्डर) लेन-देन से जुड़े सवालों, स्पष्टीकरणों और शिकायतों के समाधान के लिए एक व्यवस्थित सिस्टम भी लाया जाएगा।
+
+### RBI MPC LIVE: RBI ने विदेशी निवेश को आसान बनाने के लिए कदम उठाए
+
+RBI गवर्नर संजय मल्होत्रा ने भारत में विदेशी निवेश को सरल बनाने के लिए चार उपायों की घोषणा की। इनमें विदेशी पोर्टफोलियो निवेश (FPI) के लिए सिंगल रूट, NRI और OCI के लिए निवेश की सुविधा, भारत के बाहर रहने वाले अन्य व्यक्तियों को सभी पात्र डेट इंस्ट्रूमेंट्स में निवेश करने की अनुमति होगी और FPI से जुड़े रिकॉर्ड इलेक्ट्रॉनिक रूप में उपलब्ध कराया जाना शामिल है।
+
+### RBI MPC LIVE: ' एक्सचेंज रेट में अत्यधिक उतार-चढ़ाव को रोकने के लिए प्रतिबद्ध'
+
+आरबीआई गर्वनर संजय मल्होत्रा ने कहा कि RBI विनिमय दर (एक्सचेंज रेट) में अत्यधिक उतार-चढ़ाव को रोकने के लिए प्रतिबद्ध है। विनिमय दर में व्यवस्थित उतार-चढ़ाव सुनिश्चित करने के लिए केंद्रीय बैंक की प्रतिबद्धता को दोहराया। मल्होत्रा ने कहा, "हम विनिमय दर में अत्यधिक उतार-चढ़ाव को रोककर, उसमें ऐसे व्यवस्थित बदलाव सुनिश्चित करने के लिए प्रतिबद्ध हैं, जो व्यापक आर्थिक बुनियादी कारकों (मैक्रोइकॉनॉमिक फंडामेंटल्स) के अनुरूप हों।"
+
+### RBI MPC LIVE Updates: नेट फॉरेन डायरेक्ट इन्वेस्टमेंट में हुआ इजाफा
+
+RBI गवर्नर संजय मल्होत्रा ने शुक्रवार को बताया कि वित्त वर्ष 2027 की पहली छमाही में नेट फॉरेन डायरेक्ट इन्वेस्टमेंट (FDI) का प्रवाह बढ़कर 9.5 अरब डॉलर हो गया, जो एक साल पहले 8.1 अरब डॉलर था। इसमें कुल आवक (ग्रॉस इनफ्लो) में बढ़ोतरी का बड़ा योगदान रहा। नवंबर में विदेशी पोर्टफोलियो निवेशक भी नेट खरीदार बन गए और उन्होंने 17.8 अरब डॉलर का निवेश किया। मजबूत कॉर्पोरेट नतीजों, कच्चे तेल की कीमतों में नरमी और बाजार के बेहतर सेंटीमेंट ने इस निवेश को बढ़ावा दिया। इसके अलावा, वैश्विक निवेशकों ने AI से जुड़े शेयरों से हटकर अपने निवेश में विविधता (डाइवर्सिफिकेशन) लाई।
+
+### RBI MPC Meeting LIVE: भारत का वस्तु व्यापार घाटा हुआ कम
+
+भू-राजनीतिक संघर्षों और व्यापार नीति से जुड़े झटकों के बावजूद, भारत का बाहरी क्षेत्र मजबूत बना हुआ है। RBI गवर्नर ने कहा कि दूसरी तिमाही (Q2) में चालू खाता घाटा (current account deficit) थोड़ा बढ़ा है, जो कि एक सामान्य मौसमी रुझान है।
+
+मुख्य रूप से सोने के आयात में कमी के कारण, भारत का वस्तु व्यापार घाटा (merchandise trade deficit) एक साल पहले के 42.6 अरब डॉलर से घटकर अक्टूबर में 39.9 अरब डॉलर रह गया। उम्मीद है कि सेवाओं के व्यापार में लगातार अधिशेष (surplus) और विदेशों से प्राप्त होने वाली रकम (net remittances) बाहरी खाते को और मजबूती प्रदान करेंगे।
+
+### RBI MPC LIVE: ' हेडलाइन महंगाई 6% के आसपास या इससे अधिक रहेगी'
+
+RBI गवर्नर मल्होत्रा ने कहा, "अब यह अनुमान है कि अगले तीन तिमाहियों तक हेडलाइन महंगाई 6% के आसपास या उससे ऊपर बनी रहेगी।"
+
+वित्त वर्ष 2027 की चौथी तिमाही से हेडलाइन महंगाई में कुछ कमी आने का अनुमान है। गवर्नर ने महंगाई के दृष्टिकोण के लिए कुछ जोखिमों की ओर इशारा किया, जिनमें महंगाई को लेकर ऊंची उम्मीदें, लंबे समय तक चलने वाली 'अल नीनो' (El Nino) की स्थिति, मजबूत आर्थिक गतिविधियां, और मौद्रिक व क्रेडिट एग्रीगेट्स (monetary and credit aggregates) में काफी विस्तार शामिल हैं।
+
+### RBI MPC LIVE: ' कुछ क्षेत्रों में कमजोरी के संकेत'
+
+आरबीआई गवर्नर संजय मल्होत्रा ने कहा कि कुछ क्षेत्रों में कमजोरी के संकेत होने के बावजूद, आर्थिक गतिविधियां काफी हद तक मजबूत बनी हुई हैं, जबकि निजी क्षेत्र में पूंजीगत व्यय (कैपिटल एक्सपेंडिचर) का चक्र भी लगातार सुधर रहा है।
+
+हालांकि, कृषि उत्पादन चिंता का विषय बना हुआ है। शुरुआती अनुमानों के अनुसार, पिछले वित्त वर्ष की तुलना में खरीफ फसलों का उत्पादन कम रहने की संभावना है। रबी फसलों का उत्पादन भी पिछले साल के मुकाबले कम रहने की बात कही गई है।
+
+### RBI MPC LIVE: महंगाई को लेकर दी चेतावनी
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/business/biz-rbi-monetary-policy-meeting-live-updates-repo-rate-decision-today-lb-30000862.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक RBI MPC Meeting Live: 10 बजे आरबीआई करेगा पॉलिसी रेट का एलान, इस बार बढ़ोतरी का अनुमान; बढ़ जाएगी आपकी EMI! - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 494,
+    title: `Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain`,
+    slug: `jensen-huang-concedes-that-nvidia-chips-have-been-smuggled-as-part-of-2026`,
+    original_title: `Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `7 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:19Z`,
+    updated_at: `2026-12-04T05:26:19Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/jensen-huang-concedes-that-nvidia-chips-have-been-smuggled-as-part-of-2026.jpg`,
+    image_alt: `Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Washington Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and in`,
+    content: `Washington Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.
+
+But he also said he had no evidence that a company tied to a Chinese woman with whom he had an extramarital affair had illegally smuggled Nvidia’s AI chips into China. U.S. lawmaker says Nvidia chief explored job for Alice Huang U.S. lawmaker says Nvidia chief explored job for Alice Huang Nvidia general counsel Tim Teter testified that Jensen Huang floated whether to hire Alice Huang for a government relations job with Nvidia in China, Congressman Gregory Meeks, told reporters U.S.
+
+lawmaker says Nvidia chief explored job for Alice Huang storyline 1 Mr. Huang’s testimony before the Senate Banking Committee was the latest development in an saga that, with its converging storylines of espionage, commerce and technology, has reverberated across Washington, Wall Street and Silicon Valley.
+
+It followed an earlier marathon closed-door interview that frustrated lawmakers and came one day after his company’s general counsel gave separate and contradictory testimony. Senators of both parties forcefully pressed Mr. Huang on his close relationship with President Donald Trump, his acknowledged affair with Alice Huang, a businesswoman reported to be linked to Chinese intelligence, and the potential that the company’s high-powered AI chips have been illegally diverted to China.
+
+Sen. Tim Scott, a South Carolina Republican and the committee’s chairman, set an aggressive tone early, saying, “We are here today because our national security was jeopardised.” Added Sen. Elizabeth Warren of Massachusetts, the panel’s top Democrat, “If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law.” Mr.
+
+Huang insisted to lawmakers that his company has complied with all U.S. export control laws and did not knowingly divert Nvidia’s high-powered computer chips to China. But he also acknowledged that computers with Nvidia chips have being smuggled into China as part of what he said was a complicated supply chain in which technology from multiple companies was ultimately sold to clouds or data centres.
+
+Nvidia’s China chip row: Trump backs CEO, lawmakers raise alarm Nvidia’s China chip row: Trump backs CEO, lawmakers raise alarm Nvidia CEO Jensen Huang faced nearly 12 hours of questioning by US lawmakers over allegations that the company’s advanced AI chips were diverted to China through Singapore-based firm Megaspeed.
+
+Republican lawmakers accused Huang of overlooking national security risks, while US Secretary of State Marco Rubio said any unauthorised diversion of advanced chips must be investigated. Nvidia’s China chip row: Trump backs CEO, lawmakers raise alarm video 1 “It’s somewhere down the road, from our customers’ customers’ customer,” Mr.
+
+Huang said. He said the company had not found evidence that Megaspeed, where Alice Huang was a top executive, had smuggled Nvidia chips to China, but he said Nvidia was investigating. The Justice Department is also investigating. He revealed on Thursday (December 3, 2026) that the chip giant had investigated shipments of its chips to Megaspeed, but the company blocked some of its efforts.
+
+Huang said its chips were typically included in computers shipped to data centers that were often kept in boxes for weeks or months before being set up. “At some point — we got the impression they didn’t want us to look at all the boxes,” Mr. Huang said. The company’s top lawyer, Tim Teter, then put Megaspeed on a no-sale list, Huang said.
+
+Jensen Huang acknowledged a relationship with Alice Huang but said that he did not believe her to be a spy or an intelligence asset and never provided sensitive information about Nvidia. “Clearly,” he said, “I should have been more careful.” Huang's first appearance exasperated lawmakers House members who emerged from Tuesday's (December 1, 2026) interview with the Nvidia CEO expressed visible frustration over what they said was his lack of sufficient answers about his encounters with Alice Huang.
+
+They appeared confounded by Jensen Huang's lack of understanding of China's espionage efforts and his professed ignorance about why his overseas travels and the company's advanced products could be a high-value target. “His national security credibility has taken a serious hit,” said Rep.
+
+John Moolenaar, the Republican chairman of the House Select Committee on China. Under questioning, Mr. Huang told the lawmakers that he had left his phones and computers with Alice Huang at times, but he said he did not have reason to believe anything was taken or done to his devices, lawmakers said.
+
+Mr. Huang appeared prepared Thursday (December 3, 2026) to address those concerns and planned to acknowledge in his opening statement to the Senate panel that he “did not see clearly enough, until recently, Nvidia's place in geopolitics." "The company and I see more clearly now the methods China and others might employ to obtain restricted technology.
+
+We are taking steps to strengthen our preparedness to address that dynamic.” Teter, during his testimony, told members that Alice Huang had asked Jensen Huang for a job at Nvidia, doing government relations work for the company in China. But he said that did not happen. He said Jensen Huang told him about the request while he was travelling with Trump's delegation to China.
+
+Rep. Gregory Meeks, the top Democrat on the Foreign Affairs Committee, said Huang acknowledged for the first time that some chips, not necessarily those from Nvidia, had been diverted to China but said he wanted to work with Congress and suggested new compliance measures. Lawmakers also said Mr.
+
+Huang portrayed Teter, the general counsel, as being responsible for the company's export control compliance and a key player in other critical aspects of the business. Teter told lawmakers he was not in charge of compliance. Meeks said it was increasingly apparent that Nvidia had “nobody really in charge” of the protocols to ensure its chip exports followed U.S.
+
+regulations. Nvidia's shares fell 2.5% on Wednesday (December 2, 2026) as fears on Wall Street grew that Huang's testimony would fuel greater support for additional oversight of U.S. chip exports. There are several bills before Congress that would impose additional controls on chip exports, including the Chip Security Act and AI Overwatch Act, both of which already have bipartisan support.
+
+Lawmakers from both parties are eager to act before the end of the year. Huang retains Trump's support amid the scrutiny Mr. Huang resigned as CEO of Nvidia, one of the most valuable publicly traded companies in the world, whose technology is seen as central to the AI boom, in mid-November after acknowledging the relationship with Alice Huang.
+
+In a move that drew bipartisan outrage, Mr. Huang was reinstated by the company's board within days following intervention from Trump, a Republican who has a close personal relationship with Huang and who has said he has been assured by administration officials that Huang posed no national security risk.
+
+Even though Republican lawmakers expressed open dissatisfaction with Mr. Huang's testimony, the President said Tuesday (December 1, 2026) that he was tracking Huang's remarks and called the CEO's assertion that he didn't think Alice Huang was a spy for China a “big statement.” “We have to let him get back to business,” Mr.
+
+Trump said. Mr. Trump has acknowledged that concerns over a falling stock market helped prompt his support for reinstating Mr. Huang. The broad S&P 500 index, already under pressure over concerns that the huge investments in AI infrastructure may not pay off, plunged after Mr. Huang's ouster to 11% below its early-October peak.
+
+Stocks broadly recovered after Huang was reinstated but are still down about 5%. “We stopped a market collapse,” Mr. Trump said Tuesday (December 1, 2026). A debate over constraints on the sales of AI chips Thursday's (December 3, 2026) hearing is also likely to examine Huang's position that Nvidia should be able to sell its chips to China.
+
+He told lawmakers earlier in the week that restricting access to Nvidia's chips in China gives its Chinese competitors, like tech giant Huawei Technologies, an opening to potentially develop products that can compete with Nvidia's. Other tech titans have taken a different view, including Anthropic CEO Dario Amodei, who has said he believes it's the “right strategy” not to sell chips to China.
+
+Secretary of State Marco Rubio is among those who have expressed support for tighter export control. China is banned from buying Nvidia's most advanced chips, but U.S. officials suspect it has been finding ways to sidestep the restrictions.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece)`,
+    title_en: `Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain`,
+    summary_en: `Washington Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and in`,
+    content_en: `Washington Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.
+
+But he also said he had no evidence that a company tied to a Chinese woman with whom he had an extramarital affair had illegally smuggled Nvidia’s AI chips into China. U.S. lawmaker says Nvidia chief explored job for Alice Huang U.S. lawmaker says Nvidia chief explored job for Alice Huang Nvidia general counsel Tim Teter testified that Jensen Huang floated whether to hire Alice Huang for a government relations job with Nvidia in China, Congressman Gregory Meeks, told reporters U.S.
+
+lawmaker says Nvidia chief explored job for Alice Huang storyline 1 Mr. Huang’s testimony before the Senate Banking Committee was the latest development in an saga that, with its converging storylines of espionage, commerce and technology, has reverberated across Washington, Wall Street and Silicon Valley.
+
+It followed an earlier marathon closed-door interview that frustrated lawmakers and came one day after his company’s general counsel gave separate and contradictory testimony. Senators of both parties forcefully pressed Mr. Huang on his close relationship with President Donald Trump, his acknowledged affair with Alice Huang, a businesswoman reported to be linked to Chinese intelligence, and the potential that the company’s high-powered AI chips have been illegally diverted to China.
+
+Sen. Tim Scott, a South Carolina Republican and the committee’s chairman, set an aggressive tone early, saying, “We are here today because our national security was jeopardised.” Added Sen. Elizabeth Warren of Massachusetts, the panel’s top Democrat, “If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law.” Mr.
+
+Huang insisted to lawmakers that his company has complied with all U.S. export control laws and did not knowingly divert Nvidia’s high-powered computer chips to China. But he also acknowledged that computers with Nvidia chips have being smuggled into China as part of what he said was a complicated supply chain in which technology from multiple companies was ultimately sold to clouds or data centres.
+
+Nvidia’s China chip row: Trump backs CEO, lawmakers raise alarm Nvidia’s China chip row: Trump backs CEO, lawmakers raise alarm Nvidia CEO Jensen Huang faced nearly 12 hours of questioning by US lawmakers over allegations that the company’s advanced AI chips were diverted to China through Singapore-based firm Megaspeed.
+
+Republican lawmakers accused Huang of overlooking national security risks, while US Secretary of State Marco Rubio said any unauthorised diversion of advanced chips must be investigated. Nvidia’s China chip row: Trump backs CEO, lawmakers raise alarm video 1 “It’s somewhere down the road, from our customers’ customers’ customer,” Mr.
+
+Huang said. He said the company had not found evidence that Megaspeed, where Alice Huang was a top executive, had smuggled Nvidia chips to China, but he said Nvidia was investigating. The Justice Department is also investigating. He revealed on Thursday (December 3, 2026) that the chip giant had investigated shipments of its chips to Megaspeed, but the company blocked some of its efforts.
+
+Huang said its chips were typically included in computers shipped to data centers that were often kept in boxes for weeks or months before being set up. “At some point — we got the impression they didn’t want us to look at all the boxes,” Mr. Huang said. The company’s top lawyer, Tim Teter, then put Megaspeed on a no-sale list, Huang said.
+
+Jensen Huang acknowledged a relationship with Alice Huang but said that he did not believe her to be a spy or an intelligence asset and never provided sensitive information about Nvidia. “Clearly,” he said, “I should have been more careful.” Huang's first appearance exasperated lawmakers House members who emerged from Tuesday's (December 1, 2026) interview with the Nvidia CEO expressed visible frustration over what they said was his lack of sufficient answers about his encounters with Alice Huang.
+
+They appeared confounded by Jensen Huang's lack of understanding of China's espionage efforts and his professed ignorance about why his overseas travels and the company's advanced products could be a high-value target. “His national security credibility has taken a serious hit,” said Rep.
+
+John Moolenaar, the Republican chairman of the House Select Committee on China. Under questioning, Mr. Huang told the lawmakers that he had left his phones and computers with Alice Huang at times, but he said he did not have reason to believe anything was taken or done to his devices, lawmakers said.
+
+Mr. Huang appeared prepared Thursday (December 3, 2026) to address those concerns and planned to acknowledge in his opening statement to the Senate panel that he “did not see clearly enough, until recently, Nvidia's place in geopolitics." "The company and I see more clearly now the methods China and others might employ to obtain restricted technology.
+
+We are taking steps to strengthen our preparedness to address that dynamic.” Teter, during his testimony, told members that Alice Huang had asked Jensen Huang for a job at Nvidia, doing government relations work for the company in China. But he said that did not happen. He said Jensen Huang told him about the request while he was travelling with Trump's delegation to China.
+
+Rep. Gregory Meeks, the top Democrat on the Foreign Affairs Committee, said Huang acknowledged for the first time that some chips, not necessarily those from Nvidia, had been diverted to China but said he wanted to work with Congress and suggested new compliance measures. Lawmakers also said Mr.
+
+Huang portrayed Teter, the general counsel, as being responsible for the company's export control compliance and a key player in other critical aspects of the business. Teter told lawmakers he was not in charge of compliance. Meeks said it was increasingly apparent that Nvidia had “nobody really in charge” of the protocols to ensure its chip exports followed U.S.
+
+regulations. Nvidia's shares fell 2.5% on Wednesday (December 2, 2026) as fears on Wall Street grew that Huang's testimony would fuel greater support for additional oversight of U.S. chip exports. There are several bills before Congress that would impose additional controls on chip exports, including the Chip Security Act and AI Overwatch Act, both of which already have bipartisan support.
+
+Lawmakers from both parties are eager to act before the end of the year. Huang retains Trump's support amid the scrutiny Mr. Huang resigned as CEO of Nvidia, one of the most valuable publicly traded companies in the world, whose technology is seen as central to the AI boom, in mid-November after acknowledging the relationship with Alice Huang.
+
+In a move that drew bipartisan outrage, Mr. Huang was reinstated by the company's board within days following intervention from Trump, a Republican who has a close personal relationship with Huang and who has said he has been assured by administration officials that Huang posed no national security risk.
+
+Even though Republican lawmakers expressed open dissatisfaction with Mr. Huang's testimony, the President said Tuesday (December 1, 2026) that he was tracking Huang's remarks and called the CEO's assertion that he didn't think Alice Huang was a spy for China a “big statement.” “We have to let him get back to business,” Mr.
+
+Trump said. Mr. Trump has acknowledged that concerns over a falling stock market helped prompt his support for reinstating Mr. Huang. The broad S&P 500 index, already under pressure over concerns that the huge investments in AI infrastructure may not pay off, plunged after Mr. Huang's ouster to 11% below its early-October peak.
+
+Stocks broadly recovered after Huang was reinstated but are still down about 5%. “We stopped a market collapse,” Mr. Trump said Tuesday (December 1, 2026). A debate over constraints on the sales of AI chips Thursday's (December 3, 2026) hearing is also likely to examine Huang's position that Nvidia should be able to sell its chips to China.
+
+He told lawmakers earlier in the week that restricting access to Nvidia's chips in China gives its Chinese competitors, like tech giant Huawei Technologies, an opening to potentially develop products that can compete with Nvidia's. Other tech titans have taken a different view, including Anthropic CEO Dario Amodei, who has said he believes it's the “right strategy” not to sell chips to China.
+
+Secretary of State Marco Rubio is among those who have expressed support for tighter export control. China is banned from buying Nvidia's most advanced chips, but U.S. officials suspect it has been finding ways to sidestep the restrictions.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 495,
+    title: `Repo Rate Hike: RBI ने 50BPS रेपो रेट बढ़ाया... अब बढ़ जाएगी आपके होम-कार लोन की EMI! - AajTak`,
+    slug: `repo-rate-hike-rbi-50bps-emi-aajtak-2026`,
+    original_title: `Repo Rate Hike: RBI ने 50BPS रेपो रेट बढ़ाया... अब बढ़ जाएगी आपके होम-कार लोन की EMI! - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:25Z`,
+    updated_at: `2026-12-04T05:26:25Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/business/utility/story/repo-rate-hike-50-bps-rbi-governor-sanjay-malhotra-announce-home-car-loan-emi-may-increase-tutc-dskc-2713796-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b124205c7073-rbi-repo-rate-034639172.jpg`,
+    image_alt: `Repo Rate Hike: RBI ने 50BPS रेपो रेट बढ़ाया... अब बढ़ जाएगी आपके होम-कार लोन की EMI! - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `आपने होम लोन, कार लोन या पर्सनल लोन लिया है, तो फिर शुक्रवार को आपके लिए झटका देने वाली खबर आई है और ये झटका रिजर्व बैंक ऑफ इंडिया ने दिया है. आरबीआई गवर्नर संजय मल्होत्रा ने दो दिवसीय एमपीसी बैठक के नतीजों का ऐलान करते हुए बताया कि रेपो रे`,
+    content: `आपने होम लोन, कार लोन या पर्सनल लोन लिया है, तो फिर शुक्रवार को आपके लिए झटका देने वाली खबर आई है और ये झटका रिजर्व बैंक ऑफ इंडिया ने दिया है. आरबीआई गवर्नर संजय मल्होत्रा ने दो दिवसीय एमपीसी बैठक के नतीजों का ऐलान करते हुए बताया कि रेपो रेट में 50 बेसिस पॉइंट की बढ़ोतरी की गई है और ये अब फीसदी हो गया है.
+
+इससे पहले अक्टूबर में ये 25 बीपीएस बढ़ाकर 5.50 फीसदी किया गया था और अब ये 6% हो गया है. और पढ़ेंअब 6% हो गया रेपो रेटRBI की मॉनेटरी पॉलिसी कमेटी (MPC) की बैठक बीते 2 दिसंबर को शुरू हुई थी और इसमें रेपो रेट से लेकर जीडीपी ग्रोथ तक तमाम मुद्दों पर चर्चा हुई और इसके नतीजों का ऐलान करते हुए रिजर्व बैंक गर्वनर ने रेपो रेट को बढ़ाकर 6% किए जाने का ऐलान किया.
+
+इसके पीछे उन्होंने महंगाई और ग्लोबल टेंशन को वजह बताया. बता दें कि अक्तूबर महीने में खुदरा महंगाई 6 फीसदी का स्तर पार कर गई और ये आरबीआई के तय दायरे से बाहर है.इसके साथ ही आरबीआई गवर्नर ने रेपो रेट हाइक की जानकारी देते हुए कहा कि मॉनेटरी पॉलिसी का रुख कैलिब्रेटेड टाइटनिंग पर कायम है और इसका मतलब है कि आगे भी केंद्रीय बैंक महंगाई को कंट्रोल करने और इकोनॉमी के मद्देनजर सख्त फैसले ले सकता है.
+
+Advertisement        महंगाई और GDP पर ये अनुमान रिजर्व बैंक ने रेपो रेट हाइक के साथ ही महंगाई से लेकर जीडीपी तक को लेकर अनुमान जाहिर किए. रिजर्व बैंक गवर्नर ने कहा कि ग्लोबल अनिश्चितता कायम है और इस बीच अल नीनो के चलते अगली तीन तिमाहियों तक हेडलाइन इन्फ्लेशन 6% बनी रह सकती है. इसके अलावा उन्होंने FY27 में रियल जीडीपी ग्रोथ अनुमान बढ़ाकर 7.5% कर दिया है.
+
+RBI ने FY28 के लिए पहली तिमाही में GDP ग्रोथ 7.2% रहने का अनुमान जताया है, तो वहीं दूसरी तिमाही में ये 7.3% रह सकती है. अर्थशास्त्रियों ने जता था यही अनुमानबता दें कि ब्लूमबर्ग सर्वे में 40 अर्थशास्त्रियों में से ज्यादातर इकोनॉमिस्ट अनुमान जाहिर कर रहे हैं कि महंगाई को कंट्रोल में करने के लिए केंद्रीय बैंक रेपो रेट में 25 बेसिस पॉइंट की बढ़ोतरी का अनुमान जताया था, तो वही इसमें शामिल 9 इकोनॉमिस्ट ने 50 बेसिस पॉइंट की बढ़ोतरी की आशंका जाहिर की थी और उनके अनुमान के मुताबिक ही केंद्रीय बैंक का फैसला सामने आया है.
+
+Repo Rate होता क्या है?रेपो दर (Repo Rate) वह ब्याज दर है, जिस पर आरबीआई शॉर्ट टर्म के लिए बैंकों को कर्ज देता है. इसी दर के आधार पर बैंक अपने ग्राहकों को दिए जाने वाले लोन की ब्याज दरें तय करते हैं. RBI MPC की तीन दिवसीय बैठक हर दो महीने में की जाती है. रेपो रेट में घट-बढ़ का सीधा असर लोन लेने वालों पर पड़ता है.इसके पीछे की वजह ये है कि अगर रेपो रेट बढ़ता है, तो बैंकों के लिए आरबीआई से कर्ज लेना महंगा हो जाता है.
+
+ऐसे में बैंकों की ओर से इसका बोझ ग्राहकों पर डालने की उम्मीद बढ़ जाती है या लोन महंगा कर देते हैं. वहीं, रेपो रेट घटने पर लोन सस्ते होते हैं और EMI का बोझ कम हो जाता है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/repo-rate-hike-50-bps-rbi-governor-sanjay-malhotra-announce-home-car-loan-emi-may-increase-tutc-dskc-2713796-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Repo Rate Hike: RBI ने 50BPS रेपो रेट बढ़ाया... अब बढ़ जाएगी आपके होम-कार लोन की EMI! - AajTak`,
+    summary_hi: `आपने होम लोन, कार लोन या पर्सनल लोन लिया है, तो फिर शुक्रवार को आपके लिए झटका देने वाली खबर आई है और ये झटका रिजर्व बैंक ऑफ इंडिया ने दिया है. आरबीआई गवर्नर संजय मल्होत्रा ने दो दिवसीय एमपीसी बैठक के नतीजों का ऐलान करते हुए बताया कि रेपो रे`,
+    content_hi: `आपने होम लोन, कार लोन या पर्सनल लोन लिया है, तो फिर शुक्रवार को आपके लिए झटका देने वाली खबर आई है और ये झटका रिजर्व बैंक ऑफ इंडिया ने दिया है. आरबीआई गवर्नर संजय मल्होत्रा ने दो दिवसीय एमपीसी बैठक के नतीजों का ऐलान करते हुए बताया कि रेपो रेट में 50 बेसिस पॉइंट की बढ़ोतरी की गई है और ये अब फीसदी हो गया है.
+
+इससे पहले अक्टूबर में ये 25 बीपीएस बढ़ाकर 5.50 फीसदी किया गया था और अब ये 6% हो गया है. और पढ़ेंअब 6% हो गया रेपो रेटRBI की मॉनेटरी पॉलिसी कमेटी (MPC) की बैठक बीते 2 दिसंबर को शुरू हुई थी और इसमें रेपो रेट से लेकर जीडीपी ग्रोथ तक तमाम मुद्दों पर चर्चा हुई और इसके नतीजों का ऐलान करते हुए रिजर्व बैंक गर्वनर ने रेपो रेट को बढ़ाकर 6% किए जाने का ऐलान किया.
+
+इसके पीछे उन्होंने महंगाई और ग्लोबल टेंशन को वजह बताया. बता दें कि अक्तूबर महीने में खुदरा महंगाई 6 फीसदी का स्तर पार कर गई और ये आरबीआई के तय दायरे से बाहर है.इसके साथ ही आरबीआई गवर्नर ने रेपो रेट हाइक की जानकारी देते हुए कहा कि मॉनेटरी पॉलिसी का रुख कैलिब्रेटेड टाइटनिंग पर कायम है और इसका मतलब है कि आगे भी केंद्रीय बैंक महंगाई को कंट्रोल करने और इकोनॉमी के मद्देनजर सख्त फैसले ले सकता है.
+
+Advertisement        महंगाई और GDP पर ये अनुमान रिजर्व बैंक ने रेपो रेट हाइक के साथ ही महंगाई से लेकर जीडीपी तक को लेकर अनुमान जाहिर किए. रिजर्व बैंक गवर्नर ने कहा कि ग्लोबल अनिश्चितता कायम है और इस बीच अल नीनो के चलते अगली तीन तिमाहियों तक हेडलाइन इन्फ्लेशन 6% बनी रह सकती है. इसके अलावा उन्होंने FY27 में रियल जीडीपी ग्रोथ अनुमान बढ़ाकर 7.5% कर दिया है.
+
+RBI ने FY28 के लिए पहली तिमाही में GDP ग्रोथ 7.2% रहने का अनुमान जताया है, तो वहीं दूसरी तिमाही में ये 7.3% रह सकती है. अर्थशास्त्रियों ने जता था यही अनुमानबता दें कि ब्लूमबर्ग सर्वे में 40 अर्थशास्त्रियों में से ज्यादातर इकोनॉमिस्ट अनुमान जाहिर कर रहे हैं कि महंगाई को कंट्रोल में करने के लिए केंद्रीय बैंक रेपो रेट में 25 बेसिस पॉइंट की बढ़ोतरी का अनुमान जताया था, तो वही इसमें शामिल 9 इकोनॉमिस्ट ने 50 बेसिस पॉइंट की बढ़ोतरी की आशंका जाहिर की थी और उनके अनुमान के मुताबिक ही केंद्रीय बैंक का फैसला सामने आया है.
+
+Repo Rate होता क्या है?रेपो दर (Repo Rate) वह ब्याज दर है, जिस पर आरबीआई शॉर्ट टर्म के लिए बैंकों को कर्ज देता है. इसी दर के आधार पर बैंक अपने ग्राहकों को दिए जाने वाले लोन की ब्याज दरें तय करते हैं. RBI MPC की तीन दिवसीय बैठक हर दो महीने में की जाती है. रेपो रेट में घट-बढ़ का सीधा असर लोन लेने वालों पर पड़ता है.इसके पीछे की वजह ये है कि अगर रेपो रेट बढ़ता है, तो बैंकों के लिए आरबीआई से कर्ज लेना महंगा हो जाता है.
+
+ऐसे में बैंकों की ओर से इसका बोझ ग्राहकों पर डालने की उम्मीद बढ़ जाती है या लोन महंगा कर देते हैं. वहीं, रेपो रेट घटने पर लोन सस्ते होते हैं और EMI का बोझ कम हो जाता है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/repo-rate-hike-50-bps-rbi-governor-sanjay-malhotra-announce-home-car-loan-emi-may-increase-tutc-dskc-2713796-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Repo Rate Hike: RBI ने 50BPS रेपो रेट बढ़ाया... अब बढ़ जाएगी आपके होम-कार लोन की EMI! - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 496,
+    title: `Apple retail stores face iPhone Duo parts shortages: Report`,
+    slug: `apple-retail-stores-face-iphone-duo-parts-shortages-report-2026`,
+    original_title: `Apple retail stores face iPhone Duo parts shortages: Report`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:26Z`,
+    updated_at: `2026-12-04T05:26:26Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/sci-tech/technology/apple-retail-stores-faceiphone-duo-parts-shortages-report/article71771739.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/apple-retail-stores-face-iphone-duo-parts-shortages-report-2026.jpg`,
+    image_alt: `Apple retail stores face iPhone Duo parts shortages: Report`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Apple retail stores are facing shortages of ​parts, including replacement screens, for ‌the new iPhone Duo, Bloomberg ​News reported on ⁠Wednesday, citing people with knowledge of the matter. Supplies of new devices ‌available for purchase,`,
+    content: `Apple retail stores are facing shortages of ​parts, including replacement screens, for ‌the new iPhone Duo, Bloomberg ​News reported on ⁠Wednesday, citing people with knowledge of the matter. Supplies of new devices ‌available for purchase, however, have improved, those people ‌said, according to ‌the ⁠report.
+
+Apple says a small number of iPhone Duo inner display impacted Apple says a small number of iPhone Duo inner display impacted iPhone Duo challenges Samsung’s foldables across the world, while competing with Google, Huawei, Vivo and Motorola in global market Apple says a small number of iPhone Duo inner display impacted storyline 1 Apple informed retail ⁠employees of the constraints in an internal memo this week, the ​report added.
+
+The company has been grappling with customer reports of cracked screens on its first ‌folding phone that hit ​stores around the world in late October, with ⁠a price tag of about $2,000, and sold out within ‌hours online. “A very small percentage” of iPhone Duo units had been returned for display issues, CEO John Ternus told Reuters ‌last month.
+
+iPhone Duo: A definitive foldable that aces its debut storyline 1 Apple was replacing the ​returned phones and was overall unable to meet demand, ⁠Ternus added, with no timeline ⁠for catching up. Apple did not immediately respond ‌to a Reuters request for comment.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sci-tech/technology/apple-retail-stores-faceiphone-duo-parts-shortages-report/article71771739.ece)`,
+    title_en: `Apple retail stores face iPhone Duo parts shortages: Report`,
+    summary_en: `Apple retail stores are facing shortages of ​parts, including replacement screens, for ‌the new iPhone Duo, Bloomberg ​News reported on ⁠Wednesday, citing people with knowledge of the matter. Supplies of new devices ‌available for purchase,`,
+    content_en: `Apple retail stores are facing shortages of ​parts, including replacement screens, for ‌the new iPhone Duo, Bloomberg ​News reported on ⁠Wednesday, citing people with knowledge of the matter. Supplies of new devices ‌available for purchase, however, have improved, those people ‌said, according to ‌the ⁠report.
+
+Apple says a small number of iPhone Duo inner display impacted Apple says a small number of iPhone Duo inner display impacted iPhone Duo challenges Samsung’s foldables across the world, while competing with Google, Huawei, Vivo and Motorola in global market Apple says a small number of iPhone Duo inner display impacted storyline 1 Apple informed retail ⁠employees of the constraints in an internal memo this week, the ​report added.
+
+The company has been grappling with customer reports of cracked screens on its first ‌folding phone that hit ​stores around the world in late October, with ⁠a price tag of about $2,000, and sold out within ‌hours online. “A very small percentage” of iPhone Duo units had been returned for display issues, CEO John Ternus told Reuters ‌last month.
+
+iPhone Duo: A definitive foldable that aces its debut storyline 1 Apple was replacing the ​returned phones and was overall unable to meet demand, ⁠Ternus added, with no timeline ⁠for catching up. Apple did not immediately respond ‌to a Reuters request for comment.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/sci-tech/technology/apple-retail-stores-faceiphone-duo-parts-shortages-report/article71771739.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Apple retail stores face iPhone Duo parts shortages: Report.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 497,
+    title: `₹10000 में सबसे बेस्ट फोन कौन सा है? कमाल हैं ये 4 ऑप्शन - AajTak`,
+    slug: `10000-4-aajtak-2026`,
+    original_title: `₹10000 में सबसे बेस्ट फोन कौन सा है? कमाल हैं ये 4 ऑप्शन - AajTak`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:29Z`,
+    updated_at: `2026-12-04T05:26:29Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/visualstories/technology/best-phone-under-10000-ttecr-288040-04-12-2026`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `/images/articles/10000-4-aajtak-2026.jpg`,
+    image_alt: `₹10000 में सबसे बेस्ट फोन कौन सा है? कमाल हैं ये 4 ऑप्शन - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `भारत में हाल ही में कई स्मार्टफोन ब्रांड ने अपने हैंडसेट की कीमत में इजाफा किया है. इसमें सैमसंग, ऐपल, मोटोरोला समेत कई नाम शामिल हैं.`,
+    content: `भारत में हाल ही में कई स्मार्टफोन ब्रांड ने अपने हैंडसेट की कीमत में इजाफा किया है. इसमें सैमसंग, ऐपल, मोटोरोला समेत कई नाम शामिल हैं.
+
+ऑनलाइन और ऑफलाइन मार्केट में ढेरों ऐसे स्मार्टफोन है, जिनकी कीमत 10 हजार रुपये से कम है. इसमें लावा, रेमडी समेत कई नाम शामिल हैं.
+
+मार्केट में Lava Bold N4 Lite का ऑप्शन शामिल है, जिसकी कीमत ऐमेजॉन इंडिया पर 8,299 रुपये है. इस फोन में 3GB RAM और 32GB इंटरनल स्टोरेज मिलती है.
+
+Lava Bold N4 Lite में  6.56-inch LCD स्क्रीन दिया है. इसमें Unisoc SC9863A ऑक्टाकोर चिपसेट के साथ 3GB RAM दी गई है. इसमें 5000mAh की बैटरी दी गई है.
+
+ऐमेजॉन इंडिया पर Itel Zeno 300 नाम का स्मार्टफोन है, जिसकी कीमत 9,399 रुपये है. इसमें 4GB RAM और 64GB इंटरनल स्टोरेज मिलती है.
+
+Itel Zeno 300 एक एंट्री लेवल स्मार्टफोन है,जिसमें 6.56 इंच का HD+IPS डिस्प्ले दिया है. इसमें Unisoc T7100 Octa-Core 4G चिपसेट और 6000mAh की बैटरी दी गई है.
+
+फ्लिपकार्ट पर Ai+ Pulse 1  हैंडसेट मौजूद है, जिसकी कीमत 9,999 रुपये है. इस कीमत में 4GB RAM और 64GB इंटरनल स्टोरेज मिलती है.
+
+Ai+ Pulse 1 में 6.74 इंच का HD+ डिस्प्ले दिया गया है. इसमें बैक पैनल पर 50 मेगापिक्सल का कैमरा दिया है. 5 मेगापिक्सल का फ्रंट कैमरा है. साथ ही 5000mAh की बैटरी दी है.
+
+BOLTT EVO की कीमत 10,999 रुपये है, जो फ्लिपकार्ट पर मौजूद है. इसमें 4GB RAM और 64GB इंटरनल स्टोरेज मिलेगी.
+
+BOLTT EVO में 6.79 इंच का HD+ डिस्प्ले दिया गया है. इसमें 13 मेगापिक्सल का रियर कैमरा और 5 मेगापिक्सल का फ्रंट कैमरा दिया गया है. साथ ही 5000mAh की बैटरी मिलती है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/visualstories/technology/best-phone-under-10000-ttecr-288040-04-12-2026)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `₹10000 में सबसे बेस्ट फोन कौन सा है? कमाल हैं ये 4 ऑप्शन - AajTak`,
+    summary_hi: `भारत में हाल ही में कई स्मार्टफोन ब्रांड ने अपने हैंडसेट की कीमत में इजाफा किया है. इसमें सैमसंग, ऐपल, मोटोरोला समेत कई नाम शामिल हैं.`,
+    content_hi: `भारत में हाल ही में कई स्मार्टफोन ब्रांड ने अपने हैंडसेट की कीमत में इजाफा किया है. इसमें सैमसंग, ऐपल, मोटोरोला समेत कई नाम शामिल हैं.
+
+ऑनलाइन और ऑफलाइन मार्केट में ढेरों ऐसे स्मार्टफोन है, जिनकी कीमत 10 हजार रुपये से कम है. इसमें लावा, रेमडी समेत कई नाम शामिल हैं.
+
+मार्केट में Lava Bold N4 Lite का ऑप्शन शामिल है, जिसकी कीमत ऐमेजॉन इंडिया पर 8,299 रुपये है. इस फोन में 3GB RAM और 32GB इंटरनल स्टोरेज मिलती है.
+
+Lava Bold N4 Lite में  6.56-inch LCD स्क्रीन दिया है. इसमें Unisoc SC9863A ऑक्टाकोर चिपसेट के साथ 3GB RAM दी गई है. इसमें 5000mAh की बैटरी दी गई है.
+
+ऐमेजॉन इंडिया पर Itel Zeno 300 नाम का स्मार्टफोन है, जिसकी कीमत 9,399 रुपये है. इसमें 4GB RAM और 64GB इंटरनल स्टोरेज मिलती है.
+
+Itel Zeno 300 एक एंट्री लेवल स्मार्टफोन है,जिसमें 6.56 इंच का HD+IPS डिस्प्ले दिया है. इसमें Unisoc T7100 Octa-Core 4G चिपसेट और 6000mAh की बैटरी दी गई है.
+
+फ्लिपकार्ट पर Ai+ Pulse 1  हैंडसेट मौजूद है, जिसकी कीमत 9,999 रुपये है. इस कीमत में 4GB RAM और 64GB इंटरनल स्टोरेज मिलती है.
+
+Ai+ Pulse 1 में 6.74 इंच का HD+ डिस्प्ले दिया गया है. इसमें बैक पैनल पर 50 मेगापिक्सल का कैमरा दिया है. 5 मेगापिक्सल का फ्रंट कैमरा है. साथ ही 5000mAh की बैटरी दी है.
+
+BOLTT EVO की कीमत 10,999 रुपये है, जो फ्लिपकार्ट पर मौजूद है. इसमें 4GB RAM और 64GB इंटरनल स्टोरेज मिलेगी.
+
+BOLTT EVO में 6.79 इंच का HD+ डिस्प्ले दिया गया है. इसमें 13 मेगापिक्सल का रियर कैमरा और 5 मेगापिक्सल का फ्रंट कैमरा दिया गया है. साथ ही 5000mAh की बैटरी मिलती है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/visualstories/technology/best-phone-under-10000-ttecr-288040-04-12-2026)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ₹10000 में सबसे बेस्ट फोन कौन सा है? कमाल हैं ये 4 ऑप्शन - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 498,
+    title: `Four killed in Russian attack on Kyiv shopping centre - Al Jazeera`,
+    slug: `four-killed-in-russian-attack-on-kyiv-shopping-centre-al-jazeera-2026`,
+    original_title: `Four killed in Russian attack on Kyiv shopping centre - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:31Z`,
+    updated_at: `2026-12-04T05:26:31Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/four-killed-in-russian-attack-on-kyiv-shopping-centre-al-jazeera-2026.webp`,
+    image_alt: `Four killed in Russian attack on Kyiv shopping centre - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Missile hits the roof of a shopping centre in Obolon, northern Kyiv, after days of deadly Russian attacks on the capital.`,
+    content: `Missile hits the roof of a shopping centre in Obolon, northern Kyiv, after days of deadly Russian attacks on the capital.
+
+At least four people have been killed in a Russian attack on a shopping centre in Kyiv, authorities said, amid two days of heavy attacks on the Ukrainian capital that have killed and injured dozens of people.
+
+A missile hit the roof of a shopping centre in Obolon, a district in northern Kyiv, damaging the building and setting it on fire, Mayor Vitali Klitschko said on Thursday.
+
+Twenty people were taken for treatment in the city’s hospitals, he added.
+
+The Kyiv City Military Administration said another civilian was killed and 11 others were wounded elsewhere in the capital.
+
+Ukraine’s Prime Minister Sergii Koretskyi said another person was killed in the southeastern city of Zaporizhzhia overnight.
+
+“Last night, Russia again targeted bridges, railways and energy infrastructure; civilian and critical infrastructure in seven regions came under attack,” he added.
+
+Russia has intensified aerial bombardment of Ukraine as winter sets in, launching repeated strikes on the country’s energy network.
+
+President Volodymyr Zelenskyy said repair work was under way after a Russian guided bomb hit a bridge across the Dnipro River in Zaporizhzhia.
+
+“Unfortunately, the Russians continue their campaign of Shahed strikes against Kyiv and our other cities,” Zelenskyy said on Telegram.
+
+“Throughout the day, they launch drones one after another, trying to disrupt life in cities and communities.”
+
+### Ukraine targets Russia with drones, shelling
+
+The Russian news agency TASS reports that one person was killed ⁠and two more ⁠were injured by a Ukrainian attack ‌on Russia’s southern Belgorod region on Thursday. Belgorod and ⁠its neighbouring ⁠regions ⁠regularly come under Ukrainian shelling.
+
+Russia’s Ministry of Defence said 918 Ukrainian drones were shot down overnight into Thursday across more than 20 of its regions and the annexed Crimean Peninsula.
+
+There were no reports of casualties, though officials in the city of Nizhnekamsk in the central region of Tatarstan said an industrial site had been hit.
+
+Ukraine has been striking Russia’s oil refineries for months, seeking to cut off a vital supply of funds. Its military said on Thursday its drones struck the Taneco oil refinery in Tatarstan overnight.
+
+The plant in Nizhnekamsk, more than 1,000km (621 miles) from the Ukrainian border, was hit for the seventh time since the war started in February 2022 and the fifth time this year, Ukraine’s Ministry of Defence said on Telegram.
+
+“This is one of the first refineries that Russia built from scratch after the collapse of the USSR. It can process up to 16 million tonnes of crude oil per year and produces, among other things, diesel and aviation fuel,” it said.
+
+Nearly five years into the war, US-led efforts to broker a peace deal remain deadlocked, even as Washington has moved to warm its ties with Moscow.
+
+US Secretary of State Marco Rubio warned on Wednesday that there was a growing risk the Russia-Ukraine war would spread, highlighting how missiles and drones had been landing in Poland and other countries.
+
+Overall, Russian strikes killed at least 24 people across Ukraine on Wednesday.
+
+Ukraine’s National Opera suspended operations after strikes damaged its building and killed a member of the orchestra.
+
+The company’s artistic director Anatoly Solovyanenko said Oleksandr Yosypovych Melnyk, 80, who had played the double bass in the orchestra since 1980, was killed and several other people were injured in the attack.
+
+Several diplomatic properties have also suffered light damage in the escalating Russian strikes, including the German embassy and the residence of the British ambassador this week.
+
+“This shows the duplicity with which Putin acts,” Germany’s Foreign Minister Johann Wadephul said.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre)`,
+    title_en: `Four killed in Russian attack on Kyiv shopping centre - Al Jazeera`,
+    summary_en: `Missile hits the roof of a shopping centre in Obolon, northern Kyiv, after days of deadly Russian attacks on the capital.`,
+    content_en: `Missile hits the roof of a shopping centre in Obolon, northern Kyiv, after days of deadly Russian attacks on the capital.
+
+At least four people have been killed in a Russian attack on a shopping centre in Kyiv, authorities said, amid two days of heavy attacks on the Ukrainian capital that have killed and injured dozens of people.
+
+A missile hit the roof of a shopping centre in Obolon, a district in northern Kyiv, damaging the building and setting it on fire, Mayor Vitali Klitschko said on Thursday.
+
+Twenty people were taken for treatment in the city’s hospitals, he added.
+
+The Kyiv City Military Administration said another civilian was killed and 11 others were wounded elsewhere in the capital.
+
+Ukraine’s Prime Minister Sergii Koretskyi said another person was killed in the southeastern city of Zaporizhzhia overnight.
+
+“Last night, Russia again targeted bridges, railways and energy infrastructure; civilian and critical infrastructure in seven regions came under attack,” he added.
+
+Russia has intensified aerial bombardment of Ukraine as winter sets in, launching repeated strikes on the country’s energy network.
+
+President Volodymyr Zelenskyy said repair work was under way after a Russian guided bomb hit a bridge across the Dnipro River in Zaporizhzhia.
+
+“Unfortunately, the Russians continue their campaign of Shahed strikes against Kyiv and our other cities,” Zelenskyy said on Telegram.
+
+“Throughout the day, they launch drones one after another, trying to disrupt life in cities and communities.”
+
+### Ukraine targets Russia with drones, shelling
+
+The Russian news agency TASS reports that one person was killed ⁠and two more ⁠were injured by a Ukrainian attack ‌on Russia’s southern Belgorod region on Thursday. Belgorod and ⁠its neighbouring ⁠regions ⁠regularly come under Ukrainian shelling.
+
+Russia’s Ministry of Defence said 918 Ukrainian drones were shot down overnight into Thursday across more than 20 of its regions and the annexed Crimean Peninsula.
+
+There were no reports of casualties, though officials in the city of Nizhnekamsk in the central region of Tatarstan said an industrial site had been hit.
+
+Ukraine has been striking Russia’s oil refineries for months, seeking to cut off a vital supply of funds. Its military said on Thursday its drones struck the Taneco oil refinery in Tatarstan overnight.
+
+The plant in Nizhnekamsk, more than 1,000km (621 miles) from the Ukrainian border, was hit for the seventh time since the war started in February 2022 and the fifth time this year, Ukraine’s Ministry of Defence said on Telegram.
+
+“This is one of the first refineries that Russia built from scratch after the collapse of the USSR. It can process up to 16 million tonnes of crude oil per year and produces, among other things, diesel and aviation fuel,” it said.
+
+Nearly five years into the war, US-led efforts to broker a peace deal remain deadlocked, even as Washington has moved to warm its ties with Moscow.
+
+US Secretary of State Marco Rubio warned on Wednesday that there was a growing risk the Russia-Ukraine war would spread, highlighting how missiles and drones had been landing in Poland and other countries.
+
+Overall, Russian strikes killed at least 24 people across Ukraine on Wednesday.
+
+Ukraine’s National Opera suspended operations after strikes damaged its building and killed a member of the orchestra.
+
+The company’s artistic director Anatoly Solovyanenko said Oleksandr Yosypovych Melnyk, 80, who had played the double bass in the orchestra since 1980, was killed and several other people were injured in the attack.
+
+Several diplomatic properties have also suffered light damage in the escalating Russian strikes, including the German embassy and the residence of the British ambassador this week.
+
+“This shows the duplicity with which Putin acts,” Germany’s Foreign Minister Johann Wadephul said.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Four killed in Russian attack on Kyiv shopping centre - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 499,
+    title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    slug: `world-breaking-report-42541-499-2026`,
+    original_title: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:33Z`,
+    updated_at: `2026-12-04T05:26:33Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqy0e7erl4xzo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-42541-499-2026.jpg`,
+    image_alt: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी`,
+    summary_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.`,
+    content_hi: `यूक्रेन के अधिकारियों ने बताया है कि रूस के ड्रोन हमलों में कीएव स्थित जर्मन दूतावास को नुकसान पहुंचा है. इन हमलों में यूक्रेन भर में कम से कम 25 लोगों की मौत हुई है.
+
+यूक्रेन की राजधानी में कम से कम 10 लोग मारे गए और कई घायल हुए हैं. राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने इसे 'पूरी तरह से जानबूझकर किया गया, बेशर्म और घिनौना रूसी आतंक' बताया है.
+
+कीएव के सेंटर में मौजूद यूक्रेन के नेशनल ओपेरा हाउस के बाहरी हिस्से को नुकसान पहुँचा. मरने वालों में इसके ऑर्केस्ट्रा का एक सदस्य भी शामिल था. जर्मनी ने बताया कि दूतावास के बाहरी हिस्से को नुकसान पहुँचा है, लेकिन कोई घायल नहीं हुआ.
+
+अधिकारियों ने बताया कि बुधवार को यूक्रेन के दूसरे सबसे बड़े शहर खारकीएव में मुख्य बस टर्मिनल पर रूस के हमले में छह लोगों की मौत हो गई और 34 लोग घायल हो गए.
+
+यूक्रेन के दक्षिणी ज़ापोरिजिया इलाके में रूसी हमलों के बाद चार लोगों की मौत की ख़बर मिली है, और दक्षिण में ही मौजूद ओडेसा इलाके में तीन और लोगों की मौत हुई है.
+
+मध्य पोल्टावा इलाके में एक पेट्रोल स्टेशन पर रूसी ड्रोन हमले में एक व्यक्ति की मौत हो गई, और डोनेत्स्क इलाके के पूर्वी शहर स्लोव्यांस्क में एक और मौत की ख़बर मिली.
+
+यूक्रेन के गृह मंत्री इवान व्यहिव्स्की ने बताया कि पूरे देश में 90 से ज़्यादा लोग घायल हुए हैं. यूक्रेन की सरकारी आपातकालीन सेवा डीएसएनएस के अनुसार, इनमें से 50 लोग कीएव में हुए हमलों में घायल हुए.
+
+रूसी राष्ट्रपति व्लादिमीर पुतिन ने फ़रवरी 2022 में यूक्रेन पर बड़े पैमाने पर हमला किया था और वह अब तक यूक्रेन और उसके यूरोपीय सहयोगियों के युद्धविराम के सभी प्रस्तावों को ख़ारिज करते रहे हैं.
+
+### यूक्रेन जंग दूसरे देशों में फैलने की आशंका- रुबियो
+
+बुधवार को अमेरिकी विदेश मंत्री मार्को रुबियो ने चेतावनी दी कि यूक्रेन के ख़िलाफ़ रूस के युद्ध के अन्य जगहों पर भी फैलने का ख़तरा है, क्योंकि ड्रोन का इस्तेमाल बढ़ रहा है और उन देशों पर भी हमले हो रहे हैं जो लड़ाई में सीधे तौर पर शामिल नहीं हैं.
+
+ब्रसेल्स में नेटो के विदेश मंत्रियों की बैठक से पहले रुबियो ने कहा, "अभी जो जंग चल रही है, उससे भी बुरी बात यह होगी कि यह दूसरे देशों में भी फैल जाए."
+
+रूस और यूक्रेन, दोनों की तरफ़ से दागे गए ड्रोन अक्सर पड़ोसी देशों की सीमा में चले जाते हैं, जिससे हवाई हमले के अलर्ट और अनजाने में तनाव बढ़ने की चेतावनी जैसे हालात पैदा हुए हैं.
+
+लेकिन हाल के हफ़्तों में ऐसी घटनाओं में बढ़ोतरी देखने को मिली है.
+
+पोलैंड में रूसी मिसाइलें गिरी हैं, डेनमार्क में रूस की तरफ़ से तोड़-फोड़ की कार्रवाई की चेतावनी मिली है और यूक्रेनी ड्रोनों ने लीबिया के तट और फ़िनलैंड की खाड़ी में रूसी टैंकरों को निशाना बनाया है.
+
+### क्रिसमस शो के रिहर्सल के दौरान हमला
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+कीएव के मेयर विटाली क्लिट्स्को ने कहा कि शहर के बीचों-बीच ड्रोन का मलबा गिरने से कारें जल गईं.
+
+यूक्रेनी नेशनल ओपेरा के ऑर्केस्ट्रा के 80 साल के एक सदस्य की मौत हो गई और कुछ अन्य लोग घायल हो गए, जिसके बाद अधिकारियों ने ग्रुप की गतिविधियों को रोक दिया.
+
+यूक्रेन के नेशनल ओपेरा और बैले के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने फ़ेसबुक पर कहा, "आज हुए हमले में हमारे कई सालों के शानदार साथी और यूक्रेन के सम्मानित कलाकार ओलेक्सांद्र इओसिपोविच मेलनिक की मौत हो गई और कई साथी घायल हो गए."
+
+नेशनल ओपेरा की वेबसाइट के अनुसार, मेल्निक 1980 से ऑर्केस्ट्रा में डबल बास बजा रहे थे.
+
+ऑनलाइन पोस्ट की गई तस्वीरों में दिखा कि हमले से 1901 में बने शानदार ओपेरा हाउस की खिड़कियाँ, बाहरी हिस्से और फ़र्नीचर क्षतिग्रस्त हो गए.
+
+यूक्रेन के नेशनल ओपेरा हाउस में कम्युनिकेशन्स का काम करने वाली बोहदाना मिशकोव्स्का ने बताया कि जब थिएटर के कर्मचारी क्रिसमस शो की रिहर्सल कर रहे थे, तब रूसी हमला हुआ.
+
+उन्होंने बीबीसी को बताया, "हमने धमाकों की आवाज़ें सुनीं जो हमारे करीब आ रही थीं, और हर कोई एक-दूसरे की ओर देखने लगा. प्लास्टर गिरने लगा और कलाकारों को खिड़कियाँ टूटने की आवाज़ सुनाई दी. लोग चीखने-चिल्लाने और भागने लगे. तुरंत ही धुआँ अंदर आ गया, खिड़कियाँ टूटकर बिखर गईं और स्टेज धुएँ से भर गया."
+
+बैले डांसर आंद्रे फिलोनेट्स ने बीबीसी को बताया कि जब रूसी ड्रोन ने हमला किया, तब वह और उनके साथी ओपेरा हाउस में रिहर्सल कर रहे थे.
+
+उन्होंने कहा, "मैं 'स्नो व्हाइट' की रिहर्सल कर रहा था, जिसका प्रीमियर इस शनिवार को होना था. अफ़सोस की बात है कि अब ऐसा नहीं हो पाएगा क्योंकि सभी परफ़ॉर्मेंस रोक दी गई हैं, और हमें नहीं पता कि यह कब तक चलेगा."
+
+"हम बहुत किस्मत वाले थे कि हमें कोई चोट नहीं आई. हर तरफ़ टूटे हुए काँच बिखरे पड़े थे और ज़ोरदार झटके से दीवारें सचमुच हिल गई थीं."
+
+ओपेरा हाउस के आर्टिस्टिक डायरेक्टर अनातोली सोलोव्यानेंको ने बताया कि इस हमले में उनके जाने-माने और लंबे समय से साथ काम कर रहे साथी ओलेक्सांद्र मेलनिक की मौत हो गई.
+
+टैक्सी ड्राइवर दिमित्रो ग्रिगोरिएव ने बीबीसी को बताया कि जब ओपेरा हाउस के पास उनकी गाड़ी में एक यात्री बैठा था, तो ठीक उनके पीछे 20 मीटर की दूरी पर एक धमाका हुआ, जिससे उनकी कार को नुकसान पहुँचा.
+
+ग्रिगोरिएव ने कहा कि ज़िंदा बच जाने के कारण वह खुद को बहुत क़िस्मत वाला मानते हैं.
+
+यूक्रेन के बाहर ब्रसेल्स में, यूक्रेन के विदेश मंत्री आंद्री सिबिहा ने कहा कि उन्होंने अपने जर्मन समकक्ष जोहान वाडेफ़ुल से मुलाक़ात की. उन्होंने जर्मन दूतावास को नुकसान पहुंचाने वाले रूसी हमले को 'राज्य प्रायोजित आतंकवाद और डराने-धमकाने की जानबूझकर की गई कार्रवाई' बताया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqy0e7erl4xzo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक यूक्रेनः जर्मन दूतावास पर ड्रोन हमला, पूरे देश में 25 लोगों की मौत, रुबियो ने दी ये चेतावनी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 500,
+    title: `Mulder, Bracewell among 41 new additions to IPL 2027 auction list - Cricbuzz`,
+    slug: `mulder-bracewell-among-41-new-additions-to-ipl-2027-auction-list-cricb-2026`,
+    original_title: `Mulder, Bracewell among 41 new additions to IPL 2027 auction list - Cricbuzz`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:41Z`,
+    updated_at: `2026-12-04T05:26:41Z`,
+    source_name: `Cricbuzz`,
+    source_url: `https://www.cricbuzz.com/cricket-news/141156/wiaan-mulder-michael-bracewell-and-32-indians-added-to-ipl-2027-auction-list-cricbuzzcom`,
+    source_courtesy: `Source: Cricbuzz`,
+    image_url: `/images/articles/mulder-bracewell-among-41-new-additions-to-ipl-2027-auction-list-cricb-2026.webp`,
+    image_alt: `Mulder, Bracewell among 41 new additions to IPL 2027 auction list - Cricbuzz`,
+    image_courtesy: `Image: Cricbuzz (External Source Attribution)`,
+    image_photographer: `Cricbuzz`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `The Board of Control for Cricket in India (BCCI) has trimmed the initial <a href="/cricket-news/141155/stokes-among-282-players-in-ipl-auction-pool-no-bangladesh-players-shortlisted" class="text-cbTextLink">IPL auction register of 1,220 pla`,
+    content: `The Board of Control for Cricket in India (BCCI) has trimmed the initial <a href="/cricket-news/141155/stokes-among-282-players-in-ipl-auction-pool-no-bangladesh-players-shortlisted" class="text-cbTextLink">IPL auction register of 1,220 players to 282</a>. More significantly, the final pool includes 41 additional names recommended by the franchises, none of whom figured in the original register.
+
+The revised list also excludes Bangladeshi players, 12 of whom were part of the initial pool. England's Dan Lawrence and Richard Gleeson, New Zealand's Michael Bracewell, South Africa’s Wiaan Mulder, the No.2 ranked ICC Test all-rounder, alongside Jason Smith and Nqobani Mokoena, Afghanistan's Arab Gul, and Sri Lanka's Dunith Wellalage and Sineth Jayawardena are among the additional names included in the final register.
+
+The revised pool also features 32 Indian players, including Atharva Ankolekar, Danish Malewar and Maxwell Swaminathan. Among the new entrants, Lawrence, Bracewell and Mulder have opted for the highest base price of Rs 2 crore. As announced before, the auction will be held on December 16 at the ITC Grand, Goa.
+
+As per the BCCI communique, the auction will start at 11am. The timing is significant enough considering that India will play an ODI, against Sri Lanka, the same day in Bengaluru and the early start cuts down the overlapping time between the match and auction proceedings. Normally mini-auctions start post lunch – the last auction in Abu Dhabi started at 2.30pm IST and prior to that in Jeddah, the mega auction commenced at 3.30pm IST.
+
+“The list of 282 players includes the additional 41 players that were requested by Franchises who have now submitted signed Auction Agreements,” the BCCI said in a note sent to the franchises on Thursday (December 3) evening. “The player auction will commence with a full round of Capped players by specialism – Batter, All-rounders, Wicket Keeper/Batter, Fast Bowlers and Spin Bowlers followed by a full specialism round of Uncapped players.” <b>Accelerated process</b> The BCCI has also laid out the auction procedure and informed the franchises that the accelerated process will start.
+
+“For your planning purposes please note, subject to timings it is envisaged that the accelerated process will start after player No 87. “The first accelerated process will cover all the players from 88-282. Once these players (88-282) have been presented, franchises will be requested to submit the names of players (unpresented/unsold) from all those on the full list of 282 for further accelerated presentation,” the BCCI note says.
+
+<b>Names added to the IPL 2027 auction list</b> <b>Afghanistan: </b>Arab Gul <b>England:</b> Dan Lawrence, Richard Gleeson <b>India: </b>Rohit Kumar, Irfan ul-Haq, Pavan Shankar, Aniket Rahal, Jitender Pal, Ajay Yadav, Siddhant Bansal, Aditya Raval, Atif Mushtaq, Manit Jasrotia, Shubham Khajuria, Sunil Kumar, Jikku Bright, Arbind Rai, Atharva Ankolekar, Harsh Tanna, Maxwell Swaminathan, Sairaj Patil, Sumeir Zaveri, Aryan Pandey, Mayur Patel, Parth Choudhary, Parush Mandal, Jassinder Singh, Madhav Singh Pathania, Tejpreet Singh, Anirudh Singh, Sachin Yadav, Rituraj Sharma, Vishal Nishad, Danish Malewar, Gurdeep Singh Sodhi <b>New Zealand: </b>Michael Bracewell <b>South Africa: </b>Jason Smith, Nqobani Mokoena, Wiaan Mulder <b>Sri Lanka:</b> Dunith Wellalage, Sineth Jayawardena
+
+---
+
+**Original Source:** [Cricbuzz](https://www.cricbuzz.com/cricket-news/141156/wiaan-mulder-michael-bracewell-and-32-indians-added-to-ipl-2027-auction-list-cricbuzzcom)`,
+    title_en: `Mulder, Bracewell among 41 new additions to IPL 2027 auction list - Cricbuzz`,
+    summary_en: `The Board of Control for Cricket in India (BCCI) has trimmed the initial <a href="/cricket-news/141155/stokes-among-282-players-in-ipl-auction-pool-no-bangladesh-players-shortlisted" class="text-cbTextLink">IPL auction register of 1,220 pla`,
+    content_en: `The Board of Control for Cricket in India (BCCI) has trimmed the initial <a href="/cricket-news/141155/stokes-among-282-players-in-ipl-auction-pool-no-bangladesh-players-shortlisted" class="text-cbTextLink">IPL auction register of 1,220 players to 282</a>. More significantly, the final pool includes 41 additional names recommended by the franchises, none of whom figured in the original register.
+
+The revised list also excludes Bangladeshi players, 12 of whom were part of the initial pool. England's Dan Lawrence and Richard Gleeson, New Zealand's Michael Bracewell, South Africa’s Wiaan Mulder, the No.2 ranked ICC Test all-rounder, alongside Jason Smith and Nqobani Mokoena, Afghanistan's Arab Gul, and Sri Lanka's Dunith Wellalage and Sineth Jayawardena are among the additional names included in the final register.
+
+The revised pool also features 32 Indian players, including Atharva Ankolekar, Danish Malewar and Maxwell Swaminathan. Among the new entrants, Lawrence, Bracewell and Mulder have opted for the highest base price of Rs 2 crore. As announced before, the auction will be held on December 16 at the ITC Grand, Goa.
+
+As per the BCCI communique, the auction will start at 11am. The timing is significant enough considering that India will play an ODI, against Sri Lanka, the same day in Bengaluru and the early start cuts down the overlapping time between the match and auction proceedings. Normally mini-auctions start post lunch – the last auction in Abu Dhabi started at 2.30pm IST and prior to that in Jeddah, the mega auction commenced at 3.30pm IST.
+
+“The list of 282 players includes the additional 41 players that were requested by Franchises who have now submitted signed Auction Agreements,” the BCCI said in a note sent to the franchises on Thursday (December 3) evening. “The player auction will commence with a full round of Capped players by specialism – Batter, All-rounders, Wicket Keeper/Batter, Fast Bowlers and Spin Bowlers followed by a full specialism round of Uncapped players.” <b>Accelerated process</b> The BCCI has also laid out the auction procedure and informed the franchises that the accelerated process will start.
+
+“For your planning purposes please note, subject to timings it is envisaged that the accelerated process will start after player No 87. “The first accelerated process will cover all the players from 88-282. Once these players (88-282) have been presented, franchises will be requested to submit the names of players (unpresented/unsold) from all those on the full list of 282 for further accelerated presentation,” the BCCI note says.
+
+<b>Names added to the IPL 2027 auction list</b> <b>Afghanistan: </b>Arab Gul <b>England:</b> Dan Lawrence, Richard Gleeson <b>India: </b>Rohit Kumar, Irfan ul-Haq, Pavan Shankar, Aniket Rahal, Jitender Pal, Ajay Yadav, Siddhant Bansal, Aditya Raval, Atif Mushtaq, Manit Jasrotia, Shubham Khajuria, Sunil Kumar, Jikku Bright, Arbind Rai, Atharva Ankolekar, Harsh Tanna, Maxwell Swaminathan, Sairaj Patil, Sumeir Zaveri, Aryan Pandey, Mayur Patel, Parth Choudhary, Parush Mandal, Jassinder Singh, Madhav Singh Pathania, Tejpreet Singh, Anirudh Singh, Sachin Yadav, Rituraj Sharma, Vishal Nishad, Danish Malewar, Gurdeep Singh Sodhi <b>New Zealand: </b>Michael Bracewell <b>South Africa: </b>Jason Smith, Nqobani Mokoena, Wiaan Mulder <b>Sri Lanka:</b> Dunith Wellalage, Sineth Jayawardena
+
+---
+
+**Original Source:** [Cricbuzz](https://www.cricbuzz.com/cricket-news/141156/wiaan-mulder-michael-bracewell-and-32-indians-added-to-ipl-2027-auction-list-cricbuzzcom)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Cricbuzz.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Mulder, Bracewell among 41 new additions to IPL 2027 auction list - Cricbuzz.`,
+    primary_source: `Cricbuzz`,
+  },
+  {
+    id: 501,
+    title: `श्रीलंका के ख‍िलाफ वनडे-T20 सीरीज के लिए टीम इंडिया का ऐलान आज, सिराज-मयंक-कुलदीप पर सस्पेंस... बुमराह करेंगे रेस्ट, इनकी जगह पक्की - AajTak`,
+    slug: `t20-aajtak-2026`,
+    original_title: `श्रीलंका के ख‍िलाफ वनडे-T20 सीरीज के लिए टीम इंडिया का ऐलान आज, सिराज-मयंक-कुलदीप पर सस्पेंस... बुमराह करेंगे रेस्ट, इनकी जगह पक्की - AajTak`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:45Z`,
+    updated_at: `2026-12-04T05:26:45Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/sports/cricket/story/india-squad-sri-lanka-series-siraj-mayank-bumrah-kuldeep-kohli-rohit-gambhir-tspok-dskc-2713398-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b115c08da00a-india-squad-for-sri-lanka-series-030943623.jpg`,
+    image_alt: `श्रीलंका के ख‍िलाफ वनडे-T20 सीरीज के लिए टीम इंडिया का ऐलान आज, सिराज-मयंक-कुलदीप पर सस्पेंस... बुमराह करेंगे रेस्ट, इनकी जगह पक्की - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय क्रिकेट टीम को इस साल के आखिरी असाइनमेंट के लिए शुक्रवार को चुना जाएगा. श्रीलंका के खिलाफ घरेलू वनडे और टी20 सीरीज के लिए चयन समिति मुंबई में बैठक करेगी. इस चयन में सबसे ज्यादा चर्चा तेज गेंदबाज मोहम्मद सिराज को लेकर है. वहीं, मयंक य`,
+    content: `भारतीय क्रिकेट टीम को इस साल के आखिरी असाइनमेंट के लिए शुक्रवार को चुना जाएगा. श्रीलंका के खिलाफ घरेलू वनडे और टी20 सीरीज के लिए चयन समिति मुंबई में बैठक करेगी. इस चयन में सबसे ज्यादा चर्चा तेज गेंदबाज मोहम्मद सिराज को लेकर है. वहीं, मयंक यादव का सीरीज से बाहर होना लगभग तय माना जा रहा है.
+
+और पढ़ेंभारत और श्रीलंका के बीच तीन वनडे और तीन टी20 इंटरनेशनल मुकाबले खेले जाएंगे. वनडे सीरीज का आगाज 13 दिसंबर को विशाखापत्तनम में होगा. दूसरा मुकाबला 16 दिसंबर को बेंगलुरु और तीसरा मैच 19 दिसंबर को अहमदाबाद में खेला जाएगा.इसके बाद टी20 सीरीज की शुरुआत होगी. पहला मुकाबला 22 दिसंबर को राजकोट, दूसरा 24 दिसंबर को कटक और तीसरा टी20 27 दिसंबर को पुणे में खेला जाएगा.सिराज की टीम में जगह पर रहेगी नजरमोहम्मद सिराज को न्यूजीलैंड दौरे पर सिर्फ एक वनडे खेलने का मौका मिला था.
+
+इसके बाद दो टेस्ट मैचों की टीम से बाहर रखे जाने पर हेड कोच गौतम गंभीर और टीम मैनेजमेंट की काफी आलोचना हुई थी. सिराज के समर्थन में कई पूर्व क्रिकेटर भी सामने आए थे.हालांकि, न्यूजीलैंड में टीम मैनेजमेंट ने सिराज को टीम कॉम्ब‍िनेशन के लिहाज से फिट नहीं माना था, लेकिन इसके पीछे कोई स्पष्ट वजह नहीं बताई गई.
+
+उनकी गैरमौजूदगी में भारत ने वनडे सीरीज के दौरान गुरनूर बरार और आकिब नबी को मौका दिया. Advertisement        गुरनूर ने चार वनडे में नौ विकेट लिए और वह सीरीज में संयुक्त रूप से सबसे ज्यादा विकेट लेने वाले गेंदबाज रहे. उन्होंने एक मैच में 4/30 का प्रदर्शन भी किया. वहीं, औकिब नबी ने पांचों मुकाबले खेले और पांच विकेट अपने नाम किए.
+
+भारत ने यह सीरीज 3-1 से जीती थी.मयंक यादव होंगे बाहर, प्रिंस यादव को मौका?टी20 सीरीज में प्रिंस यादव और मयंक यादव को मौका मिलने की चर्चा थी, लेकिन मयंक श्रीलंका के खिलाफ आगामी वनडे और टी20 सीरीज से बाहर हो सकते हैं. ऐसे में प्रिंस यादव के लिए टीम में जगह बनाने का मौका हो सकता है.वहीं, सेलेक्टर्स की नजर हर्षित राणा की फिटनेस पर भी रहेगी.
+
+वह हाल ही में एशिया कप राइजिंग स्टार्स टूर्नामेंट में इंडिया ए की ओर से खेले थे. इस टूर्नामेंट में टीम का प्रदर्शन निराशाजनक रहा था.यह भी पढ़ें: IND vs SL: भारत से भिड़ने के लिए श्रीलंका टीम का ऐलान, वनडे और T20 दोनों में कुसल मेंडिस संभालेंगे कमानकुलदीप यादव की हो सकती है वापसीवनडे टीम में कुलदीप यादव की जगह को लेकर भी फैसला अहम होगा.
+
+न्यूजीलैंड के खिलाफ पांच मैचों की वनडे सीरीज में उन्हें सिर्फ चौथे मुकाबले में खेलने का मौका मिला था. बाद में उनकी जगह गुरनूर बरार को टीम में शामिल किया गया था. दो टेस्ट मैचों की सीरीज से पहले कुलदीप को टीम से रिलीज भी कर दिया गया था. Advertisement        हालांकि, वेस्टइंडीज के खिलाफ घरेलू वनडे सीरीज में कुलदीप ने शानदार प्रदर्शन किया था.
+
+उन्होंने तीन मैचों में सात विकेट लेकर गेंदबाजों की ल‍िस्ट में टॉप पोजीशन हास‍िल की थी. ऐसे में श्रीलंका के खिलाफ घरेलू परिस्थितियों में उनकी उपयोगिता को देखते हुए वापसी की संभावना बन सकती है.दूसरी ओर, वेस्टइंडीज के खिलाफ गुरनूर बरार का प्रदर्शन अच्छा नहीं रहा था. उन्होंने तीन मैचों में करीब आठ रन प्रति ओवर की दर से रन खर्च किए और सिर्फ तीन विकेट लिए.
+
+सेलेक्टर्स उनके इस प्रदर्शन को भी ध्यान में रख सकते हैं.बुमराह को मिल सकता है आरामतेज गेंदबाज जसप्रीत बुमराह को श्रीलंका के खिलाफ वनडे और टी20 सीरीज से आराम दिया जा सकता है. वह न्यूजीलैंड दौरे पर सिर्फ टेस्ट मैच खेले थे, लेकिन ऑस्ट्रेलिया के खिलाफ पांच मैचों की बॉर्डर-गावस्कर ट्रॉफी शुरू होने में अब एक महीने से थोड़ा ज्यादा समय बचा है.
+
+इस अहम टेस्ट सीरीज में बुमराह की भूमिका काफी महत्वपूर्ण होगी. ऐसे में उनके वर्कलोड को ध्यान में रखते हुए चयनकर्ता उन्हें आराम दे सकते हैं.रोहित-कोहली की जगह पर खतरा नहींभारतीय बल्लेबाजी क्रम में बड़े बदलाव की संभावना नहीं है. विराट कोहली और रोहित शर्मा को न्यूजीलैंड दौरे पर खराब प्रदर्शन के बावजूद टीम में बरकरार रखा जा सकता है.
+
+Advertisement        रोहित ने न्यूजीलैंड दौरे पर चार पारियों में सिर्फ 30 रन बनाए थे. वहीं, विराट कोहली के बल्ले से चार मैचों में 86 रन निकले. उनका सर्वोच्च स्कोर 74 रन रहा था. दोनों अनुभवी बल्लेबाज श्रीलंका के खिलाफ परिचित प्रतिद्वंद्वी के सामने बड़ी पारियां खेलकर फॉर्म में लौटना चाहेंगे.भारत-श्रीलंका वनडे सीरीज का शेड्यूलपहला वनडे: 13 दिसंबर 2026, रविवार, दोपहर 2:00 बजे, विशाखापत्तनम.दूसरा वनडे: 16 दिसंबर 2026, बुधवार, दोपहर 2:00 बजे, बेंगलुरु.तीसरा वनडे: 19 दिसंबर 2026, शनिवार, दोपहर 2:00 बजे, अहमदाबाद.भारत-श्रीलंका टी20 सीरीज का शेड्यूलपहला टी20: 22 दिसंबर 2026, मंगलवार, शाम 7:00 बजे, राजकोट.दूसरा टी20: 24 दिसंबर 2026, गुरुवार, शाम 7:00 बजे, कटक.तीसरा टी20: 27 दिसंबर 2026, रविवार, शाम 7:00 बजे, पुणे.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/india-squad-sri-lanka-series-siraj-mayank-bumrah-kuldeep-kohli-rohit-gambhir-tspok-dskc-2713398-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `श्रीलंका के ख‍िलाफ वनडे-T20 सीरीज के लिए टीम इंडिया का ऐलान आज, सिराज-मयंक-कुलदीप पर सस्पेंस... बुमराह करेंगे रेस्ट, इनकी जगह पक्की - AajTak`,
+    summary_hi: `भारतीय क्रिकेट टीम को इस साल के आखिरी असाइनमेंट के लिए शुक्रवार को चुना जाएगा. श्रीलंका के खिलाफ घरेलू वनडे और टी20 सीरीज के लिए चयन समिति मुंबई में बैठक करेगी. इस चयन में सबसे ज्यादा चर्चा तेज गेंदबाज मोहम्मद सिराज को लेकर है. वहीं, मयंक य`,
+    content_hi: `भारतीय क्रिकेट टीम को इस साल के आखिरी असाइनमेंट के लिए शुक्रवार को चुना जाएगा. श्रीलंका के खिलाफ घरेलू वनडे और टी20 सीरीज के लिए चयन समिति मुंबई में बैठक करेगी. इस चयन में सबसे ज्यादा चर्चा तेज गेंदबाज मोहम्मद सिराज को लेकर है. वहीं, मयंक यादव का सीरीज से बाहर होना लगभग तय माना जा रहा है.
+
+और पढ़ेंभारत और श्रीलंका के बीच तीन वनडे और तीन टी20 इंटरनेशनल मुकाबले खेले जाएंगे. वनडे सीरीज का आगाज 13 दिसंबर को विशाखापत्तनम में होगा. दूसरा मुकाबला 16 दिसंबर को बेंगलुरु और तीसरा मैच 19 दिसंबर को अहमदाबाद में खेला जाएगा.इसके बाद टी20 सीरीज की शुरुआत होगी. पहला मुकाबला 22 दिसंबर को राजकोट, दूसरा 24 दिसंबर को कटक और तीसरा टी20 27 दिसंबर को पुणे में खेला जाएगा.सिराज की टीम में जगह पर रहेगी नजरमोहम्मद सिराज को न्यूजीलैंड दौरे पर सिर्फ एक वनडे खेलने का मौका मिला था.
+
+इसके बाद दो टेस्ट मैचों की टीम से बाहर रखे जाने पर हेड कोच गौतम गंभीर और टीम मैनेजमेंट की काफी आलोचना हुई थी. सिराज के समर्थन में कई पूर्व क्रिकेटर भी सामने आए थे.हालांकि, न्यूजीलैंड में टीम मैनेजमेंट ने सिराज को टीम कॉम्ब‍िनेशन के लिहाज से फिट नहीं माना था, लेकिन इसके पीछे कोई स्पष्ट वजह नहीं बताई गई.
+
+उनकी गैरमौजूदगी में भारत ने वनडे सीरीज के दौरान गुरनूर बरार और आकिब नबी को मौका दिया. Advertisement        गुरनूर ने चार वनडे में नौ विकेट लिए और वह सीरीज में संयुक्त रूप से सबसे ज्यादा विकेट लेने वाले गेंदबाज रहे. उन्होंने एक मैच में 4/30 का प्रदर्शन भी किया. वहीं, औकिब नबी ने पांचों मुकाबले खेले और पांच विकेट अपने नाम किए.
+
+भारत ने यह सीरीज 3-1 से जीती थी.मयंक यादव होंगे बाहर, प्रिंस यादव को मौका?टी20 सीरीज में प्रिंस यादव और मयंक यादव को मौका मिलने की चर्चा थी, लेकिन मयंक श्रीलंका के खिलाफ आगामी वनडे और टी20 सीरीज से बाहर हो सकते हैं. ऐसे में प्रिंस यादव के लिए टीम में जगह बनाने का मौका हो सकता है.वहीं, सेलेक्टर्स की नजर हर्षित राणा की फिटनेस पर भी रहेगी.
+
+वह हाल ही में एशिया कप राइजिंग स्टार्स टूर्नामेंट में इंडिया ए की ओर से खेले थे. इस टूर्नामेंट में टीम का प्रदर्शन निराशाजनक रहा था.यह भी पढ़ें: IND vs SL: भारत से भिड़ने के लिए श्रीलंका टीम का ऐलान, वनडे और T20 दोनों में कुसल मेंडिस संभालेंगे कमानकुलदीप यादव की हो सकती है वापसीवनडे टीम में कुलदीप यादव की जगह को लेकर भी फैसला अहम होगा.
+
+न्यूजीलैंड के खिलाफ पांच मैचों की वनडे सीरीज में उन्हें सिर्फ चौथे मुकाबले में खेलने का मौका मिला था. बाद में उनकी जगह गुरनूर बरार को टीम में शामिल किया गया था. दो टेस्ट मैचों की सीरीज से पहले कुलदीप को टीम से रिलीज भी कर दिया गया था. Advertisement        हालांकि, वेस्टइंडीज के खिलाफ घरेलू वनडे सीरीज में कुलदीप ने शानदार प्रदर्शन किया था.
+
+उन्होंने तीन मैचों में सात विकेट लेकर गेंदबाजों की ल‍िस्ट में टॉप पोजीशन हास‍िल की थी. ऐसे में श्रीलंका के खिलाफ घरेलू परिस्थितियों में उनकी उपयोगिता को देखते हुए वापसी की संभावना बन सकती है.दूसरी ओर, वेस्टइंडीज के खिलाफ गुरनूर बरार का प्रदर्शन अच्छा नहीं रहा था. उन्होंने तीन मैचों में करीब आठ रन प्रति ओवर की दर से रन खर्च किए और सिर्फ तीन विकेट लिए.
+
+सेलेक्टर्स उनके इस प्रदर्शन को भी ध्यान में रख सकते हैं.बुमराह को मिल सकता है आरामतेज गेंदबाज जसप्रीत बुमराह को श्रीलंका के खिलाफ वनडे और टी20 सीरीज से आराम दिया जा सकता है. वह न्यूजीलैंड दौरे पर सिर्फ टेस्ट मैच खेले थे, लेकिन ऑस्ट्रेलिया के खिलाफ पांच मैचों की बॉर्डर-गावस्कर ट्रॉफी शुरू होने में अब एक महीने से थोड़ा ज्यादा समय बचा है.
+
+इस अहम टेस्ट सीरीज में बुमराह की भूमिका काफी महत्वपूर्ण होगी. ऐसे में उनके वर्कलोड को ध्यान में रखते हुए चयनकर्ता उन्हें आराम दे सकते हैं.रोहित-कोहली की जगह पर खतरा नहींभारतीय बल्लेबाजी क्रम में बड़े बदलाव की संभावना नहीं है. विराट कोहली और रोहित शर्मा को न्यूजीलैंड दौरे पर खराब प्रदर्शन के बावजूद टीम में बरकरार रखा जा सकता है.
+
+Advertisement        रोहित ने न्यूजीलैंड दौरे पर चार पारियों में सिर्फ 30 रन बनाए थे. वहीं, विराट कोहली के बल्ले से चार मैचों में 86 रन निकले. उनका सर्वोच्च स्कोर 74 रन रहा था. दोनों अनुभवी बल्लेबाज श्रीलंका के खिलाफ परिचित प्रतिद्वंद्वी के सामने बड़ी पारियां खेलकर फॉर्म में लौटना चाहेंगे.भारत-श्रीलंका वनडे सीरीज का शेड्यूलपहला वनडे: 13 दिसंबर 2026, रविवार, दोपहर 2:00 बजे, विशाखापत्तनम.दूसरा वनडे: 16 दिसंबर 2026, बुधवार, दोपहर 2:00 बजे, बेंगलुरु.तीसरा वनडे: 19 दिसंबर 2026, शनिवार, दोपहर 2:00 बजे, अहमदाबाद.भारत-श्रीलंका टी20 सीरीज का शेड्यूलपहला टी20: 22 दिसंबर 2026, मंगलवार, शाम 7:00 बजे, राजकोट.दूसरा टी20: 24 दिसंबर 2026, गुरुवार, शाम 7:00 बजे, कटक.तीसरा टी20: 27 दिसंबर 2026, रविवार, शाम 7:00 बजे, पुणे.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/india-squad-sri-lanka-series-siraj-mayank-bumrah-kuldeep-kohli-rohit-gambhir-tspok-dskc-2713398-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक श्रीलंका के ख‍िलाफ वनडे-T20 सीरीज के लिए टीम इंडिया का ऐलान आज, सिराज-मयंक-कुलदीप पर सस्पेंस... बुमराह करेंगे रेस्ट, इनकी जगह पक्की - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 502,
+    title: `Yeh Prem Mol Liya box office collection day 7: Ayushmann Khurrana, Sharvari's film crosses ₹20 crore in first week, lags behind Pati Patni Aur Woh Do | Bollywood - Hindustan Times`,
+    slug: `yeh-prem-mol-liya-box-office-collection-day-7-ayushmann-khurrana-sharv-2026`,
+    original_title: `Yeh Prem Mol Liya box office collection day 7: Ayushmann Khurrana, Sharvari's film crosses ₹20 crore in first week, lags behind Pati Patni Aur Woh Do | Bollywood - Hindustan Times`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:48Z`,
+    updated_at: `2026-12-04T05:26:48Z`,
+    source_name: `Hindustan Times`,
+    source_url: `https://www.hindustantimes.com/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-7-ayushmann-khurrana-sharvari-film-crawls-past-20-crore-mark-lags-behind-pati-patni-aur-woh-do-101796305231223.html`,
+    source_courtesy: `Source: Hindustan Times`,
+    image_url: `https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Yeh Prem Mol Liya box office collection day 7: Ayushmann Khurrana, Sharvari's film crosses ₹20 crore in first week, lags behind Pati Patni Aur Woh Do | Bollywood - Hindustan Times`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Sooraj Barjatya’s family drama, Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari, was released in theatres on November 27. It clashed with Aditya Datt’s Emraan Hashmi and Genelia D’Souza-starrer Gunmaaster G9. While it stayed ahe`,
+    content: `Sooraj Barjatya’s family drama, Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari, was released in theatres on November 27. It clashed with Aditya Datt’s Emraan Hashmi and Genelia D’Souza-starrer Gunmaaster G9. While it stayed ahead in the race and managed to cross the  ₹20 crore mark in seven days, it has lagged behind Ayushmann’s previous film, Pati Patni Aur Woh Do.Yeh Prem Mol Liya box office collectionAccording to the trade website Sacnilk, Yeh Prem Mol Liya collected  ₹1.30 crore net in India on Thursday, showing barely any growth in collections compared to Wednesday and taking its 7-day total to  ₹20.95 crore.
+
+This means that while the film managed to cross the  ₹20 crore threshold, it has lagged behind Pati Patni Aur Woh Do. The film, released in May and starring Wamiqa Gabbi, Sara Ali Khan, and Rakul Preet Singh in the lead roles, had collected  ₹29 crore in seven days. Yeh Prem Mol Liya had an opening collection of  ₹3.75 crore.
+
+It witnessed a spike during the weekend, bringing in  ₹5.25 crore on Saturday and  ₹5.65 crore on Sunday. After a dip in collections on Monday, the film saw a slight improvement on Tuesday, bringing in  ₹1.90 crore. Collections dipped again on Wednesday, bringing in  ₹1.40 crore.About Yeh Prem Mol LiyaYeh Prem Mol Liya is directed by Sooraj Barjatya and produced by Kamal Kumar Barjatya, Ajit Kumar Barjatya and Mahaveer Jain under Rajshri Productions and Mahaveer Jain Films.
+
+Anupam Kher, Supriya Pathak, Seema Pahwa, Saumya Tandon, Shaad Randhawa and Swanand Kirkire star in supporting roles. Himesh Reshammiya composed the film’s soundtrack.The film tells the story of a struggling musician who falls for a woman who is the sole breadwinner of her all-women household.
+
+When he proposes marriage, she lays the condition that he defy norms and move in with her instead. When the two families come together, the friction between them forms the rest of the story. Before the film’s release, Ayushmann spoke to PTI and said, “Most of my audiences are in multiplexes.
+
+But this film, Yeh Prem Mol Liya or the Rajshri world, gets the small cities in the mix of the multiplexes. So, I'm really excited for this one.” Talking about taking creative risks and being in with market trends, he said, “It has to be a mix of both. I cannot survive without taking risks.
+
+I've made my entire career by taking risks. So, I have to do that; it's imperative.”
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-7-ayushmann-khurrana-sharvari-film-crawls-past-20-crore-mark-lags-behind-pati-patni-aur-woh-do-101796305231223.html)`,
+    title_en: `Yeh Prem Mol Liya box office collection day 7: Ayushmann Khurrana, Sharvari's film crosses ₹20 crore in first week, lags behind Pati Patni Aur Woh Do | Bollywood - Hindustan Times`,
+    summary_en: `Sooraj Barjatya’s family drama, Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari, was released in theatres on November 27. It clashed with Aditya Datt’s Emraan Hashmi and Genelia D’Souza-starrer Gunmaaster G9. While it stayed ahe`,
+    content_en: `Sooraj Barjatya’s family drama, Yeh Prem Mol Liya, starring Ayushmann Khurrana and Sharvari, was released in theatres on November 27. It clashed with Aditya Datt’s Emraan Hashmi and Genelia D’Souza-starrer Gunmaaster G9. While it stayed ahead in the race and managed to cross the  ₹20 crore mark in seven days, it has lagged behind Ayushmann’s previous film, Pati Patni Aur Woh Do.Yeh Prem Mol Liya box office collectionAccording to the trade website Sacnilk, Yeh Prem Mol Liya collected  ₹1.30 crore net in India on Thursday, showing barely any growth in collections compared to Wednesday and taking its 7-day total to  ₹20.95 crore.
+
+This means that while the film managed to cross the  ₹20 crore threshold, it has lagged behind Pati Patni Aur Woh Do. The film, released in May and starring Wamiqa Gabbi, Sara Ali Khan, and Rakul Preet Singh in the lead roles, had collected  ₹29 crore in seven days. Yeh Prem Mol Liya had an opening collection of  ₹3.75 crore.
+
+It witnessed a spike during the weekend, bringing in  ₹5.25 crore on Saturday and  ₹5.65 crore on Sunday. After a dip in collections on Monday, the film saw a slight improvement on Tuesday, bringing in  ₹1.90 crore. Collections dipped again on Wednesday, bringing in  ₹1.40 crore.About Yeh Prem Mol LiyaYeh Prem Mol Liya is directed by Sooraj Barjatya and produced by Kamal Kumar Barjatya, Ajit Kumar Barjatya and Mahaveer Jain under Rajshri Productions and Mahaveer Jain Films.
+
+Anupam Kher, Supriya Pathak, Seema Pahwa, Saumya Tandon, Shaad Randhawa and Swanand Kirkire star in supporting roles. Himesh Reshammiya composed the film’s soundtrack.The film tells the story of a struggling musician who falls for a woman who is the sole breadwinner of her all-women household.
+
+When he proposes marriage, she lays the condition that he defy norms and move in with her instead. When the two families come together, the friction between them forms the rest of the story. Before the film’s release, Ayushmann spoke to PTI and said, “Most of my audiences are in multiplexes.
+
+But this film, Yeh Prem Mol Liya or the Rajshri world, gets the small cities in the mix of the multiplexes. So, I'm really excited for this one.” Talking about taking creative risks and being in with market trends, he said, “It has to be a mix of both. I cannot survive without taking risks.
+
+I've made my entire career by taking risks. So, I have to do that; it's imperative.”
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/entertainment/bollywood/yeh-prem-mol-liya-box-office-collection-day-7-ayushmann-khurrana-sharvari-film-crawls-past-20-crore-mark-lags-behind-pati-patni-aur-woh-do-101796305231223.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Hindustan Times.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Yeh Prem Mol Liya box office collection day 7: Ayushmann Khurrana, Sharvari's film crosses ₹20 crore in first week, lags behind Pati Patni Aur Woh Do | Bollywood - Hindustan Times.`,
+    primary_source: `Hindustan Times`,
+  },
+  {
+    id: 503,
+    title: `11वीं में फेल, 15 साल में छोड़ा घर! अब बना पंचायत का 'सनकी DSP', सचिव जी-रिंकी की लव स्टोरी में बना विलेन - AajTak`,
+    slug: `11-15-dsp-aajtak-2026`,
+    original_title: `11वीं में फेल, 15 साल में छोड़ा घर! अब बना पंचायत का 'सनकी DSP', सचिव जी-रिंकी की लव स्टोरी में बना विलेन - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:54Z`,
+    updated_at: `2026-12-04T05:26:54Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/ott/story/who-is-panchayat-5-dsp-rakesh-aka-priyank-tiwari-villain-of-sachiv-ji-rinki-love-story-struggle-story-tmova-dskc-2713539-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b11aa73899ae-who-is-panchayat-dsp-rakesh-aka-priyank-tiwari-034418464.jpg`,
+    image_alt: `11वीं में फेल, 15 साल में छोड़ा घर! अब बना पंचायत का 'सनकी DSP', सचिव जी-रिंकी की लव स्टोरी में बना विलेन - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `प्राइम वीडियो की पॉपुलर सीरीज ‘पंचायत’ का पांचवां सीजन रिलीज होते ही एक बार फिर फुलेरा की गलियों में हलचल मच गई है. सचिव जी और रिंकी की लव स्टोरी के बीच इस बार एक नया किरदार एंट्री लेकर आया है, जिसका नाम है डीएसपी राकेश. इस रोल को एक्टर प्र`,
+    content: `प्राइम वीडियो की पॉपुलर सीरीज ‘पंचायत’ का पांचवां सीजन रिलीज होते ही एक बार फिर फुलेरा की गलियों में हलचल मच गई है. सचिव जी और रिंकी की लव स्टोरी के बीच इस बार एक नया किरदार एंट्री लेकर आया है, जिसका नाम है डीएसपी राकेश. इस रोल को एक्टर प्रियांक तिवारी निभा रहे हैं. शो में उनकी एंट्री ने कहानी में ऐसा ट्विस्ट डाला है कि दर्शकों की दिलचस्पी और बढ़ गई है.
+
+लेकिन क्या आप जानते हैं कि पर्दे पर डीएसपी बनने वाले प्रियांक की असल जिंदगी का सफर भी किसी फिल्मी कहानी से कम नहीं है? और पढ़ेंकानपुर के गोविंद नगर से मुंबई तक का उनका सफर आसान नहीं रहा. कभी बैकग्राउंड डांसर बनने का सपना देखा, कभी स्टेशन पर रातें गुजारीं और कभी खाने तक के लिए पैसे कम पड़ गए.
+
+आज वही प्रियांक ‘पंचायत 5’ में अपने अंदाज से दर्शकों का ध्यान खींच रहे हैं.‘पंचायत 5’ में रिंकी के लिए आया नया रिश्तासीरीज में प्रियांक तिवारी डीएसपी राकेश के किरदार में नजर आ रहे हैं. कहानी में उनका रिश्ता इलाके के सांसद के जरिए ब्रज भूषण दुबे यानी रघुबीर यादव और मंजू देवी यानी नीना गुप्ता तक पहुंचता है.
+
+दुबे जी और मंजू देवी को यह रिश्ता काफी पसंद आता है. ऐसे में सचिव जी यानी जितेंद्र कुमार और रिंकी यानी सान्विका की प्रेम कहानी के बीच नया मोड़ आने लगता है.पहली मुलाकात के बाद रिंकी और दामाद जी डीएसपी राकेश को ‘सनकी’ का टैग दे देते हैं. अब यह रिश्ता आगे क्या रंग दिखाएगा और डीएसपी राकेश फुलेरा में कौन-सा नया बवाल खड़ा करेंगे, इसका जवाब तो सीजन देखकर ही मिलेगा.
+
+Advertisement        11वीं में फेल हुए, 15-16 साल की उम्र में पहुंच गए मुंबईप्रियांक तिवारी का जन्म उत्तर प्रदेश के कानपुर के गोविंद नगर में हुआ. पढ़ाई के दौरान वह 11वीं कक्षा में फेल हो गए. इसके बाद उन्होंने आगे पढ़ाई जारी न रखने का फैसला किया और महज 15-16 साल की उम्र में परिवार को बिना बताए मुंबई पहुंच गए.मुंबई आने के पीछे उनका सपना एक्टर बनने से पहले बैकग्राउंड डांसर बनने का था.
+
+लेकिन लाइसेंस फीस ज्यादा होने के चलते उनका यह प्लान आगे नहीं बढ़ पाया. इसके बावजूद उन्होंने हार नहीं मानी. शुरुआती दिनों में कॉलेज के छोटे-छोटे डांस शोज में हिस्सा लिया, ऑडिशन दिए और काम की तलाश जारी रखी. View this post on Instagram           A post shared by Priyank Tiwari (@priyanktiwarii)संघर्ष इतना आसान नहीं था कि हर रात सिर पर छत मिल जाए.
+
+कई बार उन्हें स्टेशन पर रात गुजारनी पड़ी और कुछ मौके ऐसे भी आए जब खाने के लिए पैसे जुटाना मुश्किल हो गया. लेकिन प्रियांक ने अपने सपने का पीछा करना नहीं छोड़ा.‘एयरलिफ्ट’ से ‘धड़क 2’ तक, कई प्रोजेक्ट्स में दिखाया दमधीरे-धीरे प्रियांक को विज्ञापनों और क्राइम शो के एपिसोड्स में काम मिलने लगा.
+
+इसके बाद फिल्म ‘एयरलिफ्ट’ में एक छोटे से किरदार के जरिए उन्हें बड़े पर्दे पर मौका मिला. आगे चलकर वह ‘मर्द को दर्द नहीं होता’, ‘जबानिया जोड़ी’, ‘बमफाड़’ और ‘लव जे एक्शन’ जैसे प्रोजेक्ट्स का हिस्सा बने. Advertisement        फिल्मों की बात करें तो प्रियांक ‘मर्डर मुबारक’ और ‘जो तेरा है वो मेरा है’ में भी नजर आए.
+
+साल 2025 में रिलीज हुई ‘धड़क 2’ में उन्होंने शेखर का किरदार निभाया. फिल्म में उनके और कविता के बीच के दृश्यों को दर्शकों और समीक्षकों की सराहना मिली.अब फुलेरा में DSP राकेश बनकर बटोर रहे हैं चर्चा‘पंचायत 5’ में डीएसपी राकेश के किरदार के साथ प्रियांक तिवारी एक बार फिर दर्शकों के सामने नए अंदाज में आए हैं.
+
+एक तरफ उनकी एंट्री से रिंकी और सचिव जी की कहानी में नया ट्विस्ट आया है, तो दूसरी तरफ उनके किरदार को लेकर दर्शकों के बीच उत्सुकता भी बढ़ रही है.कानपुर से मुंबई तक का सफर, स्टेशन पर गुजारी रातें और छोटे-छोटे रोल से होते हुए ‘पंचायत’ जैसे बड़े शो तक पहुंचना प्रियांक की मेहनत और हिम्मत की कहानी कहता है.
+
+पर्दे पर भले ही डीएसपी राकेश को ‘सनकी’ कहा जा रहा हो, लेकिन असल जिंदगी में प्रियांक का सफर बताता है कि अपने सपने के लिए जुनून हो तो मुश्किल रास्ते भी मंजिल तक पहुंचा सकते हैं.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/ott/story/who-is-panchayat-5-dsp-rakesh-aka-priyank-tiwari-villain-of-sachiv-ji-rinki-love-story-struggle-story-tmova-dskc-2713539-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `11वीं में फेल, 15 साल में छोड़ा घर! अब बना पंचायत का 'सनकी DSP', सचिव जी-रिंकी की लव स्टोरी में बना विलेन - AajTak`,
+    summary_hi: `प्राइम वीडियो की पॉपुलर सीरीज ‘पंचायत’ का पांचवां सीजन रिलीज होते ही एक बार फिर फुलेरा की गलियों में हलचल मच गई है. सचिव जी और रिंकी की लव स्टोरी के बीच इस बार एक नया किरदार एंट्री लेकर आया है, जिसका नाम है डीएसपी राकेश. इस रोल को एक्टर प्र`,
+    content_hi: `प्राइम वीडियो की पॉपुलर सीरीज ‘पंचायत’ का पांचवां सीजन रिलीज होते ही एक बार फिर फुलेरा की गलियों में हलचल मच गई है. सचिव जी और रिंकी की लव स्टोरी के बीच इस बार एक नया किरदार एंट्री लेकर आया है, जिसका नाम है डीएसपी राकेश. इस रोल को एक्टर प्रियांक तिवारी निभा रहे हैं. शो में उनकी एंट्री ने कहानी में ऐसा ट्विस्ट डाला है कि दर्शकों की दिलचस्पी और बढ़ गई है.
+
+लेकिन क्या आप जानते हैं कि पर्दे पर डीएसपी बनने वाले प्रियांक की असल जिंदगी का सफर भी किसी फिल्मी कहानी से कम नहीं है? और पढ़ेंकानपुर के गोविंद नगर से मुंबई तक का उनका सफर आसान नहीं रहा. कभी बैकग्राउंड डांसर बनने का सपना देखा, कभी स्टेशन पर रातें गुजारीं और कभी खाने तक के लिए पैसे कम पड़ गए.
+
+आज वही प्रियांक ‘पंचायत 5’ में अपने अंदाज से दर्शकों का ध्यान खींच रहे हैं.‘पंचायत 5’ में रिंकी के लिए आया नया रिश्तासीरीज में प्रियांक तिवारी डीएसपी राकेश के किरदार में नजर आ रहे हैं. कहानी में उनका रिश्ता इलाके के सांसद के जरिए ब्रज भूषण दुबे यानी रघुबीर यादव और मंजू देवी यानी नीना गुप्ता तक पहुंचता है.
+
+दुबे जी और मंजू देवी को यह रिश्ता काफी पसंद आता है. ऐसे में सचिव जी यानी जितेंद्र कुमार और रिंकी यानी सान्विका की प्रेम कहानी के बीच नया मोड़ आने लगता है.पहली मुलाकात के बाद रिंकी और दामाद जी डीएसपी राकेश को ‘सनकी’ का टैग दे देते हैं. अब यह रिश्ता आगे क्या रंग दिखाएगा और डीएसपी राकेश फुलेरा में कौन-सा नया बवाल खड़ा करेंगे, इसका जवाब तो सीजन देखकर ही मिलेगा.
+
+Advertisement        11वीं में फेल हुए, 15-16 साल की उम्र में पहुंच गए मुंबईप्रियांक तिवारी का जन्म उत्तर प्रदेश के कानपुर के गोविंद नगर में हुआ. पढ़ाई के दौरान वह 11वीं कक्षा में फेल हो गए. इसके बाद उन्होंने आगे पढ़ाई जारी न रखने का फैसला किया और महज 15-16 साल की उम्र में परिवार को बिना बताए मुंबई पहुंच गए.मुंबई आने के पीछे उनका सपना एक्टर बनने से पहले बैकग्राउंड डांसर बनने का था.
+
+लेकिन लाइसेंस फीस ज्यादा होने के चलते उनका यह प्लान आगे नहीं बढ़ पाया. इसके बावजूद उन्होंने हार नहीं मानी. शुरुआती दिनों में कॉलेज के छोटे-छोटे डांस शोज में हिस्सा लिया, ऑडिशन दिए और काम की तलाश जारी रखी. View this post on Instagram           A post shared by Priyank Tiwari (@priyanktiwarii)संघर्ष इतना आसान नहीं था कि हर रात सिर पर छत मिल जाए.
+
+कई बार उन्हें स्टेशन पर रात गुजारनी पड़ी और कुछ मौके ऐसे भी आए जब खाने के लिए पैसे जुटाना मुश्किल हो गया. लेकिन प्रियांक ने अपने सपने का पीछा करना नहीं छोड़ा.‘एयरलिफ्ट’ से ‘धड़क 2’ तक, कई प्रोजेक्ट्स में दिखाया दमधीरे-धीरे प्रियांक को विज्ञापनों और क्राइम शो के एपिसोड्स में काम मिलने लगा.
+
+इसके बाद फिल्म ‘एयरलिफ्ट’ में एक छोटे से किरदार के जरिए उन्हें बड़े पर्दे पर मौका मिला. आगे चलकर वह ‘मर्द को दर्द नहीं होता’, ‘जबानिया जोड़ी’, ‘बमफाड़’ और ‘लव जे एक्शन’ जैसे प्रोजेक्ट्स का हिस्सा बने. Advertisement        फिल्मों की बात करें तो प्रियांक ‘मर्डर मुबारक’ और ‘जो तेरा है वो मेरा है’ में भी नजर आए.
+
+साल 2025 में रिलीज हुई ‘धड़क 2’ में उन्होंने शेखर का किरदार निभाया. फिल्म में उनके और कविता के बीच के दृश्यों को दर्शकों और समीक्षकों की सराहना मिली.अब फुलेरा में DSP राकेश बनकर बटोर रहे हैं चर्चा‘पंचायत 5’ में डीएसपी राकेश के किरदार के साथ प्रियांक तिवारी एक बार फिर दर्शकों के सामने नए अंदाज में आए हैं.
+
+एक तरफ उनकी एंट्री से रिंकी और सचिव जी की कहानी में नया ट्विस्ट आया है, तो दूसरी तरफ उनके किरदार को लेकर दर्शकों के बीच उत्सुकता भी बढ़ रही है.कानपुर से मुंबई तक का सफर, स्टेशन पर गुजारी रातें और छोटे-छोटे रोल से होते हुए ‘पंचायत’ जैसे बड़े शो तक पहुंचना प्रियांक की मेहनत और हिम्मत की कहानी कहता है.
+
+पर्दे पर भले ही डीएसपी राकेश को ‘सनकी’ कहा जा रहा हो, लेकिन असल जिंदगी में प्रियांक का सफर बताता है कि अपने सपने के लिए जुनून हो तो मुश्किल रास्ते भी मंजिल तक पहुंचा सकते हैं.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/ott/story/who-is-panchayat-5-dsp-rakesh-aka-priyank-tiwari-villain-of-sachiv-ji-rinki-love-story-struggle-story-tmova-dskc-2713539-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक 11वीं में फेल, 15 साल में छोड़ा घर! अब बना पंचायत का 'सनकी DSP', सचिव जी-रिंकी की लव स्टोरी में बना विलेन - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 504,
+    title: `Ramayana to be showcased as cultural link between India, Southeast Asia at Andaman conference - ThePrint`,
+    slug: `ramayana-to-be-showcased-as-cultural-link-between-india-southeast-asia-2026`,
+    original_title: `Ramayana to be showcased as cultural link between India, Southeast Asia at Andaman conference - ThePrint`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `12 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:56Z`,
+    updated_at: `2026-12-04T05:26:56Z`,
+    source_name: `ThePrint`,
+    source_url: `https://theprint.in/india/ramayana-to-be-showcased-as-cultural-link-between-india-southeast-asia-at-andaman-conference/3115154/`,
+    source_courtesy: `Source: ThePrint`,
+    image_url: `/images/articles/ramayana-to-be-showcased-as-cultural-link-between-india-southeast-asia-2026.jpg`,
+    image_alt: `Ramayana to be showcased as cultural link between India, Southeast Asia at Andaman conference - ThePrint`,
+    image_courtesy: `Image: ThePrint (External Source Attribution)`,
+    image_photographer: `ThePrint`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Sri Vijaya Puram, Dec 2 (PTI) The shared heritage of the Ramayana will be showcased at the ASEAN-India conference on maritime tourism and cultural linkages to strengthen ties with Southeast Asian countries, beginning in the Andaman and Nico`,
+    content: `Sri Vijaya Puram, Dec 2 (PTI) The shared heritage of the Ramayana will be showcased at the ASEAN-India conference on maritime tourism and cultural linkages to strengthen ties with Southeast Asian countries, beginning in the Andaman and Nicobar Islands on Wednesday, officials said. The two-day conference, being held as part of the ASEAN-India Year of Maritime Cooperation 2026, will highlight centuries-old cultural connections between India and Southeast Asia, with the Ramayana forming the centrepiece of its cultural programme, they said. The epic travelled from the Indian subcontinent to Southeast Asia through maritime routes and evolved into different literary and performing traditions across the region, they added. Show Full Article
+
+Sri Vijaya Puram, Dec 2 (PTI) The shared heritage of the Ramayana will be showcased at the ASEAN-India conference on maritime tourism and cultural linkages to strengthen ties with Southeast Asian countries, beginning in the Andaman and Nicobar Islands on Wednesday, officials said.
+
+The two-day conference, being held as part of the ASEAN-India Year of Maritime Cooperation 2026, will highlight centuries-old cultural connections between India and Southeast Asia, with the Ramayana forming the centrepiece of its cultural programme, they said. The epic travelled from the Indian subcontinent to Southeast Asia through maritime routes and evolved into different literary and performing traditions across the region, they added. Show Full Article
+
+The two-day conference, being held as part of the ASEAN-India Year of Maritime Cooperation 2026, will highlight centuries-old cultural connections between India and Southeast Asia, with the Ramayana forming the centrepiece of its cultural programme, they said.
+
+The epic travelled from the Indian subcontinent to Southeast Asia through maritime routes and evolved into different literary and performing traditions across the region, they added. Show Full Article
+
+The epic travelled from the Indian subcontinent to Southeast Asia through maritime routes and evolved into different literary and performing traditions across the region, they added.
+
+These include Indonesia’s Kakawin Ramayana, Thailand’s Ramakien, Cambodia’s Reamker, Laos’ Phra Lak Phra Lam, Myanmar’s Yama Zatdaw, Malaysia’s Hikayat Seri Rama and the Philippines’ Maranao tradition of Radia Mangandiri. A special cultural programme on December 4 will feature a Ramayana performance to celebrate the shared heritage and longstanding people-to-people ties between India and ASEAN countries, officials said. “The Ramayana is a remarkable example of how cultural traditions transcend geographical boundaries. Its journey across Southeast Asia through maritime routes reflects the deep historical and civilisational connections between India and the ASEAN region,” said Vinayak Chamadia, the secretary of Information, Publicity and Tourism of the Andaman and Nicobar Islands. “Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said. Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+These include Indonesia’s Kakawin Ramayana, Thailand’s Ramakien, Cambodia’s Reamker, Laos’ Phra Lak Phra Lam, Myanmar’s Yama Zatdaw, Malaysia’s Hikayat Seri Rama and the Philippines’ Maranao tradition of Radia Mangandiri.
+
+A special cultural programme on December 4 will feature a Ramayana performance to celebrate the shared heritage and longstanding people-to-people ties between India and ASEAN countries, officials said. “The Ramayana is a remarkable example of how cultural traditions transcend geographical boundaries. Its journey across Southeast Asia through maritime routes reflects the deep historical and civilisational connections between India and the ASEAN region,” said Vinayak Chamadia, the secretary of Information, Publicity and Tourism of the Andaman and Nicobar Islands. “Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said. Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+A special cultural programme on December 4 will feature a Ramayana performance to celebrate the shared heritage and longstanding people-to-people ties between India and ASEAN countries, officials said.
+
+“The Ramayana is a remarkable example of how cultural traditions transcend geographical boundaries. Its journey across Southeast Asia through maritime routes reflects the deep historical and civilisational connections between India and the ASEAN region,” said Vinayak Chamadia, the secretary of Information, Publicity and Tourism of the Andaman and Nicobar Islands. “Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said. Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+“The Ramayana is a remarkable example of how cultural traditions transcend geographical boundaries. Its journey across Southeast Asia through maritime routes reflects the deep historical and civilisational connections between India and the ASEAN region,” said Vinayak Chamadia, the secretary of Information, Publicity and Tourism of the Andaman and Nicobar Islands.
+
+“Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said. Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+“Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said.
+
+Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said.
+
+The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said.
+
+Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island.
+
+The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments.
+
+Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said.
+
+The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM
+
+This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+### For readers who want the full picture.
+
+Save my name, email, and website in this browser for the next time I comment.
+
+### Astronomers find 23 black holes in Milky Way. One is close to the Earth
+
+---
+
+**Original Source:** [ThePrint](https://theprint.in/india/ramayana-to-be-showcased-as-cultural-link-between-india-southeast-asia-at-andaman-conference/3115154/)`,
+    title_en: `Ramayana to be showcased as cultural link between India, Southeast Asia at Andaman conference - ThePrint`,
+    summary_en: `Sri Vijaya Puram, Dec 2 (PTI) The shared heritage of the Ramayana will be showcased at the ASEAN-India conference on maritime tourism and cultural linkages to strengthen ties with Southeast Asian countries, beginning in the Andaman and Nico`,
+    content_en: `Sri Vijaya Puram, Dec 2 (PTI) The shared heritage of the Ramayana will be showcased at the ASEAN-India conference on maritime tourism and cultural linkages to strengthen ties with Southeast Asian countries, beginning in the Andaman and Nicobar Islands on Wednesday, officials said. The two-day conference, being held as part of the ASEAN-India Year of Maritime Cooperation 2026, will highlight centuries-old cultural connections between India and Southeast Asia, with the Ramayana forming the centrepiece of its cultural programme, they said. The epic travelled from the Indian subcontinent to Southeast Asia through maritime routes and evolved into different literary and performing traditions across the region, they added. Show Full Article
+
+Sri Vijaya Puram, Dec 2 (PTI) The shared heritage of the Ramayana will be showcased at the ASEAN-India conference on maritime tourism and cultural linkages to strengthen ties with Southeast Asian countries, beginning in the Andaman and Nicobar Islands on Wednesday, officials said.
+
+The two-day conference, being held as part of the ASEAN-India Year of Maritime Cooperation 2026, will highlight centuries-old cultural connections between India and Southeast Asia, with the Ramayana forming the centrepiece of its cultural programme, they said. The epic travelled from the Indian subcontinent to Southeast Asia through maritime routes and evolved into different literary and performing traditions across the region, they added. Show Full Article
+
+The two-day conference, being held as part of the ASEAN-India Year of Maritime Cooperation 2026, will highlight centuries-old cultural connections between India and Southeast Asia, with the Ramayana forming the centrepiece of its cultural programme, they said.
+
+The epic travelled from the Indian subcontinent to Southeast Asia through maritime routes and evolved into different literary and performing traditions across the region, they added. Show Full Article
+
+The epic travelled from the Indian subcontinent to Southeast Asia through maritime routes and evolved into different literary and performing traditions across the region, they added.
+
+These include Indonesia’s Kakawin Ramayana, Thailand’s Ramakien, Cambodia’s Reamker, Laos’ Phra Lak Phra Lam, Myanmar’s Yama Zatdaw, Malaysia’s Hikayat Seri Rama and the Philippines’ Maranao tradition of Radia Mangandiri. A special cultural programme on December 4 will feature a Ramayana performance to celebrate the shared heritage and longstanding people-to-people ties between India and ASEAN countries, officials said. “The Ramayana is a remarkable example of how cultural traditions transcend geographical boundaries. Its journey across Southeast Asia through maritime routes reflects the deep historical and civilisational connections between India and the ASEAN region,” said Vinayak Chamadia, the secretary of Information, Publicity and Tourism of the Andaman and Nicobar Islands. “Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said. Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+These include Indonesia’s Kakawin Ramayana, Thailand’s Ramakien, Cambodia’s Reamker, Laos’ Phra Lak Phra Lam, Myanmar’s Yama Zatdaw, Malaysia’s Hikayat Seri Rama and the Philippines’ Maranao tradition of Radia Mangandiri.
+
+A special cultural programme on December 4 will feature a Ramayana performance to celebrate the shared heritage and longstanding people-to-people ties between India and ASEAN countries, officials said. “The Ramayana is a remarkable example of how cultural traditions transcend geographical boundaries. Its journey across Southeast Asia through maritime routes reflects the deep historical and civilisational connections between India and the ASEAN region,” said Vinayak Chamadia, the secretary of Information, Publicity and Tourism of the Andaman and Nicobar Islands. “Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said. Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+A special cultural programme on December 4 will feature a Ramayana performance to celebrate the shared heritage and longstanding people-to-people ties between India and ASEAN countries, officials said.
+
+“The Ramayana is a remarkable example of how cultural traditions transcend geographical boundaries. Its journey across Southeast Asia through maritime routes reflects the deep historical and civilisational connections between India and the ASEAN region,” said Vinayak Chamadia, the secretary of Information, Publicity and Tourism of the Andaman and Nicobar Islands. “Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said. Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+“The Ramayana is a remarkable example of how cultural traditions transcend geographical boundaries. Its journey across Southeast Asia through maritime routes reflects the deep historical and civilisational connections between India and the ASEAN region,” said Vinayak Chamadia, the secretary of Information, Publicity and Tourism of the Andaman and Nicobar Islands.
+
+“Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said. Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+“Through this conference, we want to highlight these shared cultural bonds while strengthening contemporary cooperation in maritime tourism,” he said.
+
+Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said. The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+Representatives from eight of the 11 ASEAN member states are expected to attend the conference at Swaraj Dweep (formerly Havelock Island), along with tourism stakeholders, hospitality groups, and cultural representatives, officials said.
+
+The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said. Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+The participating countries are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, of which eight are expected to be represented at the event, they said.
+
+Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island. The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+Located at the meeting point of the Bay of Bengal and the Andaman Sea, the Andaman and Nicobar Islands hold a strategic position in India’s maritime engagement with Southeast Asia. Great Nicobar is around 150 km from Indonesia’s Sumatra island.
+
+The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments. Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+The conference will have four thematic sessions on maritime adventure tourism, nature and culture, diving tourism, maritime connectivity and tourism investments.
+
+Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said. The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+Discussions will explore opportunities in sailing, surfing, nature-based tourism, diving circuits, cruise connectivity, maritime hospitality and investments, officials said.
+
+The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+The initiative is in line with India’s Act East Policy and its broader efforts to strengthen the ASEAN-India Comprehensive Strategic Partnership, they said. PTI SN SOM
+
+This report is auto-generated from PTI news service. ThePrint holds no responsibility for its content.
+
+### For readers who want the full picture.
+
+Save my name, email, and website in this browser for the next time I comment.
+
+### Astronomers find 23 black holes in Milky Way. One is close to the Earth
+
+---
+
+**Original Source:** [ThePrint](https://theprint.in/india/ramayana-to-be-showcased-as-cultural-link-between-india-southeast-asia-at-andaman-conference/3115154/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to ThePrint.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Ramayana to be showcased as cultural link between India, Southeast Asia at Andaman conference - ThePrint.`,
+    primary_source: `ThePrint`,
+  },
+  {
+    id: 505,
+    title: `रामायण के लिए आगे की राह नहीं आसान, 29वें दिन कमाई में आई भारी गिरावट, मातृभूमि और ईठा से मिलेगी कड़ी टक्कर - Navbharat Live`,
+    slug: `29-navbharat-live-2026`,
+    original_title: `रामायण के लिए आगे की राह नहीं आसान, 29वें दिन कमाई में आई भारी गिरावट, मातृभूमि और ईठा से मिलेगी कड़ी टक्कर - Navbharat Live`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-04T05:26:57Z`,
+    updated_at: `2026-12-04T05:26:57Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/entertainment/ramayana-movie-box-office-day-29-collection-ranbir-kapoor-suj05`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/29-navbharat-live-2026.jpg`,
+    image_alt: `रामायण के लिए आगे की राह नहीं आसान, 29वें दिन कमाई में आई भारी गिरावट, मातृभूमि और ईठा से मिलेगी कड़ी टक्कर - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Highlights'रामायण' ने 29वें दिन यानी पांचवें शुक्रवार को 4.50 करोड़ रुपये कमाए।फिल्म का भारत में कुल नेट कलेक्शन 1054.35 करोड़ रुपये हो गया है।'मातृभूमि' और 'ईठा' की रिलीज से फिल्म को बॉक्स ऑफिस पर नई चुनौती मिलेगी।.Ramayana Box Office Coll`,
+    content: `Highlights'रामायण' ने 29वें दिन यानी पांचवें शुक्रवार को 4.50 करोड़ रुपये कमाए।फिल्म का भारत में कुल नेट कलेक्शन 1054.35 करोड़ रुपये हो गया है।'मातृभूमि' और 'ईठा' की रिलीज से फिल्म को बॉक्स ऑफिस पर नई चुनौती मिलेगी।.Ramayana Box Office Collection Day 29: नितेश तिवारी के निर्देशन में बनी रणबीर कपूर स्टारर फिल्म 'रामायण' ने बॉक्स ऑफिस पर कई बड़े रिकॉर्ड अपने नाम किए हैं।
+
+फिल्म ने भारतीय बॉक्स ऑफिस पर 1000 करोड़ रुपये का आंकड़ा पार कर इतिहास रच दिया है। हालांकि, अब इसकी कमाई की रफ्तार धीमी पड़ती नजर आ रही है। रिलीज के 29वें दिन फिल्म ने अब तक का सबसे कम कलेक्शन किया है। ऐसे में अब सवाल उठ रहा है कि क्या यह फिल्म दुनियाभर में 2000 करोड़ रुपये का आंकड़ा पार कर पाएगी।
+
+सैकनिल्क के ताजा आंकड़ों के मुताबिक, फिल्म रामायण ने रिलीज के 29वें दिन यानी पांचवें शुक्रवार को करीब 4.50 करोड़ रुपये का कारोबार किया है। इसके साथ ही भारत में फिल्म का कुल नेट कलेक्शन 1054.35 करोड़ रुपये हो गया है। हालांकि, फिल्म की कमाई में आई यह गिरावट इसके बॉक्स ऑफिस सफर के लिए एक चुनौती मानी जा रही है।
+
+शुरुआती हफ्तों में शानदार प्रदर्शन करने वाली इस फिल्म की रफ्तार चौथे हफ्ते में काफी धीमी हो गई है।.दंगल का रिकॉर्ड तोड़ना हुआ मुश्किलरणबीर कपूर की 'रामायण' ने भारत में 1000 करोड़ रुपये से ज्यादा की कमाई कर बड़ी उपलब्धि हासिल की है। हालांकि, दुनियाभर में 2000 करोड़ रुपये का आंकड़ा पार कर आमिर खान की फिल्म 'दंगल' को पीछे छोड़ना अब मुश्किल नजर आ रहा है।
+
+फिल्म की मौजूदा कमाई को देखते हुए इस लक्ष्य तक पहुंचने के लिए इसे आने वाले दिनों में शानदार प्रदर्शन करना होगा।.मातृभूमि की रिलीज से पहले सलमान खान ने शेयर किया पोस्ट, बोले- एक बार जो मैंने कमिटमेंट कर दी....पहले तीन हफ्तों में की थी रिकॉर्डतोड़ कमाईफिल्म ने रिलीज के पहले हफ्ते में 564.60 करोड़ रुपये का कलेक्शन किया था।
+
+वहीं, दूसरे हफ्ते में 299.15 करोड़ और तीसरे हफ्ते में 128.35 करोड़ रुपये कमाए। इसके बाद चौथे हफ्ते में फिल्म का कारोबार घटकर 62.25 करोड़ रुपये रह गया। फिल्म की ओपनिंग भी शानदार रही थी। इसने पहले दिन भारत में 64.85 करोड़ रुपये कमाए थे। इसके बाद शनिवार को 69.80 करोड़ रुपये का कारोबार किया।.नई फिल्मों से मिलेगी कड़ी टक्कर4 दिसंबर को सिनेमाघरों में सलमान खान की 'मातृभूमि' और श्रद्धा कपूर की 'ईठा' रिलीज हो चुकी हैं।
+
+वहीं, 24 दिसंबर को शाहरुख खान की 'किंग' भी सिनेमाघरों में दस्तक देने वाली है। ऐसे में नई फिल्मों की रिलीज के बीच 'रामायण' के लिए दर्शकों को सिनेमाघरों तक खींचना आसान नहीं होगा। अब देखना होगा कि वीकेंड पर फिल्म की कमाई में कितना उछाल आता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ramayana-movie-box-office-day-29-collection-ranbir-kapoor-suj05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `रामायण के लिए आगे की राह नहीं आसान, 29वें दिन कमाई में आई भारी गिरावट, मातृभूमि और ईठा से मिलेगी कड़ी टक्कर - Navbharat Live`,
+    summary_hi: `Highlights'रामायण' ने 29वें दिन यानी पांचवें शुक्रवार को 4.50 करोड़ रुपये कमाए।फिल्म का भारत में कुल नेट कलेक्शन 1054.35 करोड़ रुपये हो गया है।'मातृभूमि' और 'ईठा' की रिलीज से फिल्म को बॉक्स ऑफिस पर नई चुनौती मिलेगी।.Ramayana Box Office Coll`,
+    content_hi: `Highlights'रामायण' ने 29वें दिन यानी पांचवें शुक्रवार को 4.50 करोड़ रुपये कमाए।फिल्म का भारत में कुल नेट कलेक्शन 1054.35 करोड़ रुपये हो गया है।'मातृभूमि' और 'ईठा' की रिलीज से फिल्म को बॉक्स ऑफिस पर नई चुनौती मिलेगी।.Ramayana Box Office Collection Day 29: नितेश तिवारी के निर्देशन में बनी रणबीर कपूर स्टारर फिल्म 'रामायण' ने बॉक्स ऑफिस पर कई बड़े रिकॉर्ड अपने नाम किए हैं।
+
+फिल्म ने भारतीय बॉक्स ऑफिस पर 1000 करोड़ रुपये का आंकड़ा पार कर इतिहास रच दिया है। हालांकि, अब इसकी कमाई की रफ्तार धीमी पड़ती नजर आ रही है। रिलीज के 29वें दिन फिल्म ने अब तक का सबसे कम कलेक्शन किया है। ऐसे में अब सवाल उठ रहा है कि क्या यह फिल्म दुनियाभर में 2000 करोड़ रुपये का आंकड़ा पार कर पाएगी।
+
+सैकनिल्क के ताजा आंकड़ों के मुताबिक, फिल्म रामायण ने रिलीज के 29वें दिन यानी पांचवें शुक्रवार को करीब 4.50 करोड़ रुपये का कारोबार किया है। इसके साथ ही भारत में फिल्म का कुल नेट कलेक्शन 1054.35 करोड़ रुपये हो गया है। हालांकि, फिल्म की कमाई में आई यह गिरावट इसके बॉक्स ऑफिस सफर के लिए एक चुनौती मानी जा रही है।
+
+शुरुआती हफ्तों में शानदार प्रदर्शन करने वाली इस फिल्म की रफ्तार चौथे हफ्ते में काफी धीमी हो गई है।.दंगल का रिकॉर्ड तोड़ना हुआ मुश्किलरणबीर कपूर की 'रामायण' ने भारत में 1000 करोड़ रुपये से ज्यादा की कमाई कर बड़ी उपलब्धि हासिल की है। हालांकि, दुनियाभर में 2000 करोड़ रुपये का आंकड़ा पार कर आमिर खान की फिल्म 'दंगल' को पीछे छोड़ना अब मुश्किल नजर आ रहा है।
+
+फिल्म की मौजूदा कमाई को देखते हुए इस लक्ष्य तक पहुंचने के लिए इसे आने वाले दिनों में शानदार प्रदर्शन करना होगा।.मातृभूमि की रिलीज से पहले सलमान खान ने शेयर किया पोस्ट, बोले- एक बार जो मैंने कमिटमेंट कर दी....पहले तीन हफ्तों में की थी रिकॉर्डतोड़ कमाईफिल्म ने रिलीज के पहले हफ्ते में 564.60 करोड़ रुपये का कलेक्शन किया था।
+
+वहीं, दूसरे हफ्ते में 299.15 करोड़ और तीसरे हफ्ते में 128.35 करोड़ रुपये कमाए। इसके बाद चौथे हफ्ते में फिल्म का कारोबार घटकर 62.25 करोड़ रुपये रह गया। फिल्म की ओपनिंग भी शानदार रही थी। इसने पहले दिन भारत में 64.85 करोड़ रुपये कमाए थे। इसके बाद शनिवार को 69.80 करोड़ रुपये का कारोबार किया।.नई फिल्मों से मिलेगी कड़ी टक्कर4 दिसंबर को सिनेमाघरों में सलमान खान की 'मातृभूमि' और श्रद्धा कपूर की 'ईठा' रिलीज हो चुकी हैं।
+
+वहीं, 24 दिसंबर को शाहरुख खान की 'किंग' भी सिनेमाघरों में दस्तक देने वाली है। ऐसे में नई फिल्मों की रिलीज के बीच 'रामायण' के लिए दर्शकों को सिनेमाघरों तक खींचना आसान नहीं होगा। अब देखना होगा कि वीकेंड पर फिल्म की कमाई में कितना उछाल आता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/ramayana-movie-box-office-day-29-collection-ranbir-kapoor-suj05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक रामायण के लिए आगे की राह नहीं आसान, 29वें दिन कमाई में आई भारी गिरावट, मातृभूमि और ईठा से मिलेगी कड़ी टक्कर - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+{
     id: 488,
     title: `Kayley Knight, Emma McLeod in NZ squad for Bangladesh ODIs`,
     slug: `kayley-knight-emma-mcleod-in-nz-squad-for-bangladesh-odis-2026`,
