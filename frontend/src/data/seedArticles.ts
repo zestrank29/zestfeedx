@@ -54,7 +54,1579 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 596,
+    title: `Eyes on changing MCG pitch as Chandrasinghe grafts century`,
+    slug: `eyes-on-changing-mcg-pitch-as-chandrasinghe-grafts-century-2026`,
+    original_title: `Eyes on changing MCG pitch as Chandrasinghe grafts century`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:39:35Z`,
+    updated_at: `2026-12-05T05:39:35Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565535.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Eyes on changing MCG pitch as Chandrasinghe grafts century`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Spinners bowled the majority of the overs on the opening day as runs were hard to come by`,
+    content: `Spinners bowled the majority of the overs on the opening day as runs were hard to come by
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565535.html?ex_cid=OTC-RSS)`,
+    title_en: `Eyes on changing MCG pitch as Chandrasinghe grafts century`,
+    summary_en: `Spinners bowled the majority of the overs on the opening day as runs were hard to come by`,
+    content_en: `Spinners bowled the majority of the overs on the opening day as runs were hard to come by
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565535.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-596`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 11:09:35 IST`,
+    detected_at: `2026-12-05T05:39:34Z`,
+    verified_at: `2026-12-05T05:39:35Z`,
+    approved_at: `2026-12-05T05:39:35Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Eyes on changing MCG pitch as Chandrasinghe grafts century.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 597,
+    title: `Anuerin Donald confirmed as PSL direct signing ahead of auction`,
+    slug: `anuerin-donald-confirmed-as-psl-direct-signing-ahead-of-auction-2026`,
+    original_title: `Anuerin Donald confirmed as PSL direct signing ahead of auction`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:39:35Z`,
+    updated_at: `2026-12-05T05:39:35Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565490.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Anuerin Donald confirmed as PSL direct signing ahead of auction`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `England batter strikes arrangement with PCB after opting not to enter running for IPL deal`,
+    content: `England batter strikes arrangement with PCB after opting not to enter running for IPL deal
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565490.html?ex_cid=OTC-RSS)`,
+    title_en: `Anuerin Donald confirmed as PSL direct signing ahead of auction`,
+    summary_en: `England batter strikes arrangement with PCB after opting not to enter running for IPL deal`,
+    content_en: `England batter strikes arrangement with PCB after opting not to enter running for IPL deal
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565490.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `ipl-2027-tournament-hub`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 11:09:35 IST`,
+    detected_at: `2026-12-05T05:39:34Z`,
+    verified_at: `2026-12-05T05:39:35Z`,
+    approved_at: `2026-12-05T05:39:35Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Anuerin Donald confirmed as PSL direct signing ahead of auction.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 580,
+    title: `ICMR reviews malaria control measures in East Singhbhum`,
+    slug: `icmr-reviews-malaria-control-measures-in-east-singhbhum-2026`,
+    original_title: `ICMR reviews malaria control measures in East Singhbhum`,
+    category: `health`,
+    topic: `seasonal-illnesses`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:23Z`,
+    updated_at: `2026-12-05T05:38:23Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `/images/articles/icmr-reviews-malaria-control-measures-in-east-singhbhum-2026.webp`,
+    image_alt: `ICMR reviews malaria control measures in East Singhbhum`,
+    image_courtesy: `Image: Indian Council of Medical Research (ICMR) (External Source Attribution)`,
+    image_photographer: `Indian Council of Medical Research (ICMR)`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by D`,
+    content: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by Dr Vineet Kumar, consultant with ICMR’s National Vector Borne Disease Control Programme, the team visited Chardih village, where two children reportedly died of cerebral malaria in Nov.
+
+The experts met the bereaved parents and collected details on the circumstances that led to the deaths of Govind Sardar (5) and Priya Sardar (10), both Chardih residents, who allegedly died on Nov 29.The team, which included an entomologist and a laboratory technician, reviewed malaria control measures being implemented by the district health department and examined treatment protocols for patients diagnosed with the disease.
+
+It visited homes of villagers diagnosed with cerebral malaria and asked about medicines prescribed and supplied by district health authorities, officials accompanying the team said.At Potka Community Health Centre (CHC), the experts inspected stocks of anti-malarial drugs and questioned local health officials on standard operating procedures followed after patients test positive for malaria.
+
+They also interacted with Sahiyas (community health workers) to assess their responsibilities and role in containing transmission.The ICMR members examined sanitation and cleanliness in affected villages and reviewed awareness campaigns meant to educate residents on malaria prevention.
+
+State health department programme officer Dr Ranjit Prasad and malaria inspector-cum-state consultant Anil Prasad Singh accompanied the team during the field visit.Civil surgeon Dr Sahir Pall said, “The ICMR team would meet him on Saturday to discuss its observations in detail and work out an effective roadmap for controlling malaria in the district.”The visit comes as East Singhbhum district recorded more than 6,500 vector-borne disease cases between January and October this year, with seven deaths reported during the same period.Stay updated with the latest Ranchi news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms)`,
+    title_en: `ICMR reviews malaria control measures in East Singhbhum`,
+    summary_en: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by D`,
+    content_en: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by Dr Vineet Kumar, consultant with ICMR’s National Vector Borne Disease Control Programme, the team visited Chardih village, where two children reportedly died of cerebral malaria in Nov.
+
+The experts met the bereaved parents and collected details on the circumstances that led to the deaths of Govind Sardar (5) and Priya Sardar (10), both Chardih residents, who allegedly died on Nov 29.The team, which included an entomologist and a laboratory technician, reviewed malaria control measures being implemented by the district health department and examined treatment protocols for patients diagnosed with the disease.
+
+It visited homes of villagers diagnosed with cerebral malaria and asked about medicines prescribed and supplied by district health authorities, officials accompanying the team said.At Potka Community Health Centre (CHC), the experts inspected stocks of anti-malarial drugs and questioned local health officials on standard operating procedures followed after patients test positive for malaria.
+
+They also interacted with Sahiyas (community health workers) to assess their responsibilities and role in containing transmission.The ICMR members examined sanitation and cleanliness in affected villages and reviewed awareness campaigns meant to educate residents on malaria prevention.
+
+State health department programme officer Dr Ranjit Prasad and malaria inspector-cum-state consultant Anil Prasad Singh accompanied the team during the field visit.Civil surgeon Dr Sahir Pall said, “The ICMR team would meet him on Saturday to discuss its observations in detail and work out an effective roadmap for controlling malaria in the district.”The visit comes as East Singhbhum district recorded more than 6,500 vector-borne disease cases between January and October this year, with seven deaths reported during the same period.Stay updated with the latest Ranchi news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR reviews malaria control measures in East Singhbhum.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 581,
+    title: `डेंगू के इस बार सिर्फ 71 मामले आए, 2025 के मुकाबले 224 कम, एक हफ्ते से कोई केस नहीं - Dainik Bhaskar`,
+    slug: `71-2025-224-dainik-bhaskar-2026`,
+    original_title: `डेंगू के इस बार सिर्फ 71 मामले आए, 2025 के मुकाबले 224 कम, एक हफ्ते से कोई केस नहीं - Dainik Bhaskar`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:26Z`,
+    updated_at: `2026-12-05T05:38:26Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/g/local/haryana/rewari/news/only-71-dengue-cases-were-reported-this-year-224-fewer-than-in-2025-and-no-cases-have-been-reported-for-a-week-dbp-139890544.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/71-2025-224-dainik-bhaskar-2026.jpg`,
+    image_alt: `डेंगू के इस बार सिर्फ 71 मामले आए, 2025 के मुकाबले 224 कम, एक हफ्ते से कोई केस नहीं - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `जिले में इस सीजन डेंगू के मामलों में बड़ी गिरावट दर्ज की गई है। स्वास्थ्य विभाग की रिपोर्ट के अनुसार 4 दिसंबर तक जिले में डेंगू के कुल 71 मरीज सामने आए हैं, जो पिछले साल 2025 के कुल 295 मरीजों की तुलना में 224 कम हैं। राहत की बात यह है कि श`,
+    content: `जिले में इस सीजन डेंगू के मामलों में बड़ी गिरावट दर्ज की गई है। स्वास्थ्य विभाग की रिपोर्ट के अनुसार 4 दिसंबर तक जिले में डेंगू के कुल 71 मरीज सामने आए हैं, जो पिछले साल 2025 के कुल 295 मरीजों की तुलना में 224 कम हैं। राहत की बात यह है कि शुक्रवार को कोई नया मामला दर्ज नहीं हुआ और जिले में डेंगू से किसी मौत की पुष्टि नहीं हुई है।
+
+स्वास्थ्य विभाग के आंकड़ों के मुताबिक जिले में डेंगू के आखिरी 2 मरीज 27 नवंबर को मिले थे। अब तक कुल 3,587 सैंपल लिए जा चुके हैं, जबकि शुक्रवार को सरकारी व निजी स्तर पर कोई नया सैंपल एकत्र नहीं हुआ। कुल 71 मरीजों में से 18 सरकारी अस्पतालों और 53 निजी अस्पतालों में सामने आए।
+
+इनमें से 46 मरीजों का इलाज केवल ओपीडी में ही किया गया और उन्हें अस्पताल में भर्ती होने की जरूरत नहीं पड़ी, जबकि 25 भर्ती मरीजों को डिस्चार्ज किया जा चुका है। फिलहाल किसी भी अस्पताल में डेंगू का कोई मरीज भर्ती नहीं है।
+
+क्षेत्रवार स्थिति और अभियान : क्षेत्रवार आंकड़ों पर नजर डालें तो रेवाड़ी शहरी क्षेत्र में सबसे अधिक 32 मामले सामने आए हैं। इसके अलावा सीएचसी बावल में 15, मीरपुर में 14, गुरावड़ा में 5, खोल में 4 और नाहड़ में 1 मरीज मिला है। मच्छरों के पनपने की रोकथाम के लिए टीमों ने अब तक 20,32,154 घरों की जांच की है और 2,869 नोटिस जारी किए गए हैं। वहीं, जिले में मलेरिया के कुल 15 मामले दर्ज हुए हैं, जिनमें 9 स्थानीय और 6 जिले या राज्य से बाहर के हैं। मलेरिया का आखिरी 1 केस 11 नवंबर को सामने आया था। डिप्टी सिविल सर्जन एवं जिला नोडल अधिकारी डॉ. जोगेंद्र तंवर ने लोगों से अपील की है कि टंकियों और घर या आसपास पानी जमा न होने दें, ताकि संक्रामक बीमारियों से बचाव बना रहे। उन्होंने कहा कि इस बार विभाग की तरफ से लगातार अभियान चलाया गया। इसी वजह से जिले में डेंगू की स्थिति नियंत्रण में रही।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/g/local/haryana/rewari/news/only-71-dengue-cases-were-reported-this-year-224-fewer-than-in-2025-and-no-cases-have-been-reported-for-a-week-dbp-139890544.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `डेंगू के इस बार सिर्फ 71 मामले आए, 2025 के मुकाबले 224 कम, एक हफ्ते से कोई केस नहीं - Dainik Bhaskar`,
+    summary_hi: `जिले में इस सीजन डेंगू के मामलों में बड़ी गिरावट दर्ज की गई है। स्वास्थ्य विभाग की रिपोर्ट के अनुसार 4 दिसंबर तक जिले में डेंगू के कुल 71 मरीज सामने आए हैं, जो पिछले साल 2025 के कुल 295 मरीजों की तुलना में 224 कम हैं। राहत की बात यह है कि श`,
+    content_hi: `जिले में इस सीजन डेंगू के मामलों में बड़ी गिरावट दर्ज की गई है। स्वास्थ्य विभाग की रिपोर्ट के अनुसार 4 दिसंबर तक जिले में डेंगू के कुल 71 मरीज सामने आए हैं, जो पिछले साल 2025 के कुल 295 मरीजों की तुलना में 224 कम हैं। राहत की बात यह है कि शुक्रवार को कोई नया मामला दर्ज नहीं हुआ और जिले में डेंगू से किसी मौत की पुष्टि नहीं हुई है।
+
+स्वास्थ्य विभाग के आंकड़ों के मुताबिक जिले में डेंगू के आखिरी 2 मरीज 27 नवंबर को मिले थे। अब तक कुल 3,587 सैंपल लिए जा चुके हैं, जबकि शुक्रवार को सरकारी व निजी स्तर पर कोई नया सैंपल एकत्र नहीं हुआ। कुल 71 मरीजों में से 18 सरकारी अस्पतालों और 53 निजी अस्पतालों में सामने आए।
+
+इनमें से 46 मरीजों का इलाज केवल ओपीडी में ही किया गया और उन्हें अस्पताल में भर्ती होने की जरूरत नहीं पड़ी, जबकि 25 भर्ती मरीजों को डिस्चार्ज किया जा चुका है। फिलहाल किसी भी अस्पताल में डेंगू का कोई मरीज भर्ती नहीं है।
+
+क्षेत्रवार स्थिति और अभियान : क्षेत्रवार आंकड़ों पर नजर डालें तो रेवाड़ी शहरी क्षेत्र में सबसे अधिक 32 मामले सामने आए हैं। इसके अलावा सीएचसी बावल में 15, मीरपुर में 14, गुरावड़ा में 5, खोल में 4 और नाहड़ में 1 मरीज मिला है। मच्छरों के पनपने की रोकथाम के लिए टीमों ने अब तक 20,32,154 घरों की जांच की है और 2,869 नोटिस जारी किए गए हैं। वहीं, जिले में मलेरिया के कुल 15 मामले दर्ज हुए हैं, जिनमें 9 स्थानीय और 6 जिले या राज्य से बाहर के हैं। मलेरिया का आखिरी 1 केस 11 नवंबर को सामने आया था। डिप्टी सिविल सर्जन एवं जिला नोडल अधिकारी डॉ. जोगेंद्र तंवर ने लोगों से अपील की है कि टंकियों और घर या आसपास पानी जमा न होने दें, ताकि संक्रामक बीमारियों से बचाव बना रहे। उन्होंने कहा कि इस बार विभाग की तरफ से लगातार अभियान चलाया गया। इसी वजह से जिले में डेंगू की स्थिति नियंत्रण में रही।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/g/local/haryana/rewari/news/only-71-dengue-cases-were-reported-this-year-224-fewer-than-in-2025-and-no-cases-have-been-reported-for-a-week-dbp-139890544.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक डेंगू के इस बार सिर्फ 71 मामले आए, 2025 के मुकाबले 224 कम, एक हफ्ते से कोई केस नहीं - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 582,
+    title: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    slug: `f-16-goes-down-over-strait-of-hormuz-pilot-in-great-shape-says-trump-2026`,
+    original_title: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:27Z`,
+    updated_at: `2026-12-05T05:38:27Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear e`,
+    content: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months.
+
+A U.S. official, who spoke on condition of anonymity to discuss a sensitive military operation, said a drone boat helped rescue the pilot after the jet went down over the Strait of Hormuz. Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC Tanker explodes near Strait of Hormuz as U.S.
+
+strikes Iranian sea drone: IRGC The U.S. ​military ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC storyline 1 “We don’t know exactly yet,” Mr.
+
+Trump told reporters at the Ronald Reagan Presidential Library in Simi Valley, California, where he is scheduled to give a speech. “It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough and every once in a while you hit something.
+
+But he’s in good shape. Great shape, actually,” he added. The crash was reported earlier by the Wall Street Journal. It is at least the second time a drone boat has rescued service members whose aircraft crashed near the Strait of Hormuz during the Iran war. In the first known operation of its kind by the American military, a drone boat picked up two aviators in June after their Army helicopter went down during a patrol off the coast of Oman, U.S.
+
+Central Command said then. The U.S. military then launched airstrikes on Iran after Mr. Trump blamed the Islamic Republic for shooting down the helicopter in June. Iran retaliated by launching attacks on Bahrain, Kuwait and Jordan.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece)`,
+    title_en: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    summary_en: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear e`,
+    content_en: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months.
+
+A U.S. official, who spoke on condition of anonymity to discuss a sensitive military operation, said a drone boat helped rescue the pilot after the jet went down over the Strait of Hormuz. Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC Tanker explodes near Strait of Hormuz as U.S.
+
+strikes Iranian sea drone: IRGC The U.S. ​military ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC storyline 1 “We don’t know exactly yet,” Mr.
+
+Trump told reporters at the Ronald Reagan Presidential Library in Simi Valley, California, where he is scheduled to give a speech. “It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough and every once in a while you hit something.
+
+But he’s in good shape. Great shape, actually,” he added. The crash was reported earlier by the Wall Street Journal. It is at least the second time a drone boat has rescued service members whose aircraft crashed near the Strait of Hormuz during the Iran war. In the first known operation of its kind by the American military, a drone boat picked up two aviators in June after their Army helicopter went down during a patrol off the coast of Oman, U.S.
+
+Central Command said then. The U.S. military then launched airstrikes on Iran after Mr. Trump blamed the Islamic Republic for shooting down the helicopter in June. Iran retaliated by launching attacks on Bahrain, Kuwait and Jordan.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 583,
+    title: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    slug: `politics-breaking-report-79826-583-2026`,
+    original_title: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:29Z`,
+    updated_at: `2026-12-05T05:38:29Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cm0evrld7vweo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-79826-583-2026.jpg`,
+    image_alt: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    summary_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 584,
+    title: `Gold auctions should be the last resort, no stress seen in systemic level, RBI says - Moneycontrol.com`,
+    slug: `gold-auctions-should-be-the-last-resort-no-stress-seen-in-systemic-lev-2026`,
+    original_title: `Gold auctions should be the last resort, no stress seen in systemic level, RBI says - Moneycontrol.com`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:34Z`,
+    updated_at: `2026-12-05T05:38:34Z`,
+    source_name: `Moneycontrol.com`,
+    source_url: `https://www.moneycontrol.com/news/business/banks/gold-auctions-should-be-the-last-resort-no-stress-seen-in-systemic-level-rbi-says-14096074.html`,
+    source_courtesy: `Source: Moneycontrol.com`,
+    image_url: `/images/articles/gold-auctions-should-be-the-last-resort-no-stress-seen-in-systemic-lev-2026.jpg`,
+    image_alt: `Gold auctions should be the last resort, no stress seen in systemic level, RBI says - Moneycontrol.com`,
+    image_courtesy: `Image: Moneycontrol.com (External Source Attribution)`,
+    image_photographer: `Moneycontrol.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `The Reserve Bank of India said on December 4 that gold auctions should be the last resort for any company, while adding that the central bank has not received any requests from banks for a dispensation on gold loans following the sharp fall`,
+    content: `The Reserve Bank of India said on December 4 that gold auctions should be the last resort for any company, while adding that the central bank has not received any requests from banks for a dispensation on gold loans following the sharp fall in bullion prices.
+
+“We do not have any requests from many banks for any dispensation. So, it's not on the table but in many cases, we'll be watchful of the incoming data, and accordingly, we'll play by the data that emerges,” Swaminathan said during the customary post-monetary policy committee press conference.
+
+Swaminathan, however, said flagged concerns about some non-banking financial companies (NBFCs) pursuing aggressive and pushing more monthly instalment-based loans rather than bullet payment loans, while the underlying customers do not seem to have regular monthly income.
+
+“We are handling them through bilateral exchanges. We are asking them to take a calibrated approach in terms of monitoring the portfolio proactively and engaging with the customers,” Swaminathan said.
+
+Bullion prices have fallen in the last few months. Slipping from its lifetime peak of Rs 1.83 lakh per 10 grams, hit in January, 24K gold is now trading near Rs 1.28 lakh.
+
+The RBI was said to have stepped up monitoring of loan-to-value (LTV) ratios for gold loans, given the sharp downfall in prices.
+
+In recent days, multiple lenders such as Bajaj Finance, DCB Bank and FedFina have launched gold auctions as the LTV ratio has repeatedly breached the regulatory ceiling, forcing margin calls, and thereby triggering auctions.
+
+Industry experts expect more such auctions in the upcoming quarters of the price slips further.
+
+Swaminathan said that the asset quality continues to remain robust, with most gold-loan portfolios still lying with banks.
+
+“Even as of the end of November, the banks' numbers are looking good. We don't see any concern even at the system level or any entity level,” he said.
+
+“At a system level, what we track in terms of the loan-to-value (LTV) is still at a level which is not a matter of concern. 80 per cent of the gold loan book is with the banks, which are at the best of asset quality. This is not a system-level concern as yet.”
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/banks/gold-auctions-should-be-the-last-resort-no-stress-seen-in-systemic-level-rbi-says-14096074.html)`,
+    title_en: `Gold auctions should be the last resort, no stress seen in systemic level, RBI says - Moneycontrol.com`,
+    summary_en: `The Reserve Bank of India said on December 4 that gold auctions should be the last resort for any company, while adding that the central bank has not received any requests from banks for a dispensation on gold loans following the sharp fall`,
+    content_en: `The Reserve Bank of India said on December 4 that gold auctions should be the last resort for any company, while adding that the central bank has not received any requests from banks for a dispensation on gold loans following the sharp fall in bullion prices.
+
+“We do not have any requests from many banks for any dispensation. So, it's not on the table but in many cases, we'll be watchful of the incoming data, and accordingly, we'll play by the data that emerges,” Swaminathan said during the customary post-monetary policy committee press conference.
+
+Swaminathan, however, said flagged concerns about some non-banking financial companies (NBFCs) pursuing aggressive and pushing more monthly instalment-based loans rather than bullet payment loans, while the underlying customers do not seem to have regular monthly income.
+
+“We are handling them through bilateral exchanges. We are asking them to take a calibrated approach in terms of monitoring the portfolio proactively and engaging with the customers,” Swaminathan said.
+
+Bullion prices have fallen in the last few months. Slipping from its lifetime peak of Rs 1.83 lakh per 10 grams, hit in January, 24K gold is now trading near Rs 1.28 lakh.
+
+The RBI was said to have stepped up monitoring of loan-to-value (LTV) ratios for gold loans, given the sharp downfall in prices.
+
+In recent days, multiple lenders such as Bajaj Finance, DCB Bank and FedFina have launched gold auctions as the LTV ratio has repeatedly breached the regulatory ceiling, forcing margin calls, and thereby triggering auctions.
+
+Industry experts expect more such auctions in the upcoming quarters of the price slips further.
+
+Swaminathan said that the asset quality continues to remain robust, with most gold-loan portfolios still lying with banks.
+
+“Even as of the end of November, the banks' numbers are looking good. We don't see any concern even at the system level or any entity level,” he said.
+
+“At a system level, what we track in terms of the loan-to-value (LTV) is still at a level which is not a matter of concern. 80 per cent of the gold loan book is with the banks, which are at the best of asset quality. This is not a system-level concern as yet.”
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/banks/gold-auctions-should-be-the-last-resort-no-stress-seen-in-systemic-level-rbi-says-14096074.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Moneycontrol.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Gold auctions should be the last resort, no stress seen in systemic level, RBI says - Moneycontrol.com.`,
+    primary_source: `Moneycontrol.com`,
+  },
+  {
+    id: 585,
+    title: `Gold Auction: पूरे देश में सोने की नीलामी, सस्ता खरीदने का बेहतरीन मौका, ये है तरीका - AajTak`,
+    slug: `gold-auction-aajtak-2026`,
+    original_title: `Gold Auction: पूरे देश में सोने की नीलामी, सस्ता खरीदने का बेहतरीन मौका, ये है तरीका - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:40Z`,
+    updated_at: `2026-12-05T05:38:40Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/business/utility/story/how-can-you-participate-in-gold-auctions-in-india-complete-guide-tuta-dskc-2713455-2026-12-03`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b11756ee4df2-nbfc-bank-gold-auction-process-035805871.jpg`,
+    image_alt: `Gold Auction: पूरे देश में सोने की नीलामी, सस्ता खरीदने का बेहतरीन मौका, ये है तरीका - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `पूरे देश में गोल्ड लोन की नीलामी होने वाली है. कई कर्जदाता खासकर बैंक और NBFC उन कर्जदारों के गिरवी रखे गहनों को बेचने की घोषणा कर रहे हैं, जिन्होंने अपना लोन नहीं चुकाया है. इसी कड़ी में फेडरल बैंक की यूनिट &#039;फेडबैंक फाइनेंशियल सर्विसे`,
+    content: `पूरे देश में गोल्ड लोन की नीलामी होने वाली है. कई कर्जदाता खासकर बैंक और NBFC उन कर्जदारों के गिरवी रखे गहनों को बेचने की घोषणा कर रहे हैं, जिन्होंने अपना लोन नहीं चुकाया है. इसी कड़ी में फेडरल बैंक की यूनिट &#039;फेडबैंक फाइनेंशियल सर्विसेज&#039; और &#039;बजाज फाइनेंस&#039; ने मंगलवार को नीलामी के नोटिस जारी किए, जिसके बाद बुधवार को &#039;कैपरी ग्लोबल कैपिटल&#039; और &#039;मुथूट फाइनेंस&#039; ने भी ऐसा ही किया है.
+
+और पढ़ेंदरअसल, घरेलू मार्केट में सोने की कीमतों में आई बड़ी गिरावट के कारण गोल्ड लोन (Gold Loan) से जुड़ी नीलामियों में तेजी देखने को मिल रही है. रिपोर्टों के मुताबिक सोने का भाव (22 कैरेट) 29 जनवरी के ₹1,75,340 प्रति 10 ग्राम के स्तर से करीब 27.8% गिरकर 1 दिसंबर 2026 को ₹1,26,585 प्रति 10 ग्राम के आसपास आ गया है.कीमतों में इस गिरावट से कई कर्जदारों के लोन-टू-वैल्यू (LTV) अनुपात प्रभावित हुए हैं, और बकाया न चुका पाने की स्थिति में बैंक और NBFCs गिरवी रखे सोने की सार्वजनिक नीलामी करती हैं.
+
+आम खरीदारों और निवेशकों के लिए यह पारदर्शी प्रक्रिया के जरिए सोना खरीदने का एक अवसर भी बनता है. लोग इस नीलामी में बढ़-चढ़कर हिस्सा लेते हैं. गोल्ड नीलामी क्यों और कैसे होती है?जब कोई कर्जदार तय समय पर गोल्ड लोन की किस्त या मूलधन-ब्याज नहीं चुका पाता है, तो भारतीय रिजर्व बैंक (RBI) के दिशानिर्देशों के तहत ऋणदाता संस्थान पहले लिखित नोटिस और बकाया चुकाने का अंतिम अवसर देते हैं.
+
+इसके बावजूद भुगतान न होने पर बैंक या NBFC एक स्वतंत्र और लाइसेंस प्राप्त नीलामीकर्ता (Auctioneer) के माध्यम से सार्वजनिक नीलामी आयोजित करते हैं. प्रत्येक लॉट में सोने का कुल वजन, शुद्ध वजन, कैरेट शुद्धता और रिजर्व प्राइस पहले से घोषित होता है. Advertisement        खासकर बैंक और NBFC जैसे कि मुथूट फाइनेंस, मणप्पुरम फाइनेंस और SBI समाचार पत्रों और अपनी आधिकारिक वेबसाइटों के &#039;Auction Notice&#039; सेक्शन में नीलामी की तारीख, समय, स्थान और सोने का विवरण प्रकाशित करते हैं.
+
+इसके अलावा अधिकृत ई-ऑक्शन पोर्टल पर भी जानकारी मिलती है. गोल्डस्पैरो (GoldSparrow.in) के फाउंडर रोमन सुरानी की मानें तो नीलामी प्रक्रिया में लगभग 95–97% प्रतिभागी सोने के कारोबार से जुड़े हैं, जिनमें जौहरी, रिफाइनरी, बुलियन डीलर और सोने के व्यापारी शामिल हैं, जबकि बाकी 3–5% हिस्सेदारी व्यक्तिगत खरीदारों की है.
+
+उन्होंने कहा, &#039;व्यक्तिगत खरीदारों की भागीदारी काफी सीमित है, क्योंकि सोने की नीलामी में उद्योग की जानकारी, शुद्धता और मूल्यांकन की समझ, तथा नीलामी प्रक्रिया की जानकारी होना आवश्यक है.&#039;नीलामी में कैसे हिस्सा लेंरजिस्ट्रेशन और KYC पूरा करें: नीलामी में बोली लगाने के लिए इच्छुक खरीदार को निर्धारित तारीख से पहले या नीलामी केंद्र पर रजिस्ट्रेशन कराना होता है.
+
+इसके लिए पैन कार्ड (PAN), आधार कार्ड या ड्राइविंग लाइसेंस जैसे मान्य केवाईसी दस्तावेज जमा करना अनिवार्य है.अर्नेस्ट मनी डिपॉजिट (EMD) जमा करें: बोली में शामिल होने की गंभीरता सुनिश्चित करने के लिए ऋणदाता एक निश्चित बयाना राशि जमा कराते हैं. अगर आप बोली नहीं जीतते हैं, तो यह राशि वापस कर दी जाती है.
+
+Advertisement        नीलामी प्रक्रिया बैंक शाखा, उसी शहर के निर्धारित केंद्र या डिजिटल ई-ऑक्शन प्लेटफॉर्म पर होती है. आरक्षित मूल्य, जो आमतौर पर 22 कैरेट सोने के हालिया औसत बाजार भाव के आधार पर तय होता है, नीलामी में सबसे ऊंची बोली लगाने वाले को विजेता घोषित किया जाता है. बोली जीतने के बाद तय समयसीमा के भीतर शेष राशि का भुगतान करना होता है, जिसके बाद संबंधित शाखा से सोने के आभूषण सौंप दिए जाते हैं.
+
+खरीदारों के लिए जरूरी सावधानियांनीलामी में हिस्सा लेने से पहले सोने की शुद्धता, पत्थरों या नगीनों के वजन की कटौती और अतिरिक्त करों (जैसे GST) की स्पष्ट जानकारी जरूर लें. नीलामी &#039;जैसा है जहां है&#039; के आधार पर होती है, इसलिए बोली लगाने से पहले सभी शर्तों को ध्यान से पढ़ना बेहद जरूरी है.
+
+---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/how-can-you-participate-in-gold-auctions-in-india-complete-guide-tuta-dskc-2713455-2026-12-03)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold Auction: पूरे देश में सोने की नीलामी, सस्ता खरीदने का बेहतरीन मौका, ये है तरीका - AajTak`,
+    summary_hi: `पूरे देश में गोल्ड लोन की नीलामी होने वाली है. कई कर्जदाता खासकर बैंक और NBFC उन कर्जदारों के गिरवी रखे गहनों को बेचने की घोषणा कर रहे हैं, जिन्होंने अपना लोन नहीं चुकाया है. इसी कड़ी में फेडरल बैंक की यूनिट &#039;फेडबैंक फाइनेंशियल सर्विसे`,
+    content_hi: `पूरे देश में गोल्ड लोन की नीलामी होने वाली है. कई कर्जदाता खासकर बैंक और NBFC उन कर्जदारों के गिरवी रखे गहनों को बेचने की घोषणा कर रहे हैं, जिन्होंने अपना लोन नहीं चुकाया है. इसी कड़ी में फेडरल बैंक की यूनिट &#039;फेडबैंक फाइनेंशियल सर्विसेज&#039; और &#039;बजाज फाइनेंस&#039; ने मंगलवार को नीलामी के नोटिस जारी किए, जिसके बाद बुधवार को &#039;कैपरी ग्लोबल कैपिटल&#039; और &#039;मुथूट फाइनेंस&#039; ने भी ऐसा ही किया है.
+
+और पढ़ेंदरअसल, घरेलू मार्केट में सोने की कीमतों में आई बड़ी गिरावट के कारण गोल्ड लोन (Gold Loan) से जुड़ी नीलामियों में तेजी देखने को मिल रही है. रिपोर्टों के मुताबिक सोने का भाव (22 कैरेट) 29 जनवरी के ₹1,75,340 प्रति 10 ग्राम के स्तर से करीब 27.8% गिरकर 1 दिसंबर 2026 को ₹1,26,585 प्रति 10 ग्राम के आसपास आ गया है.कीमतों में इस गिरावट से कई कर्जदारों के लोन-टू-वैल्यू (LTV) अनुपात प्रभावित हुए हैं, और बकाया न चुका पाने की स्थिति में बैंक और NBFCs गिरवी रखे सोने की सार्वजनिक नीलामी करती हैं.
+
+आम खरीदारों और निवेशकों के लिए यह पारदर्शी प्रक्रिया के जरिए सोना खरीदने का एक अवसर भी बनता है. लोग इस नीलामी में बढ़-चढ़कर हिस्सा लेते हैं. गोल्ड नीलामी क्यों और कैसे होती है?जब कोई कर्जदार तय समय पर गोल्ड लोन की किस्त या मूलधन-ब्याज नहीं चुका पाता है, तो भारतीय रिजर्व बैंक (RBI) के दिशानिर्देशों के तहत ऋणदाता संस्थान पहले लिखित नोटिस और बकाया चुकाने का अंतिम अवसर देते हैं.
+
+इसके बावजूद भुगतान न होने पर बैंक या NBFC एक स्वतंत्र और लाइसेंस प्राप्त नीलामीकर्ता (Auctioneer) के माध्यम से सार्वजनिक नीलामी आयोजित करते हैं. प्रत्येक लॉट में सोने का कुल वजन, शुद्ध वजन, कैरेट शुद्धता और रिजर्व प्राइस पहले से घोषित होता है. Advertisement        खासकर बैंक और NBFC जैसे कि मुथूट फाइनेंस, मणप्पुरम फाइनेंस और SBI समाचार पत्रों और अपनी आधिकारिक वेबसाइटों के &#039;Auction Notice&#039; सेक्शन में नीलामी की तारीख, समय, स्थान और सोने का विवरण प्रकाशित करते हैं.
+
+इसके अलावा अधिकृत ई-ऑक्शन पोर्टल पर भी जानकारी मिलती है. गोल्डस्पैरो (GoldSparrow.in) के फाउंडर रोमन सुरानी की मानें तो नीलामी प्रक्रिया में लगभग 95–97% प्रतिभागी सोने के कारोबार से जुड़े हैं, जिनमें जौहरी, रिफाइनरी, बुलियन डीलर और सोने के व्यापारी शामिल हैं, जबकि बाकी 3–5% हिस्सेदारी व्यक्तिगत खरीदारों की है.
+
+उन्होंने कहा, &#039;व्यक्तिगत खरीदारों की भागीदारी काफी सीमित है, क्योंकि सोने की नीलामी में उद्योग की जानकारी, शुद्धता और मूल्यांकन की समझ, तथा नीलामी प्रक्रिया की जानकारी होना आवश्यक है.&#039;नीलामी में कैसे हिस्सा लेंरजिस्ट्रेशन और KYC पूरा करें: नीलामी में बोली लगाने के लिए इच्छुक खरीदार को निर्धारित तारीख से पहले या नीलामी केंद्र पर रजिस्ट्रेशन कराना होता है.
+
+इसके लिए पैन कार्ड (PAN), आधार कार्ड या ड्राइविंग लाइसेंस जैसे मान्य केवाईसी दस्तावेज जमा करना अनिवार्य है.अर्नेस्ट मनी डिपॉजिट (EMD) जमा करें: बोली में शामिल होने की गंभीरता सुनिश्चित करने के लिए ऋणदाता एक निश्चित बयाना राशि जमा कराते हैं. अगर आप बोली नहीं जीतते हैं, तो यह राशि वापस कर दी जाती है.
+
+Advertisement        नीलामी प्रक्रिया बैंक शाखा, उसी शहर के निर्धारित केंद्र या डिजिटल ई-ऑक्शन प्लेटफॉर्म पर होती है. आरक्षित मूल्य, जो आमतौर पर 22 कैरेट सोने के हालिया औसत बाजार भाव के आधार पर तय होता है, नीलामी में सबसे ऊंची बोली लगाने वाले को विजेता घोषित किया जाता है. बोली जीतने के बाद तय समयसीमा के भीतर शेष राशि का भुगतान करना होता है, जिसके बाद संबंधित शाखा से सोने के आभूषण सौंप दिए जाते हैं.
+
+खरीदारों के लिए जरूरी सावधानियांनीलामी में हिस्सा लेने से पहले सोने की शुद्धता, पत्थरों या नगीनों के वजन की कटौती और अतिरिक्त करों (जैसे GST) की स्पष्ट जानकारी जरूर लें. नीलामी &#039;जैसा है जहां है&#039; के आधार पर होती है, इसलिए बोली लगाने से पहले सभी शर्तों को ध्यान से पढ़ना बेहद जरूरी है.
+
+---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/utility/story/how-can-you-participate-in-gold-auctions-in-india-complete-guide-tuta-dskc-2713455-2026-12-03)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold Auction: पूरे देश में सोने की नीलामी, सस्ता खरीदने का बेहतरीन मौका, ये है तरीका - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 586,
+    title: `Today's Wordle Hints & Answer - December 4, 2026 (Puzzle #1994) - ScreenRant`,
+    slug: `todays-wordle-hints-answer-december-4-2026-puzzle-1994-screenrant-2026`,
+    original_title: `Today's Wordle Hints & Answer - December 4, 2026 (Puzzle #1994) - ScreenRant`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:42Z`,
+    updated_at: `2026-12-05T05:38:42Z`,
+    source_name: `ScreenRant`,
+    source_url: `https://screenrant.com/todays-wordle-hints-answer-december-4-2026-puzzle-1994/`,
+    source_courtesy: `Source: ScreenRant`,
+    image_url: `/images/articles/todays-wordle-hints-answer-december-4-2026-puzzle-1994-screenrant-2026.jpg`,
+    image_alt: `Today's Wordle Hints & Answer - December 4, 2026 (Puzzle #1994) - ScreenRant`,
+    image_courtesy: `Image: ScreenRant (External Source Attribution)`,
+    image_photographer: `ScreenRant`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Today's Wordle has an answer you may know instinctively, with a pattern that you may come to naturally without using too many clues. However, for those who don't recognize that pattern, the puzzle can be incredibly difficult. Seemingly rand`,
+    content: `Today's Wordle has an answer you may know instinctively, with a pattern that you may come to naturally without using too many clues. However, for those who don't recognize that pattern, the puzzle can be incredibly difficult. Seemingly random letters combine to form an answer, making the hints you get crucial to understanding the Wordle 's odd setup.
+
+Many veterans prefer to use Wordle ’s hard mode as it prevents them from using random guesses and is a bit more strategic. This mode doesn’t let players reuse confirmed letters in other spots , which will prevent you from wasting your attempts on random words. Using this mode in tandem with some hints may just let you solve today’s Wordle without cheating.
+
+### Best Starting Words For Today’s Wordle Answer
+
+### Three Starting Words To Help You Solve Wordle
+
+If you are wondering which words to start your Wordle puzzle with, we have three recommendations that serve different purposes. One starting word will pose a difficult challenge, while the other two should help you find the answer faster. All three suggestions either share consonants, vowels, or the same letters as the answer, so that you can solve today’s Wordle without using hints.
+
+There are a few best starting words and combos you can use for future Wordle answers; however, the suggestions below are tailored for today’s Wordle answer.
+
+There is only one vowel in today's Wordle answer , with four very different consonants pairing with it to form the right answer. There aren't familiar patterns for you to work with through these consonants, making phrases like "TH" unreliable to give you a solid foundation. This turns your starting guess into something more important than you would think, turning shots in the dark into legitimate clues to work with.
+
+### Challenging Start Word For Today's Wordle
+
+### Medium Start Word For Today's Wordle
+
+### Save Your Wordle Streak: Hints For Today's Wordle Answer
+
+If you have used a few attempts and don’t want to waste more on random guesses, it might be time to use some hints. The hints provided below will point you in the right direction but will not spoil the answer . So, you will still need to use a guess to solve today’s Wordle answer, albeit with just a bit more information.
+
+There are no repeating letters used in the puzzle.
+
+The answer is used both as a noun and a verb.
+
+Describes contending in physical conflict, arguing, or putting forth a strong effort against something.
+
+The above hint has the meaning of today's word as a verb, but as a noun, it can also mean the actual act of a physical struggle, argument, a sports bout, or the will to resist . Some people may switch this term to someone having "fire" within them to accomplish something in contention against someone else. Competition or conflict is at the heart of the Wordle today, giving you the much-needed context to discover the answer.
+
+If you have used five attempts and don’t want to lose your streak to another random guess, it’s better to use the actual answer to solve today’s Wordle answer . However, if you used all the starting words we mentioned earlier, you could have solved today’s answer in four to five attempts. Nevertheless, here’s the actual answer that solves today’s puzzle.
+
+December 4's Wordle answer is RADAR
+
+If you’re wondering which answers Wordle has already used, here’s a list of the past 10 answers.
+
+If you still crave more games similar to Wordle , we have three options that you can explore. These games don’t take too much of your time and are the perfect game to play after Wordle . They offer something unique but should be easy to understand and play during short breaks.
+
+Find the four words that share something in common. Find hints and tips to beat Connections with our daily answer article.
+
+Guess the mystery country in the fewest number of guesses.
+
+Satisfy every "Rule" that the game prompts once a player has entered the desired password. Rules can conflict with each other as you progress.
+
+Guess the country based on the map image.
+
+---
+
+**Original Source:** [ScreenRant](https://screenrant.com/todays-wordle-hints-answer-december-4-2026-puzzle-1994/)`,
+    title_en: `Today's Wordle Hints & Answer - December 4, 2026 (Puzzle #1994) - ScreenRant`,
+    summary_en: `Today's Wordle has an answer you may know instinctively, with a pattern that you may come to naturally without using too many clues. However, for those who don't recognize that pattern, the puzzle can be incredibly difficult. Seemingly rand`,
+    content_en: `Today's Wordle has an answer you may know instinctively, with a pattern that you may come to naturally without using too many clues. However, for those who don't recognize that pattern, the puzzle can be incredibly difficult. Seemingly random letters combine to form an answer, making the hints you get crucial to understanding the Wordle 's odd setup.
+
+Many veterans prefer to use Wordle ’s hard mode as it prevents them from using random guesses and is a bit more strategic. This mode doesn’t let players reuse confirmed letters in other spots , which will prevent you from wasting your attempts on random words. Using this mode in tandem with some hints may just let you solve today’s Wordle without cheating.
+
+### Best Starting Words For Today’s Wordle Answer
+
+### Three Starting Words To Help You Solve Wordle
+
+If you are wondering which words to start your Wordle puzzle with, we have three recommendations that serve different purposes. One starting word will pose a difficult challenge, while the other two should help you find the answer faster. All three suggestions either share consonants, vowels, or the same letters as the answer, so that you can solve today’s Wordle without using hints.
+
+There are a few best starting words and combos you can use for future Wordle answers; however, the suggestions below are tailored for today’s Wordle answer.
+
+There is only one vowel in today's Wordle answer , with four very different consonants pairing with it to form the right answer. There aren't familiar patterns for you to work with through these consonants, making phrases like "TH" unreliable to give you a solid foundation. This turns your starting guess into something more important than you would think, turning shots in the dark into legitimate clues to work with.
+
+### Challenging Start Word For Today's Wordle
+
+### Medium Start Word For Today's Wordle
+
+### Save Your Wordle Streak: Hints For Today's Wordle Answer
+
+If you have used a few attempts and don’t want to waste more on random guesses, it might be time to use some hints. The hints provided below will point you in the right direction but will not spoil the answer . So, you will still need to use a guess to solve today’s Wordle answer, albeit with just a bit more information.
+
+There are no repeating letters used in the puzzle.
+
+The answer is used both as a noun and a verb.
+
+Describes contending in physical conflict, arguing, or putting forth a strong effort against something.
+
+The above hint has the meaning of today's word as a verb, but as a noun, it can also mean the actual act of a physical struggle, argument, a sports bout, or the will to resist . Some people may switch this term to someone having "fire" within them to accomplish something in contention against someone else. Competition or conflict is at the heart of the Wordle today, giving you the much-needed context to discover the answer.
+
+If you have used five attempts and don’t want to lose your streak to another random guess, it’s better to use the actual answer to solve today’s Wordle answer . However, if you used all the starting words we mentioned earlier, you could have solved today’s answer in four to five attempts. Nevertheless, here’s the actual answer that solves today’s puzzle.
+
+December 4's Wordle answer is RADAR
+
+If you’re wondering which answers Wordle has already used, here’s a list of the past 10 answers.
+
+If you still crave more games similar to Wordle , we have three options that you can explore. These games don’t take too much of your time and are the perfect game to play after Wordle . They offer something unique but should be easy to understand and play during short breaks.
+
+Find the four words that share something in common. Find hints and tips to beat Connections with our daily answer article.
+
+Guess the mystery country in the fewest number of guesses.
+
+Satisfy every "Rule" that the game prompts once a player has entered the desired password. Rules can conflict with each other as you progress.
+
+Guess the country based on the map image.
+
+---
+
+**Original Source:** [ScreenRant](https://screenrant.com/todays-wordle-hints-answer-december-4-2026-puzzle-1994/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to ScreenRant.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Today's Wordle Hints & Answer - December 4, 2026 (Puzzle #1994) - ScreenRant.`,
+    primary_source: `ScreenRant`,
+  },
+  {
+    id: 587,
+    title: `Blaupunkt Home Theatre Launch : Dolby Atmos के साथ आया ब्लाउपंक्ट का नया साउंडबार, जानें खासियत - ABP News`,
+    slug: `blaupunkt-home-theatre-launch-dolby-atmos-abp-news-2026`,
+    original_title: `Blaupunkt Home Theatre Launch : Dolby Atmos के साथ आया ब्लाउपंक्ट का नया साउंडबार, जानें खासियत - ABP News`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:44Z`,
+    updated_at: `2026-12-05T05:38:44Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/technology/blaupunkt-sbw600-blockbuster-launch-in-india-with-dolby-atmos-know-its-price-and-specifications-3223235`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/blaupunkt-home-theatre-launch-dolby-atmos-abp-news-2026.jpg`,
+    image_alt: `Blaupunkt Home Theatre Launch : Dolby Atmos के साथ आया ब्लाउपंक्ट का नया साउंडबार, जानें खासियत - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Blaupunkt Home Theatre Launch : Blaupunkt ने भारत में अपना नया होम थिएटर सिस्टम SBW600 Blockbuster लॉन्च किया है. कंपनी का यह नया ऑडियो सिस्टम खासतौर पर उन लोगों के लिए पेश किया गया है, जो घर पर ही थिएटर जैसा साउंड एक्सपीरियंस चाहते हैं. इस`,
+    content: `Blaupunkt Home Theatre Launch : Blaupunkt ने भारत में अपना नया होम थिएटर सिस्टम SBW600 Blockbuster लॉन्च किया है. कंपनी का यह नया ऑडियो सिस्टम खासतौर पर उन लोगों के लिए पेश किया गया है, जो घर पर ही थिएटर जैसा साउंड एक्सपीरियंस चाहते हैं. इसमें 10.4.2-चैनल ऑडियो सेटअप, Dolby Atmos सपोर्ट और वायरलेस रियर सैटेलाइट स्पीकर्स दिए गए हैं.
+
+कंपनी ने इसमें 1,000W RMS आउटपुट का दावा भी किया है. इसके अलावा बेहतर बास के लिए अलग से वायरलेस सबवूफर मिलता है. तो आइए जानते हैं कि इसकी कीमत, उपलब्धता और फीचर्स क्या हैं.&nbsp;
+Blaupunkt SBW600 Blockbuster के खास फीचर्स क्या हैं? इस होम थिएटर सिस्टम की सबसे बड़ी खासियत इसका 10.4.2-चैनल कॉन्फिगरेशन है.
+
+इसमें 1,000W RMS आउटपुट मिलने का दावा किया गया है. Dolby Atmos सपोर्ट की मदद से यह आवाज को अलग-अलग दिशाओं से सुनाई देने जैसा एक्सपीरियंस देने के लिए डिजाइन किया गया है. साउंडबार में कुल 10 ड्राइवर दिए गए हैं. इनमें छह फ्रंट-फेसिंग, दो अप-फायरिंग और दो साइड-फायरिंग ड्राइवर शामिल हैं.&nbsp;
+वायरलेस रियर स्पीकर्स और सबवूफर
+Blaupunkt के इस सिस्टम में दो वायरलेस रियर सैटेलाइट स्पीकर्स भी मिलते हैं.
+
+इनमें से हर स्पीकर में 2.5 इंच का फ्रंट-फायरिंग और 2 इंच का अप-फायरिंग ड्राइवर मौजूद है. ये स्पीकर्स 5.8GHz वायरलेस कनेक्शन के जरिए साउंडबार से जुड़ते हैं. बास के लिए इसमें 8 इंच का वायरलेस सबवूफर दिया गया है, जिसमें बास रेडिएटर भी मौजूद है. कंपनी का दावा है कि यह 20Hz तक की कम फ्रीक्वेंसी वाली आवाज को सपोर्ट करता है.
+
+सबवूफर की ऑपरेटिंग रेंज 20Hz से 80Hz बताई गई है.&nbsp;
+यह भी पढ़ें - 88 हजार में Galaxy S25 Ultra, जानें क्या है डील और ऑफर्स? कनेक्टिविटी और दूसरे फीचर्स क्या हैं? कनेक्टिविटी के लिए SBW600 Blockbuster में HDMI eARC, ऑप्टिकल, कोएक्सियल और ब्लूटूथ के ऑप्शन मिलते हैं. इनके जरिए इसे कम्पैटिबल टीवी, सेट-टॉप बॉक्स, गेमिंग कंसोल और स्मार्टफोन से कनेक्ट किया जा सकता है.
+
+इसमें एक LED डिस्प्ले भी दिया गया है, जो जरूरी स्टेटस की जानकारी दिखाता है. इस होम थिएटर के साथ रिमोट कंट्रोल भी मिलता है. इसकी मदद से यूजर अलग-अलग EQ मोड चुन सकते हैं. इसके अलावा, रिमोट से 10.4.2 और 10.2 चैनल कॉन्फिगरेशन के बीच भी स्विच किया जा सकता है. Blaupunkt SBW600 Blockbuster की कीमत और उपलब्धता
+Blaupunkt SBW600 Blockbuster को भारत में लॉन्च कर दिया गया है और यह Amazon पर खरीदने के लिए उपलब्ध है.
+
+कंपनी ने इसकी कीमत 44,990 रुपये रखी है. यह भी पढ़ें - Apple App Store Awards 2026 : आपके iPhone में हैं ये अवॉर्ड विनिंग ऐप्स? Apple ने जारी की लिस्ट
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/blaupunkt-sbw600-blockbuster-launch-in-india-with-dolby-atmos-know-its-price-and-specifications-3223235)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Blaupunkt Home Theatre Launch : Dolby Atmos के साथ आया ब्लाउपंक्ट का नया साउंडबार, जानें खासियत - ABP News`,
+    summary_hi: `Blaupunkt Home Theatre Launch : Blaupunkt ने भारत में अपना नया होम थिएटर सिस्टम SBW600 Blockbuster लॉन्च किया है. कंपनी का यह नया ऑडियो सिस्टम खासतौर पर उन लोगों के लिए पेश किया गया है, जो घर पर ही थिएटर जैसा साउंड एक्सपीरियंस चाहते हैं. इस`,
+    content_hi: `Blaupunkt Home Theatre Launch : Blaupunkt ने भारत में अपना नया होम थिएटर सिस्टम SBW600 Blockbuster लॉन्च किया है. कंपनी का यह नया ऑडियो सिस्टम खासतौर पर उन लोगों के लिए पेश किया गया है, जो घर पर ही थिएटर जैसा साउंड एक्सपीरियंस चाहते हैं. इसमें 10.4.2-चैनल ऑडियो सेटअप, Dolby Atmos सपोर्ट और वायरलेस रियर सैटेलाइट स्पीकर्स दिए गए हैं.
+
+कंपनी ने इसमें 1,000W RMS आउटपुट का दावा भी किया है. इसके अलावा बेहतर बास के लिए अलग से वायरलेस सबवूफर मिलता है. तो आइए जानते हैं कि इसकी कीमत, उपलब्धता और फीचर्स क्या हैं.&nbsp;
+Blaupunkt SBW600 Blockbuster के खास फीचर्स क्या हैं? इस होम थिएटर सिस्टम की सबसे बड़ी खासियत इसका 10.4.2-चैनल कॉन्फिगरेशन है.
+
+इसमें 1,000W RMS आउटपुट मिलने का दावा किया गया है. Dolby Atmos सपोर्ट की मदद से यह आवाज को अलग-अलग दिशाओं से सुनाई देने जैसा एक्सपीरियंस देने के लिए डिजाइन किया गया है. साउंडबार में कुल 10 ड्राइवर दिए गए हैं. इनमें छह फ्रंट-फेसिंग, दो अप-फायरिंग और दो साइड-फायरिंग ड्राइवर शामिल हैं.&nbsp;
+वायरलेस रियर स्पीकर्स और सबवूफर
+Blaupunkt के इस सिस्टम में दो वायरलेस रियर सैटेलाइट स्पीकर्स भी मिलते हैं.
+
+इनमें से हर स्पीकर में 2.5 इंच का फ्रंट-फायरिंग और 2 इंच का अप-फायरिंग ड्राइवर मौजूद है. ये स्पीकर्स 5.8GHz वायरलेस कनेक्शन के जरिए साउंडबार से जुड़ते हैं. बास के लिए इसमें 8 इंच का वायरलेस सबवूफर दिया गया है, जिसमें बास रेडिएटर भी मौजूद है. कंपनी का दावा है कि यह 20Hz तक की कम फ्रीक्वेंसी वाली आवाज को सपोर्ट करता है.
+
+सबवूफर की ऑपरेटिंग रेंज 20Hz से 80Hz बताई गई है.&nbsp;
+यह भी पढ़ें - 88 हजार में Galaxy S25 Ultra, जानें क्या है डील और ऑफर्स? कनेक्टिविटी और दूसरे फीचर्स क्या हैं? कनेक्टिविटी के लिए SBW600 Blockbuster में HDMI eARC, ऑप्टिकल, कोएक्सियल और ब्लूटूथ के ऑप्शन मिलते हैं. इनके जरिए इसे कम्पैटिबल टीवी, सेट-टॉप बॉक्स, गेमिंग कंसोल और स्मार्टफोन से कनेक्ट किया जा सकता है.
+
+इसमें एक LED डिस्प्ले भी दिया गया है, जो जरूरी स्टेटस की जानकारी दिखाता है. इस होम थिएटर के साथ रिमोट कंट्रोल भी मिलता है. इसकी मदद से यूजर अलग-अलग EQ मोड चुन सकते हैं. इसके अलावा, रिमोट से 10.4.2 और 10.2 चैनल कॉन्फिगरेशन के बीच भी स्विच किया जा सकता है. Blaupunkt SBW600 Blockbuster की कीमत और उपलब्धता
+Blaupunkt SBW600 Blockbuster को भारत में लॉन्च कर दिया गया है और यह Amazon पर खरीदने के लिए उपलब्ध है.
+
+कंपनी ने इसकी कीमत 44,990 रुपये रखी है. यह भी पढ़ें - Apple App Store Awards 2026 : आपके iPhone में हैं ये अवॉर्ड विनिंग ऐप्स? Apple ने जारी की लिस्ट
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/blaupunkt-sbw600-blockbuster-launch-in-india-with-dolby-atmos-know-its-price-and-specifications-3223235)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Blaupunkt Home Theatre Launch : Dolby Atmos के साथ आया ब्लाउपंक्ट का नया साउंडबार, जानें खासियत - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 588,
+    title: `Chinese immigrant left brain dead after teenagers attack him At Brooklyn subway station; both charged - v`,
+    slug: `chinese-immigrant-left-brain-dead-after-teenagers-attack-him-at-brookl-2026`,
+    original_title: `Chinese immigrant left brain dead after teenagers attack him At Brooklyn subway station; both charged - v`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:47Z`,
+    updated_at: `2026-12-05T05:38:47Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/world/us/chinese-immigrant-left-brain-dead-after-teenagers-attack-him-at-brooklyn-subway-station-both-charged-video/articleshow/136448511.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/chinese-immigrant-left-brain-dead-after-teenagers-attack-him-at-brookl-2026.jpg`,
+    image_alt: `Chinese immigrant left brain dead after teenagers attack him At Brooklyn subway station; both charged - v`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `A 42-year-old Chinese immigrant was left with a severe brain injury after two teenagers allegedly attacked him at a Brooklyn subway station while he was travelling home from work on the eve of Thanksgiving.The victim, Jie Cai Liang, was rep`,
+    content: `A 42-year-old Chinese immigrant was left with a severe brain injury after two teenagers allegedly attacked him at a Brooklyn subway station while he was travelling home from work on the eve of Thanksgiving.The victim, Jie Cai Liang, was repeatedly punched in the face and body after getting off a D train at Fort Hamilton Parkway station in Borough Park on November 25, the New York Police Department said.The two suspects, identified as a 12-year-old boy and a 17-year-old, have been arrested and charged with attempted murder and assault.
+
+The younger suspect was taken into custody on Friday, while the older teenager was arrested on Tuesday morning. Police are also looking for a woman suspected of involvement in the incident.Video footage of the assault circulated online showed that the teenagers following Liang after he left the train and attacking him on the platform.
+
+The footage reportedly captured one of the boys repeatedly striking Liang before stomping on his head as he lay on the ground.The two accused were identified as Christopher Rodriguez, 12, and Naizaya Gaddist, 17, New York Post reported citing Police sources.The attack left Liang paralysed and dependent on life support, his cousin Jiming Wu told CBS News.
+
+Wu said doctors believed his cousin was already brain dead and that his body was being kept functioning with the help of machines.Wu said Liang had moved to the United States from China's Guangdong province in 2022, hoping to build a new life and eventually become a citizen.“He started here by himself, because he wanted to become a citizen,” Wu told CBS News.The family has also raised concerns about the circumstances leading to the assault.
+
+Wu suggested that a language barrier may have played a role, saying the attackers appeared to have interpreted Liang's inability to respond in English as disrespect.Authorities have not classified the incident as a hate crime. However, New York City Councilwoman Susan Zhuang has called for a full investigation into whether the attack was motivated by bias against the immigrant, CBS News reported.Liang's family has expressed concern about the legal consequences for the 12-year-old suspect.
+
+Under New York state law, a person under 13 cannot be tried as an adult for a homicide offence, the newspaper reported.You use AI every day. Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/us/chinese-immigrant-left-brain-dead-after-teenagers-attack-him-at-brooklyn-subway-station-both-charged-video/articleshow/136448511.cms)`,
+    title_en: `Chinese immigrant left brain dead after teenagers attack him At Brooklyn subway station; both charged - v`,
+    summary_en: `A 42-year-old Chinese immigrant was left with a severe brain injury after two teenagers allegedly attacked him at a Brooklyn subway station while he was travelling home from work on the eve of Thanksgiving.The victim, Jie Cai Liang, was rep`,
+    content_en: `A 42-year-old Chinese immigrant was left with a severe brain injury after two teenagers allegedly attacked him at a Brooklyn subway station while he was travelling home from work on the eve of Thanksgiving.The victim, Jie Cai Liang, was repeatedly punched in the face and body after getting off a D train at Fort Hamilton Parkway station in Borough Park on November 25, the New York Police Department said.The two suspects, identified as a 12-year-old boy and a 17-year-old, have been arrested and charged with attempted murder and assault.
+
+The younger suspect was taken into custody on Friday, while the older teenager was arrested on Tuesday morning. Police are also looking for a woman suspected of involvement in the incident.Video footage of the assault circulated online showed that the teenagers following Liang after he left the train and attacking him on the platform.
+
+The footage reportedly captured one of the boys repeatedly striking Liang before stomping on his head as he lay on the ground.The two accused were identified as Christopher Rodriguez, 12, and Naizaya Gaddist, 17, New York Post reported citing Police sources.The attack left Liang paralysed and dependent on life support, his cousin Jiming Wu told CBS News.
+
+Wu said doctors believed his cousin was already brain dead and that his body was being kept functioning with the help of machines.Wu said Liang had moved to the United States from China's Guangdong province in 2022, hoping to build a new life and eventually become a citizen.“He started here by himself, because he wanted to become a citizen,” Wu told CBS News.The family has also raised concerns about the circumstances leading to the assault.
+
+Wu suggested that a language barrier may have played a role, saying the attackers appeared to have interpreted Liang's inability to respond in English as disrespect.Authorities have not classified the incident as a hate crime. However, New York City Councilwoman Susan Zhuang has called for a full investigation into whether the attack was motivated by bias against the immigrant, CBS News reported.Liang's family has expressed concern about the legal consequences for the 12-year-old suspect.
+
+Under New York state law, a person under 13 cannot be tried as an adult for a homicide offence, the newspaper reported.You use AI every day. Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/us/chinese-immigrant-left-brain-dead-after-teenagers-attack-him-at-brooklyn-subway-station-both-charged-video/articleshow/136448511.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Chinese immigrant left brain dead after teenagers attack him At Brooklyn subway station; both charged - v.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 589,
+    title: `चीन: सुरंग के अंदर धधक उठा ट्रक, देखते ही देखते 26 लोगों की मौत - AajTak`,
+    slug: `26-aajtak-2026`,
+    original_title: `चीन: सुरंग के अंदर धधक उठा ट्रक, देखते ही देखते 26 लोगों की मौत - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:53Z`,
+    updated_at: `2026-12-05T05:38:53Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/world/story/china-shenhai-expressway-tunnel-fire-twenty-six-killed-ntc-acwi-dskc-2714692-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b138d14b4b96-china-tunnel-fire-050331501.jpg`,
+    image_alt: `चीन: सुरंग के अंदर धधक उठा ट्रक, देखते ही देखते 26 लोगों की मौत - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `चीन: सुरंग के अंदर धधक उठा ट्रक, देखते ही देखते 26 लोगों की मौत AajTak चीन में बड़ा हादसा: सुरंग के अंदर ट्रक में लगी आग, टनल में फंसी कई गाड़ियां, 26 लोगों की गई जान Navbharat Live चीन में ट्रैफिक टनल में लगी भीषण आग, 26 लोगों की मौत India`,
+    content: `### चीन के फुजियान प्रांत में शेनहाई एक्सप्रेसवे की जिकेंग सुरंग में शुक्रवार रात एक ट्रक में अचानक आग लग गई, जिससे 26 लोगों की मौत हो गई और कई अन्य वाहन और लोग सुरंग के अंदर फंस गए. फिलहाल राहत और बचाव अभियान जारी है.
+
+चीन के फुजियान प्रांत में एक भीषण सड़क हादसा हुआ है. शुक्रवार रात शेनहाई एक्सप्रेसवे पर एक सुरंग के अंदर ट्रक में आग लग गई. इस हादसे में 26 लोगों की मौत हो गई. जबकि कई अन्य लोग सुरंग के अंदर फंस हए हैं. आग की वजह से सुरंग में कई वाहन भी फंस गए हैं. सरकारी मीडिया के मुताबिक, हादसे की जांच और बचाव कार्य जारी है
+
+चीन की सरकारी मीडिया रिपोर्ट के मुताबिक, यह हादसा फुडिंग शहर के जियापु काउंटी को जोड़ने वाले शेनहाई एक्सप्रेसवे के हिस्से में स्थित जिकेंग सुरंग में हुआ. शुक्रवार रात करीब 11:50 बजे सुरंग के अंदर एक ट्रक में अचानक आग गई. देखते ही आग फैल गई और जलते हुए ट्रक ने सुरंग का रास्ता रोक दिया.
+
+यह भी पढ़ें: इंफ्लुएंसर ने दिखाया चीन का अंतिम संस्कार... 3-7 दिनों तक होते हैं कई प्रोग्राम, लग जाती हैं दुकानें
+
+इसके चलते सुरंग के अंदर चल रहे वाहन आगे नहीं बढ़ सके. उनमें सवार लोग भी अंदर ही फंस हए. CCTV के मुताबिक, जलते हुए ट्रक ने सुरंग का रास्ता रोक दिया जिसके कारण कई लोग वहीं फंस गए. फिलहाल राहत और बचाव कार्य जारी है. आग के कारणों का भी पता चलाया जा रहा है.
+
+यह खबर शुरुआती सूचनाओं के साथ प्रकाशित की गई है. जल्द नए अपडेट्स जोड़े जाएंगे.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/china-shenhai-expressway-tunnel-fire-twenty-six-killed-ntc-acwi-dskc-2714692-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `चीन: सुरंग के अंदर धधक उठा ट्रक, देखते ही देखते 26 लोगों की मौत - AajTak`,
+    summary_hi: `चीन: सुरंग के अंदर धधक उठा ट्रक, देखते ही देखते 26 लोगों की मौत AajTak चीन में बड़ा हादसा: सुरंग के अंदर ट्रक में लगी आग, टनल में फंसी कई गाड़ियां, 26 लोगों की गई जान Navbharat Live चीन में ट्रैफिक टनल में लगी भीषण आग, 26 लोगों की मौत India`,
+    content_hi: `### चीन के फुजियान प्रांत में शेनहाई एक्सप्रेसवे की जिकेंग सुरंग में शुक्रवार रात एक ट्रक में अचानक आग लग गई, जिससे 26 लोगों की मौत हो गई और कई अन्य वाहन और लोग सुरंग के अंदर फंस गए. फिलहाल राहत और बचाव अभियान जारी है.
+
+चीन के फुजियान प्रांत में एक भीषण सड़क हादसा हुआ है. शुक्रवार रात शेनहाई एक्सप्रेसवे पर एक सुरंग के अंदर ट्रक में आग लग गई. इस हादसे में 26 लोगों की मौत हो गई. जबकि कई अन्य लोग सुरंग के अंदर फंस हए हैं. आग की वजह से सुरंग में कई वाहन भी फंस गए हैं. सरकारी मीडिया के मुताबिक, हादसे की जांच और बचाव कार्य जारी है
+
+चीन की सरकारी मीडिया रिपोर्ट के मुताबिक, यह हादसा फुडिंग शहर के जियापु काउंटी को जोड़ने वाले शेनहाई एक्सप्रेसवे के हिस्से में स्थित जिकेंग सुरंग में हुआ. शुक्रवार रात करीब 11:50 बजे सुरंग के अंदर एक ट्रक में अचानक आग गई. देखते ही आग फैल गई और जलते हुए ट्रक ने सुरंग का रास्ता रोक दिया.
+
+यह भी पढ़ें: इंफ्लुएंसर ने दिखाया चीन का अंतिम संस्कार... 3-7 दिनों तक होते हैं कई प्रोग्राम, लग जाती हैं दुकानें
+
+इसके चलते सुरंग के अंदर चल रहे वाहन आगे नहीं बढ़ सके. उनमें सवार लोग भी अंदर ही फंस हए. CCTV के मुताबिक, जलते हुए ट्रक ने सुरंग का रास्ता रोक दिया जिसके कारण कई लोग वहीं फंस गए. फिलहाल राहत और बचाव कार्य जारी है. आग के कारणों का भी पता चलाया जा रहा है.
+
+यह खबर शुरुआती सूचनाओं के साथ प्रकाशित की गई है. जल्द नए अपडेट्स जोड़े जाएंगे.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/china-shenhai-expressway-tunnel-fire-twenty-six-killed-ntc-acwi-dskc-2714692-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक चीन: सुरंग के अंदर धधक उठा ट्रक, देखते ही देखते 26 लोगों की मौत - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 590,
+    title: `Stumped | Gautam Gambhir hits back at his India critics`,
+    slug: `stumped-gautam-gambhir-hits-back-at-his-india-critics-2026`,
+    original_title: `Stumped | Gautam Gambhir hits back at his India critics`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:38:56Z`,
+    updated_at: `2026-12-05T05:38:56Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/audio/play/w3ct99g9`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/stumped-gautam-gambhir-hits-back-at-his-india-critics-2026.jpg`,
+    image_alt: `Stumped | Gautam Gambhir hits back at his India critics`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Things are getting rather heated in India following their drawn Test series against New Zealand. Head coach Gautam Gambhir has hit back at former players and commentators who questioned his team selections, particularly the omission of Moha`,
+    content: `Things are getting rather heated in India following their drawn Test series against New Zealand. Head coach Gautam Gambhir has hit back at former players and commentators who questioned his team selections, particularly the omission of Mohammed Siraj. Eleanor Oldroyd, Jim Maxwell and Sunil Gupta discuss if Gambhir is simply standing up for his team or if he’s struggling to take criticism?
+
+The team also debate if veteran spinner Nathan Lyon's Australia career is at a crossroads? He's been left out of their much-changed squad for the four-Test series against New Zealand, with uncapped Western Australian, Corey Rocchiccioli taking his place. Lyon has been in the Test set-up for 15 years and his 577 test wickets are second only to legend Shane Warne’s 708.
+
+Plus, we've all heard of bringing in a ringer to help out your Sunday cricket team, but the Open House Swingers in Christchurch may have pulled off the greatest signing of all time! Short of a player, they spotted a man on an electric bike in the city and asked him if he fancied a knock. As it turned out, he was none other than Indian superstar Rishabh Pant. Ross Cawood, heads up the competition in New Zealand and joins Stumped to tell us the remarkable story of how it all came about.
+
+Photo:LONDON, ENGLAND - JULY 30: Gautam Gambhir of India looks on before a nets session before the fifth Test match against England at The Kia Oval on July 30, 2025 in London, England. (Photo by Philip Brown/Getty Images)
+
+---
+
+**Original Source:** [BBC](https://www.bbc.com/audio/play/w3ct99g9)`,
+    title_en: `Stumped | Gautam Gambhir hits back at his India critics`,
+    summary_en: `Things are getting rather heated in India following their drawn Test series against New Zealand. Head coach Gautam Gambhir has hit back at former players and commentators who questioned his team selections, particularly the omission of Moha`,
+    content_en: `Things are getting rather heated in India following their drawn Test series against New Zealand. Head coach Gautam Gambhir has hit back at former players and commentators who questioned his team selections, particularly the omission of Mohammed Siraj. Eleanor Oldroyd, Jim Maxwell and Sunil Gupta discuss if Gambhir is simply standing up for his team or if he’s struggling to take criticism?
+
+The team also debate if veteran spinner Nathan Lyon's Australia career is at a crossroads? He's been left out of their much-changed squad for the four-Test series against New Zealand, with uncapped Western Australian, Corey Rocchiccioli taking his place. Lyon has been in the Test set-up for 15 years and his 577 test wickets are second only to legend Shane Warne’s 708.
+
+Plus, we've all heard of bringing in a ringer to help out your Sunday cricket team, but the Open House Swingers in Christchurch may have pulled off the greatest signing of all time! Short of a player, they spotted a man on an electric bike in the city and asked him if he fancied a knock. As it turned out, he was none other than Indian superstar Rishabh Pant. Ross Cawood, heads up the competition in New Zealand and joins Stumped to tell us the remarkable story of how it all came about.
+
+Photo:LONDON, ENGLAND - JULY 30: Gautam Gambhir of India looks on before a nets session before the fifth Test match against England at The Kia Oval on July 30, 2025 in London, England. (Photo by Philip Brown/Getty Images)
+
+---
+
+**Original Source:** [BBC](https://www.bbc.com/audio/play/w3ct99g9)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BBC.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Stumped | Gautam Gambhir hits back at his India critics.`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 591,
+    title: `सूर्यकुमार यादव ने T20 में रचा इतिहास, ROKO के बाद ऐसा करने वाले बने तीसरे भारतीय - ABP News`,
+    slug: `t20-roko-abp-news-2026`,
+    original_title: `सूर्यकुमार यादव ने T20 में रचा इतिहास, ROKO के बाद ऐसा करने वाले बने तीसरे भारतीय - ABP News`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:39:16Z`,
+    updated_at: `2026-12-05T05:39:16Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/sports/cricket/suryakumar-uadav-became-third-indian-to-complete-10000-runs-in-t20-cricket-after-virat-kohli-rohit-sharma-3223341`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/t20-roko-abp-news-2026.jpg`,
+    image_alt: `सूर्यकुमार यादव ने T20 में रचा इतिहास, ROKO के बाद ऐसा करने वाले बने तीसरे भारतीय - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `सैयद मुश्ताक अली ट्रॉफी में राजस्थान के खिलाफ मुंबई के कप्तान सूर्यकुमार यादव ने सिर्फ 7 रन बनाए, लेकिन इस छोटी पारी के साथ भी उन्होंने इतिहास रच दिया. वह टी20 में 10 हजार रन बनाने वाले भारत के तीसरे बल्लेबाज बन गए हैं. उनसे पहले सिर्फ विरा`,
+    content: `सैयद मुश्ताक अली ट्रॉफी में राजस्थान के खिलाफ मुंबई के कप्तान सूर्यकुमार यादव ने सिर्फ 7 रन बनाए, लेकिन इस छोटी पारी के साथ भी उन्होंने इतिहास रच दिया. वह टी20 में 10 हजार रन बनाने वाले भारत के तीसरे बल्लेबाज बन गए हैं. उनसे पहले सिर्फ विराट कोहली और रोहित शर्मा ही इस आंकड़े को छू पाए हैं.
+
+टी20 में सबसे ज्यादा रन बनाने वाले भारतीय विराट कोहली हैं, जो ओवरऑल लिस्ट में 7वें नंबर पर हैं. टॉप पर 15105 रनों के साथ कीरोन पोलार्ड हैं. विराट ने 413 पारियों में 14218 रन बनाए हैं, इसमें 10 शतक और 110 अर्धशतक हैं. विराट कोहली के बाद टी20 में सबसे ज्यादा रन बनाने वाले भारतीय बल्लेबाज रोहित शर्मा हैं, जिन्होंने 459 पारियों में 12531 रन बनाए हैं.
+
+रोहित ने टी20 में 8 शतक और 84 अर्धशतक लगाए हैं. बता दें कि रोहित और विराट टी20 इंटरनेशनल क्रिकेट से संन्यास ले चुके हैं. वह अब इस फॉर्मेट में सिर्फ आईपीएल खेलते हैं. रोहित आगामी संस्करण के लिए एक बार फिर मुंबई इंडियंस के कप्तान बनाए गए हैं. विराट पहले सीजन से आरसीबी के साथ हैं. सूर्यकुमार ने पूरे किए 10,000 रन
+सूर्यकुमार यादव तीसरे भारतीय बन गए हैं, जिन्होंने टी20 में 10 हजार रन बनाए हैं.
+
+मुंबई के कप्तान सूर्या ने राजस्थान के खिलाफ शुक्रवार को 7 रन बनाए, उनके टी20 में 10,001 रन हो गए हैं. इसी साल भारत ने सूर्यकुमार यादव की कप्तानी में टी20 वर्ल्ड कप जीता था, हालांकि उनका व्यक्तिगत प्रदर्शन खास नहीं रहा था और इसी कारण से न सिर्फ उन्हें कप्तानी से हटाया गया बल्कि टीम से भी बाहर कर दिया गया था.
+
+श्रीलंका के खिलाफ बीसीसीआई ने वनडे और टी20 सीरीज के लिए टीम का ऐलान कर दिया है, सूर्या शामिल नहीं हैं. इससे लगता है कि वह अब शायद ही टी20 इंटरनेशनल में वापसी कर पाएंगे. यह भी पढ़ें- रिंकू सिंह की शादी में हुई लड़ाई, सुरक्षाकर्मी ने स्टेज से फेंका! देखें Video
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/sports/cricket/suryakumar-uadav-became-third-indian-to-complete-10000-runs-in-t20-cricket-after-virat-kohli-rohit-sharma-3223341)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `सूर्यकुमार यादव ने T20 में रचा इतिहास, ROKO के बाद ऐसा करने वाले बने तीसरे भारतीय - ABP News`,
+    summary_hi: `सैयद मुश्ताक अली ट्रॉफी में राजस्थान के खिलाफ मुंबई के कप्तान सूर्यकुमार यादव ने सिर्फ 7 रन बनाए, लेकिन इस छोटी पारी के साथ भी उन्होंने इतिहास रच दिया. वह टी20 में 10 हजार रन बनाने वाले भारत के तीसरे बल्लेबाज बन गए हैं. उनसे पहले सिर्फ विरा`,
+    content_hi: `सैयद मुश्ताक अली ट्रॉफी में राजस्थान के खिलाफ मुंबई के कप्तान सूर्यकुमार यादव ने सिर्फ 7 रन बनाए, लेकिन इस छोटी पारी के साथ भी उन्होंने इतिहास रच दिया. वह टी20 में 10 हजार रन बनाने वाले भारत के तीसरे बल्लेबाज बन गए हैं. उनसे पहले सिर्फ विराट कोहली और रोहित शर्मा ही इस आंकड़े को छू पाए हैं.
+
+टी20 में सबसे ज्यादा रन बनाने वाले भारतीय विराट कोहली हैं, जो ओवरऑल लिस्ट में 7वें नंबर पर हैं. टॉप पर 15105 रनों के साथ कीरोन पोलार्ड हैं. विराट ने 413 पारियों में 14218 रन बनाए हैं, इसमें 10 शतक और 110 अर्धशतक हैं. विराट कोहली के बाद टी20 में सबसे ज्यादा रन बनाने वाले भारतीय बल्लेबाज रोहित शर्मा हैं, जिन्होंने 459 पारियों में 12531 रन बनाए हैं.
+
+रोहित ने टी20 में 8 शतक और 84 अर्धशतक लगाए हैं. बता दें कि रोहित और विराट टी20 इंटरनेशनल क्रिकेट से संन्यास ले चुके हैं. वह अब इस फॉर्मेट में सिर्फ आईपीएल खेलते हैं. रोहित आगामी संस्करण के लिए एक बार फिर मुंबई इंडियंस के कप्तान बनाए गए हैं. विराट पहले सीजन से आरसीबी के साथ हैं. सूर्यकुमार ने पूरे किए 10,000 रन
+सूर्यकुमार यादव तीसरे भारतीय बन गए हैं, जिन्होंने टी20 में 10 हजार रन बनाए हैं.
+
+मुंबई के कप्तान सूर्या ने राजस्थान के खिलाफ शुक्रवार को 7 रन बनाए, उनके टी20 में 10,001 रन हो गए हैं. इसी साल भारत ने सूर्यकुमार यादव की कप्तानी में टी20 वर्ल्ड कप जीता था, हालांकि उनका व्यक्तिगत प्रदर्शन खास नहीं रहा था और इसी कारण से न सिर्फ उन्हें कप्तानी से हटाया गया बल्कि टीम से भी बाहर कर दिया गया था.
+
+श्रीलंका के खिलाफ बीसीसीआई ने वनडे और टी20 सीरीज के लिए टीम का ऐलान कर दिया है, सूर्या शामिल नहीं हैं. इससे लगता है कि वह अब शायद ही टी20 इंटरनेशनल में वापसी कर पाएंगे. यह भी पढ़ें- रिंकू सिंह की शादी में हुई लड़ाई, सुरक्षाकर्मी ने स्टेज से फेंका! देखें Video
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/sports/cricket/suryakumar-uadav-became-third-indian-to-complete-10000-runs-in-t20-cricket-after-virat-kohli-rohit-sharma-3223341)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक सूर्यकुमार यादव ने T20 में रचा इतिहास, ROKO के बाद ऐसा करने वाले बने तीसरे भारतीय - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 592,
+    title: `Critics Choice Awards 2027 Nominations: 'The Odyssey' sets record with 19 nods, 'Ramayana' misses out on`,
+    slug: `critics-choice-awards-2027-nominations-the-odyssey-sets-record-with-19-2026`,
+    original_title: `Critics Choice Awards 2027 Nominations: 'The Odyssey' sets record with 19 nods, 'Ramayana' misses out on`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `11 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:39:21Z`,
+    updated_at: `2026-12-05T05:39:21Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/critics-choice-awards-2027-nominations-the-odyssey-sets-record-with-19-nods-ramayana-misses-out-on-vfx-and-stunt-design-categories-east-of-eden-and-the-diplomat-lead-tv/articleshow/136468537.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/critics-choice-awards-2027-nominations-the-odyssey-sets-record-with-19-2026.jpg`,
+    image_alt: `Critics Choice Awards 2027 Nominations: 'The Odyssey' sets record with 19 nods, 'Ramayana' misses out on`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Christopher Nolan's 'The Odyssey' has emerged as the frontrunner at the 32nd Critics Choice Awards, securing a record-breaking 19 nominations in the various film categories. The epic has surpassed the previous record of 18 nominations previ`,
+    content: `Christopher Nolan's 'The Odyssey' has emerged as the frontrunner at the 32nd Critics Choice Awards, securing a record-breaking 19 nominations in the various film categories. The epic has surpassed the previous record of 18 nominations previously held by 'Barbie'. Meanwhile, 'Dune: Part Three' and 'La Bola Negra' have earned 11 nominations each, followed by 'Project Hail Mary' with nine.The nominations were announced by the Critics Choice Association (CCA), with 'The Odyssey' dominating the major acting, directing and technical categories.
+
+The film, that is now the most nominated film of all time, earned nods for Best Picture, Best Director, Best Actor (Matt Damon), Best Supporting Actress (Anne Hathaway), Best Supporting Actress (Samantha Morton), Best Supporting Actor (Robert Pattinson), Best Supporting Actor (John Leguizamo), Best Adapted Screenplay, Best Casting & Ensemble, Best Cinematography, Best Production Design, Best Editing, Best Costume Design, Best Hair and Makeup, Best Visual Effects, Best Stunt Design, Best Song, Best Score and Best Sound.The Universal epic has also secured five acting nominations.
+
+Matt Damon is nominated for Best Actor, while John Leguizamo and Robert Pattinson have earned nominations for Best Supporting Actor. Anne Hathaway and Samantha Morton are nominated for Best Supporting Actress. With five acting nods, the film ties 'One Battle After Another' for the most acting nominations received by a single film.
+
+It is also the first film to have two nominees in each of the supporting acting categories.Nolan has received three individual nominations for Best Director, Adapted Screenplay and Best Song, the latter as a co-writer of 'When I'm Home'.'Ramayana: Part 1' earns technical shortlist mentions but misses nominationsWhile 'The Odyssey' has dominated the nominations, India's 'Ramayana: The Rise of a Legend', starring Ranbir Kapoor and Yash, has not made the final nominations list.
+
+The film had earlier secured places on two technical shortlists in the Best Visual Effects and Best Stunt Design categories. However, it did not make the cut in either category.The Indian epic had been among the international titles shortlisted by the CCA, alongside several major Hollywood releases and international releases like 'Godzilla Minus Zero'.'La Bola Negra' makes history; documentary earns Best Picture nominationSpanish-language film 'La Bola Negra' has made history with 11 nominations, the highest tally ever for a non-English-language film at the Critics Choice Awards.
+
+It has surpassed the previous record of 10 nominations held by 'Minari' (2020) and 'Emilia Pérez' (2024).South Korea's 'Possible Love' has also secured a place in the Best Picture lineup. This marks the first time two films nominated in the foreign-language film category have also been recognised in Best Picture in the same year.Another milestone has been achieved by 'You Can See Everything', which has become the first documentary to receive a Best Picture nomination at the Critics Choice Awards.Denis Villeneuve, on the other hand, earned his fourth Best Director nomination, although he is still awaiting his first win in the category.
+
+'Dune: Part Three' has also taken the total nominations for the trilogy to 31, following 10 nominations each for the first two films.FILMBest Picture“Dune: Part Three”“Elsinore”“I Play Rocky”“The Invite”“La Bola Negra”“The Odyssey”“Possible Love”“Project Hail Mary”“Wild Horse Nine”“You Can See Everything”Best DirectorJavier Calvo and Javier Ambrossi — “La Bola Negra”Nathan Fielder and Lance Oppenheim — “You Can See Everything”Martin McDonagh — “Wild Horse Nine”Christopher Nolan — “The Odyssey”Denis Villeneuve — “Dune: Part Three”Olivia Wilde — “The Invite”Best ActorMatt Damon — “The Odyssey”Ryan Gosling — “Project Hail Mary”Anthony Ippolito — “I Play Rocky”John Malkovich — “Wild Horse Nine”Andrew Scott — “Elsinore”John Turturro — “The Only Living Pickpocket in New York”Best ActressEmily Blunt — “Disclosure Day”Sandra Hüller — “Rose”Jeon Do-yeon — “Possible Love”Julianne Moore — “The Debut”Inde Navarrette — “Obsession”Olivia Wilde — “The Invite”Best Supporting ActorAndrew Garfield — “Artificial”Paul Giamatti — “The Debut”Guitarricadelafuente — “La Bola Negra”John Leguizamo — “The Odyssey”Robert Pattinson — “The Odyssey”Sam Rockwell — “Wild Horse Nine”Best Supporting ActressPenélope Cruz — “The Invite”Anne Hathaway — “The Odyssey”Samantha Morton — “The Odyssey”Tao Okamoto — “All of a Sudden”Sophie Okonedo — “Mouse”Amanda Seyfried — “You Can See Everything”Best Young Actor/ActressReggie Absolom — “Club Kid”Vanessa Ceban — “Fjord”Katherine Mallen Kupferer — “Mouse”Mason Reeves — “Josephine”Alexa Swinton — “Behemoth!”Juliano Valdi — “Michael”Best Casting and Ensemble“Being Heumann”— Bernard Telsey and Adam Caldwell“Club Kid” — Carmen Cuba“I Play Rocky” — Rick Montgomery“La Bola Negra” — Eva Leira and Yolanda Serrano“The Odyssey” — John Papsidera“Wild Horse Nine” — Sarah Halley FinnBest Original Screenplay“Obsession” — Curry Barker“The Debut” — Jesse Eisenberg“Club Kid” — Jordan Firstman“I Play Rocky” — Peter Gamble“Wild Horse Nine” — Martin McDonagh“Artificial” — Simon RichBest Adapted Screenplay“La Bola Negra” — Javier Calvo, Javier Ambrossi and Alberto Conejero“Project Hail Mary” — Drew Goddard“All of a Sudden” — Ryusuke Hamaguchi and Léa Le Dimna“The Invite” — Will McCormack and Rashida Jones“The Odyssey” — Christopher Nolan“Dune: Part Three” — Denis Villeneuve and Brian K.
+
+VaughanBest Cinematography“Digger” — Emmanuel Lubezki“Dune: Part Three” — Linus Sandgren“La Bola Negra” — Gris Jordana“The Odyssey” — Hoyte van Hoytema“Project Hail Mary” — Greig Fraser“Wildwood” — Caleb DeschanelBest Editing“Dune: Part Three” — Joe Walker“La Bola Negra” — Alberto Gutiérrez“Obsession” — Curry Barker“The Odyssey” — Jennifer Lame“Project Hail Mary” — Joel Negron“You Can See Everything” — Adam Locke-NortonBest Costume Design“Dune: Part Three” — Jacqueline West“I Love Boosters” — Shirley Kurata“La Bola Negra” — Ana López Cobos“The Odyssey” — Ellen Mirojnick“Wicker” — András Dániel Tóth and Attila Godena-Juhász“Wuthering Heights” — Jacqueline DurranBest Production Design“Backrooms” — Danny Vermette and Trevor Johnston“Digger” — Dennis Gassner, Richard L.
+
+Johnson and Anna Pinnock“Dune: Part Three” — Patrice Vermette and Shane Vieau“The Odyssey” — Ruth De Jong and Larry Dias“Project Hail Mary” — Charles Wood and John Bush“Wildwood” — Nelson Lowry, Nick Mariana and Nikki WoolseyBest Score“Behemoth!” — Michael Abels, Emily Bear, Lukas Frank, Michael Giacchino, James Newton Howard, Henry Jackman, Nami Melumad, Brandon Roberts and Alan Silvestri“Godzilla Minus Zero” — Naoki Sato“La Bola Negra” — Raül Refree“The Odyssey” — Ludwig Göransson“Project Hail Mary” — Daniel Pemberton“You Can See Everything”— Ari BalouzianBest Song“Your God Is Sleeping” from “Behemoth!” — Lukas Frank“This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)” from “The Debut” — Jesse Eisenberg“La Nieve” from “La Bola Negra” — Guitarricadelafuente and Raül Refree“When I’m Home” from “The Odyssey” — Christopher Nolan, James Blake, Ludwig Göransson and Travis Scott“How to Write a Song Without You” from “Power Ballad” — Gary Clark and John Carney“I Knew It, I Knew You” from “Toy Story 5″ — Taylor Swift and Jack AntonoffBest Hair and Makeup“28 Years Later: The Bone Temple” — Flora Moody and John Nolan“Digger” — Kazu Hiro and Alessandro Bertolazzi“Dune: Part Three” — Heike Merker, Love Larson and Eva von Bahr“Michael” — Bill Corso, Carla Joi Farmer and Christien Tinsley“The Odyssey” — Luisa Abel, Gloria Casny, Conor O’Sullivan and Rox Hodenfield“Wicker” — Joe Dunckley and Sarah RubanoBest Sound“Behemoth!” — David Acord, Margit Pfeiffer, Chris Scarabosio, Steven A.
+
+Morrow, John Finklea and Dennis Sands“Dune: Part Three” — Gareth John, Richard King, Ron Bartlett, Doug Hemphill and Clint Bennett“Godzilla Minus Zero” — Natsuko Inoue and Hisafumi Takeuchi“The Odyssey” — Willie Burton, Craig Henighan, Gary A. Rizzo and Kevin O’Connell“Project Hail Mary” — Erik Aadahl, Ethan Van der Ryn, Michael Semanick, Juan Peralta and Stuart Wilson“Tuner” — Johnnie BurnBest Visual Effects“Coyote vs.
+
+Acme” — Visual Effects Team“Dune: Part Three” — Paul Lambert, Mag Sarnowska, Eric Barba and Gerd Nefzer“Godzilla Minus Zero” — Takayuki Ueki, Eisin Okubo, Takashi Yamazaki and Tatsuji Nojima“The Odyssey” — Andrew Jackson, Andrew Lockley, Giacomo Mineo and Scott R. Fisher“Project Hail Mary” — Paul Lambert, Mag Sarnowska, Neal Scanlan and Chris Corbould“Wildwood” — Eric Wachtman and Joe BeckleyBest Stunt Design“Dune: Part Three” — Lee Morrison and Roger Yuan“The Furious” — Kensuke Sonomura“The Further Mis-Adventures of Cliff Booth” — Dave Macomber“Godzilla Minus Zero” — Stunt Design Team“The Odyssey” — George Cottle, Colin Follenweider and Marlow Warrington-Mattei“Spider-Man: Brand New Day” — Christopher Clark Cowan, Marlow Warrington-Mattei, Leonard Woodcock and Peng ZhangBest Animated Feature“Coyote vs.
+
+Acme”“Hoppers”“Ray Gunn”“Tangles”“Toy Story 5″“Wildwood”Best Comedy“Club Kid”“Coyote vs. Acme”“The Debut”“The Invite”“The Sheep Detectives”“Wild Horse Nine”Best Foreign Language Film“All of a Sudden”“Fatherland”“Fjord”“La Bola Negra”“Minotaur”“Possible Love”TELEVISIONBest Drama Series“Cupertino” (CBS)“Dark Winds” (AMC/AMC+)“The Diplomat” (Netflix)“Furious” (Hulu)“The Gilded Age” (HBO Max)“Lanterns” (HBO Max)“Paradise” (Hulu)“The Pitt” (HBO Max)Best Actor in a Drama SeriesJaalen Best — “The Greatest” (Prime Video)Sterling K.
+
+Brown — “Paradise” (Hulu)Mike Colter — “Cupertino” (CBS)Stephen Graham — “Nocturne” (Apple TV)Rufus Sewell — “The Diplomat” (Netflix)Noah Wyle — “The Pitt” (HBO Max)Best Actress in a Drama SeriesZazie Beetz — “Nocturne” (Apple TV)Carrie Coon — “The Gilded Age” (HBO Max)Chase Infiniti — “The Testaments” (Hulu)Michelle Pfeiffer — “The Madison” (Paramount+)Emmy Rossum — “Furious” (Hulu)Keri Russell — “The Diplomat” (Netflix)Best Supporting Actor in a Drama SeriesDexter Sol Ansell — “A Knight of the Seven Kingdoms” (HBO Max)Patrick Ball — “The Pitt” (HBO Max)Ato Essandoh — “The Diplomat” (Netflix)Kiowa Gordon — “Dark Winds” (AMC/AMC+)Gerran Howell — “The Pitt” (HBO Max)Bradley Whitford — “The Diplomat” (Netflix)Best Supporting Actress in a Drama SeriesChristine Baranski — “The Gilded Age” (HBO Max)Allison Janney — “The Diplomat” (Netflix)Sepideh Moafi — “The Pitt” (HBO Max)Lola Petticrew — “Furious” (Hulu)Ella Stiller — “Cupertino” (CBS)Shailene Woodley — “Paradise” (Hulu)Best Comedy Series“Adults” (FX/Hulu)“The Comeback” (HBO Max)“The Fall and Rise of Reggie Dinkins” (NBC)“Ghosts” (CBS)“Hacks” (HBO Max)“Margo’s Got Money Troubles” (Apple TV)“Shrinking” (Apple TV)“Widow’s Bay” (Apple TV)Best Actor in a Comedy SeriesZach Braff — “Scrubs” (ABC)David Alan Grier — “St.
+
+Denis Medical” (NBC)Tracy Morgan — “The Fall and Rise of Reggie Dinkins” (NBC)Matthew Rhys — “Widow’s Bay” (Apple TV)Jason Segel — “Shrinking” (Apple TV)Jason Sudeikis — “Ted Lasso” (Apple TV)Best Actress in a Comedy SeriesQuinta Brunson — “Abbott Elementary” (ABC)Elle Fanning — “Margo’s Got Money Troubles” (Apple TV)Kate Hudson — “Running Point” (Netflix)Lisa Kudrow — “The Comeback” (HBO Max)Carrie Preston — “Elsbeth” (CBS)Jean Smart — “Hacks” (HBO Max)Best Supporting Actor in a Comedy SeriesHarrison Ford — “Shrinking” (Apple TV)Marcello Hernández — “Saturday Night Live” (NBC)Nick Offerman — “Margo’s Got Money Troubles” (Apple TV)Daniel Radcliffe — “The Fall and Rise of Reggie Dinkins” (NBC)Timothy Simons — “Nobody Wants This” (Netflix)Drew Tarver — “Running Point” (Netflix)Best Supporting Actress in a Comedy SeriesErika Alexander — “The Fall and Rise of Reggie Dinkins” (NBC)Hannah Einbinder — “Hacks” (HBO Max)Kerri Kenney-Silver — “The Four Seasons” (Netflix)Justine Lupe — “Nobody Wants This” (Netflix)Kate O’Flynn — “Widow’s Bay” (Apple TV)Michelle Pfeiffer — “Margo’s Got Money Troubles” (Apple TV)Best Limited Series“Bait” (Prime Video)“Blade Runner 2099″ (Prime Video)“DTF St.
+
+Louis” (HBO Max)“East of Eden” (Netflix)“Half Man” (HBO Max)“Love Story: John F. Kennedy Jr. & Carolyn Bessette” (FX/Hulu)“The Murder of JonBenét Ramsey” (Netflix)“The Other Bennet Sister” (BritBox)Best Movie Made for Television“Don’t Say Good Luck” (Netflix)“Heartstopper Forever” (Netflix)“Mayday” (Apple TV)“Miss You, Love You” (HBO Max)“Remarkably Bright Creatures” (Netflix)“Voicemails for Isabelle” (Netflix)Best Actor in a Limited Series or Movie Made for TelevisionChristopher Abbott — “East of Eden” (Netflix)Riz Ahmed — “Bait” (Prime Video)Jason Bateman — “DTF St.
+
+Louis” (HBO Max)Richard Gadd — “Half Man” (HBO Max)Paul Anthony Kelly — “Love Story: John F. Kennedy Jr. & Carolyn Bessette” (FX/Hulu)Will Sharpe — “Amadeus” (Starz)Best Actress in a Limited Series or Movie Made for TelevisionMeghann Fahy — “The Good Daughter” (Peacock)Sally Field — “Remarkably Bright Creatures” (Netflix)Julia Garner — “The Altruists” (Netflix)Camila Morrone — “Something Very Bad Is Going to Happen” (Netflix)Sarah Pidgeon — “Love Story: John F.
+
+Kennedy Jr. & Carolyn Bessette” (FX/Hulu)Florence Pugh — “East of Eden” (Netflix)Best Supporting Actor in a Limited Series or Movie Made for TelevisionMike Faist — “East of Eden” (Netflix)Brendan Gleeson — “The Good Daughter” (Peacock)David Harbour — “DTF St. Louis” (HBO Max)Hoon Lee — “East of Eden” (Netflix)Charles Melton — “Beef” (Netflix)Giovanni Ribisi — “American Hostage”Best Supporting Actress in a Limited Series or Movie Made for TelevisionRose Byrne — “The Good Daughter” (Peacock)Linda Cardellini — “DTF St.
+
+Louis” (HBO Max)Grace Gummer — “Love Story: John F. Kennedy Jr. & Carolyn Bessette” (FX/Hulu)Martha Plimpton — “East of Eden” (Netflix)Cailee Spaeny — “Beef” (Netflix)Constance Zimmer — “Love Story: John F. Kennedy Jr. & Carolyn Bessette” (FX/Hulu)Best Foreign Language Series“The House of the Spirits” (Prime Video)“Lupin” (Netflix)“My Sad Dead” (Netflix)“One Hundred Years of Solitude” (Netflix)“Teach You a Lesson” (Netflix)“Zorro” (MHz Choice)Best Animated Series“Batman: Caped Crusader” (Prime Video)“Invincible” (Prime Video)“My Adventures with Superman” (Adult Swim)“The Simpsons” (Fox)“South Park” (Comedy Central)“X-Men ’97” (Disney+)Best Variety Series“Conan O’Brien Must Go” (HBO Max)“Hot Ones” (YouTube TV)“Jimmy Kimmel Live!” (ABC)“Last Week Tonight with John Oliver” (HBO Max)“Late Night with Seth Meyers” (NBC)“Saturday Night Live” (NBC)Best Comedy Special“Janelle James: How Romantic” (Netflix)“Lisa Ann Walter: It Was an Accident” (Hulu)“Marcello Hernández: American Boy” (Netflix)“Nikki Glaser: Good Girl” (Hulu)“Trevor Noah: Joy in the Trenches” (Netflix)“Wanda Sykes: Legacy” (Netflix)Critics Choice Awards 2027: Date and significanceWith 10 Best Picture nominees and six contenders in most categories, the Critics Choice Awards recognise a wider range of films than the Academy Awards.
+
+Over the past decade, the association has recognised 80 of the 93 films that went on to receive Best Picture Oscar nominations.The 32nd annual Critics Choice Awards will take place on January 3, 2027.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence!
+
+Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/critics-choice-awards-2027-nominations-the-odyssey-sets-record-with-19-nods-ramayana-misses-out-on-vfx-and-stunt-design-categories-east-of-eden-and-the-diplomat-lead-tv/articleshow/136468537.cms)`,
+    title_en: `Critics Choice Awards 2027 Nominations: 'The Odyssey' sets record with 19 nods, 'Ramayana' misses out on`,
+    summary_en: `Christopher Nolan's 'The Odyssey' has emerged as the frontrunner at the 32nd Critics Choice Awards, securing a record-breaking 19 nominations in the various film categories. The epic has surpassed the previous record of 18 nominations previ`,
+    content_en: `Christopher Nolan's 'The Odyssey' has emerged as the frontrunner at the 32nd Critics Choice Awards, securing a record-breaking 19 nominations in the various film categories. The epic has surpassed the previous record of 18 nominations previously held by 'Barbie'. Meanwhile, 'Dune: Part Three' and 'La Bola Negra' have earned 11 nominations each, followed by 'Project Hail Mary' with nine.The nominations were announced by the Critics Choice Association (CCA), with 'The Odyssey' dominating the major acting, directing and technical categories.
+
+The film, that is now the most nominated film of all time, earned nods for Best Picture, Best Director, Best Actor (Matt Damon), Best Supporting Actress (Anne Hathaway), Best Supporting Actress (Samantha Morton), Best Supporting Actor (Robert Pattinson), Best Supporting Actor (John Leguizamo), Best Adapted Screenplay, Best Casting & Ensemble, Best Cinematography, Best Production Design, Best Editing, Best Costume Design, Best Hair and Makeup, Best Visual Effects, Best Stunt Design, Best Song, Best Score and Best Sound.The Universal epic has also secured five acting nominations.
+
+Matt Damon is nominated for Best Actor, while John Leguizamo and Robert Pattinson have earned nominations for Best Supporting Actor. Anne Hathaway and Samantha Morton are nominated for Best Supporting Actress. With five acting nods, the film ties 'One Battle After Another' for the most acting nominations received by a single film.
+
+It is also the first film to have two nominees in each of the supporting acting categories.Nolan has received three individual nominations for Best Director, Adapted Screenplay and Best Song, the latter as a co-writer of 'When I'm Home'.'Ramayana: Part 1' earns technical shortlist mentions but misses nominationsWhile 'The Odyssey' has dominated the nominations, India's 'Ramayana: The Rise of a Legend', starring Ranbir Kapoor and Yash, has not made the final nominations list.
+
+The film had earlier secured places on two technical shortlists in the Best Visual Effects and Best Stunt Design categories. However, it did not make the cut in either category.The Indian epic had been among the international titles shortlisted by the CCA, alongside several major Hollywood releases and international releases like 'Godzilla Minus Zero'.'La Bola Negra' makes history; documentary earns Best Picture nominationSpanish-language film 'La Bola Negra' has made history with 11 nominations, the highest tally ever for a non-English-language film at the Critics Choice Awards.
+
+It has surpassed the previous record of 10 nominations held by 'Minari' (2020) and 'Emilia Pérez' (2024).South Korea's 'Possible Love' has also secured a place in the Best Picture lineup. This marks the first time two films nominated in the foreign-language film category have also been recognised in Best Picture in the same year.Another milestone has been achieved by 'You Can See Everything', which has become the first documentary to receive a Best Picture nomination at the Critics Choice Awards.Denis Villeneuve, on the other hand, earned his fourth Best Director nomination, although he is still awaiting his first win in the category.
+
+'Dune: Part Three' has also taken the total nominations for the trilogy to 31, following 10 nominations each for the first two films.FILMBest Picture“Dune: Part Three”“Elsinore”“I Play Rocky”“The Invite”“La Bola Negra”“The Odyssey”“Possible Love”“Project Hail Mary”“Wild Horse Nine”“You Can See Everything”Best DirectorJavier Calvo and Javier Ambrossi — “La Bola Negra”Nathan Fielder and Lance Oppenheim — “You Can See Everything”Martin McDonagh — “Wild Horse Nine”Christopher Nolan — “The Odyssey”Denis Villeneuve — “Dune: Part Three”Olivia Wilde — “The Invite”Best ActorMatt Damon — “The Odyssey”Ryan Gosling — “Project Hail Mary”Anthony Ippolito — “I Play Rocky”John Malkovich — “Wild Horse Nine”Andrew Scott — “Elsinore”John Turturro — “The Only Living Pickpocket in New York”Best ActressEmily Blunt — “Disclosure Day”Sandra Hüller — “Rose”Jeon Do-yeon — “Possible Love”Julianne Moore — “The Debut”Inde Navarrette — “Obsession”Olivia Wilde — “The Invite”Best Supporting ActorAndrew Garfield — “Artificial”Paul Giamatti — “The Debut”Guitarricadelafuente — “La Bola Negra”John Leguizamo — “The Odyssey”Robert Pattinson — “The Odyssey”Sam Rockwell — “Wild Horse Nine”Best Supporting ActressPenélope Cruz — “The Invite”Anne Hathaway — “The Odyssey”Samantha Morton — “The Odyssey”Tao Okamoto — “All of a Sudden”Sophie Okonedo — “Mouse”Amanda Seyfried — “You Can See Everything”Best Young Actor/ActressReggie Absolom — “Club Kid”Vanessa Ceban — “Fjord”Katherine Mallen Kupferer — “Mouse”Mason Reeves — “Josephine”Alexa Swinton — “Behemoth!”Juliano Valdi — “Michael”Best Casting and Ensemble“Being Heumann”— Bernard Telsey and Adam Caldwell“Club Kid” — Carmen Cuba“I Play Rocky” — Rick Montgomery“La Bola Negra” — Eva Leira and Yolanda Serrano“The Odyssey” — John Papsidera“Wild Horse Nine” — Sarah Halley FinnBest Original Screenplay“Obsession” — Curry Barker“The Debut” — Jesse Eisenberg“Club Kid” — Jordan Firstman“I Play Rocky” — Peter Gamble“Wild Horse Nine” — Martin McDonagh“Artificial” — Simon RichBest Adapted Screenplay“La Bola Negra” — Javier Calvo, Javier Ambrossi and Alberto Conejero“Project Hail Mary” — Drew Goddard“All of a Sudden” — Ryusuke Hamaguchi and Léa Le Dimna“The Invite” — Will McCormack and Rashida Jones“The Odyssey” — Christopher Nolan“Dune: Part Three” — Denis Villeneuve and Brian K.
+
+VaughanBest Cinematography“Digger” — Emmanuel Lubezki“Dune: Part Three” — Linus Sandgren“La Bola Negra” — Gris Jordana“The Odyssey” — Hoyte van Hoytema“Project Hail Mary” — Greig Fraser“Wildwood” — Caleb DeschanelBest Editing“Dune: Part Three” — Joe Walker“La Bola Negra” — Alberto Gutiérrez“Obsession” — Curry Barker“The Odyssey” — Jennifer Lame“Project Hail Mary” — Joel Negron“You Can See Everything” — Adam Locke-NortonBest Costume Design“Dune: Part Three” — Jacqueline West“I Love Boosters” — Shirley Kurata“La Bola Negra” — Ana López Cobos“The Odyssey” — Ellen Mirojnick“Wicker” — András Dániel Tóth and Attila Godena-Juhász“Wuthering Heights” — Jacqueline DurranBest Production Design“Backrooms” — Danny Vermette and Trevor Johnston“Digger” — Dennis Gassner, Richard L.
+
+Johnson and Anna Pinnock“Dune: Part Three” — Patrice Vermette and Shane Vieau“The Odyssey” — Ruth De Jong and Larry Dias“Project Hail Mary” — Charles Wood and John Bush“Wildwood” — Nelson Lowry, Nick Mariana and Nikki WoolseyBest Score“Behemoth!” — Michael Abels, Emily Bear, Lukas Frank, Michael Giacchino, James Newton Howard, Henry Jackman, Nami Melumad, Brandon Roberts and Alan Silvestri“Godzilla Minus Zero” — Naoki Sato“La Bola Negra” — Raül Refree“The Odyssey” — Ludwig Göransson“Project Hail Mary” — Daniel Pemberton“You Can See Everything”— Ari BalouzianBest Song“Your God Is Sleeping” from “Behemoth!” — Lukas Frank“This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)” from “The Debut” — Jesse Eisenberg“La Nieve” from “La Bola Negra” — Guitarricadelafuente and Raül Refree“When I’m Home” from “The Odyssey” — Christopher Nolan, James Blake, Ludwig Göransson and Travis Scott“How to Write a Song Without You” from “Power Ballad” — Gary Clark and John Carney“I Knew It, I Knew You” from “Toy Story 5″ — Taylor Swift and Jack AntonoffBest Hair and Makeup“28 Years Later: The Bone Temple” — Flora Moody and John Nolan“Digger” — Kazu Hiro and Alessandro Bertolazzi“Dune: Part Three” — Heike Merker, Love Larson and Eva von Bahr“Michael” — Bill Corso, Carla Joi Farmer and Christien Tinsley“The Odyssey” — Luisa Abel, Gloria Casny, Conor O’Sullivan and Rox Hodenfield“Wicker” — Joe Dunckley and Sarah RubanoBest Sound“Behemoth!” — David Acord, Margit Pfeiffer, Chris Scarabosio, Steven A.
+
+Morrow, John Finklea and Dennis Sands“Dune: Part Three” — Gareth John, Richard King, Ron Bartlett, Doug Hemphill and Clint Bennett“Godzilla Minus Zero” — Natsuko Inoue and Hisafumi Takeuchi“The Odyssey” — Willie Burton, Craig Henighan, Gary A. Rizzo and Kevin O’Connell“Project Hail Mary” — Erik Aadahl, Ethan Van der Ryn, Michael Semanick, Juan Peralta and Stuart Wilson“Tuner” — Johnnie BurnBest Visual Effects“Coyote vs.
+
+Acme” — Visual Effects Team“Dune: Part Three” — Paul Lambert, Mag Sarnowska, Eric Barba and Gerd Nefzer“Godzilla Minus Zero” — Takayuki Ueki, Eisin Okubo, Takashi Yamazaki and Tatsuji Nojima“The Odyssey” — Andrew Jackson, Andrew Lockley, Giacomo Mineo and Scott R. Fisher“Project Hail Mary” — Paul Lambert, Mag Sarnowska, Neal Scanlan and Chris Corbould“Wildwood” — Eric Wachtman and Joe BeckleyBest Stunt Design“Dune: Part Three” — Lee Morrison and Roger Yuan“The Furious” — Kensuke Sonomura“The Further Mis-Adventures of Cliff Booth” — Dave Macomber“Godzilla Minus Zero” — Stunt Design Team“The Odyssey” — George Cottle, Colin Follenweider and Marlow Warrington-Mattei“Spider-Man: Brand New Day” — Christopher Clark Cowan, Marlow Warrington-Mattei, Leonard Woodcock and Peng ZhangBest Animated Feature“Coyote vs.
+
+Acme”“Hoppers”“Ray Gunn”“Tangles”“Toy Story 5″“Wildwood”Best Comedy“Club Kid”“Coyote vs. Acme”“The Debut”“The Invite”“The Sheep Detectives”“Wild Horse Nine”Best Foreign Language Film“All of a Sudden”“Fatherland”“Fjord”“La Bola Negra”“Minotaur”“Possible Love”TELEVISIONBest Drama Series“Cupertino” (CBS)“Dark Winds” (AMC/AMC+)“The Diplomat” (Netflix)“Furious” (Hulu)“The Gilded Age” (HBO Max)“Lanterns” (HBO Max)“Paradise” (Hulu)“The Pitt” (HBO Max)Best Actor in a Drama SeriesJaalen Best — “The Greatest” (Prime Video)Sterling K.
+
+Brown — “Paradise” (Hulu)Mike Colter — “Cupertino” (CBS)Stephen Graham — “Nocturne” (Apple TV)Rufus Sewell — “The Diplomat” (Netflix)Noah Wyle — “The Pitt” (HBO Max)Best Actress in a Drama SeriesZazie Beetz — “Nocturne” (Apple TV)Carrie Coon — “The Gilded Age” (HBO Max)Chase Infiniti — “The Testaments” (Hulu)Michelle Pfeiffer — “The Madison” (Paramount+)Emmy Rossum — “Furious” (Hulu)Keri Russell — “The Diplomat” (Netflix)Best Supporting Actor in a Drama SeriesDexter Sol Ansell — “A Knight of the Seven Kingdoms” (HBO Max)Patrick Ball — “The Pitt” (HBO Max)Ato Essandoh — “The Diplomat” (Netflix)Kiowa Gordon — “Dark Winds” (AMC/AMC+)Gerran Howell — “The Pitt” (HBO Max)Bradley Whitford — “The Diplomat” (Netflix)Best Supporting Actress in a Drama SeriesChristine Baranski — “The Gilded Age” (HBO Max)Allison Janney — “The Diplomat” (Netflix)Sepideh Moafi — “The Pitt” (HBO Max)Lola Petticrew — “Furious” (Hulu)Ella Stiller — “Cupertino” (CBS)Shailene Woodley — “Paradise” (Hulu)Best Comedy Series“Adults” (FX/Hulu)“The Comeback” (HBO Max)“The Fall and Rise of Reggie Dinkins” (NBC)“Ghosts” (CBS)“Hacks” (HBO Max)“Margo’s Got Money Troubles” (Apple TV)“Shrinking” (Apple TV)“Widow’s Bay” (Apple TV)Best Actor in a Comedy SeriesZach Braff — “Scrubs” (ABC)David Alan Grier — “St.
+
+Denis Medical” (NBC)Tracy Morgan — “The Fall and Rise of Reggie Dinkins” (NBC)Matthew Rhys — “Widow’s Bay” (Apple TV)Jason Segel — “Shrinking” (Apple TV)Jason Sudeikis — “Ted Lasso” (Apple TV)Best Actress in a Comedy SeriesQuinta Brunson — “Abbott Elementary” (ABC)Elle Fanning — “Margo’s Got Money Troubles” (Apple TV)Kate Hudson — “Running Point” (Netflix)Lisa Kudrow — “The Comeback” (HBO Max)Carrie Preston — “Elsbeth” (CBS)Jean Smart — “Hacks” (HBO Max)Best Supporting Actor in a Comedy SeriesHarrison Ford — “Shrinking” (Apple TV)Marcello Hernández — “Saturday Night Live” (NBC)Nick Offerman — “Margo’s Got Money Troubles” (Apple TV)Daniel Radcliffe — “The Fall and Rise of Reggie Dinkins” (NBC)Timothy Simons — “Nobody Wants This” (Netflix)Drew Tarver — “Running Point” (Netflix)Best Supporting Actress in a Comedy SeriesErika Alexander — “The Fall and Rise of Reggie Dinkins” (NBC)Hannah Einbinder — “Hacks” (HBO Max)Kerri Kenney-Silver — “The Four Seasons” (Netflix)Justine Lupe — “Nobody Wants This” (Netflix)Kate O’Flynn — “Widow’s Bay” (Apple TV)Michelle Pfeiffer — “Margo’s Got Money Troubles” (Apple TV)Best Limited Series“Bait” (Prime Video)“Blade Runner 2099″ (Prime Video)“DTF St.
+
+Louis” (HBO Max)“East of Eden” (Netflix)“Half Man” (HBO Max)“Love Story: John F. Kennedy Jr. & Carolyn Bessette” (FX/Hulu)“The Murder of JonBenét Ramsey” (Netflix)“The Other Bennet Sister” (BritBox)Best Movie Made for Television“Don’t Say Good Luck” (Netflix)“Heartstopper Forever” (Netflix)“Mayday” (Apple TV)“Miss You, Love You” (HBO Max)“Remarkably Bright Creatures” (Netflix)“Voicemails for Isabelle” (Netflix)Best Actor in a Limited Series or Movie Made for TelevisionChristopher Abbott — “East of Eden” (Netflix)Riz Ahmed — “Bait” (Prime Video)Jason Bateman — “DTF St.
+
+Louis” (HBO Max)Richard Gadd — “Half Man” (HBO Max)Paul Anthony Kelly — “Love Story: John F. Kennedy Jr. & Carolyn Bessette” (FX/Hulu)Will Sharpe — “Amadeus” (Starz)Best Actress in a Limited Series or Movie Made for TelevisionMeghann Fahy — “The Good Daughter” (Peacock)Sally Field — “Remarkably Bright Creatures” (Netflix)Julia Garner — “The Altruists” (Netflix)Camila Morrone — “Something Very Bad Is Going to Happen” (Netflix)Sarah Pidgeon — “Love Story: John F.
+
+Kennedy Jr. & Carolyn Bessette” (FX/Hulu)Florence Pugh — “East of Eden” (Netflix)Best Supporting Actor in a Limited Series or Movie Made for TelevisionMike Faist — “East of Eden” (Netflix)Brendan Gleeson — “The Good Daughter” (Peacock)David Harbour — “DTF St. Louis” (HBO Max)Hoon Lee — “East of Eden” (Netflix)Charles Melton — “Beef” (Netflix)Giovanni Ribisi — “American Hostage”Best Supporting Actress in a Limited Series or Movie Made for TelevisionRose Byrne — “The Good Daughter” (Peacock)Linda Cardellini — “DTF St.
+
+Louis” (HBO Max)Grace Gummer — “Love Story: John F. Kennedy Jr. & Carolyn Bessette” (FX/Hulu)Martha Plimpton — “East of Eden” (Netflix)Cailee Spaeny — “Beef” (Netflix)Constance Zimmer — “Love Story: John F. Kennedy Jr. & Carolyn Bessette” (FX/Hulu)Best Foreign Language Series“The House of the Spirits” (Prime Video)“Lupin” (Netflix)“My Sad Dead” (Netflix)“One Hundred Years of Solitude” (Netflix)“Teach You a Lesson” (Netflix)“Zorro” (MHz Choice)Best Animated Series“Batman: Caped Crusader” (Prime Video)“Invincible” (Prime Video)“My Adventures with Superman” (Adult Swim)“The Simpsons” (Fox)“South Park” (Comedy Central)“X-Men ’97” (Disney+)Best Variety Series“Conan O’Brien Must Go” (HBO Max)“Hot Ones” (YouTube TV)“Jimmy Kimmel Live!” (ABC)“Last Week Tonight with John Oliver” (HBO Max)“Late Night with Seth Meyers” (NBC)“Saturday Night Live” (NBC)Best Comedy Special“Janelle James: How Romantic” (Netflix)“Lisa Ann Walter: It Was an Accident” (Hulu)“Marcello Hernández: American Boy” (Netflix)“Nikki Glaser: Good Girl” (Hulu)“Trevor Noah: Joy in the Trenches” (Netflix)“Wanda Sykes: Legacy” (Netflix)Critics Choice Awards 2027: Date and significanceWith 10 Best Picture nominees and six contenders in most categories, the Critics Choice Awards recognise a wider range of films than the Academy Awards.
+
+Over the past decade, the association has recognised 80 of the 93 films that went on to receive Best Picture Oscar nominations.The 32nd annual Critics Choice Awards will take place on January 3, 2027.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence!
+
+Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/critics-choice-awards-2027-nominations-the-odyssey-sets-record-with-19-nods-ramayana-misses-out-on-vfx-and-stunt-design-categories-east-of-eden-and-the-diplomat-lead-tv/articleshow/136468537.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Critics Choice Awards 2027 Nominations: 'The Odyssey' sets record with 19 nods, 'Ramayana' misses out on.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 593,
+    title: `Madhuri Dixit Son AI Startup: माधुरी दीक्षित के बेटे ने बनाया AI स्टार्टअप, करेगा वो काम जो कोई और नहीं कर पाया - AajTak`,
+    slug: `madhuri-dixit-son-ai-startup-ai-aajtak-2026`,
+    original_title: `Madhuri Dixit Son AI Startup: माधुरी दीक्षित के बेटे ने बनाया AI स्टार्टअप, करेगा वो काम जो कोई और नहीं कर पाया - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:39:26Z`,
+    updated_at: `2026-12-05T05:39:26Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/technology/tech-news/story/madhuri-dixit-son-ryan-nene-ai-startup-get-support-y-combinator-ttecr-dskc-2714561-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1370bdee0ec-madhuri-dixit-050236876.jpeg`,
+    image_alt: `Madhuri Dixit Son AI Startup: माधुरी दीक्षित के बेटे ने बनाया AI स्टार्टअप, करेगा वो काम जो कोई और नहीं कर पाया - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `माधुरी दीक्षित नेने के बेटे ने 21 साल की उम्र में एक आर्टिफिशियल इंटेलीजेंस  (AI) स्टार्टअप तैयार किया है, जिसका नाम Interlatent हैं. उनका यह स्टार्टअप ऐसा काम करेगा, जिसको करने में AI अभी भी करने में थोड़ा कमजोर है. AI वीडियो को समझने में `,
+    content: `माधुरी दीक्षित नेने के बेटे ने 21 साल की उम्र में एक आर्टिफिशियल इंटेलीजेंस  (AI) स्टार्टअप तैयार किया है, जिसका नाम Interlatent हैं. उनका यह स्टार्टअप ऐसा काम करेगा, जिसको करने में AI अभी भी करने में थोड़ा कमजोर है. AI वीडियो को समझने में और उनको एनालाइज करने में आज भी परेशानी का सामना कर रहा है.
+
+माधुरी दीक्षित और डॉ. श्रीराम माधव के बेटे रायन नेने इसी प्रॉब्लम को सॉल्व करने की कोशिश कर रहे हैं. और पढ़ेंरायन Interlatent के को-फाउंडर और चीफ टेक्नोलॉजी ऑफिसर (CTO) के तौर पर काम कर रहे हैं. वह मई 2026 में इस स्टार्टअप से जुड़े थे. उनके इस नए सफर पर माता-पिता ने भी सोशल मीडिया पोस्ट शेयर किया है.
+
+रायन नेने के स्टार्टअप को दुनिया के जाने-माने स्टार्टअप एक्सेलरेटर Y Combinatorke का सपोर्ट मिला है. दरअसल आर्टिफिशियल इंटेलीजेंस  की दुनिया में अब तक आपने AI एजेंट्स को कोडिंग करते, रिसर्च करते और मुश्किल काम निपटाते हुए देखा होगा. लेकिन बड़े वीडियो को समझने और उसको एनालाइज करने में परेशानी आती है.
+
+माधुरी दीक्षित का पोस्ट My heart is so full of pride and happiness seeing you reach this wonderful milestone! It’s beautiful to see your hard work, passion and belief in your vision opening up such exciting possibilities. Being part of the @ycombinator family is truly special, and I couldn’t be happier for you and the entire team at #interlatent.
+
+Wishing you many more milestones, breakthroughs and successes as you continue this incredible journey. Congratulations on graduating early and making it happen! @rn_111110 ❤️@DoctorNene @USCViterbi— Madhuri Dixit Nene (@MadhuriDixit) December 4, 2026रायन नेने ने अमेरिका की यूनिवर्सिटी ऑफ सदर्न कैलिफोर्निया (USC) से पढ़ाई की है.
+
+उन्होंने साल 2023 में अपना कोर्स शुरू किया था. रायन का AI रिसर्च में अच्छा एक्सपीरियंस रहा है. साथ ही उन्होंने USC के सेंटर फॉर AI इन सोसायटी में AI रिसर्चर के तौर पर काम किया है. Advertisement        यह भी पढ़ें: Jio, Airtel और Vi यूजर्स को लगेगा झटका! 15% तक महंगा हो सकता है मोबाइल रिचार्चमाधुरी दीक्षित बॉलीवुड की जानी-मानी अभिनेत्री हैं और उनके पति डॉ.
+
+श्रीराम नेने एक प्रसिद्ध कार्डियोवैक्कुलर सर्जन हैं. अब उनका बेटा सिलिकॉन वैली में अपनी अलग पहचान बनाने की कोशिश कर रहा है. रायन नेने के लिक्डइन प्रोफाइल के मुताबिक, उन्होंने रिसर्चर के तौर पर मेडिकल सेक्टर से जुड़े दो AI ऐप्लिकेशन पर काम किया है, जिनमें से एक निमोनिया से संबंधित है.
+
+साल 2024 में उन्होंने मुंबई के TIH-IoT में इंटर्नशिप भी की थी. Interlatent स्टार्टअप क्या है? Interlatent स्टार्टअप असल में वीडियो डेटा को समझने और उसको एनालाइज करने के लिए Lvy नाम का प्लेटफॉर्म तैयार कर रहा है. इसका मकसद AI एजेंट्स के लिए बड़ी मात्रा में वीडियो डेटा का प्रोसेस करना है.
+
+स्टार्टअप ने X पर अपने प्लेटफॉर्म के बारे में बताया कि Ivy AI एजेंट्स को वीडियो डेटासेट प्रोसेस करने के लिए ऑप्टिमाइज्ड कंप्यूट और डेटा इंफ्रास्ट्रक्चर प्रोवाइड कराता है. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-news/story/madhuri-dixit-son-ryan-nene-ai-startup-get-support-y-combinator-ttecr-dskc-2714561-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Madhuri Dixit Son AI Startup: माधुरी दीक्षित के बेटे ने बनाया AI स्टार्टअप, करेगा वो काम जो कोई और नहीं कर पाया - AajTak`,
+    summary_hi: `माधुरी दीक्षित नेने के बेटे ने 21 साल की उम्र में एक आर्टिफिशियल इंटेलीजेंस  (AI) स्टार्टअप तैयार किया है, जिसका नाम Interlatent हैं. उनका यह स्टार्टअप ऐसा काम करेगा, जिसको करने में AI अभी भी करने में थोड़ा कमजोर है. AI वीडियो को समझने में `,
+    content_hi: `माधुरी दीक्षित नेने के बेटे ने 21 साल की उम्र में एक आर्टिफिशियल इंटेलीजेंस  (AI) स्टार्टअप तैयार किया है, जिसका नाम Interlatent हैं. उनका यह स्टार्टअप ऐसा काम करेगा, जिसको करने में AI अभी भी करने में थोड़ा कमजोर है. AI वीडियो को समझने में और उनको एनालाइज करने में आज भी परेशानी का सामना कर रहा है.
+
+माधुरी दीक्षित और डॉ. श्रीराम माधव के बेटे रायन नेने इसी प्रॉब्लम को सॉल्व करने की कोशिश कर रहे हैं. और पढ़ेंरायन Interlatent के को-फाउंडर और चीफ टेक्नोलॉजी ऑफिसर (CTO) के तौर पर काम कर रहे हैं. वह मई 2026 में इस स्टार्टअप से जुड़े थे. उनके इस नए सफर पर माता-पिता ने भी सोशल मीडिया पोस्ट शेयर किया है.
+
+रायन नेने के स्टार्टअप को दुनिया के जाने-माने स्टार्टअप एक्सेलरेटर Y Combinatorke का सपोर्ट मिला है. दरअसल आर्टिफिशियल इंटेलीजेंस  की दुनिया में अब तक आपने AI एजेंट्स को कोडिंग करते, रिसर्च करते और मुश्किल काम निपटाते हुए देखा होगा. लेकिन बड़े वीडियो को समझने और उसको एनालाइज करने में परेशानी आती है.
+
+माधुरी दीक्षित का पोस्ट My heart is so full of pride and happiness seeing you reach this wonderful milestone! It’s beautiful to see your hard work, passion and belief in your vision opening up such exciting possibilities. Being part of the @ycombinator family is truly special, and I couldn’t be happier for you and the entire team at #interlatent.
+
+Wishing you many more milestones, breakthroughs and successes as you continue this incredible journey. Congratulations on graduating early and making it happen! @rn_111110 ❤️@DoctorNene @USCViterbi— Madhuri Dixit Nene (@MadhuriDixit) December 4, 2026रायन नेने ने अमेरिका की यूनिवर्सिटी ऑफ सदर्न कैलिफोर्निया (USC) से पढ़ाई की है.
+
+उन्होंने साल 2023 में अपना कोर्स शुरू किया था. रायन का AI रिसर्च में अच्छा एक्सपीरियंस रहा है. साथ ही उन्होंने USC के सेंटर फॉर AI इन सोसायटी में AI रिसर्चर के तौर पर काम किया है. Advertisement        यह भी पढ़ें: Jio, Airtel और Vi यूजर्स को लगेगा झटका! 15% तक महंगा हो सकता है मोबाइल रिचार्चमाधुरी दीक्षित बॉलीवुड की जानी-मानी अभिनेत्री हैं और उनके पति डॉ.
+
+श्रीराम नेने एक प्रसिद्ध कार्डियोवैक्कुलर सर्जन हैं. अब उनका बेटा सिलिकॉन वैली में अपनी अलग पहचान बनाने की कोशिश कर रहा है. रायन नेने के लिक्डइन प्रोफाइल के मुताबिक, उन्होंने रिसर्चर के तौर पर मेडिकल सेक्टर से जुड़े दो AI ऐप्लिकेशन पर काम किया है, जिनमें से एक निमोनिया से संबंधित है.
+
+साल 2024 में उन्होंने मुंबई के TIH-IoT में इंटर्नशिप भी की थी. Interlatent स्टार्टअप क्या है? Interlatent स्टार्टअप असल में वीडियो डेटा को समझने और उसको एनालाइज करने के लिए Lvy नाम का प्लेटफॉर्म तैयार कर रहा है. इसका मकसद AI एजेंट्स के लिए बड़ी मात्रा में वीडियो डेटा का प्रोसेस करना है.
+
+स्टार्टअप ने X पर अपने प्लेटफॉर्म के बारे में बताया कि Ivy AI एजेंट्स को वीडियो डेटासेट प्रोसेस करने के लिए ऑप्टिमाइज्ड कंप्यूट और डेटा इंफ्रास्ट्रक्चर प्रोवाइड कराता है. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/technology/tech-news/story/madhuri-dixit-son-ryan-nene-ai-startup-get-support-y-combinator-ttecr-dskc-2714561-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Madhuri Dixit Son AI Startup: माधुरी दीक्षित के बेटे ने बनाया AI स्टार्टअप, करेगा वो काम जो कोई और नहीं कर पाया - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 594,
+    title: `Discovery India to premiere Ramayana docuseries hosted by Shashi Tharoor - Indian Television Dot Com`,
+    slug: `discovery-india-to-premiere-ramayana-docuseries-hosted-by-shashi-tharo-2026`,
+    original_title: `Discovery India to premiere Ramayana docuseries hosted by Shashi Tharoor - Indian Television Dot Com`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:39:31Z`,
+    updated_at: `2026-12-05T05:39:31Z`,
+    source_name: `Indian Television Dot Com`,
+    source_url: `https://indiantelevision.com/television/discovery-india-to-premiere-ramayana-docuseries-hosted-by-shashi-tharoor/`,
+    source_courtesy: `Source: Indian Television Dot Com`,
+    image_url: `/images/articles/discovery-india-to-premiere-ramayana-docuseries-hosted-by-shashi-tharo-2026.jpg`,
+    image_alt: `Discovery India to premiere Ramayana docuseries hosted by Shashi Tharoor - Indian Television Dot Com`,
+    image_courtesy: `Image: Indian Television Dot Com (External Source Attribution)`,
+    image_photographer: `Indian Television Dot Com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `MUMBAI: Discovery India is set to premiere Itihasa: Ramayana Beyond Borders with Shashi Tharoor, a four-part docuseries exploring how the Ramayana has travelled across cultures and evolved through different interpretations in India, Sri Lan`,
+    content: `MUMBAI: Discovery India is set to premiere Itihasa: Ramayana Beyond Borders with Shashi Tharoor, a four-part docuseries exploring how the Ramayana has travelled across cultures and evolved through different interpretations in India, Sri Lanka and Southeast Asia. Hosted by historian, author and parliamentarian Shashi Tharoor, the series will debut on December 7 at 9 pm on Discovery and discovery+.
+
+One episode will air every week. The show will be available in seven languages: Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada. The series marks Tharoor's first stint as the host of a Ramayana-focused docuseries. It examines how the epic's central characters have been reinterpreted across different societies, shaped by local histories, beliefs and traditions.
+
+Each of the four episodes focuses on a central character: Rama, Sita, Hanuman and Ravana. The series traces their familiar portrayals in India before exploring how their identities have evolved across borders. Rama, for instance, is represented as Preah Ream, a compassionate Bodhisattva in Cambodia, while Thailand's Phra Ram embodies ideals of kingship.
+
+Sita's character takes on different dimensions in Indonesia and Cambodia, including portrayals of a fearless warrior and a woman who determines her own destiny. Hanuman emerges as a fearless general and resourceful hero in Thailand, while the series examines Ravana through perspectives that include a learned ruler in Sri Lanka and a tragic patriarch in Cambodia.
+
+"What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures," Tharoor said. He added that he hoped the series would encourage audiences to rediscover the epic and its global legacy.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, the series combines historical insights with visuals of landscapes, temple art and living traditions. Historians, scholars and cultural practitioners from India, Sri Lanka, Cambodia, Indonesia and the Philippines contribute perspectives on the influences that have shaped the epic's many interpretations.
+
+"Itihasa: Ramayana Beyond Borders with Shashi Tharoor perfectly represents the kind of factual storytelling we want to champion at Discovery: stories deeply rooted in India, yet with the scale and relevance to resonate far beyond it," said Skydance head of factual entertainment, lifestyle and kids, South Asia Sai Abishek.
+
+The docuseries is the first title under Discovery's Itihasa franchise, which will focus on culturally significant stories through factual storytelling. Discovery is backing the launch with a 360-degree campaign across television, digital and social media, alongside on-ground activations.
+
+Tharoor will also lead social media conversations around the series.
+
+---
+
+**Original Source:** [Indian Television Dot Com](https://indiantelevision.com/television/discovery-india-to-premiere-ramayana-docuseries-hosted-by-shashi-tharoor/)`,
+    title_en: `Discovery India to premiere Ramayana docuseries hosted by Shashi Tharoor - Indian Television Dot Com`,
+    summary_en: `MUMBAI: Discovery India is set to premiere Itihasa: Ramayana Beyond Borders with Shashi Tharoor, a four-part docuseries exploring how the Ramayana has travelled across cultures and evolved through different interpretations in India, Sri Lan`,
+    content_en: `MUMBAI: Discovery India is set to premiere Itihasa: Ramayana Beyond Borders with Shashi Tharoor, a four-part docuseries exploring how the Ramayana has travelled across cultures and evolved through different interpretations in India, Sri Lanka and Southeast Asia. Hosted by historian, author and parliamentarian Shashi Tharoor, the series will debut on December 7 at 9 pm on Discovery and discovery+.
+
+One episode will air every week. The show will be available in seven languages: Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada. The series marks Tharoor's first stint as the host of a Ramayana-focused docuseries. It examines how the epic's central characters have been reinterpreted across different societies, shaped by local histories, beliefs and traditions.
+
+Each of the four episodes focuses on a central character: Rama, Sita, Hanuman and Ravana. The series traces their familiar portrayals in India before exploring how their identities have evolved across borders. Rama, for instance, is represented as Preah Ream, a compassionate Bodhisattva in Cambodia, while Thailand's Phra Ram embodies ideals of kingship.
+
+Sita's character takes on different dimensions in Indonesia and Cambodia, including portrayals of a fearless warrior and a woman who determines her own destiny. Hanuman emerges as a fearless general and resourceful hero in Thailand, while the series examines Ravana through perspectives that include a learned ruler in Sri Lanka and a tragic patriarch in Cambodia.
+
+"What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures," Tharoor said. He added that he hoped the series would encourage audiences to rediscover the epic and its global legacy.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, the series combines historical insights with visuals of landscapes, temple art and living traditions. Historians, scholars and cultural practitioners from India, Sri Lanka, Cambodia, Indonesia and the Philippines contribute perspectives on the influences that have shaped the epic's many interpretations.
+
+"Itihasa: Ramayana Beyond Borders with Shashi Tharoor perfectly represents the kind of factual storytelling we want to champion at Discovery: stories deeply rooted in India, yet with the scale and relevance to resonate far beyond it," said Skydance head of factual entertainment, lifestyle and kids, South Asia Sai Abishek.
+
+The docuseries is the first title under Discovery's Itihasa franchise, which will focus on culturally significant stories through factual storytelling. Discovery is backing the launch with a 360-degree campaign across television, digital and social media, alongside on-ground activations.
+
+Tharoor will also lead social media conversations around the series.
+
+---
+
+**Original Source:** [Indian Television Dot Com](https://indiantelevision.com/television/discovery-india-to-premiere-ramayana-docuseries-hosted-by-shashi-tharoor/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Television Dot Com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Discovery India to premiere Ramayana docuseries hosted by Shashi Tharoor - Indian Television Dot Com.`,
+    primary_source: `Indian Television Dot Com`,
+  },
+  {
+    id: 595,
+    title: `Doordarshan पर 39 साल पहले आया वो शो, जिसने Ramayana को दी पॉपुलैरिटी में चुनौती; बिल्कुल सिंपल थी कहानी - doordarshan show kachchi dhoop gives tough competition to ramanand sagar ramayan 39 years back bhagyashre - Jagran`,
+    slug: `doordarshan-39-ramayana-doordarshan-show-kachchi-dhoop-gives-tough-com-2026`,
+    original_title: `Doordarshan पर 39 साल पहले आया वो शो, जिसने Ramayana को दी पॉपुलैरिटी में चुनौती; बिल्कुल सिंपल थी कहानी - doordarshan show kachchi dhoop gives tough competition to ramanand sagar ramayan 39 years back bhagyashre - Jagran`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T05:39:33Z`,
+    updated_at: `2026-12-05T05:39:33Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/entertainment/tv-doordarshan-show-kachchi-dhoop-gives-tough-competition-to-ramanand-sagar-ramayan-39-years-back-bhagyashree-was-main-lead-40458037.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/doordarshan-39-ramayana-doordarshan-show-kachchi-dhoop-gives-tough-com-2026.webp`,
+    image_alt: `Doordarshan पर 39 साल पहले आया वो शो, जिसने Ramayana को दी पॉपुलैरिटी में चुनौती; बिल्कुल सिंपल थी कहानी - doordarshan show kachchi dhoop gives tough competition to ramanand sagar ramayan 39 years back bhagyashre - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `दूरदर्शन पर 1987 में एक ऐसा शो आया था, जिसने लोकप्रियता के मामले में रामानंद सागर की रामायण को चुनौती दी थी। 14 एपिसोड की सीरीज की सिंपल सी कहानी से हर आम आदमी ने कनेक्ट किया।`,
+    content: `दूरदर्शन पर 1987 में एक ऐसा शो आया था, जिसने लोकप्रियता के मामले में रामानंद सागर की रामायण को चुनौती दी थी। 14 एपिसोड की सीरीज की सिंपल सी कहानी से हर आम आदमी ने कनेक्ट किया।
+
+80 के दशक में रामायण जितना पॉपुलर हुआ था दूरदर्शन का ये शो/ फोटो- इंस्टाग्राम
+
+दूरदर्शन पर 1987 में आया था 14 एपिसोड का शो
+
+सिंपल सी कहानी ने लोगों के दिलों में बनाई जगह
+
+रामायण के साथ 39 साल पहले दूरदर्शन पर आया था शो
+
+एंटरटेनमेंट डेस्क,नई दिल्ली। 80 और 90 भारतीय टेलीविजन के लिए सबसे सुनहरा दौर रहा है। उस समय ने बच्चों से लेकर बूढ़ों तक को वो शोज दिए हैं, जिनकी कहानियां जिंदगी भर के लिए उनके दिलों में बस गई हैं। ये वो दौर था जब दूरदर्शन पर लोग अपने फेवरेट शो के आने का इंतजार किया करते थे।
+
+जब बात दूरदर्शन की होती है, तो सबसे पहले जहन में रामानंद सागर का धार्मिक शो रामायण आता है, जिसके म्यूजिक भर से ही लोग भक्ति सागर में डूब जाते थे, लेकिन क्या आपको पता है कि इसी समय पर एक ऐसा पारिवारिक शो भी आया था, जिसने लोकप्रियता के मामले में अरूण गोविल और दीपिका चिखलिया के शो को चुनौती दी थी। कौन सा था वो सीरियल, जिसकी साधारण कहानी ने बनाई थी लोगों के दिलों में जगह, पढ़ें उससे जुड़ा ये किस्सा।
+
+### बच्चों के शो ने छोड़ी थी दिलों पर छाप
+
+रामायण को टक्कर देने वाले और बच्चे से लेकर बूढों तक के दिलों में जगह बनाने वाले दूरदर्शन के जिस शो का जिक्र हम अपने इस लेख में कर रहे हैं, वह 'कच्ची धूप' है। ये शो 1987 में उसी समय पर शुरू हुआ था, जब संडे की सुबह रामानंद सागर की रामायण टीवी पर छाई रहती थी।
+
+'कच्ची धूप' सीरियल का न तो बजट ज्यादा था और न ही इसमें कोई धार्मिक कहानी थी, फिर भी ये शो लोगों के दिलों में अपनी जगह बनाने में सफल रहा, वजह थी कि हर आम आदमी को 14 एपिसोड वाले इस शो में कहीं न कहीं अपनी खुद की जिंदगी दिखाई दी।
+
+39 साल पहले दूरदर्शन पर प्रसारित हुए शो 'कच्ची धूप' का निर्देशन अभिनेता-फिल्म निर्माता अमोल पालेकर ने किया था। शो में कहानी तीन बहनों के इर्द-गिर्द घूमती है, जो अपनी सिंगल मां के प्यार में पली बढ़ीं हैं। इस शो में बहनों के आपसी रिश्ते, उनके सपनों और बड़े होने के दौरान आने वाली चुनौतियों को अमोल पालेकर ने बड़ी खूबसूरती के साथ पर्दे पर उतारा था। यह मिडिल क्लास फैमिली में रिश्तों के बारे में कहानी थी, जो लुईसा मे अलकॉट की क्लासिक नॉवेल स 'लिटिल विमेन' से प्रेरित थी।
+
+### भाग्यश्री ने निभाया था बड़ी बहन का किरदार
+
+सलमान खान के साथ 1989 में 'मैंने प्यार किया' से फिल्मी दुनिया में कदम रखने वालीं भाग्यश्री ने इस शो में मुख्य भूमिका निभाई थी। बड़े पर्दे से पहले वो इस शो का हिस्सा बनी थीं। कच्ची धूप में उन्होंने सबसे बड़ी बहन का किरदार निभाया था, जहां उनकी मासूमियत ने लोगों का दिल जीत लिया था। भाग्यश्री के अलावा शो में शाल्मली पालेकर, पूर्णिमा पटवर्धन, आशुतोष गोवारिकर और खुद अमोल पालेकर ने भी अहम किरदार अदा किया था।
+
+यह भी पढ़ें- 36 साल पहले Doordarshan का ये शो बन गया था 'काल', गई थीं 62 जानें; हीरो को भी करानी पड़ी थी 72 सर्जरी
+
+यह भी पढ़ें- नहीं मिले बड़े होटल, गांववालों के घर पर रहकर की पूरी शूटिंग; ऐसे तैयार हुआ था Doordarshan का सबसे आइकॉनिक शो
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/entertainment/tv-doordarshan-show-kachchi-dhoop-gives-tough-competition-to-ramanand-sagar-ramayan-39-years-back-bhagyashree-was-main-lead-40458037.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Doordarshan पर 39 साल पहले आया वो शो, जिसने Ramayana को दी पॉपुलैरिटी में चुनौती; बिल्कुल सिंपल थी कहानी - doordarshan show kachchi dhoop gives tough competition to ramanand sagar ramayan 39 years back bhagyashre - Jagran`,
+    summary_hi: `दूरदर्शन पर 1987 में एक ऐसा शो आया था, जिसने लोकप्रियता के मामले में रामानंद सागर की रामायण को चुनौती दी थी। 14 एपिसोड की सीरीज की सिंपल सी कहानी से हर आम आदमी ने कनेक्ट किया।`,
+    content_hi: `दूरदर्शन पर 1987 में एक ऐसा शो आया था, जिसने लोकप्रियता के मामले में रामानंद सागर की रामायण को चुनौती दी थी। 14 एपिसोड की सीरीज की सिंपल सी कहानी से हर आम आदमी ने कनेक्ट किया।
+
+80 के दशक में रामायण जितना पॉपुलर हुआ था दूरदर्शन का ये शो/ फोटो- इंस्टाग्राम
+
+दूरदर्शन पर 1987 में आया था 14 एपिसोड का शो
+
+सिंपल सी कहानी ने लोगों के दिलों में बनाई जगह
+
+रामायण के साथ 39 साल पहले दूरदर्शन पर आया था शो
+
+एंटरटेनमेंट डेस्क,नई दिल्ली। 80 और 90 भारतीय टेलीविजन के लिए सबसे सुनहरा दौर रहा है। उस समय ने बच्चों से लेकर बूढ़ों तक को वो शोज दिए हैं, जिनकी कहानियां जिंदगी भर के लिए उनके दिलों में बस गई हैं। ये वो दौर था जब दूरदर्शन पर लोग अपने फेवरेट शो के आने का इंतजार किया करते थे।
+
+जब बात दूरदर्शन की होती है, तो सबसे पहले जहन में रामानंद सागर का धार्मिक शो रामायण आता है, जिसके म्यूजिक भर से ही लोग भक्ति सागर में डूब जाते थे, लेकिन क्या आपको पता है कि इसी समय पर एक ऐसा पारिवारिक शो भी आया था, जिसने लोकप्रियता के मामले में अरूण गोविल और दीपिका चिखलिया के शो को चुनौती दी थी। कौन सा था वो सीरियल, जिसकी साधारण कहानी ने बनाई थी लोगों के दिलों में जगह, पढ़ें उससे जुड़ा ये किस्सा।
+
+### बच्चों के शो ने छोड़ी थी दिलों पर छाप
+
+रामायण को टक्कर देने वाले और बच्चे से लेकर बूढों तक के दिलों में जगह बनाने वाले दूरदर्शन के जिस शो का जिक्र हम अपने इस लेख में कर रहे हैं, वह 'कच्ची धूप' है। ये शो 1987 में उसी समय पर शुरू हुआ था, जब संडे की सुबह रामानंद सागर की रामायण टीवी पर छाई रहती थी।
+
+'कच्ची धूप' सीरियल का न तो बजट ज्यादा था और न ही इसमें कोई धार्मिक कहानी थी, फिर भी ये शो लोगों के दिलों में अपनी जगह बनाने में सफल रहा, वजह थी कि हर आम आदमी को 14 एपिसोड वाले इस शो में कहीं न कहीं अपनी खुद की जिंदगी दिखाई दी।
+
+39 साल पहले दूरदर्शन पर प्रसारित हुए शो 'कच्ची धूप' का निर्देशन अभिनेता-फिल्म निर्माता अमोल पालेकर ने किया था। शो में कहानी तीन बहनों के इर्द-गिर्द घूमती है, जो अपनी सिंगल मां के प्यार में पली बढ़ीं हैं। इस शो में बहनों के आपसी रिश्ते, उनके सपनों और बड़े होने के दौरान आने वाली चुनौतियों को अमोल पालेकर ने बड़ी खूबसूरती के साथ पर्दे पर उतारा था। यह मिडिल क्लास फैमिली में रिश्तों के बारे में कहानी थी, जो लुईसा मे अलकॉट की क्लासिक नॉवेल स 'लिटिल विमेन' से प्रेरित थी।
+
+### भाग्यश्री ने निभाया था बड़ी बहन का किरदार
+
+सलमान खान के साथ 1989 में 'मैंने प्यार किया' से फिल्मी दुनिया में कदम रखने वालीं भाग्यश्री ने इस शो में मुख्य भूमिका निभाई थी। बड़े पर्दे से पहले वो इस शो का हिस्सा बनी थीं। कच्ची धूप में उन्होंने सबसे बड़ी बहन का किरदार निभाया था, जहां उनकी मासूमियत ने लोगों का दिल जीत लिया था। भाग्यश्री के अलावा शो में शाल्मली पालेकर, पूर्णिमा पटवर्धन, आशुतोष गोवारिकर और खुद अमोल पालेकर ने भी अहम किरदार अदा किया था।
+
+यह भी पढ़ें- 36 साल पहले Doordarshan का ये शो बन गया था 'काल', गई थीं 62 जानें; हीरो को भी करानी पड़ी थी 72 सर्जरी
+
+यह भी पढ़ें- नहीं मिले बड़े होटल, गांववालों के घर पर रहकर की पूरी शूटिंग; ऐसे तैयार हुआ था Doordarshan का सबसे आइकॉनिक शो
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/entertainment/tv-doordarshan-show-kachchi-dhoop-gives-tough-competition-to-ramanand-sagar-ramayan-39-years-back-bhagyashree-was-main-lead-40458037.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Doordarshan पर 39 साल पहले आया वो शो, जिसने Ramayana को दी पॉपुलैरिटी में चुनौती; बिल्कुल सिंपल थी कहानी - doordarshan show kachchi dhoop gives tough competition to ramanand sagar ramayan 39 years back bhagyashre - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+{
     id: 578,
     title: `Bancroft tons up amid absorbing battle with Lyon`,
     slug: `bancroft-tons-up-amid-absorbing-battle-with-lyon-2026`,
