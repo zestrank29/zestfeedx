@@ -58,7 +58,1785 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 628,
+    title: `Gardner brilliance ends Sixers' title drought in dramatic final`,
+    slug: `gardner-brilliance-ends-sixers-title-drought-in-dramatic-final-2026`,
+    original_title: `Gardner brilliance ends Sixers' title drought in dramatic final`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:35:02Z`,
+    updated_at: `2026-12-05T13:35:02Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Gardner brilliance ends Sixers' title drought in dramatic final`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Gardner starred with bat and ball as Sixers overcame a mighty Scorchers scare to get over the line by one wicket and one ball to spare`,
+    content: `Gardner starred with bat and ball as Sixers overcame a mighty Scorchers scare to get over the line by one wicket and one ball to spare
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS)`,
+    title_en: `Gardner brilliance ends Sixers' title drought in dramatic final`,
+    summary_en: `Gardner starred with bat and ball as Sixers overcame a mighty Scorchers scare to get over the line by one wicket and one ball to spare`,
+    content_en: `Gardner starred with bat and ball as Sixers overcame a mighty Scorchers scare to get over the line by one wicket and one ball to spare
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-628`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 19:05:02 IST`,
+    detected_at: `2026-12-05T13:35:02Z`,
+    verified_at: `2026-12-05T13:35:02Z`,
+    approved_at: `2026-12-05T13:35:02Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Gardner brilliance ends Sixers' title drought in dramatic final.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 629,
+    title: `Lyon takes five in push for India but Elliott stars to put WA in control`,
+    slug: `lyon-takes-five-in-push-for-india-but-elliott-stars-to-put-wa-in-2026`,
+    original_title: `Lyon takes five in push for India but Elliott stars to put WA in control`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:35:02Z`,
+    updated_at: `2026-12-05T13:35:02Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565703.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Lyon takes five in push for India but Elliott stars to put WA in control`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The WA lower order earned them a handy lean and they took four wickets before the close`,
+    content: `The WA lower order earned them a handy lean and they took four wickets before the close
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565703.html?ex_cid=OTC-RSS)`,
+    title_en: `Lyon takes five in push for India but Elliott stars to put WA in control`,
+    summary_en: `The WA lower order earned them a handy lean and they took four wickets before the close`,
+    content_en: `The WA lower order earned them a handy lean and they took four wickets before the close
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565703.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-629`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 19:05:02 IST`,
+    detected_at: `2026-12-05T13:35:02Z`,
+    verified_at: `2026-12-05T13:35:02Z`,
+    approved_at: `2026-12-05T13:35:02Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Lyon takes five in push for India but Elliott stars to put WA in control.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 612,
+    title: `ICMR reviews malaria control measures in East Singhbhum`,
+    slug: `icmr-reviews-malaria-control-measures-in-east-singhbhum-2026`,
+    original_title: `ICMR reviews malaria control measures in East Singhbhum`,
+    category: `health`,
+    topic: `seasonal-illnesses`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:23Z`,
+    updated_at: `2026-12-05T13:34:23Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `ICMR reviews malaria control measures in East Singhbhum`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by D`,
+    content: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by Dr Vineet Kumar, consultant with ICMR’s National Vector Borne Disease Control Programme, the team visited Chardih village, where two children reportedly died of cerebral malaria in Nov.
+
+The experts met the bereaved parents and collected details on the circumstances that led to the deaths of Govind Sardar (5) and Priya Sardar (10), both Chardih residents, who allegedly died on Nov 29.The team, which included an entomologist and a laboratory technician, reviewed malaria control measures being implemented by the district health department and examined treatment protocols for patients diagnosed with the disease.
+
+It visited homes of villagers diagnosed with cerebral malaria and asked about medicines prescribed and supplied by district health authorities, officials accompanying the team said.At Potka Community Health Centre (CHC), the experts inspected stocks of anti-malarial drugs and questioned local health officials on standard operating procedures followed after patients test positive for malaria.
+
+They also interacted with Sahiyas (community health workers) to assess their responsibilities and role in containing transmission.The ICMR members examined sanitation and cleanliness in affected villages and reviewed awareness campaigns meant to educate residents on malaria prevention.
+
+State health department programme officer Dr Ranjit Prasad and malaria inspector-cum-state consultant Anil Prasad Singh accompanied the team during the field visit.Civil surgeon Dr Sahir Pall said, “The ICMR team would meet him on Saturday to discuss its observations in detail and work out an effective roadmap for controlling malaria in the district.”The visit comes as East Singhbhum district recorded more than 6,500 vector-borne disease cases between January and October this year, with seven deaths reported during the same period.Stay updated with the latest Ranchi news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms)`,
+    title_en: `ICMR reviews malaria control measures in East Singhbhum`,
+    summary_en: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by D`,
+    content_en: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by Dr Vineet Kumar, consultant with ICMR’s National Vector Borne Disease Control Programme, the team visited Chardih village, where two children reportedly died of cerebral malaria in Nov.
+
+The experts met the bereaved parents and collected details on the circumstances that led to the deaths of Govind Sardar (5) and Priya Sardar (10), both Chardih residents, who allegedly died on Nov 29.The team, which included an entomologist and a laboratory technician, reviewed malaria control measures being implemented by the district health department and examined treatment protocols for patients diagnosed with the disease.
+
+It visited homes of villagers diagnosed with cerebral malaria and asked about medicines prescribed and supplied by district health authorities, officials accompanying the team said.At Potka Community Health Centre (CHC), the experts inspected stocks of anti-malarial drugs and questioned local health officials on standard operating procedures followed after patients test positive for malaria.
+
+They also interacted with Sahiyas (community health workers) to assess their responsibilities and role in containing transmission.The ICMR members examined sanitation and cleanliness in affected villages and reviewed awareness campaigns meant to educate residents on malaria prevention.
+
+State health department programme officer Dr Ranjit Prasad and malaria inspector-cum-state consultant Anil Prasad Singh accompanied the team during the field visit.Civil surgeon Dr Sahir Pall said, “The ICMR team would meet him on Saturday to discuss its observations in detail and work out an effective roadmap for controlling malaria in the district.”The visit comes as East Singhbhum district recorded more than 6,500 vector-borne disease cases between January and October this year, with seven deaths reported during the same period.Stay updated with the latest Ranchi news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR reviews malaria control measures in East Singhbhum.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 613,
+    title: `दुनिया के 18 देशों में फिर फैला कोरोना: नया वैरिएंट वजह बना; अमेरिका में मरीज बढ़े, सर्दियों में संक्रमण बढ... - Dainik Bhaskar`,
+    slug: `18-dainik-bhaskar-2026`,
+    original_title: `दुनिया के 18 देशों में फिर फैला कोरोना: नया वैरिएंट वजह बना; अमेरिका में मरीज बढ़े, सर्दियों में संक्रमण बढ... - Dainik Bhaskar`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:24Z`,
+    updated_at: `2026-12-05T13:34:24Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/international/news/new-covid-variant-pj2-1-spreads-usa-global-winter-infection-risk-139867182.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/18-dainik-bhaskar-2026.jpg`,
+    image_alt: `दुनिया के 18 देशों में फिर फैला कोरोना: नया वैरिएंट वजह बना; अमेरिका में मरीज बढ़े, सर्दियों में संक्रमण बढ... - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `दुनिया में एक बार फिर कोरोना वायरस का खतरा बढ़ गया है। कोरोना का नया वैरिएंट PJ.2.1 दुनिया के कम से कम 18 देशों में फैल चुका है।`,
+    content: `दुनिया में एक बार फिर कोरोना वायरस का खतरा बढ़ गया है। कोरोना का नया वैरिएंट PJ.2.1 दुनिया के कम से कम 18 देशों में फैल चुका है।
+
+रिपोर्ट और रिसर्च में अब तक 9 देशों के नाम ही सामने आए हैं। इनमें अमेरिका के अलावा कनाडा, ब्राजील, फ्रांस, स्पेन, इजराइल, सिंगापुर, ऑस्ट्रेलिया और न्यूजीलैंड शामिल है।
+
+अमेरिका में कोरोना के मरीज बढ़ रहे हैं। वैज्ञानिकों को डर है कि सर्दियों में यह वायरस और तेजी से फैल सकता है। इस नए वैरिएंट में वायरस के बाहरी हिस्से में 24 बदलाव मिले हैं। हालांकि, अभी वैज्ञानिकों का मानना है कि इससे कोरोना की बड़ी लहर आने का खतरा कम है।
+
+वैरिएंट को ‘पेरिजोव’ नाम भी दिया गया है। विश्व स्वास्थ्य संगठन (WHO) ने नवंबर में इसकी जांच की थी।
+
+कोरोना के नए वैरिएंट में 24 बदलाव मिले
+
+कोरोना वायरस शरीर की कोशिकाओं से जुड़कर उनमें प्रवेश करता है। इसके लिए वह अपने बाहरी हिस्से में मौजूद स्पाइक प्रोटीन का इस्तेमाल करता है। नए वैरिएंट PJ.2.1 में इसी प्रोटीन में 24 बदलाव मिले हैं।
+
+वैज्ञानिकों को आशंका है कि इन बदलावों से वायरस पहले के मुकाबले आसानी से फैल सकता है। हालांकि, इसका मतलब यह नहीं है कि यह वैरिएंट ज्यादा खतरनाक भी है।
+
+जर्मनी में हुए एक छोटे अध्ययन में राहत की बात सामने आई है। इसमें पाया गया कि लोगों के शरीर में मौजूद एंटीबॉडी इस नए वैरिएंट को बेअसर कर सकती हैं।
+
+कोलंबिया यूनिवर्सिटी के वैज्ञानिक इयान मेलिस इस बात की जांच कर रहे हैं कि कोरोना वैक्सीन लगवा चुके लोगों के शरीर में मौजूद एंटीबॉडी नए वैरिएंट से कितनी सुरक्षा दे सकती हैं।
+
+उनका मानना है कि अभी इस वैरिएंट से कोरोना की बड़ी लहर आने का खतरा कम है। हालांकि, वायरस में हो रहे बदलावों पर नजर रखना जरूरी है।
+
+बुजुर्ग और कमजोर इम्युनिटी वाले रहें सावधान
+
+विशेषज्ञों ने बुजुर्गों और कमजोर इम्युनिटी वाले लोगों को ज्यादा सावधान रहने की सलाह दी है। कोरोना वैक्सीन लगवाने के करीब दो हफ्ते बाद शरीर में इससे लड़ने की ताकत सबसे ज्यादा हो जाती है।
+
+अमेरिका के सेंटर फॉर डिजीज कंट्रोल एंड प्रिवेंशन (CDC) के मुताबिक, जिन लोगों को हाल ही में कोरोना हुआ है, उन्हें वैक्सीन की अगली खुराक लेने के लिए कम से कम तीन महीने इंतजार करना चाहिए।
+
+बाजार में ऐसी टेस्ट किट भी उपलब्ध हैं, जिनसे एक साथ फ्लू-A, फ्लू-B, कोरोना और RSV की जांच की जा सकती है। इससे डॉक्टर बीमारी की पहचान कर सही इलाज तय कर सकते हैं।
+
+कोरोना से दुनिया में 70 लाख से ज्यादा मौतें
+
+कोरोना वायरस पहली बार दिसंबर 2019 में चीन के वुहान शहर में सामने आया था। वहां लोगों में निमोनिया जैसे लक्षण वाली बीमारी के मामले मिले थे। 31 दिसंबर 2019 को चीन ने विश्व स्वास्थ्य संगठन (WHO) को इसकी जानकारी दी। इसके बाद वायरस तेजी से दूसरे देशों में फैलने लगा।
+
+WHO ने 30 जनवरी 2020 को कोरोना को अंतरराष्ट्रीय स्वास्थ्य आपातकाल घोषित किया। 11 मार्च 2020 को इसे महामारी घोषित कर दिया गया। इसके बाद दुनिया के कई देशों में लॉकडाउन लगा, स्कूल-कॉलेज बंद हुए और लोगों की आवाजाही पर रोक लगा दी गई।
+
+WHO के मुताबिक, दिसंबर 2024 तक दुनिया में कोरोना से 70 लाख से ज्यादा लोगों की मौत दर्ज की गई थी। हालांकि, असल संख्या इससे ज्यादा हो सकती है, क्योंकि कई देशों में सभी मौतों की सही जानकारी दर्ज नहीं हो पाई थी।
+
+भारत में भी कोरोना ने भारी तबाही मचाई। भारत में कोरोना का पहला मामला 30 जनवरी 2020 को केरल में मिला था। संक्रमण बढ़ने के बाद मार्च 2020 में देशव्यापी लॉकडाउन लगाया गया था।
+
+कोरोना का खतरा पूरी तरह खत्म नहीं हुआ
+
+विशेषज्ञों का कहना है कि कोरोना अब भी गंभीर बीमारी की वजह बन सकता है। बुजुर्गों और कमजोर इम्युनिटी वाले लोगों को इससे ज्यादा खतरा है। हालांकि, अभी संक्रमण का स्तर महामारी के शुरुआती दौर जितना नहीं है।
+
+वैज्ञानिक अब नए वैरिएंट पर नजर रख रहे हैं। वे यह समझने की कोशिश कर रहे हैं कि यह कितनी तेजी से फैलता है और लोगों के शरीर की इम्युनिटी इससे कितनी अच्छी तरह लड़ पाती है। फिलहाल सावधानी जरूरी है, लेकिन घबराने की जरूरत नहीं है।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/international/news/new-covid-variant-pj2-1-spreads-usa-global-winter-infection-risk-139867182.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `दुनिया के 18 देशों में फिर फैला कोरोना: नया वैरिएंट वजह बना; अमेरिका में मरीज बढ़े, सर्दियों में संक्रमण बढ... - Dainik Bhaskar`,
+    summary_hi: `दुनिया में एक बार फिर कोरोना वायरस का खतरा बढ़ गया है। कोरोना का नया वैरिएंट PJ.2.1 दुनिया के कम से कम 18 देशों में फैल चुका है।`,
+    content_hi: `दुनिया में एक बार फिर कोरोना वायरस का खतरा बढ़ गया है। कोरोना का नया वैरिएंट PJ.2.1 दुनिया के कम से कम 18 देशों में फैल चुका है।
+
+रिपोर्ट और रिसर्च में अब तक 9 देशों के नाम ही सामने आए हैं। इनमें अमेरिका के अलावा कनाडा, ब्राजील, फ्रांस, स्पेन, इजराइल, सिंगापुर, ऑस्ट्रेलिया और न्यूजीलैंड शामिल है।
+
+अमेरिका में कोरोना के मरीज बढ़ रहे हैं। वैज्ञानिकों को डर है कि सर्दियों में यह वायरस और तेजी से फैल सकता है। इस नए वैरिएंट में वायरस के बाहरी हिस्से में 24 बदलाव मिले हैं। हालांकि, अभी वैज्ञानिकों का मानना है कि इससे कोरोना की बड़ी लहर आने का खतरा कम है।
+
+वैरिएंट को ‘पेरिजोव’ नाम भी दिया गया है। विश्व स्वास्थ्य संगठन (WHO) ने नवंबर में इसकी जांच की थी।
+
+कोरोना के नए वैरिएंट में 24 बदलाव मिले
+
+कोरोना वायरस शरीर की कोशिकाओं से जुड़कर उनमें प्रवेश करता है। इसके लिए वह अपने बाहरी हिस्से में मौजूद स्पाइक प्रोटीन का इस्तेमाल करता है। नए वैरिएंट PJ.2.1 में इसी प्रोटीन में 24 बदलाव मिले हैं।
+
+वैज्ञानिकों को आशंका है कि इन बदलावों से वायरस पहले के मुकाबले आसानी से फैल सकता है। हालांकि, इसका मतलब यह नहीं है कि यह वैरिएंट ज्यादा खतरनाक भी है।
+
+जर्मनी में हुए एक छोटे अध्ययन में राहत की बात सामने आई है। इसमें पाया गया कि लोगों के शरीर में मौजूद एंटीबॉडी इस नए वैरिएंट को बेअसर कर सकती हैं।
+
+कोलंबिया यूनिवर्सिटी के वैज्ञानिक इयान मेलिस इस बात की जांच कर रहे हैं कि कोरोना वैक्सीन लगवा चुके लोगों के शरीर में मौजूद एंटीबॉडी नए वैरिएंट से कितनी सुरक्षा दे सकती हैं।
+
+उनका मानना है कि अभी इस वैरिएंट से कोरोना की बड़ी लहर आने का खतरा कम है। हालांकि, वायरस में हो रहे बदलावों पर नजर रखना जरूरी है।
+
+बुजुर्ग और कमजोर इम्युनिटी वाले रहें सावधान
+
+विशेषज्ञों ने बुजुर्गों और कमजोर इम्युनिटी वाले लोगों को ज्यादा सावधान रहने की सलाह दी है। कोरोना वैक्सीन लगवाने के करीब दो हफ्ते बाद शरीर में इससे लड़ने की ताकत सबसे ज्यादा हो जाती है।
+
+अमेरिका के सेंटर फॉर डिजीज कंट्रोल एंड प्रिवेंशन (CDC) के मुताबिक, जिन लोगों को हाल ही में कोरोना हुआ है, उन्हें वैक्सीन की अगली खुराक लेने के लिए कम से कम तीन महीने इंतजार करना चाहिए।
+
+बाजार में ऐसी टेस्ट किट भी उपलब्ध हैं, जिनसे एक साथ फ्लू-A, फ्लू-B, कोरोना और RSV की जांच की जा सकती है। इससे डॉक्टर बीमारी की पहचान कर सही इलाज तय कर सकते हैं।
+
+कोरोना से दुनिया में 70 लाख से ज्यादा मौतें
+
+कोरोना वायरस पहली बार दिसंबर 2019 में चीन के वुहान शहर में सामने आया था। वहां लोगों में निमोनिया जैसे लक्षण वाली बीमारी के मामले मिले थे। 31 दिसंबर 2019 को चीन ने विश्व स्वास्थ्य संगठन (WHO) को इसकी जानकारी दी। इसके बाद वायरस तेजी से दूसरे देशों में फैलने लगा।
+
+WHO ने 30 जनवरी 2020 को कोरोना को अंतरराष्ट्रीय स्वास्थ्य आपातकाल घोषित किया। 11 मार्च 2020 को इसे महामारी घोषित कर दिया गया। इसके बाद दुनिया के कई देशों में लॉकडाउन लगा, स्कूल-कॉलेज बंद हुए और लोगों की आवाजाही पर रोक लगा दी गई।
+
+WHO के मुताबिक, दिसंबर 2024 तक दुनिया में कोरोना से 70 लाख से ज्यादा लोगों की मौत दर्ज की गई थी। हालांकि, असल संख्या इससे ज्यादा हो सकती है, क्योंकि कई देशों में सभी मौतों की सही जानकारी दर्ज नहीं हो पाई थी।
+
+भारत में भी कोरोना ने भारी तबाही मचाई। भारत में कोरोना का पहला मामला 30 जनवरी 2020 को केरल में मिला था। संक्रमण बढ़ने के बाद मार्च 2020 में देशव्यापी लॉकडाउन लगाया गया था।
+
+कोरोना का खतरा पूरी तरह खत्म नहीं हुआ
+
+विशेषज्ञों का कहना है कि कोरोना अब भी गंभीर बीमारी की वजह बन सकता है। बुजुर्गों और कमजोर इम्युनिटी वाले लोगों को इससे ज्यादा खतरा है। हालांकि, अभी संक्रमण का स्तर महामारी के शुरुआती दौर जितना नहीं है।
+
+वैज्ञानिक अब नए वैरिएंट पर नजर रख रहे हैं। वे यह समझने की कोशिश कर रहे हैं कि यह कितनी तेजी से फैलता है और लोगों के शरीर की इम्युनिटी इससे कितनी अच्छी तरह लड़ पाती है। फिलहाल सावधानी जरूरी है, लेकिन घबराने की जरूरत नहीं है।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/international/news/new-covid-variant-pj2-1-spreads-usa-global-winter-infection-risk-139867182.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक दुनिया के 18 देशों में फिर फैला कोरोना: नया वैरिएंट वजह बना; अमेरिका में मरीज बढ़े, सर्दियों में संक्रमण बढ... - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 614,
+    title: `Pakistan: Militants storm mining project and take foreign hostages - DW.com`,
+    slug: `pakistan-militants-storm-mining-project-and-take-foreign-hostages-dwco-2026`,
+    original_title: `Pakistan: Militants storm mining project and take foreign hostages - DW.com`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:25Z`,
+    updated_at: `2026-12-05T13:34:25Z`,
+    source_name: `DW.com`,
+    source_url: `https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501`,
+    source_courtesy: `Source: DW.com`,
+    image_url: `/images/articles/pakistan-militants-storm-mining-project-and-take-foreign-hostages-dwco-2026.jpg`,
+    image_alt: `Pakistan: Militants storm mining project and take foreign hostages - DW.com`,
+    image_courtesy: `Image: DW.com (External Source Attribution)`,
+    image_photographer: `DW.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Separatist militants attacked a camp associated with a Canadian-run mining project in  southwestern Pakistan, killing at least five people, wounding 14 and taking foreign nationals and local people hostage. A top Pakistani government offici`,
+    content: `Separatist militants attacked a camp associated with a Canadian-run mining project in  southwestern Pakistan, killing at least five people, wounding 14 and taking foreign nationals and local people hostage. A top Pakistani government official said that four civilians and a member of Pakistan's security forces were killed after militants attacked the camp in the mineral-rich southwestern province of Balochistan.
+
+About 30 people, including several foreign nationals, were still held hostage. Balochistan's chief minister, Sarfraz Bugti, said more than 950 people, including foreigners, had been brought to safety. Toronto-based mining giant Barrick confirmed the attack at the Reko Diq copper and gold mining project and said it was working with local authorities.
+
+Australians confirmed among hostages, South Africans also feared held
+The Balochistan Liberation Front (BLF) claimed responsibility for the attack, although the provincial government initially blamed the Balochistan Liberation Army (BLA). Footage released by the BLF appeared to show several hostages, including foreigners.
+
+Australia confirmed that at least two of the hostages were Australian nationals. "The Australian Government is urgently working to establish the circumstances of the incident," a spokesperson for the country's Foreign Ministry told news agency AFP. Two other hostages in the video appeared to speak with South African accents.
+
+Balochistan has long faced separatist insurgency
+Pakistan's Balochistan province remains economically underdeveloped despite its large reserves of natural gas, gold and copper. It is home to the ethnic Baloch minority, whose members say they face discrimination and exploitation by the central government in Islamabad.
+
+These tensions have fueled a separatist insurgency seeking greater autonomy or independence for Balochistan, along with a larger share of its natural resources. Authorities have violently suppressed such demands for decades.
+
+---
+
+**Original Source:** [DW.com](https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501)`,
+    title_en: `Pakistan: Militants storm mining project and take foreign hostages - DW.com`,
+    summary_en: `Separatist militants attacked a camp associated with a Canadian-run mining project in  southwestern Pakistan, killing at least five people, wounding 14 and taking foreign nationals and local people hostage. A top Pakistani government offici`,
+    content_en: `Separatist militants attacked a camp associated with a Canadian-run mining project in  southwestern Pakistan, killing at least five people, wounding 14 and taking foreign nationals and local people hostage. A top Pakistani government official said that four civilians and a member of Pakistan's security forces were killed after militants attacked the camp in the mineral-rich southwestern province of Balochistan.
+
+About 30 people, including several foreign nationals, were still held hostage. Balochistan's chief minister, Sarfraz Bugti, said more than 950 people, including foreigners, had been brought to safety. Toronto-based mining giant Barrick confirmed the attack at the Reko Diq copper and gold mining project and said it was working with local authorities.
+
+Australians confirmed among hostages, South Africans also feared held
+The Balochistan Liberation Front (BLF) claimed responsibility for the attack, although the provincial government initially blamed the Balochistan Liberation Army (BLA). Footage released by the BLF appeared to show several hostages, including foreigners.
+
+Australia confirmed that at least two of the hostages were Australian nationals. "The Australian Government is urgently working to establish the circumstances of the incident," a spokesperson for the country's Foreign Ministry told news agency AFP. Two other hostages in the video appeared to speak with South African accents.
+
+Balochistan has long faced separatist insurgency
+Pakistan's Balochistan province remains economically underdeveloped despite its large reserves of natural gas, gold and copper. It is home to the ethnic Baloch minority, whose members say they face discrimination and exploitation by the central government in Islamabad.
+
+These tensions have fueled a separatist insurgency seeking greater autonomy or independence for Balochistan, along with a larger share of its natural resources. Authorities have violently suppressed such demands for decades.
+
+---
+
+**Original Source:** [DW.com](https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to DW.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Pakistan: Militants storm mining project and take foreign hostages - DW.com.`,
+    primary_source: `DW.com`,
+  },
+  {
+    id: 615,
+    title: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    slug: `politics-breaking-report-27688-615-2026`,
+    original_title: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:28Z`,
+    updated_at: `2026-12-05T13:34:28Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/c623jzvy8k37o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-27688-615-2026.jpg`,
+    image_alt: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल`,
+    content: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल हैं.
+
+बलूचिस्तान के मुख्यमंत्री सरफराज़ बुगती ने कहा है कि हमले में एक सुरक्षा गार्ड सहित पांच लोग मारे गए हैं. उनके मुताबिक़, घरेलू और विदेशी बंधकों को छुड़ाने के लिए कार्रवाई की जा रही है.
+
+उन्होंने सोशल मीडिया एक्स पर बताया है कि अब तक विदेशी नागरिकों सहित 950 से अधिक लोगों को सुरक्षित स्थान पर पहुंचाया जा चुका है.
+
+बुगती ने दावा किया कि यह हमला 'फितना-उल-हिंदुस्तान' से जुड़े लोगों ने किया है.
+
+पाकिस्तान में अधिकारी बलूचिस्तान में सक्रिय प्रतिबंधित अलगाववादी संगठनों के लिए आधिकारिक तौर पर 'फितना-उल-हिंदुस्तान' शब्द का इस्तेमाल करते हैं.
+
+बलूचिस्तान के मुख्यमंत्री या प्रांत के अन्य संबंधित अधिकारियों ने अभी तक बंधक बनाए गए लोगों की संख्या के बारे में कोई जानकारी नहीं दी है.
+
+मुख्यमंत्री सरफराज़ बुगती ने अपने बयान में कहा कि सुरक्षा बल बंधकों को सुरक्षित छुड़ाने के लिए अभियान चला रहे हैं.
+
+उन्होंने आगे कहा कि अंतरराष्ट्रीय स्तर पर आतंकवादी संगठन घोषित बलूचिस्तान लिबरेशन आर्मी (बीएलए) और उससे जुड़े संगठन न तो बलूचिस्तान के लोगों का प्रतिनिधित्व करते हैं और न ही उनका इस्लाम की शिक्षाओं से कोई संबंध है.
+
+हालाँकि बीएलए या किसी अन्य संगठन ने अभी तक आधिकारिक तौर पर इस हमले की ज़िम्मेदारी नहीं ली है.
+
+मुख्यमंत्री के बयान में कहा गया है कि इन लोगों के जो किया है वह बलूचिस्तान के निर्दोष लोगों और उनके आर्थिक विकास और समृद्धि के ख़िलाफ़ हैं.
+
+बयान में आगे कहा गया है कि "आर्थिक और विकास से जुड़े काम में लगे पाकिस्तानी और विदेशी नागरिकों को निशाना बनाना 'भारतीय प्रॉक्सी' का एक निंदनीय और अस्वीकार्य आतंकवादी हरकत है."
+
+बलूचिस्तान के मुख्यमंत्री के मुताबिक़, सभी बंधकों की सुरक्षा सरकार की सर्वोच्च प्राथमिकता है और सुरक्षा बल फिलहाल "बलूचिस्तान के लोगों के दुश्मनों के ख़िलाफ़ कार्रवाई कर रहे हैं."
+
+बयान में कहा गया है कि हमले में शामिल लोगों को न्याय के कटघरे में लाया जाएगा.
+
+### रेको डिक माइनः सोने और तांबे का भंडार
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वॉशिंगटन स्थित थिंक टैंक 'विल्सन सेंटर' में दक्षिण एशिया मामलों के जानकार माइकल कुगेलमैन का कहना है, "यह पाकिस्तान में बड़े निवेश से जुड़ी एक महत्वपूर्ण परियोजना पर हुआ अभूतपूर्व हमला है. इसके ख़ासकर महत्वपूर्ण खनिजों के क्षेत्र में होने वाले निवेश पर गंभीर असर हो सकते हैं."
+
+बलूचिस्तान प्रांत के अधिकारियों का कहना है कि हथियारबंद लोगों ने परियोजना पर काम करने वाले विदेशी नागरिकों समेत कई लोगों को बंधक बनाया है और उन्हें छुड़ाने के प्रयास जारी हैं.
+
+रेको डिक परियोजना को सोने और तांबे के दुनिया के सबसे बड़े भंडारों में से एक माना जाता है.
+
+यह परियोजना हाल ही में बने चागाई पश्चिम ज़िले की नोकुंडी तहसील में स्थित है. परियोजना का शिविर ज़िला मुख्यालय नोकुंडी से 80 किलोमीटर उत्तर-पश्चिम में है.
+
+पूर्व मुख्यमंत्री नवाब असलम रायसानी की सरकार के कार्यकाल में एक विवाद के चलते परियोजना का काम रोक दिया गया था. इसके बाद बैरिक गोल्ड कंपनी को अंतरराष्ट्रीय मध्यस्थता संस्थानों का रुख़ करना पड़ा.
+
+एक अंतरराष्ट्रीय मध्यस्थता मंच ने अनुबंध का उल्लंघन करने के मामले में पाकिस्तान सरकार के ख़िलाफ़ फैसला सुनाया था.
+
+हालांकि, बाद में विदेशी कंपनी और पाकिस्तान सरकार के बीच समझौता हुआ. इसके बाद बैरिक गोल्ड कंपनी ने 2022 में परियोजना पर काम फिर से शुरू कर दिया.
+
+चागाई पश्चिम और चागाई पूर्व, दोनों ज़िलों में खनिज परियोजनाओं पर हमले हुए हैं, लेकिन रेको डिक परियोजना पर इस तरह का यह पहला हमला है.
+
+बलूचिस्तान को पाकिस्तान का खनिज केंद्र माना जाता है, जहाँ सोना, तांबा, कोयला, क्रोमाइट, सीसा और जस्ता सहित विभिन्न खनिजों के भंडार मौजूद हैं.
+
+इनमें से कई खनिज रणनीतिक दृष्टि से महत्वपूर्ण हैं. पाकिस्तान के भूवैज्ञानिक सर्वेक्षण ने 1970 के दशक में चगाई ज़िले के रेको दीक और सैंदक क्षेत्रों में सोने और तांबे के भंडार की पहचान की थी.
+
+चागाई ज़िले में स्थित रेको डिक परियोजना को पाकिस्तान की प्रमुख खनिज परियोजनाओं में से एक माना जाता है.
+
+दशकों से चले आ रहे कानूनी और वित्तीय विवादों के बाद, एक नए समझौते के तहत साल 2022 में परियोजना पर काम फिर से शुरू हुआ था. समझौते के मुताबिक़, इसमें बलूचिस्तान सरकार की 25 प्रतिशत, केंद्र सरकार की 25 प्रतिशत और कनाडाई कंपनी बैरिक गोल्ड की 50 प्रतिशत हिस्सेदारी है.
+
+परियोजना के पहले चरण की अनुमानित लागत 5.5 अरब डॉलर है और अधिकारियों को उम्मीद है कि साल 2028 तक यहां सोने और तांबे का उत्पादन शुरू हो जाएगा.
+
+बैरिक गोल्ड के अनुसार, परियोजना के दूसरे चरण में तांबे के सालाना उत्पादन की क्षमता 4 लाख टन तक हो सकती है.
+
+रेको डिक के अलावा, चागाई में स्थित सैंडक परियोजना भी सोने और तांबे के खनन के लिए महत्वपूर्ण है, जिसका प्रबंधन एक चीनी कंपनी करती है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c623jzvy8k37o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    summary_hi: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल`,
+    content_hi: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल हैं.
+
+बलूचिस्तान के मुख्यमंत्री सरफराज़ बुगती ने कहा है कि हमले में एक सुरक्षा गार्ड सहित पांच लोग मारे गए हैं. उनके मुताबिक़, घरेलू और विदेशी बंधकों को छुड़ाने के लिए कार्रवाई की जा रही है.
+
+उन्होंने सोशल मीडिया एक्स पर बताया है कि अब तक विदेशी नागरिकों सहित 950 से अधिक लोगों को सुरक्षित स्थान पर पहुंचाया जा चुका है.
+
+बुगती ने दावा किया कि यह हमला 'फितना-उल-हिंदुस्तान' से जुड़े लोगों ने किया है.
+
+पाकिस्तान में अधिकारी बलूचिस्तान में सक्रिय प्रतिबंधित अलगाववादी संगठनों के लिए आधिकारिक तौर पर 'फितना-उल-हिंदुस्तान' शब्द का इस्तेमाल करते हैं.
+
+बलूचिस्तान के मुख्यमंत्री या प्रांत के अन्य संबंधित अधिकारियों ने अभी तक बंधक बनाए गए लोगों की संख्या के बारे में कोई जानकारी नहीं दी है.
+
+मुख्यमंत्री सरफराज़ बुगती ने अपने बयान में कहा कि सुरक्षा बल बंधकों को सुरक्षित छुड़ाने के लिए अभियान चला रहे हैं.
+
+उन्होंने आगे कहा कि अंतरराष्ट्रीय स्तर पर आतंकवादी संगठन घोषित बलूचिस्तान लिबरेशन आर्मी (बीएलए) और उससे जुड़े संगठन न तो बलूचिस्तान के लोगों का प्रतिनिधित्व करते हैं और न ही उनका इस्लाम की शिक्षाओं से कोई संबंध है.
+
+हालाँकि बीएलए या किसी अन्य संगठन ने अभी तक आधिकारिक तौर पर इस हमले की ज़िम्मेदारी नहीं ली है.
+
+मुख्यमंत्री के बयान में कहा गया है कि इन लोगों के जो किया है वह बलूचिस्तान के निर्दोष लोगों और उनके आर्थिक विकास और समृद्धि के ख़िलाफ़ हैं.
+
+बयान में आगे कहा गया है कि "आर्थिक और विकास से जुड़े काम में लगे पाकिस्तानी और विदेशी नागरिकों को निशाना बनाना 'भारतीय प्रॉक्सी' का एक निंदनीय और अस्वीकार्य आतंकवादी हरकत है."
+
+बलूचिस्तान के मुख्यमंत्री के मुताबिक़, सभी बंधकों की सुरक्षा सरकार की सर्वोच्च प्राथमिकता है और सुरक्षा बल फिलहाल "बलूचिस्तान के लोगों के दुश्मनों के ख़िलाफ़ कार्रवाई कर रहे हैं."
+
+बयान में कहा गया है कि हमले में शामिल लोगों को न्याय के कटघरे में लाया जाएगा.
+
+### रेको डिक माइनः सोने और तांबे का भंडार
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वॉशिंगटन स्थित थिंक टैंक 'विल्सन सेंटर' में दक्षिण एशिया मामलों के जानकार माइकल कुगेलमैन का कहना है, "यह पाकिस्तान में बड़े निवेश से जुड़ी एक महत्वपूर्ण परियोजना पर हुआ अभूतपूर्व हमला है. इसके ख़ासकर महत्वपूर्ण खनिजों के क्षेत्र में होने वाले निवेश पर गंभीर असर हो सकते हैं."
+
+बलूचिस्तान प्रांत के अधिकारियों का कहना है कि हथियारबंद लोगों ने परियोजना पर काम करने वाले विदेशी नागरिकों समेत कई लोगों को बंधक बनाया है और उन्हें छुड़ाने के प्रयास जारी हैं.
+
+रेको डिक परियोजना को सोने और तांबे के दुनिया के सबसे बड़े भंडारों में से एक माना जाता है.
+
+यह परियोजना हाल ही में बने चागाई पश्चिम ज़िले की नोकुंडी तहसील में स्थित है. परियोजना का शिविर ज़िला मुख्यालय नोकुंडी से 80 किलोमीटर उत्तर-पश्चिम में है.
+
+पूर्व मुख्यमंत्री नवाब असलम रायसानी की सरकार के कार्यकाल में एक विवाद के चलते परियोजना का काम रोक दिया गया था. इसके बाद बैरिक गोल्ड कंपनी को अंतरराष्ट्रीय मध्यस्थता संस्थानों का रुख़ करना पड़ा.
+
+एक अंतरराष्ट्रीय मध्यस्थता मंच ने अनुबंध का उल्लंघन करने के मामले में पाकिस्तान सरकार के ख़िलाफ़ फैसला सुनाया था.
+
+हालांकि, बाद में विदेशी कंपनी और पाकिस्तान सरकार के बीच समझौता हुआ. इसके बाद बैरिक गोल्ड कंपनी ने 2022 में परियोजना पर काम फिर से शुरू कर दिया.
+
+चागाई पश्चिम और चागाई पूर्व, दोनों ज़िलों में खनिज परियोजनाओं पर हमले हुए हैं, लेकिन रेको डिक परियोजना पर इस तरह का यह पहला हमला है.
+
+बलूचिस्तान को पाकिस्तान का खनिज केंद्र माना जाता है, जहाँ सोना, तांबा, कोयला, क्रोमाइट, सीसा और जस्ता सहित विभिन्न खनिजों के भंडार मौजूद हैं.
+
+इनमें से कई खनिज रणनीतिक दृष्टि से महत्वपूर्ण हैं. पाकिस्तान के भूवैज्ञानिक सर्वेक्षण ने 1970 के दशक में चगाई ज़िले के रेको दीक और सैंदक क्षेत्रों में सोने और तांबे के भंडार की पहचान की थी.
+
+चागाई ज़िले में स्थित रेको डिक परियोजना को पाकिस्तान की प्रमुख खनिज परियोजनाओं में से एक माना जाता है.
+
+दशकों से चले आ रहे कानूनी और वित्तीय विवादों के बाद, एक नए समझौते के तहत साल 2022 में परियोजना पर काम फिर से शुरू हुआ था. समझौते के मुताबिक़, इसमें बलूचिस्तान सरकार की 25 प्रतिशत, केंद्र सरकार की 25 प्रतिशत और कनाडाई कंपनी बैरिक गोल्ड की 50 प्रतिशत हिस्सेदारी है.
+
+परियोजना के पहले चरण की अनुमानित लागत 5.5 अरब डॉलर है और अधिकारियों को उम्मीद है कि साल 2028 तक यहां सोने और तांबे का उत्पादन शुरू हो जाएगा.
+
+बैरिक गोल्ड के अनुसार, परियोजना के दूसरे चरण में तांबे के सालाना उत्पादन की क्षमता 4 लाख टन तक हो सकती है.
+
+रेको डिक के अलावा, चागाई में स्थित सैंडक परियोजना भी सोने और तांबे के खनन के लिए महत्वपूर्ण है, जिसका प्रबंधन एक चीनी कंपनी करती है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c623jzvy8k37o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 616,
+    title: `RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained`,
+    slug: `rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-a-2026`,
+    original_title: `RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:29Z`,
+    updated_at: `2026-12-05T13:34:29Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-a-2026.jpg`,
+    image_alt: `RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Story so far: The Reserve Bank of India’s (RBI) Monetary Policy Committee (MPC) on Friday (December 4, 2026) delivered an outsized 50-basis-point interest rate hike, taking the benchmark repo rate to 6%, its highest level in four years. The`,
+    content: `Story so far: The Reserve Bank of India’s (RBI) Monetary Policy Committee (MPC) on Friday (December 4, 2026) delivered an outsized 50-basis-point interest rate hike, taking the benchmark repo rate to 6%, its highest level in four years. The rate-setting panel has now raised the benchmark rate by a cumulative 75 basis points in 2026, amid rising inflationary concerns and rapidly evolving geopolitical conditions.
+
+Why did the RBI hike rates? The repo rate is the rate at which the central bank lends money to commercial banks. When RBI Governor Sanjay Malhotra took charge in 2025, the Indian economy was in what economists described as a “Goldilocks period”, with resilient economic growth and inflation largely under control.
+
+This allowed the governor to begin an easing cycle after an extended period of status quo, bringing interest rates down by 125 basis points last year to 5.25%. The primary objective of the RBI’s MPC is to keep inflation under control. Under the inflation-targeting framework introduced in 2016, the RBI aims to maintain inflation at 4%, with a tolerance band of +/- 2 percentage points.
+
+This means inflation must remain within the 2-6% range. If it breaches this range for three consecutive quarters, the central bank is required to explain the reasons for the deviation to the Union Ministry of Finance and outline corrective measures. The spike in crude oil prices following the onset of the U.S.-Iran war has triggered inflationary pressures in India.
+
+The country imports over 90% of its crude oil requirements, making it particularly vulnerable to global price fluctuations.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece)`,
+    title_en: `RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained`,
+    summary_en: `Story so far: The Reserve Bank of India’s (RBI) Monetary Policy Committee (MPC) on Friday (December 4, 2026) delivered an outsized 50-basis-point interest rate hike, taking the benchmark repo rate to 6%, its highest level in four years. The`,
+    content_en: `Story so far: The Reserve Bank of India’s (RBI) Monetary Policy Committee (MPC) on Friday (December 4, 2026) delivered an outsized 50-basis-point interest rate hike, taking the benchmark repo rate to 6%, its highest level in four years. The rate-setting panel has now raised the benchmark rate by a cumulative 75 basis points in 2026, amid rising inflationary concerns and rapidly evolving geopolitical conditions.
+
+Why did the RBI hike rates? The repo rate is the rate at which the central bank lends money to commercial banks. When RBI Governor Sanjay Malhotra took charge in 2025, the Indian economy was in what economists described as a “Goldilocks period”, with resilient economic growth and inflation largely under control.
+
+This allowed the governor to begin an easing cycle after an extended period of status quo, bringing interest rates down by 125 basis points last year to 5.25%. The primary objective of the RBI’s MPC is to keep inflation under control. Under the inflation-targeting framework introduced in 2016, the RBI aims to maintain inflation at 4%, with a tolerance band of +/- 2 percentage points.
+
+This means inflation must remain within the 2-6% range. If it breaches this range for three consecutive quarters, the central bank is required to explain the reasons for the deviation to the Union Ministry of Finance and outline corrective measures. The spike in crude oil prices following the onset of the U.S.-Iran war has triggered inflationary pressures in India.
+
+The country imports over 90% of its crude oil requirements, making it particularly vulnerable to global price fluctuations.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 617,
+    title: `Gold-Silver Price: सोने-चांदी में उतार चढ़ाव, जानें 5 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live`,
+    slug: `gold-silver-price-5-navbharat-live-2026`,
+    original_title: `Gold-Silver Price: सोने-चांदी में उतार चढ़ाव, जानें 5 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:30Z`,
+    updated_at: `2026-12-05T13:34:30Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/business/gold-silver-price-today-5-december-2026-city-wise-rates-ags10`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/gold-silver-price-5-navbharat-live-2026.jpg`,
+    image_alt: `Gold-Silver Price: सोने-चांदी में उतार चढ़ाव, जानें 5 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Highlights:24 कैरेट गोल्ड 1,27 290 रुपये प्रति 10 ग्राम दर्ज किया गया5 दिसंबर को 22 कैरेट सोने का भाव 1,16,690 रुपये प्रति 10 ग्राम5 दिसंबर को भारत में चांदी की कीमत 1,70,000 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतो`,
+    content: `Highlights:24 कैरेट गोल्ड 1,27 290 रुपये प्रति 10 ग्राम दर्ज किया गया5 दिसंबर को 22 कैरेट सोने का भाव 1,16,690 रुपये प्रति 10 ग्राम5 दिसंबर को भारत में चांदी की कीमत 1,70,000 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोने-चांदी के भाव.Gold Silver Rate Today 5 December 2026:&nbsp;भारतीय सर्राफा बाजार में 5 दिसंबर 2026 को सोने और चांदी की कीमतों पर निवेशकों और ग्राहकों की नजर बनी हुई है।
+
+वैश्विक बाजार में उतार-चढ़ाव, डॉलर के मुकाबले रुपये की स्थिति और घरेलू मांग जैसे कारक कीमती धातुओं के भाव को प्रभावित कर रहे हैं। सोने की कीमतों में हल्की तेजी देखने को मिल रही है। वहीं, चांदी का भाव भी ऊंचे स्तर पर बना हुआ है।.आज 24K और 22K सोने का भावउपलब्ध कीमतों के अनुसार, भारत में 24 कैरेट सोने का भाव 1,27 290 रुपये प्रति ग्राम रुपये प्रति ग्राम दर्ज किया गया है।
+
+वहीं, 22 कैरेट सोना 1,16,690 रुपये प्रति ग्राम के आसपास बिक रहा है। 24 कैरेट सोना अधिक शुद्धता वाला होता है, जबकि 22 कैरेट सोने का इस्तेमाल मुख्य रूप से आभूषण बनाने में किया जाता है।अलग-अलग शहरों में स्थानीय कर, परिवहन लागत और बाजार की परिस्थितियों के कारण सोने की कीमतों में अंतर हो सकता है।.SpiceJet Crisis: कैश की कमी से एक भी उड़ान नहीं भर सकी एयरलाइन!
+
+DGCA की बढ़ी निगरानी, क्या बंद होंगी सेवाएं?.प्रमुख शहरों में सोने के ताजा रेटदिल्ली में 24 कैरेट सोने की कीमत 127290 रुपये प्रति ग्राम और 22 कैरेट का भाव 116690 रुपये प्रति ग्राम है। .चांदी की कीमत कितनी है?सोने के साथ-साथ चांदी की कीमतों में भी बाजार की दिलचस्पी बनी हुई है। 5 दिसंबर को भारत में 999 शुद्धता वाली चांदी का भाव करीब 1,70,000 रुपये प्रति किलोग्राम है।
+
+वहीं, 925 स्टर्लिंग सिल्वर की कीमत लगभग 1,69,900 रुपये प्रति किलोग्राम बताई गई है।दिल्ली, मुंबई, कोलकाता और चेन्नई में 999 चांदी का भाव 1,700 रुपये प्रति 10 ग्राम दर्ज किया गया है।.RBI ने 0.50% बढ़ाया रेपो रेट, 5.50 से बढ़कर 6% हुआ ब्याज, होम, कार और पर्सनल लोन लेने वालों पर पड़ेगा असर.क्यों बदलते हैं सोने-चांदी के दाम?अंतरराष्ट्रीय बाजार सोने-चांदी के दाम, अमेरिकी डॉलर की मजबूती, रुपये की विनिमय दर और निवेशकों की मांग से प्रभावित होती हैं।
+
+दूसरी ओर, चांदी की कीमतों पर आभूषणों के अलावा इलेक्ट्रॉनिक्स, सोलर पैनल और अन्य औद्योगिक क्षेत्रों की मांग का भी असर पड़ता है।खरीदारी करने से पहले ग्राहकों को स्थानीय सर्राफा बाजार में भाव की पुष्टि करनी चाहिए। आभूषण खरीदते समय जीएसटी, मेकिंग चार्ज और शुद्धता की जांच करना भी जरूरी है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-today-5-december-2026-city-wise-rates-ags10)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold-Silver Price: सोने-चांदी में उतार चढ़ाव, जानें 5 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live`,
+    summary_hi: `Highlights:24 कैरेट गोल्ड 1,27 290 रुपये प्रति 10 ग्राम दर्ज किया गया5 दिसंबर को 22 कैरेट सोने का भाव 1,16,690 रुपये प्रति 10 ग्राम5 दिसंबर को भारत में चांदी की कीमत 1,70,000 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतो`,
+    content_hi: `Highlights:24 कैरेट गोल्ड 1,27 290 रुपये प्रति 10 ग्राम दर्ज किया गया5 दिसंबर को 22 कैरेट सोने का भाव 1,16,690 रुपये प्रति 10 ग्राम5 दिसंबर को भारत में चांदी की कीमत 1,70,000 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोने-चांदी के भाव.Gold Silver Rate Today 5 December 2026:&nbsp;भारतीय सर्राफा बाजार में 5 दिसंबर 2026 को सोने और चांदी की कीमतों पर निवेशकों और ग्राहकों की नजर बनी हुई है।
+
+वैश्विक बाजार में उतार-चढ़ाव, डॉलर के मुकाबले रुपये की स्थिति और घरेलू मांग जैसे कारक कीमती धातुओं के भाव को प्रभावित कर रहे हैं। सोने की कीमतों में हल्की तेजी देखने को मिल रही है। वहीं, चांदी का भाव भी ऊंचे स्तर पर बना हुआ है।.आज 24K और 22K सोने का भावउपलब्ध कीमतों के अनुसार, भारत में 24 कैरेट सोने का भाव 1,27 290 रुपये प्रति ग्राम रुपये प्रति ग्राम दर्ज किया गया है।
+
+वहीं, 22 कैरेट सोना 1,16,690 रुपये प्रति ग्राम के आसपास बिक रहा है। 24 कैरेट सोना अधिक शुद्धता वाला होता है, जबकि 22 कैरेट सोने का इस्तेमाल मुख्य रूप से आभूषण बनाने में किया जाता है।अलग-अलग शहरों में स्थानीय कर, परिवहन लागत और बाजार की परिस्थितियों के कारण सोने की कीमतों में अंतर हो सकता है।.SpiceJet Crisis: कैश की कमी से एक भी उड़ान नहीं भर सकी एयरलाइन!
+
+DGCA की बढ़ी निगरानी, क्या बंद होंगी सेवाएं?.प्रमुख शहरों में सोने के ताजा रेटदिल्ली में 24 कैरेट सोने की कीमत 127290 रुपये प्रति ग्राम और 22 कैरेट का भाव 116690 रुपये प्रति ग्राम है। .चांदी की कीमत कितनी है?सोने के साथ-साथ चांदी की कीमतों में भी बाजार की दिलचस्पी बनी हुई है। 5 दिसंबर को भारत में 999 शुद्धता वाली चांदी का भाव करीब 1,70,000 रुपये प्रति किलोग्राम है।
+
+वहीं, 925 स्टर्लिंग सिल्वर की कीमत लगभग 1,69,900 रुपये प्रति किलोग्राम बताई गई है।दिल्ली, मुंबई, कोलकाता और चेन्नई में 999 चांदी का भाव 1,700 रुपये प्रति 10 ग्राम दर्ज किया गया है।.RBI ने 0.50% बढ़ाया रेपो रेट, 5.50 से बढ़कर 6% हुआ ब्याज, होम, कार और पर्सनल लोन लेने वालों पर पड़ेगा असर.क्यों बदलते हैं सोने-चांदी के दाम?अंतरराष्ट्रीय बाजार सोने-चांदी के दाम, अमेरिकी डॉलर की मजबूती, रुपये की विनिमय दर और निवेशकों की मांग से प्रभावित होती हैं।
+
+दूसरी ओर, चांदी की कीमतों पर आभूषणों के अलावा इलेक्ट्रॉनिक्स, सोलर पैनल और अन्य औद्योगिक क्षेत्रों की मांग का भी असर पड़ता है।खरीदारी करने से पहले ग्राहकों को स्थानीय सर्राफा बाजार में भाव की पुष्टि करनी चाहिए। आभूषण खरीदते समय जीएसटी, मेकिंग चार्ज और शुद्धता की जांच करना भी जरूरी है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-today-5-december-2026-city-wise-rates-ags10)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold-Silver Price: सोने-चांदी में उतार चढ़ाव, जानें 5 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 618,
+    title: `Minecraft Deep Freeze to be out this month: Release date, features - CNBC TV18`,
+    slug: `minecraft-deep-freeze-to-be-out-this-month-release-date-features-cnbc-2026`,
+    original_title: `Minecraft Deep Freeze to be out this month: Release date, features - CNBC TV18`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:31Z`,
+    updated_at: `2026-12-05T13:34:31Z`,
+    source_name: `CNBC TV18`,
+    source_url: `https://www.cnbctv18.com/entertainment/minecraft-deep-freeze-to-be-out-this-month-release-date-features-20048808.htm`,
+    source_courtesy: `Source: CNBC TV18`,
+    image_url: `/images/articles/minecraft-deep-freeze-to-be-out-this-month-release-date-features-cnbc-2026.webp`,
+    image_alt: `Minecraft Deep Freeze to be out this month: Release date, features - CNBC TV18`,
+    image_courtesy: `Image: CNBC TV18 (External Source Attribution)`,
+    image_photographer: `CNBC TV18`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Christmas is coming early for Minecraft fans. Mojang Studios has announced the release date of a new winter game, Minecraft Deep Freeze. The game will be part of the Minecraft 26.4 update. The update features new enemies and dangers hiding `,
+    content: `Christmas is coming early for Minecraft fans. Mojang Studios has announced the release date of a new winter game, Minecraft Deep Freeze. The game will be part of the Minecraft 26.4 update. The update features new enemies and dangers hiding in the shadows.The official X handle of Minecraft wrote, “Bundle up, our Deep Freeze game drop is coming to Minecraft very soon!” It highlighted features of the game, like the Frostbite mob and the Ice Caves biome.“The countdown to your icy adventure has begun, on December 8 the temperature drops in Minecraft: Bedrock Edition and Minecraft: Java Edition!” the account added.Bundle up, our Deep Freeze game drop is coming to Minecraft very soon!
+
+☃️❄️ Ice Caves❄️ Icicles and Ice Crystals❄️ Frostbite mob❄️ Snow, Calcite, and Packed Ice block setsAnd so much more! The countdown to your icy adventure has begun, on December 8 the temperature drops in Minecraft: Bedrock Edition and Minecraft: Java Edition!Learn More Here: https://t.co/arUV9RJnQD— Minecraft  December 4, 2026Minecraft Deep Freeze release dateThe game will be out on December 8.
+
+Users will be able to download Minecraft Deep Freeze using the official Minecraft Launcher or the app store on their device once it goes live.Minecraft Deep Freeze featuresThe main highlight of the Minecraft update is the new Ice Caves biome. These caves generate under the cold regions of the Overworld and are packed with glowing Ice Crystals and dangerous Icicles that can fall and hurt players.The Brittle Ice blocks are another danger.
+
+If players stay on top of them for too long, they will fall into the depths of the biome.A new zombie variant called the Frostbite is also part of the game. It can attack players by throwing Ice Balls or with its hand to apply the Freezing effect. The zombies appear at night or during thunderstorms.
+
+Regular Zombies, Husks and Drowned can turn into Frostbites after they are trapped inside powder snow for around 30 seconds.The zombies may appear as Frostbite mobs and throw melee punches or attack players with a Minecraft spear.The Minecraft Deep Freeze update also features Packed Ice Bricks, Snow Bricks and an expanded Calcite block family, with pillars, stairs, slabs, and walls.
+
+These can be used to expand any winter-themed Minecraft houses and castles.Players can also place a chest on top of a Jukebox to automatically play the music discs stored inside it. A new Flurry disc, composed by Hyper Potions, is set to drop as well.
+
+---
+
+**Original Source:** [CNBC TV18](https://www.cnbctv18.com/entertainment/minecraft-deep-freeze-to-be-out-this-month-release-date-features-20048808.htm)`,
+    title_en: `Minecraft Deep Freeze to be out this month: Release date, features - CNBC TV18`,
+    summary_en: `Christmas is coming early for Minecraft fans. Mojang Studios has announced the release date of a new winter game, Minecraft Deep Freeze. The game will be part of the Minecraft 26.4 update. The update features new enemies and dangers hiding `,
+    content_en: `Christmas is coming early for Minecraft fans. Mojang Studios has announced the release date of a new winter game, Minecraft Deep Freeze. The game will be part of the Minecraft 26.4 update. The update features new enemies and dangers hiding in the shadows.The official X handle of Minecraft wrote, “Bundle up, our Deep Freeze game drop is coming to Minecraft very soon!” It highlighted features of the game, like the Frostbite mob and the Ice Caves biome.“The countdown to your icy adventure has begun, on December 8 the temperature drops in Minecraft: Bedrock Edition and Minecraft: Java Edition!” the account added.Bundle up, our Deep Freeze game drop is coming to Minecraft very soon!
+
+☃️❄️ Ice Caves❄️ Icicles and Ice Crystals❄️ Frostbite mob❄️ Snow, Calcite, and Packed Ice block setsAnd so much more! The countdown to your icy adventure has begun, on December 8 the temperature drops in Minecraft: Bedrock Edition and Minecraft: Java Edition!Learn More Here: https://t.co/arUV9RJnQD— Minecraft  December 4, 2026Minecraft Deep Freeze release dateThe game will be out on December 8.
+
+Users will be able to download Minecraft Deep Freeze using the official Minecraft Launcher or the app store on their device once it goes live.Minecraft Deep Freeze featuresThe main highlight of the Minecraft update is the new Ice Caves biome. These caves generate under the cold regions of the Overworld and are packed with glowing Ice Crystals and dangerous Icicles that can fall and hurt players.The Brittle Ice blocks are another danger.
+
+If players stay on top of them for too long, they will fall into the depths of the biome.A new zombie variant called the Frostbite is also part of the game. It can attack players by throwing Ice Balls or with its hand to apply the Freezing effect. The zombies appear at night or during thunderstorms.
+
+Regular Zombies, Husks and Drowned can turn into Frostbites after they are trapped inside powder snow for around 30 seconds.The zombies may appear as Frostbite mobs and throw melee punches or attack players with a Minecraft spear.The Minecraft Deep Freeze update also features Packed Ice Bricks, Snow Bricks and an expanded Calcite block family, with pillars, stairs, slabs, and walls.
+
+These can be used to expand any winter-themed Minecraft houses and castles.Players can also place a chest on top of a Jukebox to automatically play the music discs stored inside it. A new Flurry disc, composed by Hyper Potions, is set to drop as well.
+
+---
+
+**Original Source:** [CNBC TV18](https://www.cnbctv18.com/entertainment/minecraft-deep-freeze-to-be-out-this-month-release-date-features-20048808.htm)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to CNBC TV18.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Minecraft Deep Freeze to be out this month: Release date, features - CNBC TV18.`,
+    primary_source: `CNBC TV18`,
+  },
+  {
+    id: 619,
+    title: `GTA 6 Budget: GTA 6 को बनाने में कितना खर्च आया, अब तक गेम ने कितनी कमाई की? - ABP News`,
+    slug: `gta-6-budget-gta-6-abp-news-2026`,
+    original_title: `GTA 6 Budget: GTA 6 को बनाने में कितना खर्च आया, अब तक गेम ने कितनी कमाई की? - ABP News`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:33Z`,
+    updated_at: `2026-12-05T13:34:33Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/technology/gta-6-development-cost-know-how-much-has-rockstar-s-game-earned-3223585`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/gta-6-budget-gta-6-abp-news-2026.jpg`,
+    image_alt: `GTA 6 Budget: GTA 6 को बनाने में कितना खर्च आया, अब तक गेम ने कितनी कमाई की? - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `GTA 6 Budget: Rockstar Games ने 19 नवंबर 2026 को GTA 6 लॉन्च कर दिया. लॉन्च के बाद भारी बिक्री दर्ज की गई. GTA 6 ने अपने पहले दिन ही रिटेल बिक्री से 3.79 बिलियन डॉलर की कमाई की. मार्केट रिसर्च फर्म सेंसर टावर केमुताबिक 30 नवंबर तक यह बिक्री`,
+    content: `GTA 6 Budget: Rockstar Games ने 19 नवंबर 2026 को GTA 6 लॉन्च कर दिया. लॉन्च के बाद भारी बिक्री दर्ज की गई. GTA 6 ने अपने पहले दिन ही रिटेल बिक्री से 3.79 बिलियन डॉलर की कमाई की. मार्केट रिसर्च फर्म सेंसर टावर केमुताबिक 30 नवंबर तक यह बिक्री 4.81 बिलियन डॉलर तक पहुंच गई थी.&nbsp;
+GTA 6 को बनाने में कितना खर्च आया?&nbsp;
+Rockstar Games ने GTA 6 के डेवलपमेंट या फिर मार्केटिंग बजट के लिए कोई आधिकारिक आंकड़ा जारी नहीं किया है.
+
+लेकिन इंडस्ट्री की रिपोर्ट्स के मुताबिक कुल खर्च एक बिलियन डॉलर से दो बिलियन डॉलर के बीच होने का अनुमान है. इतने बड़े स्तर के गेम को बनाने में कई तरह के खर्च आते हैं. जैसे डेवलपर की सैलरी, कोडिंग, ग्राफिक्स, मोशन कैप्चर, टेस्टिंग और मार्केटिंग.&nbsp;
+GTA 5 के बजट से इसकी तुलना कैसे की जा सकती है?
+
+GTA 5 और GTA 6 के रिलीज होने के बीच लगभग 13 सालों का अंतर है. मीडिया रिपोर्ट्स के मुताबिक GTA 5 को बनाने में लगभग 265 मिलियन डॉलर का खर्च आया था. इस वजह से GTA 6 को लेकर एक अनुमान लगाया जा सकता है.&nbsp;
+GTA 6 ने अब तक कितनी कमाई की है?&nbsp;
+Rockstar की पैरंट कंपनी टेक टू इंटरैक्टिव के एक आधिकारिक बयान के मुताबिक GTA 6 ने अपने पहले दिन 3.79 बिलियन डॉलर की रिटेल बिक्री दर्ज की.
+
+टेक टू ने इसे मनोरंजन के इतिहास का सबसे बड़ा लॉन्च बताया है. 2 दिसंबर 2026 को फोर्ब्स की एक रिपोर्ट में सेंसर टॉवर के अनुमानों का हवाला देते हुए बताया गया है कि 30 नवंबर तक गेम की लगभग 55 मिलियन कॉपियां बिक चुकी थीं. इस आंकड़े में प्री ऑर्डर भी शामिल हैं. सेंसर टॉवर के मुताबिक इस समय में कुल रेवेन्यू 4.81 बिलियन डॉलर रहा.&nbsp;
+यह भी पढ़ें: सर्दियों में कैसे करें गैस गीजर का इस्तेमाल?
+
+वरना हो जाएगी बड़ी दिक्कत
+GTA 6 के प्री ऑर्डर के बारे में क्या जानकारी? Rockstar ने आधिकारिक तौर पर बताया है कि गेम कर रिलीज होने से पहले ही इसकी 32.5 मिलियन यूनिट्स बिक चुकी थीं. हालांकि कंपनी ने आधिकारिक तौर पर इस बात की पुष्टि नहीं की है कि प्री ऑर्डर से एक बिलियन डॉलर से ज्यादा का रेवेन्यू हुआ है.&nbsp;
+मौजूदा आंकड़े एक बड़े कमर्शियल लॉन्च की तरफ इशारा करते हैं लेकिन इससे गेम के अंतिम मुनाफे का पता नहीं चलता.
+
+आधिकारिक डेवलपमेंट और मार्केटिंग बजट की जानकारी न होने की वजह से बिक्री के अनुमान और प्रोडक्शन लागत की तुलना करके सटीक मुनाफे का हिसाब लगाना थोड़ा मुश्किल है. लेकिन अगर इंडस्ट्री की रिपोर्ट्स और सेंसर टॉवर के आंकड़ों को देखें तो 1 बिलियन से 2 बिलियन डॉलर के बजट के साथ 4.81 बिलियन डॉलर का रेवेन्यू देखने को मिलता है.
+
+यह भी पढ़ें: Iron Man वीडियो गेम का पहला टीजर रिलीज, कब होगा लॉन्च?
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/gta-6-development-cost-know-how-much-has-rockstar-s-game-earned-3223585)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `GTA 6 Budget: GTA 6 को बनाने में कितना खर्च आया, अब तक गेम ने कितनी कमाई की? - ABP News`,
+    summary_hi: `GTA 6 Budget: Rockstar Games ने 19 नवंबर 2026 को GTA 6 लॉन्च कर दिया. लॉन्च के बाद भारी बिक्री दर्ज की गई. GTA 6 ने अपने पहले दिन ही रिटेल बिक्री से 3.79 बिलियन डॉलर की कमाई की. मार्केट रिसर्च फर्म सेंसर टावर केमुताबिक 30 नवंबर तक यह बिक्री`,
+    content_hi: `GTA 6 Budget: Rockstar Games ने 19 नवंबर 2026 को GTA 6 लॉन्च कर दिया. लॉन्च के बाद भारी बिक्री दर्ज की गई. GTA 6 ने अपने पहले दिन ही रिटेल बिक्री से 3.79 बिलियन डॉलर की कमाई की. मार्केट रिसर्च फर्म सेंसर टावर केमुताबिक 30 नवंबर तक यह बिक्री 4.81 बिलियन डॉलर तक पहुंच गई थी.&nbsp;
+GTA 6 को बनाने में कितना खर्च आया?&nbsp;
+Rockstar Games ने GTA 6 के डेवलपमेंट या फिर मार्केटिंग बजट के लिए कोई आधिकारिक आंकड़ा जारी नहीं किया है.
+
+लेकिन इंडस्ट्री की रिपोर्ट्स के मुताबिक कुल खर्च एक बिलियन डॉलर से दो बिलियन डॉलर के बीच होने का अनुमान है. इतने बड़े स्तर के गेम को बनाने में कई तरह के खर्च आते हैं. जैसे डेवलपर की सैलरी, कोडिंग, ग्राफिक्स, मोशन कैप्चर, टेस्टिंग और मार्केटिंग.&nbsp;
+GTA 5 के बजट से इसकी तुलना कैसे की जा सकती है?
+
+GTA 5 और GTA 6 के रिलीज होने के बीच लगभग 13 सालों का अंतर है. मीडिया रिपोर्ट्स के मुताबिक GTA 5 को बनाने में लगभग 265 मिलियन डॉलर का खर्च आया था. इस वजह से GTA 6 को लेकर एक अनुमान लगाया जा सकता है.&nbsp;
+GTA 6 ने अब तक कितनी कमाई की है?&nbsp;
+Rockstar की पैरंट कंपनी टेक टू इंटरैक्टिव के एक आधिकारिक बयान के मुताबिक GTA 6 ने अपने पहले दिन 3.79 बिलियन डॉलर की रिटेल बिक्री दर्ज की.
+
+टेक टू ने इसे मनोरंजन के इतिहास का सबसे बड़ा लॉन्च बताया है. 2 दिसंबर 2026 को फोर्ब्स की एक रिपोर्ट में सेंसर टॉवर के अनुमानों का हवाला देते हुए बताया गया है कि 30 नवंबर तक गेम की लगभग 55 मिलियन कॉपियां बिक चुकी थीं. इस आंकड़े में प्री ऑर्डर भी शामिल हैं. सेंसर टॉवर के मुताबिक इस समय में कुल रेवेन्यू 4.81 बिलियन डॉलर रहा.&nbsp;
+यह भी पढ़ें: सर्दियों में कैसे करें गैस गीजर का इस्तेमाल?
+
+वरना हो जाएगी बड़ी दिक्कत
+GTA 6 के प्री ऑर्डर के बारे में क्या जानकारी? Rockstar ने आधिकारिक तौर पर बताया है कि गेम कर रिलीज होने से पहले ही इसकी 32.5 मिलियन यूनिट्स बिक चुकी थीं. हालांकि कंपनी ने आधिकारिक तौर पर इस बात की पुष्टि नहीं की है कि प्री ऑर्डर से एक बिलियन डॉलर से ज्यादा का रेवेन्यू हुआ है.&nbsp;
+मौजूदा आंकड़े एक बड़े कमर्शियल लॉन्च की तरफ इशारा करते हैं लेकिन इससे गेम के अंतिम मुनाफे का पता नहीं चलता.
+
+आधिकारिक डेवलपमेंट और मार्केटिंग बजट की जानकारी न होने की वजह से बिक्री के अनुमान और प्रोडक्शन लागत की तुलना करके सटीक मुनाफे का हिसाब लगाना थोड़ा मुश्किल है. लेकिन अगर इंडस्ट्री की रिपोर्ट्स और सेंसर टॉवर के आंकड़ों को देखें तो 1 बिलियन से 2 बिलियन डॉलर के बजट के साथ 4.81 बिलियन डॉलर का रेवेन्यू देखने को मिलता है.
+
+यह भी पढ़ें: Iron Man वीडियो गेम का पहला टीजर रिलीज, कब होगा लॉन्च?
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/gta-6-development-cost-know-how-much-has-rockstar-s-game-earned-3223585)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक GTA 6 Budget: GTA 6 को बनाने में कितना खर्च आया, अब तक गेम ने कितनी कमाई की? - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 620,
+    title: `India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe`,
+    slug: `india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujai-2026`,
+    original_title: `India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:34Z`,
+    updated_at: `2026-12-05T13:34:34Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/india/india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujairah-all-33-crew-members-safe/articleshow/136475735.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujai-2026.jpg`,
+    image_alt: `India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `An Indian-flagged crude oil tanker, MT Desh Viraat, was targeted in an unknown projectile attack at Fujairah Anchorage in the United Arab Emirates on December 5. All 33 Indian seafarers aboard the vessel are safe, with no injuries reported,`,
+    content: `An Indian-flagged crude oil tanker, MT Desh Viraat, was targeted in an unknown projectile attack at Fujairah Anchorage in the United Arab Emirates on December 5. All 33 Indian seafarers aboard the vessel are safe, with no injuries reported, Union minister for ports, shipping and waterways Sarbananda Sonowal said.The government is closely monitoring the situation and is in regular contact with the ship management company to ensure the safety and well-being of the crew, Sonowal said.In a post on X, the minister said all 33 crew members had been accounted for following the attack.“On Dec 5, Indian-flagged crude oil tanker MT DESH VIRAAT, carrying 33 Indian seafarers, was targeted in an unknown projectile attack at Fujairah Anchorage, UAE.
+
+All 33 Indian crew members are completely safe and accounted for, with no injuries. We are continuously monitoring the situation and remain in regular contact with the ship management company to ensure the ongoing security and well-being of our seafarers,” he said.Get the latest India News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/india/india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujairah-all-33-crew-members-safe/articleshow/136475735.cms)`,
+    title_en: `India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe`,
+    summary_en: `An Indian-flagged crude oil tanker, MT Desh Viraat, was targeted in an unknown projectile attack at Fujairah Anchorage in the United Arab Emirates on December 5. All 33 Indian seafarers aboard the vessel are safe, with no injuries reported,`,
+    content_en: `An Indian-flagged crude oil tanker, MT Desh Viraat, was targeted in an unknown projectile attack at Fujairah Anchorage in the United Arab Emirates on December 5. All 33 Indian seafarers aboard the vessel are safe, with no injuries reported, Union minister for ports, shipping and waterways Sarbananda Sonowal said.The government is closely monitoring the situation and is in regular contact with the ship management company to ensure the safety and well-being of the crew, Sonowal said.In a post on X, the minister said all 33 crew members had been accounted for following the attack.“On Dec 5, Indian-flagged crude oil tanker MT DESH VIRAAT, carrying 33 Indian seafarers, was targeted in an unknown projectile attack at Fujairah Anchorage, UAE.
+
+All 33 Indian crew members are completely safe and accounted for, with no injuries. We are continuously monitoring the situation and remain in regular contact with the ship management company to ensure the ongoing security and well-being of our seafarers,” he said.Get the latest India News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/india/india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujairah-all-33-crew-members-safe/articleshow/136475735.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 621,
+    title: `अंतरिक्ष में चीन का नया हथियार! सैटेलाइट से दागा एंटी-मिसाइल इंटरसेप्टर, अमेरिका की बढ़ी चिंता - AajTak`,
+    slug: `world-breaking-report-69063-621-2026`,
+    original_title: `अंतरिक्ष में चीन का नया हथियार! सैटेलाइट से दागा एंटी-मिसाइल इंटरसेप्टर, अमेरिका की बढ़ी चिंता - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `10 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:38Z`,
+    updated_at: `2026-12-05T13:34:38Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/science/story/china-shiyan-33-satellite-based-anti-missile-interceptor-creates-controversy-dskc-2714965-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b13e94391267-china-space-weapons-05365190.jpg`,
+    image_alt: `अंतरिक्ष में चीन का नया हथियार! सैटेलाइट से दागा एंटी-मिसाइल इंटरसेप्टर, अमेरिका की बढ़ी चिंता - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `चीन ने अंतरिक्ष में सैन्य क्षमता बढ़ाने की दिशा में एक ऐसा परीक्षण किया है, जो आने वाले समय में वैश्विक सुरक्षा और अंतरिक्ष की रणनीतिक अहमियत को बदल सकता है. एक नई रिपोर्ट के मुताबिक, चीन ने अक्टूबर 2026 में पृथ्वी की कक्षा में मौजूद एक सैट`,
+    content: `चीन ने अंतरिक्ष में सैन्य क्षमता बढ़ाने की दिशा में एक ऐसा परीक्षण किया है, जो आने वाले समय में वैश्विक सुरक्षा और अंतरिक्ष की रणनीतिक अहमियत को बदल सकता है. एक नई रिपोर्ट के मुताबिक, चीन ने अक्टूबर 2026 में पृथ्वी की कक्षा में मौजूद एक सैटेलाइट से एंटी-मिसाइल इंटरसेप्टर दागने का परीक्षण किया.
+
+और पढ़ेंइसका उद्देश्य पृथ्वी से छोड़ी गई मिसाइल को अंतरिक्ष में ही रोकना था. इस परीक्षण के लिए चीन के शियान-33 (Shiyan-33) सैटेलाइट का इस्तेमाल किए जाने की बात कही गई है. यह भी स्पष्ट नहीं है कि परीक्षण के दौरान वास्तव में किसी मिसाइल को नष्ट किया गया था या केवल इंटरसेप्टर छोड़ने की प्रक्रिया का प्रदर्शन किया गया.रॉयटर्स की रिपोर्ट के अनुसार, अमेरिकी अधिकारियों को चीन की इस तकनीक को लेकर चिंता है.
+
+इसकी वजह केवल मिसाइलों को अंतरिक्ष में रोकने की क्षमता नहीं है, बल्कि ऐसी तकनीक का इस्तेमाल दूसरे देशों के सैटेलाइट को निशाना बनाने के लिए भी किया जा सकता है. यह भी पढ़ें: यूरोप की सैन्य ताकत बढ़ाएगी अमेरिका की नई ग्राउंड-लॉन्च क्रूज मिसाइल, 900 किमी से ज्यादा होगी मारक क्षमतायानी जिस तकनीक को मिसाइल रक्षा के लिए विकसित किया जा रहा है, वह भविष्य में अंतरिक्ष में मौजूद सैन्य और संचार उपग्रहों के लिए भी खतरा बन सकती है.
+
+यह घटनाक्रम बताता है कि अंतरिक्ष अब केवल वैज्ञानिक अनुसंधान, संचार, मौसम और नेविगेशन का क्षेत्र नहीं रह गया है. यह सैन्य प्रतिस्पर्धा का नया मैदान बन रहा है. Advertisement        क्या है चीन का अंतरिक्ष में एंटी-मिसाइल इंटरसेप्टर परीक्षण?चीन ने अक्टूबर में पृथ्वी की कक्षा में मौजूद एक सैटेलाइट से ऐसा हथियार छोड़ा, जिसका उद्देश्य पृथ्वी से लॉन्च की गई मिसाइल को अंतरिक्ष में रोकना था.
+
+सामान्य तौर पर मिसाइल रक्षा प्रणाली में जमीन, समुद्र या हवा से इंटरसेप्टर मिसाइल दागी जाती है. यह इंटरसेप्टर दुश्मन की मिसाइल को उसके लक्ष्य तक पहुंचने से पहले नष्ट करने की कोशिश करता है. लेकिन चीन के कथित परीक्षण में लॉन्च प्लेटफॉर्म पृथ्वी पर मौजूद कोई सैन्य ठिकाना नहीं, बल्कि अंतरिक्ष में घूम रहा एक सैटेलाइट था.
+
+इस तरह की प्रणाली को स्पेस-बेस्ड इंटरसेप्टर यानी अंतरिक्ष आधारित अवरोधक कहा जाता है.इसका मूल विचार यह है कि मिसाइल को उसके उड़ान पथ के दौरान अंतरिक्ष से ही निशाना बनाया जाए. इससे मिसाइल रक्षा प्रणाली को एक अलग तरह की क्षमता मिल सकती है. हालांकि, अंतरिक्ष से किसी लक्ष्य को रोकना तकनीकी रूप से बेहद जटिल है.
+
+पृथ्वी की कक्षा में मौजूद सैटेलाइट बहुत तेज गति से घूमते हैं. उन्हें किसी लक्ष्य की सही स्थिति, दिशा और गति का पता लगाना होता है. इसके बाद सही समय पर इंटरसेप्टर छोड़कर लक्ष्य तक पहुंचाना पड़ता है.रॉयटर्स ने अपनी रिपोर्ट में तीन अज्ञात सूत्रों के हवाले से बताया कि अक्टूबर में यह परीक्षण किया गया.
+
+अमेरिकी रक्षा विभाग के एक अधिकारी ने भी पहले इस परीक्षण की जानकारी होने की बात कही थी, लेकिन उन्होंने इसके बारे में विस्तृत जानकारी नहीं दी. फिलहाल परीक्षण की सफलता, इंटरसेप्टर की बनावट और उसकी वास्तविक क्षमता को लेकर कोई सार्वजनिक पुष्टि उपलब्ध नहीं है. Advertisement        यह भी पढ़ें: UAE की मिसाइल ताकत में ब्रह्मोस से पूरी होगी बड़ी कमी?
+
+800 मिलियन डॉलर की डील से खाड़ी में बढ़ेगा भारत का रक्षा दबदबाशियान-33 सैटेलाइट क्यों है चर्चा में?इस घटनाक्रम के केंद्र में चीन का शियान-33 सैटेलाइट है. इसे 27 मार्च 2026 को चीन के जिउक्वान स्पेस सेंटर से लॉन्ग मार्च-2C रॉकेट के एक संस्करण के जरिए अंतरिक्ष में भेजा गया था. चीन के सरकारी मीडिया ने इसके उद्देश्य को अंतरिक्ष पर्यावरण से जुड़े वैज्ञानिक प्रयोग बताया था.
+
+लेकिन अब रिपोर्टों में इसे कथित अंतरिक्ष आधारित हथियार परीक्षण के लॉन्च प्लेटफॉर्म के रूप में देखा जा रहा है.अमेरिकी निजी अंतरिक्ष निगरानी और इमेजिंग कंपनी वैंटोर (Vantor) ने इस सैटेलाइट की अंतरिक्ष से ली गई तस्वीरों का विश्लेषण किया है. ये तस्वीरें उसकी वर्ल्डव्यू लीजन (WorldView Legion) प्रणाली के जरिए ली गई थीं.
+
+कंपनी के मुताबिक, 23 अगस्त और 10 नवंबर 2026 को ली गई तस्वीरों में सैटेलाइट की बनावट और उसमें मौजूद कुछ महत्वपूर्ण उपकरण दिखाई देते हैं. इन तस्वीरों को लगभग 48 से 51 किलोमीटर की दूरी से कैप्चर किया गया था.तस्वीरों के विश्लेषण के अनुसार, शियान-33 का आकार लगभग 10 मीटर है. इसके दोनों सोलर पैनलों के बीच की कुल दूरी करीब 10 मीटर आंकी गई है.
+
+प्रत्येक पैनल लगभग 2.5 मीटर चौड़ा और 3.5 मीटर लंबा बताया गया है. सैटेलाइट पर लगे सोलर पैनल उसे बिजली उपलब्ध कराते हैं, जबकि अन्य उपकरण उसकी दिशा, स्थिति और अंतरिक्ष में गतिविधियों को नियंत्रित करने में मदद कर सकते हैं. Advertisement        सैटेलाइट में दिखे ऐसे उपकरण जो बढ़ाते हैं संदेहवैंटोर के विश्लेषण में सबसे महत्वपूर्ण बात सैटेलाइट पर लगे घूमने योग्य या दिशा बदलने वाले थ्रस्टर्स हैं.
+
+थ्रस्टर्स छोटे प्रणोदन उपकरण होते हैं, जिनकी मदद से सैटेलाइट अपनी दिशा और स्थिति बदल सकता है. सामान्य सैटेलाइट को भी कक्षा में अपनी स्थिति बनाए रखने और दिशा नियंत्रित करने के लिए ऐसे उपकरणों की जरूरत होती है. लेकिन किसी संभावित हथियार प्रणाली के लिए इनकी अहमियत और बढ़ जाती है.यह भी पढ़ें: इजरायल ने Arrow-4 मिसाइल इंटरसेप्टर का पहला सफल परीक्षण किया, दुश्मन की एडवांस बैलिस्टिक मिसाइलों को रोकने की तैयारीयदि किसी सैटेलाइट को अंतरिक्ष में मौजूद किसी लक्ष्य के करीब जाना हो या किसी मिसाइल को रोकने के लिए सटीक स्थिति बनानी हो, तो उसे बहुत नियंत्रित तरीके से अपनी दिशा और गति बदलनी होगी.
+
+ऐसे में अत्यधिक गतिशीलता यानी हाई मैन्युवरेबिलिटी एक महत्वपूर्ण क्षमता बन जाती है. वैंटोर का कहना है कि अगस्त और नवंबर में ली गई तस्वीरों से पता चलता है कि शियान-33 में दिशा बदलने वाले थ्रस्टर्स मौजूद हैं. कंपनी ने इसे सैटेलाइट की संभावित क्षमताओं का आकलन करने के लिए महत्वपूर्ण जानकारी बताया है.तस्वीरों में सोलर पैनल, स्टार ट्रैकर और एक एंटीना के पीछे तापमान नियंत्रित रखने वाली इंसुलेशन सामग्री भी दिखाई देती है.
+
+स्टार ट्रैकर सैटेलाइट को अंतरिक्ष में अपनी दिशा पहचानने में मदद करता है. इससे वह अपनी स्थिति और अभिविन्यास को अधिक सटीक तरीके से नियंत्रित कर सकता है. तस्वीरों में एक लॉन्च एडॉप्टर रिंग जैसी संरचना भी दिखाई देती है. यह वह हिस्सा हो सकता है, जिसके जरिए किसी अतिरिक्त उपकरण या पेलोड को सैटेलाइट से जोड़ा गया हो.
+
+Advertisement        हालांकि, तस्वीरों में ऐसा कोई स्पष्ट हथियार या लॉन्चिंग सिस्टम दिखाई नहीं देता, जिससे यह निश्चित हो सके कि सैटेलाइट पर इंटरसेप्टर मौजूद था. यह भी संभव है कि अंतरिक्ष में इस्तेमाल होने वाला इंटरसेप्टर पारंपरिक मिसाइल जैसा न दिखे. इसलिए केवल तस्वीरों के आधार पर हथियार की मौजूदगी या उसकी क्षमता की पुष्टि नहीं की जा सकती.पृथ्वी से मिसाइल को अंतरिक्ष में रोकना कितना मुश्किल?अंतरिक्ष आधारित मिसाइल रक्षा प्रणाली का विचार सुनने में प्रभावशाली लगता है, लेकिन इसे विकसित करना बेहद कठिन है.
+
+पृथ्वी से छोड़ी गई बैलिस्टिक मिसाइल बहुत तेज गति से ऊपर जाती है. उसकी उड़ान के अलग-अलग चरण होते हैं. शुरुआती चरण में रॉकेट इंजन उसे गति देता है. इसके बाद वह अंतरिक्ष के ऊपरी हिस्से में पहुंचती है और फिर अपने लक्ष्य की ओर बढ़ती है. मिसाइल को रोकने के लिए उसकी स्थिति, गति और संभावित रास्ते का सही अनुमान लगाना जरूरी होता है.सैटेलाइट से छोड़े गए इंटरसेप्टर को भी अपने लक्ष्य तक सही समय पर पहुंचना होगा.
+
+इसके लिए सेंसर, रडार, अंतरिक्ष निगरानी प्रणाली और सुरक्षित संचार नेटवर्क की जरूरत पड़ेगी. केवल एक सैटेलाइट से इस तरह की पूरी मिसाइल रक्षा व्यवस्था तैयार नहीं हो सकती. इसके लिए अंतरिक्ष में कई उपग्रहों का नेटवर्क बनाना होगा, जो लगातार संभावित मिसाइल हमलों की निगरानी कर सके और जरूरत पड़ने पर इंटरसेप्टर को निर्देश दे सके.
+
+Advertisement        यह भी पढ़ें: ईरान की लंबी दूरी की मिसाइल क्षमता बढ़ाने में रूस की मदद, ICBM इंजन तकनीक पर सहयोग से क्यों बढ़ी अमेरिका की चिंता?एक और बड़ी चुनौती यह है कि अंतरिक्ष में मौजूद हर वस्तु लगातार गति में रहती है. सैटेलाइट अपनी कक्षा में हजारों किलोमीटर प्रति घंटे की रफ्तार से घूमते हैं.
+
+ऐसे में किसी लक्ष्य को निशाना बनाने के लिए बेहद सटीक गणना और नियंत्रण की जरूरत होती है. इसके अलावा इंटरसेप्टर को अंतरिक्ष के कठोर वातावरण में काम करना होगा, जहां तापमान में भारी बदलाव, विकिरण और अन्य तकनीकी चुनौतियां मौजूद रहती हैं.इसलिए चीन का कथित परीक्षण महत्वपूर्ण जरूर है, लेकिन इसे पूरी तरह विकसित और तैनात मिसाइल रक्षा प्रणाली का प्रमाण नहीं माना जा सकता.क्या चीन का यह हथियार दूसरे देशों के सैटेलाइट भी गिरा सकता है?इस परीक्षण को लेकर अमेरिका की सबसे बड़ी चिंता यही है.
+
+रॉयटर्स की रिपोर्ट के अनुसार, अमेरिकी अधिकारियों का मानना है कि मिसाइलों को रोकने के लिए विकसित की गई तकनीक का इस्तेमाल दूसरे सैटेलाइट को निशाना बनाने के लिए भी किया जा सकता है. वजह यह है कि अंतरिक्ष में किसी मिसाइल को रोकने और किसी उपग्रह के करीब पहुंचकर उसे नुकसान पहुंचाने के लिए कुछ समान तकनीकी क्षमताओं की जरूरत पड़ सकती है.
+
+Advertisement        आज दुनिया की सैन्य व्यवस्था काफी हद तक सैटेलाइट पर निर्भर है. सेना के संचार नेटवर्क, मिसाइल चेतावनी प्रणाली, खुफिया निगरानी, नेविगेशन और सैन्य अभियानों में उपग्रहों की महत्वपूर्ण भूमिका है. अमेरिका, चीन, रूस और भारत जैसे देशों के लिए अंतरिक्ष आधारित प्रणालियां राष्ट्रीय सुरक्षा का अहम हिस्सा बन चुकी हैं.यदि किसी देश के सैटेलाइट को दूसरे देश की सैन्य प्रणाली निशाना बना सके, तो उसका असर जमीन पर चल रहे सैन्य अभियानों पर भी पड़ सकता है.
+
+उदाहरण के लिए, किसी देश का सैन्य संचार उपग्रह बाधित होने पर सेना के अलग-अलग हिस्सों के बीच संपर्क प्रभावित हो सकता है. इसी तरह मिसाइल चेतावनी या निगरानी उपग्रह को नुकसान पहुंचने से किसी देश की रक्षा क्षमता कमजोर हो सकती है.हालांकि, किसी सैटेलाइट को नष्ट करना ही एकमात्र विकल्प नहीं है.
+
+उसे उसकी कक्षा से हटाना, उसके करीब पहुंचकर गतिविधियों की निगरानी करना या उसके कामकाज में बाधा डालना भी संभावित अंतरिक्ष सैन्य क्षमताओं का हिस्सा हो सकता है. यही कारण है कि अंतरिक्ष में किसी सैटेलाइट की असामान्य गतिविधि को लेकर भी कई देश सतर्क रहते हैं.चीन पहले से बढ़ा रहा है एंटी-सैटेलाइट क्षमताचीन की अंतरिक्ष आधारित सैन्य गतिविधियां केवल इस कथित परीक्षण तक सीमित नहीं हैं.
+
+अमेरिकी रक्षा खुफिया एजेंसी (DIA) ने अक्टूबर 2026 में जारी अपनी एक सार्वजनिक रिपोर्ट में कहा था कि चीन ऐसी अंतरिक्ष तकनीक विकसित कर रहा है, जो दूसरे देशों की अंतरिक्ष प्रणालियों के लिए खतरा पैदा कर सकती है. रिपोर्ट में ऑन-ऑर्बिट काउंटरस्पेस हथियारों का भी उल्लेख किया गया था.यह भी पढ़ें: चीन तक कैसे पहुंच रहे Nvidia के AI चिप वाले कंप्यूटर?
+
+CEO जेनसन हुआंग ने अमेरिकी सांसदों के सामने क्या कबूला?काउंटरस्पेस क्षमता का मतलब ऐसी तकनीक या हथियारों से है, जिनका इस्तेमाल अंतरिक्ष में मौजूद दूसरे देशों की प्रणालियों को बाधित करने या नुकसान पहुंचाने के लिए किया जा सकता है. इसमें एंटी-सैटेलाइट मिसाइल, इलेक्ट्रॉनिक जैमिंग, लेजर और दूसरे उपग्रहों के करीब जाकर उनकी गतिविधियों को प्रभावित करने वाली तकनीक शामिल हो सकती है.अमेरिकी एजेंसी ने यह भी कहा था कि चीन एक सैटेलाइट की मदद से दूसरे सैटेलाइट को उसकी मौजूदा कक्षा से खींचकर हटाने की क्षमता का प्रदर्शन कर चुका है.
+
+सामान्य परिस्थितियों में ऐसी तकनीक का इस्तेमाल अंतरिक्ष में मलबा हटाने या उपग्रहों की मरम्मत जैसे शांतिपूर्ण कामों में भी किया जा सकता है. लेकिन सैन्य इस्तेमाल की स्थिति में यही क्षमता दूसरे देश के सैटेलाइट को नुकसान पहुंचाने का जरिया बन सकती है.DIA के मुताबिक, दशक के अंत तक चीन अंतरिक्ष आधारित डायरेक्टेड एनर्जी सिस्टम और अधिक शक्तिशाली जमीन आधारित ऊर्जा प्रणालियां विकसित कर सकता है, जो ऊंची कक्षाओं में मौजूद उपग्रहों को भी खतरे में डाल सकती हैं.
+
+हालांकि, ये अमेरिकी आकलन हैं और इन क्षमताओं की वास्तविक तैनाती या प्रभाव की स्वतंत्र पुष्टि अलग-अलग स्तर पर जरूरी है.अमेरिका का गोल्डन डोम और अंतरिक्ष में मिसाइल रक्षा की होड़चीन के कथित परीक्षण की चर्चा ऐसे समय में हो रही है, जब अमेरिका भी अंतरिक्ष आधारित मिसाइल रक्षा प्रणाली विकसित करने की दिशा में काम कर रहा है.
+
+राष्ट्रपति डोनाल्ड ट्रंप की गोल्डन डोम (Golden Dome) पहल का उद्देश्य अमेरिका को संभावित मिसाइल हमलों से बचाने के लिए एक व्यापक रक्षा ढांचा तैयार करना है. इस योजना में अंतरिक्ष आधारित इंटरसेप्टर की अवधारणा भी शामिल है.अमेरिकी योजना के तहत भविष्य में अंतरिक्ष में ऐसे इंटरसेप्टर तैनात करने की संभावना है, जो दुश्मन की मिसाइलों को पृथ्वी के वातावरण के बाहर ही रोक सकें.
+
+हालांकि, इस तरह के प्रोटोटाइप इंटरसेप्टर के अंतरिक्ष में परीक्षण की सार्वजनिक पुष्टि अभी नहीं हुई है. इस योजना की लागत, तकनीकी व्यवहार्यता और इसे बड़े पैमाने पर लागू करने की चुनौतियों को लेकर भी सवाल उठते रहे हैं.अमेरिका ने इससे पहले भी अंतरिक्ष आधारित मिसाइल रक्षा प्रणाली विकसित करने की कोशिश की थी.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/science/story/china-shiyan-33-satellite-based-anti-missile-interceptor-creates-controversy-dskc-2714965-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `अंतरिक्ष में चीन का नया हथियार! सैटेलाइट से दागा एंटी-मिसाइल इंटरसेप्टर, अमेरिका की बढ़ी चिंता - AajTak`,
+    summary_hi: `चीन ने अंतरिक्ष में सैन्य क्षमता बढ़ाने की दिशा में एक ऐसा परीक्षण किया है, जो आने वाले समय में वैश्विक सुरक्षा और अंतरिक्ष की रणनीतिक अहमियत को बदल सकता है. एक नई रिपोर्ट के मुताबिक, चीन ने अक्टूबर 2026 में पृथ्वी की कक्षा में मौजूद एक सैट`,
+    content_hi: `चीन ने अंतरिक्ष में सैन्य क्षमता बढ़ाने की दिशा में एक ऐसा परीक्षण किया है, जो आने वाले समय में वैश्विक सुरक्षा और अंतरिक्ष की रणनीतिक अहमियत को बदल सकता है. एक नई रिपोर्ट के मुताबिक, चीन ने अक्टूबर 2026 में पृथ्वी की कक्षा में मौजूद एक सैटेलाइट से एंटी-मिसाइल इंटरसेप्टर दागने का परीक्षण किया.
+
+और पढ़ेंइसका उद्देश्य पृथ्वी से छोड़ी गई मिसाइल को अंतरिक्ष में ही रोकना था. इस परीक्षण के लिए चीन के शियान-33 (Shiyan-33) सैटेलाइट का इस्तेमाल किए जाने की बात कही गई है. यह भी स्पष्ट नहीं है कि परीक्षण के दौरान वास्तव में किसी मिसाइल को नष्ट किया गया था या केवल इंटरसेप्टर छोड़ने की प्रक्रिया का प्रदर्शन किया गया.रॉयटर्स की रिपोर्ट के अनुसार, अमेरिकी अधिकारियों को चीन की इस तकनीक को लेकर चिंता है.
+
+इसकी वजह केवल मिसाइलों को अंतरिक्ष में रोकने की क्षमता नहीं है, बल्कि ऐसी तकनीक का इस्तेमाल दूसरे देशों के सैटेलाइट को निशाना बनाने के लिए भी किया जा सकता है. यह भी पढ़ें: यूरोप की सैन्य ताकत बढ़ाएगी अमेरिका की नई ग्राउंड-लॉन्च क्रूज मिसाइल, 900 किमी से ज्यादा होगी मारक क्षमतायानी जिस तकनीक को मिसाइल रक्षा के लिए विकसित किया जा रहा है, वह भविष्य में अंतरिक्ष में मौजूद सैन्य और संचार उपग्रहों के लिए भी खतरा बन सकती है.
+
+यह घटनाक्रम बताता है कि अंतरिक्ष अब केवल वैज्ञानिक अनुसंधान, संचार, मौसम और नेविगेशन का क्षेत्र नहीं रह गया है. यह सैन्य प्रतिस्पर्धा का नया मैदान बन रहा है. Advertisement        क्या है चीन का अंतरिक्ष में एंटी-मिसाइल इंटरसेप्टर परीक्षण?चीन ने अक्टूबर में पृथ्वी की कक्षा में मौजूद एक सैटेलाइट से ऐसा हथियार छोड़ा, जिसका उद्देश्य पृथ्वी से लॉन्च की गई मिसाइल को अंतरिक्ष में रोकना था.
+
+सामान्य तौर पर मिसाइल रक्षा प्रणाली में जमीन, समुद्र या हवा से इंटरसेप्टर मिसाइल दागी जाती है. यह इंटरसेप्टर दुश्मन की मिसाइल को उसके लक्ष्य तक पहुंचने से पहले नष्ट करने की कोशिश करता है. लेकिन चीन के कथित परीक्षण में लॉन्च प्लेटफॉर्म पृथ्वी पर मौजूद कोई सैन्य ठिकाना नहीं, बल्कि अंतरिक्ष में घूम रहा एक सैटेलाइट था.
+
+इस तरह की प्रणाली को स्पेस-बेस्ड इंटरसेप्टर यानी अंतरिक्ष आधारित अवरोधक कहा जाता है.इसका मूल विचार यह है कि मिसाइल को उसके उड़ान पथ के दौरान अंतरिक्ष से ही निशाना बनाया जाए. इससे मिसाइल रक्षा प्रणाली को एक अलग तरह की क्षमता मिल सकती है. हालांकि, अंतरिक्ष से किसी लक्ष्य को रोकना तकनीकी रूप से बेहद जटिल है.
+
+पृथ्वी की कक्षा में मौजूद सैटेलाइट बहुत तेज गति से घूमते हैं. उन्हें किसी लक्ष्य की सही स्थिति, दिशा और गति का पता लगाना होता है. इसके बाद सही समय पर इंटरसेप्टर छोड़कर लक्ष्य तक पहुंचाना पड़ता है.रॉयटर्स ने अपनी रिपोर्ट में तीन अज्ञात सूत्रों के हवाले से बताया कि अक्टूबर में यह परीक्षण किया गया.
+
+अमेरिकी रक्षा विभाग के एक अधिकारी ने भी पहले इस परीक्षण की जानकारी होने की बात कही थी, लेकिन उन्होंने इसके बारे में विस्तृत जानकारी नहीं दी. फिलहाल परीक्षण की सफलता, इंटरसेप्टर की बनावट और उसकी वास्तविक क्षमता को लेकर कोई सार्वजनिक पुष्टि उपलब्ध नहीं है. Advertisement        यह भी पढ़ें: UAE की मिसाइल ताकत में ब्रह्मोस से पूरी होगी बड़ी कमी?
+
+800 मिलियन डॉलर की डील से खाड़ी में बढ़ेगा भारत का रक्षा दबदबाशियान-33 सैटेलाइट क्यों है चर्चा में?इस घटनाक्रम के केंद्र में चीन का शियान-33 सैटेलाइट है. इसे 27 मार्च 2026 को चीन के जिउक्वान स्पेस सेंटर से लॉन्ग मार्च-2C रॉकेट के एक संस्करण के जरिए अंतरिक्ष में भेजा गया था. चीन के सरकारी मीडिया ने इसके उद्देश्य को अंतरिक्ष पर्यावरण से जुड़े वैज्ञानिक प्रयोग बताया था.
+
+लेकिन अब रिपोर्टों में इसे कथित अंतरिक्ष आधारित हथियार परीक्षण के लॉन्च प्लेटफॉर्म के रूप में देखा जा रहा है.अमेरिकी निजी अंतरिक्ष निगरानी और इमेजिंग कंपनी वैंटोर (Vantor) ने इस सैटेलाइट की अंतरिक्ष से ली गई तस्वीरों का विश्लेषण किया है. ये तस्वीरें उसकी वर्ल्डव्यू लीजन (WorldView Legion) प्रणाली के जरिए ली गई थीं.
+
+कंपनी के मुताबिक, 23 अगस्त और 10 नवंबर 2026 को ली गई तस्वीरों में सैटेलाइट की बनावट और उसमें मौजूद कुछ महत्वपूर्ण उपकरण दिखाई देते हैं. इन तस्वीरों को लगभग 48 से 51 किलोमीटर की दूरी से कैप्चर किया गया था.तस्वीरों के विश्लेषण के अनुसार, शियान-33 का आकार लगभग 10 मीटर है. इसके दोनों सोलर पैनलों के बीच की कुल दूरी करीब 10 मीटर आंकी गई है.
+
+प्रत्येक पैनल लगभग 2.5 मीटर चौड़ा और 3.5 मीटर लंबा बताया गया है. सैटेलाइट पर लगे सोलर पैनल उसे बिजली उपलब्ध कराते हैं, जबकि अन्य उपकरण उसकी दिशा, स्थिति और अंतरिक्ष में गतिविधियों को नियंत्रित करने में मदद कर सकते हैं. Advertisement        सैटेलाइट में दिखे ऐसे उपकरण जो बढ़ाते हैं संदेहवैंटोर के विश्लेषण में सबसे महत्वपूर्ण बात सैटेलाइट पर लगे घूमने योग्य या दिशा बदलने वाले थ्रस्टर्स हैं.
+
+थ्रस्टर्स छोटे प्रणोदन उपकरण होते हैं, जिनकी मदद से सैटेलाइट अपनी दिशा और स्थिति बदल सकता है. सामान्य सैटेलाइट को भी कक्षा में अपनी स्थिति बनाए रखने और दिशा नियंत्रित करने के लिए ऐसे उपकरणों की जरूरत होती है. लेकिन किसी संभावित हथियार प्रणाली के लिए इनकी अहमियत और बढ़ जाती है.यह भी पढ़ें: इजरायल ने Arrow-4 मिसाइल इंटरसेप्टर का पहला सफल परीक्षण किया, दुश्मन की एडवांस बैलिस्टिक मिसाइलों को रोकने की तैयारीयदि किसी सैटेलाइट को अंतरिक्ष में मौजूद किसी लक्ष्य के करीब जाना हो या किसी मिसाइल को रोकने के लिए सटीक स्थिति बनानी हो, तो उसे बहुत नियंत्रित तरीके से अपनी दिशा और गति बदलनी होगी.
+
+ऐसे में अत्यधिक गतिशीलता यानी हाई मैन्युवरेबिलिटी एक महत्वपूर्ण क्षमता बन जाती है. वैंटोर का कहना है कि अगस्त और नवंबर में ली गई तस्वीरों से पता चलता है कि शियान-33 में दिशा बदलने वाले थ्रस्टर्स मौजूद हैं. कंपनी ने इसे सैटेलाइट की संभावित क्षमताओं का आकलन करने के लिए महत्वपूर्ण जानकारी बताया है.तस्वीरों में सोलर पैनल, स्टार ट्रैकर और एक एंटीना के पीछे तापमान नियंत्रित रखने वाली इंसुलेशन सामग्री भी दिखाई देती है.
+
+स्टार ट्रैकर सैटेलाइट को अंतरिक्ष में अपनी दिशा पहचानने में मदद करता है. इससे वह अपनी स्थिति और अभिविन्यास को अधिक सटीक तरीके से नियंत्रित कर सकता है. तस्वीरों में एक लॉन्च एडॉप्टर रिंग जैसी संरचना भी दिखाई देती है. यह वह हिस्सा हो सकता है, जिसके जरिए किसी अतिरिक्त उपकरण या पेलोड को सैटेलाइट से जोड़ा गया हो.
+
+Advertisement        हालांकि, तस्वीरों में ऐसा कोई स्पष्ट हथियार या लॉन्चिंग सिस्टम दिखाई नहीं देता, जिससे यह निश्चित हो सके कि सैटेलाइट पर इंटरसेप्टर मौजूद था. यह भी संभव है कि अंतरिक्ष में इस्तेमाल होने वाला इंटरसेप्टर पारंपरिक मिसाइल जैसा न दिखे. इसलिए केवल तस्वीरों के आधार पर हथियार की मौजूदगी या उसकी क्षमता की पुष्टि नहीं की जा सकती.पृथ्वी से मिसाइल को अंतरिक्ष में रोकना कितना मुश्किल?अंतरिक्ष आधारित मिसाइल रक्षा प्रणाली का विचार सुनने में प्रभावशाली लगता है, लेकिन इसे विकसित करना बेहद कठिन है.
+
+पृथ्वी से छोड़ी गई बैलिस्टिक मिसाइल बहुत तेज गति से ऊपर जाती है. उसकी उड़ान के अलग-अलग चरण होते हैं. शुरुआती चरण में रॉकेट इंजन उसे गति देता है. इसके बाद वह अंतरिक्ष के ऊपरी हिस्से में पहुंचती है और फिर अपने लक्ष्य की ओर बढ़ती है. मिसाइल को रोकने के लिए उसकी स्थिति, गति और संभावित रास्ते का सही अनुमान लगाना जरूरी होता है.सैटेलाइट से छोड़े गए इंटरसेप्टर को भी अपने लक्ष्य तक सही समय पर पहुंचना होगा.
+
+इसके लिए सेंसर, रडार, अंतरिक्ष निगरानी प्रणाली और सुरक्षित संचार नेटवर्क की जरूरत पड़ेगी. केवल एक सैटेलाइट से इस तरह की पूरी मिसाइल रक्षा व्यवस्था तैयार नहीं हो सकती. इसके लिए अंतरिक्ष में कई उपग्रहों का नेटवर्क बनाना होगा, जो लगातार संभावित मिसाइल हमलों की निगरानी कर सके और जरूरत पड़ने पर इंटरसेप्टर को निर्देश दे सके.
+
+Advertisement        यह भी पढ़ें: ईरान की लंबी दूरी की मिसाइल क्षमता बढ़ाने में रूस की मदद, ICBM इंजन तकनीक पर सहयोग से क्यों बढ़ी अमेरिका की चिंता?एक और बड़ी चुनौती यह है कि अंतरिक्ष में मौजूद हर वस्तु लगातार गति में रहती है. सैटेलाइट अपनी कक्षा में हजारों किलोमीटर प्रति घंटे की रफ्तार से घूमते हैं.
+
+ऐसे में किसी लक्ष्य को निशाना बनाने के लिए बेहद सटीक गणना और नियंत्रण की जरूरत होती है. इसके अलावा इंटरसेप्टर को अंतरिक्ष के कठोर वातावरण में काम करना होगा, जहां तापमान में भारी बदलाव, विकिरण और अन्य तकनीकी चुनौतियां मौजूद रहती हैं.इसलिए चीन का कथित परीक्षण महत्वपूर्ण जरूर है, लेकिन इसे पूरी तरह विकसित और तैनात मिसाइल रक्षा प्रणाली का प्रमाण नहीं माना जा सकता.क्या चीन का यह हथियार दूसरे देशों के सैटेलाइट भी गिरा सकता है?इस परीक्षण को लेकर अमेरिका की सबसे बड़ी चिंता यही है.
+
+रॉयटर्स की रिपोर्ट के अनुसार, अमेरिकी अधिकारियों का मानना है कि मिसाइलों को रोकने के लिए विकसित की गई तकनीक का इस्तेमाल दूसरे सैटेलाइट को निशाना बनाने के लिए भी किया जा सकता है. वजह यह है कि अंतरिक्ष में किसी मिसाइल को रोकने और किसी उपग्रह के करीब पहुंचकर उसे नुकसान पहुंचाने के लिए कुछ समान तकनीकी क्षमताओं की जरूरत पड़ सकती है.
+
+Advertisement        आज दुनिया की सैन्य व्यवस्था काफी हद तक सैटेलाइट पर निर्भर है. सेना के संचार नेटवर्क, मिसाइल चेतावनी प्रणाली, खुफिया निगरानी, नेविगेशन और सैन्य अभियानों में उपग्रहों की महत्वपूर्ण भूमिका है. अमेरिका, चीन, रूस और भारत जैसे देशों के लिए अंतरिक्ष आधारित प्रणालियां राष्ट्रीय सुरक्षा का अहम हिस्सा बन चुकी हैं.यदि किसी देश के सैटेलाइट को दूसरे देश की सैन्य प्रणाली निशाना बना सके, तो उसका असर जमीन पर चल रहे सैन्य अभियानों पर भी पड़ सकता है.
+
+उदाहरण के लिए, किसी देश का सैन्य संचार उपग्रह बाधित होने पर सेना के अलग-अलग हिस्सों के बीच संपर्क प्रभावित हो सकता है. इसी तरह मिसाइल चेतावनी या निगरानी उपग्रह को नुकसान पहुंचने से किसी देश की रक्षा क्षमता कमजोर हो सकती है.हालांकि, किसी सैटेलाइट को नष्ट करना ही एकमात्र विकल्प नहीं है.
+
+उसे उसकी कक्षा से हटाना, उसके करीब पहुंचकर गतिविधियों की निगरानी करना या उसके कामकाज में बाधा डालना भी संभावित अंतरिक्ष सैन्य क्षमताओं का हिस्सा हो सकता है. यही कारण है कि अंतरिक्ष में किसी सैटेलाइट की असामान्य गतिविधि को लेकर भी कई देश सतर्क रहते हैं.चीन पहले से बढ़ा रहा है एंटी-सैटेलाइट क्षमताचीन की अंतरिक्ष आधारित सैन्य गतिविधियां केवल इस कथित परीक्षण तक सीमित नहीं हैं.
+
+अमेरिकी रक्षा खुफिया एजेंसी (DIA) ने अक्टूबर 2026 में जारी अपनी एक सार्वजनिक रिपोर्ट में कहा था कि चीन ऐसी अंतरिक्ष तकनीक विकसित कर रहा है, जो दूसरे देशों की अंतरिक्ष प्रणालियों के लिए खतरा पैदा कर सकती है. रिपोर्ट में ऑन-ऑर्बिट काउंटरस्पेस हथियारों का भी उल्लेख किया गया था.यह भी पढ़ें: चीन तक कैसे पहुंच रहे Nvidia के AI चिप वाले कंप्यूटर?
+
+CEO जेनसन हुआंग ने अमेरिकी सांसदों के सामने क्या कबूला?काउंटरस्पेस क्षमता का मतलब ऐसी तकनीक या हथियारों से है, जिनका इस्तेमाल अंतरिक्ष में मौजूद दूसरे देशों की प्रणालियों को बाधित करने या नुकसान पहुंचाने के लिए किया जा सकता है. इसमें एंटी-सैटेलाइट मिसाइल, इलेक्ट्रॉनिक जैमिंग, लेजर और दूसरे उपग्रहों के करीब जाकर उनकी गतिविधियों को प्रभावित करने वाली तकनीक शामिल हो सकती है.अमेरिकी एजेंसी ने यह भी कहा था कि चीन एक सैटेलाइट की मदद से दूसरे सैटेलाइट को उसकी मौजूदा कक्षा से खींचकर हटाने की क्षमता का प्रदर्शन कर चुका है.
+
+सामान्य परिस्थितियों में ऐसी तकनीक का इस्तेमाल अंतरिक्ष में मलबा हटाने या उपग्रहों की मरम्मत जैसे शांतिपूर्ण कामों में भी किया जा सकता है. लेकिन सैन्य इस्तेमाल की स्थिति में यही क्षमता दूसरे देश के सैटेलाइट को नुकसान पहुंचाने का जरिया बन सकती है.DIA के मुताबिक, दशक के अंत तक चीन अंतरिक्ष आधारित डायरेक्टेड एनर्जी सिस्टम और अधिक शक्तिशाली जमीन आधारित ऊर्जा प्रणालियां विकसित कर सकता है, जो ऊंची कक्षाओं में मौजूद उपग्रहों को भी खतरे में डाल सकती हैं.
+
+हालांकि, ये अमेरिकी आकलन हैं और इन क्षमताओं की वास्तविक तैनाती या प्रभाव की स्वतंत्र पुष्टि अलग-अलग स्तर पर जरूरी है.अमेरिका का गोल्डन डोम और अंतरिक्ष में मिसाइल रक्षा की होड़चीन के कथित परीक्षण की चर्चा ऐसे समय में हो रही है, जब अमेरिका भी अंतरिक्ष आधारित मिसाइल रक्षा प्रणाली विकसित करने की दिशा में काम कर रहा है.
+
+राष्ट्रपति डोनाल्ड ट्रंप की गोल्डन डोम (Golden Dome) पहल का उद्देश्य अमेरिका को संभावित मिसाइल हमलों से बचाने के लिए एक व्यापक रक्षा ढांचा तैयार करना है. इस योजना में अंतरिक्ष आधारित इंटरसेप्टर की अवधारणा भी शामिल है.अमेरिकी योजना के तहत भविष्य में अंतरिक्ष में ऐसे इंटरसेप्टर तैनात करने की संभावना है, जो दुश्मन की मिसाइलों को पृथ्वी के वातावरण के बाहर ही रोक सकें.
+
+हालांकि, इस तरह के प्रोटोटाइप इंटरसेप्टर के अंतरिक्ष में परीक्षण की सार्वजनिक पुष्टि अभी नहीं हुई है. इस योजना की लागत, तकनीकी व्यवहार्यता और इसे बड़े पैमाने पर लागू करने की चुनौतियों को लेकर भी सवाल उठते रहे हैं.अमेरिका ने इससे पहले भी अंतरिक्ष आधारित मिसाइल रक्षा प्रणाली विकसित करने की कोशिश की थी.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/science/story/china-shiyan-33-satellite-based-anti-missile-interceptor-creates-controversy-dskc-2714965-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक अंतरिक्ष में चीन का नया हथियार! सैटेलाइट से दागा एंटी-मिसाइल इंटरसेप्टर, अमेरिका की बढ़ी चिंता - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 622,
+    title: `Kapil Dev says comments from Gautam Gambhir about Gavaskar, Shastri were ‘below the belt’ - Sportstar`,
+    slug: `kapil-dev-says-comments-from-gautam-gambhir-about-gavaskar-shastri-wer-2026`,
+    original_title: `Kapil Dev says comments from Gautam Gambhir about Gavaskar, Shastri were ‘below the belt’ - Sportstar`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:40Z`,
+    updated_at: `2026-12-05T13:34:40Z`,
+    source_name: `Sportstar`,
+    source_url: `https://sportstar.thehindu.com/cricket/kapil-dev-reaction-on-gautam-gambhir-comments-sunil-gavaskar-ravi-shastri-harsha-bhogle-ind-vs-nz/article71780010.ece`,
+    source_courtesy: `Source: Sportstar`,
+    image_url: `/images/articles/kapil-dev-says-comments-from-gautam-gambhir-about-gavaskar-shastri-wer-2026.jpg`,
+    image_alt: `Kapil Dev says comments from Gautam Gambhir about Gavaskar, Shastri were ‘below the belt’ - Sportstar`,
+    image_courtesy: `Image: Sportstar (External Source Attribution)`,
+    image_photographer: `Sportstar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Chennai Indian cricket legend Kapil Dev reacted to Gautam Gambhir’s comments following the India-New Zealand series, calling them ‘below the best’ and saying the former batter’s words had hurt him. “I am pained by the controversial comments`,
+    content: `Chennai Indian cricket legend Kapil Dev reacted to Gautam Gambhir’s comments following the India-New Zealand series, calling them ‘below the best’ and saying the former batter’s words had hurt him. “I am pained by the controversial comments from India coach Gautam Gambhir, who used harsh language against Sunil Gavaskar, Ravi Shastri, and Harsha Bhogle during a press conference.
+
+His choice of words was a personal attack on these gentlemen who have served Indian cricket with distinction,” Kapil told PTI. “Gautam Gambhir has been a superb cricketer and has featured prominently in two World Cup title wins. We remember his contributions, but he carries a lot of responsibility.
+
+“I can understand he must have been disappointed with the Test results in New Zealand. The men in the commentators’ box were also disappointed and only shared their feelings,” the 1983 ODI World Cup-winning captain added. Gambhir had gone on a rant at a press conference after India drew the two-Test series 0-0 against New Zealand, saying that “those who have been sitting in the commentary box for 20 years, first as an NRI and now as a spokesperson, or those who have never touched a cricket bat … such people have no importance, nor is there any value in their opinion.” Kapil, in a statement, said, “I feel sad.
+
+It does not speak well for the reputation of Indian cricket when an icon like Gavaskar is being publicly humiliated by a fellow cricketer. What Gautam has done is insult greats like Gavaskar and Shastri too with his ill-advised criticism.” Gambhir came under fire for some controversial selection calls involving the exclusion of all-rounder Ravindra Jadeja and pacer Mohammed Siraj, which drew criticism from commentators.
+
+“Bhogle may not have played at the highest level, but he has been there for 35 years. In today’s competitive world, you don’t last that long if you are not competent. True, a teacher does not become a doctor, but he prepares the student to become one,” Kapil added. “What did Gavaskar and Shastri do?
+
+They made their observations as commentators and meant well for Indian cricket. There was nothing personal in what Gavaskar or Shastri said. As commentators, they were expected to give their views on the team selection. There was no rancour in Gavaskar’s tone. Neither was Shastri off the mark.” Kapil, who won India’s first ICC trophy alongside Gavaskar and Shastri, further said that the two former India captains had always backed the team and that most of their criticism had been well-intentioned.
+
+“Sadly, Gambhir’s comments were out of place and hit below the belt. That, to me, is simply not cricket. When you become a national cricket coach, you are not just a coach. You have the responsibility to be an ambassador for sports and for your behaviour on and off the field. Cricket doesn’t matter a lot.
+
+It is time we put an end to this episode and move on for the betterment of the game. In my opinion, cricket should be paramount,” Kapil said. (With inputs from PTI)
+
+---
+
+**Original Source:** [Sportstar](https://sportstar.thehindu.com/cricket/kapil-dev-reaction-on-gautam-gambhir-comments-sunil-gavaskar-ravi-shastri-harsha-bhogle-ind-vs-nz/article71780010.ece)`,
+    title_en: `Kapil Dev says comments from Gautam Gambhir about Gavaskar, Shastri were ‘below the belt’ - Sportstar`,
+    summary_en: `Chennai Indian cricket legend Kapil Dev reacted to Gautam Gambhir’s comments following the India-New Zealand series, calling them ‘below the best’ and saying the former batter’s words had hurt him. “I am pained by the controversial comments`,
+    content_en: `Chennai Indian cricket legend Kapil Dev reacted to Gautam Gambhir’s comments following the India-New Zealand series, calling them ‘below the best’ and saying the former batter’s words had hurt him. “I am pained by the controversial comments from India coach Gautam Gambhir, who used harsh language against Sunil Gavaskar, Ravi Shastri, and Harsha Bhogle during a press conference.
+
+His choice of words was a personal attack on these gentlemen who have served Indian cricket with distinction,” Kapil told PTI. “Gautam Gambhir has been a superb cricketer and has featured prominently in two World Cup title wins. We remember his contributions, but he carries a lot of responsibility.
+
+“I can understand he must have been disappointed with the Test results in New Zealand. The men in the commentators’ box were also disappointed and only shared their feelings,” the 1983 ODI World Cup-winning captain added. Gambhir had gone on a rant at a press conference after India drew the two-Test series 0-0 against New Zealand, saying that “those who have been sitting in the commentary box for 20 years, first as an NRI and now as a spokesperson, or those who have never touched a cricket bat … such people have no importance, nor is there any value in their opinion.” Kapil, in a statement, said, “I feel sad.
+
+It does not speak well for the reputation of Indian cricket when an icon like Gavaskar is being publicly humiliated by a fellow cricketer. What Gautam has done is insult greats like Gavaskar and Shastri too with his ill-advised criticism.” Gambhir came under fire for some controversial selection calls involving the exclusion of all-rounder Ravindra Jadeja and pacer Mohammed Siraj, which drew criticism from commentators.
+
+“Bhogle may not have played at the highest level, but he has been there for 35 years. In today’s competitive world, you don’t last that long if you are not competent. True, a teacher does not become a doctor, but he prepares the student to become one,” Kapil added. “What did Gavaskar and Shastri do?
+
+They made their observations as commentators and meant well for Indian cricket. There was nothing personal in what Gavaskar or Shastri said. As commentators, they were expected to give their views on the team selection. There was no rancour in Gavaskar’s tone. Neither was Shastri off the mark.” Kapil, who won India’s first ICC trophy alongside Gavaskar and Shastri, further said that the two former India captains had always backed the team and that most of their criticism had been well-intentioned.
+
+“Sadly, Gambhir’s comments were out of place and hit below the belt. That, to me, is simply not cricket. When you become a national cricket coach, you are not just a coach. You have the responsibility to be an ambassador for sports and for your behaviour on and off the field. Cricket doesn’t matter a lot.
+
+It is time we put an end to this episode and move on for the betterment of the game. In my opinion, cricket should be paramount,” Kapil said. (With inputs from PTI)
+
+---
+
+**Original Source:** [Sportstar](https://sportstar.thehindu.com/cricket/kapil-dev-reaction-on-gautam-gambhir-comments-sunil-gavaskar-ravi-shastri-harsha-bhogle-ind-vs-nz/article71780010.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Sportstar.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Kapil Dev says comments from Gautam Gambhir about Gavaskar, Shastri were ‘below the belt’ - Sportstar.`,
+    primary_source: `Sportstar`,
+  },
+  {
+    id: 623,
+    title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    slug: `sports-breaking-report-72764-623-2026`,
+    original_title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:42Z`,
+    updated_at: `2026-12-05T13:34:42Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqglr89jlzg1o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-72764-623-2026.jpg`,
+    image_alt: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    summary_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 624,
+    title: `Dhurandhar' re-release: Could Ranveer Singh's film clash with Shah Rukh Khan's 'King'?; Aditya Dhar asks`,
+    slug: `dhurandhar-re-release-could-ranveer-singhs-film-clash-with-shah-rukh-k-2026`,
+    original_title: `Dhurandhar' re-release: Could Ranveer Singh's film clash with Shah Rukh Khan's 'King'?; Aditya Dhar asks`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:48Z`,
+    updated_at: `2026-12-05T13:34:48Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dhurandhar-re-release-could-ranveer-singhs-film-clash-with-shah-rukh-khans-king-aditya-dhar-asks-fans-about-theatrical-return/articleshow/136469080.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/dhurandhar-re-release-could-ranveer-singhs-film-clash-with-shah-rukh-k-2026.jpg`,
+    image_alt: `Dhurandhar' re-release: Could Ranveer Singh's film clash with Shah Rukh Khan's 'King'?; Aditya Dhar asks`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Aditya Dhar has sparked talk of a possible 'Dhurandhar' re-release after asking audiences whether they would watch the film in theatres again. The filmmaker's post, shared around a year after the Ranveer Singh-starrer arrived in cinemas, dr`,
+    content: `Aditya Dhar has sparked talk of a possible 'Dhurandhar' re-release after asking audiences whether they would watch the film in theatres again. The filmmaker's post, shared around a year after the Ranveer Singh-starrer arrived in cinemas, drew suggestions from fans for a Christmas return.
+
+Several viewers specifically proposed December 24, the date Shah Rukh Khan's 'King' is scheduled to release.The responses have prompted discussion about a possible box office clash. However, Aditya Dhar has not confirmed a re-release or announced any dates.Aditya Dhar recalls Yami Gautam's supportAditya Dhar shared an old post by his wife, actress Yami Gautam, on X on Friday.
+
+He recalled the confidence she had expressed in 'Dhurandhar' before its December 2025 release, when the film was facing criticism.Reflecting on its journey, Aditya Dhar wrote, “One year ago, amidst all the chaos and negativity, @yamigautam expressed a beautiful hope for Dhurandhar.
+
+Today, that hope has become reality. The film has become a matter of pride for India. Rest, as they say, is history. ❤️Now, should we release it all over again?"Fans call for a Christmas returnSeveral users asked Aditya Dhar to bring 'Dhurandhar' back to cinemas. Some mentioned the holiday season, while others proposed releasing it alongside Shah Rukh Khan's 'King'.
+
+One user wrote, "King ke sath release kar do."Another commented, "Christmas pe release karwa do maza aa jayega." Other suggestions included, "King k date pe hi release krdo," and "Re-release it alongside King on 24 Dec ."Why Shah Rukh Khan's 'King' is part of the discussion'King' is scheduled to reach theatres on December 24.
+
+Fans referring to that date have suggested that 'Dhurandhar' could return at the same time, placing both films in the Christmas box office window.There is no confirmation of such a plan. Aditya Dhar's post does not say that the film's team or distributors are preparing a re-release.
+
+Nor has he confirmed that 'Dhurandhar' will compete with 'King'.Ranveer Singh headlines the franchise'Dhurandhar' stars Ranveer Singh as Hamza Ali Mazari. The ensemble also includes Akshaye Khanna, Sanjay Dutt, Arjun Rampal, Rakesh Bedi and Sara Arjun. The film made its theatrical debut in December 2025.The story continued with 'Dhurandhar: The Revenge', expanding the franchise through a sequel.
+
+Together, the two films have collected more than Rs 3,000 crore worldwide as per Sacnilk. The franchise has been described as the first from Indian cinema to cross that reported milestone.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence!
+
+Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dhurandhar-re-release-could-ranveer-singhs-film-clash-with-shah-rukh-khans-king-aditya-dhar-asks-fans-about-theatrical-return/articleshow/136469080.cms)`,
+    title_en: `Dhurandhar' re-release: Could Ranveer Singh's film clash with Shah Rukh Khan's 'King'?; Aditya Dhar asks`,
+    summary_en: `Aditya Dhar has sparked talk of a possible 'Dhurandhar' re-release after asking audiences whether they would watch the film in theatres again. The filmmaker's post, shared around a year after the Ranveer Singh-starrer arrived in cinemas, dr`,
+    content_en: `Aditya Dhar has sparked talk of a possible 'Dhurandhar' re-release after asking audiences whether they would watch the film in theatres again. The filmmaker's post, shared around a year after the Ranveer Singh-starrer arrived in cinemas, drew suggestions from fans for a Christmas return.
+
+Several viewers specifically proposed December 24, the date Shah Rukh Khan's 'King' is scheduled to release.The responses have prompted discussion about a possible box office clash. However, Aditya Dhar has not confirmed a re-release or announced any dates.Aditya Dhar recalls Yami Gautam's supportAditya Dhar shared an old post by his wife, actress Yami Gautam, on X on Friday.
+
+He recalled the confidence she had expressed in 'Dhurandhar' before its December 2025 release, when the film was facing criticism.Reflecting on its journey, Aditya Dhar wrote, “One year ago, amidst all the chaos and negativity, @yamigautam expressed a beautiful hope for Dhurandhar.
+
+Today, that hope has become reality. The film has become a matter of pride for India. Rest, as they say, is history. ❤️Now, should we release it all over again?"Fans call for a Christmas returnSeveral users asked Aditya Dhar to bring 'Dhurandhar' back to cinemas. Some mentioned the holiday season, while others proposed releasing it alongside Shah Rukh Khan's 'King'.
+
+One user wrote, "King ke sath release kar do."Another commented, "Christmas pe release karwa do maza aa jayega." Other suggestions included, "King k date pe hi release krdo," and "Re-release it alongside King on 24 Dec ."Why Shah Rukh Khan's 'King' is part of the discussion'King' is scheduled to reach theatres on December 24.
+
+Fans referring to that date have suggested that 'Dhurandhar' could return at the same time, placing both films in the Christmas box office window.There is no confirmation of such a plan. Aditya Dhar's post does not say that the film's team or distributors are preparing a re-release.
+
+Nor has he confirmed that 'Dhurandhar' will compete with 'King'.Ranveer Singh headlines the franchise'Dhurandhar' stars Ranveer Singh as Hamza Ali Mazari. The ensemble also includes Akshaye Khanna, Sanjay Dutt, Arjun Rampal, Rakesh Bedi and Sara Arjun. The film made its theatrical debut in December 2025.The story continued with 'Dhurandhar: The Revenge', expanding the franchise through a sequel.
+
+Together, the two films have collected more than Rs 3,000 crore worldwide as per Sacnilk. The franchise has been described as the first from Indian cinema to cross that reported milestone.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence!
+
+Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dhurandhar-re-release-could-ranveer-singhs-film-clash-with-shah-rukh-khans-king-aditya-dhar-asks-fans-about-theatrical-return/articleshow/136469080.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Dhurandhar' re-release: Could Ranveer Singh's film clash with Shah Rukh Khan's 'King'?; Aditya Dhar asks.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 625,
+    title: `Dhurandhar re release: बॉक्स ऑफिस पर फिर महाक्लैश, 'धुरंधर' की री-रिलीज का ऐलान, प्रभास की 'फौजी' से होगी सीधी टक्कर - AajTak`,
+    slug: `dhurandhar-re-release-aajtak-2026`,
+    original_title: `Dhurandhar re release: बॉक्स ऑफिस पर फिर महाक्लैश, 'धुरंधर' की री-रिलीज का ऐलान, प्रभास की 'फौजी' से होगी सीधी टक्कर - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:54Z`,
+    updated_at: `2026-12-05T13:34:54Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/dhurandhar-re-release-announced-19-march-2027-clash-with-prabhas-fauzi-tmovg-dskc-2714852-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b13bff6364e8-dhurandhar-re-release-05403725.jpg`,
+    image_alt: `Dhurandhar re release: बॉक्स ऑफिस पर फिर महाक्लैश, 'धुरंधर' की री-रिलीज का ऐलान, प्रभास की 'फौजी' से होगी सीधी टक्कर - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `रणवीर सिंह की फिल्म &#039;धुरंधर&#039; बीते साल 5 दिसंबर को थिएटरों में रिलीज हुई थी. ये फिल्म रिलीज होते ही अपने साथ ऐसा तूफान लेकर आई, जिसने बॉक्स ऑफिस हिलाकर रख दिया था. इस फिल्म के हर कलाकार ने ऐसा काम किया कि हर कोई इसका दीवाना हो गया.`,
+    content: `रणवीर सिंह की फिल्म &#039;धुरंधर&#039; बीते साल 5 दिसंबर को थिएटरों में रिलीज हुई थी. ये फिल्म रिलीज होते ही अपने साथ ऐसा तूफान लेकर आई, जिसने बॉक्स ऑफिस हिलाकर रख दिया था. इस फिल्म के हर कलाकार ने ऐसा काम किया कि हर कोई इसका दीवाना हो गया. अब डायरेक्टर आदित्य धर ने इस फिल्म के एक साल पूरे होने की खुशी में फैंस को जबरदस्त तोहफा दिया है.
+
+और पढ़ेंदरअसल 1 साल पूरे होने के बाद भी फिल्म &#039;धुरंधर&#039; का क्रेज इतना है कि अगर ये फिल्म दोबारा बड़े पर्दे पर आ जाए तो इसे देखने के लिए लोग थिएटर पहुंच जाएंगे. इसी को देखते हुए मेकर्स ने प्लान तैयार किया है. कब रिलीज होगी धुरंधर?धुरंधर फिल्म का डायरेक्टर आदित्य धर ने अपने सोशल मीडिया हैंडल से एक पोस्ट शेयर किया.
+
+उन्होंने लिखा, &#039;एक साल पहले, हमने पूरे भरोसे और उम्मीदों से भरी भावनाओं के साथ &#039;धुरंधर&#039; को दुनिया के सामने पेश किया था. हमें अंदाजा भी नहीं था कि यह हमारी कल्पना से कहीं ज़्यादा बड़ी चीज बन जाएगी. &#039;धुरंधर&#039; का सिनेमा की सीमाओं से बाहर निकलकर एक सांस्कृतिक घटना (cultural phenomenon) बन जाना, हमारे लिए एक अद्भुत और विनम्र कर देने वाला अनुभव रहा है.&#039;5th December 2026, A year ago, we shared Dhurandhar with the world, with unwavering conviction and a heart full of hope.
+
+Little did we know that it would go on to become something far greater than we could have ever envisioned. To witness Dhurandhar transcend the boundaries of cinema and evolve into a cultural phenomenon has been an incredibly surreal and deeply humbling experience. The thunderous applause, the innumerable conversations, the extraordinary attention to detail and the unbridled passion with which you continue to celebrate this film have been nothing short of overwhelming.
+
+No accolade, milestone or box-office record could ever encapsulate the magnitude of your love. Thank you for your unprecedented affection, your unshakeable faith and for embracing Dhurandhar and Dhurandhar The Revenge with such immense pride. As a celebration of this extraordinary journey and the love you have bestowed upon us, Dhurandhar and Dhurandhar The Revenge returns to the big screen on 19th March 2027.
+
+I cannot wait for us to relive this experience together. We made a film. You made it a phenomenon. Forever grateful. Forever indebted. Jai Hind! 🇮🇳 #HappyDhurandharDay— Aditya Dhar (@AdityaDharFilms) December 5, 2026डायरेक्टर ने आगे लिखा, &#039;आपकी जोरदार तालियां, अनगिनत चर्चाएं, बारीकियों पर दिया गया आपका असाधारण ध्यान और जिस बेपनाह जोश के साथ आप आज भी इस फिल्म का जश्न मनाते हैं.
+
+यह सब सच में दिल छू लेने वाला है. कोई भी सम्मान, उपलब्धि या बॉक्स-ऑफिस रिकॉर्ड आपके इस प्यार की विशालता को बयां नहीं कर सकता.&#039; Advertisement        री-रिलीज का किया ऐलानआदित्य धर ने आगे लिखा, &#039;आपके इस बेमिसाल प्यार, अटूट भरोसे और &#039;धुरंधर&#039; तथा &#039;धुरंधर: द रिवेंज&#039; को इतने गर्व के साथ अपनाने के लिए आपका बहुत-बहुत धन्यवाद.
+
+इस शानदार सफर और आपके दिए गए प्यार का जश्न मनाने के लिए, &#039;धुरंधर&#039; और &#039;धुरंधर: द रिवेंज&#039; 19 मार्च 2027 को फिर से बड़े पर्दे पर आ रही हैं. मुझे इस अनुभव को आपके साथ फिर से जीने का बेसब्री से इंतजार है. हमने एक फिल्म बनाई थी. आपने इसे एक बड़ी घटना बना दिया. हम हमेशा आपके आभारी रहेंगे.
+
+हमेशा आपके ऋणी रहेंगे. जय हिंद!&#039;MOST WANTED SINCE 1932. Marching Worldwide on March 19, 2027. 💥 #Fauzi https://t.co/6Fl16VzESc— Fauzi (@FauziTheMovie) October 26, 2026किस फिल्म से क्लैश होगा?भले ही धुरंधर फिल्म री-रिलीज हो रही हो लेकिन इसने जो अपना फैन-बेस बनाया है. वो बहुत स्ट्रॉन्ग है.
+
+ऐसे में वो ये फिल्म जरूर देखने जाएंगे. 19 मार्च 2027 को साउथ के सुपरस्टार प्रभास स्टार पीरियड वॉर-एक्शन फिल्म &#039;फौजी&#039; (Fauzi) भी रिलीज होगी. अब देखना होगा कि इस क्लैश की जंग में कौन बाजी मारेगा.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/dhurandhar-re-release-announced-19-march-2027-clash-with-prabhas-fauzi-tmovg-dskc-2714852-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Dhurandhar re release: बॉक्स ऑफिस पर फिर महाक्लैश, 'धुरंधर' की री-रिलीज का ऐलान, प्रभास की 'फौजी' से होगी सीधी टक्कर - AajTak`,
+    summary_hi: `रणवीर सिंह की फिल्म &#039;धुरंधर&#039; बीते साल 5 दिसंबर को थिएटरों में रिलीज हुई थी. ये फिल्म रिलीज होते ही अपने साथ ऐसा तूफान लेकर आई, जिसने बॉक्स ऑफिस हिलाकर रख दिया था. इस फिल्म के हर कलाकार ने ऐसा काम किया कि हर कोई इसका दीवाना हो गया.`,
+    content_hi: `रणवीर सिंह की फिल्म &#039;धुरंधर&#039; बीते साल 5 दिसंबर को थिएटरों में रिलीज हुई थी. ये फिल्म रिलीज होते ही अपने साथ ऐसा तूफान लेकर आई, जिसने बॉक्स ऑफिस हिलाकर रख दिया था. इस फिल्म के हर कलाकार ने ऐसा काम किया कि हर कोई इसका दीवाना हो गया. अब डायरेक्टर आदित्य धर ने इस फिल्म के एक साल पूरे होने की खुशी में फैंस को जबरदस्त तोहफा दिया है.
+
+और पढ़ेंदरअसल 1 साल पूरे होने के बाद भी फिल्म &#039;धुरंधर&#039; का क्रेज इतना है कि अगर ये फिल्म दोबारा बड़े पर्दे पर आ जाए तो इसे देखने के लिए लोग थिएटर पहुंच जाएंगे. इसी को देखते हुए मेकर्स ने प्लान तैयार किया है. कब रिलीज होगी धुरंधर?धुरंधर फिल्म का डायरेक्टर आदित्य धर ने अपने सोशल मीडिया हैंडल से एक पोस्ट शेयर किया.
+
+उन्होंने लिखा, &#039;एक साल पहले, हमने पूरे भरोसे और उम्मीदों से भरी भावनाओं के साथ &#039;धुरंधर&#039; को दुनिया के सामने पेश किया था. हमें अंदाजा भी नहीं था कि यह हमारी कल्पना से कहीं ज़्यादा बड़ी चीज बन जाएगी. &#039;धुरंधर&#039; का सिनेमा की सीमाओं से बाहर निकलकर एक सांस्कृतिक घटना (cultural phenomenon) बन जाना, हमारे लिए एक अद्भुत और विनम्र कर देने वाला अनुभव रहा है.&#039;5th December 2026, A year ago, we shared Dhurandhar with the world, with unwavering conviction and a heart full of hope.
+
+Little did we know that it would go on to become something far greater than we could have ever envisioned. To witness Dhurandhar transcend the boundaries of cinema and evolve into a cultural phenomenon has been an incredibly surreal and deeply humbling experience. The thunderous applause, the innumerable conversations, the extraordinary attention to detail and the unbridled passion with which you continue to celebrate this film have been nothing short of overwhelming.
+
+No accolade, milestone or box-office record could ever encapsulate the magnitude of your love. Thank you for your unprecedented affection, your unshakeable faith and for embracing Dhurandhar and Dhurandhar The Revenge with such immense pride. As a celebration of this extraordinary journey and the love you have bestowed upon us, Dhurandhar and Dhurandhar The Revenge returns to the big screen on 19th March 2027.
+
+I cannot wait for us to relive this experience together. We made a film. You made it a phenomenon. Forever grateful. Forever indebted. Jai Hind! 🇮🇳 #HappyDhurandharDay— Aditya Dhar (@AdityaDharFilms) December 5, 2026डायरेक्टर ने आगे लिखा, &#039;आपकी जोरदार तालियां, अनगिनत चर्चाएं, बारीकियों पर दिया गया आपका असाधारण ध्यान और जिस बेपनाह जोश के साथ आप आज भी इस फिल्म का जश्न मनाते हैं.
+
+यह सब सच में दिल छू लेने वाला है. कोई भी सम्मान, उपलब्धि या बॉक्स-ऑफिस रिकॉर्ड आपके इस प्यार की विशालता को बयां नहीं कर सकता.&#039; Advertisement        री-रिलीज का किया ऐलानआदित्य धर ने आगे लिखा, &#039;आपके इस बेमिसाल प्यार, अटूट भरोसे और &#039;धुरंधर&#039; तथा &#039;धुरंधर: द रिवेंज&#039; को इतने गर्व के साथ अपनाने के लिए आपका बहुत-बहुत धन्यवाद.
+
+इस शानदार सफर और आपके दिए गए प्यार का जश्न मनाने के लिए, &#039;धुरंधर&#039; और &#039;धुरंधर: द रिवेंज&#039; 19 मार्च 2027 को फिर से बड़े पर्दे पर आ रही हैं. मुझे इस अनुभव को आपके साथ फिर से जीने का बेसब्री से इंतजार है. हमने एक फिल्म बनाई थी. आपने इसे एक बड़ी घटना बना दिया. हम हमेशा आपके आभारी रहेंगे.
+
+हमेशा आपके ऋणी रहेंगे. जय हिंद!&#039;MOST WANTED SINCE 1932. Marching Worldwide on March 19, 2027. 💥 #Fauzi https://t.co/6Fl16VzESc— Fauzi (@FauziTheMovie) October 26, 2026किस फिल्म से क्लैश होगा?भले ही धुरंधर फिल्म री-रिलीज हो रही हो लेकिन इसने जो अपना फैन-बेस बनाया है. वो बहुत स्ट्रॉन्ग है.
+
+ऐसे में वो ये फिल्म जरूर देखने जाएंगे. 19 मार्च 2027 को साउथ के सुपरस्टार प्रभास स्टार पीरियड वॉर-एक्शन फिल्म &#039;फौजी&#039; (Fauzi) भी रिलीज होगी. अब देखना होगा कि इस क्लैश की जंग में कौन बाजी मारेगा.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/dhurandhar-re-release-announced-19-march-2027-clash-with-prabhas-fauzi-tmovg-dskc-2714852-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Dhurandhar re release: बॉक्स ऑफिस पर फिर महाक्लैश, 'धुरंधर' की री-रिलीज का ऐलान, प्रभास की 'फौजी' से होगी सीधी टक्कर - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 626,
+    title: `Shashi Tharoor calls out 'narrow-minded' views on Ramayana, defends retellings`,
+    slug: `shashi-tharoor-calls-out-narrow-minded-views-on-ramayana-defends-retel-2026`,
+    original_title: `Shashi Tharoor calls out 'narrow-minded' views on Ramayana, defends retellings`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:34:58Z`,
+    updated_at: `2026-12-05T13:34:58Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/india/shashi-tharoor-calls-out-narrow-minded-views-on-ramayana-defends-retellings/articleshow/136479213.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/shashi-tharoor-calls-out-narrow-minded-views-on-ramayana-defends-retel-2026.jpg`,
+    image_alt: `Shashi Tharoor calls out 'narrow-minded' views on Ramayana, defends retellings`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Congress leader Shashi Tharoor has criticised those who insist that only one version of the Ramayana is authentic, arguing that the epic has evolved through centuries of retellings across India and Southeast Asia. He said the different inte`,
+    content: `Congress leader Shashi Tharoor has criticised those who insist that only one version of the Ramayana is authentic, arguing that the epic has evolved through centuries of retellings across India and Southeast Asia. He said the different interpretations reflect the richness of Indian civilisation and should be welcomed rather than viewed with intolerance.Referring to people who oppose alternative interpretations as "naraaz phuphas", Tharoor said he had little patience for such narrow-minded views.
+
+He pointed out that the Ramayana has been narrated and reinterpreted in different parts of India and across Asia, with each culture adding its own perspective to the story."Our culture has survived for 3,000 years precisely because these stories were told and retold in different parts of our country.
+
+And indeed, as we discover, in different parts of Asia," reported by PTI.He said those who believe that only one version of the epic can be considered true are doing the country a disservice, as they fail to appreciate the depth and diversity of Indian civilisation.Tharoor explores Ramayana's journey beyond IndiaTharoor is hosting Discovery India's four-part documentary series, "Itihasa - Ramayana Beyond Borders", which follows the epic's journey from India to Sri Lanka and several Southeast Asian countries.He said he readily accepted the offer because he has long been fascinated by the different versions of the Ramayana that have emerged across the region.Tharoor recalled discovering the epic's widespread cultural influence when he headed the United Nations office in Singapore as a young man.
+
+He said he was surprised by how familiar people across Southeast Asia were with the story.In Indonesia, he attended a Wayang Kulit shadow-puppet performance based on the Ramayana. He also pointed out that the country's national airline is named Garuda, while one of its popular clove cigarette brands carries the name Ramayana.In Thailand, kings traditionally use the name Rama, while the epic is known as the Ramakien.
+
+In Cambodia, it is called the Reamker. Tharoor also recalled watching a Filipino pop-dance ballet based on the Ramayana in Singapore.He said the epic's popularity across the region, as well as its multiple interpretations within India, demonstrates its extraordinary cultural reach.Tharoor yet to watch Ranbir Kapoor's Ramayana adaptationAsked whether he had watched the latest adaptation featuring Ranbir Kapoor, Sai Pallavi and Yash as Ram, Sita and Ravana, respectively, Tharoor said he had not managed to find the time.He cited a hectic political schedule, including the recent voting on the delimitation-linked constitution amendment bill, along with his other commitments.
+
+He also said he was completing work on his forthcoming book about Indian liberalism.Tharoor recalled that he was not living in India when Ramanand Sagar's television adaptation of the Ramayana became a major hit. However, he witnessed its impact during his visits to the country.He said most Indians might not be aware of the many versions of the epic that exist across Southeast Asia and expressed hope that the documentary would introduce audiences to these lesser-known interpretations.Get the latest India News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/india/shashi-tharoor-calls-out-narrow-minded-views-on-ramayana-defends-retellings/articleshow/136479213.cms)`,
+    title_en: `Shashi Tharoor calls out 'narrow-minded' views on Ramayana, defends retellings`,
+    summary_en: `Congress leader Shashi Tharoor has criticised those who insist that only one version of the Ramayana is authentic, arguing that the epic has evolved through centuries of retellings across India and Southeast Asia. He said the different inte`,
+    content_en: `Congress leader Shashi Tharoor has criticised those who insist that only one version of the Ramayana is authentic, arguing that the epic has evolved through centuries of retellings across India and Southeast Asia. He said the different interpretations reflect the richness of Indian civilisation and should be welcomed rather than viewed with intolerance.Referring to people who oppose alternative interpretations as "naraaz phuphas", Tharoor said he had little patience for such narrow-minded views.
+
+He pointed out that the Ramayana has been narrated and reinterpreted in different parts of India and across Asia, with each culture adding its own perspective to the story."Our culture has survived for 3,000 years precisely because these stories were told and retold in different parts of our country.
+
+And indeed, as we discover, in different parts of Asia," reported by PTI.He said those who believe that only one version of the epic can be considered true are doing the country a disservice, as they fail to appreciate the depth and diversity of Indian civilisation.Tharoor explores Ramayana's journey beyond IndiaTharoor is hosting Discovery India's four-part documentary series, "Itihasa - Ramayana Beyond Borders", which follows the epic's journey from India to Sri Lanka and several Southeast Asian countries.He said he readily accepted the offer because he has long been fascinated by the different versions of the Ramayana that have emerged across the region.Tharoor recalled discovering the epic's widespread cultural influence when he headed the United Nations office in Singapore as a young man.
+
+He said he was surprised by how familiar people across Southeast Asia were with the story.In Indonesia, he attended a Wayang Kulit shadow-puppet performance based on the Ramayana. He also pointed out that the country's national airline is named Garuda, while one of its popular clove cigarette brands carries the name Ramayana.In Thailand, kings traditionally use the name Rama, while the epic is known as the Ramakien.
+
+In Cambodia, it is called the Reamker. Tharoor also recalled watching a Filipino pop-dance ballet based on the Ramayana in Singapore.He said the epic's popularity across the region, as well as its multiple interpretations within India, demonstrates its extraordinary cultural reach.Tharoor yet to watch Ranbir Kapoor's Ramayana adaptationAsked whether he had watched the latest adaptation featuring Ranbir Kapoor, Sai Pallavi and Yash as Ram, Sita and Ravana, respectively, Tharoor said he had not managed to find the time.He cited a hectic political schedule, including the recent voting on the delimitation-linked constitution amendment bill, along with his other commitments.
+
+He also said he was completing work on his forthcoming book about Indian liberalism.Tharoor recalled that he was not living in India when Ramanand Sagar's television adaptation of the Ramayana became a major hit. However, he witnessed its impact during his visits to the country.He said most Indians might not be aware of the many versions of the epic that exist across Southeast Asia and expressed hope that the documentary would introduce audiences to these lesser-known interpretations.Get the latest India News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/india/shashi-tharoor-calls-out-narrow-minded-views-on-ramayana-defends-retellings/articleshow/136479213.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Shashi Tharoor calls out 'narrow-minded' views on Ramayana, defends retellings.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 627,
+    title: `Saturday BO Live Updates: मातृभूमि 8 करोड़ के पार, जानें- ईठा-रामायण की 4 बजे तक की कमाई - ABP News`,
+    slug: `saturday-bo-live-updates-8-4-abp-news-2026`,
+    original_title: `Saturday BO Live Updates: मातृभूमि 8 करोड़ के पार, जानें- ईठा-रामायण की 4 बजे तक की कमाई - ABP News`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T13:35:00Z`,
+    updated_at: `2026-12-05T13:35:00Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/entertainment/bollywood/saturday-box-office-collection-live-updates-5-december-maatrubhumi-may-war-rest-in-peace-eetha-ramayana-3223379`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/saturday-bo-live-updates-8-4-abp-news-2026.webp`,
+    image_alt: `Saturday BO Live Updates: मातृभूमि 8 करोड़ के पार, जानें- ईठा-रामायण की 4 बजे तक की कमाई - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `शुक्रवार को बॉक्स ऑफिस पर सलमान खान की 'मातृभूमि: मे वॉर रेस्ट इन पीस', श्रद्धा कपूर की 'ईठा' और एक महीने पुरानी 'रामायण' के बीच जबरदस्त मुकाबला देखने को मिला. इन सभी फिल्मों पर सलमान खान की 'मातृभूमि' भारी पड़ी और इसने फ्राइडे को बॉक्स ऑफि`,
+    content: `शुक्रवार को बॉक्स ऑफिस पर सलमान खान की 'मातृभूमि: मे वॉर रेस्ट इन पीस', श्रद्धा कपूर की 'ईठा' और एक महीने पुरानी 'रामायण' के बीच जबरदस्त मुकाबला देखने को मिला. इन सभी फिल्मों पर सलमान खान की 'मातृभूमि' भारी पड़ी और इसने फ्राइडे को बॉक्स ऑफिस पर सबसे ज्यादा कलेक्शन किया. चलिए यहां जानते हैं कि ये सभी फिल्में शनिवार, 5 दिसंबर को कितनी कमाई कर रही हैं.
+
+साथ ही इनकी ऑक्यूपेंसी भी जानेंगे.&nbsp;
+'मातृभूमि' बॉक्स ऑफिस कलेक्शन डे 2 ( Maatrubhumi Box Office Live Updates Day 2)सलमान खान की 'मातृभूमि' का निर्देशन अपूर्व लखिया ने किया है. इस वॉर ड्रामा फिल्म ने रिलीज के पहले दिन यानी फ्राइडे को 6.75 करोड़ से खाता खोला. वहीं अब इसके दूसरे दिन यानी शनिवार के कलेक्शन की बात करें तो
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'मातृभूमि' ने रिलीज के दूसरे दिन यानी शनिवार को 6.30 बजे तक 3.53 करोड़ की कमाई कर ली है.
+
+इसी के साथ इस फिल्म का भारत में दो दिनों का कुल नेट कलेक्शन 10.28 करोड़ रुपये हो गया है.&nbsp;
+
+
+
+
+मातृभूमि
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 2
+3.53 करोड़ रुपये (6.30 बजे तक)
+13.0%
+
+
+कुल कलेक्शन&nbsp;
+10.28 करोड़ रुपये
+&nbsp;
+
+
+
+ 'ईठा' बॉक्स ऑफिस कलेक्शन डे 2 ( Eetha Box Office Live Updates Day 2)मशहूर लावणी और तमाशा कलाकार विठाबाई नारायणगांवकर की लाइफ पर बेस्ड श्रद्धा कपूर की 'ईठा' का निर्देशन लक्ष्मण उतेकर ने किया है.
+
+ये फिल्म ओपनिंग डे पर 'मातृभूमि' से पिछड़ गई. इसने शुक्रवार को यानी पहले दिन 6.15 करोड़ कमाए. वहीं इसके दूसरे दिन की कमाई की बात करें तो&nbsp;&nbsp;
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'ईठा' ने रिलीज के दूसरे दिन यानी शनिवार को 6.30 बजे तक 5.68 करोड़ की कमाई की है. इसी के साथ इस फिल्म का भारत में फिलहाल दो दिनों का नेट कलेक्शन 11.83 करोड़ रुपये हो गया है.&nbsp;
+
+
+
+
+ईठा
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 2
+5.68 करोड़ रुपये (6.30 बजे तक)
+19.0%
+
+
+कुल कलेक्शन&nbsp;
+11.83 करोड़ रुपये
+&nbsp;
+
+
+
+'रामायण' बॉक्स ऑफिस कलेक्शन डे 31 (Ramayana Box Office Live Updates Day 31)रणबीर कपूर की 'रामायण' ने रिलीज के 30वें दिन यानी पांचवें फ्राइडे को भी नई रिलीज फिल्मों के आगे करोड़ों में ही कमाई की.
+
+इसका 30वें दिन का कलेक्शन 3.20 करोड़ रुपये रहा. अब इसके 31वें दिन यानी 5वें शनिवार की कमाई की बात करें तो
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'रामायण' ने रिलीज के 31वें दिन 6.30 बजे तक 3.91 करोड़ की कमाई की है. जिसके बाद भारत में इसका 31 दिनों का नेट कलेक्शन अब 1,061.36 करोड़ रुपये हो गया है
+
+
+
+
+रामायण
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 31
+3.91 करोड़ रुपये (6.30 बजे तक)
+28.5%
+
+
+कुल कलेक्शन&nbsp;
+1,061.36 करोड रुपये
+&nbsp;
+
+
+
+नोट:- ये आंकड़े सैकनिल्क से लिए गए हैं.&nbsp;
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/bollywood/saturday-box-office-collection-live-updates-5-december-maatrubhumi-may-war-rest-in-peace-eetha-ramayana-3223379)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Saturday BO Live Updates: मातृभूमि 8 करोड़ के पार, जानें- ईठा-रामायण की 4 बजे तक की कमाई - ABP News`,
+    summary_hi: `शुक्रवार को बॉक्स ऑफिस पर सलमान खान की 'मातृभूमि: मे वॉर रेस्ट इन पीस', श्रद्धा कपूर की 'ईठा' और एक महीने पुरानी 'रामायण' के बीच जबरदस्त मुकाबला देखने को मिला. इन सभी फिल्मों पर सलमान खान की 'मातृभूमि' भारी पड़ी और इसने फ्राइडे को बॉक्स ऑफि`,
+    content_hi: `शुक्रवार को बॉक्स ऑफिस पर सलमान खान की 'मातृभूमि: मे वॉर रेस्ट इन पीस', श्रद्धा कपूर की 'ईठा' और एक महीने पुरानी 'रामायण' के बीच जबरदस्त मुकाबला देखने को मिला. इन सभी फिल्मों पर सलमान खान की 'मातृभूमि' भारी पड़ी और इसने फ्राइडे को बॉक्स ऑफिस पर सबसे ज्यादा कलेक्शन किया. चलिए यहां जानते हैं कि ये सभी फिल्में शनिवार, 5 दिसंबर को कितनी कमाई कर रही हैं.
+
+साथ ही इनकी ऑक्यूपेंसी भी जानेंगे.&nbsp;
+'मातृभूमि' बॉक्स ऑफिस कलेक्शन डे 2 ( Maatrubhumi Box Office Live Updates Day 2)सलमान खान की 'मातृभूमि' का निर्देशन अपूर्व लखिया ने किया है. इस वॉर ड्रामा फिल्म ने रिलीज के पहले दिन यानी फ्राइडे को 6.75 करोड़ से खाता खोला. वहीं अब इसके दूसरे दिन यानी शनिवार के कलेक्शन की बात करें तो
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'मातृभूमि' ने रिलीज के दूसरे दिन यानी शनिवार को 6.30 बजे तक 3.53 करोड़ की कमाई कर ली है.
+
+इसी के साथ इस फिल्म का भारत में दो दिनों का कुल नेट कलेक्शन 10.28 करोड़ रुपये हो गया है.&nbsp;
+
+
+
+
+मातृभूमि
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 2
+3.53 करोड़ रुपये (6.30 बजे तक)
+13.0%
+
+
+कुल कलेक्शन&nbsp;
+10.28 करोड़ रुपये
+&nbsp;
+
+
+
+ 'ईठा' बॉक्स ऑफिस कलेक्शन डे 2 ( Eetha Box Office Live Updates Day 2)मशहूर लावणी और तमाशा कलाकार विठाबाई नारायणगांवकर की लाइफ पर बेस्ड श्रद्धा कपूर की 'ईठा' का निर्देशन लक्ष्मण उतेकर ने किया है.
+
+ये फिल्म ओपनिंग डे पर 'मातृभूमि' से पिछड़ गई. इसने शुक्रवार को यानी पहले दिन 6.15 करोड़ कमाए. वहीं इसके दूसरे दिन की कमाई की बात करें तो&nbsp;&nbsp;
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'ईठा' ने रिलीज के दूसरे दिन यानी शनिवार को 6.30 बजे तक 5.68 करोड़ की कमाई की है. इसी के साथ इस फिल्म का भारत में फिलहाल दो दिनों का नेट कलेक्शन 11.83 करोड़ रुपये हो गया है.&nbsp;
+
+
+
+
+ईठा
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 2
+5.68 करोड़ रुपये (6.30 बजे तक)
+19.0%
+
+
+कुल कलेक्शन&nbsp;
+11.83 करोड़ रुपये
+&nbsp;
+
+
+
+'रामायण' बॉक्स ऑफिस कलेक्शन डे 31 (Ramayana Box Office Live Updates Day 31)रणबीर कपूर की 'रामायण' ने रिलीज के 30वें दिन यानी पांचवें फ्राइडे को भी नई रिलीज फिल्मों के आगे करोड़ों में ही कमाई की.
+
+इसका 30वें दिन का कलेक्शन 3.20 करोड़ रुपये रहा. अब इसके 31वें दिन यानी 5वें शनिवार की कमाई की बात करें तो
+
+सैकनिल्क की अर्ली ट्रेंड रिपोर्ट के मुताबिक 'रामायण' ने रिलीज के 31वें दिन 6.30 बजे तक 3.91 करोड़ की कमाई की है. जिसके बाद भारत में इसका 31 दिनों का नेट कलेक्शन अब 1,061.36 करोड़ रुपये हो गया है
+
+
+
+
+रामायण
+बॉक्स ऑफिस कलेक्शन
+ऑक्यूपेंसी
+
+
+डे 31
+3.91 करोड़ रुपये (6.30 बजे तक)
+28.5%
+
+
+कुल कलेक्शन&nbsp;
+1,061.36 करोड रुपये
+&nbsp;
+
+
+
+नोट:- ये आंकड़े सैकनिल्क से लिए गए हैं.&nbsp;
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/bollywood/saturday-box-office-collection-live-updates-5-december-maatrubhumi-may-war-rest-in-peace-eetha-ramayana-3223379)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Saturday BO Live Updates: मातृभूमि 8 करोड़ के पार, जानें- ईठा-रामायण की 4 बजे तक की कमाई - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+{
     id: 610,
     title: `Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain`,
     slug: `samarawickrama-replaces-athapaththu-as-sri-lanka-white-ball-capta-2026`,
