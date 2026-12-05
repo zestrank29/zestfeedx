@@ -56,7 +56,1333 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 610,
+    title: `Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain`,
+    slug: `samarawickrama-replaces-athapaththu-as-sri-lanka-white-ball-capta-2026`,
+    original_title: `Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:31:18Z`,
+    updated_at: `2026-12-05T06:31:18Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565715.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Samarawickrama, 28, is among Sri Lanka's most experienced players, having played 107 T20Is and 56 ODIs`,
+    content: `Samarawickrama, 28, is among Sri Lanka's most experienced players, having played 107 T20Is and 56 ODIs
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565715.html?ex_cid=OTC-RSS)`,
+    title_en: `Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain`,
+    summary_en: `Samarawickrama, 28, is among Sri Lanka's most experienced players, having played 107 T20Is and 56 ODIs`,
+    content_en: `Samarawickrama, 28, is among Sri Lanka's most experienced players, having played 107 T20Is and 56 ODIs
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565715.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-610`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 12:01:18 IST`,
+    detected_at: `2026-12-05T06:31:17Z`,
+    verified_at: `2026-12-05T06:31:18Z`,
+    approved_at: `2026-12-05T06:31:18Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 611,
+    title: `India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?`,
+    slug: `india-selection-why-is-samson-dropped-again-why-jadeja-over-axar-2026`,
+    original_title: `India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:31:18Z`,
+    updated_at: `2026-12-05T06:31:18Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out`,
+    content: `The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS)`,
+    title_en: `India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?`,
+    summary_en: `The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out`,
+    content_en: `The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-611`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 12:01:18 IST`,
+    detected_at: `2026-12-05T06:31:17Z`,
+    verified_at: `2026-12-05T06:31:18Z`,
+    approved_at: `2026-12-05T06:31:18Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 598,
+    title: `NIMS hosts national workshop on foundations of clinical trials - Telangana Today`,
+    slug: `nims-hosts-national-workshop-on-foundations-of-clinical-trials-telanga-2026`,
+    original_title: `NIMS hosts national workshop on foundations of clinical trials - Telangana Today`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:30:48Z`,
+    updated_at: `2026-12-05T06:30:48Z`,
+    source_name: `Telangana Today`,
+    source_url: `https://telanganatoday.com/nims-hosts-icmr-intent-clinical-trials-workshop`,
+    source_courtesy: `Source: Telangana Today`,
+    image_url: `/images/articles/nims-hosts-national-workshop-on-foundations-of-clinical-trials-telanga-2026.jpg`,
+    image_alt: `NIMS hosts national workshop on foundations of clinical trials - Telangana Today`,
+    image_courtesy: `Image: Telangana Today (External Source Attribution)`,
+    image_photographer: `Telangana Today`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Hyderabad: Nizam’s Institute of Medical Sciences (NIMS), Hyderabad, hosted the third National Workshop on ‘Foundations of Clinical Trials’ from December 1 to 3 under the aegis of the Indian Council of Medical Research (ICMR), through its Cl`,
+    content: `Hyderabad: Nizam’s Institute of Medical Sciences (NIMS), Hyderabad, hosted the third National Workshop on ‘Foundations of Clinical Trials’ from December 1 to 3 under the aegis of the Indian Council of Medical Research (ICMR), through its Clinical Studies and Trials Unit, INTENT, Division of Development Research, according to a press release.
+
+The three-day workshop brought together experts, including Dr Rakesh Agarwal and ICMR scientists, who conducted interactive academic and training sessions on the fundamentals and practical aspects of clinical trials, the release said. The programme aimed to strengthen clinical research capabilities by providing structured training to faculty members from medical colleges across South India.
+
+It provided a platform for academic exchange, capacity building and interaction with experts in clinical trial methodology, the release said. Dean Prof. P. Chandrashekar and Executive Registrar Prof. ParamJyothi said the initiative marked a step towards strengthening clinical research infrastructure, fostering collaborations and promoting a culture of scientific inquiry and evidence-based healthcare in the country, the release added.
+
+---
+
+**Original Source:** [Telangana Today](https://telanganatoday.com/nims-hosts-icmr-intent-clinical-trials-workshop)`,
+    title_en: `NIMS hosts national workshop on foundations of clinical trials - Telangana Today`,
+    summary_en: `Hyderabad: Nizam’s Institute of Medical Sciences (NIMS), Hyderabad, hosted the third National Workshop on ‘Foundations of Clinical Trials’ from December 1 to 3 under the aegis of the Indian Council of Medical Research (ICMR), through its Cl`,
+    content_en: `Hyderabad: Nizam’s Institute of Medical Sciences (NIMS), Hyderabad, hosted the third National Workshop on ‘Foundations of Clinical Trials’ from December 1 to 3 under the aegis of the Indian Council of Medical Research (ICMR), through its Clinical Studies and Trials Unit, INTENT, Division of Development Research, according to a press release.
+
+The three-day workshop brought together experts, including Dr Rakesh Agarwal and ICMR scientists, who conducted interactive academic and training sessions on the fundamentals and practical aspects of clinical trials, the release said. The programme aimed to strengthen clinical research capabilities by providing structured training to faculty members from medical colleges across South India.
+
+It provided a platform for academic exchange, capacity building and interaction with experts in clinical trial methodology, the release said. Dean Prof. P. Chandrashekar and Executive Registrar Prof. ParamJyothi said the initiative marked a step towards strengthening clinical research infrastructure, fostering collaborations and promoting a culture of scientific inquiry and evidence-based healthcare in the country, the release added.
+
+---
+
+**Original Source:** [Telangana Today](https://telanganatoday.com/nims-hosts-icmr-intent-clinical-trials-workshop)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Telangana Today.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for NIMS hosts national workshop on foundations of clinical trials - Telangana Today.`,
+    primary_source: `Telangana Today`,
+  },
+  {
+    id: 599,
+    title: `पोषण, नींद और खेलकूद से बच्चों का विकास: खैर सीएचसी की डॉ. हेमलता सिंह ने बताया- लंबाई का 60 से 80% हिस्सा ... - Dainik Bhaskar`,
+    slug: `60-80-dainik-bhaskar-2026`,
+    original_title: `पोषण, नींद और खेलकूद से बच्चों का विकास: खैर सीएचसी की डॉ. हेमलता सिंह ने बताया- लंबाई का 60 से 80% हिस्सा ... - Dainik Bhaskar`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:30:49Z`,
+    updated_at: `2026-12-05T06:30:49Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/uttar-pradesh/aligarh/khair/news/khair-doctor-hemlata-singh-child-growth-height-genetics-tips-139892207.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/60-80-dainik-bhaskar-2026.jpg`,
+    image_alt: `पोषण, नींद और खेलकूद से बच्चों का विकास: खैर सीएचसी की डॉ. हेमलता सिंह ने बताया- लंबाई का 60 से 80% हिस्सा ... - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `खैर में बच्चों के शारीरिक विकास और लंबाई को लेकर अभिभावकों को सतर्क रहने की जरूरत है। बच्चों की लंबाई मुख्य रूप से आनुवंशिक कारकों पर निर्भर करती है। उचित पोषण, पर्याप्त नींद और नियमित गतिविधियां भी विकास में भूमिका निभाती हैं।`,
+    content: `खैर में बच्चों के शारीरिक विकास और लंबाई को लेकर अभिभावकों को सतर्क रहने की जरूरत है। बच्चों की लंबाई मुख्य रूप से आनुवंशिक कारकों पर निर्भर करती है। उचित पोषण, पर्याप्त नींद और नियमित गतिविधियां भी विकास में भूमिका निभाती हैं।
+
+खैर सीएचसी में तैनात होम्योपैथिक डॉक्टर डॉ. हेमलता सिंह ने बताया कि बच्चे की लंबाई का 60 से 80% हिस्सा आनुवंशिक कारकों से तय होता है। बाकी विकास में पोषण, नींद, गतिविधि और हार्मोन का संतुलन भूमिका निभाते हैं। कोई दवा, खास दूध या हेल्थ ड्रिंक बच्चे को उसकी आनुवंशिक क्षमता से अधिक लंबा बनाने की गारंटी नहीं देता।
+
+डॉ. हेमलता सिंह के अनुसार, बच्चों के भोजन में प्रोटीन, कैल्शियम, आयरन, विटामिन और दूसरे पोषक तत्व होने चाहिए। दूध, दही, पनीर, दालें, अंडे, हरी सब्जियां, मौसमी फल, मेवे और बीज उपयोगी हैं।
+
+छह माह तक शिशु को मां का दूध दें। इसके बाद उम्र के अनुसार पूरक आहार शुरू करें। बच्चों को जंक फूड से दूर रखें।
+
+गहरी नींद में ग्रोथ हार्मोन निकलता है। नवजात को 14 से 17 घंटे, चार से 12 माह के बच्चे को 12 से 16 घंटे, एक से दो वर्ष के बच्चे को 11 से 14 घंटे, तीन से पांच वर्ष के बच्चे को 10 से 13 घंटे और छह से 12 वर्ष के बच्चे को नौ से 12 घंटे सोना चाहिए।
+
+बच्चों को रोज दौड़ने, खेलने, साइकिल चलाने, तैराकी और उम्र के अनुसार दूसरे खेलों के लिए प्रोत्साहित करें। इससे हड्डियां और मांसपेशियां मजबूत रहती हैं और वजन संतुलित रहता है।
+
+अगर बच्चे की लंबाई लगातार तीसरे पर्सेंटाइल से नीचे है या वृद्धि की गति अचानक कम हो गई है, तो डॉक्टर से सलाह लें। दो वर्ष की उम्र के बाद छह माह तक लंबाई न बढ़ने पर जांच जरूरी है।
+
+डॉक्टर बोन एज एक्स-रे, थायरॉयड, ग्रोथ हार्मोन, सीबीसी और विटामिन डी की जांच की सलाह दे सकते हैं।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/aligarh/khair/news/khair-doctor-hemlata-singh-child-growth-height-genetics-tips-139892207.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पोषण, नींद और खेलकूद से बच्चों का विकास: खैर सीएचसी की डॉ. हेमलता सिंह ने बताया- लंबाई का 60 से 80% हिस्सा ... - Dainik Bhaskar`,
+    summary_hi: `खैर में बच्चों के शारीरिक विकास और लंबाई को लेकर अभिभावकों को सतर्क रहने की जरूरत है। बच्चों की लंबाई मुख्य रूप से आनुवंशिक कारकों पर निर्भर करती है। उचित पोषण, पर्याप्त नींद और नियमित गतिविधियां भी विकास में भूमिका निभाती हैं।`,
+    content_hi: `खैर में बच्चों के शारीरिक विकास और लंबाई को लेकर अभिभावकों को सतर्क रहने की जरूरत है। बच्चों की लंबाई मुख्य रूप से आनुवंशिक कारकों पर निर्भर करती है। उचित पोषण, पर्याप्त नींद और नियमित गतिविधियां भी विकास में भूमिका निभाती हैं।
+
+खैर सीएचसी में तैनात होम्योपैथिक डॉक्टर डॉ. हेमलता सिंह ने बताया कि बच्चे की लंबाई का 60 से 80% हिस्सा आनुवंशिक कारकों से तय होता है। बाकी विकास में पोषण, नींद, गतिविधि और हार्मोन का संतुलन भूमिका निभाते हैं। कोई दवा, खास दूध या हेल्थ ड्रिंक बच्चे को उसकी आनुवंशिक क्षमता से अधिक लंबा बनाने की गारंटी नहीं देता।
+
+डॉ. हेमलता सिंह के अनुसार, बच्चों के भोजन में प्रोटीन, कैल्शियम, आयरन, विटामिन और दूसरे पोषक तत्व होने चाहिए। दूध, दही, पनीर, दालें, अंडे, हरी सब्जियां, मौसमी फल, मेवे और बीज उपयोगी हैं।
+
+छह माह तक शिशु को मां का दूध दें। इसके बाद उम्र के अनुसार पूरक आहार शुरू करें। बच्चों को जंक फूड से दूर रखें।
+
+गहरी नींद में ग्रोथ हार्मोन निकलता है। नवजात को 14 से 17 घंटे, चार से 12 माह के बच्चे को 12 से 16 घंटे, एक से दो वर्ष के बच्चे को 11 से 14 घंटे, तीन से पांच वर्ष के बच्चे को 10 से 13 घंटे और छह से 12 वर्ष के बच्चे को नौ से 12 घंटे सोना चाहिए।
+
+बच्चों को रोज दौड़ने, खेलने, साइकिल चलाने, तैराकी और उम्र के अनुसार दूसरे खेलों के लिए प्रोत्साहित करें। इससे हड्डियां और मांसपेशियां मजबूत रहती हैं और वजन संतुलित रहता है।
+
+अगर बच्चे की लंबाई लगातार तीसरे पर्सेंटाइल से नीचे है या वृद्धि की गति अचानक कम हो गई है, तो डॉक्टर से सलाह लें। दो वर्ष की उम्र के बाद छह माह तक लंबाई न बढ़ने पर जांच जरूरी है।
+
+डॉक्टर बोन एज एक्स-रे, थायरॉयड, ग्रोथ हार्मोन, सीबीसी और विटामिन डी की जांच की सलाह दे सकते हैं।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/aligarh/khair/news/khair-doctor-hemlata-singh-child-growth-height-genetics-tips-139892207.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पोषण, नींद और खेलकूद से बच्चों का विकास: खैर सीएचसी की डॉ. हेमलता सिंह ने बताया- लंबाई का 60 से 80% हिस्सा ... - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 600,
+    title: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    slug: `f-16-goes-down-over-strait-of-hormuz-pilot-in-great-shape-says-trump-2026`,
+    original_title: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:30:50Z`,
+    updated_at: `2026-12-05T06:30:50Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear e`,
+    content: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months.
+
+A U.S. official, who spoke on condition of anonymity to discuss a sensitive military operation, said a drone boat helped rescue the pilot after the jet went down over the Strait of Hormuz. Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC Tanker explodes near Strait of Hormuz as U.S.
+
+strikes Iranian sea drone: IRGC The U.S. ​military ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC storyline 1 “We don’t know exactly yet,” Mr.
+
+Trump told reporters at the Ronald Reagan Presidential Library in Simi Valley, California, where he is scheduled to give a speech. “It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough and every once in a while you hit something.
+
+But he’s in good shape. Great shape, actually,” he added. The crash was reported earlier by the Wall Street Journal. It is at least the second time a drone boat has rescued service members whose aircraft crashed near the Strait of Hormuz during the Iran war. In the first known operation of its kind by the American military, a drone boat picked up two aviators in June after their Army helicopter went down during a patrol off the coast of Oman, U.S.
+
+Central Command said then. The U.S. military then launched airstrikes on Iran after Mr. Trump blamed the Islamic Republic for shooting down the helicopter in June. Iran retaliated by launching attacks on Bahrain, Kuwait and Jordan.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece)`,
+    title_en: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    summary_en: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear e`,
+    content_en: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months.
+
+A U.S. official, who spoke on condition of anonymity to discuss a sensitive military operation, said a drone boat helped rescue the pilot after the jet went down over the Strait of Hormuz. Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC Tanker explodes near Strait of Hormuz as U.S.
+
+strikes Iranian sea drone: IRGC The U.S. ​military ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC storyline 1 “We don’t know exactly yet,” Mr.
+
+Trump told reporters at the Ronald Reagan Presidential Library in Simi Valley, California, where he is scheduled to give a speech. “It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough and every once in a while you hit something.
+
+But he’s in good shape. Great shape, actually,” he added. The crash was reported earlier by the Wall Street Journal. It is at least the second time a drone boat has rescued service members whose aircraft crashed near the Strait of Hormuz during the Iran war. In the first known operation of its kind by the American military, a drone boat picked up two aviators in June after their Army helicopter went down during a patrol off the coast of Oman, U.S.
+
+Central Command said then. The U.S. military then launched airstrikes on Iran after Mr. Trump blamed the Islamic Republic for shooting down the helicopter in June. Iran retaliated by launching attacks on Bahrain, Kuwait and Jordan.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 601,
+    title: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    slug: `politics-breaking-report-85737-601-2026`,
+    original_title: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:30:52Z`,
+    updated_at: `2026-12-05T06:30:52Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cm0evrld7vweo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-85737-601-2026.jpg`,
+    image_alt: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    summary_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 602,
+    title: `5 new details about Jensen Huang's affair, from who made the first move to hooking up in China - Business Insider`,
+    slug: `5-new-details-about-jensen-huangs-affair-from-who-made-the-first-move-2026`,
+    original_title: `5 new details about Jensen Huang's affair, from who made the first move to hooking up in China - Business Insider`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:30:53Z`,
+    updated_at: `2026-12-05T06:30:53Z`,
+    source_name: `Business Insider`,
+    source_url: `https://www.businessinsider.com/jensen-huang-made-first-move-alice-huang-affair-china-2026-12`,
+    source_courtesy: `Source: Business Insider`,
+    image_url: `/images/articles/5-new-details-about-jensen-huangs-affair-from-who-made-the-first-move-2026.webp`,
+    image_alt: `5 new details about Jensen Huang's affair, from who made the first move to hooking up in China - Business Insider`,
+    image_courtesy: `Image: Business Insider (External Source Attribution)`,
+    image_photographer: `Business Insider`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Behind closed doors, Jensen Huang revealed new details to lawmakers about his affair with Alice Huang. The specifics add to information he later disclosed publicly during his public Senate grilling two days later. Taken together, we now hav`,
+    content: `Behind closed doors, Jensen Huang revealed new details to lawmakers about his affair with Alice Huang. The specifics add to information he later disclosed publicly during his public Senate grilling two days later. Taken together, we now have some answers to questions of when, where, and who made the first move.
+
+The latest revelations come from the full transcript of the Nvidia's CEO's 11-hour closed door hearing — during which he was under oath — which was released Friday evening. Many of the questions drilled down on the details of Huang's tryst with the former Megaspeed executive. The Nvidia CEO repeatedly said he did not believe Alice Huang was a spy for China or that Megaspeed was smuggling chips to the country.
+
+Here's what we learned about the affair. When lawmakers asked the Nvidia boss how Alice Huang first expressed romantic interest in him, or if he was the one to first express interest, Huang replied, "I don't recall." A bit later he said he met Alice Huang at an event in Singapore hosted by Nvidia for some of its cloud partners in Southeast Asia that had about 40 or 50 people in attendance.
+
+When asked about how "things evolved from a business relationship to something else," Huang said, "I made the first move." Huang testified they met in 2023 and that the relationship turned romantic in the second half of 2024. He said they last had a physical intimate encounter in 2025.
+
+Huang said he and Alice Huang had sex twice in China, once in Shanghai and once in Beijing. Later in the testimony, a lawmaker said he believed the pair were in hotels during those meetups and asked if Huang had been concerned about possible government surveillance and being vulnerable to blackmail.
+
+"At the time, sir, no," Huang said. When asked who broke off the extramarital relationship, Huang said he cut off contact with Alice Huang around the middle of 2026 on the advice of his general counsel. "I think that just the noise around Megaspeed, all of the conversation around her investigation.
+
+My GC told me that it's best that we cut all interactions with her," he said. "And that was it." Lawmakers asked the Nvidia CEO if Alice Huang ever had "unmonitored access" to any of his devices. Huang said he did not believe so. In a follow-up, Huang was asked, "Did you ever fall asleep in a room or step out of a room in which your devices were present and Alice Huang had access to that room?" "Yes," Huang responded, adding that he believed it occurred in Shanghai in 2024 and that the devices, which included his PC and smartphone, contained nonpublic information regarding Nvidia's business.
+
+Huang said that before the affair began — and during — he and Alice Huang would go weeks without talking and that they didn't communicate much. When they did speak, he said, it was typically by text or phone. "We don't communicate at all today," he said.
+
+---
+
+**Original Source:** [Business Insider](https://www.businessinsider.com/jensen-huang-made-first-move-alice-huang-affair-china-2026-12)`,
+    title_en: `5 new details about Jensen Huang's affair, from who made the first move to hooking up in China - Business Insider`,
+    summary_en: `Behind closed doors, Jensen Huang revealed new details to lawmakers about his affair with Alice Huang. The specifics add to information he later disclosed publicly during his public Senate grilling two days later. Taken together, we now hav`,
+    content_en: `Behind closed doors, Jensen Huang revealed new details to lawmakers about his affair with Alice Huang. The specifics add to information he later disclosed publicly during his public Senate grilling two days later. Taken together, we now have some answers to questions of when, where, and who made the first move.
+
+The latest revelations come from the full transcript of the Nvidia's CEO's 11-hour closed door hearing — during which he was under oath — which was released Friday evening. Many of the questions drilled down on the details of Huang's tryst with the former Megaspeed executive. The Nvidia CEO repeatedly said he did not believe Alice Huang was a spy for China or that Megaspeed was smuggling chips to the country.
+
+Here's what we learned about the affair. When lawmakers asked the Nvidia boss how Alice Huang first expressed romantic interest in him, or if he was the one to first express interest, Huang replied, "I don't recall." A bit later he said he met Alice Huang at an event in Singapore hosted by Nvidia for some of its cloud partners in Southeast Asia that had about 40 or 50 people in attendance.
+
+When asked about how "things evolved from a business relationship to something else," Huang said, "I made the first move." Huang testified they met in 2023 and that the relationship turned romantic in the second half of 2024. He said they last had a physical intimate encounter in 2025.
+
+Huang said he and Alice Huang had sex twice in China, once in Shanghai and once in Beijing. Later in the testimony, a lawmaker said he believed the pair were in hotels during those meetups and asked if Huang had been concerned about possible government surveillance and being vulnerable to blackmail.
+
+"At the time, sir, no," Huang said. When asked who broke off the extramarital relationship, Huang said he cut off contact with Alice Huang around the middle of 2026 on the advice of his general counsel. "I think that just the noise around Megaspeed, all of the conversation around her investigation.
+
+My GC told me that it's best that we cut all interactions with her," he said. "And that was it." Lawmakers asked the Nvidia CEO if Alice Huang ever had "unmonitored access" to any of his devices. Huang said he did not believe so. In a follow-up, Huang was asked, "Did you ever fall asleep in a room or step out of a room in which your devices were present and Alice Huang had access to that room?" "Yes," Huang responded, adding that he believed it occurred in Shanghai in 2024 and that the devices, which included his PC and smartphone, contained nonpublic information regarding Nvidia's business.
+
+Huang said that before the affair began — and during — he and Alice Huang would go weeks without talking and that they didn't communicate much. When they did speak, he said, it was typically by text or phone. "We don't communicate at all today," he said.
+
+---
+
+**Original Source:** [Business Insider](https://www.businessinsider.com/jensen-huang-made-first-move-alice-huang-affair-china-2026-12)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Business Insider.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for 5 new details about Jensen Huang's affair, from who made the first move to hooking up in China - Business Insider.`,
+    primary_source: `Business Insider`,
+  },
+  {
+    id: 603,
+    title: `दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया`,
+    slug: `markets-breaking-report-62755-603-2026`,
+    original_title: `दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:30:55Z`,
+    updated_at: `2026-12-05T06:30:55Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqrlg4n67pr8o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/markets-breaking-report-62755-603-2026.jpg`,
+    image_alt: `दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `एक नई रिपोर्ट के मुताबिक़, दुनिया भर में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंच गई है. आर्टिफ़िशियल इंटेलिजेंस (एआई) कंपनियों की बढ़ती हैसियत और शेयर बाज़ार में ऊंचे मूल्यांकन से उनकी संख्या में इजाफ़ा हुआ है.`,
+    content: `एक नई रिपोर्ट के मुताबिक़, दुनिया भर में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंच गई है. आर्टिफ़िशियल इंटेलिजेंस (एआई) कंपनियों की बढ़ती हैसियत और शेयर बाज़ार में ऊंचे मूल्यांकन से उनकी संख्या में इजाफ़ा हुआ है.
+
+स्विट्ज़रलैंड के दिग्गज बैंक यूबीएस के मुताबिक़ , दुनिया में अब 3,302 अरबपति हो गए हैं. एक साल पहले की तुलना में यह संख्या 13% से ज़्यादा है.
+
+यूबीएस की 'बिलियनेयर्स एम्बिशंस रिपोर्ट 2026' में यह भी कहा गया है कि इन अरबपतियों की कुल संपत्ति अब लगभग 20 ट्रिलियन डॉलर हो गई है.
+
+इस रिपोर्ट के मुताबिक़, भारत में 33 नए अरबपति इस सूची में शामिल हो गए हैं. भारत में बीते एक साल में अरबपतियों की संख्या 188 से बढ़कर 211 हो गई है और उनकी संपत्ति 950 अरब डॉलर के पार पहुंच गई है.
+
+ये रिपोर्ट ऐसे समय में आई है जब दुनिया में आर्थिक गैरबराबरी को लेकर चिंता बढ़ रही है.
+
+जनवरी में अंतरराष्ट्रीय सहायता संगठन ऑक्सफ़ैम की एक रिपोर्ट में कहा गया कि "दुनिया के 12 सबसे अमीर अरबपतियों के पास मानवता के सबसे ग़रीब आधे हिस्से यानी 4 अरब से अधिक लोगों के मुक़ाबले अधिक संपत्ति है."
+
+### बढ़ रही है अरबपति महिलाओं की संख्या
+
+अमेरिका में सबसे ज़्यादा 1,009 अरबपति हैं. इसके बाद चीन में 562 अरबपति हैं.
+
+यूरोप में जर्मनी 193 अरबपतियों के साथ सूची में पहले स्थान पर बना हुआ है. वहीं, स्विट्जरलैंड ने ब्रिटेन को पीछे छोड़कर यूरोप में दूसरा स्थान हासिल कर लिया है.
+
+यूबीएस की रिपोर्ट के अनुसार, "जहां कई पीढ़ियों से अरबपति रहे परिवारों का वर्ग सबसे तेजी से बढ़ रहा है, वहीं अरबपतियों की कुल संपत्ति का दो-तिहाई से ज़्यादा हिस्सा खु़द अपनी मेहनत से अमीर बने लोगों के पास है."
+
+रिपोर्ट में यह भी कहा गया है कि अरबपतियों में महिलाओं की संख्या बढ़ रही है. पिछले एक साल में उनकी संपत्ति में लगभग 23% का इजाफ़ा हुआ है.
+
+रिपोर्ट के मुताबिक़, एशिया-प्रशांत क्षेत्र में महिला अरबपतियों की औसत संपत्ति में 2026 में पुरुष अरबपतियों की तुलना में ज़्यादा बढ़ोतरी हुई.
+
+महिलाओं की संपत्ति में सालाना आधार पर 9.3% की वृद्धि हुई, जबकि पुरुषों की संपत्ति में यह बढ़ोतरी 5.8% रही.
+
+इस साल आर्टिफिशियल इंटेलिजेंस (एआई) में आई तेज़ी और शेयर बाज़ार में बड़ी संख्या में कंपनियों के आईपीओ जारी करने दुनिया के कुछ सबसे अमीर लोगों की संपत्ति बढ़ी है.
+
+ब्लूमबर्ग अरबपतियों की सूची में शीर्ष पांच स्थानों पर टेक्नोलॉजी कंपनियों के प्रमुख हैं.
+
+दुनिया के सबसे अमीर व्यक्ति एलन मस्क की संपत्ति उनकी रॉकेट और एआई कंपनी स्पेसएक्स के शेयर बाज़ार में सूचीबद्ध होने के बाद बढ़ गई.
+
+आईपीओ के बाद मस्क की कुल संपत्ति कुछ समय के लिए 1 ट्रिलियन डॉलर से ज़्यादा हो गई थी.
+
+टेस्ला के मुख्य कार्यकारी अधिकारी मस्क की कुल संपत्ति फ़िलहाल लगभग 896 अरब डॉलर है.
+
+अमेजन के संस्थापक जेफ बेजोस, गूगल के लैरी पेज और सर्गेई ब्रिन और मेटा के प्रमुख मार्क ज़करबर्ग शीर्ष पांच अरबपतियों की सूची में शामिल हैं.
+
+### रिपोर्ट में भारत के बारे में क्या कहा गया
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+स्विस बैंक यूपीएस की रिपोर्ट में बताया गया है कि साल 2025 में भारत में अरबपतियों की संख्या 188 थी, जो इस साल बढ़कर 211 हो गई है. यानी इस सूची में 33 नए अरबपति शामिल हो गए हैं.
+
+सर्वाधिक अरबपतियों वाले देशों की सूची में अमेरिका, चीन, जर्मनी के साथ भारत भी शामिल हैं.
+
+रिपोर्ट के मुताबिक़, एशिया मूनशॉट निवेश (ऐसे निवेश जिनमें जोखिम अधिक होता है, लेकिन बड़े रिटर्न की संभावना भी रहती है) के मामले में सबसे ज़्यादा उत्साह दिखाने वाला क्षेत्र है.
+
+रिपोर्ट के लिए किए गए सर्वे के मुताबिक़ यहां 81% लोगों ने अपने निवेश का हिस्सा बढ़ाने की योजना बनाई है, जबकि क़रीब 10% इसे पहले के स्तर पर बनाए रखना चाहते हैं. वहीं, लगभग 10% लोग ऐसे हैं जिन्होंने अभी तक इस तरह के निवेश में पैसा नहीं लगाया है.
+
+इसी साल बिज़नेस मैग्ज़ीन फ़ोर्ब्स ने भारत के 100 अरबपति लोगों की सूची प्रकाशित की थी.
+
+इसमें अदानी ग्रुप के गौतम अदानी और उनका परिवार 112.7 अरब डॉलर की दौलत के साथ पहले नंबर पर है.
+
+इस सूची में दूसरे नंबर पर मुकेश अंबानी का नाम है, जिनकी संपत्ति 86.3 अरब डॉलर है.
+
+वहीं तीसरे नंबर पर सावित्री जिंदल और उनका परिवार है, जिनकी संपत्ति 39.8 अरब डॉलर बताई गई है.
+
+चौथे नंबर पर लक्ष्मी मित्तल को रखा गया है, जिनके पास 34.7 अरब डॉलर की संपत्ति है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqrlg4n67pr8o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया`,
+    summary_hi: `एक नई रिपोर्ट के मुताबिक़, दुनिया भर में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंच गई है. आर्टिफ़िशियल इंटेलिजेंस (एआई) कंपनियों की बढ़ती हैसियत और शेयर बाज़ार में ऊंचे मूल्यांकन से उनकी संख्या में इजाफ़ा हुआ है.`,
+    content_hi: `एक नई रिपोर्ट के मुताबिक़, दुनिया भर में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंच गई है. आर्टिफ़िशियल इंटेलिजेंस (एआई) कंपनियों की बढ़ती हैसियत और शेयर बाज़ार में ऊंचे मूल्यांकन से उनकी संख्या में इजाफ़ा हुआ है.
+
+स्विट्ज़रलैंड के दिग्गज बैंक यूबीएस के मुताबिक़ , दुनिया में अब 3,302 अरबपति हो गए हैं. एक साल पहले की तुलना में यह संख्या 13% से ज़्यादा है.
+
+यूबीएस की 'बिलियनेयर्स एम्बिशंस रिपोर्ट 2026' में यह भी कहा गया है कि इन अरबपतियों की कुल संपत्ति अब लगभग 20 ट्रिलियन डॉलर हो गई है.
+
+इस रिपोर्ट के मुताबिक़, भारत में 33 नए अरबपति इस सूची में शामिल हो गए हैं. भारत में बीते एक साल में अरबपतियों की संख्या 188 से बढ़कर 211 हो गई है और उनकी संपत्ति 950 अरब डॉलर के पार पहुंच गई है.
+
+ये रिपोर्ट ऐसे समय में आई है जब दुनिया में आर्थिक गैरबराबरी को लेकर चिंता बढ़ रही है.
+
+जनवरी में अंतरराष्ट्रीय सहायता संगठन ऑक्सफ़ैम की एक रिपोर्ट में कहा गया कि "दुनिया के 12 सबसे अमीर अरबपतियों के पास मानवता के सबसे ग़रीब आधे हिस्से यानी 4 अरब से अधिक लोगों के मुक़ाबले अधिक संपत्ति है."
+
+### बढ़ रही है अरबपति महिलाओं की संख्या
+
+अमेरिका में सबसे ज़्यादा 1,009 अरबपति हैं. इसके बाद चीन में 562 अरबपति हैं.
+
+यूरोप में जर्मनी 193 अरबपतियों के साथ सूची में पहले स्थान पर बना हुआ है. वहीं, स्विट्जरलैंड ने ब्रिटेन को पीछे छोड़कर यूरोप में दूसरा स्थान हासिल कर लिया है.
+
+यूबीएस की रिपोर्ट के अनुसार, "जहां कई पीढ़ियों से अरबपति रहे परिवारों का वर्ग सबसे तेजी से बढ़ रहा है, वहीं अरबपतियों की कुल संपत्ति का दो-तिहाई से ज़्यादा हिस्सा खु़द अपनी मेहनत से अमीर बने लोगों के पास है."
+
+रिपोर्ट में यह भी कहा गया है कि अरबपतियों में महिलाओं की संख्या बढ़ रही है. पिछले एक साल में उनकी संपत्ति में लगभग 23% का इजाफ़ा हुआ है.
+
+रिपोर्ट के मुताबिक़, एशिया-प्रशांत क्षेत्र में महिला अरबपतियों की औसत संपत्ति में 2026 में पुरुष अरबपतियों की तुलना में ज़्यादा बढ़ोतरी हुई.
+
+महिलाओं की संपत्ति में सालाना आधार पर 9.3% की वृद्धि हुई, जबकि पुरुषों की संपत्ति में यह बढ़ोतरी 5.8% रही.
+
+इस साल आर्टिफिशियल इंटेलिजेंस (एआई) में आई तेज़ी और शेयर बाज़ार में बड़ी संख्या में कंपनियों के आईपीओ जारी करने दुनिया के कुछ सबसे अमीर लोगों की संपत्ति बढ़ी है.
+
+ब्लूमबर्ग अरबपतियों की सूची में शीर्ष पांच स्थानों पर टेक्नोलॉजी कंपनियों के प्रमुख हैं.
+
+दुनिया के सबसे अमीर व्यक्ति एलन मस्क की संपत्ति उनकी रॉकेट और एआई कंपनी स्पेसएक्स के शेयर बाज़ार में सूचीबद्ध होने के बाद बढ़ गई.
+
+आईपीओ के बाद मस्क की कुल संपत्ति कुछ समय के लिए 1 ट्रिलियन डॉलर से ज़्यादा हो गई थी.
+
+टेस्ला के मुख्य कार्यकारी अधिकारी मस्क की कुल संपत्ति फ़िलहाल लगभग 896 अरब डॉलर है.
+
+अमेजन के संस्थापक जेफ बेजोस, गूगल के लैरी पेज और सर्गेई ब्रिन और मेटा के प्रमुख मार्क ज़करबर्ग शीर्ष पांच अरबपतियों की सूची में शामिल हैं.
+
+### रिपोर्ट में भारत के बारे में क्या कहा गया
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+स्विस बैंक यूपीएस की रिपोर्ट में बताया गया है कि साल 2025 में भारत में अरबपतियों की संख्या 188 थी, जो इस साल बढ़कर 211 हो गई है. यानी इस सूची में 33 नए अरबपति शामिल हो गए हैं.
+
+सर्वाधिक अरबपतियों वाले देशों की सूची में अमेरिका, चीन, जर्मनी के साथ भारत भी शामिल हैं.
+
+रिपोर्ट के मुताबिक़, एशिया मूनशॉट निवेश (ऐसे निवेश जिनमें जोखिम अधिक होता है, लेकिन बड़े रिटर्न की संभावना भी रहती है) के मामले में सबसे ज़्यादा उत्साह दिखाने वाला क्षेत्र है.
+
+रिपोर्ट के लिए किए गए सर्वे के मुताबिक़ यहां 81% लोगों ने अपने निवेश का हिस्सा बढ़ाने की योजना बनाई है, जबकि क़रीब 10% इसे पहले के स्तर पर बनाए रखना चाहते हैं. वहीं, लगभग 10% लोग ऐसे हैं जिन्होंने अभी तक इस तरह के निवेश में पैसा नहीं लगाया है.
+
+इसी साल बिज़नेस मैग्ज़ीन फ़ोर्ब्स ने भारत के 100 अरबपति लोगों की सूची प्रकाशित की थी.
+
+इसमें अदानी ग्रुप के गौतम अदानी और उनका परिवार 112.7 अरब डॉलर की दौलत के साथ पहले नंबर पर है.
+
+इस सूची में दूसरे नंबर पर मुकेश अंबानी का नाम है, जिनकी संपत्ति 86.3 अरब डॉलर है.
+
+वहीं तीसरे नंबर पर सावित्री जिंदल और उनका परिवार है, जिनकी संपत्ति 39.8 अरब डॉलर बताई गई है.
+
+चौथे नंबर पर लक्ष्मी मित्तल को रखा गया है, जिनके पास 34.7 अरब डॉलर की संपत्ति है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqrlg4n67pr8o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 604,
+    title: `Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro - 9to5Google`,
+    slug: `galaxy-s27-prices-allegedly-leak-with-more-expensive-ultra-and-a-price-2026`,
+    original_title: `Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro - 9to5Google`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:30:56Z`,
+    updated_at: `2026-12-05T06:30:56Z`,
+    source_name: `9to5Google`,
+    source_url: `https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/`,
+    source_courtesy: `Source: 9to5Google`,
+    image_url: `/images/articles/galaxy-s27-prices-allegedly-leak-with-more-expensive-ultra-and-a-price-2026.webp`,
+    image_alt: `Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro - 9to5Google`,
+    image_courtesy: `Image: 9to5Google (External Source Attribution)`,
+    image_photographer: `9to5Google`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `In what will likely be a pattern throughout 2027, Samsung’s Galaxy S27 series appears to have some targeted price hikes in store, specifically on the Ultra.`,
+    content: `In what will likely be a pattern throughout 2027, Samsung’s Galaxy S27 series appears to have some targeted price hikes in store, specifically on the Ultra.
+
+Greek publication TechManiacs reports that the Galaxy S27 series, at least in Greece, will see some returning price tags as well as some higher prices.
+
+Both the Galaxy S27 and Galaxy S27+ (256GB) are apparently unchanged from the Galaxy S26’s current prices in Greece , starting at €1,149 and €1,399, respectively. Samsung’s base Galaxy S26 models already brought a price hike over their predecessors, with a further price hike in October . With this in mind, Galaxy S27 will likely start at $999 in the US, with S27+ at $1,199.
+
+It’s the Galaxy S27 Ultra that sees a higher price according to this report.
+
+At €1,650, Samsung would be charging €50 on top of the existing Galaxy S26 Ultra price in Greece which, again, is already on top of a price hike earlier this year. In the US, the same increase would push the starting price to around $1,450. Galaxy S27 Pro, meanwhile, would be €100 less at €1,550 and probably around $1,350 in the US.
+
+SamMobile does point out a flaw in the report, with a camera spec not aligning with other recent reports . As always, take early leaks with a grain of salt, but with price hikes of around $100 expected through 2027, it comes as absolutely no surprise that Samsung is considering further higher prices on its new models.
+
+If anything, this is a bit less than we would have guessed. What do you think of these alleged prices?
+
+Follow Ben: Twitter/X , Threads , Bluesky , and Instagram
+
+FTC: We use income earning auto affiliate links. More.
+
+Check out 9to5Google on YouTube for more news:
+
+Samsung is a technology conglomerate based out o…
+
+Ben is a Senior Editor for 9to5Google.
+
+Find him on Twitter @NexusBen. Send tips to schoon@9to5g.com or encrypted to benschoon@protonmail.com.
+
+---
+
+**Original Source:** [9to5Google](https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/)`,
+    title_en: `Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro - 9to5Google`,
+    summary_en: `In what will likely be a pattern throughout 2027, Samsung’s Galaxy S27 series appears to have some targeted price hikes in store, specifically on the Ultra.`,
+    content_en: `In what will likely be a pattern throughout 2027, Samsung’s Galaxy S27 series appears to have some targeted price hikes in store, specifically on the Ultra.
+
+Greek publication TechManiacs reports that the Galaxy S27 series, at least in Greece, will see some returning price tags as well as some higher prices.
+
+Both the Galaxy S27 and Galaxy S27+ (256GB) are apparently unchanged from the Galaxy S26’s current prices in Greece , starting at €1,149 and €1,399, respectively. Samsung’s base Galaxy S26 models already brought a price hike over their predecessors, with a further price hike in October . With this in mind, Galaxy S27 will likely start at $999 in the US, with S27+ at $1,199.
+
+It’s the Galaxy S27 Ultra that sees a higher price according to this report.
+
+At €1,650, Samsung would be charging €50 on top of the existing Galaxy S26 Ultra price in Greece which, again, is already on top of a price hike earlier this year. In the US, the same increase would push the starting price to around $1,450. Galaxy S27 Pro, meanwhile, would be €100 less at €1,550 and probably around $1,350 in the US.
+
+SamMobile does point out a flaw in the report, with a camera spec not aligning with other recent reports . As always, take early leaks with a grain of salt, but with price hikes of around $100 expected through 2027, it comes as absolutely no surprise that Samsung is considering further higher prices on its new models.
+
+If anything, this is a bit less than we would have guessed. What do you think of these alleged prices?
+
+Follow Ben: Twitter/X , Threads , Bluesky , and Instagram
+
+FTC: We use income earning auto affiliate links. More.
+
+Check out 9to5Google on YouTube for more news:
+
+Samsung is a technology conglomerate based out o…
+
+Ben is a Senior Editor for 9to5Google.
+
+Find him on Twitter @NexusBen. Send tips to schoon@9to5g.com or encrypted to benschoon@protonmail.com.
+
+---
+
+**Original Source:** [9to5Google](https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to 9to5Google.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro - 9to5Google.`,
+    primary_source: `9to5Google`,
+  },
+  {
+    id: 605,
+    title: `Strait of Hormuz’s new danger zone: Why Oman’s Musandam has become a flashpoint in Iran’s war on shipping - Gulf News`,
+    slug: `strait-of-hormuzs-new-danger-zone-why-omans-musandam-has-become-a-flas-2026`,
+    original_title: `Strait of Hormuz’s new danger zone: Why Oman’s Musandam has become a flashpoint in Iran’s war on shipping - Gulf News`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:31:00Z`,
+    updated_at: `2026-12-05T06:31:00Z`,
+    source_name: `Gulf News`,
+    source_url: `https://gulfnews.com/world/mena/strait-of-hormuzs-new-danger-zone-why-omans-musandam-has-become-a-flashpoint-in-irans-war-on-shipping-1.500771863`,
+    source_courtesy: `Source: Gulf News`,
+    image_url: `/images/articles/strait-of-hormuzs-new-danger-zone-why-omans-musandam-has-become-a-flas-2026.jpg`,
+    image_alt: `Strait of Hormuz’s new danger zone: Why Oman’s Musandam has become a flashpoint in Iran’s war on shipping - Gulf News`,
+    image_courtesy: `Image: Gulf News (External Source Attribution)`,
+    image_photographer: `Gulf News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Dubai: A picturesque stretch of coastline in northern Oman, better known for its dramatic mountains, secluded coves and centuries-old maritime trading traditions, has emerged as a major flashpoint in the escalating battle for control of the`,
+    content: `Dubai: A picturesque stretch of coastline in northern Oman, better known for its dramatic mountains, secluded coves and centuries-old maritime trading traditions, has emerged as a major flashpoint in the escalating battle for control of the Strait of Hormuz.A sharp increase in attacks on commercial vessels near Oman's Musandam Peninsula is raising fresh concerns over the safety of one of the world's most important energy corridors, despite months of US naval operations to protect international shipping.An investigation published by Reuters on Friday identified a concentration of maritime attacks in waters near Khasab, highlighting the changing nature of the confrontation between Washington and Tehran.The findings suggest that the challenge facing the US Navy increasingly extends beyond conventional military threats to the complexities of protecting commercial vessels in a busy maritime environment.The developments come as Iran intensifies its warnings that it will break the US naval blockade of its ports, which has severely restricted its oil exports and placed mounting pressure on its economy..Iran attacks on Gulf shipping hit highest levels since conflict began: Why Strait of Hormuz is on alert.
+
+Why Musandam mattersSeparated from mainland Oman by the UAE, the Musandam Peninsula occupies a strategically important position at the southern edge of the Strait of Hormuz.Across the water lies Iran, which controls the northern coastline of the strait.According to the International Energy Agency (IEA), around 20 million barrels of oil and petroleum products passed through Hormuz daily in 2025, accounting for approximately a quarter of global seaborne oil trade.
+
+The agency estimates that alternative pipelines through Saudi Arabia and the UAE could accommodate only a fraction of those volumes.The US Energy Information Administration (EIA) estimates that 89 per cent of crude oil and condensate transported through Hormuz in the first half of 2025 was destined for Asian markets, underscoring the potentially far-reaching consequences of prolonged disruption.The waterway is also particularly critical to Qatar's liquefied natural gas exports.Musandam's proximity to international shipping routes has consequently placed its surrounding waters at the centre of a confrontation in which neither Oman nor its population is a direct participant..Hormuz attacks rise as Iran steps up pressure on shipping, UKMTO warns.
+
+A growing challenge for the US NavyThe latest attacks underline the difficulty of maintaining maritime security even with advanced surveillance systems, naval escorts and sophisticated military equipment.Protecting commercial shipping requires more than establishing naval superiority.
+
+It also involves monitoring civilian maritime traffic, identifying potential threats and ensuring that merchant vessels can continue operating without unacceptable risks to their crews.Reuters reported that the US Navy-led Joint Maritime Information Center considers further attacks in the area likely.The distinction between military control and commercial confidence is becoming increasingly important.A shipping corridor may remain operational, but repeated security incidents can discourage shipowners from using it, increase insurance premiums and force companies to reconsider sailing schedules.Even a limited number of successful attacks can therefore have economic consequences extending well beyond the vessels directly affected..Why is Iran stepping up tanker attacks amid peace talks?
+
+The high-risk strategy behind the Hormuz escalation. Iran claims fresh tanker incidentsIn a further sign of mounting tensions, Iran's Islamic Revolutionary Guard Corps (IRGC) navy claimed on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night.Iranian state television reported that explosions and fires had prevented the vessels from continuing their journeys.The Iranian claims have not been independently verified.They nevertheless come amid increasingly confrontational statements from Tehran over the US blockade and growing uncertainty surrounding efforts to reach a negotiated settlement..Hormuz showdown?
+
+Cash-strapped Iran readies 14 tankers to break US blockade. What happens if they try?. Oman's delicate positionFor Oman, the escalation presents a particularly sensitive challenge.The Sultanate has traditionally maintained constructive relations with both Iran and Western powers, establishing itself as an important diplomatic intermediary in regional disputes.Its role in facilitating communication between Washington and Tehran has been particularly significant during periods when direct engagement between the two countries has been difficult.The growing concentration of maritime incidents near its coastline adds another dimension to the crisis, bringing the consequences of the confrontation closer to Omani communities and territorial interests.The location of attacks near Oman should not, however, be interpreted as evidence of Omani involvement in the hostilities..Strait of Hormuz crisis: Nearly 500 vessels face disruption amid new tanker attack.
+
+Global energy supplies at riskThe consequences are already being felt across international energy markets.Reuters reported on Wednesday that Gulf oil exports declined in November as attacks on shipping remained close to record levels.Prolonged insecurity could increase freight costs, disrupt delivery schedules and add further pressure to energy-importing economies.The wider question facing Washington is whether it can translate its military presence into lasting confidence among commercial shipping operators.For Tehran, meanwhile, the continuing insecurity surrounding Hormuz provides leverage in its confrontation with the United States.As attacks increasingly threaten waters off Musandam, the battle over Hormuz is becoming as much a contest over commercial confidence and economic endurance as it is over military power.
+
+---
+
+**Original Source:** [Gulf News](https://gulfnews.com/world/mena/strait-of-hormuzs-new-danger-zone-why-omans-musandam-has-become-a-flashpoint-in-irans-war-on-shipping-1.500771863)`,
+    title_en: `Strait of Hormuz’s new danger zone: Why Oman’s Musandam has become a flashpoint in Iran’s war on shipping - Gulf News`,
+    summary_en: `Dubai: A picturesque stretch of coastline in northern Oman, better known for its dramatic mountains, secluded coves and centuries-old maritime trading traditions, has emerged as a major flashpoint in the escalating battle for control of the`,
+    content_en: `Dubai: A picturesque stretch of coastline in northern Oman, better known for its dramatic mountains, secluded coves and centuries-old maritime trading traditions, has emerged as a major flashpoint in the escalating battle for control of the Strait of Hormuz.A sharp increase in attacks on commercial vessels near Oman's Musandam Peninsula is raising fresh concerns over the safety of one of the world's most important energy corridors, despite months of US naval operations to protect international shipping.An investigation published by Reuters on Friday identified a concentration of maritime attacks in waters near Khasab, highlighting the changing nature of the confrontation between Washington and Tehran.The findings suggest that the challenge facing the US Navy increasingly extends beyond conventional military threats to the complexities of protecting commercial vessels in a busy maritime environment.The developments come as Iran intensifies its warnings that it will break the US naval blockade of its ports, which has severely restricted its oil exports and placed mounting pressure on its economy..Iran attacks on Gulf shipping hit highest levels since conflict began: Why Strait of Hormuz is on alert.
+
+Why Musandam mattersSeparated from mainland Oman by the UAE, the Musandam Peninsula occupies a strategically important position at the southern edge of the Strait of Hormuz.Across the water lies Iran, which controls the northern coastline of the strait.According to the International Energy Agency (IEA), around 20 million barrels of oil and petroleum products passed through Hormuz daily in 2025, accounting for approximately a quarter of global seaborne oil trade.
+
+The agency estimates that alternative pipelines through Saudi Arabia and the UAE could accommodate only a fraction of those volumes.The US Energy Information Administration (EIA) estimates that 89 per cent of crude oil and condensate transported through Hormuz in the first half of 2025 was destined for Asian markets, underscoring the potentially far-reaching consequences of prolonged disruption.The waterway is also particularly critical to Qatar's liquefied natural gas exports.Musandam's proximity to international shipping routes has consequently placed its surrounding waters at the centre of a confrontation in which neither Oman nor its population is a direct participant..Hormuz attacks rise as Iran steps up pressure on shipping, UKMTO warns.
+
+A growing challenge for the US NavyThe latest attacks underline the difficulty of maintaining maritime security even with advanced surveillance systems, naval escorts and sophisticated military equipment.Protecting commercial shipping requires more than establishing naval superiority.
+
+It also involves monitoring civilian maritime traffic, identifying potential threats and ensuring that merchant vessels can continue operating without unacceptable risks to their crews.Reuters reported that the US Navy-led Joint Maritime Information Center considers further attacks in the area likely.The distinction between military control and commercial confidence is becoming increasingly important.A shipping corridor may remain operational, but repeated security incidents can discourage shipowners from using it, increase insurance premiums and force companies to reconsider sailing schedules.Even a limited number of successful attacks can therefore have economic consequences extending well beyond the vessels directly affected..Why is Iran stepping up tanker attacks amid peace talks?
+
+The high-risk strategy behind the Hormuz escalation. Iran claims fresh tanker incidentsIn a further sign of mounting tensions, Iran's Islamic Revolutionary Guard Corps (IRGC) navy claimed on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night.Iranian state television reported that explosions and fires had prevented the vessels from continuing their journeys.The Iranian claims have not been independently verified.They nevertheless come amid increasingly confrontational statements from Tehran over the US blockade and growing uncertainty surrounding efforts to reach a negotiated settlement..Hormuz showdown?
+
+Cash-strapped Iran readies 14 tankers to break US blockade. What happens if they try?. Oman's delicate positionFor Oman, the escalation presents a particularly sensitive challenge.The Sultanate has traditionally maintained constructive relations with both Iran and Western powers, establishing itself as an important diplomatic intermediary in regional disputes.Its role in facilitating communication between Washington and Tehran has been particularly significant during periods when direct engagement between the two countries has been difficult.The growing concentration of maritime incidents near its coastline adds another dimension to the crisis, bringing the consequences of the confrontation closer to Omani communities and territorial interests.The location of attacks near Oman should not, however, be interpreted as evidence of Omani involvement in the hostilities..Strait of Hormuz crisis: Nearly 500 vessels face disruption amid new tanker attack.
+
+Global energy supplies at riskThe consequences are already being felt across international energy markets.Reuters reported on Wednesday that Gulf oil exports declined in November as attacks on shipping remained close to record levels.Prolonged insecurity could increase freight costs, disrupt delivery schedules and add further pressure to energy-importing economies.The wider question facing Washington is whether it can translate its military presence into lasting confidence among commercial shipping operators.For Tehran, meanwhile, the continuing insecurity surrounding Hormuz provides leverage in its confrontation with the United States.As attacks increasingly threaten waters off Musandam, the battle over Hormuz is becoming as much a contest over commercial confidence and economic endurance as it is over military power.
+
+---
+
+**Original Source:** [Gulf News](https://gulfnews.com/world/mena/strait-of-hormuzs-new-danger-zone-why-omans-musandam-has-become-a-flashpoint-in-irans-war-on-shipping-1.500771863)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Gulf News.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Strait of Hormuz’s new danger zone: Why Oman’s Musandam has become a flashpoint in Iran’s war on shipping - Gulf News.`,
+    primary_source: `Gulf News`,
+  },
+  {
+    id: 606,
+    title: `Hit below the belt': Kapil Dev 'deeply pained' by Gautam Gambhir's remarks`,
+    slug: `hit-below-the-belt-kapil-dev-deeply-pained-by-gautam-gambhirs-remarks-2026`,
+    original_title: `Hit below the belt': Kapil Dev 'deeply pained' by Gautam Gambhir's remarks`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:31:03Z`,
+    updated_at: `2026-12-05T06:31:03Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/sports/cricket/news/hit-below-the-belt-kapil-dev-deeply-pained-by-gautam-gambhirs-remarks/articleshow/136471498.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/hit-below-the-belt-kapil-dev-deeply-pained-by-gautam-gambhirs-remarks-2026.jpg`,
+    image_alt: `Hit below the belt': Kapil Dev 'deeply pained' by Gautam Gambhir's remarks`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `World Cup-winning former India captain Kapil Dev has strongly criticised Gautam Gambhir over his recent remarks targeting former cricketers and commentators, saying the India head coach's comments were ill-advised and amounted to personal a`,
+    content: `World Cup-winning former India captain Kapil Dev has strongly criticised Gautam Gambhir over his recent remarks targeting former cricketers and commentators, saying the India head coach's comments were ill-advised and amounted to personal attacks on some of the biggest names in Indian cricket.Kapil said he was "deeply pained" by Gambhir's criticism of Sunil Gavaskar, Ravi Shastri and Harsha Bhogle, adding that the coach must learn to take criticism in his stride when the team fails to deliver.
+
+He also accused Gambhir of subjecting Gavaskar to "public humiliation" through his NRI jibe.Kapil acknowledged Gambhir's contributions as a player but said his conduct as head coach needed to be more measured."I am pained by the controversial comments from India coach Gautam Gambhir, who used harsh language against Sunil Gavaskar, Ravi Shastri, and Harsha Bhogle during a press conference.
+
+His choice of words was a personal attack on these gentlemen who have served Indian cricket with distinction," Kapil was quoted as saying by PTI.The former India captain said Gambhir's remarks were unbecoming of someone holding such a prominent position in Indian cricket, particularly when directed at veterans who have made significant contributions to the game."It does not speak well for the reputation of Indian cricket when an icon like Gavaskar is being publicly humiliated by a fellow cricketer.
+
+What Gautam has done is insult greats like Gavaskar and Shastri too with his ill-advised criticism," he said.Kapil's comments come days after Gambhir launched a sharp response to criticism from former players and commentators over India's team selections during the recent two-Test series against New Zealand, which ended in a 0-0 draw.
+
+The exclusion of experienced pacer Mohammed Siraj from both matches was among the decisions that came under scrutiny.During a press conference in Christchurch, Gambhir questioned the relevance of outside opinions and took a swipe at commentators without naming them."...who are these commentators?
+
+Those who maintain NRI status for the last 30 years. They don't have any value in our dressing room. Some commentators who have never ever held a bat, we don't need to think about them," he had said earlier this week.Although Gambhir did not name anyone, his remarks were widely seen as being directed at Gavaskar, Shastri and Bhogle.
+
+Gavaskar and Bhogle chose not to respond, while Shastri took to social media to mock Gambhir's repeated references to India being a "team in transition" to explain disappointing Test results.Kapil said there was no justification for Gambhir's comments, particularly his references to Gavaskar and Shastri as NRIs and his suggestion that Bhogle had never held a bat."There is no justification for what Gambhir said, referring to Gavaskar and Shastri as NRIs and Bhogle as someone who has not held a bat," Kapil said.He also stressed that criticism was part of the job and that the head coach should be prepared to accept it, just as he welcomed praise when things went well."Let us accept the fact that you have to learn to absorb criticism when you falter, just as you rejoice when the experts praise you."Gavaskar and Shastri have always backed the team, and most of their criticism has been well-intentioned.
+
+Sadly, Gambhir's comments were out of place and hit below the belt. That, to me, is simply not cricket," he added.Get the latest Sports News and Live updates. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/hit-below-the-belt-kapil-dev-deeply-pained-by-gautam-gambhirs-remarks/articleshow/136471498.cms)`,
+    title_en: `Hit below the belt': Kapil Dev 'deeply pained' by Gautam Gambhir's remarks`,
+    summary_en: `World Cup-winning former India captain Kapil Dev has strongly criticised Gautam Gambhir over his recent remarks targeting former cricketers and commentators, saying the India head coach's comments were ill-advised and amounted to personal a`,
+    content_en: `World Cup-winning former India captain Kapil Dev has strongly criticised Gautam Gambhir over his recent remarks targeting former cricketers and commentators, saying the India head coach's comments were ill-advised and amounted to personal attacks on some of the biggest names in Indian cricket.Kapil said he was "deeply pained" by Gambhir's criticism of Sunil Gavaskar, Ravi Shastri and Harsha Bhogle, adding that the coach must learn to take criticism in his stride when the team fails to deliver.
+
+He also accused Gambhir of subjecting Gavaskar to "public humiliation" through his NRI jibe.Kapil acknowledged Gambhir's contributions as a player but said his conduct as head coach needed to be more measured."I am pained by the controversial comments from India coach Gautam Gambhir, who used harsh language against Sunil Gavaskar, Ravi Shastri, and Harsha Bhogle during a press conference.
+
+His choice of words was a personal attack on these gentlemen who have served Indian cricket with distinction," Kapil was quoted as saying by PTI.The former India captain said Gambhir's remarks were unbecoming of someone holding such a prominent position in Indian cricket, particularly when directed at veterans who have made significant contributions to the game."It does not speak well for the reputation of Indian cricket when an icon like Gavaskar is being publicly humiliated by a fellow cricketer.
+
+What Gautam has done is insult greats like Gavaskar and Shastri too with his ill-advised criticism," he said.Kapil's comments come days after Gambhir launched a sharp response to criticism from former players and commentators over India's team selections during the recent two-Test series against New Zealand, which ended in a 0-0 draw.
+
+The exclusion of experienced pacer Mohammed Siraj from both matches was among the decisions that came under scrutiny.During a press conference in Christchurch, Gambhir questioned the relevance of outside opinions and took a swipe at commentators without naming them."...who are these commentators?
+
+Those who maintain NRI status for the last 30 years. They don't have any value in our dressing room. Some commentators who have never ever held a bat, we don't need to think about them," he had said earlier this week.Although Gambhir did not name anyone, his remarks were widely seen as being directed at Gavaskar, Shastri and Bhogle.
+
+Gavaskar and Bhogle chose not to respond, while Shastri took to social media to mock Gambhir's repeated references to India being a "team in transition" to explain disappointing Test results.Kapil said there was no justification for Gambhir's comments, particularly his references to Gavaskar and Shastri as NRIs and his suggestion that Bhogle had never held a bat."There is no justification for what Gambhir said, referring to Gavaskar and Shastri as NRIs and Bhogle as someone who has not held a bat," Kapil said.He also stressed that criticism was part of the job and that the head coach should be prepared to accept it, just as he welcomed praise when things went well."Let us accept the fact that you have to learn to absorb criticism when you falter, just as you rejoice when the experts praise you."Gavaskar and Shastri have always backed the team, and most of their criticism has been well-intentioned.
+
+Sadly, Gambhir's comments were out of place and hit below the belt. That, to me, is simply not cricket," he added.Get the latest Sports News and Live updates. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/hit-below-the-belt-kapil-dev-deeply-pained-by-gautam-gambhirs-remarks/articleshow/136471498.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Hit below the belt': Kapil Dev 'deeply pained' by Gautam Gambhir's remarks.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 607,
+    title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    slug: `sports-breaking-report-15153-607-2026`,
+    original_title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:31:04Z`,
+    updated_at: `2026-12-05T06:31:04Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqglr89jlzg1o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-15153-607-2026.jpg`,
+    image_alt: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    summary_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 608,
+    title: `Sunidhi Chauhan backs Diljit Dosanjh amid alcohol song restrictions: 'If there is some law for that, then`,
+    slug: `sunidhi-chauhan-backs-diljit-dosanjh-amid-alcohol-song-restrictions-if-2026`,
+    original_title: `Sunidhi Chauhan backs Diljit Dosanjh amid alcohol song restrictions: 'If there is some law for that, then`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:31:09Z`,
+    updated_at: `2026-12-05T06:31:09Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sunidhi-chauhan-backs-diljit-dosanjh-amid-alcohol-song-restrictions-if-there-is-some-law-for-that-then-it-should-be-equally-applicable-to-everyone/articleshow/136455198.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/sunidhi-chauhan-backs-diljit-dosanjh-amid-alcohol-song-restrictions-if-2026.jpg`,
+    image_alt: `Sunidhi Chauhan backs Diljit Dosanjh amid alcohol song restrictions: 'If there is some law for that, then`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Diljit Dosanjh has been facing restrictions on performing songs featuring references to alcohol during his ongoing Aura India Tour. Several city authorities have reportedly raised objections to such lyrics, prompting the singer to question `,
+    content: `Diljit Dosanjh has been facing restrictions on performing songs featuring references to alcohol during his ongoing Aura India Tour. Several city authorities have reportedly raised objections to such lyrics, prompting the singer to question the difference in how Indian and international artistes are treated.
+
+Diljit had earlier pointed out that international performers such as Coldplay do not face similar objections. Now, singer Sunidhi Chauhan has also weighed in on the controversy, supporting his argument and saying that the same rules should apply to everyone.Speaking to NDTV, Sunidhi, who is set to perform with the Budapest Scoring Orchestra at Mumbai's NSCI Dome on December 5, 2026, said her own songs and stage performances do not feature such content.
+
+However, she acknowledged that certain lyrics can sometimes be considered inappropriate and artistes find ways to address such concerns.She said, “I don’t think I have to work on that that much. None of my songs or my conduct on stage speak of that. There are times when certain songs or words people say are probably not appropriate, but we find a way around it because these songs are liked by the same people."Sunidhi also questioned why restrictions should differ depending on whether the performer is Indian or international.
+
+Emphasising that regulations must be consistent, she added, “If there is some law for that, then it should be equally applicable to everyone; it just can’t be for Indian shows. International shows are doing it, and no one is objecting of there. I don’t get into all that; I keep it to the music, and if at all we try to find a way around it, and so far we have been doing alright."What Diljit Dosanjh said about restrictions on his songsDiljit had addressed the issue during his Ahmedabad concert on Saturday, November 21, as part of his Aura India Tour.
+
+Questioning the alleged double standards in the treatment of Indian and international performers, he cited Coldplay's song ‘Hymn for the Weekend’, which features the lyrics ‘I’m feeling drunk and high’.He said, “Lekin ek baat main kahun aapse, jab Coldplay ka band gaata hai, wo gaata hai ‘I’m feeling drunk and high’, tab toh kisi ko dikkat nahi hoti.
+
+Agar Coldplay yahan pe aake gaate hain, ‘I’m feeling drunk and high’, toh kisi ko problem nahi hai. Diljit gaayega toh problem hai. Ye double standards kyun hai?"(But let me tell you something. When Coldplay sings, ‘I’m feeling drunk and high’, nobody has a problem. When Coldplay comes here and sings those lyrics, nobody has an issue.
+
+But when Diljit sings, there’s a problem. Why these double standards?)The singer also responded to suggestions that he was an outsider, pointing out that he was born in India and questioning why Indian artistes were being treated differently from performers visiting the country.“Koi bahar se kalakaar aake gaayega, uski dikkat nahi hai.
+
+Diljit se dikkat hai. Mere ko kehte hain tu bahar se aaya hai. Aur mera janam toh yahin hua hai, main Honolulu thodi paida hua hoon (An artist comes from abroad, and nobody has a problem, but they have a problem with Diljit. They tell me that I have come from outside. But I was born here, I wasn’t born in Honolulu)."Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sunidhi-chauhan-backs-diljit-dosanjh-amid-alcohol-song-restrictions-if-there-is-some-law-for-that-then-it-should-be-equally-applicable-to-everyone/articleshow/136455198.cms)`,
+    title_en: `Sunidhi Chauhan backs Diljit Dosanjh amid alcohol song restrictions: 'If there is some law for that, then`,
+    summary_en: `Diljit Dosanjh has been facing restrictions on performing songs featuring references to alcohol during his ongoing Aura India Tour. Several city authorities have reportedly raised objections to such lyrics, prompting the singer to question `,
+    content_en: `Diljit Dosanjh has been facing restrictions on performing songs featuring references to alcohol during his ongoing Aura India Tour. Several city authorities have reportedly raised objections to such lyrics, prompting the singer to question the difference in how Indian and international artistes are treated.
+
+Diljit had earlier pointed out that international performers such as Coldplay do not face similar objections. Now, singer Sunidhi Chauhan has also weighed in on the controversy, supporting his argument and saying that the same rules should apply to everyone.Speaking to NDTV, Sunidhi, who is set to perform with the Budapest Scoring Orchestra at Mumbai's NSCI Dome on December 5, 2026, said her own songs and stage performances do not feature such content.
+
+However, she acknowledged that certain lyrics can sometimes be considered inappropriate and artistes find ways to address such concerns.She said, “I don’t think I have to work on that that much. None of my songs or my conduct on stage speak of that. There are times when certain songs or words people say are probably not appropriate, but we find a way around it because these songs are liked by the same people."Sunidhi also questioned why restrictions should differ depending on whether the performer is Indian or international.
+
+Emphasising that regulations must be consistent, she added, “If there is some law for that, then it should be equally applicable to everyone; it just can’t be for Indian shows. International shows are doing it, and no one is objecting of there. I don’t get into all that; I keep it to the music, and if at all we try to find a way around it, and so far we have been doing alright."What Diljit Dosanjh said about restrictions on his songsDiljit had addressed the issue during his Ahmedabad concert on Saturday, November 21, as part of his Aura India Tour.
+
+Questioning the alleged double standards in the treatment of Indian and international performers, he cited Coldplay's song ‘Hymn for the Weekend’, which features the lyrics ‘I’m feeling drunk and high’.He said, “Lekin ek baat main kahun aapse, jab Coldplay ka band gaata hai, wo gaata hai ‘I’m feeling drunk and high’, tab toh kisi ko dikkat nahi hoti.
+
+Agar Coldplay yahan pe aake gaate hain, ‘I’m feeling drunk and high’, toh kisi ko problem nahi hai. Diljit gaayega toh problem hai. Ye double standards kyun hai?"(But let me tell you something. When Coldplay sings, ‘I’m feeling drunk and high’, nobody has a problem. When Coldplay comes here and sings those lyrics, nobody has an issue.
+
+But when Diljit sings, there’s a problem. Why these double standards?)The singer also responded to suggestions that he was an outsider, pointing out that he was born in India and questioning why Indian artistes were being treated differently from performers visiting the country.“Koi bahar se kalakaar aake gaayega, uski dikkat nahi hai.
+
+Diljit se dikkat hai. Mere ko kehte hain tu bahar se aaya hai. Aur mera janam toh yahin hua hai, main Honolulu thodi paida hua hoon (An artist comes from abroad, and nobody has a problem, but they have a problem with Diljit. They tell me that I have come from outside. But I was born here, I wasn’t born in Honolulu)."Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sunidhi-chauhan-backs-diljit-dosanjh-amid-alcohol-song-restrictions-if-there-is-some-law-for-that-then-it-should-be-equally-applicable-to-everyone/articleshow/136455198.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Sunidhi Chauhan backs Diljit Dosanjh amid alcohol song restrictions: 'If there is some law for that, then.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 609,
+    title: `धर्म की बंदिशें तोड़ बनी मुस्लिम कोरियोग्राफर की दुल्हन, अब पति संग जंगल में रोमांटिक हुई एक्ट्रेस - AajTak`,
+    slug: `entertainment-breaking-report-99483-609-2026`,
+    original_title: `धर्म की बंदिशें तोड़ बनी मुस्लिम कोरियोग्राफर की दुल्हन, अब पति संग जंगल में रोमांटिक हुई एक्ट्रेस - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T06:31:15Z`,
+    updated_at: `2026-12-05T06:31:15Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/photo/choreographer-mudassar-khan-riya-3rd-year-marriage-anniversary-hindu-muslim-interfaith-wedding-controversy-love-jihaad-tmovf-2712390-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b105189a25b5-choreographer-mudassar-khan-hindu-muslim-interfaith-marraige-021240422.jpg`,
+    image_alt: `धर्म की बंदिशें तोड़ बनी मुस्लिम कोरियोग्राफर की दुल्हन, अब पति संग जंगल में रोमांटिक हुई एक्ट्रेस - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `सलमान की फिल्मों के गानों को कोरियोग्राफ करने वाले और 'डांस इंडिया डांस' रियलिटी शो के जज रह चुके मुदस्सर खान की शादी को 3 साल हो गए हैं. हाल ही में तीसरी वेडिंग एनिवर्सरी पर मुदस्सर पत्नी रिया किशनचंदानी संग रोमांटिक होते नजर आए.`,
+    content: `सलमान की फिल्मों के गानों को कोरियोग्राफ करने वाले और 'डांस इंडिया डांस' रियलिटी शो के जज रह चुके मुदस्सर खान की शादी को 3 साल हो गए हैं. हाल ही में तीसरी वेडिंग एनिवर्सरी पर मुदस्सर पत्नी रिया किशनचंदानी संग रोमांटिक होते नजर आए.
+
+मुदस्सर ने 3 दिसंबर साल 2023 को दूसरे धर्म की रिया किशनचंदानी संग शादी करके हर किसी को चौंका दिया था. मुदस्सर मुस्लिम परिवार से हैं, जबकि रिया हिंदू धर्म को मानती हैं.
+
+लेकिन उन्होंने धर्म की दीवार तोड़कर एक दूसरे को अपना हमसफर चुना. उनकी शादी को लव-जिहाद भी बोला गया था. दोनों को काफी ट्रोलिंग भी झेलनी पड़ी थी. लेकिन उनके लिए अलग-अलग धर्म से होना मायने नहीं रखता. वो साथ में काफी खुश हैं.
+
+रिया और मुदस्सर ने अब बीते दिनों रोमांटिक अंदाज में शादी की तीसरी सालगिरह का जश्न मनाया. कपल ने एक दूसरे के लिए रोमांटिक पोस्ट शेयर की है, जो सोशल मीडिया पर छाई हुई है.
+
+रिया किशनचंदानी ने पति मुदस्सर संग कई रोमांटिक फोटोज साझा की. वो पति संग जंगल में डेट नाइट एन्जॉय करती हुई नजर आईं.
+
+एक दूसरी तस्वीर में रिया जंगल में पति संग रोमांटिक होती हुई देखी जा सकती हैं. कपल एक दूजे की बांहों में बांहे डाले हुए नजर आया.
+
+कोरियोग्राफर मुदस्सर खान ने भी पत्नी रिया संग कई रोमांटिक तस्वीरें शेयर की हैं. उन्होंने पत्नी के लिए प्यार भरा कैप्शन भी लिखा है.
+
+मुदस्सर लिखते हैं- मेरी दुनिया को तीसरी सालगिरह मुबारक. हर सुख-दुख में साथ निभाने, चुनने और प्यार करने का शुक्रिया. अल्लाह हमारे रिश्ते को हमेशा मजबूत बनाए रखे.
+
+मुदस्सर और रिया की रोमांटिक और प्यार भरी केमिस्ट्री को फैंस काफी पसंद कर रहे हैं. फैंस उन्हें बेस्ट कपल बता रहे हैं. वैसे आपकी क्या राय है?
+
+(All Photos: Instagram @riya_kishanchandani @beingmudassarkhan)
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/photo/choreographer-mudassar-khan-riya-3rd-year-marriage-anniversary-hindu-muslim-interfaith-wedding-controversy-love-jihaad-tmovf-2712390-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `धर्म की बंदिशें तोड़ बनी मुस्लिम कोरियोग्राफर की दुल्हन, अब पति संग जंगल में रोमांटिक हुई एक्ट्रेस - AajTak`,
+    summary_hi: `सलमान की फिल्मों के गानों को कोरियोग्राफ करने वाले और 'डांस इंडिया डांस' रियलिटी शो के जज रह चुके मुदस्सर खान की शादी को 3 साल हो गए हैं. हाल ही में तीसरी वेडिंग एनिवर्सरी पर मुदस्सर पत्नी रिया किशनचंदानी संग रोमांटिक होते नजर आए.`,
+    content_hi: `सलमान की फिल्मों के गानों को कोरियोग्राफ करने वाले और 'डांस इंडिया डांस' रियलिटी शो के जज रह चुके मुदस्सर खान की शादी को 3 साल हो गए हैं. हाल ही में तीसरी वेडिंग एनिवर्सरी पर मुदस्सर पत्नी रिया किशनचंदानी संग रोमांटिक होते नजर आए.
+
+मुदस्सर ने 3 दिसंबर साल 2023 को दूसरे धर्म की रिया किशनचंदानी संग शादी करके हर किसी को चौंका दिया था. मुदस्सर मुस्लिम परिवार से हैं, जबकि रिया हिंदू धर्म को मानती हैं.
+
+लेकिन उन्होंने धर्म की दीवार तोड़कर एक दूसरे को अपना हमसफर चुना. उनकी शादी को लव-जिहाद भी बोला गया था. दोनों को काफी ट्रोलिंग भी झेलनी पड़ी थी. लेकिन उनके लिए अलग-अलग धर्म से होना मायने नहीं रखता. वो साथ में काफी खुश हैं.
+
+रिया और मुदस्सर ने अब बीते दिनों रोमांटिक अंदाज में शादी की तीसरी सालगिरह का जश्न मनाया. कपल ने एक दूसरे के लिए रोमांटिक पोस्ट शेयर की है, जो सोशल मीडिया पर छाई हुई है.
+
+रिया किशनचंदानी ने पति मुदस्सर संग कई रोमांटिक फोटोज साझा की. वो पति संग जंगल में डेट नाइट एन्जॉय करती हुई नजर आईं.
+
+एक दूसरी तस्वीर में रिया जंगल में पति संग रोमांटिक होती हुई देखी जा सकती हैं. कपल एक दूजे की बांहों में बांहे डाले हुए नजर आया.
+
+कोरियोग्राफर मुदस्सर खान ने भी पत्नी रिया संग कई रोमांटिक तस्वीरें शेयर की हैं. उन्होंने पत्नी के लिए प्यार भरा कैप्शन भी लिखा है.
+
+मुदस्सर लिखते हैं- मेरी दुनिया को तीसरी सालगिरह मुबारक. हर सुख-दुख में साथ निभाने, चुनने और प्यार करने का शुक्रिया. अल्लाह हमारे रिश्ते को हमेशा मजबूत बनाए रखे.
+
+मुदस्सर और रिया की रोमांटिक और प्यार भरी केमिस्ट्री को फैंस काफी पसंद कर रहे हैं. फैंस उन्हें बेस्ट कपल बता रहे हैं. वैसे आपकी क्या राय है?
+
+(All Photos: Instagram @riya_kishanchandani @beingmudassarkhan)
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/photo/choreographer-mudassar-khan-riya-3rd-year-marriage-anniversary-hindu-muslim-interfaith-wedding-controversy-love-jihaad-tmovf-2712390-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक धर्म की बंदिशें तोड़ बनी मुस्लिम कोरियोग्राफर की दुल्हन, अब पति संग जंगल में रोमांटिक हुई एक्ट्रेस - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+{
     id: 596,
     title: `Eyes on changing MCG pitch as Chandrasinghe grafts century`,
     slug: `eyes-on-changing-mcg-pitch-as-chandrasinghe-grafts-century-2026`,
