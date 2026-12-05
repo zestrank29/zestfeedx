@@ -60,7 +60,1703 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 646,
+    title: `Australia's selections for New Zealand make sense, but not all have done`,
+    slug: `australias-selections-for-new-zealand-make-sense-but-not-all-have-2026`,
+    original_title: `Australia's selections for New Zealand make sense, but not all have done`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:51Z`,
+    updated_at: `2026-12-05T14:37:51Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565630.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Australia's selections for New Zealand make sense, but not all have done`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Corey Rocchiccioli and Jack Clayton are backed by weight of numbers, but some other recent decisions have raised eyebrows`,
+    content: `Corey Rocchiccioli and Jack Clayton are backed by weight of numbers, but some other recent decisions have raised eyebrows
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565630.html?ex_cid=OTC-RSS)`,
+    title_en: `Australia's selections for New Zealand make sense, but not all have done`,
+    summary_en: `Corey Rocchiccioli and Jack Clayton are backed by weight of numbers, but some other recent decisions have raised eyebrows`,
+    content_en: `Corey Rocchiccioli and Jack Clayton are backed by weight of numbers, but some other recent decisions have raised eyebrows
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565630.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-australia-vs-new-zealand-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 20:07:51 IST`,
+    detected_at: `2026-12-05T14:37:50Z`,
+    verified_at: `2026-12-05T14:37:51Z`,
+    approved_at: `2026-12-05T14:37:51Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Australia's selections for New Zealand make sense, but not all have done.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 647,
+    title: `Magnificent Marsh towers above all as Australia seal consolation win`,
+    slug: `magnificent-marsh-towers-above-all-as-australia-seal-consolation-2026`,
+    original_title: `Magnificent Marsh towers above all as Australia seal consolation win`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:51Z`,
+    updated_at: `2026-12-05T14:37:51Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565481.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Magnificent Marsh towers above all as Australia seal consolation win`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Dramatic England collapse allows hosts to salvage 3-2 scoreline in final T20I`,
+    content: `Dramatic England collapse allows hosts to salvage 3-2 scoreline in final T20I
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565481.html?ex_cid=OTC-RSS)`,
+    title_en: `Magnificent Marsh towers above all as Australia seal consolation win`,
+    summary_en: `Dramatic England collapse allows hosts to salvage 3-2 scoreline in final T20I`,
+    content_en: `Dramatic England collapse allows hosts to salvage 3-2 scoreline in final T20I
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565481.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-australia-vs-england-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 20:07:51 IST`,
+    detected_at: `2026-12-05T14:37:50Z`,
+    verified_at: `2026-12-05T14:37:51Z`,
+    approved_at: `2026-12-05T14:37:51Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Magnificent Marsh towers above all as Australia seal consolation win.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 630,
+    title: `One Health centre of excellence proposed at ICMR-NIHR`,
+    slug: `one-health-centre-of-excellence-proposed-at-icmr-nihr-2026`,
+    original_title: `One Health centre of excellence proposed at ICMR-NIHR`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:36:52Z`,
+    updated_at: `2026-12-05T14:36:52Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://timesofindia.indiatimes.com/city/bhubaneswar/one-health-centre-of-excellence-proposed-at-icmr-nihr/articleshow/136421314.cms`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `One Health centre of excellence proposed at ICMR-NIHR`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and `,
+    content: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and digital tools to detect, track and predict outbreaks.NIHR director Sanghamitra Pati said the centre, discussed at a stakeholders’ conference on Tuesday, is expected to come up next year on a hub-and-spoke model, with other institutions as partners.
+
+“It is expected to generate evidence for national policy and programme implementation and strengthen preparedness for future pandemics,” she said.Priority areas include zoonotic diseases such as anthrax, Japanese encephalitis, scrub typhus, rabies and avian influenza, besides antimicrobial resistance, snakebite, water- and food-borne diseases, climate-linked health risks and environmentally associated chronic kidney disease, sources said.An integrated surveillance platform will cover humans, animals, wildlife, environment, food systems and wastewater, backed by genomic and digital surveillance, climate-linked disease prediction and laboratories for molecular diagnostics, sequencing and bioinformatics.A Digital One Health Innovation Hub will offer AI-assisted outbreak prediction and GIS-based disease mapping.The centre will be developed over five years: infrastructure and surveillance network in year one; implementation research, district surveillance and workforce training in years two and three; and policy translation and national scaling in the last two.Under the Odisha 2030 One Health Vision, it aims to set up eastern India’s first integrated One Health surveillance network, an AI-enabled outbreak forecasting platform, national reference laboratories for zoonotic diseases and training for over 10,000 professionals, officials said.You Can Also Check: Gold Rate in Bhubaneswar | Silver Rate in Bhubaneswar | Bank Holidays in Bhubaneswar | Public Holidays in Bhubaneswar | Petrol Price in Bhubaneswar | Diesel Price in Bhubaneswar | CNG Price in Bhubaneswar | LPG Price in BhubaneswarStay updated with the latest Bhubaneswar news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/bhubaneswar/one-health-centre-of-excellence-proposed-at-icmr-nihr/articleshow/136421314.cms)`,
+    title_en: `One Health centre of excellence proposed at ICMR-NIHR`,
+    summary_en: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and `,
+    content_en: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and digital tools to detect, track and predict outbreaks.NIHR director Sanghamitra Pati said the centre, discussed at a stakeholders’ conference on Tuesday, is expected to come up next year on a hub-and-spoke model, with other institutions as partners.
+
+“It is expected to generate evidence for national policy and programme implementation and strengthen preparedness for future pandemics,” she said.Priority areas include zoonotic diseases such as anthrax, Japanese encephalitis, scrub typhus, rabies and avian influenza, besides antimicrobial resistance, snakebite, water- and food-borne diseases, climate-linked health risks and environmentally associated chronic kidney disease, sources said.An integrated surveillance platform will cover humans, animals, wildlife, environment, food systems and wastewater, backed by genomic and digital surveillance, climate-linked disease prediction and laboratories for molecular diagnostics, sequencing and bioinformatics.A Digital One Health Innovation Hub will offer AI-assisted outbreak prediction and GIS-based disease mapping.The centre will be developed over five years: infrastructure and surveillance network in year one; implementation research, district surveillance and workforce training in years two and three; and policy translation and national scaling in the last two.Under the Odisha 2030 One Health Vision, it aims to set up eastern India’s first integrated One Health surveillance network, an AI-enabled outbreak forecasting platform, national reference laboratories for zoonotic diseases and training for over 10,000 professionals, officials said.You Can Also Check: Gold Rate in Bhubaneswar | Silver Rate in Bhubaneswar | Bank Holidays in Bhubaneswar | Public Holidays in Bhubaneswar | Petrol Price in Bhubaneswar | Diesel Price in Bhubaneswar | CNG Price in Bhubaneswar | LPG Price in BhubaneswarStay updated with the latest Bhubaneswar news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/bhubaneswar/one-health-centre-of-excellence-proposed-at-icmr-nihr/articleshow/136421314.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for One Health centre of excellence proposed at ICMR-NIHR.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 631,
+    title: `अमेरिका में 2025 से तीन गुना बढ़ा खसरे का प्रकोप, 2026 में करीब 7,000 मामले आए सामने - दैनिक भास्कर हिन्दी`,
+    slug: `2025-2026-7000-2026`,
+    original_title: `अमेरिका में 2025 से तीन गुना बढ़ा खसरे का प्रकोप, 2026 में करीब 7,000 मामले आए सामने - दैनिक भास्कर हिन्दी`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:36:56Z`,
+    updated_at: `2026-12-05T14:36:56Z`,
+    source_name: `दैनिक भास्कर हिन्दी`,
+    source_url: `https://www.bhaskarhindi.com/other/hindi-us-reports-nearly-7000-measles-cases-in-2026-20261205065951-1401666`,
+    source_courtesy: `Source: दैनिक भास्कर हिन्दी`,
+    image_url: `/images/articles/2025-2026-7000-2026.jpg`,
+    image_alt: `अमेरिका में 2025 से तीन गुना बढ़ा खसरे का प्रकोप, 2026 में करीब 7,000 मामले आए सामने - दैनिक भास्कर हिन्दी`,
+    image_courtesy: `Image: दैनिक भास्कर हिन्दी (External Source Attribution)`,
+    image_photographer: `दैनिक भास्कर हिन्दी`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `नई दिल्ली, 5 दिसंबर (आईएएनएस)। अमेरिका में इस साल गुरुवार तक खसरे के 6,943 मामले सामने आए हैं, जो 2025 में दर्ज कुल मामलों से तीन गुना से भी अधिक है। यह जानकारी अमेरिकी रोग नियंत्रण एवं रोकथाम केंद्र (सीडीसी) द्वारा शुक्रवार को जारी ताजा आं`,
+    content: `नई दिल्ली, 5 दिसंबर (आईएएनएस)। अमेरिका में इस साल गुरुवार तक खसरे के 6,943 मामले सामने आए हैं, जो 2025 में दर्ज कुल मामलों से तीन गुना से भी अधिक है। यह जानकारी अमेरिकी रोग नियंत्रण एवं रोकथाम केंद्र (सीडीसी) द्वारा शुक्रवार को जारी ताजा आंकड़ों में दी गई है। सीडीसी ने बताया कि कुल मामलों में से 6,924 मामले अमेरिका के 47 क्षेत्रों में सामने आए, जबकि 19 मामले अमेरिका आने वाले अंतरराष्ट्रीय यात्रियों में पाए गए।
+
+कुल 775 मरीज यानी पुष्ट मामलों के करीब 11 प्रतिशत अस्पताल में भर्ती हैं। सीडीसी के अनुसार, करीब 97 प्रतिशत मामले ऐसे लोगों में सामने आए, जो टीका नहीं लगवाए थे या जिनकी टीकाकरण स्थिति अज्ञात थी। न्यूज एजेंसी सिन्हुआ के अनुसार, इस साल अब तक के कुल मामलों की संख्या 2025 में दर्ज सभी 2,289 मामलों से तीन गुना से अधिक हो चुकी है।
+
+यह 1991 के बाद से अमेरिका में सबसे अधिक वार्षिक आंकड़ा है। सीडीसी ने इस साल अब तक खसरे से जुड़ी 12 मौतों की पुष्टि की है, जबकि 2025 में तीन मौतें हुई थीं। सीडीसी खसरे से सबसे अच्छे बचाव के लिए खसरा, गलसुआ और रूबेला (एमएमआर) टीके की दो खुराक की सिफारिश करता है। हालांकि, सीडीसी के आंकड़े बताते हैं कि हाल के वर्षों में अमेरिकी किंडरगार्टन बच्चों में एमएमआर टीकाकरण कवरेज में गिरावट आई है।
+
+इससे पहले नवंबर में विस्कॉन्सिन में खसरे से जुड़ी तीसरी मौत दर्ज की गई थी, यह पेंसिल्वेनिया में नौवीं मौत की पुष्टि होने के एक दिन बाद हुआ। दोनों राज्यों में सैकड़ों लोग बीमार हुए हैं, जिसके बाद स्वास्थ्य अधिकारियों ने टीकाकरण का आग्रह किया था। विस्कॉन्सिन के स्वास्थ्य विभाग ने बताया कि ताजा मौत लाफायेट प्रांत के एक वयस्क की हुई।
+
+अधिकारियों ने परिवार की निजता की रक्षा के लिए और जानकारी नहीं दी। राष्ट्रीय आंकड़ों की रिपोर्टिंग की अंतिम तारीख ताजा राज्य घोषणाओं से पहले की है। सीडीसी का कहना है कि राज्यों के पास अपने प्रकोपों के बारे में सबसे ताजा जानकारी है। विस्कॉन्सिन के स्वास्थ्य अधिकारियों ने बुखार और दाने वाले लोगों से आग्रह किया कि वे क्लिनिक या अस्पताल जाने से पहले अपने स्वास्थ्य सेवा प्रदाता को फोन करें, ताकि कर्मचारी दूसरों को संक्रमित होने से बचाने के लिए सावधानी बरत सकें।
+
+राज्य ने कहा कि अगस्त से अब तक विस्कॉन्सिन के निवासियों को एमएमआर टीके की 55,000 से अधिक खुराकें दी जा चुकी हैं। खसरा हवा के माध्यम से फैलता है, जब कोई संक्रमित व्यक्ति खांसता या छींकता है। सीडीसी के अनुसार, खसरे से पीड़ित व्यक्ति के कमरे से जाने के दो घंटे बाद तक भी कोई व्यक्ति उस कमरे में संक्रमित हो सकता है।
+
+लक्षणों में तेज बुखार, खांसी, बहती नाक, लाल या पानी भरी आंखें और दाने शामिल हैं। गंभीर जटिलताओं में निमोनिया और मस्तिष्क में सूजन शामिल हो सकती है। 5 साल से कम उम्र के बच्चे अधिक जोखिम वाले लोगों में शामिल हैं। सीडीसी का कहना है कि एमएमआर टीके की दो खुराकें खसरे को रोकने में करीब 97 प्रतिशत प्रभावी हैं।
+
+अस्वीकरण: यह न्यूज़ ऑटो फ़ीड्स द्वारा स्वतः प्रकाशित हुई खबर है। इस न्यूज़ में BhaskarHindi.com टीम के द्वारा किसी भी तरह का कोई बदलाव या परिवर्तन (एडिटिंग) नहीं किया गया है| इस न्यूज की एवं न्यूज में उपयोग में ली गई सामग्रियों की सम्पूर्ण जवाबदारी केवल और केवल न्यूज़ एजेंसी की है एवं इस न्यूज में दी गई जानकारी का उपयोग करने से पहले संबंधित क्षेत्र के विशेषज्ञों (वकील / इंजीनियर / ज्योतिष / वास्तुशास्त्री / डॉक्टर / न्यूज़ एजेंसी / अन्य विषय एक्सपर्ट) की सलाह जरूर लें।
+
+अतः संबंधित खबर एवं उपयोग में लिए गए टेक्स्ट मैटर, फोटो, विडियो एवं ऑडिओ को लेकर BhaskarHindi.com न्यूज पोर्टल की कोई भी जिम्मेदारी नहीं है|
+
+---
+
+**मूल स्रोत (Original Source):** [दैनिक भास्कर हिन्दी](https://www.bhaskarhindi.com/other/hindi-us-reports-nearly-7000-measles-cases-in-2026-20261205065951-1401666)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `अमेरिका में 2025 से तीन गुना बढ़ा खसरे का प्रकोप, 2026 में करीब 7,000 मामले आए सामने - दैनिक भास्कर हिन्दी`,
+    summary_hi: `नई दिल्ली, 5 दिसंबर (आईएएनएस)। अमेरिका में इस साल गुरुवार तक खसरे के 6,943 मामले सामने आए हैं, जो 2025 में दर्ज कुल मामलों से तीन गुना से भी अधिक है। यह जानकारी अमेरिकी रोग नियंत्रण एवं रोकथाम केंद्र (सीडीसी) द्वारा शुक्रवार को जारी ताजा आं`,
+    content_hi: `नई दिल्ली, 5 दिसंबर (आईएएनएस)। अमेरिका में इस साल गुरुवार तक खसरे के 6,943 मामले सामने आए हैं, जो 2025 में दर्ज कुल मामलों से तीन गुना से भी अधिक है। यह जानकारी अमेरिकी रोग नियंत्रण एवं रोकथाम केंद्र (सीडीसी) द्वारा शुक्रवार को जारी ताजा आंकड़ों में दी गई है। सीडीसी ने बताया कि कुल मामलों में से 6,924 मामले अमेरिका के 47 क्षेत्रों में सामने आए, जबकि 19 मामले अमेरिका आने वाले अंतरराष्ट्रीय यात्रियों में पाए गए।
+
+कुल 775 मरीज यानी पुष्ट मामलों के करीब 11 प्रतिशत अस्पताल में भर्ती हैं। सीडीसी के अनुसार, करीब 97 प्रतिशत मामले ऐसे लोगों में सामने आए, जो टीका नहीं लगवाए थे या जिनकी टीकाकरण स्थिति अज्ञात थी। न्यूज एजेंसी सिन्हुआ के अनुसार, इस साल अब तक के कुल मामलों की संख्या 2025 में दर्ज सभी 2,289 मामलों से तीन गुना से अधिक हो चुकी है।
+
+यह 1991 के बाद से अमेरिका में सबसे अधिक वार्षिक आंकड़ा है। सीडीसी ने इस साल अब तक खसरे से जुड़ी 12 मौतों की पुष्टि की है, जबकि 2025 में तीन मौतें हुई थीं। सीडीसी खसरे से सबसे अच्छे बचाव के लिए खसरा, गलसुआ और रूबेला (एमएमआर) टीके की दो खुराक की सिफारिश करता है। हालांकि, सीडीसी के आंकड़े बताते हैं कि हाल के वर्षों में अमेरिकी किंडरगार्टन बच्चों में एमएमआर टीकाकरण कवरेज में गिरावट आई है।
+
+इससे पहले नवंबर में विस्कॉन्सिन में खसरे से जुड़ी तीसरी मौत दर्ज की गई थी, यह पेंसिल्वेनिया में नौवीं मौत की पुष्टि होने के एक दिन बाद हुआ। दोनों राज्यों में सैकड़ों लोग बीमार हुए हैं, जिसके बाद स्वास्थ्य अधिकारियों ने टीकाकरण का आग्रह किया था। विस्कॉन्सिन के स्वास्थ्य विभाग ने बताया कि ताजा मौत लाफायेट प्रांत के एक वयस्क की हुई।
+
+अधिकारियों ने परिवार की निजता की रक्षा के लिए और जानकारी नहीं दी। राष्ट्रीय आंकड़ों की रिपोर्टिंग की अंतिम तारीख ताजा राज्य घोषणाओं से पहले की है। सीडीसी का कहना है कि राज्यों के पास अपने प्रकोपों के बारे में सबसे ताजा जानकारी है। विस्कॉन्सिन के स्वास्थ्य अधिकारियों ने बुखार और दाने वाले लोगों से आग्रह किया कि वे क्लिनिक या अस्पताल जाने से पहले अपने स्वास्थ्य सेवा प्रदाता को फोन करें, ताकि कर्मचारी दूसरों को संक्रमित होने से बचाने के लिए सावधानी बरत सकें।
+
+राज्य ने कहा कि अगस्त से अब तक विस्कॉन्सिन के निवासियों को एमएमआर टीके की 55,000 से अधिक खुराकें दी जा चुकी हैं। खसरा हवा के माध्यम से फैलता है, जब कोई संक्रमित व्यक्ति खांसता या छींकता है। सीडीसी के अनुसार, खसरे से पीड़ित व्यक्ति के कमरे से जाने के दो घंटे बाद तक भी कोई व्यक्ति उस कमरे में संक्रमित हो सकता है।
+
+लक्षणों में तेज बुखार, खांसी, बहती नाक, लाल या पानी भरी आंखें और दाने शामिल हैं। गंभीर जटिलताओं में निमोनिया और मस्तिष्क में सूजन शामिल हो सकती है। 5 साल से कम उम्र के बच्चे अधिक जोखिम वाले लोगों में शामिल हैं। सीडीसी का कहना है कि एमएमआर टीके की दो खुराकें खसरे को रोकने में करीब 97 प्रतिशत प्रभावी हैं।
+
+अस्वीकरण: यह न्यूज़ ऑटो फ़ीड्स द्वारा स्वतः प्रकाशित हुई खबर है। इस न्यूज़ में BhaskarHindi.com टीम के द्वारा किसी भी तरह का कोई बदलाव या परिवर्तन (एडिटिंग) नहीं किया गया है| इस न्यूज की एवं न्यूज में उपयोग में ली गई सामग्रियों की सम्पूर्ण जवाबदारी केवल और केवल न्यूज़ एजेंसी की है एवं इस न्यूज में दी गई जानकारी का उपयोग करने से पहले संबंधित क्षेत्र के विशेषज्ञों (वकील / इंजीनियर / ज्योतिष / वास्तुशास्त्री / डॉक्टर / न्यूज़ एजेंसी / अन्य विषय एक्सपर्ट) की सलाह जरूर लें।
+
+अतः संबंधित खबर एवं उपयोग में लिए गए टेक्स्ट मैटर, फोटो, विडियो एवं ऑडिओ को लेकर BhaskarHindi.com न्यूज पोर्टल की कोई भी जिम्मेदारी नहीं है|
+
+---
+
+**मूल स्रोत (Original Source):** [दैनिक भास्कर हिन्दी](https://www.bhaskarhindi.com/other/hindi-us-reports-nearly-7000-measles-cases-in-2026-20261205065951-1401666)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट दैनिक भास्कर हिन्दी के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक अमेरिका में 2025 से तीन गुना बढ़ा खसरे का प्रकोप, 2026 में करीब 7,000 मामले आए सामने - दैनिक भास्कर हिन्दी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `दैनिक भास्कर हिन्दी`,
+  },
+  {
+    id: 632,
+    title: `Indian-flagged oil tanker targeted in attack near UAE's Fujairah; all 33 crew safe - The New Indian Express`,
+    slug: `indian-flagged-oil-tanker-targeted-in-attack-near-uaes-fujairah-all-33-2026`,
+    original_title: `Indian-flagged oil tanker targeted in attack near UAE's Fujairah; all 33 crew safe - The New Indian Express`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:36:57Z`,
+    updated_at: `2026-12-05T14:36:57Z`,
+    source_name: `The New Indian Express`,
+    source_url: `https://www.newindianexpress.com/india/2026/Dec/05/indian-flagged-oil-tanker-targeted-in-attack-near-uaes-fujairah-all-33-crew-safe`,
+    source_courtesy: `Source: The New Indian Express`,
+    image_url: `/images/articles/indian-flagged-oil-tanker-targeted-in-attack-near-uaes-fujairah-all-33-2026.jpg`,
+    image_alt: `Indian-flagged oil tanker targeted in attack near UAE's Fujairah; all 33 crew safe - The New Indian Express`,
+    image_courtesy: `Image: The New Indian Express (External Source Attribution)`,
+    image_photographer: `The New Indian Express`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `An Indian-flagged crude oil tanker, MT DESH VIRAAT, carrying 33 Indian seafarers, was targeted in an attack involving an unidentified projectile at Fujairah Anchorage in the UAE on Saturday, Shipping Minister Sarbananda Sonowal said.`,
+    content: `An Indian-flagged crude oil tanker, MT DESH VIRAAT, carrying 33 Indian seafarers, was targeted in an attack involving an unidentified projectile at Fujairah Anchorage in the UAE on Saturday, Shipping Minister Sarbananda Sonowal said.
+
+In a post on X, Sonowal said all 33 Indian crew members were safe and accounted for, with no injuries reported.
+
+"We are continuously monitoring the situation and remain in regular contact with the ship management company to ensure the ongoing security and wellbeing of our seafarers," he said.
+
+Follow The New Indian Express channel on WhatsApp
+
+Download the TNIE app to stay with us and follow the latest
+
+---
+
+**Original Source:** [The New Indian Express](https://www.newindianexpress.com/india/2026/Dec/05/indian-flagged-oil-tanker-targeted-in-attack-near-uaes-fujairah-all-33-crew-safe)`,
+    title_en: `Indian-flagged oil tanker targeted in attack near UAE's Fujairah; all 33 crew safe - The New Indian Express`,
+    summary_en: `An Indian-flagged crude oil tanker, MT DESH VIRAAT, carrying 33 Indian seafarers, was targeted in an attack involving an unidentified projectile at Fujairah Anchorage in the UAE on Saturday, Shipping Minister Sarbananda Sonowal said.`,
+    content_en: `An Indian-flagged crude oil tanker, MT DESH VIRAAT, carrying 33 Indian seafarers, was targeted in an attack involving an unidentified projectile at Fujairah Anchorage in the UAE on Saturday, Shipping Minister Sarbananda Sonowal said.
+
+In a post on X, Sonowal said all 33 Indian crew members were safe and accounted for, with no injuries reported.
+
+"We are continuously monitoring the situation and remain in regular contact with the ship management company to ensure the ongoing security and wellbeing of our seafarers," he said.
+
+Follow The New Indian Express channel on WhatsApp
+
+Download the TNIE app to stay with us and follow the latest
+
+---
+
+**Original Source:** [The New Indian Express](https://www.newindianexpress.com/india/2026/Dec/05/indian-flagged-oil-tanker-targeted-in-attack-near-uaes-fujairah-all-33-crew-safe)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The New Indian Express.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Indian-flagged oil tanker targeted in attack near UAE's Fujairah; all 33 crew safe - The New Indian Express.`,
+    primary_source: `The New Indian Express`,
+  },
+  {
+    id: 633,
+    title: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    slug: `politics-breaking-report-2811-633-2026`,
+    original_title: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:36:59Z`,
+    updated_at: `2026-12-05T14:36:59Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cm0evrld7vweo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-2811-633-2026.jpg`,
+    image_alt: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    summary_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 634,
+    title: `Tata dispute must be settled indoors and at earliest, don’t want Tata brand to be affected: FM... - Moneycontrol.com`,
+    slug: `tata-dispute-must-be-settled-indoors-and-at-earliest-dont-want-tata-br-2026`,
+    original_title: `Tata dispute must be settled indoors and at earliest, don’t want Tata brand to be affected: FM... - Moneycontrol.com`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:01Z`,
+    updated_at: `2026-12-05T14:37:01Z`,
+    source_name: `Moneycontrol.com`,
+    source_url: `https://www.moneycontrol.com/news/business/economy/tata-dispute-must-be-settled-indoors-and-at-earliest-don-t-want-tata-brand-to-be-affected-fm-sitharaman-14096727.html`,
+    source_courtesy: `Source: Moneycontrol.com`,
+    image_url: `/images/articles/tata-dispute-must-be-settled-indoors-and-at-earliest-dont-want-tata-br-2026.jpg`,
+    image_alt: `Tata dispute must be settled indoors and at earliest, don’t want Tata brand to be affected: FM... - Moneycontrol.com`,
+    image_courtesy: `Image: Moneycontrol.com (External Source Attribution)`,
+    image_photographer: `Moneycontrol.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Finance Minister Nirmala Sitharaman on December 5 called for an amicable resolution of the ongoing dispute within the Tata Group, suggesting that respected Parsi elders and corporate leaders could play a role in resolving the differences, w`,
+    content: `Finance Minister Nirmala Sitharaman on December 5 called for an amicable resolution of the ongoing dispute within the Tata Group, suggesting that respected Parsi elders and corporate leaders could play a role in resolving the differences, while warning that a prolonged tussle could damage both the Tata brand and India's image.
+
+In an exclusive interview with Network18’s Group Editor-in-chief Rahul Joshi, Sitharaman reiterated that differences within the conglomerate should be resolved behind closed doors rather than playing out in public.
+
+“It has to be amicably settled. It has to be settled indoors,” Sitharaman said, responding to a question on whether the escalation of the dispute within the group could send a negative signal to investors and hurt India's image.
+
+“It should not play out in public,” she added.
+
+Elders and corporate leaders can step in
+
+The finance minister called for mature leadership within the conglomerate, suggesting that senior members of the Parsi community and corporate leaders could help resolve the differences.
+
+“There are several Parsi elders who, I am sure, are so respected and can play a role in it. There are also very good corporate leaders who should play a role in this,” she said.
+
+Sitharaman stressed the need to protect the reputation of the Tata Group, highlighting the conglomerate's contribution to India's economic development and warning against allowing the dispute to drag on.
+
+“We do not want the Tata brand to be affected at all. We wish that this matter is amicably settled at the earliest. The longer it drags, the more damage it will do to the brand and to India,” the finance minister said.
+
+Underlining the longstanding association between the group’s expansion and India’s economic progress, Sitharaman said the reputation of the conglomerate must be preserved.
+
+“Tatas aligned their growth with India's growth. Therefore, there has been such a great contribution by the Tatas to India's economic progress,” she said.
+
+“We need that image to remain intact. We cannot afford to damage it at all,” the FM added.
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/economy/tata-dispute-must-be-settled-indoors-and-at-earliest-don-t-want-tata-brand-to-be-affected-fm-sitharaman-14096727.html)`,
+    title_en: `Tata dispute must be settled indoors and at earliest, don’t want Tata brand to be affected: FM... - Moneycontrol.com`,
+    summary_en: `Finance Minister Nirmala Sitharaman on December 5 called for an amicable resolution of the ongoing dispute within the Tata Group, suggesting that respected Parsi elders and corporate leaders could play a role in resolving the differences, w`,
+    content_en: `Finance Minister Nirmala Sitharaman on December 5 called for an amicable resolution of the ongoing dispute within the Tata Group, suggesting that respected Parsi elders and corporate leaders could play a role in resolving the differences, while warning that a prolonged tussle could damage both the Tata brand and India's image.
+
+In an exclusive interview with Network18’s Group Editor-in-chief Rahul Joshi, Sitharaman reiterated that differences within the conglomerate should be resolved behind closed doors rather than playing out in public.
+
+“It has to be amicably settled. It has to be settled indoors,” Sitharaman said, responding to a question on whether the escalation of the dispute within the group could send a negative signal to investors and hurt India's image.
+
+“It should not play out in public,” she added.
+
+Elders and corporate leaders can step in
+
+The finance minister called for mature leadership within the conglomerate, suggesting that senior members of the Parsi community and corporate leaders could help resolve the differences.
+
+“There are several Parsi elders who, I am sure, are so respected and can play a role in it. There are also very good corporate leaders who should play a role in this,” she said.
+
+Sitharaman stressed the need to protect the reputation of the Tata Group, highlighting the conglomerate's contribution to India's economic development and warning against allowing the dispute to drag on.
+
+“We do not want the Tata brand to be affected at all. We wish that this matter is amicably settled at the earliest. The longer it drags, the more damage it will do to the brand and to India,” the finance minister said.
+
+Underlining the longstanding association between the group’s expansion and India’s economic progress, Sitharaman said the reputation of the conglomerate must be preserved.
+
+“Tatas aligned their growth with India's growth. Therefore, there has been such a great contribution by the Tatas to India's economic progress,” she said.
+
+“We need that image to remain intact. We cannot afford to damage it at all,” the FM added.
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/news/business/economy/tata-dispute-must-be-settled-indoors-and-at-earliest-don-t-want-tata-brand-to-be-affected-fm-sitharaman-14096727.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Moneycontrol.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Tata dispute must be settled indoors and at earliest, don’t want Tata brand to be affected: FM... - Moneycontrol.com.`,
+    primary_source: `Moneycontrol.com`,
+  },
+  {
+    id: 635,
+    title: `दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया`,
+    slug: `markets-breaking-report-67367-635-2026`,
+    original_title: `दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:04Z`,
+    updated_at: `2026-12-05T14:37:04Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqrlg4n67pr8o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/markets-breaking-report-67367-635-2026.jpg`,
+    image_alt: `दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `एक नई रिपोर्ट के मुताबिक़, दुनिया भर में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंच गई है. आर्टिफ़िशियल इंटेलिजेंस (एआई) कंपनियों की बढ़ती हैसियत और शेयर बाज़ार में ऊंचे मूल्यांकन से उनकी संख्या में इजाफ़ा हुआ है.`,
+    content: `एक नई रिपोर्ट के मुताबिक़, दुनिया भर में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंच गई है. आर्टिफ़िशियल इंटेलिजेंस (एआई) कंपनियों की बढ़ती हैसियत और शेयर बाज़ार में ऊंचे मूल्यांकन से उनकी संख्या में इजाफ़ा हुआ है.
+
+स्विट्ज़रलैंड के दिग्गज बैंक यूबीएस के मुताबिक़ , दुनिया में अब 3,302 अरबपति हो गए हैं. एक साल पहले की तुलना में यह संख्या 13% से ज़्यादा है.
+
+यूबीएस की 'बिलियनेयर्स एम्बिशंस रिपोर्ट 2026' में यह भी कहा गया है कि इन अरबपतियों की कुल संपत्ति अब लगभग 20 ट्रिलियन डॉलर हो गई है.
+
+इस रिपोर्ट के मुताबिक़, भारत में 33 नए अरबपति इस सूची में शामिल हो गए हैं. भारत में बीते एक साल में अरबपतियों की संख्या 188 से बढ़कर 211 हो गई है और उनकी संपत्ति 950 अरब डॉलर के पार पहुंच गई है.
+
+ये रिपोर्ट ऐसे समय में आई है जब दुनिया में आर्थिक गैरबराबरी को लेकर चिंता बढ़ रही है.
+
+जनवरी में अंतरराष्ट्रीय सहायता संगठन ऑक्सफ़ैम की एक रिपोर्ट में कहा गया कि "दुनिया के 12 सबसे अमीर अरबपतियों के पास मानवता के सबसे ग़रीब आधे हिस्से यानी 4 अरब से अधिक लोगों के मुक़ाबले अधिक संपत्ति है."
+
+### बढ़ रही है अरबपति महिलाओं की संख्या
+
+अमेरिका में सबसे ज़्यादा 1,009 अरबपति हैं. इसके बाद चीन में 562 अरबपति हैं.
+
+यूरोप में जर्मनी 193 अरबपतियों के साथ सूची में पहले स्थान पर बना हुआ है. वहीं, स्विट्जरलैंड ने ब्रिटेन को पीछे छोड़कर यूरोप में दूसरा स्थान हासिल कर लिया है.
+
+यूबीएस की रिपोर्ट के अनुसार, "जहां कई पीढ़ियों से अरबपति रहे परिवारों का वर्ग सबसे तेजी से बढ़ रहा है, वहीं अरबपतियों की कुल संपत्ति का दो-तिहाई से ज़्यादा हिस्सा खु़द अपनी मेहनत से अमीर बने लोगों के पास है."
+
+रिपोर्ट में यह भी कहा गया है कि अरबपतियों में महिलाओं की संख्या बढ़ रही है. पिछले एक साल में उनकी संपत्ति में लगभग 23% का इजाफ़ा हुआ है.
+
+रिपोर्ट के मुताबिक़, एशिया-प्रशांत क्षेत्र में महिला अरबपतियों की औसत संपत्ति में 2026 में पुरुष अरबपतियों की तुलना में ज़्यादा बढ़ोतरी हुई.
+
+महिलाओं की संपत्ति में सालाना आधार पर 9.3% की वृद्धि हुई, जबकि पुरुषों की संपत्ति में यह बढ़ोतरी 5.8% रही.
+
+इस साल आर्टिफिशियल इंटेलिजेंस (एआई) में आई तेज़ी और शेयर बाज़ार में बड़ी संख्या में कंपनियों के आईपीओ जारी करने दुनिया के कुछ सबसे अमीर लोगों की संपत्ति बढ़ी है.
+
+ब्लूमबर्ग अरबपतियों की सूची में शीर्ष पांच स्थानों पर टेक्नोलॉजी कंपनियों के प्रमुख हैं.
+
+दुनिया के सबसे अमीर व्यक्ति एलन मस्क की संपत्ति उनकी रॉकेट और एआई कंपनी स्पेसएक्स के शेयर बाज़ार में सूचीबद्ध होने के बाद बढ़ गई.
+
+आईपीओ के बाद मस्क की कुल संपत्ति कुछ समय के लिए 1 ट्रिलियन डॉलर से ज़्यादा हो गई थी.
+
+टेस्ला के मुख्य कार्यकारी अधिकारी मस्क की कुल संपत्ति फ़िलहाल लगभग 896 अरब डॉलर है.
+
+अमेजन के संस्थापक जेफ बेजोस, गूगल के लैरी पेज और सर्गेई ब्रिन और मेटा के प्रमुख मार्क ज़करबर्ग शीर्ष पांच अरबपतियों की सूची में शामिल हैं.
+
+### रिपोर्ट में भारत के बारे में क्या कहा गया
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+स्विस बैंक यूपीएस की रिपोर्ट में बताया गया है कि साल 2025 में भारत में अरबपतियों की संख्या 188 थी, जो इस साल बढ़कर 211 हो गई है. यानी इस सूची में 33 नए अरबपति शामिल हो गए हैं.
+
+सर्वाधिक अरबपतियों वाले देशों की सूची में अमेरिका, चीन, जर्मनी के साथ भारत भी शामिल हैं.
+
+रिपोर्ट के मुताबिक़, एशिया मूनशॉट निवेश (ऐसे निवेश जिनमें जोखिम अधिक होता है, लेकिन बड़े रिटर्न की संभावना भी रहती है) के मामले में सबसे ज़्यादा उत्साह दिखाने वाला क्षेत्र है.
+
+रिपोर्ट के लिए किए गए सर्वे के मुताबिक़ यहां 81% लोगों ने अपने निवेश का हिस्सा बढ़ाने की योजना बनाई है, जबकि क़रीब 10% इसे पहले के स्तर पर बनाए रखना चाहते हैं. वहीं, लगभग 10% लोग ऐसे हैं जिन्होंने अभी तक इस तरह के निवेश में पैसा नहीं लगाया है.
+
+इसी साल बिज़नेस मैग्ज़ीन फ़ोर्ब्स ने भारत के 100 अरबपति लोगों की सूची प्रकाशित की थी.
+
+इसमें अदानी ग्रुप के गौतम अदानी और उनका परिवार 112.7 अरब डॉलर की दौलत के साथ पहले नंबर पर है.
+
+इस सूची में दूसरे नंबर पर मुकेश अंबानी का नाम है, जिनकी संपत्ति 86.3 अरब डॉलर है.
+
+वहीं तीसरे नंबर पर सावित्री जिंदल और उनका परिवार है, जिनकी संपत्ति 39.8 अरब डॉलर बताई गई है.
+
+चौथे नंबर पर लक्ष्मी मित्तल को रखा गया है, जिनके पास 34.7 अरब डॉलर की संपत्ति है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqrlg4n67pr8o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया`,
+    summary_hi: `एक नई रिपोर्ट के मुताबिक़, दुनिया भर में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंच गई है. आर्टिफ़िशियल इंटेलिजेंस (एआई) कंपनियों की बढ़ती हैसियत और शेयर बाज़ार में ऊंचे मूल्यांकन से उनकी संख्या में इजाफ़ा हुआ है.`,
+    content_hi: `एक नई रिपोर्ट के मुताबिक़, दुनिया भर में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंच गई है. आर्टिफ़िशियल इंटेलिजेंस (एआई) कंपनियों की बढ़ती हैसियत और शेयर बाज़ार में ऊंचे मूल्यांकन से उनकी संख्या में इजाफ़ा हुआ है.
+
+स्विट्ज़रलैंड के दिग्गज बैंक यूबीएस के मुताबिक़ , दुनिया में अब 3,302 अरबपति हो गए हैं. एक साल पहले की तुलना में यह संख्या 13% से ज़्यादा है.
+
+यूबीएस की 'बिलियनेयर्स एम्बिशंस रिपोर्ट 2026' में यह भी कहा गया है कि इन अरबपतियों की कुल संपत्ति अब लगभग 20 ट्रिलियन डॉलर हो गई है.
+
+इस रिपोर्ट के मुताबिक़, भारत में 33 नए अरबपति इस सूची में शामिल हो गए हैं. भारत में बीते एक साल में अरबपतियों की संख्या 188 से बढ़कर 211 हो गई है और उनकी संपत्ति 950 अरब डॉलर के पार पहुंच गई है.
+
+ये रिपोर्ट ऐसे समय में आई है जब दुनिया में आर्थिक गैरबराबरी को लेकर चिंता बढ़ रही है.
+
+जनवरी में अंतरराष्ट्रीय सहायता संगठन ऑक्सफ़ैम की एक रिपोर्ट में कहा गया कि "दुनिया के 12 सबसे अमीर अरबपतियों के पास मानवता के सबसे ग़रीब आधे हिस्से यानी 4 अरब से अधिक लोगों के मुक़ाबले अधिक संपत्ति है."
+
+### बढ़ रही है अरबपति महिलाओं की संख्या
+
+अमेरिका में सबसे ज़्यादा 1,009 अरबपति हैं. इसके बाद चीन में 562 अरबपति हैं.
+
+यूरोप में जर्मनी 193 अरबपतियों के साथ सूची में पहले स्थान पर बना हुआ है. वहीं, स्विट्जरलैंड ने ब्रिटेन को पीछे छोड़कर यूरोप में दूसरा स्थान हासिल कर लिया है.
+
+यूबीएस की रिपोर्ट के अनुसार, "जहां कई पीढ़ियों से अरबपति रहे परिवारों का वर्ग सबसे तेजी से बढ़ रहा है, वहीं अरबपतियों की कुल संपत्ति का दो-तिहाई से ज़्यादा हिस्सा खु़द अपनी मेहनत से अमीर बने लोगों के पास है."
+
+रिपोर्ट में यह भी कहा गया है कि अरबपतियों में महिलाओं की संख्या बढ़ रही है. पिछले एक साल में उनकी संपत्ति में लगभग 23% का इजाफ़ा हुआ है.
+
+रिपोर्ट के मुताबिक़, एशिया-प्रशांत क्षेत्र में महिला अरबपतियों की औसत संपत्ति में 2026 में पुरुष अरबपतियों की तुलना में ज़्यादा बढ़ोतरी हुई.
+
+महिलाओं की संपत्ति में सालाना आधार पर 9.3% की वृद्धि हुई, जबकि पुरुषों की संपत्ति में यह बढ़ोतरी 5.8% रही.
+
+इस साल आर्टिफिशियल इंटेलिजेंस (एआई) में आई तेज़ी और शेयर बाज़ार में बड़ी संख्या में कंपनियों के आईपीओ जारी करने दुनिया के कुछ सबसे अमीर लोगों की संपत्ति बढ़ी है.
+
+ब्लूमबर्ग अरबपतियों की सूची में शीर्ष पांच स्थानों पर टेक्नोलॉजी कंपनियों के प्रमुख हैं.
+
+दुनिया के सबसे अमीर व्यक्ति एलन मस्क की संपत्ति उनकी रॉकेट और एआई कंपनी स्पेसएक्स के शेयर बाज़ार में सूचीबद्ध होने के बाद बढ़ गई.
+
+आईपीओ के बाद मस्क की कुल संपत्ति कुछ समय के लिए 1 ट्रिलियन डॉलर से ज़्यादा हो गई थी.
+
+टेस्ला के मुख्य कार्यकारी अधिकारी मस्क की कुल संपत्ति फ़िलहाल लगभग 896 अरब डॉलर है.
+
+अमेजन के संस्थापक जेफ बेजोस, गूगल के लैरी पेज और सर्गेई ब्रिन और मेटा के प्रमुख मार्क ज़करबर्ग शीर्ष पांच अरबपतियों की सूची में शामिल हैं.
+
+### रिपोर्ट में भारत के बारे में क्या कहा गया
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+स्विस बैंक यूपीएस की रिपोर्ट में बताया गया है कि साल 2025 में भारत में अरबपतियों की संख्या 188 थी, जो इस साल बढ़कर 211 हो गई है. यानी इस सूची में 33 नए अरबपति शामिल हो गए हैं.
+
+सर्वाधिक अरबपतियों वाले देशों की सूची में अमेरिका, चीन, जर्मनी के साथ भारत भी शामिल हैं.
+
+रिपोर्ट के मुताबिक़, एशिया मूनशॉट निवेश (ऐसे निवेश जिनमें जोखिम अधिक होता है, लेकिन बड़े रिटर्न की संभावना भी रहती है) के मामले में सबसे ज़्यादा उत्साह दिखाने वाला क्षेत्र है.
+
+रिपोर्ट के लिए किए गए सर्वे के मुताबिक़ यहां 81% लोगों ने अपने निवेश का हिस्सा बढ़ाने की योजना बनाई है, जबकि क़रीब 10% इसे पहले के स्तर पर बनाए रखना चाहते हैं. वहीं, लगभग 10% लोग ऐसे हैं जिन्होंने अभी तक इस तरह के निवेश में पैसा नहीं लगाया है.
+
+इसी साल बिज़नेस मैग्ज़ीन फ़ोर्ब्स ने भारत के 100 अरबपति लोगों की सूची प्रकाशित की थी.
+
+इसमें अदानी ग्रुप के गौतम अदानी और उनका परिवार 112.7 अरब डॉलर की दौलत के साथ पहले नंबर पर है.
+
+इस सूची में दूसरे नंबर पर मुकेश अंबानी का नाम है, जिनकी संपत्ति 86.3 अरब डॉलर है.
+
+वहीं तीसरे नंबर पर सावित्री जिंदल और उनका परिवार है, जिनकी संपत्ति 39.8 अरब डॉलर बताई गई है.
+
+चौथे नंबर पर लक्ष्मी मित्तल को रखा गया है, जिनके पास 34.7 अरब डॉलर की संपत्ति है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqrlg4n67pr8o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक दुनिया में अरबपतियों की संख्या रिकॉर्ड स्तर पर पहुंची, रिपोर्ट में भारत को लेकर क्या कहा गया से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 636,
+    title: `From a gray 1994 gamepad to DualSense, how PlayStation has changed over 32 years - GameGPU`,
+    slug: `from-a-gray-1994-gamepad-to-dualsense-how-playstation-has-changed-over-2026`,
+    original_title: `From a gray 1994 gamepad to DualSense, how PlayStation has changed over 32 years - GameGPU`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:06Z`,
+    updated_at: `2026-12-05T14:37:06Z`,
+    source_name: `GameGPU`,
+    source_url: `https://en.gamegpu.com/news/igry/ot-serogo-gejmpada-1994-goda-do-dualsense-kak-menyalas-playstation-za-32-goda`,
+    source_courtesy: `Source: GameGPU`,
+    image_url: `/images/articles/from-a-gray-1994-gamepad-to-dualsense-how-playstation-has-changed-over-2026.webp`,
+    image_alt: `From a gray 1994 gamepad to DualSense, how PlayStation has changed over 32 years - GameGPU`,
+    image_courtesy: `Image: GameGPU (External Source Attribution)`,
+    image_photographer: `GameGPU`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `The original PlayStation 1 game console celebrated its 32nd anniversary since its official launch in Japan on December 3, 1994. Sony's first console revolutionized home gaming, shifting the mass market from cartridges to CD-ROM optical medi`,
+    content: `The original PlayStation 1 game console celebrated its 32nd anniversary since its official launch in Japan on December 3, 1994. Sony's first console revolutionized home gaming, shifting the mass market from cartridges to CD-ROM optical media and making 39D graphics the standard for console gaming. Over its lifespan, the PlayStation 1 sold over 102,49 million units worldwide, cementing the Japanese corporation's position as the market leader. The console's launch price in Japan was 800 yen, and it was released in the US and Europe in September 1995 for $299.
+
+Over the past 32 years, the PlayStation brand has undergone five full generations of home systems, each setting new technological standards. Released in 2000, the PlayStation 2 with a DVD-ROM drive became the best-selling console in history, with over 160 million units sold. In November 2006, the PlayStation 3 launched, ushering in the era of high-definition HD, Blu-ray discs, and the PlayStation Network. The next revision, the PlayStation 4, was released in November 2013, emphasizing the x86 architecture, realistic graphics, and deep social integration via the Share button.
+
+The current generation of PlayStation 5 launched in November 2020 and transitioned console gaming to ultra-fast NVMe SSDs, significantly reducing game load times. Along with the consoles themselves, the proprietary controllers have also changed dramatically, from the basic gray stick-less gamepad of 1994 to the DualShock with vibration feedback, the wireless Sixaxis, the DualShock 4 with a touchpad, and the modern DualSense with adaptive triggers and haptic feedback. Today, the PlayStation ecosystem remains one of the main driving forces of the gaming industry, uniting tens of millions of active users worldwide.
+
+Using our benchmark results or creating charts based on them requires an active indexed link to our resource. We monitor even changed data and in case of violation we will submit a blocking request through Google without warning.
+
+---
+
+**Original Source:** [GameGPU](https://en.gamegpu.com/news/igry/ot-serogo-gejmpada-1994-goda-do-dualsense-kak-menyalas-playstation-za-32-goda)`,
+    title_en: `From a gray 1994 gamepad to DualSense, how PlayStation has changed over 32 years - GameGPU`,
+    summary_en: `The original PlayStation 1 game console celebrated its 32nd anniversary since its official launch in Japan on December 3, 1994. Sony's first console revolutionized home gaming, shifting the mass market from cartridges to CD-ROM optical medi`,
+    content_en: `The original PlayStation 1 game console celebrated its 32nd anniversary since its official launch in Japan on December 3, 1994. Sony's first console revolutionized home gaming, shifting the mass market from cartridges to CD-ROM optical media and making 39D graphics the standard for console gaming. Over its lifespan, the PlayStation 1 sold over 102,49 million units worldwide, cementing the Japanese corporation's position as the market leader. The console's launch price in Japan was 800 yen, and it was released in the US and Europe in September 1995 for $299.
+
+Over the past 32 years, the PlayStation brand has undergone five full generations of home systems, each setting new technological standards. Released in 2000, the PlayStation 2 with a DVD-ROM drive became the best-selling console in history, with over 160 million units sold. In November 2006, the PlayStation 3 launched, ushering in the era of high-definition HD, Blu-ray discs, and the PlayStation Network. The next revision, the PlayStation 4, was released in November 2013, emphasizing the x86 architecture, realistic graphics, and deep social integration via the Share button.
+
+The current generation of PlayStation 5 launched in November 2020 and transitioned console gaming to ultra-fast NVMe SSDs, significantly reducing game load times. Along with the consoles themselves, the proprietary controllers have also changed dramatically, from the basic gray stick-less gamepad of 1994 to the DualShock with vibration feedback, the wireless Sixaxis, the DualShock 4 with a touchpad, and the modern DualSense with adaptive triggers and haptic feedback. Today, the PlayStation ecosystem remains one of the main driving forces of the gaming industry, uniting tens of millions of active users worldwide.
+
+Using our benchmark results or creating charts based on them requires an active indexed link to our resource. We monitor even changed data and in case of violation we will submit a blocking request through Google without warning.
+
+---
+
+**Original Source:** [GameGPU](https://en.gamegpu.com/news/igry/ot-serogo-gejmpada-1994-goda-do-dualsense-kak-menyalas-playstation-za-32-goda)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to GameGPU.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for From a gray 1994 gamepad to DualSense, how PlayStation has changed over 32 years - GameGPU.`,
+    primary_source: `GameGPU`,
+  },
+  {
+    id: 637,
+    title: `Blaupunkt का नया होम थिएटर सिस्टम भारत में लॉन्च, 1,000W आउटपुट के साथ मिलेगा Dolby Atmos सपोर्ट - Jagran`,
+    slug: `blaupunkt-1000w-dolby-atmos-jagran-2026`,
+    original_title: `Blaupunkt का नया होम थिएटर सिस्टम भारत में लॉन्च, 1,000W आउटपुट के साथ मिलेगा Dolby Atmos सपोर्ट - Jagran`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:09Z`,
+    updated_at: `2026-12-05T14:37:09Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/technology/tech-news-blaupunkt-sbw600-blockbuster-home-theatre-system-launched-in-india-with-1000w-output-and-dolby-atmos-40458912.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/blaupunkt-1000w-dolby-atmos-jagran-2026.webp`,
+    image_alt: `Blaupunkt का नया होम थिएटर सिस्टम भारत में लॉन्च, 1,000W आउटपुट के साथ मिलेगा Dolby Atmos सपोर्ट - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Blaupunkt ने शुक्रवार को भारत में अपना लेटेस्ट होम थिएटर सिस्टम Blaupunkt SBW600 Blockbuster लॉन्च कर दिया है, जो कंपनी के होम ऑडियो पोर्टफोलियो का नया हिस्सा है।`,
+    content: `Blaupunkt ने शुक्रवार को भारत में अपना लेटेस्ट होम थिएटर सिस्टम Blaupunkt SBW600 Blockbuster लॉन्च कर दिया है, जो कंपनी के होम ऑडियो पोर्टफोलियो का नया हिस्सा है।
+
+Blaupunkt ने लॉन्च किया अपना नया होम थिएटर सिस्टम।
+
+टेक्नोलॉजी डेस्क, नई दिल्ली। Blaupunkt ने शुक्रवार को भारत में अपना लेटेस्ट होम थिएटर सिस्टम Blaupunkt SBW600 Blockbuster लॉन्च किया, जो कंपनी के होम ऑडियो पोर्टफोलियो का हिस्सा है। इसमें मल्टी-स्पीकर सेटअप, हाई-पावर आउटपुट और वायरलेस रियर सैटेलाइट्स दिए गए हैं। इस ऑडियो सिस्टम में डेडिकेटेड अप-फायरिंग और साइड-फायरिंग ड्राइवर्स के साथ 10.4.2-चैनल कॉन्फिगरेशन दिया गया है और साथ में एक 8-इंच का वायरलेस सबवूफर भी दिया गया है। Blaupunkt SBW600 Blockbuster में Dolby Atmos का सपोर्ट है, साथ ही इसमें HDMI eARC और Bluetooth समेत कई कनेक्टिविटी ऑप्शन्स दिए गए हैं।
+
+### भारत में Blaupunkt SBW600 Blockbuster की कीमत और अवेलेबिलिटी
+
+भारत में Blaupunkt SBW600 Blockbuster की कीमत 44,990 रुपये तय की गई है। ये Amazon के जरिए खरीदने के लिए अवेलेबल है।
+
+### Blaupunkt SBW600 Blockbuster के फीचर्स और स्पेसिफिकेशन्स
+
+Blaupunkt SBW600 Blockbuster में 1,000W RMS आउटपुट के दावे के साथ 10.4.2-चैनल कॉन्फिगरेशन दिया गया है। ये Dolby Atmos प्रोसेसिंग को सपोर्ट करता है। कंपनी का दावा है कि ये सुनने वाले के चारों ओर और ऊपर की तरफ ऑडियो इफेक्ट्स पैदा करके एक थ्री-डायमेंशनल साउंडस्टेज तैयार करता है।
+
+साउंडबार में तीन एक्सिस में लगे 10 ड्राइवर्स दिए गए हैं। इनमें छह फ्रंट-फायरिंग ड्राइवर्स, दो अप-फायरिंग ड्राइवर्स और दो साइड-फायरिंग ड्राइवर्स शामिल हैं। दावा है कि ये एक्स्ट्रा अपवर्ड और साइड-फायरिंग स्पीकर्स स्पेशियल ऑडियो को बेहतर बनाते हैं और ज्यादा इमर्सिव सराउंड साउंड एक्सपीरियंस देते हैं।
+
+इस सेटअप में दो वायरलेस रियर सैटेलाइट स्पीकर्स भी शामिल हैं, जिनमें से हर एक में 2.5-इंच का फ्रंट-फायरिंग ड्राइवर और 2-इंच का अप-फायरिंग ड्राइवर लगा है। ये 5.8GHz वायरलेस कनेक्शन के जरिए साउंडबार से जुड़ते हैं। Blaupunkt का कहना है कि इसका वायरलेस डिजाइन पूरे कमरे में स्पीकर के तार बिछाने की जरूरत को खत्म कर देता है।
+
+लो-फ्रीक्वेंसी ऑडियो के लिए, SBW600 Blockbuster में बेस रेडिएटर के साथ 8-इंच का वायरलेस सबवूफर मिलता है। इसे 20Hz जितनी कम फ्रीक्वेंसी देने के लिए रेट किया गया है और ये सबवूफर 20Hz से 80Hz की रेंज में काम करता है।
+
+कनेक्टिविटी ऑप्शन्स में HDMI eARC, Optical, Coaxial और Bluetooth शामिल हैं। यूजर्स इस होम थिएटर सिस्टम को कम्पैटिबल टीवी, सेट-टॉप बॉक्स, गेमिंग कंसोल और स्मार्टफोन से कनेक्ट कर सकते हैं। इसमें बेसिक स्टेटस की जानकारी दिखाने के लिए एक LED डिस्प्ले भी दिया गया है। होम थिएटर सिस्टम के साथ एक रिमोट कंट्रोल भी बंडल्ड मिलता है, जिसमें EQ मोड्स बदलने के साथ-साथ 10.4.2 और 10.2 चैनल कॉन्फिगरेशन के बीच स्विच करने का ऑप्शन भी दिया गया है।
+
+यह भी पढ़ें: (Not Boring) Camera बना iPhone App of the Year, तो BALL x PIT को मिला बेस्ट गेम का खिताब; देखें पूरी लिस्ट
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/technology/tech-news-blaupunkt-sbw600-blockbuster-home-theatre-system-launched-in-india-with-1000w-output-and-dolby-atmos-40458912.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Blaupunkt का नया होम थिएटर सिस्टम भारत में लॉन्च, 1,000W आउटपुट के साथ मिलेगा Dolby Atmos सपोर्ट - Jagran`,
+    summary_hi: `Blaupunkt ने शुक्रवार को भारत में अपना लेटेस्ट होम थिएटर सिस्टम Blaupunkt SBW600 Blockbuster लॉन्च कर दिया है, जो कंपनी के होम ऑडियो पोर्टफोलियो का नया हिस्सा है।`,
+    content_hi: `Blaupunkt ने शुक्रवार को भारत में अपना लेटेस्ट होम थिएटर सिस्टम Blaupunkt SBW600 Blockbuster लॉन्च कर दिया है, जो कंपनी के होम ऑडियो पोर्टफोलियो का नया हिस्सा है।
+
+Blaupunkt ने लॉन्च किया अपना नया होम थिएटर सिस्टम।
+
+टेक्नोलॉजी डेस्क, नई दिल्ली। Blaupunkt ने शुक्रवार को भारत में अपना लेटेस्ट होम थिएटर सिस्टम Blaupunkt SBW600 Blockbuster लॉन्च किया, जो कंपनी के होम ऑडियो पोर्टफोलियो का हिस्सा है। इसमें मल्टी-स्पीकर सेटअप, हाई-पावर आउटपुट और वायरलेस रियर सैटेलाइट्स दिए गए हैं। इस ऑडियो सिस्टम में डेडिकेटेड अप-फायरिंग और साइड-फायरिंग ड्राइवर्स के साथ 10.4.2-चैनल कॉन्फिगरेशन दिया गया है और साथ में एक 8-इंच का वायरलेस सबवूफर भी दिया गया है। Blaupunkt SBW600 Blockbuster में Dolby Atmos का सपोर्ट है, साथ ही इसमें HDMI eARC और Bluetooth समेत कई कनेक्टिविटी ऑप्शन्स दिए गए हैं।
+
+### भारत में Blaupunkt SBW600 Blockbuster की कीमत और अवेलेबिलिटी
+
+भारत में Blaupunkt SBW600 Blockbuster की कीमत 44,990 रुपये तय की गई है। ये Amazon के जरिए खरीदने के लिए अवेलेबल है।
+
+### Blaupunkt SBW600 Blockbuster के फीचर्स और स्पेसिफिकेशन्स
+
+Blaupunkt SBW600 Blockbuster में 1,000W RMS आउटपुट के दावे के साथ 10.4.2-चैनल कॉन्फिगरेशन दिया गया है। ये Dolby Atmos प्रोसेसिंग को सपोर्ट करता है। कंपनी का दावा है कि ये सुनने वाले के चारों ओर और ऊपर की तरफ ऑडियो इफेक्ट्स पैदा करके एक थ्री-डायमेंशनल साउंडस्टेज तैयार करता है।
+
+साउंडबार में तीन एक्सिस में लगे 10 ड्राइवर्स दिए गए हैं। इनमें छह फ्रंट-फायरिंग ड्राइवर्स, दो अप-फायरिंग ड्राइवर्स और दो साइड-फायरिंग ड्राइवर्स शामिल हैं। दावा है कि ये एक्स्ट्रा अपवर्ड और साइड-फायरिंग स्पीकर्स स्पेशियल ऑडियो को बेहतर बनाते हैं और ज्यादा इमर्सिव सराउंड साउंड एक्सपीरियंस देते हैं।
+
+इस सेटअप में दो वायरलेस रियर सैटेलाइट स्पीकर्स भी शामिल हैं, जिनमें से हर एक में 2.5-इंच का फ्रंट-फायरिंग ड्राइवर और 2-इंच का अप-फायरिंग ड्राइवर लगा है। ये 5.8GHz वायरलेस कनेक्शन के जरिए साउंडबार से जुड़ते हैं। Blaupunkt का कहना है कि इसका वायरलेस डिजाइन पूरे कमरे में स्पीकर के तार बिछाने की जरूरत को खत्म कर देता है।
+
+लो-फ्रीक्वेंसी ऑडियो के लिए, SBW600 Blockbuster में बेस रेडिएटर के साथ 8-इंच का वायरलेस सबवूफर मिलता है। इसे 20Hz जितनी कम फ्रीक्वेंसी देने के लिए रेट किया गया है और ये सबवूफर 20Hz से 80Hz की रेंज में काम करता है।
+
+कनेक्टिविटी ऑप्शन्स में HDMI eARC, Optical, Coaxial और Bluetooth शामिल हैं। यूजर्स इस होम थिएटर सिस्टम को कम्पैटिबल टीवी, सेट-टॉप बॉक्स, गेमिंग कंसोल और स्मार्टफोन से कनेक्ट कर सकते हैं। इसमें बेसिक स्टेटस की जानकारी दिखाने के लिए एक LED डिस्प्ले भी दिया गया है। होम थिएटर सिस्टम के साथ एक रिमोट कंट्रोल भी बंडल्ड मिलता है, जिसमें EQ मोड्स बदलने के साथ-साथ 10.4.2 और 10.2 चैनल कॉन्फिगरेशन के बीच स्विच करने का ऑप्शन भी दिया गया है।
+
+यह भी पढ़ें: (Not Boring) Camera बना iPhone App of the Year, तो BALL x PIT को मिला बेस्ट गेम का खिताब; देखें पूरी लिस्ट
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/technology/tech-news-blaupunkt-sbw600-blockbuster-home-theatre-system-launched-in-india-with-1000w-output-and-dolby-atmos-40458912.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Blaupunkt का नया होम थिएटर सिस्टम भारत में लॉन्च, 1,000W आउटपुट के साथ मिलेगा Dolby Atmos सपोर्ट - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 638,
+    title: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    slug: `f-16-goes-down-over-strait-of-hormuz-pilot-in-great-shape-says-trump-2026`,
+    original_title: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:10Z`,
+    updated_at: `2026-12-05T14:37:10Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. The U.S. ​military confirmed that the pilot had ⁠been rescued after ejecting near ⁠the`,
+    content: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. The U.S. ​military confirmed that the pilot had ⁠been rescued after ejecting near ⁠the coast of Oman in good condition. https://www.thehindu.com/tag/donald-trump/ A few hours later, Iran’s military command said that a US F-16 fighter jet lost near the country was downed by friendly fire and crashed near the Strait of Hormuz.
+
+“According to documented information and data received from the country’s air defence systems, the US F-16 fighter jet that crashed in the Strait of Hormuz area was struck by a missile fired by another U.S. F-16 fighter jet,” Iran’s Khatam al-Anbiya military command said in a statement aired by state television.
+
+Iran’s semi-official Mehr ‌news agency withdrew its earlier report that the aircraft had been downed by Iranian air defences, saying the ‌information was inaccurate. Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC Tanker explodes near Strait of Hormuz as U.S.
+
+strikes Iranian sea drone: IRGC The U.S. ​military ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC storyline 1 Earlier, Donald Trump told reporters that they don’t know how the F-16 flight crashed at the Ronald Reagan Presidential Library in Simi Valley, California, where he is scheduled to give a speech.
+
+“It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough and every once in a while you hit something. But he’s in good shape. Great shape, actually,” he added. It is at least the second time a drone boat has rescued service members whose aircraft crashed near the Strait of Hormuz during the Iran war.
+
+In the first known operation of its kind by the American military, a drone boat picked up two aviators in June after their Army helicopter went down during a patrol off the coast of Oman, U.S. Central Command said then. The U.S. military then launched airstrikes on Iran after Mr.
+
+Trump blamed the Islamic Republic for shooting down the helicopter in June. Iran retaliated by launching attacks on Bahrain, Kuwait and Jordan. (With inputs from AP, AFP, Reuters)
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece)`,
+    title_en: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    summary_en: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. The U.S. ​military confirmed that the pilot had ⁠been rescued after ejecting near ⁠the`,
+    content_en: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. The U.S. ​military confirmed that the pilot had ⁠been rescued after ejecting near ⁠the coast of Oman in good condition. https://www.thehindu.com/tag/donald-trump/ A few hours later, Iran’s military command said that a US F-16 fighter jet lost near the country was downed by friendly fire and crashed near the Strait of Hormuz.
+
+“According to documented information and data received from the country’s air defence systems, the US F-16 fighter jet that crashed in the Strait of Hormuz area was struck by a missile fired by another U.S. F-16 fighter jet,” Iran’s Khatam al-Anbiya military command said in a statement aired by state television.
+
+Iran’s semi-official Mehr ‌news agency withdrew its earlier report that the aircraft had been downed by Iranian air defences, saying the ‌information was inaccurate. Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC Tanker explodes near Strait of Hormuz as U.S.
+
+strikes Iranian sea drone: IRGC The U.S. ​military ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC storyline 1 Earlier, Donald Trump told reporters that they don’t know how the F-16 flight crashed at the Ronald Reagan Presidential Library in Simi Valley, California, where he is scheduled to give a speech.
+
+“It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough and every once in a while you hit something. But he’s in good shape. Great shape, actually,” he added. It is at least the second time a drone boat has rescued service members whose aircraft crashed near the Strait of Hormuz during the Iran war.
+
+In the first known operation of its kind by the American military, a drone boat picked up two aviators in June after their Army helicopter went down during a patrol off the coast of Oman, U.S. Central Command said then. The U.S. military then launched airstrikes on Iran after Mr.
+
+Trump blamed the Islamic Republic for shooting down the helicopter in June. Iran retaliated by launching attacks on Bahrain, Kuwait and Jordan. (With inputs from AP, AFP, Reuters)
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 639,
+    title: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    slug: `world-breaking-report-93731-639-2026`,
+    original_title: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:12Z`,
+    updated_at: `2026-12-05T14:37:12Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/c623jzvy8k37o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-93731-639-2026.jpg`,
+    image_alt: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल`,
+    content: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल हैं.
+
+बलूचिस्तान के मुख्यमंत्री सरफराज़ बुगती ने कहा है कि हमले में एक सुरक्षा गार्ड सहित पांच लोग मारे गए हैं. उनके मुताबिक़, घरेलू और विदेशी बंधकों को छुड़ाने के लिए कार्रवाई की जा रही है.
+
+उन्होंने सोशल मीडिया एक्स पर बताया है कि अब तक विदेशी नागरिकों सहित 950 से अधिक लोगों को सुरक्षित स्थान पर पहुंचाया जा चुका है.
+
+बुगती ने दावा किया कि यह हमला 'फितना-उल-हिंदुस्तान' से जुड़े लोगों ने किया है.
+
+पाकिस्तान में अधिकारी बलूचिस्तान में सक्रिय प्रतिबंधित अलगाववादी संगठनों के लिए आधिकारिक तौर पर 'फितना-उल-हिंदुस्तान' शब्द का इस्तेमाल करते हैं.
+
+बलूचिस्तान के मुख्यमंत्री या प्रांत के अन्य संबंधित अधिकारियों ने अभी तक बंधक बनाए गए लोगों की संख्या के बारे में कोई जानकारी नहीं दी है.
+
+मुख्यमंत्री सरफराज़ बुगती ने अपने बयान में कहा कि सुरक्षा बल बंधकों को सुरक्षित छुड़ाने के लिए अभियान चला रहे हैं.
+
+उन्होंने आगे कहा कि अंतरराष्ट्रीय स्तर पर आतंकवादी संगठन घोषित बलूचिस्तान लिबरेशन आर्मी (बीएलए) और उससे जुड़े संगठन न तो बलूचिस्तान के लोगों का प्रतिनिधित्व करते हैं और न ही उनका इस्लाम की शिक्षाओं से कोई संबंध है.
+
+हालाँकि बीएलए या किसी अन्य संगठन ने अभी तक आधिकारिक तौर पर इस हमले की ज़िम्मेदारी नहीं ली है.
+
+मुख्यमंत्री के बयान में कहा गया है कि इन लोगों के जो किया है वह बलूचिस्तान के निर्दोष लोगों और उनके आर्थिक विकास और समृद्धि के ख़िलाफ़ हैं.
+
+बयान में आगे कहा गया है कि "आर्थिक और विकास से जुड़े काम में लगे पाकिस्तानी और विदेशी नागरिकों को निशाना बनाना 'भारतीय प्रॉक्सी' का एक निंदनीय और अस्वीकार्य आतंकवादी हरकत है."
+
+बलूचिस्तान के मुख्यमंत्री के मुताबिक़, सभी बंधकों की सुरक्षा सरकार की सर्वोच्च प्राथमिकता है और सुरक्षा बल फिलहाल "बलूचिस्तान के लोगों के दुश्मनों के ख़िलाफ़ कार्रवाई कर रहे हैं."
+
+बयान में कहा गया है कि हमले में शामिल लोगों को न्याय के कटघरे में लाया जाएगा.
+
+### रेको डिक माइनः सोने और तांबे का भंडार
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वॉशिंगटन स्थित थिंक टैंक 'विल्सन सेंटर' में दक्षिण एशिया मामलों के जानकार माइकल कुगेलमैन का कहना है, "यह पाकिस्तान में बड़े निवेश से जुड़ी एक महत्वपूर्ण परियोजना पर हुआ अभूतपूर्व हमला है. इसके ख़ासकर महत्वपूर्ण खनिजों के क्षेत्र में होने वाले निवेश पर गंभीर असर हो सकते हैं."
+
+बलूचिस्तान प्रांत के अधिकारियों का कहना है कि हथियारबंद लोगों ने परियोजना पर काम करने वाले विदेशी नागरिकों समेत कई लोगों को बंधक बनाया है और उन्हें छुड़ाने के प्रयास जारी हैं.
+
+रेको डिक परियोजना को सोने और तांबे के दुनिया के सबसे बड़े भंडारों में से एक माना जाता है.
+
+यह परियोजना हाल ही में बने चागाई पश्चिम ज़िले की नोकुंडी तहसील में स्थित है. परियोजना का शिविर ज़िला मुख्यालय नोकुंडी से 80 किलोमीटर उत्तर-पश्चिम में है.
+
+पूर्व मुख्यमंत्री नवाब असलम रायसानी की सरकार के कार्यकाल में एक विवाद के चलते परियोजना का काम रोक दिया गया था. इसके बाद बैरिक गोल्ड कंपनी को अंतरराष्ट्रीय मध्यस्थता संस्थानों का रुख़ करना पड़ा.
+
+एक अंतरराष्ट्रीय मध्यस्थता मंच ने अनुबंध का उल्लंघन करने के मामले में पाकिस्तान सरकार के ख़िलाफ़ फैसला सुनाया था.
+
+हालांकि, बाद में विदेशी कंपनी और पाकिस्तान सरकार के बीच समझौता हुआ. इसके बाद बैरिक गोल्ड कंपनी ने 2022 में परियोजना पर काम फिर से शुरू कर दिया.
+
+चागाई पश्चिम और चागाई पूर्व, दोनों ज़िलों में खनिज परियोजनाओं पर हमले हुए हैं, लेकिन रेको डिक परियोजना पर इस तरह का यह पहला हमला है.
+
+बलूचिस्तान को पाकिस्तान का खनिज केंद्र माना जाता है, जहाँ सोना, तांबा, कोयला, क्रोमाइट, सीसा और जस्ता सहित विभिन्न खनिजों के भंडार मौजूद हैं.
+
+इनमें से कई खनिज रणनीतिक दृष्टि से महत्वपूर्ण हैं. पाकिस्तान के भूवैज्ञानिक सर्वेक्षण ने 1970 के दशक में चगाई ज़िले के रेको दीक और सैंदक क्षेत्रों में सोने और तांबे के भंडार की पहचान की थी.
+
+चागाई ज़िले में स्थित रेको डिक परियोजना को पाकिस्तान की प्रमुख खनिज परियोजनाओं में से एक माना जाता है.
+
+दशकों से चले आ रहे कानूनी और वित्तीय विवादों के बाद, एक नए समझौते के तहत साल 2022 में परियोजना पर काम फिर से शुरू हुआ था. समझौते के मुताबिक़, इसमें बलूचिस्तान सरकार की 25 प्रतिशत, केंद्र सरकार की 25 प्रतिशत और कनाडाई कंपनी बैरिक गोल्ड की 50 प्रतिशत हिस्सेदारी है.
+
+परियोजना के पहले चरण की अनुमानित लागत 5.5 अरब डॉलर है और अधिकारियों को उम्मीद है कि साल 2028 तक यहां सोने और तांबे का उत्पादन शुरू हो जाएगा.
+
+बैरिक गोल्ड के अनुसार, परियोजना के दूसरे चरण में तांबे के सालाना उत्पादन की क्षमता 4 लाख टन तक हो सकती है.
+
+रेको डिक के अलावा, चागाई में स्थित सैंडक परियोजना भी सोने और तांबे के खनन के लिए महत्वपूर्ण है, जिसका प्रबंधन एक चीनी कंपनी करती है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c623jzvy8k37o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    summary_hi: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल`,
+    content_hi: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल हैं.
+
+बलूचिस्तान के मुख्यमंत्री सरफराज़ बुगती ने कहा है कि हमले में एक सुरक्षा गार्ड सहित पांच लोग मारे गए हैं. उनके मुताबिक़, घरेलू और विदेशी बंधकों को छुड़ाने के लिए कार्रवाई की जा रही है.
+
+उन्होंने सोशल मीडिया एक्स पर बताया है कि अब तक विदेशी नागरिकों सहित 950 से अधिक लोगों को सुरक्षित स्थान पर पहुंचाया जा चुका है.
+
+बुगती ने दावा किया कि यह हमला 'फितना-उल-हिंदुस्तान' से जुड़े लोगों ने किया है.
+
+पाकिस्तान में अधिकारी बलूचिस्तान में सक्रिय प्रतिबंधित अलगाववादी संगठनों के लिए आधिकारिक तौर पर 'फितना-उल-हिंदुस्तान' शब्द का इस्तेमाल करते हैं.
+
+बलूचिस्तान के मुख्यमंत्री या प्रांत के अन्य संबंधित अधिकारियों ने अभी तक बंधक बनाए गए लोगों की संख्या के बारे में कोई जानकारी नहीं दी है.
+
+मुख्यमंत्री सरफराज़ बुगती ने अपने बयान में कहा कि सुरक्षा बल बंधकों को सुरक्षित छुड़ाने के लिए अभियान चला रहे हैं.
+
+उन्होंने आगे कहा कि अंतरराष्ट्रीय स्तर पर आतंकवादी संगठन घोषित बलूचिस्तान लिबरेशन आर्मी (बीएलए) और उससे जुड़े संगठन न तो बलूचिस्तान के लोगों का प्रतिनिधित्व करते हैं और न ही उनका इस्लाम की शिक्षाओं से कोई संबंध है.
+
+हालाँकि बीएलए या किसी अन्य संगठन ने अभी तक आधिकारिक तौर पर इस हमले की ज़िम्मेदारी नहीं ली है.
+
+मुख्यमंत्री के बयान में कहा गया है कि इन लोगों के जो किया है वह बलूचिस्तान के निर्दोष लोगों और उनके आर्थिक विकास और समृद्धि के ख़िलाफ़ हैं.
+
+बयान में आगे कहा गया है कि "आर्थिक और विकास से जुड़े काम में लगे पाकिस्तानी और विदेशी नागरिकों को निशाना बनाना 'भारतीय प्रॉक्सी' का एक निंदनीय और अस्वीकार्य आतंकवादी हरकत है."
+
+बलूचिस्तान के मुख्यमंत्री के मुताबिक़, सभी बंधकों की सुरक्षा सरकार की सर्वोच्च प्राथमिकता है और सुरक्षा बल फिलहाल "बलूचिस्तान के लोगों के दुश्मनों के ख़िलाफ़ कार्रवाई कर रहे हैं."
+
+बयान में कहा गया है कि हमले में शामिल लोगों को न्याय के कटघरे में लाया जाएगा.
+
+### रेको डिक माइनः सोने और तांबे का भंडार
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वॉशिंगटन स्थित थिंक टैंक 'विल्सन सेंटर' में दक्षिण एशिया मामलों के जानकार माइकल कुगेलमैन का कहना है, "यह पाकिस्तान में बड़े निवेश से जुड़ी एक महत्वपूर्ण परियोजना पर हुआ अभूतपूर्व हमला है. इसके ख़ासकर महत्वपूर्ण खनिजों के क्षेत्र में होने वाले निवेश पर गंभीर असर हो सकते हैं."
+
+बलूचिस्तान प्रांत के अधिकारियों का कहना है कि हथियारबंद लोगों ने परियोजना पर काम करने वाले विदेशी नागरिकों समेत कई लोगों को बंधक बनाया है और उन्हें छुड़ाने के प्रयास जारी हैं.
+
+रेको डिक परियोजना को सोने और तांबे के दुनिया के सबसे बड़े भंडारों में से एक माना जाता है.
+
+यह परियोजना हाल ही में बने चागाई पश्चिम ज़िले की नोकुंडी तहसील में स्थित है. परियोजना का शिविर ज़िला मुख्यालय नोकुंडी से 80 किलोमीटर उत्तर-पश्चिम में है.
+
+पूर्व मुख्यमंत्री नवाब असलम रायसानी की सरकार के कार्यकाल में एक विवाद के चलते परियोजना का काम रोक दिया गया था. इसके बाद बैरिक गोल्ड कंपनी को अंतरराष्ट्रीय मध्यस्थता संस्थानों का रुख़ करना पड़ा.
+
+एक अंतरराष्ट्रीय मध्यस्थता मंच ने अनुबंध का उल्लंघन करने के मामले में पाकिस्तान सरकार के ख़िलाफ़ फैसला सुनाया था.
+
+हालांकि, बाद में विदेशी कंपनी और पाकिस्तान सरकार के बीच समझौता हुआ. इसके बाद बैरिक गोल्ड कंपनी ने 2022 में परियोजना पर काम फिर से शुरू कर दिया.
+
+चागाई पश्चिम और चागाई पूर्व, दोनों ज़िलों में खनिज परियोजनाओं पर हमले हुए हैं, लेकिन रेको डिक परियोजना पर इस तरह का यह पहला हमला है.
+
+बलूचिस्तान को पाकिस्तान का खनिज केंद्र माना जाता है, जहाँ सोना, तांबा, कोयला, क्रोमाइट, सीसा और जस्ता सहित विभिन्न खनिजों के भंडार मौजूद हैं.
+
+इनमें से कई खनिज रणनीतिक दृष्टि से महत्वपूर्ण हैं. पाकिस्तान के भूवैज्ञानिक सर्वेक्षण ने 1970 के दशक में चगाई ज़िले के रेको दीक और सैंदक क्षेत्रों में सोने और तांबे के भंडार की पहचान की थी.
+
+चागाई ज़िले में स्थित रेको डिक परियोजना को पाकिस्तान की प्रमुख खनिज परियोजनाओं में से एक माना जाता है.
+
+दशकों से चले आ रहे कानूनी और वित्तीय विवादों के बाद, एक नए समझौते के तहत साल 2022 में परियोजना पर काम फिर से शुरू हुआ था. समझौते के मुताबिक़, इसमें बलूचिस्तान सरकार की 25 प्रतिशत, केंद्र सरकार की 25 प्रतिशत और कनाडाई कंपनी बैरिक गोल्ड की 50 प्रतिशत हिस्सेदारी है.
+
+परियोजना के पहले चरण की अनुमानित लागत 5.5 अरब डॉलर है और अधिकारियों को उम्मीद है कि साल 2028 तक यहां सोने और तांबे का उत्पादन शुरू हो जाएगा.
+
+बैरिक गोल्ड के अनुसार, परियोजना के दूसरे चरण में तांबे के सालाना उत्पादन की क्षमता 4 लाख टन तक हो सकती है.
+
+रेको डिक के अलावा, चागाई में स्थित सैंडक परियोजना भी सोने और तांबे के खनन के लिए महत्वपूर्ण है, जिसका प्रबंधन एक चीनी कंपनी करती है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c623jzvy8k37o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 640,
+    title: `Quite a brave person': Pat Cummins reacts to Yashasvi Jaiswal's 'too slow' remark to Mitchell Starc`,
+    slug: `quite-a-brave-person-pat-cummins-reacts-to-yashasvi-jaiswals-too-slow-2026`,
+    original_title: `Quite a brave person': Pat Cummins reacts to Yashasvi Jaiswal's 'too slow' remark to Mitchell Starc`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:17Z`,
+    updated_at: `2026-12-05T14:37:17Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/sports/cricket/news/quite-a-brave-person-pat-cummins-reacts-to-yashasvi-jaiswals-too-slow-remark-to-mitchell-starc/articleshow/136478354.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/quite-a-brave-person-pat-cummins-reacts-to-yashasvi-jaiswals-too-slow-2026.jpg`,
+    image_alt: `Quite a brave person': Pat Cummins reacts to Yashasvi Jaiswal's 'too slow' remark to Mitchell Starc`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Australia captain Pat Cummins believes India's Test batting lineup has evolved significantly from the Cheteshwar Pujara era, with greater exposure to white-ball cricket and the IPL making the current crop of batters more familiar opponents `,
+    content: `Australia captain Pat Cummins believes India's Test batting lineup has evolved significantly from the Cheteshwar Pujara era, with greater exposure to white-ball cricket and the IPL making the current crop of batters more familiar opponents for Australian bowlers.The Indian batting lineup has undergone a considerable transformation over the years, with a new generation of players bringing a different approach to Test cricket.
+
+Australia captain Pat Cummins has highlighted the contrast, pointing to the growing experience of India's batters across formats and their familiarity with Australian players.Speaking on JioStar's 'Frenemies', Cummins said the current Indian batting group has gained considerable exposure to international cricket, with several youngsters having spent years pushing for opportunities before establishing themselves in the Test side."Yeah, it's probably a bit more experience in the batting lineup, whereas, you know, you got some younger guys who have kind of been pushing for their spot for a few years, but they've got, you know, they've had their chance," Cummins said.He further explained that the growing popularity of white-ball cricket and the IPL has reduced the element of surprise when Australia face Indian batters in the longest format."I think with the amount of white ball and IPL that we get to play nowadays, no one’s a true unknown.
+
+You know, we feel like I would expect that I would have played against just about all of them before in some format," he added.Pat Cummins recalls Yashasvi Jaiswal's exchange with Mitchell StarcCummins also revisited some of the on-field exchanges during the 2024-25 Border-Gavaskar Trophy, particularly the incident involving India's opener Yashasvi Jaiswal and Australian pacer Mitchell Starc during the Perth Test.Jaiswal was heard telling Starc that he was bowling too slowly during India's second innings.
+
+The Australian fast bowler responded with a smile, and the exchange subsequently became one of the talking points of the series.Reflecting on the competitive atmosphere, Cummins admitted that such moments can provide additional motivation, especially after a defeat. Australia had suffered a heavy defeat in the opening Test in Perth before bouncing back to win the series 3-1."I think you let it fuel you.
+
+You know, we've all got quite a lot of pride when we play, so you know, losing in Perth does make you want to get fired up and like, gets you extra fired up for that next game," he said.However, the Australian captain insisted that the exchanges between the players remained within acceptable limits."But yeah, like I don't think any of it was untoward, I think it was all fine," he added.Cummins also acknowledged the courage required to challenge Starc while the left-arm pacer was bowling at full pace."It's probably quite a brave person who has a go at Mitchell Starc when he's bowling 150-kilometer out-swingers," he remarked.Get the latest Sports News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/quite-a-brave-person-pat-cummins-reacts-to-yashasvi-jaiswals-too-slow-remark-to-mitchell-starc/articleshow/136478354.cms)`,
+    title_en: `Quite a brave person': Pat Cummins reacts to Yashasvi Jaiswal's 'too slow' remark to Mitchell Starc`,
+    summary_en: `Australia captain Pat Cummins believes India's Test batting lineup has evolved significantly from the Cheteshwar Pujara era, with greater exposure to white-ball cricket and the IPL making the current crop of batters more familiar opponents `,
+    content_en: `Australia captain Pat Cummins believes India's Test batting lineup has evolved significantly from the Cheteshwar Pujara era, with greater exposure to white-ball cricket and the IPL making the current crop of batters more familiar opponents for Australian bowlers.The Indian batting lineup has undergone a considerable transformation over the years, with a new generation of players bringing a different approach to Test cricket.
+
+Australia captain Pat Cummins has highlighted the contrast, pointing to the growing experience of India's batters across formats and their familiarity with Australian players.Speaking on JioStar's 'Frenemies', Cummins said the current Indian batting group has gained considerable exposure to international cricket, with several youngsters having spent years pushing for opportunities before establishing themselves in the Test side."Yeah, it's probably a bit more experience in the batting lineup, whereas, you know, you got some younger guys who have kind of been pushing for their spot for a few years, but they've got, you know, they've had their chance," Cummins said.He further explained that the growing popularity of white-ball cricket and the IPL has reduced the element of surprise when Australia face Indian batters in the longest format."I think with the amount of white ball and IPL that we get to play nowadays, no one’s a true unknown.
+
+You know, we feel like I would expect that I would have played against just about all of them before in some format," he added.Pat Cummins recalls Yashasvi Jaiswal's exchange with Mitchell StarcCummins also revisited some of the on-field exchanges during the 2024-25 Border-Gavaskar Trophy, particularly the incident involving India's opener Yashasvi Jaiswal and Australian pacer Mitchell Starc during the Perth Test.Jaiswal was heard telling Starc that he was bowling too slowly during India's second innings.
+
+The Australian fast bowler responded with a smile, and the exchange subsequently became one of the talking points of the series.Reflecting on the competitive atmosphere, Cummins admitted that such moments can provide additional motivation, especially after a defeat. Australia had suffered a heavy defeat in the opening Test in Perth before bouncing back to win the series 3-1."I think you let it fuel you.
+
+You know, we've all got quite a lot of pride when we play, so you know, losing in Perth does make you want to get fired up and like, gets you extra fired up for that next game," he said.However, the Australian captain insisted that the exchanges between the players remained within acceptable limits."But yeah, like I don't think any of it was untoward, I think it was all fine," he added.Cummins also acknowledged the courage required to challenge Starc while the left-arm pacer was bowling at full pace."It's probably quite a brave person who has a go at Mitchell Starc when he's bowling 150-kilometer out-swingers," he remarked.Get the latest Sports News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/quite-a-brave-person-pat-cummins-reacts-to-yashasvi-jaiswals-too-slow-remark-to-mitchell-starc/articleshow/136478354.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Quite a brave person': Pat Cummins reacts to Yashasvi Jaiswal's 'too slow' remark to Mitchell Starc.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 641,
+    title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    slug: `sports-breaking-report-37664-641-2026`,
+    original_title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:35Z`,
+    updated_at: `2026-12-05T14:37:35Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqglr89jlzg1o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-37664-641-2026.jpg`,
+    image_alt: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    summary_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 642,
+    title: `Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi... - Live Law`,
+    slug: `salman-khan-films-moves-supreme-court-against-high-court-order-barring-2026`,
+    original_title: `Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi... - Live Law`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:37Z`,
+    updated_at: `2026-12-05T14:37:37Z`,
+    source_name: `Live Law`,
+    source_url: `https://www.livelaw.in/top-stories/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie-561307`,
+    source_courtesy: `Source: Live Law`,
+    image_url: `/images/articles/salman-khan-films-moves-supreme-court-against-high-court-order-barring-2026.jpg`,
+    image_alt: `Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi... - Live Law`,
+    image_courtesy: `Image: Live Law (External Source Attribution)`,
+    image_photographer: `Live Law`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Salman Khan Films, the production house behind the movie Maatrubhumi: May War Rest in Peace, has approached the Supreme Court challenging the Punjab and Haryana High Court's order restraining the makers from featuring the song 'Madirapan' i`,
+    content: `Salman Khan Films, the production house behind the movie Maatrubhumi: May War Rest in Peace, has approached the Supreme Court challenging the Punjab and Haryana High Court's order restraining the makers from featuring the song 'Madirapan' in the film.The Special Leave Petition has been filed by Salman Khan Ventures Private Limited, the corporate entity behind Salman Khan Films, on December 5.On Friday (December 4), a division bench of Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor of the Punjab and Haryana High Court restrained the producers from displaying the song 'Madirapan karenge saare' on any platform or medium.The High Court also directed that the movie should not be exhibited or released unless the song was removed.
+
+It observed that if it was technically impossible to edit the song separately, the entire movie should not be exhibited until further orders.The High Court passed the interim order while hearing a public interest litigation filed by social activist and sociology professor Pandit Rao Dharennavar, who alleged that the song glorifies alcohol consumption by depicting uniformed soldiers drinking and dancing.
+
+.desktop-ad   { display: block; }  .mobile-ad  { display: none;  }      @media (max-width: 767px) {      .desktop-ad { display: none;  }      .mobile-ad  { display: block; }  }          .ad_unit_wrapper {      text-align: center;      margin-top: 10px;  }    .insidecontent-ad-img {      width: 728px;      height: 220px;      max-width: 100%;      object-fit: cover;      display: block;      margin: 0 auto;  }    @media only screen and (max-width: 768px) {      .insidecontent-ad-img {          width: 100%;          height: auto;      }  }  Observing that the manner in which the song had been picturised belittled the high esteem in which soldiers are held, the High Court referred to those who laid down their lives at high altitudes in Galwan.The High Court has listed the PIL for further hearing on December 11.The film, reportedly based on the Galwan valley clash in 2020 between Indian and Chinese forces, was released yesterday.
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/top-stories/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie-561307)`,
+    title_en: `Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi... - Live Law`,
+    summary_en: `Salman Khan Films, the production house behind the movie Maatrubhumi: May War Rest in Peace, has approached the Supreme Court challenging the Punjab and Haryana High Court's order restraining the makers from featuring the song 'Madirapan' i`,
+    content_en: `Salman Khan Films, the production house behind the movie Maatrubhumi: May War Rest in Peace, has approached the Supreme Court challenging the Punjab and Haryana High Court's order restraining the makers from featuring the song 'Madirapan' in the film.The Special Leave Petition has been filed by Salman Khan Ventures Private Limited, the corporate entity behind Salman Khan Films, on December 5.On Friday (December 4), a division bench of Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor of the Punjab and Haryana High Court restrained the producers from displaying the song 'Madirapan karenge saare' on any platform or medium.The High Court also directed that the movie should not be exhibited or released unless the song was removed.
+
+It observed that if it was technically impossible to edit the song separately, the entire movie should not be exhibited until further orders.The High Court passed the interim order while hearing a public interest litigation filed by social activist and sociology professor Pandit Rao Dharennavar, who alleged that the song glorifies alcohol consumption by depicting uniformed soldiers drinking and dancing.
+
+.desktop-ad   { display: block; }  .mobile-ad  { display: none;  }      @media (max-width: 767px) {      .desktop-ad { display: none;  }      .mobile-ad  { display: block; }  }          .ad_unit_wrapper {      text-align: center;      margin-top: 10px;  }    .insidecontent-ad-img {      width: 728px;      height: 220px;      max-width: 100%;      object-fit: cover;      display: block;      margin: 0 auto;  }    @media only screen and (max-width: 768px) {      .insidecontent-ad-img {          width: 100%;          height: auto;      }  }  Observing that the manner in which the song had been picturised belittled the high esteem in which soldiers are held, the High Court referred to those who laid down their lives at high altitudes in Galwan.The High Court has listed the PIL for further hearing on December 11.The film, reportedly based on the Galwan valley clash in 2020 between Indian and Chinese forces, was released yesterday.
+
+---
+
+**Original Source:** [Live Law](https://www.livelaw.in/top-stories/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie-561307)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Live Law.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi... - Live Law.`,
+    primary_source: `Live Law`,
+  },
+  {
+    id: 643,
+    title: `Mahhi Vij-Jay Bhanushali Reunion: 3 बच्चों के मां-बाप, तोड़ी 14 साल की शादी, दूसरी बार घर बसाएंगे माही-जय? - AajTak`,
+    slug: `mahhi-vij-jay-bhanushali-reunion-3-14-aajtak-2026`,
+    original_title: `Mahhi Vij-Jay Bhanushali Reunion: 3 बच्चों के मां-बाप, तोड़ी 14 साल की शादी, दूसरी बार घर बसाएंगे माही-जय? - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:42Z`,
+    updated_at: `2026-12-05T14:37:42Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/television/story/mahi-vij-jay-bhanushali-3-kids-parents-14-year-marriage-ends-to-get-married-second-time-tmovf-dskc-2714831-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b13bbd132744-mahi-vij-jay-bhanushali-052255891.jpg`,
+    image_alt: `Mahhi Vij-Jay Bhanushali Reunion: 3 बच्चों के मां-बाप, तोड़ी 14 साल की शादी, दूसरी बार घर बसाएंगे माही-जय? - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `&#039;बिग बॉस 20&#039; में इस समय फैमिली वीक चल रहा है. कंटेस्टेंट अपने घरवालों से मिलकर काफी भावुक होते नजर आए. टीवी एक्ट्रेस माही विज से मिलने उनके एक्स हसबैंड जय भानुशाली और तीनों बच्चे शो में पहुंचे. महीनों बाद अपने बच्चों संग मिलकर माह`,
+    content: `&#039;बिग बॉस 20&#039; में इस समय फैमिली वीक चल रहा है. कंटेस्टेंट अपने घरवालों से मिलकर काफी भावुक होते नजर आए. टीवी एक्ट्रेस माही विज से मिलने उनके एक्स हसबैंड जय भानुशाली और तीनों बच्चे शो में पहुंचे. महीनों बाद अपने बच्चों संग मिलकर माही फूट-फूटकर रोईं. और पढ़ेंजय-माही फिर होंगे एक?सबसे खास बात यह रही कि तलाक के बाद भी जय भानुशाली शो में एक्स वाइफ माही विज को सपोर्ट करने पहुंचे.
+
+जय ने माही को उनका गेम स्ट्रॉन्ग करने के लिए जमकर मोटिवेट किया. दोनों एक दूसरे पर प्यार लुटाते नजर आए.तलाक के बाद भी जय और माही का खूबसूरत बॉन्ड देखकर घरवालों समेत फैंस भी उनकी तारीफ करते थक नहीं रहे हैं. फैंस का कहना है कि माही और जय को फिर से एक हो जाना चाहिए. बिग बॉस फैमिली वीक एपिसोड ऑन एयर होने के बाद फैंस एक्स कपल माही और जय की तारीफ करते थक नहीं रहे हैं.
+
+View this post on Instagram           A post shared by 🅾🅽🆄🆇🅴🅳🅸🆃🆉 (@onuxeditz) शो के वीडियो क्लिप वायरल हो रहे हैं, जिनपर एक यूजर ने लिखा- उम्मीद है कि दोनों जल्द दो से एक हो जाएंगे. दोनों को फिर से साथ देखकर काफी अच्छा लगा. एक और यूजर ने लिखा- जय और माही काफी मैच्योर हैं. उम्मीद है कि दोनों फिर से साथ हो जाएंगे.
+
+Advertisement         i love couple since jhalak dikhla ja I love chemistry the should re marry to each other abhi bhi time hai @mahhivij, @imjaybhanushali. as you can marry again #mahhivij #jaybhanushali https://t.co/FgBJWWeZ1A— Usama (@ApexSoluti165) December 4, 2026  If getting back with your ex looks like THIS, I’d say YES a million, billion, infinite times over!
+
+🥺🥺 Nazar na lage! 🧿❤️ #MahhiVij #JayBhanushali #BiggBoss20 https://t.co/sdbQWPpSqy— Tea-ya (@tiyayayahere) December 4, 202614 साल की तोड़ी थी शादी?माही विज और जय भानुशाली की बात करें तो दोनों एक समय पर टीवी टाउन के मोस्ट पावरफुल कपल में शुमार थे. माही और जय ने साल 2011 में शादी रचाई थी.
+
+शादी के सालों बाद कपल ने बेटी तारा का वेलकम किया. इसके अलावा उनके दो अडोप्टेड बच्चे भी हैं. हालांकि, शादी के 14 साल बाद इस साल की शुरुआत में जय-माही ने आपसी सहमति से अलग होने का ऐलान करके हर किसी को चौंका दिया था. तलाक के बाद वो अपने बच्चों की मिलकर परवरिश कर रहे हैं.तलाक के बाद भी दोनों का रिश्ता काफी स्ट्रॉन्ग है.
+
+दोनों एक दूसरे के हर सुख-दुख में साथ देते हैं. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/story/mahi-vij-jay-bhanushali-3-kids-parents-14-year-marriage-ends-to-get-married-second-time-tmovf-dskc-2714831-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Mahhi Vij-Jay Bhanushali Reunion: 3 बच्चों के मां-बाप, तोड़ी 14 साल की शादी, दूसरी बार घर बसाएंगे माही-जय? - AajTak`,
+    summary_hi: `&#039;बिग बॉस 20&#039; में इस समय फैमिली वीक चल रहा है. कंटेस्टेंट अपने घरवालों से मिलकर काफी भावुक होते नजर आए. टीवी एक्ट्रेस माही विज से मिलने उनके एक्स हसबैंड जय भानुशाली और तीनों बच्चे शो में पहुंचे. महीनों बाद अपने बच्चों संग मिलकर माह`,
+    content_hi: `&#039;बिग बॉस 20&#039; में इस समय फैमिली वीक चल रहा है. कंटेस्टेंट अपने घरवालों से मिलकर काफी भावुक होते नजर आए. टीवी एक्ट्रेस माही विज से मिलने उनके एक्स हसबैंड जय भानुशाली और तीनों बच्चे शो में पहुंचे. महीनों बाद अपने बच्चों संग मिलकर माही फूट-फूटकर रोईं. और पढ़ेंजय-माही फिर होंगे एक?सबसे खास बात यह रही कि तलाक के बाद भी जय भानुशाली शो में एक्स वाइफ माही विज को सपोर्ट करने पहुंचे.
+
+जय ने माही को उनका गेम स्ट्रॉन्ग करने के लिए जमकर मोटिवेट किया. दोनों एक दूसरे पर प्यार लुटाते नजर आए.तलाक के बाद भी जय और माही का खूबसूरत बॉन्ड देखकर घरवालों समेत फैंस भी उनकी तारीफ करते थक नहीं रहे हैं. फैंस का कहना है कि माही और जय को फिर से एक हो जाना चाहिए. बिग बॉस फैमिली वीक एपिसोड ऑन एयर होने के बाद फैंस एक्स कपल माही और जय की तारीफ करते थक नहीं रहे हैं.
+
+View this post on Instagram           A post shared by 🅾🅽🆄🆇🅴🅳🅸🆃🆉 (@onuxeditz) शो के वीडियो क्लिप वायरल हो रहे हैं, जिनपर एक यूजर ने लिखा- उम्मीद है कि दोनों जल्द दो से एक हो जाएंगे. दोनों को फिर से साथ देखकर काफी अच्छा लगा. एक और यूजर ने लिखा- जय और माही काफी मैच्योर हैं. उम्मीद है कि दोनों फिर से साथ हो जाएंगे.
+
+Advertisement         i love couple since jhalak dikhla ja I love chemistry the should re marry to each other abhi bhi time hai @mahhivij, @imjaybhanushali. as you can marry again #mahhivij #jaybhanushali https://t.co/FgBJWWeZ1A— Usama (@ApexSoluti165) December 4, 2026  If getting back with your ex looks like THIS, I’d say YES a million, billion, infinite times over!
+
+🥺🥺 Nazar na lage! 🧿❤️ #MahhiVij #JayBhanushali #BiggBoss20 https://t.co/sdbQWPpSqy— Tea-ya (@tiyayayahere) December 4, 202614 साल की तोड़ी थी शादी?माही विज और जय भानुशाली की बात करें तो दोनों एक समय पर टीवी टाउन के मोस्ट पावरफुल कपल में शुमार थे. माही और जय ने साल 2011 में शादी रचाई थी.
+
+शादी के सालों बाद कपल ने बेटी तारा का वेलकम किया. इसके अलावा उनके दो अडोप्टेड बच्चे भी हैं. हालांकि, शादी के 14 साल बाद इस साल की शुरुआत में जय-माही ने आपसी सहमति से अलग होने का ऐलान करके हर किसी को चौंका दिया था. तलाक के बाद वो अपने बच्चों की मिलकर परवरिश कर रहे हैं.तलाक के बाद भी दोनों का रिश्ता काफी स्ट्रॉन्ग है.
+
+दोनों एक दूसरे के हर सुख-दुख में साथ देते हैं. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/story/mahi-vij-jay-bhanushali-3-kids-parents-14-year-marriage-ends-to-get-married-second-time-tmovf-dskc-2714831-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Mahhi Vij-Jay Bhanushali Reunion: 3 बच्चों के मां-बाप, तोड़ी 14 साल की शादी, दूसरी बार घर बसाएंगे माही-जय? - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 644,
+    title: `FIFA World Cup Beats IPL on YouTube's Trending Topics List in India in 2026 - Open Magazine`,
+    slug: `fifa-world-cup-beats-ipl-on-youtubes-trending-topics-list-in-india-in-2026`,
+    original_title: `FIFA World Cup Beats IPL on YouTube's Trending Topics List in India in 2026 - Open Magazine`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:47Z`,
+    updated_at: `2026-12-05T14:37:47Z`,
+    source_name: `Open Magazine`,
+    source_url: `https://openthemagazine.com/india/fifa-world-cup-beats-ipl-on-youtubes-trending-topics-list-in-india-in-2026`,
+    source_courtesy: `Source: Open Magazine`,
+    image_url: `/images/articles/fifa-world-cup-beats-ipl-on-youtubes-trending-topics-list-in-india-in-2026.png`,
+    image_alt: `FIFA World Cup Beats IPL on YouTube's Trending Topics List in India in 2026 - Open Magazine`,
+    image_courtesy: `Image: Open Magazine (External Source Attribution)`,
+    image_photographer: `Open Magazine`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Cricket may command a formidable following in India, but YouTube's latest year-end rankings offer an interesting surprise: the FIFA World Cup was the country's top trending topic on the platform in 2026, ahead of both the IPL and the ICC Me`,
+    content: `Cricket may command a formidable following in India, but YouTube's latest year-end rankings offer an interesting surprise: the FIFA World Cup was the country's top trending topic on the platform in 2026, ahead of both the IPL and the ICC Men's T20 World Cup. According to YouTube's Culture & Trends Report 2026, the FIFA World Cup occupied the first position among India's trending topics.
+
+The IPL 2026 ranked third, while the ICC Men's T20 World Cup came in fifth. The rankings suggest that football managed to capture considerable attention on a platform where cricket tournaments have traditionally enjoyed enormous cultural visibility. The list, however, was not dominated by sport alone.
+
+The 2026 Tamil Nadu Legislative Assembly election, specifically the TVK reference, ranked second, putting electoral politics ahead of the IPL. CJP appeared at fourth position, while Dhurandhar The Revenge was sixth. Mythology also found space in the country's online viewing conversation.
+
+Ramayana: Part 1 ranked seventh, followed by Hanuman Ansh at eighth. The presence of two mythology-related titles in the top 10 points to the continued visibility of stories rooted in India's cultural and religious imagination on digital platforms. Gaming remained another significant draw, with Grand Theft Auto VI securing the ninth position.
+
+Sheru rounded off the trending topics list at tenth. The creator rankings offered another glimpse into India's diverse YouTube ecosystem. MrBeast topped the list, followed by Shreemani Tripathi and Loveneet Valecha. Tech Master and The Roamer Amit occupied the fourth and fifth positions, respectively.
+
+Keshav Shashi Vlogs, Kishore Mondal Official, Aaryan Kelvin and Box Of Vengeance also featured among the top 10, with Harsh Pushptode completing the list. Music, meanwhile, reflected the platform's appetite for a mix of regional sounds and mainstream releases. Shashwat Sachdev, Madhubanti Bagchi and Jasmine Sandlas' Shararat topped the list of India's most popular songs on YouTube, followed by Gehra Hua, featuring Shashwat Sachdev, Arijit Singh, Irshad Kamil and Armaan Khan.
+
+Banjaare's Bairan took the third position. The Shorts music rankings had a different flavour. Dil Lagana Mana Tha by Krish Mondal and Kishore Mondal topped the list, while the Brazilian funk track NO BATIDÃO by ZXKAI and slxughter came second. Bairan occupied the third position. Taken together, the rankings show how India's YouTube attention is spread across sporting spectacles, regional politics, mythology, entertainment and music.
+
+The most striking takeaway, though, is that football managed to outrank two major cricket tournaments in the country's trending topics list.
+
+---
+
+**Original Source:** [Open Magazine](https://openthemagazine.com/india/fifa-world-cup-beats-ipl-on-youtubes-trending-topics-list-in-india-in-2026)`,
+    title_en: `FIFA World Cup Beats IPL on YouTube's Trending Topics List in India in 2026 - Open Magazine`,
+    summary_en: `Cricket may command a formidable following in India, but YouTube's latest year-end rankings offer an interesting surprise: the FIFA World Cup was the country's top trending topic on the platform in 2026, ahead of both the IPL and the ICC Me`,
+    content_en: `Cricket may command a formidable following in India, but YouTube's latest year-end rankings offer an interesting surprise: the FIFA World Cup was the country's top trending topic on the platform in 2026, ahead of both the IPL and the ICC Men's T20 World Cup. According to YouTube's Culture & Trends Report 2026, the FIFA World Cup occupied the first position among India's trending topics.
+
+The IPL 2026 ranked third, while the ICC Men's T20 World Cup came in fifth. The rankings suggest that football managed to capture considerable attention on a platform where cricket tournaments have traditionally enjoyed enormous cultural visibility. The list, however, was not dominated by sport alone.
+
+The 2026 Tamil Nadu Legislative Assembly election, specifically the TVK reference, ranked second, putting electoral politics ahead of the IPL. CJP appeared at fourth position, while Dhurandhar The Revenge was sixth. Mythology also found space in the country's online viewing conversation.
+
+Ramayana: Part 1 ranked seventh, followed by Hanuman Ansh at eighth. The presence of two mythology-related titles in the top 10 points to the continued visibility of stories rooted in India's cultural and religious imagination on digital platforms. Gaming remained another significant draw, with Grand Theft Auto VI securing the ninth position.
+
+Sheru rounded off the trending topics list at tenth. The creator rankings offered another glimpse into India's diverse YouTube ecosystem. MrBeast topped the list, followed by Shreemani Tripathi and Loveneet Valecha. Tech Master and The Roamer Amit occupied the fourth and fifth positions, respectively.
+
+Keshav Shashi Vlogs, Kishore Mondal Official, Aaryan Kelvin and Box Of Vengeance also featured among the top 10, with Harsh Pushptode completing the list. Music, meanwhile, reflected the platform's appetite for a mix of regional sounds and mainstream releases. Shashwat Sachdev, Madhubanti Bagchi and Jasmine Sandlas' Shararat topped the list of India's most popular songs on YouTube, followed by Gehra Hua, featuring Shashwat Sachdev, Arijit Singh, Irshad Kamil and Armaan Khan.
+
+Banjaare's Bairan took the third position. The Shorts music rankings had a different flavour. Dil Lagana Mana Tha by Krish Mondal and Kishore Mondal topped the list, while the Brazilian funk track NO BATIDÃO by ZXKAI and slxughter came second. Bairan occupied the third position. Taken together, the rankings show how India's YouTube attention is spread across sporting spectacles, regional politics, mythology, entertainment and music.
+
+The most striking takeaway, though, is that football managed to outrank two major cricket tournaments in the country's trending topics list.
+
+---
+
+**Original Source:** [Open Magazine](https://openthemagazine.com/india/fifa-world-cup-beats-ipl-on-youtubes-trending-topics-list-in-india-in-2026)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Open Magazine.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for FIFA World Cup Beats IPL on YouTube's Trending Topics List in India in 2026 - Open Magazine.`,
+    primary_source: `Open Magazine`,
+  },
+  {
+    id: 645,
+    title: `रामायण ने 31वें दिन 6 बजे तक तोड़े 7 फिल्मों के रिकॉर्ड, 5 मूवी मिलकर भी कुछ नहीं बिगाड़ - ABP News`,
+    slug: `31-6-7-5-abp-news-2026`,
+    original_title: `रामायण ने 31वें दिन 6 बजे तक तोड़े 7 फिल्मों के रिकॉर्ड, 5 मूवी मिलकर भी कुछ नहीं बिगाड़ - ABP News`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T14:37:49Z`,
+    updated_at: `2026-12-05T14:37:49Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/entertainment/bollywood/ramayana-box-office-collection-day-31-breaks-7-movies-records-including-dangal-3223573`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/31-6-7-5-abp-news-2026.jpg`,
+    image_alt: `रामायण ने 31वें दिन 6 बजे तक तोड़े 7 फिल्मों के रिकॉर्ड, 5 मूवी मिलकर भी कुछ नहीं बिगाड़ - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `रणबीर कपूर और साई पल्लवी की फिल्म 'रामायण' इन दिनों थिएटर से लेकर बॉक्स ऑफिस तक पर छाई हुई है. नई रिलीज फिल्में भी इसका कुछ नहीं बिगाड़ पा रही हैं. नितेश तिवारी की फिल्म एक के बाद एक नए रिकॉर्ड्स बना रही है. ऐसे में इस हफ्ते सिनेमाघरों में `,
+    content: `रणबीर कपूर और साई पल्लवी की फिल्म 'रामायण' इन दिनों थिएटर से लेकर बॉक्स ऑफिस तक पर छाई हुई है. नई रिलीज फिल्में भी इसका कुछ नहीं बिगाड़ पा रही हैं. नितेश तिवारी की फिल्म एक के बाद एक नए रिकॉर्ड्स बना रही है. ऐसे में इस हफ्ते सिनेमाघरों में साउथ से लेकर बॉलीवुड तक 5 फिल्में 'रामायण' को टक्कर दे रही हैं, जिसमें 'रामायण' ने सबको पीछे छोड़ दिया है.
+
+'रामायण' की रिलीज को 31 दिन पूरे हो गए हैं और इतने समय में फिल्म ने बॉक्स ऑफिस पर कई बड़े रिकॉर्ड्स को तोड़ दिया और इसके आगे कोई भी नई फिल्में नहीं टिक पाईं. इस वीक इसके आगे 'ये प्रेम मोल लिया', 'गनमास्टर जी9', 'मातृभूमि', 'ईठा' और तेलुगु फिल्म 'वृषकर्मा' है. फिर भी नितेश तिवारी की फिल्म ने बॉक्स ऑफिस पर 31वें दिन 6 बजे तक 7 फिल्मों के रिकॉर्ड को तोड़ दिया है.
+
+'रामायण' का डे-31 बॉक्स ऑफिस कलेक्शन
+'रामायण' की कमाई में लगातार गिरावट देखने के लिए मिल रही है. ये सिलसिला 28वें दिन से बरकरार है.&nbsp;- सैकनिल्क के अनुसार, फिल्म ने 28वें दिन 26.7% गिरावट के साथ 4.95 करोड़ का कलेक्शन किया था.- जबकि 29वें दिन 11.1% की गिरावट के साथ 4.40 करोड़ का बिजनेस किया था.&nbsp;- वहीं, 30वें दिन भी इसकी कमाई में 27.3% गिरावट आई और इसने 3.20 करोड़ का कारोबार किया था.- अब 31वें दिन इसकी कमाई में उछाल देखने के लिए मिली है.
+
+इसने शाम 6 बजे तक 3.28 करोड़ का कलेक्शन कर लिया है.- इसके बाद इसका टोटल इंडिया नेट कलेक्शन 1,060.73 करोड़ पहुंच गया है. 'रामायण' तोड़े 7 फिल्मों के 31वें दिन की कमाई के रिकॉर्ड्स&nbsp; &nbsp;इसके साथ ही 'रामायण' ने 31वें दिन भी शानदार कलेक्शन किया और इसी के साथ ही इसने पांचवे शनिवार यानी कि 31वें दिन भी कमाई के मामले में 7 फिल्मों के रिकॉर्ड्स को तोड़ दिया है.
+
+देखिए लिस्ट... 1. दंगल- 2.80 करोड़2. कांतारा- 2.70 करोड़3. दृश्यम 2- 2.56 करोड़4. भूल भुलैया 2- 2.51 करोड़5. 3 ईडियट्स- 2.42 करोड़6. भूल भुलैया 3- 2.40 करोड़7. जवान- 2.30 करोड़
+जानें बाकी की 5 फिल्मों का हाल
+इसके साथ ही 'रामायण' के टक्कर देने वाली पांचों फिल्मों के बारे में बात की जाए तो ये सभी भी ठीक-ठाक कमाई कर रही हैं.
+
+जहां 'रामायण' 31वें दिन सिंगर डिजिट में कमाई कर रही है वहीं, बाकी की 5 फिल्में अपने दूसरे दिन और दूसरे वीक में सिंगल डिजिट में कमाई कर रही हैं.&nbsp;
+सैकनिल्क के अनुसार, शाम 6 बजे तक 'मातृभूमि' ने 2.72 करोड़, 'ईठा' ने 4.41 करोड़, 'ये प्रेम मोल लिया' 39 लाख, 'गनमास्टर जी9' 23 लाख और तेलुगु फिल्म 'वृषकर्मा' ने 4.31 करोड़ का बिजनेस कर लिया है.
+
+हालांकि, 'रामायण' की कमाई इनसे कम ही है लेकिन हालिया रिलीज और 31वें दिन के लिहाज से देखा जाए तो नितेश तिवारी की फिल्म ही अच्छा परफॉर्म कर रही है.
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/bollywood/ramayana-box-office-collection-day-31-breaks-7-movies-records-including-dangal-3223573)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `रामायण ने 31वें दिन 6 बजे तक तोड़े 7 फिल्मों के रिकॉर्ड, 5 मूवी मिलकर भी कुछ नहीं बिगाड़ - ABP News`,
+    summary_hi: `रणबीर कपूर और साई पल्लवी की फिल्म 'रामायण' इन दिनों थिएटर से लेकर बॉक्स ऑफिस तक पर छाई हुई है. नई रिलीज फिल्में भी इसका कुछ नहीं बिगाड़ पा रही हैं. नितेश तिवारी की फिल्म एक के बाद एक नए रिकॉर्ड्स बना रही है. ऐसे में इस हफ्ते सिनेमाघरों में `,
+    content_hi: `रणबीर कपूर और साई पल्लवी की फिल्म 'रामायण' इन दिनों थिएटर से लेकर बॉक्स ऑफिस तक पर छाई हुई है. नई रिलीज फिल्में भी इसका कुछ नहीं बिगाड़ पा रही हैं. नितेश तिवारी की फिल्म एक के बाद एक नए रिकॉर्ड्स बना रही है. ऐसे में इस हफ्ते सिनेमाघरों में साउथ से लेकर बॉलीवुड तक 5 फिल्में 'रामायण' को टक्कर दे रही हैं, जिसमें 'रामायण' ने सबको पीछे छोड़ दिया है.
+
+'रामायण' की रिलीज को 31 दिन पूरे हो गए हैं और इतने समय में फिल्म ने बॉक्स ऑफिस पर कई बड़े रिकॉर्ड्स को तोड़ दिया और इसके आगे कोई भी नई फिल्में नहीं टिक पाईं. इस वीक इसके आगे 'ये प्रेम मोल लिया', 'गनमास्टर जी9', 'मातृभूमि', 'ईठा' और तेलुगु फिल्म 'वृषकर्मा' है. फिर भी नितेश तिवारी की फिल्म ने बॉक्स ऑफिस पर 31वें दिन 6 बजे तक 7 फिल्मों के रिकॉर्ड को तोड़ दिया है.
+
+'रामायण' का डे-31 बॉक्स ऑफिस कलेक्शन
+'रामायण' की कमाई में लगातार गिरावट देखने के लिए मिल रही है. ये सिलसिला 28वें दिन से बरकरार है.&nbsp;- सैकनिल्क के अनुसार, फिल्म ने 28वें दिन 26.7% गिरावट के साथ 4.95 करोड़ का कलेक्शन किया था.- जबकि 29वें दिन 11.1% की गिरावट के साथ 4.40 करोड़ का बिजनेस किया था.&nbsp;- वहीं, 30वें दिन भी इसकी कमाई में 27.3% गिरावट आई और इसने 3.20 करोड़ का कारोबार किया था.- अब 31वें दिन इसकी कमाई में उछाल देखने के लिए मिली है.
+
+इसने शाम 6 बजे तक 3.28 करोड़ का कलेक्शन कर लिया है.- इसके बाद इसका टोटल इंडिया नेट कलेक्शन 1,060.73 करोड़ पहुंच गया है. 'रामायण' तोड़े 7 फिल्मों के 31वें दिन की कमाई के रिकॉर्ड्स&nbsp; &nbsp;इसके साथ ही 'रामायण' ने 31वें दिन भी शानदार कलेक्शन किया और इसी के साथ ही इसने पांचवे शनिवार यानी कि 31वें दिन भी कमाई के मामले में 7 फिल्मों के रिकॉर्ड्स को तोड़ दिया है.
+
+देखिए लिस्ट... 1. दंगल- 2.80 करोड़2. कांतारा- 2.70 करोड़3. दृश्यम 2- 2.56 करोड़4. भूल भुलैया 2- 2.51 करोड़5. 3 ईडियट्स- 2.42 करोड़6. भूल भुलैया 3- 2.40 करोड़7. जवान- 2.30 करोड़
+जानें बाकी की 5 फिल्मों का हाल
+इसके साथ ही 'रामायण' के टक्कर देने वाली पांचों फिल्मों के बारे में बात की जाए तो ये सभी भी ठीक-ठाक कमाई कर रही हैं.
+
+जहां 'रामायण' 31वें दिन सिंगर डिजिट में कमाई कर रही है वहीं, बाकी की 5 फिल्में अपने दूसरे दिन और दूसरे वीक में सिंगल डिजिट में कमाई कर रही हैं.&nbsp;
+सैकनिल्क के अनुसार, शाम 6 बजे तक 'मातृभूमि' ने 2.72 करोड़, 'ईठा' ने 4.41 करोड़, 'ये प्रेम मोल लिया' 39 लाख, 'गनमास्टर जी9' 23 लाख और तेलुगु फिल्म 'वृषकर्मा' ने 4.31 करोड़ का बिजनेस कर लिया है.
+
+हालांकि, 'रामायण' की कमाई इनसे कम ही है लेकिन हालिया रिलीज और 31वें दिन के लिहाज से देखा जाए तो नितेश तिवारी की फिल्म ही अच्छा परफॉर्म कर रही है.
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/entertainment/bollywood/ramayana-box-office-collection-day-31-breaks-7-movies-records-including-dangal-3223573)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक रामायण ने 31वें दिन 6 बजे तक तोड़े 7 फिल्मों के रिकॉर्ड, 5 मूवी मिलकर भी कुछ नहीं बिगाड़ - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+{
     id: 628,
     title: `Gardner brilliance ends Sixers' title drought in dramatic final`,
     slug: `gardner-brilliance-ends-sixers-title-drought-in-dramatic-final-2026`,
