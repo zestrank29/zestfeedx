@@ -52,7 +52,1545 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 578,
+    title: `Bancroft tons up amid absorbing battle with Lyon`,
+    slug: `bancroft-tons-up-amid-absorbing-battle-with-lyon-2026`,
+    original_title: `Bancroft tons up amid absorbing battle with Lyon`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:37:05Z`,
+    updated_at: `2026-12-05T04:37:05Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565613.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Bancroft tons up amid absorbing battle with Lyon`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The Western Australia opener continued his excellent season while Lyon turned his day around with three wickets`,
+    content: `The Western Australia opener continued his excellent season while Lyon turned his day around with three wickets
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565613.html?ex_cid=OTC-RSS)`,
+    title_en: `Bancroft tons up amid absorbing battle with Lyon`,
+    summary_en: `The Western Australia opener continued his excellent season while Lyon turned his day around with three wickets`,
+    content_en: `The Western Australia opener continued his excellent season while Lyon turned his day around with three wickets
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565613.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-578`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 10:07:05 IST`,
+    detected_at: `2026-12-05T04:37:04Z`,
+    verified_at: `2026-12-05T04:37:05Z`,
+    approved_at: `2026-12-05T04:37:05Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Bancroft tons up amid absorbing battle with Lyon.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 579,
+    title: `Weatherald misses out as selectors prepare to name extra batter`,
+    slug: `weatherald-misses-out-as-selectors-prepare-to-name-extra-batter-2026`,
+    original_title: `Weatherald misses out as selectors prepare to name extra batter`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:37:05Z`,
+    updated_at: `2026-12-05T04:37:05Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565536.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Weatherald misses out as selectors prepare to name extra batter`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Gabe Bell starred on the opening day in Adelaide as he claimed four wickets but SA fought back`,
+    content: `Gabe Bell starred on the opening day in Adelaide as he claimed four wickets but SA fought back
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565536.html?ex_cid=OTC-RSS)`,
+    title_en: `Weatherald misses out as selectors prepare to name extra batter`,
+    summary_en: `Gabe Bell starred on the opening day in Adelaide as he claimed four wickets but SA fought back`,
+    content_en: `Gabe Bell starred on the opening day in Adelaide as he claimed four wickets but SA fought back
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565536.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-579`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-05 10:07:05 IST`,
+    detected_at: `2026-12-05T04:37:04Z`,
+    verified_at: `2026-12-05T04:37:05Z`,
+    approved_at: `2026-12-05T04:37:05Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Weatherald misses out as selectors prepare to name extra batter.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 562,
+    title: `El Niño's shadow may have fed a 2024 malaria surge in two low-risk districts of northeast India - Research Matters`,
+    slug: `el-nios-shadow-may-have-fed-a-2024-malaria-surge-in-two-low-risk-distr-2026`,
+    original_title: `El Niño's shadow may have fed a 2024 malaria surge in two low-risk districts of northeast India - Research Matters`,
+    category: `health`,
+    topic: `seasonal-illnesses`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:31Z`,
+    updated_at: `2026-12-05T04:35:31Z`,
+    source_name: `Research Matters`,
+    source_url: `https://researchmatters.in/news/el-ninos-shadow-may-have-fed-a-2024-malaria-surge-in-two-low-risk-districts-of-northeast-india`,
+    source_courtesy: `Source: Research Matters`,
+    image_url: `/images/articles/el-nios-shadow-may-have-fed-a-2024-malaria-surge-in-two-low-risk-distr-2026.webp`,
+    image_alt: `El Niño's shadow may have fed a 2024 malaria surge in two low-risk districts of northeast India - Research Matters`,
+    image_courtesy: `Image: Research Matters (External Source Attribution)`,
+    image_photographer: `Research Matters`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Reported malaria cases jumped more than 14-fold in Alipurduar and more than 14-fold in Kokrajhar in 2024. Models linking lagged temperature, rainfall and humidity state that a possible El Niño effect could explain the surges.`,
+    content: `Reported malaria cases jumped more than 14-fold in Alipurduar and more than 14-fold in Kokrajhar in 2024. Models linking lagged temperature, rainfall and humidity state that a possible El Niño effect could explain the surges.
+
+Malaria infection rates are falling in India, with the annual parasite incidence (API), the number of cases in 1000 people, below 1 since 2012. Researchers from the Indian Institute of Technology (IIT) Bombay, ICMR–National Institute of Health Research, District Health & Family Welfare Samiti, Alipurduar, Northeastern Space Applications Centre (NESAC), Meghalaya, ICMR – National Institute of Epidemiology (ICMR-NIE), National Center for Vector Borne Diseases Control (NCVBDC), Directorate of National Vector Borne Disease Control Programme, Government of India, and the Model Rural Health Research Unit (MRHRU) examined an unusual flare-up in 2024. It struck two neighbouring districts, Alipurduar in West Bengal and Kokrajhar in Assam. Both sit near the Bhutan border, and Alipurduar lies along the chicken neck corridor that links northeast India to the rest of the country.
+
+Both districts are partly forested (about 40% in Alipurduar and 29% in Kokrajhar) and receive heavy rain, 170–200 cm a year. In 2024, unlike other years, malaria cases shot up, with API values of 4.5 in Alipurduar and 35.9 in Kokrajhar. Cases peaked from September to November. The authors note that field investigations in Alipurduar pointed to forest exposure as a risk factor.
+
+With rising global temperatures, the researchers wanted to check whether weather and El Niño were behind the outbreak. The team assembled data on the El Niño–Southern Oscillation signal (ENSO), a natural phenomenon that causes sea-surface temperature anomalies. The team observed a positive effect from May 2023 that peaked in December 2023 and January 2024.
+
+Temperature was one of the variables that mattered in both districts, with a two- to three-month delay. In Alipurduar, each extra °C two months earlier was associated with a 0.2 rise in cases. In Kokrajhar, each extra °C three months earlier was associated with a 0.33 rise. Rainfall was negatively associated with cases, at a one-month lag in Alipurduar and no lag in Kokrajhar, which the authors link to larvae being washed away and breeding sites being lost.
+
+El Niño modified these effects. In Alipurduar, the temperature effect grew stronger as the ENSO anomaly increased. Earlier studies also linked ENSO to increased malaria in Venezuela, Colombia, Peru, Guyana, French Guiana, and Ethiopia. Because ENSO forecasts reach months ahead, the researchers argue that malaria early-warning systems in northeast India should take into account El Niño conditions. This would let health departments plan surveillance and vector control before the peak, especially in low-API districts that are otherwise deprioritised.
+
+Source: Climatic drivers of the 2024 malaria outbreak in two neighbouring districts in northeastern India and its corridor: The indirect role of El Niño
+
+---
+
+**Original Source:** [Research Matters](https://researchmatters.in/news/el-ninos-shadow-may-have-fed-a-2024-malaria-surge-in-two-low-risk-districts-of-northeast-india)`,
+    title_en: `El Niño's shadow may have fed a 2024 malaria surge in two low-risk districts of northeast India - Research Matters`,
+    summary_en: `Reported malaria cases jumped more than 14-fold in Alipurduar and more than 14-fold in Kokrajhar in 2024. Models linking lagged temperature, rainfall and humidity state that a possible El Niño effect could explain the surges.`,
+    content_en: `Reported malaria cases jumped more than 14-fold in Alipurduar and more than 14-fold in Kokrajhar in 2024. Models linking lagged temperature, rainfall and humidity state that a possible El Niño effect could explain the surges.
+
+Malaria infection rates are falling in India, with the annual parasite incidence (API), the number of cases in 1000 people, below 1 since 2012. Researchers from the Indian Institute of Technology (IIT) Bombay, ICMR–National Institute of Health Research, District Health & Family Welfare Samiti, Alipurduar, Northeastern Space Applications Centre (NESAC), Meghalaya, ICMR – National Institute of Epidemiology (ICMR-NIE), National Center for Vector Borne Diseases Control (NCVBDC), Directorate of National Vector Borne Disease Control Programme, Government of India, and the Model Rural Health Research Unit (MRHRU) examined an unusual flare-up in 2024. It struck two neighbouring districts, Alipurduar in West Bengal and Kokrajhar in Assam. Both sit near the Bhutan border, and Alipurduar lies along the chicken neck corridor that links northeast India to the rest of the country.
+
+Both districts are partly forested (about 40% in Alipurduar and 29% in Kokrajhar) and receive heavy rain, 170–200 cm a year. In 2024, unlike other years, malaria cases shot up, with API values of 4.5 in Alipurduar and 35.9 in Kokrajhar. Cases peaked from September to November. The authors note that field investigations in Alipurduar pointed to forest exposure as a risk factor.
+
+With rising global temperatures, the researchers wanted to check whether weather and El Niño were behind the outbreak. The team assembled data on the El Niño–Southern Oscillation signal (ENSO), a natural phenomenon that causes sea-surface temperature anomalies. The team observed a positive effect from May 2023 that peaked in December 2023 and January 2024.
+
+Temperature was one of the variables that mattered in both districts, with a two- to three-month delay. In Alipurduar, each extra °C two months earlier was associated with a 0.2 rise in cases. In Kokrajhar, each extra °C three months earlier was associated with a 0.33 rise. Rainfall was negatively associated with cases, at a one-month lag in Alipurduar and no lag in Kokrajhar, which the authors link to larvae being washed away and breeding sites being lost.
+
+El Niño modified these effects. In Alipurduar, the temperature effect grew stronger as the ENSO anomaly increased. Earlier studies also linked ENSO to increased malaria in Venezuela, Colombia, Peru, Guyana, French Guiana, and Ethiopia. Because ENSO forecasts reach months ahead, the researchers argue that malaria early-warning systems in northeast India should take into account El Niño conditions. This would let health departments plan surveillance and vector control before the peak, especially in low-API districts that are otherwise deprioritised.
+
+Source: Climatic drivers of the 2024 malaria outbreak in two neighbouring districts in northeastern India and its corridor: The indirect role of El Niño
+
+---
+
+**Original Source:** [Research Matters](https://researchmatters.in/news/el-ninos-shadow-may-have-fed-a-2024-malaria-surge-in-two-low-risk-districts-of-northeast-india)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Research Matters.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for El Niño's shadow may have fed a 2024 malaria surge in two low-risk districts of northeast India - Research Matters.`,
+    primary_source: `Research Matters`,
+  },
+  {
+    id: 563,
+    title: `अमेरिका में खसरे की वापसी से टीकाकरण पर उठे सवाल - GK Today`,
+    slug: `gk-today-2026`,
+    original_title: `अमेरिका में खसरे की वापसी से टीकाकरण पर उठे सवाल - GK Today`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:33Z`,
+    updated_at: `2026-12-05T04:35:33Z`,
+    source_name: `GK Today`,
+    source_url: `https://www.gktoday.in/hindi/%E0%A4%85%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%96%E0%A4%B8%E0%A4%B0%E0%A5%87-%E0%A4%95%E0%A5%80-%E0%A4%B5%E0%A4%BE%E0%A4%AA%E0%A4%B8%E0%A5%80/`,
+    source_courtesy: `Source: GK Today`,
+    image_url: `https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `अमेरिका में खसरे की वापसी से टीकाकरण पर उठे सवाल - GK Today`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `अमेरिका ने 17 नवंबर 2026 को खसरा उन्मूलन का दर्जा खो दिया। पैन अमेरिकी स्वास्थ्य संगठन (पीएएचओ) की स्वतंत्र क्षेत्रीय सत्यापन समिति ने पाया कि देश में खसरे का स्थानीय प्रसार फिर शुरू हो गया है। अमेरिका को यह दर्जा वर्ष 2000 में मिला था।`,
+    content: `अमेरिका ने 17 नवंबर 2026 को खसरा उन्मूलन का दर्जा खो दिया। पैन अमेरिकी स्वास्थ्य संगठन (पीएएचओ) की स्वतंत्र क्षेत्रीय सत्यापन समिति ने पाया कि देश में खसरे का स्थानीय प्रसार फिर शुरू हो गया है। अमेरिका को यह दर्जा वर्ष 2000 में मिला था।
+
+किसी देश में एक ही विषाणु-प्रकार और वंश से जुड़ी संक्रमण-श्रृंखला कम से कम 12 महीने तक जारी रहे, तो वहां खसरे का उन्मूलन दर्जा समाप्त माना जाता है। अमेरिका में यह संक्रमण-श्रृंखला 20 जनवरी 2025 को शुरू हुई और 20 जनवरी 2026 को 12 महीने की अवधि पूरी कर गई। इसी आधार पर समिति ने स्थानीय प्रसार की पुष्टि की।
+
+30 नवंबर 2026 तक अमेरिका के 47 राज्यों या अन्य प्रशासनिक क्षेत्रों में खसरे के 6,039 पुष्ट मामले दर्ज किए गए थे। यह 1991 के बाद देश में संक्रमण की सबसे बड़ी वापसी है। राज्य स्वास्थ्य विभागों ने खसरे से जुड़ी कम से कम 14 मौतों की सूचना दी—नौ पेनसिल्वेनिया, तीन विस्कॉन्सिन तथा न्यूयॉर्क और वर्जीनिया में एक-एक। वहीं, रोग नियंत्रण एवं रोकथाम केंद्र (सीडीसी) ने रिपोर्टिंग और पुष्टि संबंधी अंतर का हवाला देते हुए आधिकारिक तौर पर नौ मौतें दर्ज कीं।
+
+खसरा, गलसुआ और रूबेला से बचाव के लिए दी जाने वाली एमएमआर वैक्सीन की कवरेज अमेरिका के किंडरगार्टन विद्यार्थियों में 2023-24 के 92.7 प्रतिशत से घटकर 2025-26 में 92.4 प्रतिशत रह गई। खसरे के प्रसार को रोकने के लिए 95 प्रतिशत टीकाकरण कवरेज को महत्वपूर्ण माना जाता है। अमेरिका का मौजूदा स्तर इस सीमा से नीचे है।
+
+17 नवंबर को औषधि अनुसंधान एवं निर्माता संघ के मुख्य चिकित्सा अधिकारी माइकल यबारा ने इस स्थिति को पूरी तरह रोकी जा सकने वाली सार्वजनिक स्वास्थ्य विफलता बताया और टीकाकरण कवरेज बढ़ाने की मांग की। मेक्सिको और बोलीविया ने भी नवंबर 2026 में खसरा उन्मूलन का दर्जा खोया, जबकि कनाडा का दर्जा नवंबर 2025 में समाप्त हुआ था।
+
+पीएएचओ, विश्व स्वास्थ्य संगठन का अमेरिका क्षेत्रीय कार्यालय है। खसरा उन्मूलन का दर्जा खोने का अर्थ यह नहीं कि देश में हर मामला समाप्त हो गया है; इसका संकेत है कि बीमारी का स्थानीय प्रसार निर्धारित अवधि तक जारी रहा। यह स्थिति टीकाकरण में कमी से पैदा होने वाले जोखिम और संक्रमण पर निगरानी की अहमियत को रेखांकित करती है।
+
+अमेरिका का अनुभव बताता है कि उन्मूलन का दर्जा बनाए रखने के लिए ऊंचा टीकाकरण कवरेज और समय पर संक्रमण-निगरानी लगातार जरूरी हैं।
+
+Your email address will not be published. Required fields are marked *
+
+---
+
+**मूल स्रोत (Original Source):** [GK Today](https://www.gktoday.in/hindi/%E0%A4%85%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%96%E0%A4%B8%E0%A4%B0%E0%A5%87-%E0%A4%95%E0%A5%80-%E0%A4%B5%E0%A4%BE%E0%A4%AA%E0%A4%B8%E0%A5%80/)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `अमेरिका में खसरे की वापसी से टीकाकरण पर उठे सवाल - GK Today`,
+    summary_hi: `अमेरिका ने 17 नवंबर 2026 को खसरा उन्मूलन का दर्जा खो दिया। पैन अमेरिकी स्वास्थ्य संगठन (पीएएचओ) की स्वतंत्र क्षेत्रीय सत्यापन समिति ने पाया कि देश में खसरे का स्थानीय प्रसार फिर शुरू हो गया है। अमेरिका को यह दर्जा वर्ष 2000 में मिला था।`,
+    content_hi: `अमेरिका ने 17 नवंबर 2026 को खसरा उन्मूलन का दर्जा खो दिया। पैन अमेरिकी स्वास्थ्य संगठन (पीएएचओ) की स्वतंत्र क्षेत्रीय सत्यापन समिति ने पाया कि देश में खसरे का स्थानीय प्रसार फिर शुरू हो गया है। अमेरिका को यह दर्जा वर्ष 2000 में मिला था।
+
+किसी देश में एक ही विषाणु-प्रकार और वंश से जुड़ी संक्रमण-श्रृंखला कम से कम 12 महीने तक जारी रहे, तो वहां खसरे का उन्मूलन दर्जा समाप्त माना जाता है। अमेरिका में यह संक्रमण-श्रृंखला 20 जनवरी 2025 को शुरू हुई और 20 जनवरी 2026 को 12 महीने की अवधि पूरी कर गई। इसी आधार पर समिति ने स्थानीय प्रसार की पुष्टि की।
+
+30 नवंबर 2026 तक अमेरिका के 47 राज्यों या अन्य प्रशासनिक क्षेत्रों में खसरे के 6,039 पुष्ट मामले दर्ज किए गए थे। यह 1991 के बाद देश में संक्रमण की सबसे बड़ी वापसी है। राज्य स्वास्थ्य विभागों ने खसरे से जुड़ी कम से कम 14 मौतों की सूचना दी—नौ पेनसिल्वेनिया, तीन विस्कॉन्सिन तथा न्यूयॉर्क और वर्जीनिया में एक-एक। वहीं, रोग नियंत्रण एवं रोकथाम केंद्र (सीडीसी) ने रिपोर्टिंग और पुष्टि संबंधी अंतर का हवाला देते हुए आधिकारिक तौर पर नौ मौतें दर्ज कीं।
+
+खसरा, गलसुआ और रूबेला से बचाव के लिए दी जाने वाली एमएमआर वैक्सीन की कवरेज अमेरिका के किंडरगार्टन विद्यार्थियों में 2023-24 के 92.7 प्रतिशत से घटकर 2025-26 में 92.4 प्रतिशत रह गई। खसरे के प्रसार को रोकने के लिए 95 प्रतिशत टीकाकरण कवरेज को महत्वपूर्ण माना जाता है। अमेरिका का मौजूदा स्तर इस सीमा से नीचे है।
+
+17 नवंबर को औषधि अनुसंधान एवं निर्माता संघ के मुख्य चिकित्सा अधिकारी माइकल यबारा ने इस स्थिति को पूरी तरह रोकी जा सकने वाली सार्वजनिक स्वास्थ्य विफलता बताया और टीकाकरण कवरेज बढ़ाने की मांग की। मेक्सिको और बोलीविया ने भी नवंबर 2026 में खसरा उन्मूलन का दर्जा खोया, जबकि कनाडा का दर्जा नवंबर 2025 में समाप्त हुआ था।
+
+पीएएचओ, विश्व स्वास्थ्य संगठन का अमेरिका क्षेत्रीय कार्यालय है। खसरा उन्मूलन का दर्जा खोने का अर्थ यह नहीं कि देश में हर मामला समाप्त हो गया है; इसका संकेत है कि बीमारी का स्थानीय प्रसार निर्धारित अवधि तक जारी रहा। यह स्थिति टीकाकरण में कमी से पैदा होने वाले जोखिम और संक्रमण पर निगरानी की अहमियत को रेखांकित करती है।
+
+अमेरिका का अनुभव बताता है कि उन्मूलन का दर्जा बनाए रखने के लिए ऊंचा टीकाकरण कवरेज और समय पर संक्रमण-निगरानी लगातार जरूरी हैं।
+
+Your email address will not be published. Required fields are marked *
+
+---
+
+**मूल स्रोत (Original Source):** [GK Today](https://www.gktoday.in/hindi/%E0%A4%85%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%96%E0%A4%B8%E0%A4%B0%E0%A5%87-%E0%A4%95%E0%A5%80-%E0%A4%B5%E0%A4%BE%E0%A4%AA%E0%A4%B8%E0%A5%80/)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट GK Today के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक अमेरिका में खसरे की वापसी से टीकाकरण पर उठे सवाल - GK Today से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `GK Today`,
+  },
+  {
+    id: 564,
+    title: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    slug: `f-16-goes-down-over-strait-of-hormuz-pilot-in-great-shape-says-trump-2026`,
+    original_title: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:33Z`,
+    updated_at: `2026-12-05T04:35:33Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/f-16-goes-down-over-strait-of-hormuz-pilot-in-great-shape-says-trump-2026.jpg`,
+    image_alt: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear e`,
+    content: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months.
+
+A U.S. official, who spoke on condition of anonymity to discuss a sensitive military operation, said a drone boat helped rescue the pilot after the jet went down over the Strait of Hormuz. Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC Tanker explodes near Strait of Hormuz as U.S.
+
+strikes Iranian sea drone: IRGC The U.S. ​military ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC storyline 1 “We don’t know exactly yet,” Mr.
+
+Trump told reporters at the Ronald Reagan Presidential Library in Simi Valley, California, where he is scheduled to give a speech. “It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough and every once in a while you hit something.
+
+But he’s in good shape. Great shape, actually,” he added. The crash was reported earlier by the Wall Street Journal. It is at least the second time a drone boat has rescued service members whose aircraft crashed near the Strait of Hormuz during the Iran war. In the first known operation of its kind by the American military, a drone boat picked up two aviators in June after their Army helicopter went down during a patrol off the coast of Oman, U.S.
+
+Central Command said then. The U.S. military then launched airstrikes on Iran after Mr. Trump blamed the Islamic Republic for shooting down the helicopter in June. Iran retaliated by launching attacks on Bahrain, Kuwait and Jordan.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece)`,
+    title_en: `F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump`,
+    summary_en: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear e`,
+    content_en: `Washington U.S. President Donald Trump on Friday said that an F-16 fighter jet crashed in West Asia region, but the pilot is “fine” and in “great shape”. https://www.thehindu.com/tag/donald-trump/ The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months.
+
+A U.S. official, who spoke on condition of anonymity to discuss a sensitive military operation, said a drone boat helped rescue the pilot after the jet went down over the Strait of Hormuz. Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC Tanker explodes near Strait of Hormuz as U.S.
+
+strikes Iranian sea drone: IRGC The U.S. ​military ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC storyline 1 “We don’t know exactly yet,” Mr.
+
+Trump told reporters at the Ronald Reagan Presidential Library in Simi Valley, California, where he is scheduled to give a speech. “It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough and every once in a while you hit something.
+
+But he’s in good shape. Great shape, actually,” he added. The crash was reported earlier by the Wall Street Journal. It is at least the second time a drone boat has rescued service members whose aircraft crashed near the Strait of Hormuz during the Iran war. In the first known operation of its kind by the American military, a drone boat picked up two aviators in June after their Army helicopter went down during a patrol off the coast of Oman, U.S.
+
+Central Command said then. The U.S. military then launched airstrikes on Iran after Mr. Trump blamed the Islamic Republic for shooting down the helicopter in June. Iran retaliated by launching attacks on Bahrain, Kuwait and Jordan.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 565,
+    title: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    slug: `politics-breaking-report-90046-565-2026`,
+    original_title: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:35Z`,
+    updated_at: `2026-12-05T04:35:35Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cm0evrld7vweo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-90046-565-2026.jpg`,
+    image_alt: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा?`,
+    summary_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल के पक्ष में वोट देने से क्या आरजेडी की सेक्युलर छवि पर असर पड़ेगा? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 566,
+    title: `Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Decrypt`,
+    slug: `bitcoin-crashes-below-50k-as-crypto-fear-hits-record-low-whats-next-de-2026`,
+    original_title: `Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Decrypt`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:37Z`,
+    updated_at: `2026-12-05T04:35:37Z`,
+    source_name: `Decrypt`,
+    source_url: `https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low`,
+    source_courtesy: `Source: Decrypt`,
+    image_url: `/images/articles/bitcoin-crashes-below-50k-as-crypto-fear-hits-record-low-whats-next-de-2026.jpg`,
+    image_alt: `Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Decrypt`,
+    image_courtesy: `Image: Decrypt (External Source Attribution)`,
+    image_photographer: `Decrypt`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? Decrypt Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen The Hindu Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears Bloomberg.com Physical gold`,
+    content: `### Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.
+
+Bitcoin fell below $50,000 on Friday as cryptocurrency market sentiment plunged to levels of pessimism rarely seen in the industry's history.
+
+The world's largest cryptocurrency traded as low as $49,546, changing hands at around $49,839 at the time of writing, down another 4.1% on the day. Bitcoin has now lost more than 60% of its value since its all-time high of nearly $126,000.
+
+The Crypto Fear and Greed Index developed by CoinMarketCap dropped to an intraday reading of 4 out of 100, the lowest in its published history. The index, which measures sentiment across the cryptocurrency market, stood at a relatively neutral 42 just a month ago.
+
+The separate Fear and Greed Index developed by Alternative.me, which focuses specifically on Bitcoin using factors such as volatility, trading activity and social media sentiment, fell from 13 to 6 overnight.
+
+That's one point above its historical minimum of 5, first recorded on August 22, 2019, and matched earlier this year. The current reading also matches the lowest levels registered during the disastrous bear market of 2022 and will be updated in 6 hours.
+
+Both indexes operate on a scale of zero to 100, with lower readings indicating greater fear.
+
+The latest wave of selling follows the U.S. National Security Agency's urgent warning on Wednesday advising operators of national security systems to accelerate their transition to quantum-resistant cryptography following discoveries by leading AI companies.
+
+Although subsequent reports indicated that OpenAI and Anthropic had not broken RSA-2048, a widely used cryptographic standard, uncertainty surrounding the undisclosed discoveries continues to weigh on the market. There is currently no public evidence that AI or quantum computers have compromised the digital signature algorithms securing Bitcoin.
+
+You can now act on the news you read: Go long or short Bitcoin with perpetual futures, all from your Decrypt Money Account.
+
+The cryptocurrency was already in considerable trouble before the encryption scare. Bitcoin recorded eight consecutive weeks of losses, U.S. spot Bitcoin ETFs suffered a record $6.2 billion in net outflows in November, and several historically reliable valuation models have failed to establish a convincing price floor.
+
+Thursday's crash also triggered more than $1.79 billion in liquidations across the cryptocurrency market, according to CoinGlass, as exchanges forcibly closed leveraged positions, exacerbating the selling pressure.
+
+Outside crypto, elevated Treasury yields, a strengthening U.S. dollar and expectations of another Federal Reserve interest rate hike have made conditions particularly unfavorable for speculative assets.
+
+### What price will Bitcoin hit in 2026?
+
+Markets via Jupiter. Odds are not certainty.
+
+Friday's employment report further complicated the economic outlook. The U.S. economy shed 6,000 jobs in November, with unemployment at 4%, leaving the Fed to contend with a weakening labor market alongside persistent inflation.
+
+### Bitcoin price: Oversold, but how much further can it fall?
+
+Bitcoin's daily chart suggests the cryptocurrency is increasingly vulnerable to a sharp relief rally, even as sellers remain firmly in control.
+
+The Relative Strength Index (RSI), which measures the speed and magnitude of recent price movements on a scale of zero to 100, has plunged to 15.01. Traders generally consider readings below 30 indicative of oversold conditions, making Bitcoin's current reading particularly extreme.
+
+An oversold market can experience a violent recovery as selling pressure becomes exhausted and short sellers close their positions. It does not, however, necessarily mean prices have bottomed.
+
+Bitcoin's Average Directional Index (ADX), which measures the strength of a trend regardless of its direction, stands at 50.51. Readings above 25 typically indicate a strong trend, and the substantial gap between the negative and positive directional indicators confirms that the prevailing trend remains overwhelmingly bearish.
+
+Bitcoin's 50-day exponential moving average (EMA), which gives greater weight to recent prices, sits at $67,667, well below its 200-day EMA of $73,278. That configuration, commonly known as a death cross, reinforces the longer-term bearish outlook.
+
+Should Bitcoin bounce, the first hurdle would be reclaiming $50,000, followed by the $54,000-$59,000 range that had absorbed previous sell-offs since 2024. Former support levels often become resistance as investors who bought near those prices look to exit their positions.
+
+A more substantial recovery could take Bitcoin toward $67,583. The proximity of the 50-day EMA makes this an especially significant resistance zone, followed by the 200-day EMA near $73,300 and another Fibonacci level at $78,741.
+
+Should the selling continue, historical price action points to potential support around $45,642, approximately 8.4% below Bitcoin's current price.
+
+A sustained breakdown of that level could eventually expose the psychologically important $40,000 mark and, in a more severe bearish scenario, the $30,194 region that repeatedly acted as support and resistance during the previous market cycle.
+
+For now, Bitcoin is approaching its first weekly close below $50,000 since 2024. Its next major macroeconomic test comes on December 9, when the Federal Reserve announces its interest rate decision.
+
+The views and opinions expressed by the author are for informational purposes only and do not constitute financial, investment, or other advice.
+
+Start every day with the top news stories right now, plus original features, a podcast, videos and more.
+
+---
+
+**Original Source:** [Decrypt](https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low)`,
+    title_en: `Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Decrypt`,
+    summary_en: `Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? Decrypt Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen The Hindu Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears Bloomberg.com Physical gold`,
+    content_en: `### Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.
+
+Bitcoin fell below $50,000 on Friday as cryptocurrency market sentiment plunged to levels of pessimism rarely seen in the industry's history.
+
+The world's largest cryptocurrency traded as low as $49,546, changing hands at around $49,839 at the time of writing, down another 4.1% on the day. Bitcoin has now lost more than 60% of its value since its all-time high of nearly $126,000.
+
+The Crypto Fear and Greed Index developed by CoinMarketCap dropped to an intraday reading of 4 out of 100, the lowest in its published history. The index, which measures sentiment across the cryptocurrency market, stood at a relatively neutral 42 just a month ago.
+
+The separate Fear and Greed Index developed by Alternative.me, which focuses specifically on Bitcoin using factors such as volatility, trading activity and social media sentiment, fell from 13 to 6 overnight.
+
+That's one point above its historical minimum of 5, first recorded on August 22, 2019, and matched earlier this year. The current reading also matches the lowest levels registered during the disastrous bear market of 2022 and will be updated in 6 hours.
+
+Both indexes operate on a scale of zero to 100, with lower readings indicating greater fear.
+
+The latest wave of selling follows the U.S. National Security Agency's urgent warning on Wednesday advising operators of national security systems to accelerate their transition to quantum-resistant cryptography following discoveries by leading AI companies.
+
+Although subsequent reports indicated that OpenAI and Anthropic had not broken RSA-2048, a widely used cryptographic standard, uncertainty surrounding the undisclosed discoveries continues to weigh on the market. There is currently no public evidence that AI or quantum computers have compromised the digital signature algorithms securing Bitcoin.
+
+You can now act on the news you read: Go long or short Bitcoin with perpetual futures, all from your Decrypt Money Account.
+
+The cryptocurrency was already in considerable trouble before the encryption scare. Bitcoin recorded eight consecutive weeks of losses, U.S. spot Bitcoin ETFs suffered a record $6.2 billion in net outflows in November, and several historically reliable valuation models have failed to establish a convincing price floor.
+
+Thursday's crash also triggered more than $1.79 billion in liquidations across the cryptocurrency market, according to CoinGlass, as exchanges forcibly closed leveraged positions, exacerbating the selling pressure.
+
+Outside crypto, elevated Treasury yields, a strengthening U.S. dollar and expectations of another Federal Reserve interest rate hike have made conditions particularly unfavorable for speculative assets.
+
+### What price will Bitcoin hit in 2026?
+
+Markets via Jupiter. Odds are not certainty.
+
+Friday's employment report further complicated the economic outlook. The U.S. economy shed 6,000 jobs in November, with unemployment at 4%, leaving the Fed to contend with a weakening labor market alongside persistent inflation.
+
+### Bitcoin price: Oversold, but how much further can it fall?
+
+Bitcoin's daily chart suggests the cryptocurrency is increasingly vulnerable to a sharp relief rally, even as sellers remain firmly in control.
+
+The Relative Strength Index (RSI), which measures the speed and magnitude of recent price movements on a scale of zero to 100, has plunged to 15.01. Traders generally consider readings below 30 indicative of oversold conditions, making Bitcoin's current reading particularly extreme.
+
+An oversold market can experience a violent recovery as selling pressure becomes exhausted and short sellers close their positions. It does not, however, necessarily mean prices have bottomed.
+
+Bitcoin's Average Directional Index (ADX), which measures the strength of a trend regardless of its direction, stands at 50.51. Readings above 25 typically indicate a strong trend, and the substantial gap between the negative and positive directional indicators confirms that the prevailing trend remains overwhelmingly bearish.
+
+Bitcoin's 50-day exponential moving average (EMA), which gives greater weight to recent prices, sits at $67,667, well below its 200-day EMA of $73,278. That configuration, commonly known as a death cross, reinforces the longer-term bearish outlook.
+
+Should Bitcoin bounce, the first hurdle would be reclaiming $50,000, followed by the $54,000-$59,000 range that had absorbed previous sell-offs since 2024. Former support levels often become resistance as investors who bought near those prices look to exit their positions.
+
+A more substantial recovery could take Bitcoin toward $67,583. The proximity of the 50-day EMA makes this an especially significant resistance zone, followed by the 200-day EMA near $73,300 and another Fibonacci level at $78,741.
+
+Should the selling continue, historical price action points to potential support around $45,642, approximately 8.4% below Bitcoin's current price.
+
+A sustained breakdown of that level could eventually expose the psychologically important $40,000 mark and, in a more severe bearish scenario, the $30,194 region that repeatedly acted as support and resistance during the previous market cycle.
+
+For now, Bitcoin is approaching its first weekly close below $50,000 since 2024. Its next major macroeconomic test comes on December 9, when the Federal Reserve announces its interest rate decision.
+
+The views and opinions expressed by the author are for informational purposes only and do not constitute financial, investment, or other advice.
+
+Start every day with the top news stories right now, plus original features, a podcast, videos and more.
+
+---
+
+**Original Source:** [Decrypt](https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Decrypt.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Decrypt.`,
+    primary_source: `Decrypt`,
+  },
+  {
+    id: 567,
+    title: `Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट जारी, जानें 4 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live`,
+    slug: `gold-silver-price-4-navbharat-live-2026`,
+    original_title: `Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट जारी, जानें 4 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:38Z`,
+    updated_at: `2026-12-05T04:35:38Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/business/gold-silver-price-today-4-december-2026-city-wise-rates-india-aks03`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/gold-silver-price-4-navbharat-live-2026.jpg`,
+    image_alt: `Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट जारी, जानें 4 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Highlights: 4 दिसंबर को ऑल इंडिया बुलियन और MCX बाजार में सोने-चांदी के भाव में बढ़त।MCX पर सोने का वायदा भाव करीब ₹1,24,685 प्रति 10 ग्राम और चांदी ₹1,53,000 प्रति किलो।मजबूती के कारण 22 कैरेट सोना गहनों के लिए और 24 कैरेट निवेश के लिए पसं`,
+    content: `Highlights: 4 दिसंबर को ऑल इंडिया बुलियन और MCX बाजार में सोने-चांदी के भाव में बढ़त।MCX पर सोने का वायदा भाव करीब ₹1,24,685 प्रति 10 ग्राम और चांदी ₹1,53,000 प्रति किलो।मजबूती के कारण 22 कैरेट सोना गहनों के लिए और 24 कैरेट निवेश के लिए पसंद।.Gold Silver Rate Today 4 December 2026: शुक्रवार, 4 दिसंबर को सोना और चांदी खरीदने वालों के लिए कीमतों में बदलाव देखने को मिला।
+
+भारतीय बाजार में दोनों कीमती धातुओं के भाव में हल्की तेजी दर्ज की गई। ऑल इंडिया बुलियन के ताजा आंकड़ों के मुताबिक, सोने के साथ चांदी भी पिछले कारोबारी भाव के मुकाबले महंगी हुई है। सोने-चांदी के भाव में होने वाले बदलाव के पीछे अंतरराष्ट्रीय बाजार की हलचल, डॉलर के मुकाबले रुपये की स्थिति और घरेलू मांग जैसे कई कारण होते हैं।
+
+आइए जानते हैं देश के छह बड़े शहरों में आज 22 और 24 कैरेट सोने के साथ चांदी का क्या भाव है।.दिल्ली से मुंबई तक सोने-चांदी के नए रेट4 दिसंबर को अलग-अलग शहरों में सोने और चांदी की कीमतें इस प्रकार हैं:.गहने खरीदने के लिए 22 कैरेट सोना क्यों है पसंद?भारत में सोने की खरीदारी को शुभ माना जाता है।
+
+शादी-ब्याह और त्योहारों के दौरान इसकी मांग खास तौर पर बढ़ जाती है। आमतौर पर 22 कैरेट गोल्ड का इस्तेमाल गहने बनाने में किया जाता है, क्योंकि इसमें दूसरी धातुएं मिलाई जाती हैं, जिससे यह ज्यादा मजबूत बनता है। वहीं, 24 कैरेट सोना अधिक शुद्ध होता है और इसका इस्तेमाल ज्यादातर सिक्के और सोने की ईंट खरीदने के लिए किया जाता है।.क्या शादीशुदा बहन को मिलता है प्रधानमंत्री किसान सम्मान निधि का लाभ ?
+
+जमीन और परिवार से जुड़े नियम समझें. चांदी की मांग भी केवल गहनों तक सीमित नहीं है। इसका उपयोग कारखानों में कई तरह के उपकरण बनाने के साथ-साथ निवेश के लिए भी किया जाता है। यही वजह है कि इसके भाव में होने वाले बदलाव पर आम खरीदारों से लेकर निवेशकों तक की नजर रहती है।.MCX पर भी सोने और चांदी में तेजीघरेलू वायदा बाजार यानी MCX में भी शुक्रवार को दोनों धातुओं के भाव में बढ़ोतरी देखने को मिली।
+
+सोने का वायदा भाव करीब 1,24,685 रुपये प्रति 10 ग्राम पर पहुंच गया, जबकि चांदी का वायदा कारोबार लगभग 1,53,000 रुपये प्रति किलो के स्तर पर रहा।अंतरराष्ट्रीय बाजार में सोने की कीमत, अमेरिकी डॉलर की मजबूती, बॉन्ड यील्ड और अमेरिकी फेडरल रिजर्व के ब्याज दरों से जुड़े फैसले इनकी कीमतों को प्रभावित करते हैं।.शेयर बाजार में अब नए 'बुल रन' की उम्मीद, भारत के प्रति बढ़ा विदेशी निवेशकों का भरोसा : मुफद्दल माचेसवाला.गहने खरीदने से पहले इन बातों का रखें ध्यानबाजार में बताए जाने वाले सोने-चांदी के भाव और ज्वेलरी दुकान पर मिलने वाली अंतिम कीमत में अंतर हो सकता है।
+
+गहने बनवाने पर मेकिंग चार्ज, वेस्टेज और 3 फीसदी GST जैसी लागत भी जुड़ती है। इसलिए खरीदारी से पहले दुकानदार से पूरा हिसाब जरूर समझ लें। अलग-अलग दुकानों के भाव की तुलना करना भी फायदेमंद हो सकता है।&nbsp;
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-today-4-december-2026-city-wise-rates-india-aks03)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट जारी, जानें 4 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live`,
+    summary_hi: `Highlights: 4 दिसंबर को ऑल इंडिया बुलियन और MCX बाजार में सोने-चांदी के भाव में बढ़त।MCX पर सोने का वायदा भाव करीब ₹1,24,685 प्रति 10 ग्राम और चांदी ₹1,53,000 प्रति किलो।मजबूती के कारण 22 कैरेट सोना गहनों के लिए और 24 कैरेट निवेश के लिए पसं`,
+    content_hi: `Highlights: 4 दिसंबर को ऑल इंडिया बुलियन और MCX बाजार में सोने-चांदी के भाव में बढ़त।MCX पर सोने का वायदा भाव करीब ₹1,24,685 प्रति 10 ग्राम और चांदी ₹1,53,000 प्रति किलो।मजबूती के कारण 22 कैरेट सोना गहनों के लिए और 24 कैरेट निवेश के लिए पसंद।.Gold Silver Rate Today 4 December 2026: शुक्रवार, 4 दिसंबर को सोना और चांदी खरीदने वालों के लिए कीमतों में बदलाव देखने को मिला।
+
+भारतीय बाजार में दोनों कीमती धातुओं के भाव में हल्की तेजी दर्ज की गई। ऑल इंडिया बुलियन के ताजा आंकड़ों के मुताबिक, सोने के साथ चांदी भी पिछले कारोबारी भाव के मुकाबले महंगी हुई है। सोने-चांदी के भाव में होने वाले बदलाव के पीछे अंतरराष्ट्रीय बाजार की हलचल, डॉलर के मुकाबले रुपये की स्थिति और घरेलू मांग जैसे कई कारण होते हैं।
+
+आइए जानते हैं देश के छह बड़े शहरों में आज 22 और 24 कैरेट सोने के साथ चांदी का क्या भाव है।.दिल्ली से मुंबई तक सोने-चांदी के नए रेट4 दिसंबर को अलग-अलग शहरों में सोने और चांदी की कीमतें इस प्रकार हैं:.गहने खरीदने के लिए 22 कैरेट सोना क्यों है पसंद?भारत में सोने की खरीदारी को शुभ माना जाता है।
+
+शादी-ब्याह और त्योहारों के दौरान इसकी मांग खास तौर पर बढ़ जाती है। आमतौर पर 22 कैरेट गोल्ड का इस्तेमाल गहने बनाने में किया जाता है, क्योंकि इसमें दूसरी धातुएं मिलाई जाती हैं, जिससे यह ज्यादा मजबूत बनता है। वहीं, 24 कैरेट सोना अधिक शुद्ध होता है और इसका इस्तेमाल ज्यादातर सिक्के और सोने की ईंट खरीदने के लिए किया जाता है।.क्या शादीशुदा बहन को मिलता है प्रधानमंत्री किसान सम्मान निधि का लाभ ?
+
+जमीन और परिवार से जुड़े नियम समझें. चांदी की मांग भी केवल गहनों तक सीमित नहीं है। इसका उपयोग कारखानों में कई तरह के उपकरण बनाने के साथ-साथ निवेश के लिए भी किया जाता है। यही वजह है कि इसके भाव में होने वाले बदलाव पर आम खरीदारों से लेकर निवेशकों तक की नजर रहती है।.MCX पर भी सोने और चांदी में तेजीघरेलू वायदा बाजार यानी MCX में भी शुक्रवार को दोनों धातुओं के भाव में बढ़ोतरी देखने को मिली।
+
+सोने का वायदा भाव करीब 1,24,685 रुपये प्रति 10 ग्राम पर पहुंच गया, जबकि चांदी का वायदा कारोबार लगभग 1,53,000 रुपये प्रति किलो के स्तर पर रहा।अंतरराष्ट्रीय बाजार में सोने की कीमत, अमेरिकी डॉलर की मजबूती, बॉन्ड यील्ड और अमेरिकी फेडरल रिजर्व के ब्याज दरों से जुड़े फैसले इनकी कीमतों को प्रभावित करते हैं।.शेयर बाजार में अब नए 'बुल रन' की उम्मीद, भारत के प्रति बढ़ा विदेशी निवेशकों का भरोसा : मुफद्दल माचेसवाला.गहने खरीदने से पहले इन बातों का रखें ध्यानबाजार में बताए जाने वाले सोने-चांदी के भाव और ज्वेलरी दुकान पर मिलने वाली अंतिम कीमत में अंतर हो सकता है।
+
+गहने बनवाने पर मेकिंग चार्ज, वेस्टेज और 3 फीसदी GST जैसी लागत भी जुड़ती है। इसलिए खरीदारी से पहले दुकानदार से पूरा हिसाब जरूर समझ लें। अलग-अलग दुकानों के भाव की तुलना करना भी फायदेमंद हो सकता है।&nbsp;
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-today-4-december-2026-city-wise-rates-india-aks03)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट जारी, जानें 4 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 568,
+    title: `Minecraft Deep Freeze release date is set for Dec. 8 - NeoTeo`,
+    slug: `minecraft-deep-freeze-release-date-is-set-for-dec-8-neoteo-2026`,
+    original_title: `Minecraft Deep Freeze release date is set for Dec. 8 - NeoTeo`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:40Z`,
+    updated_at: `2026-12-05T04:35:40Z`,
+    source_name: `NeoTeo`,
+    source_url: `https://www.neoteo.com/en/minecraft-schedules-the-deep-freeze-for-december-8`,
+    source_courtesy: `Source: NeoTeo`,
+    image_url: `/images/articles/minecraft-deep-freeze-release-date-is-set-for-dec-8-neoteo-2026.png`,
+    image_alt: `Minecraft Deep Freeze release date is set for Dec. 8 - NeoTeo`,
+    image_courtesy: `Image: NeoTeo (External Source Attribution)`,
+    image_photographer: `NeoTeo`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Minecraft.net also describes an ice-cave biome, new building blocks, a music disc, and sequential jukebox playlists.`,
+    content: `Minecraft.net also describes an ice-cave biome, new building blocks, a music disc, and sequential jukebox playlists.
+
+Minecraft.net scheduled The Deep Freeze for December 8; the announcement does not specify a year.
+
+The announced ice-cave biome features Frostbites, icicles, ice crystals, and brittle ice that cracks if a player stands on it too long.
+
+The update is set to add brick sets made from packed ice and snow, plus calcite blocks that include pillars.
+
+The announcement describes a new music disc composed by Hyper Potions and sequential jukebox playlists using discs loaded into a chest above the jukebox.
+
+Minecraft.net schedules The Deep Freeze for Dec. 8, without naming a year. The announcement describes ice caves, new blocks, music and jukebox playlists.
+
+Minecraft.net has scheduled The Deep Freeze for December 8, but its official announcement does not name the year. The date was still upcoming when this article was published on December 5, 2026.
+
+Minecraft.net describes a new ice-cave biome in the Overworld. Frostbites, a frozen zombie variant, throw ice balls. The caves also feature icicles, ice crystals, and brittle ice that cracks if a player stands on it too long.
+
+The update is set to add two brick sets, made from packed ice and snow, along with calcite blocks that include pillars.
+
+Music additions include a new disc composed by Hyper Potions. Minecraft.net also describes a jukebox playlist function: players can place a chest above a jukebox, load music discs into the chest, and play the tracks in sequence.
+
+Read this article in another available language.
+
+### IBM Research open-sources CoFrNets; reported savings vary by model type
+
+IBM Research announced CoFrNets as open source. Paper authors report about 33% fewer parameters in tested dense models a…
+
+### How structured data reportedly reaches Google AI Mode
+
+Aleyda Solis, an attendee, recounts a presentation's reported route from schema.org markup to AI Mode, plus details on S…
+
+### Claude compute threshold: What Anthropic’s 2026 claim means
+
+Anthropic says most 2026 Claude releases were trained below 1e26 FLOPs. See how California counts later training work an…
+
+### Musk estimates Optimus could make up 80% of Tesla revenue
+
+### Mozilla accelerates Firefox’s post-quantum cryptography transition
+
+### Instagram’s teen chronological feed: who can use it?
+
+### How to set up AWS Quick and Kiro usage monitoring
+
+### VSTECS’s reported China ties and Nvidia distribution network
+
+### OpenAI revenue report and the Dec. 4 chip-stock selloff
+
+---
+
+**Original Source:** [NeoTeo](https://www.neoteo.com/en/minecraft-schedules-the-deep-freeze-for-december-8)`,
+    title_en: `Minecraft Deep Freeze release date is set for Dec. 8 - NeoTeo`,
+    summary_en: `Minecraft.net also describes an ice-cave biome, new building blocks, a music disc, and sequential jukebox playlists.`,
+    content_en: `Minecraft.net also describes an ice-cave biome, new building blocks, a music disc, and sequential jukebox playlists.
+
+Minecraft.net scheduled The Deep Freeze for December 8; the announcement does not specify a year.
+
+The announced ice-cave biome features Frostbites, icicles, ice crystals, and brittle ice that cracks if a player stands on it too long.
+
+The update is set to add brick sets made from packed ice and snow, plus calcite blocks that include pillars.
+
+The announcement describes a new music disc composed by Hyper Potions and sequential jukebox playlists using discs loaded into a chest above the jukebox.
+
+Minecraft.net schedules The Deep Freeze for Dec. 8, without naming a year. The announcement describes ice caves, new blocks, music and jukebox playlists.
+
+Minecraft.net has scheduled The Deep Freeze for December 8, but its official announcement does not name the year. The date was still upcoming when this article was published on December 5, 2026.
+
+Minecraft.net describes a new ice-cave biome in the Overworld. Frostbites, a frozen zombie variant, throw ice balls. The caves also feature icicles, ice crystals, and brittle ice that cracks if a player stands on it too long.
+
+The update is set to add two brick sets, made from packed ice and snow, along with calcite blocks that include pillars.
+
+Music additions include a new disc composed by Hyper Potions. Minecraft.net also describes a jukebox playlist function: players can place a chest above a jukebox, load music discs into the chest, and play the tracks in sequence.
+
+Read this article in another available language.
+
+### IBM Research open-sources CoFrNets; reported savings vary by model type
+
+IBM Research announced CoFrNets as open source. Paper authors report about 33% fewer parameters in tested dense models a…
+
+### How structured data reportedly reaches Google AI Mode
+
+Aleyda Solis, an attendee, recounts a presentation's reported route from schema.org markup to AI Mode, plus details on S…
+
+### Claude compute threshold: What Anthropic’s 2026 claim means
+
+Anthropic says most 2026 Claude releases were trained below 1e26 FLOPs. See how California counts later training work an…
+
+### Musk estimates Optimus could make up 80% of Tesla revenue
+
+### Mozilla accelerates Firefox’s post-quantum cryptography transition
+
+### Instagram’s teen chronological feed: who can use it?
+
+### How to set up AWS Quick and Kiro usage monitoring
+
+### VSTECS’s reported China ties and Nvidia distribution network
+
+### OpenAI revenue report and the Dec. 4 chip-stock selloff
+
+---
+
+**Original Source:** [NeoTeo](https://www.neoteo.com/en/minecraft-schedules-the-deep-freeze-for-december-8)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to NeoTeo.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Minecraft Deep Freeze release date is set for Dec. 8 - NeoTeo.`,
+    primary_source: `NeoTeo`,
+  },
+  {
+    id: 569,
+    title: `Grok Bot का बड़ा अपडेट: अब आपके नंबर से करेगा कॉल और Apple Health से रखेगा सेहत का हिसाब - ETV Bharat`,
+    slug: `grok-bot-apple-health-etv-bharat-2026`,
+    original_title: `Grok Bot का बड़ा अपडेट: अब आपके नंबर से करेगा कॉल और Apple Health से रखेगा सेहत का हिसाब - ETV Bharat`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:41Z`,
+    updated_at: `2026-12-05T04:35:41Z`,
+    source_name: `ETV Bharat`,
+    source_url: `https://www.etvbharat.com/hi/technology/grok-bot-new-update-phone-calls-apple-health-features-hin26120500704`,
+    source_courtesy: `Source: ETV Bharat`,
+    image_url: `/images/articles/grok-bot-apple-health-etv-bharat-2026.jpg`,
+    image_alt: `Grok Bot का बड़ा अपडेट: अब आपके नंबर से करेगा कॉल और Apple Health से रखेगा सेहत का हिसाब - ETV Bharat`,
+    image_courtesy: `Image: ETV Bharat (External Source Attribution)`,
+    image_photographer: `ETV Bharat`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `हैदराबाद: आर्टिफिशियल इंटेलिजेंस यानी एआई की दुनिया में काम करने वाला ग्रोक बॉट (Grok Bot) ने अपने यूज़र्स के लिए कई शानदार फीचर्स जारी किए हैं. कंपनी ने एक्स पर पोस्ट करके इन सभी अपडेट्स की जानकारी दी है. इन नए बदलावों का मकसद आपके डेली-ला`,
+    content: `हैदराबाद: आर्टिफिशियल इंटेलिजेंस यानी एआई की दुनिया में काम करने वाला ग्रोक बॉट (Grok Bot) ने अपने यूज़र्स के लिए कई शानदार फीचर्स जारी किए हैं. कंपनी ने एक्स पर पोस्ट करके इन सभी अपडेट्स की जानकारी दी है. इन नए बदलावों का मकसद आपके डेली-लाइफ के काम को पहले से ज्यादा आसान बनाना है.
+
+आइए हम आपको ग्रोक बॉट द्वारा बताए गए दो नए और खास फीचर के बारे में बताते हैं.आपके नंबर से कॉलिंग और स्मार्ट वॉइस असिस्टेंटइस अपडेट का सबसे खास फीचर यह है कि ग्रोक बॉट अब आपके खुद के फोन नंबर से दूसरों को कॉल कर सकता है. इसके अलावा एंड्रॉयड फोन इस्तेमाल करने वाले यूज़र्स अब इसे अपना डिफॉल्ट असिस्टेंट भी बना सकते हैं.
+
+इसके बाद आप डायरेक्ट वॉइस चैट शुरू करके अपने काम बोलकर करवा सकते हैं. बातचीत के दौरान आप बॉट के बोलने की रफ्तार को 0.5x से 2x तक बदल सकते हैं. इसके अलावा अब बात करते समय बीच में ही भाषा या आवाज बदलना भी अब मुमकिन है.Apple Health से जुड़ाव और iOS विजेट्सiPhone यूज़र्स के लिए भी बेहतरीन गिफ्ट दिए गए हैं.
+
+अब iOS पर मौजूद ग्रोक बॉट सीधे एपल हेल्थ ऐप से जुड़ सकता है. इसकी मदद से आप अपने वर्कआउट ट्रैक कर सकते हैं, दूसरे ऐप्स का डेटा सिंक कर सकते हैं और अपनी सेहत से जुड़े सवाल पूछ सकते हैं. इसके साथ-साथ अब आप iOS की होम स्क्रीन पर Grok Bot के विजेट्स भी लगा सकते हैं, जिससे तुरंत मैसेज भेजना और अपडेट देखना बहुत आसान हो गया है.फोटो एडिटिंग और अन्य काम के फीचर्सअब आप किसी भी फोटो पर ड्राइंग करके या कहीं भी क्लिक करके कमेंट कर सकते हैं और बॉट उस हिसाब से फोटो एडिट कर देगा.
+
+एक्स प्लेटफॉर्म पर पोस्ट या चैट मैसेज भेजने के लिए यह बॉट पहले कार्ड के रूप में ड्राफ्ट तैयार करेगा, जिसे आप चेक करके फाइनल परमिशन दे सकते हैं. इसके अलावा सेटिंग्स में जाकर आप अपने इस्तेमाल का पूरा हिसाब देख सकते हैं और बेकार के शेड्यूल कामों को हटाने की सलाह भी पा सकते हैं.नए फीचर्स इस्तेमाल करने के आसान स्टेप्स:स्टेप 1: अपने फोन में Grok ऐप अपडेट करें और Android पर इसे डिफॉल्ट असिस्टेंट चुनें.स्टेप 2: iPhone की होम स्क्रीन पर विजेट जोड़ें और सेटिंग्स से Apple Health को कनेक्ट करें.स्टेप 3: नए अपडेट्स जानने के लिए बॉट से कभी भी पूछें कि नया क्या है.यह भी पढ़ें: Grok AI से आपत्तिजनक पिक्चर्स बनने पर घिरे एलन मस्क, दो अमेरिकी राज्यों ने SpaceX पर किया केस
+
+---
+
+**मूल स्रोत (Original Source):** [ETV Bharat](https://www.etvbharat.com/hi/technology/grok-bot-new-update-phone-calls-apple-health-features-hin26120500704)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Grok Bot का बड़ा अपडेट: अब आपके नंबर से करेगा कॉल और Apple Health से रखेगा सेहत का हिसाब - ETV Bharat`,
+    summary_hi: `हैदराबाद: आर्टिफिशियल इंटेलिजेंस यानी एआई की दुनिया में काम करने वाला ग्रोक बॉट (Grok Bot) ने अपने यूज़र्स के लिए कई शानदार फीचर्स जारी किए हैं. कंपनी ने एक्स पर पोस्ट करके इन सभी अपडेट्स की जानकारी दी है. इन नए बदलावों का मकसद आपके डेली-ला`,
+    content_hi: `हैदराबाद: आर्टिफिशियल इंटेलिजेंस यानी एआई की दुनिया में काम करने वाला ग्रोक बॉट (Grok Bot) ने अपने यूज़र्स के लिए कई शानदार फीचर्स जारी किए हैं. कंपनी ने एक्स पर पोस्ट करके इन सभी अपडेट्स की जानकारी दी है. इन नए बदलावों का मकसद आपके डेली-लाइफ के काम को पहले से ज्यादा आसान बनाना है.
+
+आइए हम आपको ग्रोक बॉट द्वारा बताए गए दो नए और खास फीचर के बारे में बताते हैं.आपके नंबर से कॉलिंग और स्मार्ट वॉइस असिस्टेंटइस अपडेट का सबसे खास फीचर यह है कि ग्रोक बॉट अब आपके खुद के फोन नंबर से दूसरों को कॉल कर सकता है. इसके अलावा एंड्रॉयड फोन इस्तेमाल करने वाले यूज़र्स अब इसे अपना डिफॉल्ट असिस्टेंट भी बना सकते हैं.
+
+इसके बाद आप डायरेक्ट वॉइस चैट शुरू करके अपने काम बोलकर करवा सकते हैं. बातचीत के दौरान आप बॉट के बोलने की रफ्तार को 0.5x से 2x तक बदल सकते हैं. इसके अलावा अब बात करते समय बीच में ही भाषा या आवाज बदलना भी अब मुमकिन है.Apple Health से जुड़ाव और iOS विजेट्सiPhone यूज़र्स के लिए भी बेहतरीन गिफ्ट दिए गए हैं.
+
+अब iOS पर मौजूद ग्रोक बॉट सीधे एपल हेल्थ ऐप से जुड़ सकता है. इसकी मदद से आप अपने वर्कआउट ट्रैक कर सकते हैं, दूसरे ऐप्स का डेटा सिंक कर सकते हैं और अपनी सेहत से जुड़े सवाल पूछ सकते हैं. इसके साथ-साथ अब आप iOS की होम स्क्रीन पर Grok Bot के विजेट्स भी लगा सकते हैं, जिससे तुरंत मैसेज भेजना और अपडेट देखना बहुत आसान हो गया है.फोटो एडिटिंग और अन्य काम के फीचर्सअब आप किसी भी फोटो पर ड्राइंग करके या कहीं भी क्लिक करके कमेंट कर सकते हैं और बॉट उस हिसाब से फोटो एडिट कर देगा.
+
+एक्स प्लेटफॉर्म पर पोस्ट या चैट मैसेज भेजने के लिए यह बॉट पहले कार्ड के रूप में ड्राफ्ट तैयार करेगा, जिसे आप चेक करके फाइनल परमिशन दे सकते हैं. इसके अलावा सेटिंग्स में जाकर आप अपने इस्तेमाल का पूरा हिसाब देख सकते हैं और बेकार के शेड्यूल कामों को हटाने की सलाह भी पा सकते हैं.नए फीचर्स इस्तेमाल करने के आसान स्टेप्स:स्टेप 1: अपने फोन में Grok ऐप अपडेट करें और Android पर इसे डिफॉल्ट असिस्टेंट चुनें.स्टेप 2: iPhone की होम स्क्रीन पर विजेट जोड़ें और सेटिंग्स से Apple Health को कनेक्ट करें.स्टेप 3: नए अपडेट्स जानने के लिए बॉट से कभी भी पूछें कि नया क्या है.यह भी पढ़ें: Grok AI से आपत्तिजनक पिक्चर्स बनने पर घिरे एलन मस्क, दो अमेरिकी राज्यों ने SpaceX पर किया केस
+
+---
+
+**मूल स्रोत (Original Source):** [ETV Bharat](https://www.etvbharat.com/hi/technology/grok-bot-new-update-phone-calls-apple-health-features-hin26120500704)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट ETV Bharat के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Grok Bot का बड़ा अपडेट: अब आपके नंबर से करेगा कॉल और Apple Health से रखेगा सेहत का हिसाब - ETV Bharat से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ETV Bharat`,
+  },
+  {
+    id: 570,
+    title: `Indonesian police report at least 62 people killed in Papua unrest - Al Jazeera`,
+    slug: `indonesian-police-report-at-least-62-people-killed-in-papua-unrest-al-2026`,
+    original_title: `Indonesian police report at least 62 people killed in Papua unrest - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:46Z`,
+    updated_at: `2026-12-05T04:35:46Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/indonesian-police-report-at-least-62-people-killed-in-papua-unrest-al-2026.webp`,
+    image_alt: `Indonesian police report at least 62 people killed in Papua unrest - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.`,
+    content: `Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.
+
+Indonesian police have raised the death tolls from unrest in the ⁠Papua region over the past two days to at least 62 people.
+
+National police spokesman Johnny Eddizon Isir revealed the new number on Friday. Another 69 people have been injured in the rioting and conflict and ⁠more than 11,000 ⁠evacuated, he added.
+
+Those killed included 54 civilians, two military personnel and 13 police personnel. Police have deployed around 1,900 personnel from outside Papua to the region to help ‌restore order, Isir said.
+
+⁠Protests turned into riots in several regions in Indonesia’s restive Papua starting on Tuesday. Crowds have torched homes, businesses, and vehicles, and clashed with police.
+
+The violence erupted following reports from the island of Sulawesi of an arson attack at a Papuan student dormitory that killed one person.
+
+The attack came shortly after police dispersed a demonstration by Papuan students commemorating the region’s 1961 Declaration of Independence.
+
+Indonesia has sought to quell a low-level rebellion in Papua since it annexed the region, a former Dutch colony in the western half of New Guinea that is ethnically and culturally distinct from much of Indonesia, in the early 1960s.
+
+The region was formally incorporated into Indonesia after a United Nations-backed vote in 1969, but many Papuans and independence supporters dispute the result.
+
+The riots erupted as violence between separatist groups and security forces flared.
+
+Indonesia’s military said on Monday it had killed five separatists in a gun battle after raiding a suspected hideout in Central Papua. It added that it had repeatedly called on the group to surrender and later seized weapons from the scene.
+
+A spokesperson for the West Papua National Liberation Army disputed the military’s account, saying only one of those killed was a rebel fighter and the others civilians.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest)`,
+    title_en: `Indonesian police report at least 62 people killed in Papua unrest - Al Jazeera`,
+    summary_en: `Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.`,
+    content_en: `Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.
+
+Indonesian police have raised the death tolls from unrest in the ⁠Papua region over the past two days to at least 62 people.
+
+National police spokesman Johnny Eddizon Isir revealed the new number on Friday. Another 69 people have been injured in the rioting and conflict and ⁠more than 11,000 ⁠evacuated, he added.
+
+Those killed included 54 civilians, two military personnel and 13 police personnel. Police have deployed around 1,900 personnel from outside Papua to the region to help ‌restore order, Isir said.
+
+⁠Protests turned into riots in several regions in Indonesia’s restive Papua starting on Tuesday. Crowds have torched homes, businesses, and vehicles, and clashed with police.
+
+The violence erupted following reports from the island of Sulawesi of an arson attack at a Papuan student dormitory that killed one person.
+
+The attack came shortly after police dispersed a demonstration by Papuan students commemorating the region’s 1961 Declaration of Independence.
+
+Indonesia has sought to quell a low-level rebellion in Papua since it annexed the region, a former Dutch colony in the western half of New Guinea that is ethnically and culturally distinct from much of Indonesia, in the early 1960s.
+
+The region was formally incorporated into Indonesia after a United Nations-backed vote in 1969, but many Papuans and independence supporters dispute the result.
+
+The riots erupted as violence between separatist groups and security forces flared.
+
+Indonesia’s military said on Monday it had killed five separatists in a gun battle after raiding a suspected hideout in Central Papua. It added that it had repeatedly called on the group to surrender and later seized weapons from the scene.
+
+A spokesperson for the West Papua National Liberation Army disputed the military’s account, saying only one of those killed was a rebel fighter and the others civilians.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Indonesian police report at least 62 people killed in Papua unrest - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 571,
+    title: `स्पाइसजेट ने अपनी नियमित उड़ानें रोकीं, कंपनी ने बताया ये कारण`,
+    slug: `world-breaking-report-59114-571-2026`,
+    original_title: `स्पाइसजेट ने अपनी नियमित उड़ानें रोकीं, कंपनी ने बताया ये कारण`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:35:48Z`,
+    updated_at: `2026-12-05T04:35:48Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/live/cm4gnqxlyyw2t`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-59114-571-2026.jpg`,
+    image_alt: `स्पाइसजेट ने अपनी नियमित उड़ानें रोकीं, कंपनी ने बताया ये कारण`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `स्पाइसजेट ने अपनी नियमित उड़ानें रोकीं, कंपनी ने बताया ये कारण BBC होर्मुज के पास अमेरिकी जेट फाइटर विमान F-16 हुआ क्रैश, कैसे हुई दुर्घटना, पायलट ने कैसे बचाई जान, जानें India TV Hindi Top News 5 December: अमेरिका का F-16 क्रैश, राहुल को ओ`,
+    content: `### 9 मिनट पहले चीन: सुरंग के अंदर ट्रक में लगी आग से 26 लोगों की मौत, कई गाड़ियां फंसीं
+
+चीन की फ़ुज़ियान प्रांत की एक हाईवे सुरंग में ट्रक में आग लगने से 26 लोगों की मौत हो गई. सरकारी मीडिया सीसीटीवी ने शनिवार को यह जानकारी दी.
+
+न्यूज़ एजेंसी रॉयटर्स के मुताबिक़, शुक्रवार देर रात शेनयांग-हाइको एक्सप्रेसवे की एक सुरंग में सेमी-ट्रेलर ट्रक में आग लग गई.
+
+इस घटना के बाद सुरंग में धुआं भर गया और ट्रक के पीछे कई गाड़ियां और लोग फंस गए.
+
+फ़ुडिंग म्युनिसिपल इमरजेंसी मैनेजमेंट ब्यूरो ने एक बयान में कहा कि आग बुझा दी गई है. घायलों का इलाज, सड़क यातायात को नियंत्रित करने और हादसे की जांच का काम किया जा रहा है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/cm4gnqxlyyw2t)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `स्पाइसजेट ने अपनी नियमित उड़ानें रोकीं, कंपनी ने बताया ये कारण`,
+    summary_hi: `स्पाइसजेट ने अपनी नियमित उड़ानें रोकीं, कंपनी ने बताया ये कारण BBC होर्मुज के पास अमेरिकी जेट फाइटर विमान F-16 हुआ क्रैश, कैसे हुई दुर्घटना, पायलट ने कैसे बचाई जान, जानें India TV Hindi Top News 5 December: अमेरिका का F-16 क्रैश, राहुल को ओ`,
+    content_hi: `### 9 मिनट पहले चीन: सुरंग के अंदर ट्रक में लगी आग से 26 लोगों की मौत, कई गाड़ियां फंसीं
+
+चीन की फ़ुज़ियान प्रांत की एक हाईवे सुरंग में ट्रक में आग लगने से 26 लोगों की मौत हो गई. सरकारी मीडिया सीसीटीवी ने शनिवार को यह जानकारी दी.
+
+न्यूज़ एजेंसी रॉयटर्स के मुताबिक़, शुक्रवार देर रात शेनयांग-हाइको एक्सप्रेसवे की एक सुरंग में सेमी-ट्रेलर ट्रक में आग लग गई.
+
+इस घटना के बाद सुरंग में धुआं भर गया और ट्रक के पीछे कई गाड़ियां और लोग फंस गए.
+
+फ़ुडिंग म्युनिसिपल इमरजेंसी मैनेजमेंट ब्यूरो ने एक बयान में कहा कि आग बुझा दी गई है. घायलों का इलाज, सड़क यातायात को नियंत्रित करने और हादसे की जांच का काम किया जा रहा है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/cm4gnqxlyyw2t)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक स्पाइसजेट ने अपनी नियमित उड़ानें रोकीं, कंपनी ने बताया ये कारण से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 572,
+    title: `Suryakumar Yadav creates history, joins Virat Kohli and Rohit Sharma in elite club`,
+    slug: `suryakumar-yadav-creates-history-joins-virat-kohli-and-rohit-sharma-in-2026`,
+    original_title: `Suryakumar Yadav creates history, joins Virat Kohli and Rohit Sharma in elite club`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:36:08Z`,
+    updated_at: `2026-12-05T04:36:08Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/sports/cricket/news/suryakumar-yadav-creates-history-joins-virat-kohli-and-rohit-sharma-in-elite-club/articleshow/136469162.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/suryakumar-yadav-creates-history-joins-virat-kohli-and-rohit-sharma-in-2026.jpg`,
+    image_alt: `Suryakumar Yadav creates history, joins Virat Kohli and Rohit Sharma in elite club`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Former India T20I captain Suryakumar Yadav has reached another major milestone in his career, becoming only the third Indian batter to cross 10,000 runs in T20 cricket.The Mumbai captain achieved the landmark during his side's Syed Mushtaq `,
+    content: `Former India T20I captain Suryakumar Yadav has reached another major milestone in his career, becoming only the third Indian batter to cross 10,000 runs in T20 cricket.The Mumbai captain achieved the landmark during his side's Syed Mushtaq Ali Trophy match against Rajasthan in Nagpur on Friday.
+
+He joined an elite list featuring Virat Kohli and Rohit Sharma, becoming the 23rd player overall and third Indian to reach the five-figure mark in the shortest format.Kohli leads the Indian run charts with 14,218 T20 runs, followed by Rohit with 12,531. Suryakumar now occupies the third position with 10,001 runs, moving ahead of Shikhar Dhawan (9,797).
+
+Sanju Samson (9,523), KL Rahul (8,718), Suresh Raina (8,654) and Ajinkya Rahane (7,968) complete the top eight.Suryakumar has also made the milestone more special by reaching 10,000 runs in just 6,499 balls, making him the second-fastest batter to the landmark in terms of deliveries faced.
+
+West Indies all-rounder Andre Russell holds the record, having taken 6,001 balls. Suryakumar is followed by Glenn Maxwell (6,505) and Kieron Pollard (6,640).However, it was not a memorable outing for the Mumbai skipper with the bat as he managed just seven runs off three deliveries against Rajasthan.
+
+Mumbai went on to suffer a three-wicket defeat in their final match of the tournament.Suryakumar had enjoyed an impressive start to his Syed Mushtaq Ali Trophy campaign. He began with a blistering 50 off just 15 balls against Hyderabad before producing an even bigger knock of 82 off 29 deliveries against Gujarat.The right-hander has also been among India's most prolific batters in T20 internationals.
+
+He has scored 3,272 runs in 107 innings at an average of 36.35 and an impressive strike rate of 162.94, making him India's third-highest run-scorer in the format.Get the latest Sports News and Live updates. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/suryakumar-yadav-creates-history-joins-virat-kohli-and-rohit-sharma-in-elite-club/articleshow/136469162.cms)`,
+    title_en: `Suryakumar Yadav creates history, joins Virat Kohli and Rohit Sharma in elite club`,
+    summary_en: `Former India T20I captain Suryakumar Yadav has reached another major milestone in his career, becoming only the third Indian batter to cross 10,000 runs in T20 cricket.The Mumbai captain achieved the landmark during his side's Syed Mushtaq `,
+    content_en: `Former India T20I captain Suryakumar Yadav has reached another major milestone in his career, becoming only the third Indian batter to cross 10,000 runs in T20 cricket.The Mumbai captain achieved the landmark during his side's Syed Mushtaq Ali Trophy match against Rajasthan in Nagpur on Friday.
+
+He joined an elite list featuring Virat Kohli and Rohit Sharma, becoming the 23rd player overall and third Indian to reach the five-figure mark in the shortest format.Kohli leads the Indian run charts with 14,218 T20 runs, followed by Rohit with 12,531. Suryakumar now occupies the third position with 10,001 runs, moving ahead of Shikhar Dhawan (9,797).
+
+Sanju Samson (9,523), KL Rahul (8,718), Suresh Raina (8,654) and Ajinkya Rahane (7,968) complete the top eight.Suryakumar has also made the milestone more special by reaching 10,000 runs in just 6,499 balls, making him the second-fastest batter to the landmark in terms of deliveries faced.
+
+West Indies all-rounder Andre Russell holds the record, having taken 6,001 balls. Suryakumar is followed by Glenn Maxwell (6,505) and Kieron Pollard (6,640).However, it was not a memorable outing for the Mumbai skipper with the bat as he managed just seven runs off three deliveries against Rajasthan.
+
+Mumbai went on to suffer a three-wicket defeat in their final match of the tournament.Suryakumar had enjoyed an impressive start to his Syed Mushtaq Ali Trophy campaign. He began with a blistering 50 off just 15 balls against Hyderabad before producing an even bigger knock of 82 off 29 deliveries against Gujarat.The right-hander has also been among India's most prolific batters in T20 internationals.
+
+He has scored 3,272 runs in 107 innings at an average of 36.35 and an impressive strike rate of 162.94, making him India's third-highest run-scorer in the format.Get the latest Sports News and Live updates. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/suryakumar-yadav-creates-history-joins-virat-kohli-and-rohit-sharma-in-elite-club/articleshow/136469162.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Suryakumar Yadav creates history, joins Virat Kohli and Rohit Sharma in elite club.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 573,
+    title: `डेब्यू पर 187, ICC टूर्नामेंट्स का सिकंदर... मैदान पर रहा टीम इंडिया के 'गब्बर' का अलग स्वैग - AajTak`,
+    slug: `187-icc-aajtak-2026`,
+    original_title: `डेब्यू पर 187, ICC टूर्नामेंट्स का सिकंदर... मैदान पर रहा टीम इंडिया के 'गब्बर' का अलग स्वैग - AajTak`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:36:47Z`,
+    updated_at: `2026-12-05T04:36:47Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/sports/cricket/story/shikhar-dhawan-turns-41-birthday-special-fastest-test-debut-century-world-record-icc-tournaments-stats-tspoa-dskc-2714004-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1273c05cefe-shikhar-dhawan-040311195.jpg`,
+    image_alt: `डेब्यू पर 187, ICC टूर्नामेंट्स का सिकंदर... मैदान पर रहा टीम इंडिया के 'गब्बर' का अलग स्वैग - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय क्रिकेट के &#039;गब्बर&#039; यानी शिखर धवन 5 दिसंबर (शनिवार) को 41 साल के हो गए. धवन का जन्म 5 दिसंबर 1985 को हुआ था. अपनी आक्रामक बल्लेबाजी और बेखौफ अंदाज के लिए मशहूर धवन ने अंतरराष्ट्रीय क्रिकेट में कई यादगार पारियां खेलीं. खास बा`,
+    content: `भारतीय क्रिकेट के &#039;गब्बर&#039; यानी शिखर धवन 5 दिसंबर (शनिवार) को 41 साल के हो गए. धवन का जन्म 5 दिसंबर 1985 को हुआ था. अपनी आक्रामक बल्लेबाजी और बेखौफ अंदाज के लिए मशहूर धवन ने अंतरराष्ट्रीय क्रिकेट में कई यादगार पारियां खेलीं. खास बात यह रही कि टेस्ट क्रिकेट में डेब्यू के लिए उन्हें करीब नौ साल इंतजार करना पड़ा, लेकिन मौका मिलते ही उन्होंने ऐसा धमाका किया कि इतिहास में नाम दर्ज हो गया.
+
+और पढ़ेंऑस्ट्रेलिया के खिलाफ मार्च 2013 में मोहाली में अपने टेस्ट डेब्यू पर शिखर धवन ने महज 174 गेंदों पर 187 रन ठोक दिए थे. इस दौरान उन्होंने 85 बॉल पर शतक जड़ दिया था. यह टेस्ट डेब्यू पर किसी बल्लेबाज का सबसे तेज शतक था. धवन का ये रिकॉर्ड अब भी अटूट है.यह भी पढ़ें: रिंकू सिंह को प्रिया सरोज ने दी पटखनी!
+
+अंगूठी खोजने की रस्म में दूल्हे राजा चारो खाने चित, VIDEO वायरलशिखर धवन अंडर-19 वर्ल्ड कप 2004 में &#039;प्लेयर ऑफ द टूर्नामेंट&#039; रहे थे. इसके बावजूद उन्हें सीनियर टेस्ट टीम में जगह बनाने के लिए लंबा इंतजार करना पड़ा. उस समय वीरेंद्र सहवाग और गौतम गंभीर की जोड़ी भारतीय टीम के लिए ओपनिंग कर रही थी.टेस्ट डेब्यू के बाद शिखर धवन ने न्यूजीलैंड दौरे पर भी शानदार बल्लेबाजी की.
+
+फरवरी 2014 में उन्होंने एक शतक और 98 रनों की पारी खेली. हालांकि, उसी साल इंग्लैंड और ऑस्ट्रेलिया के दौरों पर उनका प्रदर्शन उम्मीद के मुताबिक नहीं रहा. इसके बाद क्रिकेट वर्ल्ड कप 2015 में शानदार खेल दिखाकर उन्होंने अपनी उपयोगिता साबित की. Advertisement        ICC टूर्नामेंट में जमकर चमके धवनबड़े टूर्नामेंट में शिखर धवन का बल्ला अक्सर जमकर बोलता था.
+
+चैम्पियंस ट्रॉफी 2013 में उन्होंने 90.75 की औसत से 363 रन बनाए और टूर्नामेंट के सबसे सफल बल्लेबाजों में शामिल रहे. एशिया कप 2014 में 192 रन, क्रिकेट वर्ल्ड कप 2015 में 412 रन और चैम्पियंस ट्रॉफी 2017 में 338 रन उनके खाते में आए.यह भी पढ़ें: IPL ऑक्शन में 41 साल के मोहम्मद नबी पर लगेगी बोली, 17 वर्षीय विकल्प तिवारी भी मचाएंगे धमालएशिया कप 2018 में भी शिखर धवन ने शानदार प्रदर्शन किया और 68.40 की औसत से 342 रन बनाए.
+
+वहीं, 2019 वर्ल्ड कप में ऑस्ट्रेलिया के खिलाफ शतक लगाने के बाद अंगूठे की चोट के कारण उन्हें टूर्नामेंट से बाहर होना पड़ा.आईसीसी टूर्नामेंट में धवन के आंकड़े भी उनके दबदबे की कहानी बताते हैं. उन्होंने भारत के लिए 20 मैचों में 65.16 की औसत से 1238 रन बनाए, जिसमें छह शतक और चार अर्धशतक शामिल रहे.यह भी पढ़ें: डांस फ्लोर पर प्रिया सरोज ने क्रिकेटर कुलदीप यादव का हाथ थामा, रिंकू स‍िंह की दुल्हन की अनोखी रिक्वेस्टशिखर धवन ने 2015 में बांग्लादेश के फतुल्लाह और श्रीलंका के गॉल में लगातार दो विदेशी टेस्ट शतक लगाए.
+
+वह ऐसा करने वाले तीसरे भारतीय ओपनर बने. गॉल में उनकी पारी खास थी क्योंकि यह उनके स्वाभाविक आक्रामक अंदाज से अलग संयमित बल्लेबाजी का उदाहरण थी. Advertisement        शिखर धवन का क्रिकेट करियर:T20I- 68 मैच, 1759 रन, 27.92 औसत, 11 अर्धशतकODI- 167 मैच, 6793 रन, 44.11 एवरेज, 17 शतक &amp;amp;amp; 39 फिफ्टीटेस्ट क्रिकेट- 34 मैच, 2315 रन, 40.61 औसत, 7 शतक &amp;amp;amp; 5 फिफ्टीIPL- 222 मैच, 6769 रन, 35.25 औसत, 2 शतक &amp;amp;amp; 51 फिफ्टी---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/shikhar-dhawan-turns-41-birthday-special-fastest-test-debut-century-world-record-icc-tournaments-stats-tspoa-dskc-2714004-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `डेब्यू पर 187, ICC टूर्नामेंट्स का सिकंदर... मैदान पर रहा टीम इंडिया के 'गब्बर' का अलग स्वैग - AajTak`,
+    summary_hi: `भारतीय क्रिकेट के &#039;गब्बर&#039; यानी शिखर धवन 5 दिसंबर (शनिवार) को 41 साल के हो गए. धवन का जन्म 5 दिसंबर 1985 को हुआ था. अपनी आक्रामक बल्लेबाजी और बेखौफ अंदाज के लिए मशहूर धवन ने अंतरराष्ट्रीय क्रिकेट में कई यादगार पारियां खेलीं. खास बा`,
+    content_hi: `भारतीय क्रिकेट के &#039;गब्बर&#039; यानी शिखर धवन 5 दिसंबर (शनिवार) को 41 साल के हो गए. धवन का जन्म 5 दिसंबर 1985 को हुआ था. अपनी आक्रामक बल्लेबाजी और बेखौफ अंदाज के लिए मशहूर धवन ने अंतरराष्ट्रीय क्रिकेट में कई यादगार पारियां खेलीं. खास बात यह रही कि टेस्ट क्रिकेट में डेब्यू के लिए उन्हें करीब नौ साल इंतजार करना पड़ा, लेकिन मौका मिलते ही उन्होंने ऐसा धमाका किया कि इतिहास में नाम दर्ज हो गया.
+
+और पढ़ेंऑस्ट्रेलिया के खिलाफ मार्च 2013 में मोहाली में अपने टेस्ट डेब्यू पर शिखर धवन ने महज 174 गेंदों पर 187 रन ठोक दिए थे. इस दौरान उन्होंने 85 बॉल पर शतक जड़ दिया था. यह टेस्ट डेब्यू पर किसी बल्लेबाज का सबसे तेज शतक था. धवन का ये रिकॉर्ड अब भी अटूट है.यह भी पढ़ें: रिंकू सिंह को प्रिया सरोज ने दी पटखनी!
+
+अंगूठी खोजने की रस्म में दूल्हे राजा चारो खाने चित, VIDEO वायरलशिखर धवन अंडर-19 वर्ल्ड कप 2004 में &#039;प्लेयर ऑफ द टूर्नामेंट&#039; रहे थे. इसके बावजूद उन्हें सीनियर टेस्ट टीम में जगह बनाने के लिए लंबा इंतजार करना पड़ा. उस समय वीरेंद्र सहवाग और गौतम गंभीर की जोड़ी भारतीय टीम के लिए ओपनिंग कर रही थी.टेस्ट डेब्यू के बाद शिखर धवन ने न्यूजीलैंड दौरे पर भी शानदार बल्लेबाजी की.
+
+फरवरी 2014 में उन्होंने एक शतक और 98 रनों की पारी खेली. हालांकि, उसी साल इंग्लैंड और ऑस्ट्रेलिया के दौरों पर उनका प्रदर्शन उम्मीद के मुताबिक नहीं रहा. इसके बाद क्रिकेट वर्ल्ड कप 2015 में शानदार खेल दिखाकर उन्होंने अपनी उपयोगिता साबित की. Advertisement        ICC टूर्नामेंट में जमकर चमके धवनबड़े टूर्नामेंट में शिखर धवन का बल्ला अक्सर जमकर बोलता था.
+
+चैम्पियंस ट्रॉफी 2013 में उन्होंने 90.75 की औसत से 363 रन बनाए और टूर्नामेंट के सबसे सफल बल्लेबाजों में शामिल रहे. एशिया कप 2014 में 192 रन, क्रिकेट वर्ल्ड कप 2015 में 412 रन और चैम्पियंस ट्रॉफी 2017 में 338 रन उनके खाते में आए.यह भी पढ़ें: IPL ऑक्शन में 41 साल के मोहम्मद नबी पर लगेगी बोली, 17 वर्षीय विकल्प तिवारी भी मचाएंगे धमालएशिया कप 2018 में भी शिखर धवन ने शानदार प्रदर्शन किया और 68.40 की औसत से 342 रन बनाए.
+
+वहीं, 2019 वर्ल्ड कप में ऑस्ट्रेलिया के खिलाफ शतक लगाने के बाद अंगूठे की चोट के कारण उन्हें टूर्नामेंट से बाहर होना पड़ा.आईसीसी टूर्नामेंट में धवन के आंकड़े भी उनके दबदबे की कहानी बताते हैं. उन्होंने भारत के लिए 20 मैचों में 65.16 की औसत से 1238 रन बनाए, जिसमें छह शतक और चार अर्धशतक शामिल रहे.यह भी पढ़ें: डांस फ्लोर पर प्रिया सरोज ने क्रिकेटर कुलदीप यादव का हाथ थामा, रिंकू स‍िंह की दुल्हन की अनोखी रिक्वेस्टशिखर धवन ने 2015 में बांग्लादेश के फतुल्लाह और श्रीलंका के गॉल में लगातार दो विदेशी टेस्ट शतक लगाए.
+
+वह ऐसा करने वाले तीसरे भारतीय ओपनर बने. गॉल में उनकी पारी खास थी क्योंकि यह उनके स्वाभाविक आक्रामक अंदाज से अलग संयमित बल्लेबाजी का उदाहरण थी. Advertisement        शिखर धवन का क्रिकेट करियर:T20I- 68 मैच, 1759 रन, 27.92 औसत, 11 अर्धशतकODI- 167 मैच, 6793 रन, 44.11 एवरेज, 17 शतक &amp;amp;amp; 39 फिफ्टीटेस्ट क्रिकेट- 34 मैच, 2315 रन, 40.61 औसत, 7 शतक &amp;amp;amp; 5 फिफ्टीIPL- 222 मैच, 6769 रन, 35.25 औसत, 2 शतक &amp;amp;amp; 51 फिफ्टी---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/sports/cricket/story/shikhar-dhawan-turns-41-birthday-special-fastest-test-debut-century-world-record-icc-tournaments-stats-tspoa-dskc-2714004-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक डेब्यू पर 187, ICC टूर्नामेंट्स का सिकंदर... मैदान पर रहा टीम इंडिया के 'गब्बर' का अलग स्वैग - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 574,
+    title: `Salman Khan comes out in support of women's reservation bill, says 'Maatrubhumi' celebrates stregnth of '`,
+    slug: `salman-khan-comes-out-in-support-of-womens-reservation-bill-says-maatr-2026`,
+    original_title: `Salman Khan comes out in support of women's reservation bill, says 'Maatrubhumi' celebrates stregnth of '`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:36:50Z`,
+    updated_at: `2026-12-05T04:36:50Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-comes-out-in-support-of-womens-reservation-bill-says-maatrubhumi-celebrates-stregnth-of-maatrushakti-amid-madirapan-song-controversy/articleshow/136461846.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/salman-khan-comes-out-in-support-of-womens-reservation-bill-says-maatr-2026.jpg`,
+    image_alt: `Salman Khan comes out in support of women's reservation bill, says 'Maatrubhumi' celebrates stregnth of '`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Salman Khan has expressed his support for the Women’s Reservation Bill, linking the spirit of women’s empowerment to his upcoming film ‘Maatrubhumi’. The actor said he was happy to see women’s empowerment gaining momentum and praised the st`,
+    content: `Salman Khan has expressed his support for the Women’s Reservation Bill, linking the spirit of women’s empowerment to his upcoming film ‘Maatrubhumi’. The actor said he was happy to see women’s empowerment gaining momentum and praised the strength of ‘Matrushakti’.Reacting to the passage of the Women’s Reservation legislation and the Delimitation Bill in the Lok Sabha, Salman took to his official X handle and wrote, “Our film Maatrubhumi also celebrates the spirit; strength of Matrushakti!
+
+Equally happy to see women’s empowerment gaining momentum. More power to our women! #WomensReservationBill"The Rajya Sabha passed the bills related to women’s reservation on December 3, with 177 members voting in favour and 65 opposing them. The proposed legislation seeks to provide 33 per cent reservation for women in the Lok Sabha and state legislative assemblies.Before the Constitution Amendment Bill is sent to the President for assent, it must be ratified by at least 14 state legislatures.
+
+Several celebrities have also welcomed the development and shared their views on women's representation in politics. Earlier, actress and politician Kangana Ranaut praised Prime Minister Narendra Modi following the passage of the Bills, describing the move as a historic milestone.Former actress and beauty queen Namrata Shirodkar also welcomed the passage of the Women’s Reservation legislation and the Delimitation Bill.
+
+Highlighting the importance of equal representation, she said it could bring fresh perspectives and meaningful change. She wrote on her official handle, “When women are given equal representation, they bring new perspectives, stronger voices and meaningful change. Truly wonderful to see this step forward!"Actress Isha Koppikar also voiced her support for the Bill, stressing the need for fair representation and equal opportunities for women.
+
+Speaking to IANS, she said women have proved themselves both at home and in their professional lives. “I am very happy about it. Women have taken care of their homes and made a name for themselves in the world. They have also got opportunities in Parliament. They have earned equality and a rightful place.
+
+I am very happy about it," the ‘Don’ actress said.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-comes-out-in-support-of-womens-reservation-bill-says-maatrubhumi-celebrates-stregnth-of-maatrushakti-amid-madirapan-song-controversy/articleshow/136461846.cms)`,
+    title_en: `Salman Khan comes out in support of women's reservation bill, says 'Maatrubhumi' celebrates stregnth of '`,
+    summary_en: `Salman Khan has expressed his support for the Women’s Reservation Bill, linking the spirit of women’s empowerment to his upcoming film ‘Maatrubhumi’. The actor said he was happy to see women’s empowerment gaining momentum and praised the st`,
+    content_en: `Salman Khan has expressed his support for the Women’s Reservation Bill, linking the spirit of women’s empowerment to his upcoming film ‘Maatrubhumi’. The actor said he was happy to see women’s empowerment gaining momentum and praised the strength of ‘Matrushakti’.Reacting to the passage of the Women’s Reservation legislation and the Delimitation Bill in the Lok Sabha, Salman took to his official X handle and wrote, “Our film Maatrubhumi also celebrates the spirit; strength of Matrushakti!
+
+Equally happy to see women’s empowerment gaining momentum. More power to our women! #WomensReservationBill"The Rajya Sabha passed the bills related to women’s reservation on December 3, with 177 members voting in favour and 65 opposing them. The proposed legislation seeks to provide 33 per cent reservation for women in the Lok Sabha and state legislative assemblies.Before the Constitution Amendment Bill is sent to the President for assent, it must be ratified by at least 14 state legislatures.
+
+Several celebrities have also welcomed the development and shared their views on women's representation in politics. Earlier, actress and politician Kangana Ranaut praised Prime Minister Narendra Modi following the passage of the Bills, describing the move as a historic milestone.Former actress and beauty queen Namrata Shirodkar also welcomed the passage of the Women’s Reservation legislation and the Delimitation Bill.
+
+Highlighting the importance of equal representation, she said it could bring fresh perspectives and meaningful change. She wrote on her official handle, “When women are given equal representation, they bring new perspectives, stronger voices and meaningful change. Truly wonderful to see this step forward!"Actress Isha Koppikar also voiced her support for the Bill, stressing the need for fair representation and equal opportunities for women.
+
+Speaking to IANS, she said women have proved themselves both at home and in their professional lives. “I am very happy about it. Women have taken care of their homes and made a name for themselves in the world. They have also got opportunities in Parliament. They have earned equality and a rightful place.
+
+I am very happy about it," the ‘Don’ actress said.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-comes-out-in-support-of-womens-reservation-bill-says-maatrubhumi-celebrates-stregnth-of-maatrushakti-amid-madirapan-song-controversy/articleshow/136461846.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Salman Khan comes out in support of women's reservation bill, says 'Maatrubhumi' celebrates stregnth of '.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 575,
+    title: `Maharashtra FDA: तुकाराम मुंढे का बड़ा एक्शन, करण जौहर और मलाइका अरोड़ा के कैफे पर लगाया ताला, रेस्टोरेंट में मिले चूहे और कॉकरोच - AajTak`,
+    slug: `maharashtra-fda-aajtak-2026`,
+    original_title: `Maharashtra FDA: तुकाराम मुंढे का बड़ा एक्शन, करण जौहर और मलाइका अरोड़ा के कैफे पर लगाया ताला, रेस्टोरेंट में मिले चूहे और कॉकरोच - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:36:56Z`,
+    updated_at: `2026-12-05T04:36:56Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/malaika-arora-karan-johar-mumbai-cafes-shut-by-tukaram-mundhe-fda-over-hygiene-issue-tmovg-rptc-2714681-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b13870e44e84-malaika-arora-karan-johar-fda-action-0537493.jpg`,
+    image_alt: `Maharashtra FDA: तुकाराम मुंढे का बड़ा एक्शन, करण जौहर और मलाइका अरोड़ा के कैफे पर लगाया ताला, रेस्टोरेंट में मिले चूहे और कॉकरोच - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `महाराष्ट्र फूड एंड ड्रग एडमिनिस्ट्रेशन (FDA) ने एक बड़ी कार्रवाई करते हुए फिल्म निर्माता करण जौहर के रेस्टोरेंट &#039;न्यूमा&#039; और बॉलीवुड एक्ट्रेस मलाइका अरोड़ा के कैफे &#039;स्कार्लेट हाउस&#039; पर ताला लगा दिया है. जांच के दौरान इन दो`,
+    content: `महाराष्ट्र फूड एंड ड्रग एडमिनिस्ट्रेशन (FDA) ने एक बड़ी कार्रवाई करते हुए फिल्म निर्माता करण जौहर के रेस्टोरेंट &#039;न्यूमा&#039; और बॉलीवुड एक्ट्रेस मलाइका अरोड़ा के कैफे &#039;स्कार्लेट हाउस&#039; पर ताला लगा दिया है. जांच के दौरान इन दोनों ही हाई-प्रोफाइल ठिकानों पर गंदगी का अंबार मिला है.
+
+और पढ़ेंकहीं किचन में चूहे और कॉकरोच घूमते पाए गए, तो कहीं तलने के लिए एक ही तेल को बार-बार इस्तेमाल किया जा रहा था. नियमों की इस खुलेआम अनदेखी को देखते हुए विभाग ने दोनों के फूड बिजनेस लाइसेंस सस्पेंड कर दिए हैं.कमिश्नर तुकाराम मुंढे के नेतृत्व में कार्रवाईमहाराष्ट्र में खाने-पीने की चीजों की गुणवत्ता सुधारने के लिए FDA कमिश्नर तुकाराम मुंडे की देखरेख में पूरे राज्य में एक विशेष अभियान चलाया जा रहा है.
+
+इसी मुहिम के तहत मुंबई के इन चर्चित रेस्टोरेंट पर छापेमारी की गई. इस राज्यव्यापी अभियान में नियमों को ताक पर रखने वाले कुल 65 फूड बिजनेस लाइसेंस सस्पेंड किए गए हैं, जिससे होटल और रेस्टोरेंट संचालकों में हड़कंप मच गया है.मलाइका के कैफे में मिला पुराना तेल एक्ट्रेस मलाइका अरोड़ा और उनके बेटे अरहान खान के &#039;स्कार्लेट हाउस&#039; कैफे में जब अधिकारियों की टीम पहुंची, तो वहां की हालत देखकर दंग रह गई.
+
+निरीक्षण के दौरान किचन में गंभीर स्तर की गंदगी पाई गई. जांच में पता चला कि यहां खाना बनाने के लिए तलने वाले तेल का बार-बार इस्तेमाल किया जा रहा था, जो सेहत के लिए बेहद हानिकारक होता है. इसके अलावा, कैफे में कच्चे माल को रखने के लिए एक ऐसा कमरा भी चल रहा था, जिसका कोई लाइसेंस ही नहीं था.
+
+Advertisement        करण जौहर के रेस्टोरेंट में चूहे और कॉकरोचकरण जौहर से जुड़े &#039;न्यूमा&#039; रेस्टोरेंट का हाल तो और भी बुरा निकला. FDA की टीम को यहां के किचन में चूहों और कॉकरोच का भारी प्रकोप देखने को मिला. हद तो तब हो गई जब खाना तैयार करने वाली जगह के बिल्कुल पास बंद पड़ी नालियों में कीड़े और लार्वा रेंगते हुए पाए गए.
+
+इतना ही नहीं, सफाई के लिए इस्तेमाल होने वाले खतरनाक केमिकल्स को उन्हीं बर्तनों और उपकरणों के पास रखा गया था, जिनमें ग्राहकों के लिए खाना बनता है. इन गंभीर लापरवाहियों के बाद न्यूमा का FSSAI लाइसेंस तुरंत प्रभाव से रद्द कर दिया गया.सेलिब्रिटीज के रेस्टोरेंट के अलावा FDA की टीम ने मुंबई के तीन अन्य रेस्टोरेंट के खिलाफ भी सख्त कदम उठाते हुए उनके लाइसेंस सस्पेंड किए हैं.
+
+इनमें नरीमन पॉइंट स्थित &#039;चावन वर्हादी ठाट एल&#039;, जूहू तारा रोड का &#039;गांगुली हॉस्पिटेलिटी&#039; और गोरेगांव का &#039;श्री आकाश फैमिली रेस्टोरेंट&#039; शामिल है. इन जगहों पर भी फूड सेफ्टी के मानकों की अनदेखी पाई गई थी.बड़े पैमाने पर जब्त हुआ घटिया सामानपूरे महाराष्ट्र में जिन 65 प्रतिष्ठानों के लाइसेंस सस्पेंड हुए हैं, उनमें 28 होटल-रेस्टोरेंट, 13 राज्य परिवहन बस स्टैंड की कैंटीन और 24 क्विक-कॉमर्स डार्क स्टोर व वेयरहाउस शामिल हैं.
+
+इस पूरे अभियान के दौरान अधिकारियों ने 11.51 लाख रुपये कीमत का संदिग्ध और घटिया खाद्य पदार्थ जब्त किया है. इसके साथ ही 1.09 करोड़ रुपये का प्रतिबंधित स्टॉक भी पकड़ा गया है. मामले की गंभीरता को देखते हुए अब तक 11 एफआईआर दर्ज की जा चुकी हैं और 12 लोगों को गिरफ्तार भी किया गया है. Advertisement        वेयरहाउस पर भी पड़ा छापाFDA का यह शिकंजा सिर्फ होटल और रेस्टोरेंट तक ही सीमित नहीं रहा, बल्कि घर-घर सामान पहुंचाने वाली ऑनलाइन कंपनियों के गोदामों की भी जांच की गई.
+
+राज्य भर में बंद किए गए 24 डार्क स्टोर और वेयरहाउस में से अकेले 15 बृहन्मुंबई इलाके में थे. इस कार्रवाई की जद में ब्लिंकइट, स्विगी इंस्टामार्ट, फ्लिपकार्ट के इंस्टाकार्ट और बिगबास्केट से जुड़े आउटलेट आए हैं. इसके अलावा देवनार इलाके में अमेजन से जुड़े एक प्रतिष्ठान पर भी कार्रवाई की गई है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/malaika-arora-karan-johar-mumbai-cafes-shut-by-tukaram-mundhe-fda-over-hygiene-issue-tmovg-rptc-2714681-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Maharashtra FDA: तुकाराम मुंढे का बड़ा एक्शन, करण जौहर और मलाइका अरोड़ा के कैफे पर लगाया ताला, रेस्टोरेंट में मिले चूहे और कॉकरोच - AajTak`,
+    summary_hi: `महाराष्ट्र फूड एंड ड्रग एडमिनिस्ट्रेशन (FDA) ने एक बड़ी कार्रवाई करते हुए फिल्म निर्माता करण जौहर के रेस्टोरेंट &#039;न्यूमा&#039; और बॉलीवुड एक्ट्रेस मलाइका अरोड़ा के कैफे &#039;स्कार्लेट हाउस&#039; पर ताला लगा दिया है. जांच के दौरान इन दो`,
+    content_hi: `महाराष्ट्र फूड एंड ड्रग एडमिनिस्ट्रेशन (FDA) ने एक बड़ी कार्रवाई करते हुए फिल्म निर्माता करण जौहर के रेस्टोरेंट &#039;न्यूमा&#039; और बॉलीवुड एक्ट्रेस मलाइका अरोड़ा के कैफे &#039;स्कार्लेट हाउस&#039; पर ताला लगा दिया है. जांच के दौरान इन दोनों ही हाई-प्रोफाइल ठिकानों पर गंदगी का अंबार मिला है.
+
+और पढ़ेंकहीं किचन में चूहे और कॉकरोच घूमते पाए गए, तो कहीं तलने के लिए एक ही तेल को बार-बार इस्तेमाल किया जा रहा था. नियमों की इस खुलेआम अनदेखी को देखते हुए विभाग ने दोनों के फूड बिजनेस लाइसेंस सस्पेंड कर दिए हैं.कमिश्नर तुकाराम मुंढे के नेतृत्व में कार्रवाईमहाराष्ट्र में खाने-पीने की चीजों की गुणवत्ता सुधारने के लिए FDA कमिश्नर तुकाराम मुंडे की देखरेख में पूरे राज्य में एक विशेष अभियान चलाया जा रहा है.
+
+इसी मुहिम के तहत मुंबई के इन चर्चित रेस्टोरेंट पर छापेमारी की गई. इस राज्यव्यापी अभियान में नियमों को ताक पर रखने वाले कुल 65 फूड बिजनेस लाइसेंस सस्पेंड किए गए हैं, जिससे होटल और रेस्टोरेंट संचालकों में हड़कंप मच गया है.मलाइका के कैफे में मिला पुराना तेल एक्ट्रेस मलाइका अरोड़ा और उनके बेटे अरहान खान के &#039;स्कार्लेट हाउस&#039; कैफे में जब अधिकारियों की टीम पहुंची, तो वहां की हालत देखकर दंग रह गई.
+
+निरीक्षण के दौरान किचन में गंभीर स्तर की गंदगी पाई गई. जांच में पता चला कि यहां खाना बनाने के लिए तलने वाले तेल का बार-बार इस्तेमाल किया जा रहा था, जो सेहत के लिए बेहद हानिकारक होता है. इसके अलावा, कैफे में कच्चे माल को रखने के लिए एक ऐसा कमरा भी चल रहा था, जिसका कोई लाइसेंस ही नहीं था.
+
+Advertisement        करण जौहर के रेस्टोरेंट में चूहे और कॉकरोचकरण जौहर से जुड़े &#039;न्यूमा&#039; रेस्टोरेंट का हाल तो और भी बुरा निकला. FDA की टीम को यहां के किचन में चूहों और कॉकरोच का भारी प्रकोप देखने को मिला. हद तो तब हो गई जब खाना तैयार करने वाली जगह के बिल्कुल पास बंद पड़ी नालियों में कीड़े और लार्वा रेंगते हुए पाए गए.
+
+इतना ही नहीं, सफाई के लिए इस्तेमाल होने वाले खतरनाक केमिकल्स को उन्हीं बर्तनों और उपकरणों के पास रखा गया था, जिनमें ग्राहकों के लिए खाना बनता है. इन गंभीर लापरवाहियों के बाद न्यूमा का FSSAI लाइसेंस तुरंत प्रभाव से रद्द कर दिया गया.सेलिब्रिटीज के रेस्टोरेंट के अलावा FDA की टीम ने मुंबई के तीन अन्य रेस्टोरेंट के खिलाफ भी सख्त कदम उठाते हुए उनके लाइसेंस सस्पेंड किए हैं.
+
+इनमें नरीमन पॉइंट स्थित &#039;चावन वर्हादी ठाट एल&#039;, जूहू तारा रोड का &#039;गांगुली हॉस्पिटेलिटी&#039; और गोरेगांव का &#039;श्री आकाश फैमिली रेस्टोरेंट&#039; शामिल है. इन जगहों पर भी फूड सेफ्टी के मानकों की अनदेखी पाई गई थी.बड़े पैमाने पर जब्त हुआ घटिया सामानपूरे महाराष्ट्र में जिन 65 प्रतिष्ठानों के लाइसेंस सस्पेंड हुए हैं, उनमें 28 होटल-रेस्टोरेंट, 13 राज्य परिवहन बस स्टैंड की कैंटीन और 24 क्विक-कॉमर्स डार्क स्टोर व वेयरहाउस शामिल हैं.
+
+इस पूरे अभियान के दौरान अधिकारियों ने 11.51 लाख रुपये कीमत का संदिग्ध और घटिया खाद्य पदार्थ जब्त किया है. इसके साथ ही 1.09 करोड़ रुपये का प्रतिबंधित स्टॉक भी पकड़ा गया है. मामले की गंभीरता को देखते हुए अब तक 11 एफआईआर दर्ज की जा चुकी हैं और 12 लोगों को गिरफ्तार भी किया गया है. Advertisement        वेयरहाउस पर भी पड़ा छापाFDA का यह शिकंजा सिर्फ होटल और रेस्टोरेंट तक ही सीमित नहीं रहा, बल्कि घर-घर सामान पहुंचाने वाली ऑनलाइन कंपनियों के गोदामों की भी जांच की गई.
+
+राज्य भर में बंद किए गए 24 डार्क स्टोर और वेयरहाउस में से अकेले 15 बृहन्मुंबई इलाके में थे. इस कार्रवाई की जद में ब्लिंकइट, स्विगी इंस्टामार्ट, फ्लिपकार्ट के इंस्टाकार्ट और बिगबास्केट से जुड़े आउटलेट आए हैं. इसके अलावा देवनार इलाके में अमेजन से जुड़े एक प्रतिष्ठान पर भी कार्रवाई की गई है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/malaika-arora-karan-johar-mumbai-cafes-shut-by-tukaram-mundhe-fda-over-hygiene-issue-tmovg-rptc-2714681-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Maharashtra FDA: तुकाराम मुंढे का बड़ा एक्शन, करण जौहर और मलाइका अरोड़ा के कैफे पर लगाया ताला, रेस्टोरेंट में मिले चूहे और कॉकरोच - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 576,
+    title: `ASEAN-India Conference on Maritime Adventure Tourism Concludes with Grand Presentation of ‘Ramayana Across the Seas’ - Andaman Chronicle`,
+    slug: `asean-india-conference-on-maritime-adventure-tourism-concludes-with-gr-2026`,
+    original_title: `ASEAN-India Conference on Maritime Adventure Tourism Concludes with Grand Presentation of ‘Ramayana Across the Seas’ - Andaman Chronicle`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:36:57Z`,
+    updated_at: `2026-12-05T04:36:57Z`,
+    source_name: `Andaman Chronicle`,
+    source_url: `https://andamanchronicle.net/asean-india-conference-on-maritime-adventure-tourism-concludes-with-grand-presentation-of-ramayana-across-the-seas/`,
+    source_courtesy: `Source: Andaman Chronicle`,
+    image_url: `https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `ASEAN-India Conference on Maritime Adventure Tourism Concludes with Grand Presentation of ‘Ramayana Across the Seas’ - Andaman Chronicle`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Sri Vijaya Puram, Dec. 4: On the occasion of the closing evening of the two-day ASEAN-India Conference on Maritime Adventure Tourism & Cultural Linkages 2026, held at Swaraj Dweep, the grand cultural presentation of ‘Ramayana Across the Sea`,
+    content: `Sri Vijaya Puram, Dec. 4: On the occasion of the closing evening of the two-day ASEAN-India Conference on Maritime Adventure Tourism & Cultural Linkages 2026, held at Swaraj Dweep, the grand cultural presentation of ‘Ramayana Across the Seas’ brought the shared cultural heritage of India and Southeast Asia to life. The Ramayana traditions of various countries, including Indonesia’s ‘Kakawin Ramayana’, Thailand’s ‘Ramakien’, Cambodia’s ‘Reamker’, Laos’s ‘Phra Lak Phra Lam’, Myanmar’s ‘Yama Zatdaw’, Malaysia’s ‘Hikayat Seri Rama’ and the Philippines’ ‘Maranaw Radia Mangandiri’, demonstrated that the story of Lord Shri Ram transcends geographical boundaries and is a powerful symbol of our shared cultural consciousness and civilizational ties. On this occasion, Chief Secretary, Shri Gyanesh Bharati, Principal Chief Conservator of Forests, Deputy Commissioner, South Andaman, Superintendent of Police, Secretary (Tourism), representatives of all eight countries, Shri Ms. Reina Lee Dosdos (Brunei), Ms. Kanlayakorn Longwaree (Thailand), Ms. Adhisti Kinanti (Indonesia), Ms. Nuwal Fadhilah Ku Azmi (Malaysia), Dr. Thet Lwin Toh (Myanmar), Mr. Inacio Maria de Assis Araujo (Timor-Leste), Shri Kyongko (ASEAN Secretariat), along with investors, travel industry stakeholders and local entrepreneurs, were present.
+
+Your email address will not be published. Required fields are marked *
+
+Save my name, email, and website in this browser for the next time I comment.
+
+---
+
+**Original Source:** [Andaman Chronicle](https://andamanchronicle.net/asean-india-conference-on-maritime-adventure-tourism-concludes-with-grand-presentation-of-ramayana-across-the-seas/)`,
+    title_en: `ASEAN-India Conference on Maritime Adventure Tourism Concludes with Grand Presentation of ‘Ramayana Across the Seas’ - Andaman Chronicle`,
+    summary_en: `Sri Vijaya Puram, Dec. 4: On the occasion of the closing evening of the two-day ASEAN-India Conference on Maritime Adventure Tourism & Cultural Linkages 2026, held at Swaraj Dweep, the grand cultural presentation of ‘Ramayana Across the Sea`,
+    content_en: `Sri Vijaya Puram, Dec. 4: On the occasion of the closing evening of the two-day ASEAN-India Conference on Maritime Adventure Tourism & Cultural Linkages 2026, held at Swaraj Dweep, the grand cultural presentation of ‘Ramayana Across the Seas’ brought the shared cultural heritage of India and Southeast Asia to life. The Ramayana traditions of various countries, including Indonesia’s ‘Kakawin Ramayana’, Thailand’s ‘Ramakien’, Cambodia’s ‘Reamker’, Laos’s ‘Phra Lak Phra Lam’, Myanmar’s ‘Yama Zatdaw’, Malaysia’s ‘Hikayat Seri Rama’ and the Philippines’ ‘Maranaw Radia Mangandiri’, demonstrated that the story of Lord Shri Ram transcends geographical boundaries and is a powerful symbol of our shared cultural consciousness and civilizational ties. On this occasion, Chief Secretary, Shri Gyanesh Bharati, Principal Chief Conservator of Forests, Deputy Commissioner, South Andaman, Superintendent of Police, Secretary (Tourism), representatives of all eight countries, Shri Ms. Reina Lee Dosdos (Brunei), Ms. Kanlayakorn Longwaree (Thailand), Ms. Adhisti Kinanti (Indonesia), Ms. Nuwal Fadhilah Ku Azmi (Malaysia), Dr. Thet Lwin Toh (Myanmar), Mr. Inacio Maria de Assis Araujo (Timor-Leste), Shri Kyongko (ASEAN Secretariat), along with investors, travel industry stakeholders and local entrepreneurs, were present.
+
+Your email address will not be published. Required fields are marked *
+
+Save my name, email, and website in this browser for the next time I comment.
+
+---
+
+**Original Source:** [Andaman Chronicle](https://andamanchronicle.net/asean-india-conference-on-maritime-adventure-tourism-concludes-with-grand-presentation-of-ramayana-across-the-seas/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Andaman Chronicle.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ASEAN-India Conference on Maritime Adventure Tourism Concludes with Grand Presentation of ‘Ramayana Across the Seas’ - Andaman Chronicle.`,
+    primary_source: `Andaman Chronicle`,
+  },
+  {
+    id: 577,
+    title: `Ramayana Box Office Collection Day 29: 2000 करोड़ के करीब 'रामायण', क्या 'ईठा' और 'मातृभूमि' रोकेंगी इसकी रफ्तार? - AajTak`,
+    slug: `ramayana-box-office-collection-day-29-2000-aajtak-2026`,
+    original_title: `Ramayana Box Office Collection Day 29: 2000 करोड़ के करीब 'रामायण', क्या 'ईठा' और 'मातृभूमि' रोकेंगी इसकी रफ्तार? - AajTak`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T04:37:02Z`,
+    updated_at: `2026-12-05T04:37:02Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-collection-day-29-film-crosses-rs-1881-crore-worldwide-eetha-mathrubhumi-relese-tmovg-dskc-2713603-2026-12-04`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b12238346327-ramayana-box-office-collection-day-29-04205025.jpg`,
+    image_alt: `Ramayana Box Office Collection Day 29: 2000 करोड़ के करीब 'रामायण', क्या 'ईठा' और 'मातृभूमि' रोकेंगी इसकी रफ्तार? - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `&#039;रामायण पार्ट 1&#039; लगातार अच्छी कमाई कर रही है और ₹2,000 करोड़ के खास क्लब के करीब पहुंच रही है. 29 दिनों के बाद इस फिल्म ने दुनिया भर में ₹1,881.45 करोड़ की कमाई कर ली है. दुनिया भर में कुल कमाई के मामले में यह भारतीय फिल्मों की सू`,
+    content: `&#039;रामायण पार्ट 1&#039; लगातार अच्छी कमाई कर रही है और ₹2,000 करोड़ के खास क्लब के करीब पहुंच रही है. 29 दिनों के बाद इस फिल्म ने दुनिया भर में ₹1,881.45 करोड़ की कमाई कर ली है. दुनिया भर में कुल कमाई के मामले में यह भारतीय फिल्मों की सूची में दूसरे नंबर पर है. &#039;दंगल&#039; इकलौती ऐसी फिल्म है जिसने ₹2,000 करोड़ का आंकड़ा पार किया है.
+
+और पढ़ेंअगर रामायण की कमाई इसी तरह जारी रही  &#039;रामायण&#039; इस सूची में ₹2,000 करोड़ का आंकड़ा छूने वाली दूसरी भारतीय फिल्म बन सकती है. रणबीर कपूर की इस फिल्म को यह मुकाम हासिल करने के लिए ₹118.55 करोड़ और चाहिए. &#039;दंगल&#039; की वर्ल्डवाइड कुल कमाई की बराबरी करने के लिए इसे ₹188.85 करोड़ और कमाने होंगे.फिलहाल, वर्ल्डवाइड कमाई के मामले में &#039;रामायण&#039;, &#039;धुरंधर 2: द रिवेंज&#039; से ₹68.06 करोड़ आगे है.
+
+&#039;धुरंधर 2&#039; ₹1,813.39 करोड़ की कमाई के साथ तीसरे नंबर पर है. इसके बाद &#039;बाहुबली 2&#039; है, जिसने दुनिया भर में ₹1,788.06 करोड़ कमाए हैं. &#039;पुष्पा 2&#039; ₹1,742.10 करोड़ की कमाई के साथ टॉप 5 में शामिल है. अब तक 11 भारतीय फिल्मों ने दुनिया भर में ₹1,000 करोड़ का आंकड़ा पार किया है.अगर भारत में हुई &#039;नेट कमाई&#039; (net collections) के हिसाब से देखें, तो रैंकिंग अलग हो जाती है.
+
+&#039;पुष्पा 2&#039; ने भारत में ₹1,234.10 करोड़ की नेट कमाई की है. इसी आधार पर &#039;धुरंधर 2&#039; ने ₹1,149.30 करोड़ कमाए हैं. इस मामले में ये दोनों फिल्में &#039;रामायण&#039; से आगे हैं. &#039;दंगल&#039; की भारत में नेट कमाई सिर्फ ₹387.38 करोड़ थी. Advertisement        &#039;रामायण&#039; बॉक्स ऑफिस कलेक्शन गुरुवार, 3 दिसंबर को &#039;रामायण पार्ट 1&#039; ने भारत में ₹4.50 करोड़ की नेट कमाई की.
+
+यह बुधवार की ₹4.95 करोड़ की कमाई से 9.1% कम है. गुरुवार को भारत में 7,741 शोज के ज़रिए कुल ₹5.35 करोड़ (ग्रॉस कलेक्शन) की कमाई हुई. 29वें दिन ओवरसीज ₹2 करोड़ की कमाई हुई. इस तरह, उस दिन भारत और ओवरसीज को मिलाकर कुल ₹7.35 करोड़ की कमाई हुई.29 दिनों के बाद, भारत में फिल्म की कुल कमाई (ग्रॉस कलेक्शन) ₹1,258.95 करोड़ रही.
+
+भारत में इसका नेट कलेक्शन ₹1,054.35 करोड़ तक पहुंच गया. वहीं ओवरसीज कुल कमाई ₹622.50 करोड़ रही. वहीं इस बीच 4 दिसंबर यानी आज सिनेमाघरों में दो बड़ी फिल्में रिलीज हुई है. जिसमें श्रद्धा कपूर की ईठा और सलमान खान की मातृभूमि शामिल हैं. इन दोनों की रिलीज का कितना असर रामायण पर पड़ता है, ये देखने वाली बात होगी.रामायण के बारे मेंनितेश तिवारी के डायरेक्शन में बनी इस पौराणिक महाकाव्य आधारित फिल्म में रणबीर कपूर भगवान राम की, साई पल्लवी सीता की, यश रावण की और रवि दुबे लक्ष्मण की भूमिका निभा रहे हैं.
+
+इनके अलावा, फिल्म में काजल अग्रवाल, लारा दत्ता, अरुण गोविल, रकुल प्रीत सिंह और विवेक ओबेरॉय भी अहम किरदारों में नजर आएंगे. फिल्म का पहला पार्ट 5 नवंबर 2026 को दुनिया भर में रिलीज हुआ है, जबकि दूसरा भाग दिवाली 2028 में रिलीज किया जाएगा.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-collection-day-29-film-crosses-rs-1881-crore-worldwide-eetha-mathrubhumi-relese-tmovg-dskc-2713603-2026-12-04)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Ramayana Box Office Collection Day 29: 2000 करोड़ के करीब 'रामायण', क्या 'ईठा' और 'मातृभूमि' रोकेंगी इसकी रफ्तार? - AajTak`,
+    summary_hi: `&#039;रामायण पार्ट 1&#039; लगातार अच्छी कमाई कर रही है और ₹2,000 करोड़ के खास क्लब के करीब पहुंच रही है. 29 दिनों के बाद इस फिल्म ने दुनिया भर में ₹1,881.45 करोड़ की कमाई कर ली है. दुनिया भर में कुल कमाई के मामले में यह भारतीय फिल्मों की सू`,
+    content_hi: `&#039;रामायण पार्ट 1&#039; लगातार अच्छी कमाई कर रही है और ₹2,000 करोड़ के खास क्लब के करीब पहुंच रही है. 29 दिनों के बाद इस फिल्म ने दुनिया भर में ₹1,881.45 करोड़ की कमाई कर ली है. दुनिया भर में कुल कमाई के मामले में यह भारतीय फिल्मों की सूची में दूसरे नंबर पर है. &#039;दंगल&#039; इकलौती ऐसी फिल्म है जिसने ₹2,000 करोड़ का आंकड़ा पार किया है.
+
+और पढ़ेंअगर रामायण की कमाई इसी तरह जारी रही  &#039;रामायण&#039; इस सूची में ₹2,000 करोड़ का आंकड़ा छूने वाली दूसरी भारतीय फिल्म बन सकती है. रणबीर कपूर की इस फिल्म को यह मुकाम हासिल करने के लिए ₹118.55 करोड़ और चाहिए. &#039;दंगल&#039; की वर्ल्डवाइड कुल कमाई की बराबरी करने के लिए इसे ₹188.85 करोड़ और कमाने होंगे.फिलहाल, वर्ल्डवाइड कमाई के मामले में &#039;रामायण&#039;, &#039;धुरंधर 2: द रिवेंज&#039; से ₹68.06 करोड़ आगे है.
+
+&#039;धुरंधर 2&#039; ₹1,813.39 करोड़ की कमाई के साथ तीसरे नंबर पर है. इसके बाद &#039;बाहुबली 2&#039; है, जिसने दुनिया भर में ₹1,788.06 करोड़ कमाए हैं. &#039;पुष्पा 2&#039; ₹1,742.10 करोड़ की कमाई के साथ टॉप 5 में शामिल है. अब तक 11 भारतीय फिल्मों ने दुनिया भर में ₹1,000 करोड़ का आंकड़ा पार किया है.अगर भारत में हुई &#039;नेट कमाई&#039; (net collections) के हिसाब से देखें, तो रैंकिंग अलग हो जाती है.
+
+&#039;पुष्पा 2&#039; ने भारत में ₹1,234.10 करोड़ की नेट कमाई की है. इसी आधार पर &#039;धुरंधर 2&#039; ने ₹1,149.30 करोड़ कमाए हैं. इस मामले में ये दोनों फिल्में &#039;रामायण&#039; से आगे हैं. &#039;दंगल&#039; की भारत में नेट कमाई सिर्फ ₹387.38 करोड़ थी. Advertisement        &#039;रामायण&#039; बॉक्स ऑफिस कलेक्शन गुरुवार, 3 दिसंबर को &#039;रामायण पार्ट 1&#039; ने भारत में ₹4.50 करोड़ की नेट कमाई की.
+
+यह बुधवार की ₹4.95 करोड़ की कमाई से 9.1% कम है. गुरुवार को भारत में 7,741 शोज के ज़रिए कुल ₹5.35 करोड़ (ग्रॉस कलेक्शन) की कमाई हुई. 29वें दिन ओवरसीज ₹2 करोड़ की कमाई हुई. इस तरह, उस दिन भारत और ओवरसीज को मिलाकर कुल ₹7.35 करोड़ की कमाई हुई.29 दिनों के बाद, भारत में फिल्म की कुल कमाई (ग्रॉस कलेक्शन) ₹1,258.95 करोड़ रही.
+
+भारत में इसका नेट कलेक्शन ₹1,054.35 करोड़ तक पहुंच गया. वहीं ओवरसीज कुल कमाई ₹622.50 करोड़ रही. वहीं इस बीच 4 दिसंबर यानी आज सिनेमाघरों में दो बड़ी फिल्में रिलीज हुई है. जिसमें श्रद्धा कपूर की ईठा और सलमान खान की मातृभूमि शामिल हैं. इन दोनों की रिलीज का कितना असर रामायण पर पड़ता है, ये देखने वाली बात होगी.रामायण के बारे मेंनितेश तिवारी के डायरेक्शन में बनी इस पौराणिक महाकाव्य आधारित फिल्म में रणबीर कपूर भगवान राम की, साई पल्लवी सीता की, यश रावण की और रवि दुबे लक्ष्मण की भूमिका निभा रहे हैं.
+
+इनके अलावा, फिल्म में काजल अग्रवाल, लारा दत्ता, अरुण गोविल, रकुल प्रीत सिंह और विवेक ओबेरॉय भी अहम किरदारों में नजर आएंगे. फिल्म का पहला पार्ट 5 नवंबर 2026 को दुनिया भर में रिलीज हुआ है, जबकि दूसरा भाग दिवाली 2028 में रिलीज किया जाएगा.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-collection-day-29-film-crosses-rs-1881-crore-worldwide-eetha-mathrubhumi-relese-tmovg-dskc-2713603-2026-12-04)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Ramayana Box Office Collection Day 29: 2000 करोड़ के करीब 'रामायण', क्या 'ईठा' और 'मातृभूमि' रोकेंगी इसकी रफ्तार? - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+{
     id: 560,
     title: `Shoriful Islam set to be ruled out of the South Africa ODI series`,
     slug: `shoriful-islam-set-to-be-ruled-out-of-the-south-africa-odi-series-2026`,
