@@ -43,11 +43,11 @@ export default function HeroGrid({
 
             {/* Headline */}
             <Link href={`/article/${leadStory.slug}/`} className="block focus:outline-hidden">
-              <h1 className={`font-display text-2xl sm:text-3xl md:text-4xl font-bold text-[#0B1020] dark:text-[#F1F5F9] leading-[1.18] group-hover:text-[#FF5A1F] transition-colors ${isHindi ? "font-hindi leading-[1.35]!" : ""}`}>
+              <h2 className={`font-display text-2xl sm:text-3xl md:text-4xl font-bold text-[#0B1020] dark:text-[#F1F5F9] leading-[1.18] group-hover:text-[#FF5A1F] transition-colors ${isHindi ? "font-hindi leading-[1.35]!" : ""}`}>
                 {isHindi && leadStory.title_hi
                   ? leadStory.title_hi
                   : leadStory.title}
-              </h1>
+              </h2>
             </Link>
 
             {/* Deck / Subtitle */}

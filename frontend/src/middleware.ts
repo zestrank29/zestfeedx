@@ -1,0 +1,33 @@
+import { NextRequest, NextResponse } from "next/server";
+
+const LINK_HEADER =
+  '</llms.txt>; rel="alternate"; type="text/plain"; title="LLMs Context", </api/markdown?path=/>; rel="alternate"; type="text/markdown"; title="Markdown Version", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"';
+
+export function middleware(req: NextRequest) {
+  const { pathname } = req.nextUrl;
+  const accept = req.headers.get("accept") || "";
+
+  // Serve Markdown when an agent explicitly asks for Accept: text/markdown
+  if (
+    accept.includes("text/markdown") &&
+    !pathname.startsWith("/api/") &&
+    !pathname.startsWith("/_next/") &&
+    !pathname.startsWith("/.well-known/")
+  ) {
+    const mdUrl = req.nextUrl.clone();
+    mdUrl.pathname = "/api/markdown";
+    mdUrl.searchParams.set("path", pathname);
+    return NextResponse.rewrite(mdUrl);
+  }
+
+  const res = NextResponse.next();
+  if (pathname === "/" || pathname === "/hi" || pathname === "/hi/") {
+    res.headers.set("Link", LINK_HEADER);
+    res.headers.set("Vary", "Accept");
+  }
+  return res;
+}
+
+export const config = {
+  matcher: ["/((?!_next/static|_next/image|favicon.ico|images/|google-news/).*)"],
+};

@@ -60,9 +60,9 @@ export default function Masthead({
           {/* Center Brand Logo */}
           <div className="text-center mx-auto sm:mx-0">
             <Link href="/" className="inline-block group focus:outline-hidden">
-              <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#0B1020] dark:text-[#F1F5F9] hover:opacity-95 transition-opacity">
+              <div className="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#0B1020] dark:text-[#F1F5F9] hover:opacity-95 transition-opacity">
                 ZestFeed<span className="text-[#FF5A1F] italic font-serif">X</span>
-              </h1>
+              </div>
               <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.25em] font-sans text-[#525866] dark:text-[#94A3B8] mt-0.5 font-medium">
                 Journalism of Record for India & the Diaspora
               </p>

@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { Suspense } from "react";
-import { HomePageContent } from "../page";
+import { HomePageContent } from "@/components/HomePageClient";
 
 export const metadata: Metadata = {
   title: {

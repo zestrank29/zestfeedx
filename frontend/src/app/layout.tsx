@@ -5,6 +5,7 @@ import "./globals.css";
 import CookieConsentBanner from "@/components/CookieConsentBanner";
 import GlobalHeader from "@/components/GlobalHeader";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
+import WebMcpProvider from "@/components/WebMcpProvider";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -111,7 +112,7 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "NewsMediaOrganization",
+        "@type": ["NewsMediaOrganization", "Organization"],
         "@id": "https://zestfeedx.com/#organization",
         name: "ZestFeedX",
         url: "https://zestfeedx.com/",
@@ -123,6 +124,12 @@ export default function RootLayout({
         },
         email: "news@zestfeedx.com",
         foundingDate: "2024",
+        sameAs: [
+          "https://twitter.com/zestfeedx",
+          "https://www.instagram.com/zestfeedx",
+          "https://www.linkedin.com/company/zestfeedx",
+          "https://github.com/zestrank29/zestfeedx",
+        ],
         publishingPrinciples: "https://zestfeedx.com/editorial-policy/",
         correctionsPolicy: "https://zestfeedx.com/corrections/",
         ethicsPolicy: "https://zestfeedx.com/editorial-policy/#ethics",
@@ -133,6 +140,49 @@ export default function RootLayout({
           jobTitle: "Senior Digital Editor",
           url: "https://zestfeedx.com/author/pankhudi-sharma/",
         },
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://zestfeedx.com/#website",
+        url: "https://zestfeedx.com/",
+        name: "ZestFeedX",
+        publisher: { "@id": "https://zestfeedx.com/#organization" },
+        inLanguage: ["en-IN", "hi-IN"],
+        potentialAction: {
+          "@type": "SearchAction",
+          target: "https://zestfeedx.com/?q={search_term_string}",
+          "query-input": "required name=search_term_string",
+        },
+      },
+      {
+        "@type": "Service",
+        "@id": "https://zestfeedx.com/#news-service",
+        name: "ZestFeedX Bilingual News & Live Telemetry Feed",
+        serviceType: "Digital News & Live Market/Cricket Information Service",
+        provider: { "@id": "https://zestfeedx.com/#organization" },
+        areaServed: "IN",
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://zestfeedx.com/#faq",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What languages does ZestFeedX publish news in?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "ZestFeedX publishes separate English (https://zestfeedx.com/) and Hindi (https://zestfeedx.com/hi/) editions covering India policy, health, markets, technology, cricket, and world affairs.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Does ZestFeedX provide live cricket scores and Indian market updates?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. ZestFeedX provides real-time cricket scoreboards (/category/cricket/), live Sensex/Nifty and gold/silver prices, and Delhi AQI updates.",
+            },
+          },
+        ],
       },
     ],
   };
@@ -182,6 +232,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-[var(--background)] text-[var(--foreground)] antialiased selection:bg-[#FF5A1F] selection:text-white">
         <GoogleAnalytics />
+        <WebMcpProvider />
         <GlobalHeader />
         {children}
         <CookieConsentBanner />
