@@ -62,7 +62,1631 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 664,
+    title: `Rickelton: People see players as 'robots' who can 'rock up and turn it on'`,
+    slug: `rickelton-people-see-players-as-robots-who-can-rock-up-and-turn-i-2026`,
+    original_title: `Rickelton: People see players as 'robots' who can 'rock up and turn it on'`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:51Z`,
+    updated_at: `2026-12-05T22:26:51Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565299.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Rickelton: People see players as 'robots' who can 'rock up and turn it on'`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `South Africa's wicketkeeper Rickelton and SA20 league commissioner Graeme Smith weigh in on Jansen's shock IPL retirement`,
+    content: `South Africa's wicketkeeper Rickelton and SA20 league commissioner Graeme Smith weigh in on Jansen's shock IPL retirement
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565299.html?ex_cid=OTC-RSS)`,
+    title_en: `Rickelton: People see players as 'robots' who can 'rock up and turn it on'`,
+    summary_en: `South Africa's wicketkeeper Rickelton and SA20 league commissioner Graeme Smith weigh in on Jansen's shock IPL retirement`,
+    content_en: `South Africa's wicketkeeper Rickelton and SA20 league commissioner Graeme Smith weigh in on Jansen's shock IPL retirement
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565299.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `ipl-2027-tournament-hub`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-06 03:56:51 IST`,
+    detected_at: `2026-12-05T22:26:50Z`,
+    verified_at: `2026-12-05T22:26:51Z`,
+    approved_at: `2026-12-05T22:26:51Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Rickelton: People see players as 'robots' who can 'rock up and turn it on'.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 665,
+    title: `Ashwin: IPL really does compensate players 'very, very, very well'`,
+    slug: `ashwin-ipl-really-does-compensate-players-very-very-very-well-2026`,
+    original_title: `Ashwin: IPL really does compensate players 'very, very, very well'`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:51Z`,
+    updated_at: `2026-12-05T22:26:51Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1564882.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Ashwin: IPL really does compensate players 'very, very, very well'`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The former India offspinner says the IPL need not be concerned by the possibility of a few overseas players opting out of the league`,
+    content: `The former India offspinner says the IPL need not be concerned by the possibility of a few overseas players opting out of the league
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564882.html?ex_cid=OTC-RSS)`,
+    title_en: `Ashwin: IPL really does compensate players 'very, very, very well'`,
+    summary_en: `The former India offspinner says the IPL need not be concerned by the possibility of a few overseas players opting out of the league`,
+    content_en: `The former India offspinner says the IPL need not be concerned by the possibility of a few overseas players opting out of the league
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1564882.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `ipl-2027-tournament-hub`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-06 03:56:51 IST`,
+    detected_at: `2026-12-05T22:26:50Z`,
+    verified_at: `2026-12-05T22:26:51Z`,
+    approved_at: `2026-12-05T22:26:51Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Ashwin: IPL really does compensate players 'very, very, very well'.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 648,
+    title: `One Health centre of excellence proposed at ICMR-NIHR`,
+    slug: `one-health-centre-of-excellence-proposed-at-icmr-nihr-2026`,
+    original_title: `One Health centre of excellence proposed at ICMR-NIHR`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:00Z`,
+    updated_at: `2026-12-05T22:26:00Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://timesofindia.indiatimes.com/city/bhubaneswar/one-health-centre-of-excellence-proposed-at-icmr-nihr/articleshow/136421314.cms`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `One Health centre of excellence proposed at ICMR-NIHR`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and `,
+    content: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and digital tools to detect, track and predict outbreaks.NIHR director Sanghamitra Pati said the centre, discussed at a stakeholders’ conference on Tuesday, is expected to come up next year on a hub-and-spoke model, with other institutions as partners.
+
+“It is expected to generate evidence for national policy and programme implementation and strengthen preparedness for future pandemics,” she said.Priority areas include zoonotic diseases such as anthrax, Japanese encephalitis, scrub typhus, rabies and avian influenza, besides antimicrobial resistance, snakebite, water- and food-borne diseases, climate-linked health risks and environmentally associated chronic kidney disease, sources said.An integrated surveillance platform will cover humans, animals, wildlife, environment, food systems and wastewater, backed by genomic and digital surveillance, climate-linked disease prediction and laboratories for molecular diagnostics, sequencing and bioinformatics.A Digital One Health Innovation Hub will offer AI-assisted outbreak prediction and GIS-based disease mapping.The centre will be developed over five years: infrastructure and surveillance network in year one; implementation research, district surveillance and workforce training in years two and three; and policy translation and national scaling in the last two.Under the Odisha 2030 One Health Vision, it aims to set up eastern India’s first integrated One Health surveillance network, an AI-enabled outbreak forecasting platform, national reference laboratories for zoonotic diseases and training for over 10,000 professionals, officials said.You Can Also Check: Gold Rate in Bhubaneswar | Silver Rate in Bhubaneswar | Bank Holidays in Bhubaneswar | Public Holidays in Bhubaneswar | Petrol Price in Bhubaneswar | Diesel Price in Bhubaneswar | CNG Price in Bhubaneswar | LPG Price in BhubaneswarStay updated with the latest Bhubaneswar news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/bhubaneswar/one-health-centre-of-excellence-proposed-at-icmr-nihr/articleshow/136421314.cms)`,
+    title_en: `One Health centre of excellence proposed at ICMR-NIHR`,
+    summary_en: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and `,
+    content_en: `Bhubaneswar: A centre of excellence in One Health has been proposed at ICMR-National Institute of Health Research (NIHR), Bhubaneswar, to bring human, animal and environmental health surveillance under one framework, using AI, genomics and digital tools to detect, track and predict outbreaks.NIHR director Sanghamitra Pati said the centre, discussed at a stakeholders’ conference on Tuesday, is expected to come up next year on a hub-and-spoke model, with other institutions as partners.
+
+“It is expected to generate evidence for national policy and programme implementation and strengthen preparedness for future pandemics,” she said.Priority areas include zoonotic diseases such as anthrax, Japanese encephalitis, scrub typhus, rabies and avian influenza, besides antimicrobial resistance, snakebite, water- and food-borne diseases, climate-linked health risks and environmentally associated chronic kidney disease, sources said.An integrated surveillance platform will cover humans, animals, wildlife, environment, food systems and wastewater, backed by genomic and digital surveillance, climate-linked disease prediction and laboratories for molecular diagnostics, sequencing and bioinformatics.A Digital One Health Innovation Hub will offer AI-assisted outbreak prediction and GIS-based disease mapping.The centre will be developed over five years: infrastructure and surveillance network in year one; implementation research, district surveillance and workforce training in years two and three; and policy translation and national scaling in the last two.Under the Odisha 2030 One Health Vision, it aims to set up eastern India’s first integrated One Health surveillance network, an AI-enabled outbreak forecasting platform, national reference laboratories for zoonotic diseases and training for over 10,000 professionals, officials said.You Can Also Check: Gold Rate in Bhubaneswar | Silver Rate in Bhubaneswar | Bank Holidays in Bhubaneswar | Public Holidays in Bhubaneswar | Petrol Price in Bhubaneswar | Diesel Price in Bhubaneswar | CNG Price in Bhubaneswar | LPG Price in BhubaneswarStay updated with the latest Bhubaneswar news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/bhubaneswar/one-health-centre-of-excellence-proposed-at-icmr-nihr/articleshow/136421314.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for One Health centre of excellence proposed at ICMR-NIHR.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 649,
+    title: `ज्यादा विटामिन D सेहत के लिए नुकसानदेह, इसकी कमी से हड्डियां हो सकती है कमजोर, rickets का भी खतरा! - Nai Dunia`,
+    slug: `d-rickets-nai-dunia-2026`,
+    original_title: `ज्यादा विटामिन D सेहत के लिए नुकसानदेह, इसकी कमी से हड्डियां हो सकती है कमजोर, rickets का भी खतरा! - Nai Dunia`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:02Z`,
+    updated_at: `2026-12-05T22:26:02Z`,
+    source_name: `Nai Dunia`,
+    source_url: `https://www.naidunia.com/lifestyle/news-how-long-should-children-sit-in-sunlight-during-winter-know-importance-of-vitamin-d-and-ways-to-prevent-deficiency-8480725`,
+    source_courtesy: `Source: Nai Dunia`,
+    image_url: `/images/articles/d-rickets-nai-dunia-2026.jpg`,
+    image_alt: `ज्यादा विटामिन D सेहत के लिए नुकसानदेह, इसकी कमी से हड्डियां हो सकती है कमजोर, rickets का भी खतरा! - Nai Dunia`,
+    image_courtesy: `Image: Nai Dunia (External Source Attribution)`,
+    image_photographer: `Nai Dunia`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `ज्यादा विटामिन D सेहत के लिए नुकसानदेह, इसकी कमी से हड्डियां हो सकती है कमजोर, rickets का भी खतरा! Nai Dunia Lalitpur News: धूप से दूरी और बिगड़े खानपान से कमजोर हो रही नई पीढ़ी की हड्डियां Amar Ujala यूपी: शरीर में दर्द, कमजोरी और बेचैनी..`,
+    content: `### सर्दियों के मौसम में बच्चों को ठंड से बचाने के लिए घर के अंदर रखने के साथ-साथ उन्हें नियमित रूप से सुबह की हल्की धूप दिखाना भी बेहद जरूरी है।
+
+हेल्थ डेस्क। सर्दियों में बच्चों को गर्म कपड़े पहनाकर घर के अंदर रखना तो आसान है, लेकिन उन्हें रोजाना कुछ देर धूप में बैठाना भी उतना ही जरूरी है। अक्सर माता-पिता के मन में सवाल रहता है कि ठंड के मौसम में बच्चों को कितनी देर धूप दिखानी चाहिए और क्या इससे उन्हें पर्याप्त विटामिन D मिल सकता है?
+
+दरअसल, विटामिन D बच्चों की हड्डियों और दांतों को मजबूत बनाने के साथ शरीर में कैल्शियम के सही इस्तेमाल में भी मदद करता है।
+
+### बच्चों के लिए क्यों जरूरी है विटामिन D?
+
+विटामिन D शरीर में कैल्शियम और फॉस्फोरस को अवशोषित करने में मदद करता है। बचपन में हड्डियों के विकास के लिए इसकी पर्याप्त मात्रा जरूरी है। इसकी गंभीर कमी से बच्चों में रिकेट्स यानी हड्डियों के कमजोर और टेढ़े होने की समस्या हो सकती है। इसके अलावा मांसपेशियों की कमजोरी भी देखने को मिल सकती है।
+
+### सर्दियों में कितनी देर धूप में बैठाएं?
+
+सर्दियों में सुबह की हल्की धूप बच्चों को बाहर खेलने और कुछ समय खुले वातावरण में रहने का अच्छा मौका देती है। हालांकि, विटामिन D बनने के लिए कितनी देर धूप चाहिए, इसका कोई एक तय समय नहीं है। यह बच्चे की उम्र, त्वचा के रंग, जगह, मौसम, प्रदूषण और धूप की तीव्रता पर निर्भर करता है।
+
+बच्चों को आरामदायक धूप में खेलने दें, लेकिन तेज धूप में लंबे समय तक न रखें। खासकर छोटे बच्चों को अधिक गर्मी और त्वचा के नुकसान से बचाना जरूरी है। छह महीने से कम उम्र के शिशुओं को सीधे धूप में रखने के बजाय छाया में सुरक्षित रखना चाहिए।
+
+### रोज कितनी मात्रा में चाहिए विटामिन D?
+
+नेशनल इंस्टीट्यूट ऑफ हेल्थ के अनुसार बच्चों के लिए रोजाना विटामिन D की जरूरत उम्र के हिसाब से अलग होती है।
+
+धूप के अलावा कुछ खाद्य पदार्थों से भी विटामिन D मिलता है। बच्चों की डाइट में अंडे की जर्दी, विटामिन D से भरपूर दूध और अनाज तथा कुछ प्रकार की मछलियां शामिल की जा सकती हैं। हालांकि, सामान्य भोजन से पूरी जरूरत पूरी करना हमेशा आसान नहीं होता। इसलिए सप्लीमेंट देने से पहले डॉक्टर की सलाह जरूर लें।
+
+---
+
+**मूल स्रोत (Original Source):** [Nai Dunia](https://www.naidunia.com/lifestyle/news-how-long-should-children-sit-in-sunlight-during-winter-know-importance-of-vitamin-d-and-ways-to-prevent-deficiency-8480725)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ज्यादा विटामिन D सेहत के लिए नुकसानदेह, इसकी कमी से हड्डियां हो सकती है कमजोर, rickets का भी खतरा! - Nai Dunia`,
+    summary_hi: `ज्यादा विटामिन D सेहत के लिए नुकसानदेह, इसकी कमी से हड्डियां हो सकती है कमजोर, rickets का भी खतरा! Nai Dunia Lalitpur News: धूप से दूरी और बिगड़े खानपान से कमजोर हो रही नई पीढ़ी की हड्डियां Amar Ujala यूपी: शरीर में दर्द, कमजोरी और बेचैनी..`,
+    content_hi: `### सर्दियों के मौसम में बच्चों को ठंड से बचाने के लिए घर के अंदर रखने के साथ-साथ उन्हें नियमित रूप से सुबह की हल्की धूप दिखाना भी बेहद जरूरी है।
+
+हेल्थ डेस्क। सर्दियों में बच्चों को गर्म कपड़े पहनाकर घर के अंदर रखना तो आसान है, लेकिन उन्हें रोजाना कुछ देर धूप में बैठाना भी उतना ही जरूरी है। अक्सर माता-पिता के मन में सवाल रहता है कि ठंड के मौसम में बच्चों को कितनी देर धूप दिखानी चाहिए और क्या इससे उन्हें पर्याप्त विटामिन D मिल सकता है?
+
+दरअसल, विटामिन D बच्चों की हड्डियों और दांतों को मजबूत बनाने के साथ शरीर में कैल्शियम के सही इस्तेमाल में भी मदद करता है।
+
+### बच्चों के लिए क्यों जरूरी है विटामिन D?
+
+विटामिन D शरीर में कैल्शियम और फॉस्फोरस को अवशोषित करने में मदद करता है। बचपन में हड्डियों के विकास के लिए इसकी पर्याप्त मात्रा जरूरी है। इसकी गंभीर कमी से बच्चों में रिकेट्स यानी हड्डियों के कमजोर और टेढ़े होने की समस्या हो सकती है। इसके अलावा मांसपेशियों की कमजोरी भी देखने को मिल सकती है।
+
+### सर्दियों में कितनी देर धूप में बैठाएं?
+
+सर्दियों में सुबह की हल्की धूप बच्चों को बाहर खेलने और कुछ समय खुले वातावरण में रहने का अच्छा मौका देती है। हालांकि, विटामिन D बनने के लिए कितनी देर धूप चाहिए, इसका कोई एक तय समय नहीं है। यह बच्चे की उम्र, त्वचा के रंग, जगह, मौसम, प्रदूषण और धूप की तीव्रता पर निर्भर करता है।
+
+बच्चों को आरामदायक धूप में खेलने दें, लेकिन तेज धूप में लंबे समय तक न रखें। खासकर छोटे बच्चों को अधिक गर्मी और त्वचा के नुकसान से बचाना जरूरी है। छह महीने से कम उम्र के शिशुओं को सीधे धूप में रखने के बजाय छाया में सुरक्षित रखना चाहिए।
+
+### रोज कितनी मात्रा में चाहिए विटामिन D?
+
+नेशनल इंस्टीट्यूट ऑफ हेल्थ के अनुसार बच्चों के लिए रोजाना विटामिन D की जरूरत उम्र के हिसाब से अलग होती है।
+
+धूप के अलावा कुछ खाद्य पदार्थों से भी विटामिन D मिलता है। बच्चों की डाइट में अंडे की जर्दी, विटामिन D से भरपूर दूध और अनाज तथा कुछ प्रकार की मछलियां शामिल की जा सकती हैं। हालांकि, सामान्य भोजन से पूरी जरूरत पूरी करना हमेशा आसान नहीं होता। इसलिए सप्लीमेंट देने से पहले डॉक्टर की सलाह जरूर लें।
+
+---
+
+**मूल स्रोत (Original Source):** [Nai Dunia](https://www.naidunia.com/lifestyle/news-how-long-should-children-sit-in-sunlight-during-winter-know-importance-of-vitamin-d-and-ways-to-prevent-deficiency-8480725)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Nai Dunia के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ज्यादा विटामिन D सेहत के लिए नुकसानदेह, इसकी कमी से हड्डियां हो सकती है कमजोर, rickets का भी खतरा! - Nai Dunia से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Nai Dunia`,
+  },
+  {
+    id: 650,
+    title: `All three RJD MPs who voted for delimitation, women's quota bills to be expelled: MP Sudhakar`,
+    slug: `all-three-rjd-mps-who-voted-for-delimitation-womens-quota-bills-to-be-2026`,
+    original_title: `All three RJD MPs who voted for delimitation, women's quota bills to be expelled: MP Sudhakar`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:03Z`,
+    updated_at: `2026-12-05T22:26:03Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/bihar/all-three-rjd-mps-who-voted-for-delimitation-womens-quota-bills-to-be-expelled-mp-sudhakar/article71780536.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/all-three-rjd-mps-who-voted-for-delimitation-womens-quota-bills-to-be-2026.jpg`,
+    image_alt: `All three RJD MPs who voted for delimitation, women's quota bills to be expelled: MP Sudhakar`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Kaimur (Bihar) RJD MP Sudhakar Singh on Saturday (December 5, 2026) claimed the party will "expel all three" Lok Sabha members, including founding president Lalu Prasad's daughter Misa Bharti, for voting in favour of delimitation and women'`,
+    content: `Kaimur (Bihar) RJD MP Sudhakar Singh on Saturday (December 5, 2026) claimed the party will "expel all three" Lok Sabha members, including founding president Lalu Prasad's daughter Misa Bharti, for voting in favour of delimitation and women's quota bills in Parliament this week. https://www.thehindu.com/elections/candidates/LokSabha2024/sudhakar-s-1185/ Family members are enough to destroy legacy, no outsiders needed: Rohini Acharya storyline 1 Also Read: Will future disqualification nullify the Delimitation Bill?
+
+| Explained https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece The Buxar MP, who is the lone Lok Sabha member of his party to have voted against the Bills, spoke to the media at his ancestral house in Kaimur district of Bihar.
+
+Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya Lalu Prasad’s daughter Rohini Acharya asserted the 11 days’ time given by the party’s national president in the show cause notice is to cover up the mess Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya storyline 1 "It has now been established that the three MPs voted in favour of the Bills.
+
+They have also admitted to having done so. But their conduct was not in accordance with the party line," said Mr. Singh, whose father, Jagadanand Singh, is a founding member of the RJD and its former State president. The Buxar MP said, "They will all be expelled from the party. Show-cause notices have been served on them.
+
+Their expulsion will take place once their replies are received." Notably, Ms. Bharti, who represents the Pataliputra Constituency, besides Abhay Kushwaha and Surendra Prasad Yadav, the MPs from Aurangabad and Jehanabad, had initially denied having voted in favour of the Bills. Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues In conversation with The Hindu, he also asserted that party supremo will take action against all three MPs who voted in support of the Delimitation Bill and all have been served show-cause notices.
+
+He added that RJD is more committed towards secularism than Congress party. Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues storyline 1 Jan Suraaj Party founder Prashant Kishor has charged Tejashwi Yadav, Prasad's younger son and heir apparent, with having struck a "deal" with the BJP, as part of which the RJD MPs voted for the Bills.
+
+Mr. Kishor, who is also a former poll strategist, has also been of the view that the three RJD MPs were unlikely to face drastic action as the party whip did not explicitly ask them to vote against the Bills.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/bihar/all-three-rjd-mps-who-voted-for-delimitation-womens-quota-bills-to-be-expelled-mp-sudhakar/article71780536.ece)`,
+    title_en: `All three RJD MPs who voted for delimitation, women's quota bills to be expelled: MP Sudhakar`,
+    summary_en: `Kaimur (Bihar) RJD MP Sudhakar Singh on Saturday (December 5, 2026) claimed the party will "expel all three" Lok Sabha members, including founding president Lalu Prasad's daughter Misa Bharti, for voting in favour of delimitation and women'`,
+    content_en: `Kaimur (Bihar) RJD MP Sudhakar Singh on Saturday (December 5, 2026) claimed the party will "expel all three" Lok Sabha members, including founding president Lalu Prasad's daughter Misa Bharti, for voting in favour of delimitation and women's quota bills in Parliament this week. https://www.thehindu.com/elections/candidates/LokSabha2024/sudhakar-s-1185/ Family members are enough to destroy legacy, no outsiders needed: Rohini Acharya storyline 1 Also Read: Will future disqualification nullify the Delimitation Bill?
+
+| Explained https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece The Buxar MP, who is the lone Lok Sabha member of his party to have voted against the Bills, spoke to the media at his ancestral house in Kaimur district of Bihar.
+
+Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya Lalu Prasad’s daughter Rohini Acharya asserted the 11 days’ time given by the party’s national president in the show cause notice is to cover up the mess Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya storyline 1 "It has now been established that the three MPs voted in favour of the Bills.
+
+They have also admitted to having done so. But their conduct was not in accordance with the party line," said Mr. Singh, whose father, Jagadanand Singh, is a founding member of the RJD and its former State president. The Buxar MP said, "They will all be expelled from the party. Show-cause notices have been served on them.
+
+Their expulsion will take place once their replies are received." Notably, Ms. Bharti, who represents the Pataliputra Constituency, besides Abhay Kushwaha and Surendra Prasad Yadav, the MPs from Aurangabad and Jehanabad, had initially denied having voted in favour of the Bills. Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues In conversation with The Hindu, he also asserted that party supremo will take action against all three MPs who voted in support of the Delimitation Bill and all have been served show-cause notices.
+
+He added that RJD is more committed towards secularism than Congress party. Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues storyline 1 Jan Suraaj Party founder Prashant Kishor has charged Tejashwi Yadav, Prasad's younger son and heir apparent, with having struck a "deal" with the BJP, as part of which the RJD MPs voted for the Bills.
+
+Mr. Kishor, who is also a former poll strategist, has also been of the view that the three RJD MPs were unlikely to face drastic action as the party whip did not explicitly ask them to vote against the Bills.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/bihar/all-three-rjd-mps-who-voted-for-delimitation-womens-quota-bills-to-be-expelled-mp-sudhakar/article71780536.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for All three RJD MPs who voted for delimitation, women's quota bills to be expelled: MP Sudhakar.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 651,
+    title: `यूपी: 'सिस्टम ने हमें रोना सिखा दिया है', यूपीपीएससी परीक्षा टालने की मांग करने वालों का छलका दर्द`,
+    slug: `politics-breaking-report-77707-651-2026`,
+    original_title: `यूपी: 'सिस्टम ने हमें रोना सिखा दिया है', यूपीपीएससी परीक्षा टालने की मांग करने वालों का छलका दर्द`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:06Z`,
+    updated_at: `2026-12-05T22:26:06Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cmkgdzevlnz5o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-77707-651-2026.jpg`,
+    image_alt: `यूपी: 'सिस्टम ने हमें रोना सिखा दिया है', यूपीपीएससी परीक्षा टालने की मांग करने वालों का छलका दर्द`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `उत्तर प्रदेश के प्रयागराज में लोक सेवा आयोग की परीक्षाओं की तैयारी कर रहे स्टूडेंट्स पिछले चार दिनों से आंदोलन कर रहे हैं.`,
+    content: `उत्तर प्रदेश के प्रयागराज में लोक सेवा आयोग की परीक्षाओं की तैयारी कर रहे स्टूडेंट्स पिछले चार दिनों से आंदोलन कर रहे हैं.
+
+आंदोलन करने वाले स्टूडेंट्स की मुख्य मांग है कि छह दिसंबर को होने वाली पीसीएस प्रारंभिक परीक्षा-2026 टाल दी जाए.
+
+यह आंदोलन प्रयागराज के लोक सेवा आयोग के गेट नंबर 2 के ठीक सामने हो रहा है. आंदोलन में उत्तर प्रदेश के विभिन्न जिलों के वैसे स्टूडेंट्स शामिल हैं, जो प्रतियोगी परीक्षाओं की तैयारी करते हैं.
+
+दरअसल इलाहाबाद होई कोर्ट के आरक्षण नियमों को लागू करने में हुई विसंगतियों को लेकर दिए गए फैसले के बाद ये प्रोटेस्ट शुरू हुआ.
+
+उत्तर प्रदेश लोक सेवा आयोग एक संवैधानिक संस्था है, जो राज्य सरकार के विभिन्न विभागों में अधिकारियों की भर्ती के लिए प्रतियोगी परीक्षाएं आयोजित करती है.
+
+हाई कोर्ट ने सहायक अभियोजन अधिकारी (एपीओ) 2025, पीसीएस 2025 और 2024 पर रोक लगा दी, जिससे प्रदेश के हजारों स्टूडेंट्स प्रत्यक्ष तौर पर प्रभावित हो रहे हैं.
+
+वहीं, इन परीक्षाओं की तैयारी करने वाले स्टूडेंट्स को आशंका है कि रविवार को होने वाली पीसीएस प्रारंभिक परीक्षा-2026 की भर्ती प्रक्रिया भी कानूनी विवाद में फंस सकती है.
+
+नेता प्रतिपक्ष राहुल गांधी ने बीजेपी सरकार पर सवाल उठाते हुए एक्स पर लिखा है , "इन युवाओं ने ज़िंदगी के क़ीमती साल और परिवार की जमा-पूंजी दांव पर लगाई है. फिर भी सरकार बिना कोई सुधार किए 6 दिसंबर को पीसीएस-2026 कराने पर अड़ी है. वही प्रक्रिया, वही ग़लती, तो कल ये परीक्षा भी अदालत में फंसेगी और लाखों युवा फिर वहीं खड़े होंगे जहां से चले थे."
+
+राहुल गांधी ने शनिवार को इन स्टूडेंट्स से मुलाक़ात भी की, जिसका उन्होंने सोशल मीडिया एक्स पर एक वीडियो साझा किया.
+
+राहुल गांधी ने स्टूडेंट्स की ओर से चार मांगें भी रखी हैं.
+
+पहली, यूपी सरकार और यूपीपीएससी सीटों का आवंटन कैसे करेगी, ये साफ़ करे और नई मेरिट लिस्ट जारी करे.
+
+दूसरी, पीसीएस -2026 तब तक टले, जब तक आरक्षण सही ढंग से लागू न हो.
+
+तीसरी, जिनके नतीजे रद्द हुए, उन्हें फ़ॉर्म भरने का मौक़ा और उम्र में छूट मिले.
+
+चौथी, आंदोलन कर रहे छात्रों की बात सुनी जाए, उनकी आवाज़ दबाई न जाए.
+
+करीब दस दिन पहले 25 नवंबर को इलाहाबाद हाई कोर्ट के जस्टिस मनीष कुमार निगम की सिंगल बेंच ने पंकज वर्मा बनाम उत्तर प्रदेश राज्य मामले में एपीओ-2025 प्रारंभिक परीक्षा रिजल्ट को रद्द कर दिया था.
+
+उसी अदालत ने दो दिन बाद 27 नवंबर को पीसीएस-2025 के प्रारंभिक परीक्षा रिजल्ट को भी रद्द कर दिया.
+
+अदालत ने कहा कि अन रिजर्व्ड कैटेगरी (यूआर) किसी एक वर्ग के लिए नहीं है. इसमें सभी वर्गों के अभ्यर्थी परीक्षा के हर स्टेज में अपनी मेरिट के आधार पर जगह पा सकते हैं.
+
+उस रिजल्ट के ठीक तीन दिन बाद 30 नवंबर को एक अन्य याचिका पर सुनवाई करते हुए इलाहाबाद हाई कोर्ट ने जस्टिस मनीष कुमार निगम की ही बेंच ने 29 मार्च 2026 को घोषित पीसीएस-2024 के अंतिम चयन रिजल्ट को भी रद्द कर दिया.
+
+इस परीक्षा में 932 कैंडिडेट्स का सेलेक्शन किया गया था और वे अपनी सर्विस ज्वाइन कर चुके थे. अब इनका भविष्य भी अधर में है.
+
+न्यायालय ने पीसीएस की दोनों भर्तियों के लिए प्रारंभिक परीक्षा के आधार पर नई मेरिट सूची बनाने और मुख्य परीक्षा दोबारा कराने का आदेश दिया है.
+
+आंदोलन में एक मांग यह भी है कि परीक्षा के तीनों स्तर यानी प्रारंभिक, मुख्य और इंटरव्यू में रिजर्वेशन के नियमों का पालन किया जाए.
+
+उत्तर प्रदेश लोक सेवा आयोग (यूपीपीएससी) ने अदालत में हलफ़नामा देकर पीसीएस 2025 की प्रीलिमिनरी परीक्षा से जुड़े आंकड़े पेश किए हैं.
+
+आयोग के मुताबिक़, इस परीक्षा में आरक्षित वर्गों (ईडब्ल्यूएस, ओबीसी, एससी और एसटी) के 4,533 कैंडिडेट्स ने अन रिजर्व्ड कैटेगरी के कटऑफ से अधिक अंक हासिल किए थे.
+
+अदालत के फ़ैसले में यह बात सामने आती है कि लोक सेवा आयोग ने आरक्षण के नियमों का उल्लंघन किया है.
+
+अदालत ने कहा कि आरक्षण नीति तय करने का अधिकार राज्य और विधायिका के पास है, जबकि आयोग की भूमिका केवल परीक्षा के संचालन की प्रक्रिया तक सीमित है.
+
+### परीक्षा टालने की मांग पर क्यों अड़े हैं कैंडिडेट्स?
+
+आंदोलन में शामिल अधिकांश प्रतियोगी स्टूडेंट्स की रविवार को उत्तर प्रदेश के अलग-अलग सेंटर पर पीसीएस-2026 की परीक्षा है.
+
+अभ्यर्थियों की मांग है कि लोक सेवा आयोग उनकी यह परीक्षा टाल दे.
+
+छह दिसंबर को होने वाली यह परीक्षा प्रदेश के 75 ज़िलों के 1,978 केंद्रों पर होनी है. पीसीएस की इस परीक्षा में 8,79,234  कैंडिडेट्स ने रजिस्ट्रेशन किया है.
+
+इसे प्रदेश की सबसे बड़ी और अहम परीक्षा माना जाता है, लेकिन परीक्षा से ठीक पहले अभ्यर्थी एक खास तरह की हताशा, आशंका और असमंजस की स्थिति में हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmkgdzevlnz5o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `यूपी: 'सिस्टम ने हमें रोना सिखा दिया है', यूपीपीएससी परीक्षा टालने की मांग करने वालों का छलका दर्द`,
+    summary_hi: `उत्तर प्रदेश के प्रयागराज में लोक सेवा आयोग की परीक्षाओं की तैयारी कर रहे स्टूडेंट्स पिछले चार दिनों से आंदोलन कर रहे हैं.`,
+    content_hi: `उत्तर प्रदेश के प्रयागराज में लोक सेवा आयोग की परीक्षाओं की तैयारी कर रहे स्टूडेंट्स पिछले चार दिनों से आंदोलन कर रहे हैं.
+
+आंदोलन करने वाले स्टूडेंट्स की मुख्य मांग है कि छह दिसंबर को होने वाली पीसीएस प्रारंभिक परीक्षा-2026 टाल दी जाए.
+
+यह आंदोलन प्रयागराज के लोक सेवा आयोग के गेट नंबर 2 के ठीक सामने हो रहा है. आंदोलन में उत्तर प्रदेश के विभिन्न जिलों के वैसे स्टूडेंट्स शामिल हैं, जो प्रतियोगी परीक्षाओं की तैयारी करते हैं.
+
+दरअसल इलाहाबाद होई कोर्ट के आरक्षण नियमों को लागू करने में हुई विसंगतियों को लेकर दिए गए फैसले के बाद ये प्रोटेस्ट शुरू हुआ.
+
+उत्तर प्रदेश लोक सेवा आयोग एक संवैधानिक संस्था है, जो राज्य सरकार के विभिन्न विभागों में अधिकारियों की भर्ती के लिए प्रतियोगी परीक्षाएं आयोजित करती है.
+
+हाई कोर्ट ने सहायक अभियोजन अधिकारी (एपीओ) 2025, पीसीएस 2025 और 2024 पर रोक लगा दी, जिससे प्रदेश के हजारों स्टूडेंट्स प्रत्यक्ष तौर पर प्रभावित हो रहे हैं.
+
+वहीं, इन परीक्षाओं की तैयारी करने वाले स्टूडेंट्स को आशंका है कि रविवार को होने वाली पीसीएस प्रारंभिक परीक्षा-2026 की भर्ती प्रक्रिया भी कानूनी विवाद में फंस सकती है.
+
+नेता प्रतिपक्ष राहुल गांधी ने बीजेपी सरकार पर सवाल उठाते हुए एक्स पर लिखा है , "इन युवाओं ने ज़िंदगी के क़ीमती साल और परिवार की जमा-पूंजी दांव पर लगाई है. फिर भी सरकार बिना कोई सुधार किए 6 दिसंबर को पीसीएस-2026 कराने पर अड़ी है. वही प्रक्रिया, वही ग़लती, तो कल ये परीक्षा भी अदालत में फंसेगी और लाखों युवा फिर वहीं खड़े होंगे जहां से चले थे."
+
+राहुल गांधी ने शनिवार को इन स्टूडेंट्स से मुलाक़ात भी की, जिसका उन्होंने सोशल मीडिया एक्स पर एक वीडियो साझा किया.
+
+राहुल गांधी ने स्टूडेंट्स की ओर से चार मांगें भी रखी हैं.
+
+पहली, यूपी सरकार और यूपीपीएससी सीटों का आवंटन कैसे करेगी, ये साफ़ करे और नई मेरिट लिस्ट जारी करे.
+
+दूसरी, पीसीएस -2026 तब तक टले, जब तक आरक्षण सही ढंग से लागू न हो.
+
+तीसरी, जिनके नतीजे रद्द हुए, उन्हें फ़ॉर्म भरने का मौक़ा और उम्र में छूट मिले.
+
+चौथी, आंदोलन कर रहे छात्रों की बात सुनी जाए, उनकी आवाज़ दबाई न जाए.
+
+करीब दस दिन पहले 25 नवंबर को इलाहाबाद हाई कोर्ट के जस्टिस मनीष कुमार निगम की सिंगल बेंच ने पंकज वर्मा बनाम उत्तर प्रदेश राज्य मामले में एपीओ-2025 प्रारंभिक परीक्षा रिजल्ट को रद्द कर दिया था.
+
+उसी अदालत ने दो दिन बाद 27 नवंबर को पीसीएस-2025 के प्रारंभिक परीक्षा रिजल्ट को भी रद्द कर दिया.
+
+अदालत ने कहा कि अन रिजर्व्ड कैटेगरी (यूआर) किसी एक वर्ग के लिए नहीं है. इसमें सभी वर्गों के अभ्यर्थी परीक्षा के हर स्टेज में अपनी मेरिट के आधार पर जगह पा सकते हैं.
+
+उस रिजल्ट के ठीक तीन दिन बाद 30 नवंबर को एक अन्य याचिका पर सुनवाई करते हुए इलाहाबाद हाई कोर्ट ने जस्टिस मनीष कुमार निगम की ही बेंच ने 29 मार्च 2026 को घोषित पीसीएस-2024 के अंतिम चयन रिजल्ट को भी रद्द कर दिया.
+
+इस परीक्षा में 932 कैंडिडेट्स का सेलेक्शन किया गया था और वे अपनी सर्विस ज्वाइन कर चुके थे. अब इनका भविष्य भी अधर में है.
+
+न्यायालय ने पीसीएस की दोनों भर्तियों के लिए प्रारंभिक परीक्षा के आधार पर नई मेरिट सूची बनाने और मुख्य परीक्षा दोबारा कराने का आदेश दिया है.
+
+आंदोलन में एक मांग यह भी है कि परीक्षा के तीनों स्तर यानी प्रारंभिक, मुख्य और इंटरव्यू में रिजर्वेशन के नियमों का पालन किया जाए.
+
+उत्तर प्रदेश लोक सेवा आयोग (यूपीपीएससी) ने अदालत में हलफ़नामा देकर पीसीएस 2025 की प्रीलिमिनरी परीक्षा से जुड़े आंकड़े पेश किए हैं.
+
+आयोग के मुताबिक़, इस परीक्षा में आरक्षित वर्गों (ईडब्ल्यूएस, ओबीसी, एससी और एसटी) के 4,533 कैंडिडेट्स ने अन रिजर्व्ड कैटेगरी के कटऑफ से अधिक अंक हासिल किए थे.
+
+अदालत के फ़ैसले में यह बात सामने आती है कि लोक सेवा आयोग ने आरक्षण के नियमों का उल्लंघन किया है.
+
+अदालत ने कहा कि आरक्षण नीति तय करने का अधिकार राज्य और विधायिका के पास है, जबकि आयोग की भूमिका केवल परीक्षा के संचालन की प्रक्रिया तक सीमित है.
+
+### परीक्षा टालने की मांग पर क्यों अड़े हैं कैंडिडेट्स?
+
+आंदोलन में शामिल अधिकांश प्रतियोगी स्टूडेंट्स की रविवार को उत्तर प्रदेश के अलग-अलग सेंटर पर पीसीएस-2026 की परीक्षा है.
+
+अभ्यर्थियों की मांग है कि लोक सेवा आयोग उनकी यह परीक्षा टाल दे.
+
+छह दिसंबर को होने वाली यह परीक्षा प्रदेश के 75 ज़िलों के 1,978 केंद्रों पर होनी है. पीसीएस की इस परीक्षा में 8,79,234  कैंडिडेट्स ने रजिस्ट्रेशन किया है.
+
+इसे प्रदेश की सबसे बड़ी और अहम परीक्षा माना जाता है, लेकिन परीक्षा से ठीक पहले अभ्यर्थी एक खास तरह की हताशा, आशंका और असमंजस की स्थिति में हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmkgdzevlnz5o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक यूपी: 'सिस्टम ने हमें रोना सिखा दिया है', यूपीपीएससी परीक्षा टालने की मांग करने वालों का छलका दर्द से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 652,
+    title: `SpiceJet flights paused; other desi carriers to get slots, Dubai rights`,
+    slug: `spicejet-flights-paused-other-desi-carriers-to-get-slots-dubai-rights-2026`,
+    original_title: `SpiceJet flights paused; other desi carriers to get slots, Dubai rights`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:09Z`,
+    updated_at: `2026-12-05T22:26:09Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/business/india-business/spicejet-flights-paused-other-desi-carriers-to-get-slots-dubai-rights/articleshow/136465422.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/spicejet-flights-paused-other-desi-carriers-to-get-slots-dubai-rights-2026.jpg`,
+    image_alt: `SpiceJet flights paused; other desi carriers to get slots, Dubai rights`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `NEW DELHI: India’s oldest budget airline SpiceJet formally paused scheduled flights from Friday and will be allowed to resume them only if it gets recapitalised in coming days to be able to operate without any further hiccups, reports Saura`,
+    content: `NEW DELHI: India’s oldest budget airline SpiceJet formally paused scheduled flights from Friday and will be allowed to resume them only if it gets recapitalised in coming days to be able to operate without any further hiccups, reports Saurabh Sinha.During this time, the airline has been permitted to only operate charters.
+
+Govt will temporarily allocate its rights for operating 11 daily India-Dubai-India flights along with slots at other airports to eligible Indian carriers such as IndiGo, Air India group and Akasa till about Jan 20, 2027, to rein in runaway airfares during the upcoming peak travel season.There was mounting concern over the plight of passengers and safety over the past few weeks among aviation authorities as the airline was barely operating a dozen or so flights till Tuesday despite selling tickets for a much larger number to unsuspecting passengers.SpiceJet: Sought government nod to pause flights from Dec 5-10Since promoter Ajay Singh has been claiming there are two investors, govt decided to act in a way that the airline stands a chance of surviving without the charade of scheduled operations.
+
+Thursday saw no scheduled flight and Friday only one.“The management has been claiming they will get some funds, if not the entire target Rs 5,500 crore, in a week. If that happens and SpiceJet’s able to show it has the muscle to run properly, some percentage of scheduled flights will be allowed depending on the amount that has been infused.
+
+Issues like whether refunds have been made to passengers who were sold tickets of flights that never operated will also be weighed in at the time of making that call,” said sources.Tentatively, SpiceJet Dubai flying rights and slots at other airports between Dec 10 and Jan 20, 2027, will be given to other Indian carriers.
+
+“Based on whether it’s recapitalised and by how much, SpiceJet will have to give about three weeks’ notice to resume scheduled operations. Peak travel season begins next weekend. That’s the basis for this timing,” said sources.SpiceJet said it had “voluntarily” sought govt nod to “temporarily pause its scheduled flights from Dec 5 to 10, 2026” to “give itself a brief window to regroup, realign operations and prepare for a more reliable schedule… Scheduled flights will resume from Dec 11 with a revised schedule… actively engaged with potential investors and working to expedite the process.”Money habits form by age 7.
+
+Is your child learning the right ones? Join the TOI Money Masterclass.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/business/india-business/spicejet-flights-paused-other-desi-carriers-to-get-slots-dubai-rights/articleshow/136465422.cms)`,
+    title_en: `SpiceJet flights paused; other desi carriers to get slots, Dubai rights`,
+    summary_en: `NEW DELHI: India’s oldest budget airline SpiceJet formally paused scheduled flights from Friday and will be allowed to resume them only if it gets recapitalised in coming days to be able to operate without any further hiccups, reports Saura`,
+    content_en: `NEW DELHI: India’s oldest budget airline SpiceJet formally paused scheduled flights from Friday and will be allowed to resume them only if it gets recapitalised in coming days to be able to operate without any further hiccups, reports Saurabh Sinha.During this time, the airline has been permitted to only operate charters.
+
+Govt will temporarily allocate its rights for operating 11 daily India-Dubai-India flights along with slots at other airports to eligible Indian carriers such as IndiGo, Air India group and Akasa till about Jan 20, 2027, to rein in runaway airfares during the upcoming peak travel season.There was mounting concern over the plight of passengers and safety over the past few weeks among aviation authorities as the airline was barely operating a dozen or so flights till Tuesday despite selling tickets for a much larger number to unsuspecting passengers.SpiceJet: Sought government nod to pause flights from Dec 5-10Since promoter Ajay Singh has been claiming there are two investors, govt decided to act in a way that the airline stands a chance of surviving without the charade of scheduled operations.
+
+Thursday saw no scheduled flight and Friday only one.“The management has been claiming they will get some funds, if not the entire target Rs 5,500 crore, in a week. If that happens and SpiceJet’s able to show it has the muscle to run properly, some percentage of scheduled flights will be allowed depending on the amount that has been infused.
+
+Issues like whether refunds have been made to passengers who were sold tickets of flights that never operated will also be weighed in at the time of making that call,” said sources.Tentatively, SpiceJet Dubai flying rights and slots at other airports between Dec 10 and Jan 20, 2027, will be given to other Indian carriers.
+
+“Based on whether it’s recapitalised and by how much, SpiceJet will have to give about three weeks’ notice to resume scheduled operations. Peak travel season begins next weekend. That’s the basis for this timing,” said sources.SpiceJet said it had “voluntarily” sought govt nod to “temporarily pause its scheduled flights from Dec 5 to 10, 2026” to “give itself a brief window to regroup, realign operations and prepare for a more reliable schedule… Scheduled flights will resume from Dec 11 with a revised schedule… actively engaged with potential investors and working to expedite the process.”Money habits form by age 7.
+
+Is your child learning the right ones? Join the TOI Money Masterclass.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/business/india-business/spicejet-flights-paused-other-desi-carriers-to-get-slots-dubai-rights/articleshow/136465422.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for SpiceJet flights paused; other desi carriers to get slots, Dubai rights.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 653,
+    title: `हम नहीं चाहते Tata ग्रुप को ज्‍यादा नुकसान हो...' विवाद पर FM सीतारमण की चेतावनी! - AajTak`,
+    slug: `tata-fm-aajtak-2026`,
+    original_title: `हम नहीं चाहते Tata ग्रुप को ज्‍यादा नुकसान हो...' विवाद पर FM सीतारमण की चेतावनी! - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:14Z`,
+    updated_at: `2026-12-05T22:26:14Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/business/news/story/tata-group-row-noel-chandrasekharan-dispute-tata-sons-listing-fm-sitharaman-warning-tutd-dskc-2715051-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b141705c41c1-finance-minister-nirmala-sitharaman-163938194.png`,
+    image_alt: `हम नहीं चाहते Tata ग्रुप को ज्‍यादा नुकसान हो...' विवाद पर FM सीतारमण की चेतावनी! - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `'हम नहीं चाहते Tata ग्रुप को ज्‍यादा नुकसान हो...' विवाद पर FM सीतारमण की चेतावनी! AajTak टाटा समूह की साख और 65 वर्ष के सेवानिवृत्ति नियम को बचाने के लिए ऑनलाइन मुहिम, बहस जारी Jagran टाटा संस विवाद पर वित्त मंत्री की चेतावनी, कहा- इससे ब्`,
+    content: `### टाटा ग्रुप विवाद को लेकर वित्त मंत्री निर्मला सीतारमण ने कहा कि कुछ पारसी सीनियर इस विवाद को सुलझाने के लिए बातचीत कर सकते हैं और कॉर्पोरेट दिग्‍गज भी आपसी सहमति से इस मुद्दे को सुलझाने के लिए दखल दे सकते हैं. विवाद बढ़ने से टाटा ग्रुप को ज्‍यादा नुकसान होगा.
+
+फाइनेंस मिनिस्‍टर निर्मला सीतारमण ने टाटा संस के बोर्डरूम विवाद को आपसी सहमति से सुलझाने की अपील की है और चेतावनी दी है कि लंबे समय तक चले झगड़े से टाटा ब्रांड को नुकसान हो सकता है. उनकी यह बात टाटा संस के चेयरमैन एन चंद्रशेखारन और टाटा ट्रस्‍ट के चेयमैन नोएल टाटा के बीच लीडरशिप और होल्डिंग कंपनी के प्रस्‍ताव‍ित IPO को लेकर मतभेदों के बीच आई है.
+
+एक मीडिया इंटरव्यू में सीतारमण ने पारसी समुदाय के सीनियर सदस्यों और कॉर्पोरेट लीडर्स से दखल देने और समाधान निकालने में मदद करने की अपील की. उन्‍होंने कहा कि कई पारसी बुज़ुर्ग हैं, जिनका मुझे यकीन है कि सम्मान किया जाता है और वे इसमें भूमिका निभा सकते हैं. बहुत अच्छे कॉर्पोरेट लीडर भी हैं जिन्हें इसमें भूमिका निभानी चाहिए. हम नहीं चाहते कि टाटा ब्रांड पर कोई असर पड़े. हम चाहते हैं कि यह मामला जल्द से जल्द आपसी सहमति से सुलझ जाए.  यह जितना लंबा खिंचेगा, ब्रांड को उतना ही ज़्यादा नुकसान होगा.
+
+टाटा संस विवाद के पीछे क्या है? नोएल टाटा और पारसी समुदाय के कुछ लोग टाटा संस की प्रस्तावित लिस्टिंग का विरोध कर रहे हैं, उनका तर्क है कि बाहरी शेयरहोल्डर्स और मार्केट के दबाव से ग्रुप के परोपकारी चरित्र और लंबे समय के इन्वेस्टमेंट के तरीके पर असर पड़ सकता है. चंद्रशेखरन, टाटा ट्रस्ट्स के नॉमिनी वेणु श्रीनिवासन समेत टाटा संस बोर्ड के ज्‍यादातर सदस्यों के सपोर्ट से लिस्टिंग प्लान को आगे बढ़ा रहे हैं.
+
+टाटा ट्रस्ट्स के पास टाटा संस की लगभग 66% हिस्सेदारी है, जबकि शापूरजी पलोनजी ग्रुप के पास 18.4% हिस्सेदारी है, जिससे यह सबसे बड़ा माइनॉरिटी शेयरहोल्डर बन गया है. यह विवाद चंद्रशेखरन की दोबारा नियुक्ति तक भी पहुंच गया है. सितंबर में, टाटा संस के बोर्ड ने 4-1 से वोट करके उन्हें फरवरी 2027 के बाद एक और कार्यकाल देने का फैसला किया था, जिसमें नोएल टाटा अकेले असहमत थे.
+
+कोर्ट में नहीं जाना चाहिए सीतारमण ने कहा कि इसे आपसी सहमति से सुलझाना होगा. इसे अंदर ही सुलझाना होगा. इसे पब्लिक में, खुले में नहीं होना चाहिए, ताकि मीडिया इसके बारे में लिखे. मैं यह नहीं कह रही कि मीडिया को इसके बारे में नहीं लिखना चाहिए. यह कोर्ट में नहीं होना चाहिए. इसके लिए मैच्योर लीडरशिप होनी चाहिए जो साथ बैठकर ये विवाद सुलझा ले.
+
+लिस्टिंग के नियमों पर अड़ा हुआ है RBI इस बीच, RBI गवर्नर संजय मल्होत्रा ​​ने शुक्रवार को मॉनेटरी पॉलिसी के बाद प्रेस कॉन्फ्रेंस में अपर-लेयर नॉन-बैंकिंग फाइनेंशियल कंपनियों (NBFCs) के लिए जरूरी लिस्टिंग की जरूरतों का बचाव किया. टाटा संस का नाम लिए बिना मल्होत्रा ​​ने कहा कि रेगुलेटरी फ्रेमवर्क को इंस्टीट्यूशनल मैनेजमेंट, फाइनेंशियल मजबूती और लचीलेपन को बेहतर बनाने के लिए डिजाइन किया गया था. मल्होत्रा ​​ने कहा कि हमारे नियम साफ हैं और हम उनके हिसाब से काम करेंगे...यह बैंकों, NBFCs, सभी रेगुलेटेड एंटिटीज़ पर लागू होता है.
+
+टाटा संस ने 31 मार्च, 2026 तक कुल 2.01 लाख करोड़ रुपये के एसेट्स की जानकारी दी, जो 1 लाख करोड़ रुपये की रेगुलेटरी लिमिट से दोगुने से भी ज्‍यादा है. इसे 2022 से अपर-लेयर NBFC के तौर पर क्लासिफ़ाई किया गया है.
+
+कानूनी अड़चनें बनी हुई हैं टाटा ट्रस्ट्स ने चंद्रशेखरन की दोबारा नियुक्ति को चुनौती देते हुए बॉम्बे हाई कोर्ट में दो याचिकाएं दायर की हैं. टाटा संस के रेगुलेटरी स्टेटस से जुड़ी अलग कार्यवाही 21 जनवरी को होनी है. टाटा ट्रस्ट्स में गवर्नेंस और कोरम से जुड़े विवादों ने बोर्ड के फैसलों को मंजूरी देने के लिए होने वाली एक्स्ट्राऑर्डिनरी जनरल मीटिंग को भी रोक दिया है, जिससे प्रस्तावित IPO और ग्रुप के लीडरशिप रोडमैप पर अनिश्चितता बढ़ गई है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/news/story/tata-group-row-noel-chandrasekharan-dispute-tata-sons-listing-fm-sitharaman-warning-tutd-dskc-2715051-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `हम नहीं चाहते Tata ग्रुप को ज्‍यादा नुकसान हो...' विवाद पर FM सीतारमण की चेतावनी! - AajTak`,
+    summary_hi: `'हम नहीं चाहते Tata ग्रुप को ज्‍यादा नुकसान हो...' विवाद पर FM सीतारमण की चेतावनी! AajTak टाटा समूह की साख और 65 वर्ष के सेवानिवृत्ति नियम को बचाने के लिए ऑनलाइन मुहिम, बहस जारी Jagran टाटा संस विवाद पर वित्त मंत्री की चेतावनी, कहा- इससे ब्`,
+    content_hi: `### टाटा ग्रुप विवाद को लेकर वित्त मंत्री निर्मला सीतारमण ने कहा कि कुछ पारसी सीनियर इस विवाद को सुलझाने के लिए बातचीत कर सकते हैं और कॉर्पोरेट दिग्‍गज भी आपसी सहमति से इस मुद्दे को सुलझाने के लिए दखल दे सकते हैं. विवाद बढ़ने से टाटा ग्रुप को ज्‍यादा नुकसान होगा.
+
+फाइनेंस मिनिस्‍टर निर्मला सीतारमण ने टाटा संस के बोर्डरूम विवाद को आपसी सहमति से सुलझाने की अपील की है और चेतावनी दी है कि लंबे समय तक चले झगड़े से टाटा ब्रांड को नुकसान हो सकता है. उनकी यह बात टाटा संस के चेयरमैन एन चंद्रशेखारन और टाटा ट्रस्‍ट के चेयमैन नोएल टाटा के बीच लीडरशिप और होल्डिंग कंपनी के प्रस्‍ताव‍ित IPO को लेकर मतभेदों के बीच आई है.
+
+एक मीडिया इंटरव्यू में सीतारमण ने पारसी समुदाय के सीनियर सदस्यों और कॉर्पोरेट लीडर्स से दखल देने और समाधान निकालने में मदद करने की अपील की. उन्‍होंने कहा कि कई पारसी बुज़ुर्ग हैं, जिनका मुझे यकीन है कि सम्मान किया जाता है और वे इसमें भूमिका निभा सकते हैं. बहुत अच्छे कॉर्पोरेट लीडर भी हैं जिन्हें इसमें भूमिका निभानी चाहिए. हम नहीं चाहते कि टाटा ब्रांड पर कोई असर पड़े. हम चाहते हैं कि यह मामला जल्द से जल्द आपसी सहमति से सुलझ जाए.  यह जितना लंबा खिंचेगा, ब्रांड को उतना ही ज़्यादा नुकसान होगा.
+
+टाटा संस विवाद के पीछे क्या है? नोएल टाटा और पारसी समुदाय के कुछ लोग टाटा संस की प्रस्तावित लिस्टिंग का विरोध कर रहे हैं, उनका तर्क है कि बाहरी शेयरहोल्डर्स और मार्केट के दबाव से ग्रुप के परोपकारी चरित्र और लंबे समय के इन्वेस्टमेंट के तरीके पर असर पड़ सकता है. चंद्रशेखरन, टाटा ट्रस्ट्स के नॉमिनी वेणु श्रीनिवासन समेत टाटा संस बोर्ड के ज्‍यादातर सदस्यों के सपोर्ट से लिस्टिंग प्लान को आगे बढ़ा रहे हैं.
+
+टाटा ट्रस्ट्स के पास टाटा संस की लगभग 66% हिस्सेदारी है, जबकि शापूरजी पलोनजी ग्रुप के पास 18.4% हिस्सेदारी है, जिससे यह सबसे बड़ा माइनॉरिटी शेयरहोल्डर बन गया है. यह विवाद चंद्रशेखरन की दोबारा नियुक्ति तक भी पहुंच गया है. सितंबर में, टाटा संस के बोर्ड ने 4-1 से वोट करके उन्हें फरवरी 2027 के बाद एक और कार्यकाल देने का फैसला किया था, जिसमें नोएल टाटा अकेले असहमत थे.
+
+कोर्ट में नहीं जाना चाहिए सीतारमण ने कहा कि इसे आपसी सहमति से सुलझाना होगा. इसे अंदर ही सुलझाना होगा. इसे पब्लिक में, खुले में नहीं होना चाहिए, ताकि मीडिया इसके बारे में लिखे. मैं यह नहीं कह रही कि मीडिया को इसके बारे में नहीं लिखना चाहिए. यह कोर्ट में नहीं होना चाहिए. इसके लिए मैच्योर लीडरशिप होनी चाहिए जो साथ बैठकर ये विवाद सुलझा ले.
+
+लिस्टिंग के नियमों पर अड़ा हुआ है RBI इस बीच, RBI गवर्नर संजय मल्होत्रा ​​ने शुक्रवार को मॉनेटरी पॉलिसी के बाद प्रेस कॉन्फ्रेंस में अपर-लेयर नॉन-बैंकिंग फाइनेंशियल कंपनियों (NBFCs) के लिए जरूरी लिस्टिंग की जरूरतों का बचाव किया. टाटा संस का नाम लिए बिना मल्होत्रा ​​ने कहा कि रेगुलेटरी फ्रेमवर्क को इंस्टीट्यूशनल मैनेजमेंट, फाइनेंशियल मजबूती और लचीलेपन को बेहतर बनाने के लिए डिजाइन किया गया था. मल्होत्रा ​​ने कहा कि हमारे नियम साफ हैं और हम उनके हिसाब से काम करेंगे...यह बैंकों, NBFCs, सभी रेगुलेटेड एंटिटीज़ पर लागू होता है.
+
+टाटा संस ने 31 मार्च, 2026 तक कुल 2.01 लाख करोड़ रुपये के एसेट्स की जानकारी दी, जो 1 लाख करोड़ रुपये की रेगुलेटरी लिमिट से दोगुने से भी ज्‍यादा है. इसे 2022 से अपर-लेयर NBFC के तौर पर क्लासिफ़ाई किया गया है.
+
+कानूनी अड़चनें बनी हुई हैं टाटा ट्रस्ट्स ने चंद्रशेखरन की दोबारा नियुक्ति को चुनौती देते हुए बॉम्बे हाई कोर्ट में दो याचिकाएं दायर की हैं. टाटा संस के रेगुलेटरी स्टेटस से जुड़ी अलग कार्यवाही 21 जनवरी को होनी है. टाटा ट्रस्ट्स में गवर्नेंस और कोरम से जुड़े विवादों ने बोर्ड के फैसलों को मंजूरी देने के लिए होने वाली एक्स्ट्राऑर्डिनरी जनरल मीटिंग को भी रोक दिया है, जिससे प्रस्तावित IPO और ग्रुप के लीडरशिप रोडमैप पर अनिश्चितता बढ़ गई है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/news/story/tata-group-row-noel-chandrasekharan-dispute-tata-sons-listing-fm-sitharaman-warning-tutd-dskc-2715051-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक हम नहीं चाहते Tata ग्रुप को ज्‍यादा नुकसान हो...' विवाद पर FM सीतारमण की चेतावनी! - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 654,
+    title: `iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far - Livemint`,
+    slug: `iphone-18-india-price-tipped-to-approach-1-lakh-but-will-its-battery-a-2026`,
+    original_title: `iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far - Livemint`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:15Z`,
+    updated_at: `2026-12-05T22:26:15Z`,
+    source_name: `Livemint`,
+    source_url: `https://www.livemint.com/technology/iphone-18-india-price-tipped-to-approach-1-lakh-but-will-its-battery-and-a20-chip-justify-the-cost-what-we-know-so-far-11796487732851.html`,
+    source_courtesy: `Source: Livemint`,
+    image_url: `https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far - Livemint`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Apple's next standard iPhone could become an expensive purchase for Indian buyers. The iPhone 18 is expected to launch in early 2027, and reports suggest its starting price in India could be around  ₹99,900 or even cross  ₹1 lakh.This comes`,
+    content: `Apple's next standard iPhone could become an expensive purchase for Indian buyers. The iPhone 18 is expected to launch in early 2027, and reports suggest its starting price in India could be around  ₹99,900 or even cross  ₹1 lakh.This comes after Apple increased the price of the 256GB iPhone 17 to  ₹99,900 in September 2026.
+
+The model had originally launched at  ₹82,900.Rising memory and component costs are among the reasons behind the reported price pressure. If the estimates are correct, buyers may soon have to spend close to  ₹1 lakh for Apple's standard iPhone.However, the iPhone 18 is also expected to bring changes to its processor, battery, display and cameras.
+
+The question is whether these upgrades will justify the price.iPhone 18 launch and expected priceLeaks point to an early-2027 launch for the standard iPhone 18. This would be different from Apple's usual September launch schedule.The company is reportedly planning to release its standard and more affordable models separately from its premium iPhones.
+
+The expected starting price of  ₹99,900 is not official. The final Indian price could change depending on Apple's pricing decisions and component costs. A20 chip could improve battery life
+One of the biggest expected upgrades is the A20 processor. The chip is tipped to use a 2-nanometre manufacturing process.
+
+Compared with older chip technology, this could help the processor deliver better performance while using less power. Leaks also point to Apple's C2 modem, which handles mobile network connections. It could improve connectivity and power efficiency. The battery could receive an upgrade too.
+
+One leak suggests a 4,430mAh battery, although the final capacity has not been confirmed. Even if the battery size does not increase significantly, a more efficient processor and modem could help the phone last longer between charges. RAM and AI features remain a concern
+There are conflicting reports about the iPhone 18's RAM.
+
+Apple analyst Ming-Chi Kuo has pointed towards 9GB RAM, while analyst Jeff Pu has suggested 12GB. This difference could matter because Apple's Intelligence features rely on memory to perform certain tasks. Some upcoming on-device AI features are reportedly expected to need 12GB RAM.
+
+If the standard iPhone 18 launches with 9GB RAM, buyers may wonder whether it can support all the new AI features expected in the future. For a phone that could cost close to  ₹1 lakh, this is an important question. Camera and display upgrades
+The iPhone 18 is also tipped to feature a 6.3-inch display with a 120Hz refresh rate.
+
+This should make scrolling and animations look smoother. Other reported changes include a smaller Dynamic Island and two 48-megapixel rear cameras. These upgrades could improve the overall experience, but Apple has not confirmed any of these specifications. Will the iPhone 18 be worth  ₹1 lakh?
+
+The A20 chip, improved battery efficiency and camera upgrades could make the iPhone 18 a meaningful improvement over its predecessor. However, the price will play a big role in deciding whether buyers find it worth purchasing. If Apple charges around  ₹99,900, buyers will expect strong battery life, smooth performance and enough RAM to support future AI features.The possibility of a 9GB RAM configuration could be a concern, especially if some advanced AI tools require more memory.For now, the iPhone 18 looks promising on paper, but its actual value will depend on the final specifications and India pricing.
+
+Apple has not officially confirmed its launch date, price or features.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/technology/iphone-18-india-price-tipped-to-approach-1-lakh-but-will-its-battery-and-a20-chip-justify-the-cost-what-we-know-so-far-11796487732851.html)`,
+    title_en: `iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far - Livemint`,
+    summary_en: `Apple's next standard iPhone could become an expensive purchase for Indian buyers. The iPhone 18 is expected to launch in early 2027, and reports suggest its starting price in India could be around  ₹99,900 or even cross  ₹1 lakh.This comes`,
+    content_en: `Apple's next standard iPhone could become an expensive purchase for Indian buyers. The iPhone 18 is expected to launch in early 2027, and reports suggest its starting price in India could be around  ₹99,900 or even cross  ₹1 lakh.This comes after Apple increased the price of the 256GB iPhone 17 to  ₹99,900 in September 2026.
+
+The model had originally launched at  ₹82,900.Rising memory and component costs are among the reasons behind the reported price pressure. If the estimates are correct, buyers may soon have to spend close to  ₹1 lakh for Apple's standard iPhone.However, the iPhone 18 is also expected to bring changes to its processor, battery, display and cameras.
+
+The question is whether these upgrades will justify the price.iPhone 18 launch and expected priceLeaks point to an early-2027 launch for the standard iPhone 18. This would be different from Apple's usual September launch schedule.The company is reportedly planning to release its standard and more affordable models separately from its premium iPhones.
+
+The expected starting price of  ₹99,900 is not official. The final Indian price could change depending on Apple's pricing decisions and component costs. A20 chip could improve battery life
+One of the biggest expected upgrades is the A20 processor. The chip is tipped to use a 2-nanometre manufacturing process.
+
+Compared with older chip technology, this could help the processor deliver better performance while using less power. Leaks also point to Apple's C2 modem, which handles mobile network connections. It could improve connectivity and power efficiency. The battery could receive an upgrade too.
+
+One leak suggests a 4,430mAh battery, although the final capacity has not been confirmed. Even if the battery size does not increase significantly, a more efficient processor and modem could help the phone last longer between charges. RAM and AI features remain a concern
+There are conflicting reports about the iPhone 18's RAM.
+
+Apple analyst Ming-Chi Kuo has pointed towards 9GB RAM, while analyst Jeff Pu has suggested 12GB. This difference could matter because Apple's Intelligence features rely on memory to perform certain tasks. Some upcoming on-device AI features are reportedly expected to need 12GB RAM.
+
+If the standard iPhone 18 launches with 9GB RAM, buyers may wonder whether it can support all the new AI features expected in the future. For a phone that could cost close to  ₹1 lakh, this is an important question. Camera and display upgrades
+The iPhone 18 is also tipped to feature a 6.3-inch display with a 120Hz refresh rate.
+
+This should make scrolling and animations look smoother. Other reported changes include a smaller Dynamic Island and two 48-megapixel rear cameras. These upgrades could improve the overall experience, but Apple has not confirmed any of these specifications. Will the iPhone 18 be worth  ₹1 lakh?
+
+The A20 chip, improved battery efficiency and camera upgrades could make the iPhone 18 a meaningful improvement over its predecessor. However, the price will play a big role in deciding whether buyers find it worth purchasing. If Apple charges around  ₹99,900, buyers will expect strong battery life, smooth performance and enough RAM to support future AI features.The possibility of a 9GB RAM configuration could be a concern, especially if some advanced AI tools require more memory.For now, the iPhone 18 looks promising on paper, but its actual value will depend on the final specifications and India pricing.
+
+Apple has not officially confirmed its launch date, price or features.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/technology/iphone-18-india-price-tipped-to-approach-1-lakh-but-will-its-battery-and-a20-chip-justify-the-cost-what-we-know-so-far-11796487732851.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Livemint.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for iPhone 18 India price tipped to approach ₹1 lakh but will its battery and A20 chip justify the cost? What we know so far - Livemint.`,
+    primary_source: `Livemint`,
+  },
+  {
+    id: 655,
+    title: `Xiaomi 18 (M261DB) Geekbench पर हुआ लिस्ट, Snapdragon 8 Elite Gen 6 और 16GB तक रैम आई सामने - 91Mobiles`,
+    slug: `xiaomi-18-m261db-geekbench-snapdragon-8-elite-gen-6-16gb-91mobiles-2026`,
+    original_title: `Xiaomi 18 (M261DB) Geekbench पर हुआ लिस्ट, Snapdragon 8 Elite Gen 6 और 16GB तक रैम आई सामने - 91Mobiles`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:20Z`,
+    updated_at: `2026-12-05T22:26:20Z`,
+    source_name: `91Mobiles`,
+    source_url: `https://www.91mobiles.com/hindi/xiaomi-18-m261db-spotted-on-geekbench-snapdragon-8-elite-gen-6-16gb-ram/`,
+    source_courtesy: `Source: 91Mobiles`,
+    image_url: `/images/articles/xiaomi-18-m261db-geekbench-snapdragon-8-elite-gen-6-16gb-91mobiles-2026.jpg`,
+    image_alt: `Xiaomi 18 (M261DB) Geekbench पर हुआ लिस्ट, Snapdragon 8 Elite Gen 6 और 16GB तक रैम आई सामने - 91Mobiles`,
+    image_courtesy: `Image: 91Mobiles (External Source Attribution)`,
+    image_photographer: `91Mobiles`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Xiaomi ने बीते दिन ही अपने आगामी कॉम्पैक्ट फ्लैगशिप स्मार्टफोन Xiaomi 18 की पहली झलक और इसके एडवांस कैमरा हार्डवेयर के बारे में बताया था। वहीं, अब आधिकारिक लॉन्च से पहले यह स्मार्टफोन पहली बार बेंचमार्किंग प्लेटफॉर्म Geekbench पर स्पॉट हुआ `,
+    content: `Xiaomi ने बीते दिन ही अपने आगामी कॉम्पैक्ट फ्लैगशिप स्मार्टफोन Xiaomi 18 की पहली झलक और इसके एडवांस कैमरा हार्डवेयर के बारे में बताया था। वहीं, अब आधिकारिक लॉन्च से पहले यह स्मार्टफोन पहली बार बेंचमार्किंग प्लेटफॉर्म Geekbench पर स्पॉट हुआ है। जिससे इसके प्रोसेसर, रैम और ऑपरेटिंग सिस्टम की जानकारी मिल गई है। आइए, आगे डिटेल्स जानते हैं।
+
+Gizmochina की रिपोर्ट के अनुसार Geekbench 7.1.0 में Xiaomi 18 मॉडल नंबर M261DB के साथ सामने आया है। इसमें क्वालकॉम का ऑक्टा-कोर फ्लैगशिप चिपसेट Snapdragon 8 Elite Gen 6 दिया गया है। जिसमें 2+3+3 का कोर आर्किटेक्चर मिलता है। इसके दो प्राइम कोर 5.01GHz की हाई क्लॉक स्पीड पर, तीन कोर 4.03GHz पर और शेष तीन कोर 3.74GHz पर रन करते दिखे हैं।
+
+ग्राफिक्स के लिए इसमें Adreno 845 GPU दिया गया है। जिसे कंपनी ने पहले Xiaomi 18 Pro सीरीज में पेश किया था। लिस्टिंग में 16GB रैम (जिसमें लगभग 14.8GB सिस्टम के लिए उपलब्ध है) और आउट-ऑफ-द-बॉक्स लेटेस्ट Android 17 का जिक्र है। बेंचमार्क परफॉरमेंस में इसने सिंगल-कोर में 3,267 और मल्टी-कोर में 10,563 अंक हासिल किए हैं।
+
+### Xiaomi 18 कैमरा और अन्य संभावित स्पेसिफिकेशंस
+
+कैमरा और अन्य संभावित फीचर्स की बात करें तो शाओमी ने पहले ही पुष्टि कर दी है कि स्टैंडर्ड Xiaomi 18 में पहली बार दो 200MP Leica कैमरे (Omnivision Light Fusion 960 मेन सेंसर और टेलीफोटो लेंस) मिलेंगे। जो 4K 60fps Open Gate Dolby Vision रिकॉर्डिंग और कंपनी के नए ‘Original Color Engine’ को सपोर्ट करेंगे।
+
+अब तक आए लीक्स के अनुसार फोन में 6.4-इंच का 1.5K OLED डिस्प्ले, 7,200mAh की बड़ी बैटरी और 100W वायर्ड फास्ट चार्जिंग मिल सकती है। इसे ब्लैक, वाइट, पिंक, ब्लू और रेड जैसे पांच कलर ऑप्शंस में उतारा जा सकता है।
+
+कंपनी की ब्रांड स्ट्रैटेजी और पिछले मॉडल्स से तुलना करें तो शाओमी ने बेस मॉडल और प्रो मॉडल के बीच का अंतर काफी कम कर दिया है। जहां सितंबर 2026 में लॉन्च हुए Xiaomi 18 Pro की शुरुआती कीमत चीन में CNY 5,999 रखी गई थी। वहीं, बेस Xiaomi 18 में Pro जैसा ही प्रोसेसर और डुअल 200MP कैमरा देकर कंपनी इसे प्रो से कम प्राइस में पोजिशन कर सकती है। हालांकि, प्रो मॉडल के रियर डिस्प्ले और हार्डवेयर प्राइवेसी स्क्रीन जैसे फीचर्स इसमें नहीं मिलेंगे।
+
+इंडस्ट्री ट्रेंड्स के लिहाज से देखें तो साल 2026 के अंत तक कॉम्पैक्ट 6.4-इंच तक फॉर्म-फैक्टर में 7,200mAh बैटरी और 5.01GHz क्लॉक स्पीड वाला 2nm चिपसेट देना फ्लैगशिप मार्केट का नया बेंचमार्क बनता जा रहा है।
+
+ग्राहकों के लिए इसका मतलब है कि बिना भारी या बड़ा फोन लिए ही प्रो-ग्रेड कैमरा, स्मूथ मल्टीटास्किंग और करीब दो दिन तक चलने वाला बैटरी बैकअप मिलेगा। बेस मॉडल में 16GB तक रैम और Pro मॉडल वाला चिपसेट इसे बेहद दमदार कॉम्पैक्ट फ्लैगशिप बना सकता है। यदि आप इसे लेना चाहते हैं तो इस महीने होने वाले चीन के लॉन्च और भारत में इसके आने की आधिकारिक पुष्टि का इंतजार कर सकते हैं। आगे के अपडेट के लिए 91मोबाइल्स के साथ बने रहें।
+
+---
+
+**मूल स्रोत (Original Source):** [91Mobiles](https://www.91mobiles.com/hindi/xiaomi-18-m261db-spotted-on-geekbench-snapdragon-8-elite-gen-6-16gb-ram/)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Xiaomi 18 (M261DB) Geekbench पर हुआ लिस्ट, Snapdragon 8 Elite Gen 6 और 16GB तक रैम आई सामने - 91Mobiles`,
+    summary_hi: `Xiaomi ने बीते दिन ही अपने आगामी कॉम्पैक्ट फ्लैगशिप स्मार्टफोन Xiaomi 18 की पहली झलक और इसके एडवांस कैमरा हार्डवेयर के बारे में बताया था। वहीं, अब आधिकारिक लॉन्च से पहले यह स्मार्टफोन पहली बार बेंचमार्किंग प्लेटफॉर्म Geekbench पर स्पॉट हुआ `,
+    content_hi: `Xiaomi ने बीते दिन ही अपने आगामी कॉम्पैक्ट फ्लैगशिप स्मार्टफोन Xiaomi 18 की पहली झलक और इसके एडवांस कैमरा हार्डवेयर के बारे में बताया था। वहीं, अब आधिकारिक लॉन्च से पहले यह स्मार्टफोन पहली बार बेंचमार्किंग प्लेटफॉर्म Geekbench पर स्पॉट हुआ है। जिससे इसके प्रोसेसर, रैम और ऑपरेटिंग सिस्टम की जानकारी मिल गई है। आइए, आगे डिटेल्स जानते हैं।
+
+Gizmochina की रिपोर्ट के अनुसार Geekbench 7.1.0 में Xiaomi 18 मॉडल नंबर M261DB के साथ सामने आया है। इसमें क्वालकॉम का ऑक्टा-कोर फ्लैगशिप चिपसेट Snapdragon 8 Elite Gen 6 दिया गया है। जिसमें 2+3+3 का कोर आर्किटेक्चर मिलता है। इसके दो प्राइम कोर 5.01GHz की हाई क्लॉक स्पीड पर, तीन कोर 4.03GHz पर और शेष तीन कोर 3.74GHz पर रन करते दिखे हैं।
+
+ग्राफिक्स के लिए इसमें Adreno 845 GPU दिया गया है। जिसे कंपनी ने पहले Xiaomi 18 Pro सीरीज में पेश किया था। लिस्टिंग में 16GB रैम (जिसमें लगभग 14.8GB सिस्टम के लिए उपलब्ध है) और आउट-ऑफ-द-बॉक्स लेटेस्ट Android 17 का जिक्र है। बेंचमार्क परफॉरमेंस में इसने सिंगल-कोर में 3,267 और मल्टी-कोर में 10,563 अंक हासिल किए हैं।
+
+### Xiaomi 18 कैमरा और अन्य संभावित स्पेसिफिकेशंस
+
+कैमरा और अन्य संभावित फीचर्स की बात करें तो शाओमी ने पहले ही पुष्टि कर दी है कि स्टैंडर्ड Xiaomi 18 में पहली बार दो 200MP Leica कैमरे (Omnivision Light Fusion 960 मेन सेंसर और टेलीफोटो लेंस) मिलेंगे। जो 4K 60fps Open Gate Dolby Vision रिकॉर्डिंग और कंपनी के नए ‘Original Color Engine’ को सपोर्ट करेंगे।
+
+अब तक आए लीक्स के अनुसार फोन में 6.4-इंच का 1.5K OLED डिस्प्ले, 7,200mAh की बड़ी बैटरी और 100W वायर्ड फास्ट चार्जिंग मिल सकती है। इसे ब्लैक, वाइट, पिंक, ब्लू और रेड जैसे पांच कलर ऑप्शंस में उतारा जा सकता है।
+
+कंपनी की ब्रांड स्ट्रैटेजी और पिछले मॉडल्स से तुलना करें तो शाओमी ने बेस मॉडल और प्रो मॉडल के बीच का अंतर काफी कम कर दिया है। जहां सितंबर 2026 में लॉन्च हुए Xiaomi 18 Pro की शुरुआती कीमत चीन में CNY 5,999 रखी गई थी। वहीं, बेस Xiaomi 18 में Pro जैसा ही प्रोसेसर और डुअल 200MP कैमरा देकर कंपनी इसे प्रो से कम प्राइस में पोजिशन कर सकती है। हालांकि, प्रो मॉडल के रियर डिस्प्ले और हार्डवेयर प्राइवेसी स्क्रीन जैसे फीचर्स इसमें नहीं मिलेंगे।
+
+इंडस्ट्री ट्रेंड्स के लिहाज से देखें तो साल 2026 के अंत तक कॉम्पैक्ट 6.4-इंच तक फॉर्म-फैक्टर में 7,200mAh बैटरी और 5.01GHz क्लॉक स्पीड वाला 2nm चिपसेट देना फ्लैगशिप मार्केट का नया बेंचमार्क बनता जा रहा है।
+
+ग्राहकों के लिए इसका मतलब है कि बिना भारी या बड़ा फोन लिए ही प्रो-ग्रेड कैमरा, स्मूथ मल्टीटास्किंग और करीब दो दिन तक चलने वाला बैटरी बैकअप मिलेगा। बेस मॉडल में 16GB तक रैम और Pro मॉडल वाला चिपसेट इसे बेहद दमदार कॉम्पैक्ट फ्लैगशिप बना सकता है। यदि आप इसे लेना चाहते हैं तो इस महीने होने वाले चीन के लॉन्च और भारत में इसके आने की आधिकारिक पुष्टि का इंतजार कर सकते हैं। आगे के अपडेट के लिए 91मोबाइल्स के साथ बने रहें।
+
+---
+
+**मूल स्रोत (Original Source):** [91Mobiles](https://www.91mobiles.com/hindi/xiaomi-18-m261db-spotted-on-geekbench-snapdragon-8-elite-gen-6-16gb-ram/)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट 91Mobiles के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Xiaomi 18 (M261DB) Geekbench पर हुआ लिस्ट, Snapdragon 8 Elite Gen 6 और 16GB तक रैम आई सामने - 91Mobiles से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `91Mobiles`,
+  },
+  {
+    id: 656,
+    title: `US immigration agent shoots man in Texas, critically injuring him - DW.com`,
+    slug: `us-immigration-agent-shoots-man-in-texas-critically-injuring-him-dwcom-2026`,
+    original_title: `US immigration agent shoots man in Texas, critically injuring him - DW.com`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:24Z`,
+    updated_at: `2026-12-05T22:26:24Z`,
+    source_name: `DW.com`,
+    source_url: `https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265`,
+    source_courtesy: `Source: DW.com`,
+    image_url: `/images/articles/us-immigration-agent-shoots-man-in-texas-critically-injuring-him-dwcom-2026.jpg`,
+    image_alt: `US immigration agent shoots man in Texas, critically injuring him - DW.com`,
+    image_courtesy: `Image: DW.com (External Source Attribution)`,
+    image_photographer: `DW.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `A US Immigration and Customs Enforcement (ICE) agent on Friday shot a man whom the agency said had tried to run at a traffic stop, critically injuring him. The incident is the latest in a string of shootings by ICE agents since President Do`,
+    content: `A US Immigration and Customs Enforcement (ICE) agent on Friday shot a man whom the agency said had tried to run at a traffic stop, critically injuring him. The incident is the latest in a string of shootings by ICE agents since President Donald Trump's administration launched its immigration crackdown.
+
+What do we know about the Texas ICE shooting? Jesse Salame, the chief of police at the San Antonio Police Department, told reporters that two "agents pursued a male and at some point...one of the agents discharged a firearm striking the male in the torso," adding that the victim was hospitalized in critical condition.
+
+After shooting the man, police officers "began performing lifesaving measures” on him, Salame said. He added that the man was rushed to the hospital and was undergoing surgery. Officials did not disclose the identity of the man. What did ICE say about the shooting? ICE issued a statement later which said that the man had run from a traffic stop "and got into a physical altercation with a federal law enforcement officer.
+
+During the altercation, a second federal officer discharged his weapon."
+The account of injuries mentioned in the ICE statement differed from those provided by the San Antonio Police. The ICE statement said that the man had been shot in the shoulder and was in stable condition. ICE also said that he had been previously deported from the US and had illegally re-entered the country.
+
+While acknowledging that the details of the shooting remained unclear, San Antonio Mayor Gina Ortiz Jones cited an unconfirmed video which was circulating online, which appeared to show the man was shot in the back while running away. ICE promised an investigation into the incident, while Salame said that his department has initiated its own probe, independent of federal authorities.
+
+"ICE has been acting in our community with impunity," Ortiz Jones said. "This has to stop. Our country deserves better than this."
+Since Trump's return to the White House and the start of his campaign against immigration, ICE agents have killed at least five people in shootings and injured roughly 10 more.
+
+---
+
+**Original Source:** [DW.com](https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265)`,
+    title_en: `US immigration agent shoots man in Texas, critically injuring him - DW.com`,
+    summary_en: `A US Immigration and Customs Enforcement (ICE) agent on Friday shot a man whom the agency said had tried to run at a traffic stop, critically injuring him. The incident is the latest in a string of shootings by ICE agents since President Do`,
+    content_en: `A US Immigration and Customs Enforcement (ICE) agent on Friday shot a man whom the agency said had tried to run at a traffic stop, critically injuring him. The incident is the latest in a string of shootings by ICE agents since President Donald Trump's administration launched its immigration crackdown.
+
+What do we know about the Texas ICE shooting? Jesse Salame, the chief of police at the San Antonio Police Department, told reporters that two "agents pursued a male and at some point...one of the agents discharged a firearm striking the male in the torso," adding that the victim was hospitalized in critical condition.
+
+After shooting the man, police officers "began performing lifesaving measures” on him, Salame said. He added that the man was rushed to the hospital and was undergoing surgery. Officials did not disclose the identity of the man. What did ICE say about the shooting? ICE issued a statement later which said that the man had run from a traffic stop "and got into a physical altercation with a federal law enforcement officer.
+
+During the altercation, a second federal officer discharged his weapon."
+The account of injuries mentioned in the ICE statement differed from those provided by the San Antonio Police. The ICE statement said that the man had been shot in the shoulder and was in stable condition. ICE also said that he had been previously deported from the US and had illegally re-entered the country.
+
+While acknowledging that the details of the shooting remained unclear, San Antonio Mayor Gina Ortiz Jones cited an unconfirmed video which was circulating online, which appeared to show the man was shot in the back while running away. ICE promised an investigation into the incident, while Salame said that his department has initiated its own probe, independent of federal authorities.
+
+"ICE has been acting in our community with impunity," Ortiz Jones said. "This has to stop. Our country deserves better than this."
+Since Trump's return to the White House and the start of his campaign against immigration, ICE agents have killed at least five people in shootings and injured roughly 10 more.
+
+---
+
+**Original Source:** [DW.com](https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to DW.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for US immigration agent shoots man in Texas, critically injuring him - DW.com.`,
+    primary_source: `DW.com`,
+  },
+  {
+    id: 657,
+    title: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    slug: `world-breaking-report-46010-657-2026`,
+    original_title: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:26Z`,
+    updated_at: `2026-12-05T22:26:26Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/c623jzvy8k37o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-46010-657-2026.jpg`,
+    image_alt: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल`,
+    content: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल हैं.
+
+बलूचिस्तान के मुख्यमंत्री सरफराज़ बुगती ने कहा है कि हमले में एक सुरक्षा गार्ड सहित पांच लोग मारे गए हैं. उनके मुताबिक़, घरेलू और विदेशी बंधकों को छुड़ाने के लिए कार्रवाई की जा रही है.
+
+उन्होंने सोशल मीडिया एक्स पर बताया है कि अब तक विदेशी नागरिकों सहित 950 से अधिक लोगों को सुरक्षित स्थान पर पहुंचाया जा चुका है.
+
+बुगती ने दावा किया कि यह हमला 'फितना-उल-हिंदुस्तान' से जुड़े लोगों ने किया है.
+
+पाकिस्तान में अधिकारी बलूचिस्तान में सक्रिय प्रतिबंधित अलगाववादी संगठनों के लिए आधिकारिक तौर पर 'फितना-उल-हिंदुस्तान' शब्द का इस्तेमाल करते हैं.
+
+बलूचिस्तान के मुख्यमंत्री या प्रांत के अन्य संबंधित अधिकारियों ने अभी तक बंधक बनाए गए लोगों की संख्या के बारे में कोई जानकारी नहीं दी है.
+
+मुख्यमंत्री सरफराज़ बुगती ने अपने बयान में कहा कि सुरक्षा बल बंधकों को सुरक्षित छुड़ाने के लिए अभियान चला रहे हैं.
+
+उन्होंने आगे कहा कि अंतरराष्ट्रीय स्तर पर आतंकवादी संगठन घोषित बलूचिस्तान लिबरेशन आर्मी (बीएलए) और उससे जुड़े संगठन न तो बलूचिस्तान के लोगों का प्रतिनिधित्व करते हैं और न ही उनका इस्लाम की शिक्षाओं से कोई संबंध है.
+
+हालाँकि बीएलए या किसी अन्य संगठन ने अभी तक आधिकारिक तौर पर इस हमले की ज़िम्मेदारी नहीं ली है.
+
+मुख्यमंत्री के बयान में कहा गया है कि इन लोगों के जो किया है वह बलूचिस्तान के निर्दोष लोगों और उनके आर्थिक विकास और समृद्धि के ख़िलाफ़ हैं.
+
+बयान में आगे कहा गया है कि "आर्थिक और विकास से जुड़े काम में लगे पाकिस्तानी और विदेशी नागरिकों को निशाना बनाना 'भारतीय प्रॉक्सी' का एक निंदनीय और अस्वीकार्य आतंकवादी हरकत है."
+
+बलूचिस्तान के मुख्यमंत्री के मुताबिक़, सभी बंधकों की सुरक्षा सरकार की सर्वोच्च प्राथमिकता है और सुरक्षा बल फिलहाल "बलूचिस्तान के लोगों के दुश्मनों के ख़िलाफ़ कार्रवाई कर रहे हैं."
+
+बयान में कहा गया है कि हमले में शामिल लोगों को न्याय के कटघरे में लाया जाएगा.
+
+### रेको डिक माइनः सोने और तांबे का भंडार
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वॉशिंगटन स्थित थिंक टैंक 'विल्सन सेंटर' में दक्षिण एशिया मामलों के जानकार माइकल कुगेलमैन का कहना है, "यह पाकिस्तान में बड़े निवेश से जुड़ी एक महत्वपूर्ण परियोजना पर हुआ अभूतपूर्व हमला है. इसके ख़ासकर महत्वपूर्ण खनिजों के क्षेत्र में होने वाले निवेश पर गंभीर असर हो सकते हैं."
+
+बलूचिस्तान प्रांत के अधिकारियों का कहना है कि हथियारबंद लोगों ने परियोजना पर काम करने वाले विदेशी नागरिकों समेत कई लोगों को बंधक बनाया है और उन्हें छुड़ाने के प्रयास जारी हैं.
+
+रेको डिक परियोजना को सोने और तांबे के दुनिया के सबसे बड़े भंडारों में से एक माना जाता है.
+
+यह परियोजना हाल ही में बने चागाई पश्चिम ज़िले की नोकुंडी तहसील में स्थित है. परियोजना का शिविर ज़िला मुख्यालय नोकुंडी से 80 किलोमीटर उत्तर-पश्चिम में है.
+
+पूर्व मुख्यमंत्री नवाब असलम रायसानी की सरकार के कार्यकाल में एक विवाद के चलते परियोजना का काम रोक दिया गया था. इसके बाद बैरिक गोल्ड कंपनी को अंतरराष्ट्रीय मध्यस्थता संस्थानों का रुख़ करना पड़ा.
+
+एक अंतरराष्ट्रीय मध्यस्थता मंच ने अनुबंध का उल्लंघन करने के मामले में पाकिस्तान सरकार के ख़िलाफ़ फैसला सुनाया था.
+
+हालांकि, बाद में विदेशी कंपनी और पाकिस्तान सरकार के बीच समझौता हुआ. इसके बाद बैरिक गोल्ड कंपनी ने 2022 में परियोजना पर काम फिर से शुरू कर दिया.
+
+चागाई पश्चिम और चागाई पूर्व, दोनों ज़िलों में खनिज परियोजनाओं पर हमले हुए हैं, लेकिन रेको डिक परियोजना पर इस तरह का यह पहला हमला है.
+
+बलूचिस्तान को पाकिस्तान का खनिज केंद्र माना जाता है, जहाँ सोना, तांबा, कोयला, क्रोमाइट, सीसा और जस्ता सहित विभिन्न खनिजों के भंडार मौजूद हैं.
+
+इनमें से कई खनिज रणनीतिक दृष्टि से महत्वपूर्ण हैं. पाकिस्तान के भूवैज्ञानिक सर्वेक्षण ने 1970 के दशक में चगाई ज़िले के रेको दीक और सैंदक क्षेत्रों में सोने और तांबे के भंडार की पहचान की थी.
+
+चागाई ज़िले में स्थित रेको डिक परियोजना को पाकिस्तान की प्रमुख खनिज परियोजनाओं में से एक माना जाता है.
+
+दशकों से चले आ रहे कानूनी और वित्तीय विवादों के बाद, एक नए समझौते के तहत साल 2022 में परियोजना पर काम फिर से शुरू हुआ था. समझौते के मुताबिक़, इसमें बलूचिस्तान सरकार की 25 प्रतिशत, केंद्र सरकार की 25 प्रतिशत और कनाडाई कंपनी बैरिक गोल्ड की 50 प्रतिशत हिस्सेदारी है.
+
+परियोजना के पहले चरण की अनुमानित लागत 5.5 अरब डॉलर है और अधिकारियों को उम्मीद है कि साल 2028 तक यहां सोने और तांबे का उत्पादन शुरू हो जाएगा.
+
+बैरिक गोल्ड के अनुसार, परियोजना के दूसरे चरण में तांबे के सालाना उत्पादन की क्षमता 4 लाख टन तक हो सकती है.
+
+रेको डिक के अलावा, चागाई में स्थित सैंडक परियोजना भी सोने और तांबे के खनन के लिए महत्वपूर्ण है, जिसका प्रबंधन एक चीनी कंपनी करती है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c623jzvy8k37o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया`,
+    summary_hi: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल`,
+    content_hi: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि चागाई ज़िले में एक शिविर पर हुए हमले में हथियारबंद लोगों ने रेको डिक खनन परियोजना में काम करने वाले लोगों पर हमला किया है और उन्हें बंधक भी बना लिया है. इनमें विदेशी नागरिक भी शामिल हैं.
+
+बलूचिस्तान के मुख्यमंत्री सरफराज़ बुगती ने कहा है कि हमले में एक सुरक्षा गार्ड सहित पांच लोग मारे गए हैं. उनके मुताबिक़, घरेलू और विदेशी बंधकों को छुड़ाने के लिए कार्रवाई की जा रही है.
+
+उन्होंने सोशल मीडिया एक्स पर बताया है कि अब तक विदेशी नागरिकों सहित 950 से अधिक लोगों को सुरक्षित स्थान पर पहुंचाया जा चुका है.
+
+बुगती ने दावा किया कि यह हमला 'फितना-उल-हिंदुस्तान' से जुड़े लोगों ने किया है.
+
+पाकिस्तान में अधिकारी बलूचिस्तान में सक्रिय प्रतिबंधित अलगाववादी संगठनों के लिए आधिकारिक तौर पर 'फितना-उल-हिंदुस्तान' शब्द का इस्तेमाल करते हैं.
+
+बलूचिस्तान के मुख्यमंत्री या प्रांत के अन्य संबंधित अधिकारियों ने अभी तक बंधक बनाए गए लोगों की संख्या के बारे में कोई जानकारी नहीं दी है.
+
+मुख्यमंत्री सरफराज़ बुगती ने अपने बयान में कहा कि सुरक्षा बल बंधकों को सुरक्षित छुड़ाने के लिए अभियान चला रहे हैं.
+
+उन्होंने आगे कहा कि अंतरराष्ट्रीय स्तर पर आतंकवादी संगठन घोषित बलूचिस्तान लिबरेशन आर्मी (बीएलए) और उससे जुड़े संगठन न तो बलूचिस्तान के लोगों का प्रतिनिधित्व करते हैं और न ही उनका इस्लाम की शिक्षाओं से कोई संबंध है.
+
+हालाँकि बीएलए या किसी अन्य संगठन ने अभी तक आधिकारिक तौर पर इस हमले की ज़िम्मेदारी नहीं ली है.
+
+मुख्यमंत्री के बयान में कहा गया है कि इन लोगों के जो किया है वह बलूचिस्तान के निर्दोष लोगों और उनके आर्थिक विकास और समृद्धि के ख़िलाफ़ हैं.
+
+बयान में आगे कहा गया है कि "आर्थिक और विकास से जुड़े काम में लगे पाकिस्तानी और विदेशी नागरिकों को निशाना बनाना 'भारतीय प्रॉक्सी' का एक निंदनीय और अस्वीकार्य आतंकवादी हरकत है."
+
+बलूचिस्तान के मुख्यमंत्री के मुताबिक़, सभी बंधकों की सुरक्षा सरकार की सर्वोच्च प्राथमिकता है और सुरक्षा बल फिलहाल "बलूचिस्तान के लोगों के दुश्मनों के ख़िलाफ़ कार्रवाई कर रहे हैं."
+
+बयान में कहा गया है कि हमले में शामिल लोगों को न्याय के कटघरे में लाया जाएगा.
+
+### रेको डिक माइनः सोने और तांबे का भंडार
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+वॉशिंगटन स्थित थिंक टैंक 'विल्सन सेंटर' में दक्षिण एशिया मामलों के जानकार माइकल कुगेलमैन का कहना है, "यह पाकिस्तान में बड़े निवेश से जुड़ी एक महत्वपूर्ण परियोजना पर हुआ अभूतपूर्व हमला है. इसके ख़ासकर महत्वपूर्ण खनिजों के क्षेत्र में होने वाले निवेश पर गंभीर असर हो सकते हैं."
+
+बलूचिस्तान प्रांत के अधिकारियों का कहना है कि हथियारबंद लोगों ने परियोजना पर काम करने वाले विदेशी नागरिकों समेत कई लोगों को बंधक बनाया है और उन्हें छुड़ाने के प्रयास जारी हैं.
+
+रेको डिक परियोजना को सोने और तांबे के दुनिया के सबसे बड़े भंडारों में से एक माना जाता है.
+
+यह परियोजना हाल ही में बने चागाई पश्चिम ज़िले की नोकुंडी तहसील में स्थित है. परियोजना का शिविर ज़िला मुख्यालय नोकुंडी से 80 किलोमीटर उत्तर-पश्चिम में है.
+
+पूर्व मुख्यमंत्री नवाब असलम रायसानी की सरकार के कार्यकाल में एक विवाद के चलते परियोजना का काम रोक दिया गया था. इसके बाद बैरिक गोल्ड कंपनी को अंतरराष्ट्रीय मध्यस्थता संस्थानों का रुख़ करना पड़ा.
+
+एक अंतरराष्ट्रीय मध्यस्थता मंच ने अनुबंध का उल्लंघन करने के मामले में पाकिस्तान सरकार के ख़िलाफ़ फैसला सुनाया था.
+
+हालांकि, बाद में विदेशी कंपनी और पाकिस्तान सरकार के बीच समझौता हुआ. इसके बाद बैरिक गोल्ड कंपनी ने 2022 में परियोजना पर काम फिर से शुरू कर दिया.
+
+चागाई पश्चिम और चागाई पूर्व, दोनों ज़िलों में खनिज परियोजनाओं पर हमले हुए हैं, लेकिन रेको डिक परियोजना पर इस तरह का यह पहला हमला है.
+
+बलूचिस्तान को पाकिस्तान का खनिज केंद्र माना जाता है, जहाँ सोना, तांबा, कोयला, क्रोमाइट, सीसा और जस्ता सहित विभिन्न खनिजों के भंडार मौजूद हैं.
+
+इनमें से कई खनिज रणनीतिक दृष्टि से महत्वपूर्ण हैं. पाकिस्तान के भूवैज्ञानिक सर्वेक्षण ने 1970 के दशक में चगाई ज़िले के रेको दीक और सैंदक क्षेत्रों में सोने और तांबे के भंडार की पहचान की थी.
+
+चागाई ज़िले में स्थित रेको डिक परियोजना को पाकिस्तान की प्रमुख खनिज परियोजनाओं में से एक माना जाता है.
+
+दशकों से चले आ रहे कानूनी और वित्तीय विवादों के बाद, एक नए समझौते के तहत साल 2022 में परियोजना पर काम फिर से शुरू हुआ था. समझौते के मुताबिक़, इसमें बलूचिस्तान सरकार की 25 प्रतिशत, केंद्र सरकार की 25 प्रतिशत और कनाडाई कंपनी बैरिक गोल्ड की 50 प्रतिशत हिस्सेदारी है.
+
+परियोजना के पहले चरण की अनुमानित लागत 5.5 अरब डॉलर है और अधिकारियों को उम्मीद है कि साल 2028 तक यहां सोने और तांबे का उत्पादन शुरू हो जाएगा.
+
+बैरिक गोल्ड के अनुसार, परियोजना के दूसरे चरण में तांबे के सालाना उत्पादन की क्षमता 4 लाख टन तक हो सकती है.
+
+रेको डिक के अलावा, चागाई में स्थित सैंडक परियोजना भी सोने और तांबे के खनन के लिए महत्वपूर्ण है, जिसका प्रबंधन एक चीनी कंपनी करती है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c623jzvy8k37o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पाकिस्तान में सोने की खदान प्रोजेक्ट के कैंप पर हमला, पांच की मौत, 950 लोगों को निकाला गया से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 658,
+    title: `New-look IOA headed by Olympic medallist Gagan Narang takes charge | Hindustan Times - Hindustan Times`,
+    slug: `new-look-ioa-headed-by-olympic-medallist-gagan-narang-takes-charge-hin-2026`,
+    original_title: `New-look IOA headed by Olympic medallist Gagan Narang takes charge | Hindustan Times - Hindustan Times`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:28Z`,
+    updated_at: `2026-12-05T22:26:28Z`,
+    source_name: `Hindustan Times`,
+    source_url: `https://www.hindustantimes.com/sports/others/newlook-ioa-headed-by-olympic-medallist-gagan-narang-takes-charge-101796469885634.html`,
+    source_courtesy: `Source: Hindustan Times`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `New-look IOA headed by Olympic medallist Gagan Narang takes charge | Hindustan Times - Hindustan Times`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `A new-look Indian Olympic Association headed by Olympic medallist shooter Gagan Narang took charge at the Olympic Bhavan here on Saturday.Narang was elected unopposed after former IOA secretary general Rajeev Mehta and Archery Association o`,
+    content: `A new-look Indian Olympic Association headed by Olympic medallist shooter Gagan Narang took charge at the Olympic Bhavan here on Saturday.Narang was elected unopposed after former IOA secretary general Rajeev Mehta and Archery Association of India secretary general Virender Sachdeva pulled out of the race.
+
+On the day of the IOA elections here, six posts saw a contest. Sachdeva and Olympic medallist boxer Vijender Singh were in the fray for vice-president (male). Sachdeva, a seasoned administrator, won by an overwhelming 59-5 margin.The joint secretary's (male) post was also in for a contest, and Amitabh Sharma defeated Harjinder Singh of the Ice Hockey Association of India 57-7.
+
+The four executive council members elected were Bhupender Singh Bajwa, Dola Banerjee, RN Jayaprakash and Prashant Kushwaha.Eight other posts were already settled on the day of withdrawals. Senior vice-president Ajay Patel, treasurer Kamlesh Mehta, vice-president (female) Anju Bobby George and joint secretary (female) Sunaina Kumari and Sportspersons of Outstanding Merit (SOM) candidates Yogeshwar Dutt and Rani Rampal were all elected unopposed.It means eight of the 16 executive council members, including two representatives of the Athletes Commission, PV Sindhu and Harmanpreet Singh, will be athletes-turned-administrators.
+
+Only six members from the previous executive council have survived.That places the onus on the athletes-turned-administrators, who have come through the SOM and AC routes, for the efficient running of IOA. Narang, the Olympic bronze medallist in air rifle at the 2012 London Olympics, is not new to administration.
+
+He served as IOA vice-president last term and has been involved in Sports Authority of India's high-level committees. He was elected as IOA president after coming through the SOM route. He is thus the first Olympic medallist to become IOA president.In 2022, PT Usha became the first Olympian and woman to take over the IOA presidency.
+
+Her four-year term was turbulent, with internal conflict among the executive committee members on several issues.Narang will have the job of ensuring smooth functioning and making the IOA a bridge between federations and the government.
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/sports/others/newlook-ioa-headed-by-olympic-medallist-gagan-narang-takes-charge-101796469885634.html)`,
+    title_en: `New-look IOA headed by Olympic medallist Gagan Narang takes charge | Hindustan Times - Hindustan Times`,
+    summary_en: `A new-look Indian Olympic Association headed by Olympic medallist shooter Gagan Narang took charge at the Olympic Bhavan here on Saturday.Narang was elected unopposed after former IOA secretary general Rajeev Mehta and Archery Association o`,
+    content_en: `A new-look Indian Olympic Association headed by Olympic medallist shooter Gagan Narang took charge at the Olympic Bhavan here on Saturday.Narang was elected unopposed after former IOA secretary general Rajeev Mehta and Archery Association of India secretary general Virender Sachdeva pulled out of the race.
+
+On the day of the IOA elections here, six posts saw a contest. Sachdeva and Olympic medallist boxer Vijender Singh were in the fray for vice-president (male). Sachdeva, a seasoned administrator, won by an overwhelming 59-5 margin.The joint secretary's (male) post was also in for a contest, and Amitabh Sharma defeated Harjinder Singh of the Ice Hockey Association of India 57-7.
+
+The four executive council members elected were Bhupender Singh Bajwa, Dola Banerjee, RN Jayaprakash and Prashant Kushwaha.Eight other posts were already settled on the day of withdrawals. Senior vice-president Ajay Patel, treasurer Kamlesh Mehta, vice-president (female) Anju Bobby George and joint secretary (female) Sunaina Kumari and Sportspersons of Outstanding Merit (SOM) candidates Yogeshwar Dutt and Rani Rampal were all elected unopposed.It means eight of the 16 executive council members, including two representatives of the Athletes Commission, PV Sindhu and Harmanpreet Singh, will be athletes-turned-administrators.
+
+Only six members from the previous executive council have survived.That places the onus on the athletes-turned-administrators, who have come through the SOM and AC routes, for the efficient running of IOA. Narang, the Olympic bronze medallist in air rifle at the 2012 London Olympics, is not new to administration.
+
+He served as IOA vice-president last term and has been involved in Sports Authority of India's high-level committees. He was elected as IOA president after coming through the SOM route. He is thus the first Olympic medallist to become IOA president.In 2022, PT Usha became the first Olympian and woman to take over the IOA presidency.
+
+Her four-year term was turbulent, with internal conflict among the executive committee members on several issues.Narang will have the job of ensuring smooth functioning and making the IOA a bridge between federations and the government.
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/sports/others/newlook-ioa-headed-by-olympic-medallist-gagan-narang-takes-charge-101796469885634.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Hindustan Times.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for New-look IOA headed by Olympic medallist Gagan Narang takes charge | Hindustan Times - Hindustan Times.`,
+    primary_source: `Hindustan Times`,
+  },
+  {
+    id: 659,
+    title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    slug: `sports-breaking-report-12397-659-2026`,
+    original_title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:29Z`,
+    updated_at: `2026-12-05T22:26:29Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqglr89jlzg1o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-12397-659-2026.jpg`,
+    image_alt: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    summary_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 660,
+    title: `Bengali actor Mimi Chakraborty shares dreamy wedding pics with husband Siddhartha - India Today`,
+    slug: `bengali-actor-mimi-chakraborty-shares-dreamy-wedding-pics-with-husband-2026`,
+    original_title: `Bengali actor Mimi Chakraborty shares dreamy wedding pics with husband Siddhartha - India Today`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:34Z`,
+    updated_at: `2026-12-05T22:26:34Z`,
+    source_name: `India Today`,
+    source_url: `https://www.indiatoday.in/movies/regional-cinema/story/bengali-actor-mimi-chakraborty-shares-dreamy-wedding-pics-a-week-after-marriage-3054870-2026-12-05`,
+    source_courtesy: `Source: India Today`,
+    image_url: `/images/articles/bengali-actor-mimi-chakraborty-shares-dreamy-wedding-pics-with-husband-2026.webp`,
+    image_alt: `Bengali actor Mimi Chakraborty shares dreamy wedding pics with husband Siddhartha - India Today`,
+    image_courtesy: `Image: India Today (External Source Attribution)`,
+    image_photographer: `India Today`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Bengali actor Mimi Chakraborty shared pictures from her intimate wedding with Siddhartha Dutta Chakraborty, offering fans a closer look at their private celebrations. Sharing the fresh batch of photographs on social media, Mimi captured ten`,
+    content: `Bengali actor Mimi Chakraborty shared pictures from her intimate wedding with Siddhartha Dutta Chakraborty, offering fans a closer look at their private celebrations. Sharing the fresh batch of photographs on social media, Mimi captured tender and joyful moments from their traditional ceremony.In the photos, Mimi looks radiant as a traditional Bengali bride in a rich red Benarasi sari paired with ornate gold jewellery, a nath, shakha-pola, and a classic mukut.
+
+Siddhartha complements her in an ivory ensemble with embroidered detailing and floral garlands as the two sit beside the sacred homa fire and take part in classic wedding customs.Several frames highlight the warmth and playfulness of the occasion — ranging from solemn ritual moments and sindoor being applied along her hairline to the couple laughing together, holding hands, and raising their arms in celebration.
+
+Another set of shots shows Siddhartha holding up the red bridal veil over Mimi as they share broad smiles for the camera.The wedding photographs arrive roughly a week after the couple entered a new chapter together, building on the excitement around their marriage among fans and peers across the Bengali film industry.
+
+Over the years, Mimi has established herself as a prominent actor in Bengali cinema alongside a public career that has kept her firmly in the spotlight.Mimi Chakraborty is a well-known name in Bengali entertainment. She rose to prominence with the television show Gaaner Oparey before making her mark in Bengali cinema.
+
+She went on to feature in several films and became a familiar face in the industry.Apart from acting, Mimi also ventured into politics. She contested the 2019 Lok Sabha elections as a Trinamool Congress candidate and won from the Jadavpur constituency in West Bengal. She resigned as an MP in February 2024.Apart from her film career and political stint, Mimi is also known for her public appearances at cultural events.
+
+She was once seen attending Durga Puja celebrations in Kolkata while performing Dhunuchi naach.- EndsRead more |  Mimi Chakraborty alleges harassment at live event, organiser denies claimsMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/movies/regional-cinema/story/bengali-actor-mimi-chakraborty-shares-dreamy-wedding-pics-a-week-after-marriage-3054870-2026-12-05)`,
+    title_en: `Bengali actor Mimi Chakraborty shares dreamy wedding pics with husband Siddhartha - India Today`,
+    summary_en: `Bengali actor Mimi Chakraborty shared pictures from her intimate wedding with Siddhartha Dutta Chakraborty, offering fans a closer look at their private celebrations. Sharing the fresh batch of photographs on social media, Mimi captured ten`,
+    content_en: `Bengali actor Mimi Chakraborty shared pictures from her intimate wedding with Siddhartha Dutta Chakraborty, offering fans a closer look at their private celebrations. Sharing the fresh batch of photographs on social media, Mimi captured tender and joyful moments from their traditional ceremony.In the photos, Mimi looks radiant as a traditional Bengali bride in a rich red Benarasi sari paired with ornate gold jewellery, a nath, shakha-pola, and a classic mukut.
+
+Siddhartha complements her in an ivory ensemble with embroidered detailing and floral garlands as the two sit beside the sacred homa fire and take part in classic wedding customs.Several frames highlight the warmth and playfulness of the occasion — ranging from solemn ritual moments and sindoor being applied along her hairline to the couple laughing together, holding hands, and raising their arms in celebration.
+
+Another set of shots shows Siddhartha holding up the red bridal veil over Mimi as they share broad smiles for the camera.The wedding photographs arrive roughly a week after the couple entered a new chapter together, building on the excitement around their marriage among fans and peers across the Bengali film industry.
+
+Over the years, Mimi has established herself as a prominent actor in Bengali cinema alongside a public career that has kept her firmly in the spotlight.Mimi Chakraborty is a well-known name in Bengali entertainment. She rose to prominence with the television show Gaaner Oparey before making her mark in Bengali cinema.
+
+She went on to feature in several films and became a familiar face in the industry.Apart from acting, Mimi also ventured into politics. She contested the 2019 Lok Sabha elections as a Trinamool Congress candidate and won from the Jadavpur constituency in West Bengal. She resigned as an MP in February 2024.Apart from her film career and political stint, Mimi is also known for her public appearances at cultural events.
+
+She was once seen attending Durga Puja celebrations in Kolkata while performing Dhunuchi naach.- EndsRead more |  Mimi Chakraborty alleges harassment at live event, organiser denies claimsMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/movies/regional-cinema/story/bengali-actor-mimi-chakraborty-shares-dreamy-wedding-pics-a-week-after-marriage-3054870-2026-12-05)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to India Today.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Bengali actor Mimi Chakraborty shares dreamy wedding pics with husband Siddhartha - India Today.`,
+    primary_source: `India Today`,
+  },
+  {
+    id: 661,
+    title: `Eetha vs Maatrubhumi Box Office Collection Day 1: सलमान खान- श्रद्धा कपूर के बीच कांटे की टक्कर, मातृभूमि और ईठा में कौन किसपर भारी? - AajTak`,
+    slug: `eetha-vs-maatrubhumi-box-office-collection-day-1-aajtak-2026`,
+    original_title: `Eetha vs Maatrubhumi Box Office Collection Day 1: सलमान खान- श्रद्धा कपूर के बीच कांटे की टक्कर, मातृभूमि और ईठा में कौन किसपर भारी? - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:39Z`,
+    updated_at: `2026-12-05T22:26:39Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/eetha-vs-maatrubhumi-box-office-collection-day-1-shraddha-kapoor-salman-khan-akshara-singh-movie-tmovf-dskc-2714564-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1374985b138-eetha-vs-maatrubhumi-shraddha-leads-clash-with-salman-051903175.jpg`,
+    image_alt: `Eetha vs Maatrubhumi Box Office Collection Day 1: सलमान खान- श्रद्धा कपूर के बीच कांटे की टक्कर, मातृभूमि और ईठा में कौन किसपर भारी? - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Eetha VS Maatrubhumi: एक तरफ लावणी कलाकारों की जमीनी सच्चाई और घुंघरुओं की खनक लेकर श्रद्धा कपूर की &#039;ईठा&#039; (Eetha) पर्दे पर उतरी, तो दूसरी ओर सलमान खान की &#039;मातृभूमि&#039; (Maatrubhumi) ने भी सिनेमाघरों में जोरदार दस्तक दी. दो `,
+    content: `Eetha VS Maatrubhumi: एक तरफ लावणी कलाकारों की जमीनी सच्चाई और घुंघरुओं की खनक लेकर श्रद्धा कपूर की &#039;ईठा&#039; (Eetha) पर्दे पर उतरी, तो दूसरी ओर सलमान खान की &#039;मातृभूमि&#039; (Maatrubhumi) ने भी सिनेमाघरों में जोरदार दस्तक दी. दो बड़े सितारों और अलग-अलग मिजाज वाली इन फिल्मों के बीच पहले ही दिन बॉक्स ऑफिस पर कांटे की टक्कर देखने को मिली है.
+
+दोनों ही फिल्मों को दर्शकों का प्यार मिला और पहले दिन की कमाई के आंकड़े बेहद दिलचस्प रहे हैं. और पढ़ें&#039;मातृभूमि&#039; के पहले दिन का कलेक्शनओपनिंग डे पर सलमान खान की &#039;मातृभूमि&#039; ने बॉक्स ऑफिस पर मजबूत शुरुआत की है. शुरुआती आंकड़ों के मुताबिक, फिल्म ने देशभर के 9,204 शोज में चलकर भारत में 6.75 करोड़ रुपये का नेट कलेक्शन किया है.
+
+वहीं, फिल्म की भारत में कुल ग्रॉस कमाई 8.00 करोड़ रुपये तक पहुंच गई है. पहले दिन &#039;मातृभूमि&#039; ने प्रति शो औसतन 7,334 रुपये जुटाए. हालांकि, फिल्म के ओवरसीज और वर्ल्डवाइड कलेक्शन के आंकड़े अभी सामने नहीं आए हैं.&#039;ईठा&#039; ने भी की ठोस शुरुआतदूसरी ओर, श्रद्धा कपूर की फिल्म &#039;ईठा&#039; ने भी बड़े मुकाबले के बीच अपनी मजबूत मौजूदगी दर्ज कराई है.
+
+सैकनिल्क की रिपोर्ट के अनुसार, &#039;ईठा&#039; ने पहले दिन भारत में 6.15 करोड़ रुपये की नेट कमाई की है, जबकि इसका ग्रॉस कलेक्शन 7.25 करोड़ रुपये रहा. देश भर के 8,727 शोज में दिखाई गई इस फिल्म ने प्रति शो औसतन 7,047 रुपये कमाए. पहले दिन सिनेमाघरों में इसकी कुल ऑक्यूपेंसी 16 प्रतिशत रही.
+
+&#039;ईठा&#039; के भी विदेश और वर्ल्डवाइड आंकड़े फिलहाल सामने नहीं आए हैं. Advertisement        कौन किससे कितना आगे?पहले दिन की कमाई की तुलना करें तो सलमान खान की &#039;मातृभूमि&#039; बढ़त बनाने में कामयाब रही है, लेकिन श्रद्धा कपूर की &#039;ईठा&#039; भी ज्यादा पीछे नहीं है. दोनों फिल्मों के भारत के नेट कलेक्शन में महज 60 लाख रुपये का अंतर है.
+
+ग्रॉस कलेक्शन के मामले में &#039;मातृभूमि&#039; 75 लाख रुपये आगे रही, जबकि इसे &#039;ईठा&#039; के मुकाबले 477 शोज ज्यादा मिले. इसके बावजूद, अपनी संवेदनशील कहानी के दम पर &#039;ईठा&#039; ने बड़ी टक्कर के बीच शानदार पकड़ बनाए रखी है.दोनों फिल्मों की कहानी और स्टारकास्ट&#039;ईठा&#039; तमाशा और लावणी कलाकारों के जीवन और उनके संघर्ष पर आधारित एक वुमन सेंट्रिक फिल्म है.
+
+अपनी सरल और भावनात्मक कहानी से इसने दर्शकों का दिल जीता है. फिल्म में श्रद्धा कपूर के साथ रणदीप हुड्डा, सिद्धार्थ जाधव, मोहम्मद जीशान अय्यूब और अक्षय खरोदिया अहम भूमिकाओं में हैं. इसका निर्माण दिनेश विजान, करिश्मा शर्मा और लक्ष्मण उतेकर ने किया है.वहीं, अपूर्व लाखिया के निर्देशन में बनी &#039;मातृभूमि&#039; में सलमान खान के साथ चित्रांगदा सिंह लीड रोल में नजर आ रही हैं.
+
+इस फिल्म में जेन शॉ, अभिश्री सेन, अंकुर भाटिया, अभिलाष चौधरी, जेसन थाम, हीरा सोहल, दिवंगत अभिनेता प्रशांत तमांग और यशपाल शर्मा भी अहम किरदारों में हैं. Advertisement        पहले दिन के इस कड़े मुकाबले के बाद अब सबकी निगाहें पहले वीकेंड पर टिकी हैं, जहां दोनों फिल्मों से और बेहतर कमाई की उम्मीद है.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/eetha-vs-maatrubhumi-box-office-collection-day-1-shraddha-kapoor-salman-khan-akshara-singh-movie-tmovf-dskc-2714564-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Eetha vs Maatrubhumi Box Office Collection Day 1: सलमान खान- श्रद्धा कपूर के बीच कांटे की टक्कर, मातृभूमि और ईठा में कौन किसपर भारी? - AajTak`,
+    summary_hi: `Eetha VS Maatrubhumi: एक तरफ लावणी कलाकारों की जमीनी सच्चाई और घुंघरुओं की खनक लेकर श्रद्धा कपूर की &#039;ईठा&#039; (Eetha) पर्दे पर उतरी, तो दूसरी ओर सलमान खान की &#039;मातृभूमि&#039; (Maatrubhumi) ने भी सिनेमाघरों में जोरदार दस्तक दी. दो `,
+    content_hi: `Eetha VS Maatrubhumi: एक तरफ लावणी कलाकारों की जमीनी सच्चाई और घुंघरुओं की खनक लेकर श्रद्धा कपूर की &#039;ईठा&#039; (Eetha) पर्दे पर उतरी, तो दूसरी ओर सलमान खान की &#039;मातृभूमि&#039; (Maatrubhumi) ने भी सिनेमाघरों में जोरदार दस्तक दी. दो बड़े सितारों और अलग-अलग मिजाज वाली इन फिल्मों के बीच पहले ही दिन बॉक्स ऑफिस पर कांटे की टक्कर देखने को मिली है.
+
+दोनों ही फिल्मों को दर्शकों का प्यार मिला और पहले दिन की कमाई के आंकड़े बेहद दिलचस्प रहे हैं. और पढ़ें&#039;मातृभूमि&#039; के पहले दिन का कलेक्शनओपनिंग डे पर सलमान खान की &#039;मातृभूमि&#039; ने बॉक्स ऑफिस पर मजबूत शुरुआत की है. शुरुआती आंकड़ों के मुताबिक, फिल्म ने देशभर के 9,204 शोज में चलकर भारत में 6.75 करोड़ रुपये का नेट कलेक्शन किया है.
+
+वहीं, फिल्म की भारत में कुल ग्रॉस कमाई 8.00 करोड़ रुपये तक पहुंच गई है. पहले दिन &#039;मातृभूमि&#039; ने प्रति शो औसतन 7,334 रुपये जुटाए. हालांकि, फिल्म के ओवरसीज और वर्ल्डवाइड कलेक्शन के आंकड़े अभी सामने नहीं आए हैं.&#039;ईठा&#039; ने भी की ठोस शुरुआतदूसरी ओर, श्रद्धा कपूर की फिल्म &#039;ईठा&#039; ने भी बड़े मुकाबले के बीच अपनी मजबूत मौजूदगी दर्ज कराई है.
+
+सैकनिल्क की रिपोर्ट के अनुसार, &#039;ईठा&#039; ने पहले दिन भारत में 6.15 करोड़ रुपये की नेट कमाई की है, जबकि इसका ग्रॉस कलेक्शन 7.25 करोड़ रुपये रहा. देश भर के 8,727 शोज में दिखाई गई इस फिल्म ने प्रति शो औसतन 7,047 रुपये कमाए. पहले दिन सिनेमाघरों में इसकी कुल ऑक्यूपेंसी 16 प्रतिशत रही.
+
+&#039;ईठा&#039; के भी विदेश और वर्ल्डवाइड आंकड़े फिलहाल सामने नहीं आए हैं. Advertisement        कौन किससे कितना आगे?पहले दिन की कमाई की तुलना करें तो सलमान खान की &#039;मातृभूमि&#039; बढ़त बनाने में कामयाब रही है, लेकिन श्रद्धा कपूर की &#039;ईठा&#039; भी ज्यादा पीछे नहीं है. दोनों फिल्मों के भारत के नेट कलेक्शन में महज 60 लाख रुपये का अंतर है.
+
+ग्रॉस कलेक्शन के मामले में &#039;मातृभूमि&#039; 75 लाख रुपये आगे रही, जबकि इसे &#039;ईठा&#039; के मुकाबले 477 शोज ज्यादा मिले. इसके बावजूद, अपनी संवेदनशील कहानी के दम पर &#039;ईठा&#039; ने बड़ी टक्कर के बीच शानदार पकड़ बनाए रखी है.दोनों फिल्मों की कहानी और स्टारकास्ट&#039;ईठा&#039; तमाशा और लावणी कलाकारों के जीवन और उनके संघर्ष पर आधारित एक वुमन सेंट्रिक फिल्म है.
+
+अपनी सरल और भावनात्मक कहानी से इसने दर्शकों का दिल जीता है. फिल्म में श्रद्धा कपूर के साथ रणदीप हुड्डा, सिद्धार्थ जाधव, मोहम्मद जीशान अय्यूब और अक्षय खरोदिया अहम भूमिकाओं में हैं. इसका निर्माण दिनेश विजान, करिश्मा शर्मा और लक्ष्मण उतेकर ने किया है.वहीं, अपूर्व लाखिया के निर्देशन में बनी &#039;मातृभूमि&#039; में सलमान खान के साथ चित्रांगदा सिंह लीड रोल में नजर आ रही हैं.
+
+इस फिल्म में जेन शॉ, अभिश्री सेन, अंकुर भाटिया, अभिलाष चौधरी, जेसन थाम, हीरा सोहल, दिवंगत अभिनेता प्रशांत तमांग और यशपाल शर्मा भी अहम किरदारों में हैं. Advertisement        पहले दिन के इस कड़े मुकाबले के बाद अब सबकी निगाहें पहले वीकेंड पर टिकी हैं, जहां दोनों फिल्मों से और बेहतर कमाई की उम्मीद है.
+
+---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/eetha-vs-maatrubhumi-box-office-collection-day-1-shraddha-kapoor-salman-khan-akshara-singh-movie-tmovf-dskc-2714564-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Eetha vs Maatrubhumi Box Office Collection Day 1: सलमान खान- श्रद्धा कपूर के बीच कांटे की टक्कर, मातृभूमि और ईठा में कौन किसपर भारी? - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 662,
+    title: `Shashi Tharoor narrates Ramayana in new Discovery show: All you need to know - India Today`,
+    slug: `shashi-tharoor-narrates-ramayana-in-new-discovery-show-all-you-need-to-2026`,
+    original_title: `Shashi Tharoor narrates Ramayana in new Discovery show: All you need to know - India Today`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:45Z`,
+    updated_at: `2026-12-05T22:26:45Z`,
+    source_name: `India Today`,
+    source_url: `https://www.indiatoday.in/entertainment/ott/story/shashi-tharoor-narrates-ramayana-in-new-discovery-show-all-you-need-to-know-3052945-2026-12-03`,
+    source_courtesy: `Source: India Today`,
+    image_url: `/images/articles/shashi-tharoor-narrates-ramayana-in-new-discovery-show-all-you-need-to-2026.webp`,
+    image_alt: `Shashi Tharoor narrates Ramayana in new Discovery show: All you need to know - India Today`,
+    image_courtesy: `Image: India Today (External Source Attribution)`,
+    image_photographer: `India Today`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `The Ramayana has travelled far beyond India, taking on different forms and meanings as it found a home in cultures across Asia. Now, Congress MP Shashi Tharoor will take viewers through that journey in a new four-part docuseries for Discove`,
+    content: `The Ramayana has travelled far beyond India, taking on different forms and meanings as it found a home in cultures across Asia. Now, Congress MP Shashi Tharoor will take viewers through that journey in a new four-part docuseries for Discovery India. Titled Itihasa: Ramayana Beyond Borders with Shashi Tharoor, the series will explore how different countries have interpreted the epic and its central characters, often in ways that differ from the versions familiar to Indian audiences.The show marks Tharoor&#039;s first stint as the host of a Ramayana docuseries.
+
+It premieres on December 7 at 9 pm on Discovery and discovery+, with a new episode airing every week. Viewers will be able to watch it in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.Rather than sticking to one telling of the epic, the series looks at how Rama, Sita, Hanuman and Ravana have been reimagined across borders.
+
+Each of its four episodes focusses on one character, beginning with their familiar portrayals in India before tracing how their identities have evolved in other cultures. Take Rama, for instance. Revered in India for his sense of duty and righteous rule, he appears as Preah Ream, a compassionate Bodhisattva, in Cambodia.
+
+In Thailand, the character of Phra Ram reflects ideals of kingship. The same epic, then, carries different meanings depending on where it&#039;s being told.Sita&#039;s journey is just as interesting. While Indian retellings often remember her for her strength and perseverance, Indonesian interpretations portray her as a fearless warrior.
+
+In Cambodia, she&#039;s presented as a woman who takes charge of her own destiny.Hanuman, too, takes on different shades. Celebrated in India for his devotion and service to Rama, he appears in Thai traditions as a fearless general and resourceful hero. Ravana, meanwhile, isn&#039;t always seen through the lens of a villain.
+
+In Sri Lanka, he&#039;s viewed as a learned ruler, while Cambodian interpretations explore him as a tragic patriarch.Shashi Tharoor on taking on this journeyFor Tharoor, it&#039;s this ability of the Ramayana to travel, transform and find new meaning that makes the project worth exploring.&quot;What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures.
+
+Its journey is one of transformation, with different societies embracing its stories and making the epic their own,&quot; he said.He added that the series gave him an opportunity to explore these cultural interpretations and expressed hope that it would encourage audiences to rediscover the epic&#039;s global legacy.About Itihasa: Ramayana Beyond Borders with Shashi TharoorThe series also looks beyond the stories themselves.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, it brings together landscapes, ancient temple art and living traditions to show how the Ramayana has shaped cultural identities. Historians, scholars and cultural practitioners from India, Sri Lanka, Cambodia, Indonesia and the Philippines also share their insights into the epic&#039;s many interpretations.Itihasa: Ramayana Beyond Borders with Shashi Tharoor is the first title under Discovery&#039;s new Itihasa franchise, which will focus on culturally significant stories through factual storytelling.
+
+The launch will be supported by a multi-platform campaign across television, digital and social media, with Tharoor also leading online conversations around the show.The four-part series premieres on December 7 at 9 pm, bringing together different versions of an epic that has crossed generations, languages and borders without ever having just one way of being told.- EndsALSO READ |  Shashi Tharoor celebrates mother&#039;s 91st birthday with adorable family picturesMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/entertainment/ott/story/shashi-tharoor-narrates-ramayana-in-new-discovery-show-all-you-need-to-know-3052945-2026-12-03)`,
+    title_en: `Shashi Tharoor narrates Ramayana in new Discovery show: All you need to know - India Today`,
+    summary_en: `The Ramayana has travelled far beyond India, taking on different forms and meanings as it found a home in cultures across Asia. Now, Congress MP Shashi Tharoor will take viewers through that journey in a new four-part docuseries for Discove`,
+    content_en: `The Ramayana has travelled far beyond India, taking on different forms and meanings as it found a home in cultures across Asia. Now, Congress MP Shashi Tharoor will take viewers through that journey in a new four-part docuseries for Discovery India. Titled Itihasa: Ramayana Beyond Borders with Shashi Tharoor, the series will explore how different countries have interpreted the epic and its central characters, often in ways that differ from the versions familiar to Indian audiences.The show marks Tharoor&#039;s first stint as the host of a Ramayana docuseries.
+
+It premieres on December 7 at 9 pm on Discovery and discovery+, with a new episode airing every week. Viewers will be able to watch it in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.Rather than sticking to one telling of the epic, the series looks at how Rama, Sita, Hanuman and Ravana have been reimagined across borders.
+
+Each of its four episodes focusses on one character, beginning with their familiar portrayals in India before tracing how their identities have evolved in other cultures. Take Rama, for instance. Revered in India for his sense of duty and righteous rule, he appears as Preah Ream, a compassionate Bodhisattva, in Cambodia.
+
+In Thailand, the character of Phra Ram reflects ideals of kingship. The same epic, then, carries different meanings depending on where it&#039;s being told.Sita&#039;s journey is just as interesting. While Indian retellings often remember her for her strength and perseverance, Indonesian interpretations portray her as a fearless warrior.
+
+In Cambodia, she&#039;s presented as a woman who takes charge of her own destiny.Hanuman, too, takes on different shades. Celebrated in India for his devotion and service to Rama, he appears in Thai traditions as a fearless general and resourceful hero. Ravana, meanwhile, isn&#039;t always seen through the lens of a villain.
+
+In Sri Lanka, he&#039;s viewed as a learned ruler, while Cambodian interpretations explore him as a tragic patriarch.Shashi Tharoor on taking on this journeyFor Tharoor, it&#039;s this ability of the Ramayana to travel, transform and find new meaning that makes the project worth exploring.&quot;What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures.
+
+Its journey is one of transformation, with different societies embracing its stories and making the epic their own,&quot; he said.He added that the series gave him an opportunity to explore these cultural interpretations and expressed hope that it would encourage audiences to rediscover the epic&#039;s global legacy.About Itihasa: Ramayana Beyond Borders with Shashi TharoorThe series also looks beyond the stories themselves.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, it brings together landscapes, ancient temple art and living traditions to show how the Ramayana has shaped cultural identities. Historians, scholars and cultural practitioners from India, Sri Lanka, Cambodia, Indonesia and the Philippines also share their insights into the epic&#039;s many interpretations.Itihasa: Ramayana Beyond Borders with Shashi Tharoor is the first title under Discovery&#039;s new Itihasa franchise, which will focus on culturally significant stories through factual storytelling.
+
+The launch will be supported by a multi-platform campaign across television, digital and social media, with Tharoor also leading online conversations around the show.The four-part series premieres on December 7 at 9 pm, bringing together different versions of an epic that has crossed generations, languages and borders without ever having just one way of being told.- EndsALSO READ |  Shashi Tharoor celebrates mother&#039;s 91st birthday with adorable family picturesMust Watch
+
+---
+
+**Original Source:** [India Today](https://www.indiatoday.in/entertainment/ott/story/shashi-tharoor-narrates-ramayana-in-new-discovery-show-all-you-need-to-know-3052945-2026-12-03)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to India Today.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Shashi Tharoor narrates Ramayana in new Discovery show: All you need to know - India Today.`,
+    primary_source: `India Today`,
+  },
+  {
+    id: 663,
+    title: `Ramayana Box Office Collection Day 30: ईठा और मातृभूमि का असर, 30वें दिन रामायण की कमाई गिरी - AajTak`,
+    slug: `ramayana-box-office-collection-day-30-30-aajtak-2026`,
+    original_title: `Ramayana Box Office Collection Day 30: ईठा और मातृभूमि का असर, 30वें दिन रामायण की कमाई गिरी - AajTak`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-05T22:26:49Z`,
+    updated_at: `2026-12-05T22:26:49Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-day-30-ranbir-kapoor-yash-film-slowing-maatrubhumi-eetha-hit-screens-tmovg-dskc-2714556-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b136d2ddf9ef-ramayana-box-office-day-30-054724883.png`,
+    image_alt: `Ramayana Box Office Collection Day 30: ईठा और मातृभूमि का असर, 30वें दिन रामायण की कमाई गिरी - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Ramayana Box Office Collection Day 30: ईठा और मातृभूमि का असर, 30वें दिन रामायण की कमाई गिरी AajTak 30वें दिन Ramayana ने ग्लोबल बॉक्स ऑफिस पर किया कमाल, 'दंगल' का रिकॉर्ड तोड़ने से चंद कदम दूर रणबीर की फिल्म - ramayana worldwide box office`,
+    content: `### रणबीर कपूर की रामायण ने सिनेमाघरों में 30 दिन पूरे कर लिए हैं. हालांकि, मातृभूमि और ईठा की रिलीज़ के बाद फिल्म के कलेक्शन में गिरावट देखी गई है.
+
+बॉक्स ऑफिस पर 'रामायण: पार्ट 1' के लिए यह महीना काफी व्यस्त रहा है. दिवाली पर रिलीज़ होने के बाद से ही इस फिल्म ने शानदार कमाई की है और भारत में 1,000 करोड़ रुपये का आंकड़ा पार कर लिया है. हालांकि, अब सिनेमाघरों में इसके सफर में कुछ बदलाव देखने को मिल रहा है. दो नई फिल्मों, 'मातृभूमि' और 'ईथा' के बड़े पर्दे पर आने के बाद, 'रामायण' की कमाई में कुछ गिरावट आई है.
+
+ट्रेड वेबसाइट 'सैकनिल्क' (Sacnilk) के अनुसार, शुक्रवार (4 दिसंबर) को, यानी 30वें दिन, ' रामायण ' ने 3.20 करोड़ रुपये (नेट) की कमाई की. इसके साथ ही भारत में फिल्म का कुल कलेक्शन 1,057 करोड़ रुपये हो गया है. गुरुवार को फिल्म ने 4.50 करोड़ रुपये कमाए थे, वहीं गुरुवार को रामायण का ओवरसीज कलेक्शन 2 करोड़ रुपये रहा.
+
+फिल्म की शुरुआत काफी दमदार रही थी; पहले हफ्ते में इसने 564.60 करोड़ रुपये की कमाई की. दूसरे हफ्ते में फिल्म ने 299.15 करोड़ रुपये, तीसरे हफ्ते में 128.35 करोड़ रुपये और चौथे हफ्ते में 62.25 करोड़ रुपये कमाए.
+
+दुनिया भर के बॉक्स ऑफिस पर 'रामायण' ने 1,887 करोड़ रुपये से ज़्यादा की कमाई कर ली है. यह अब दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है. इसी बीच, सलमान खान की 'मातृभूमि' और श्रद्धा कपूर की ' ईठा ' भी सिनेमाघरों में रिलीज़ हो गई हैं. इन फिल्मों ने अपने पहले दिन क्रमशः 6.75 करोड़ रुपये और 6.15 करोड़ रुपये की कमाई की है.
+
+'रामायण' के बारे में 'रामायण' एक भव्य पौराणिक फिल्म है, जिसका निर्देशन नितेश तिवारी ने किया है. फिल्म वाल्मीकि द्वारा रचित प्राचीन हिंदू महाकाव्य 'रामायण' पर आधारित है. इसे दो पार्ट वाली फिल्म में कई कलाकार हैं, जिनमें रणबीर कपूर (राम के रूप में), साई पल्लवी (सीता) और यश (रावण) शामिल हैं.
+
+दोनों पार्ट को मिलाकर लगभग 4,000 करोड़ रुपये के बजट वाली 'रामायण', भारत और दुनिया भर में बनी अब तक की सबसे महंगी फिल्मों में से एक है. 'रामायण' का दूसरा पार्ट 2028 में रिलीज होने वाला है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-day-30-ranbir-kapoor-yash-film-slowing-maatrubhumi-eetha-hit-screens-tmovg-dskc-2714556-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Ramayana Box Office Collection Day 30: ईठा और मातृभूमि का असर, 30वें दिन रामायण की कमाई गिरी - AajTak`,
+    summary_hi: `Ramayana Box Office Collection Day 30: ईठा और मातृभूमि का असर, 30वें दिन रामायण की कमाई गिरी AajTak 30वें दिन Ramayana ने ग्लोबल बॉक्स ऑफिस पर किया कमाल, 'दंगल' का रिकॉर्ड तोड़ने से चंद कदम दूर रणबीर की फिल्म - ramayana worldwide box office`,
+    content_hi: `### रणबीर कपूर की रामायण ने सिनेमाघरों में 30 दिन पूरे कर लिए हैं. हालांकि, मातृभूमि और ईठा की रिलीज़ के बाद फिल्म के कलेक्शन में गिरावट देखी गई है.
+
+बॉक्स ऑफिस पर 'रामायण: पार्ट 1' के लिए यह महीना काफी व्यस्त रहा है. दिवाली पर रिलीज़ होने के बाद से ही इस फिल्म ने शानदार कमाई की है और भारत में 1,000 करोड़ रुपये का आंकड़ा पार कर लिया है. हालांकि, अब सिनेमाघरों में इसके सफर में कुछ बदलाव देखने को मिल रहा है. दो नई फिल्मों, 'मातृभूमि' और 'ईथा' के बड़े पर्दे पर आने के बाद, 'रामायण' की कमाई में कुछ गिरावट आई है.
+
+ट्रेड वेबसाइट 'सैकनिल्क' (Sacnilk) के अनुसार, शुक्रवार (4 दिसंबर) को, यानी 30वें दिन, ' रामायण ' ने 3.20 करोड़ रुपये (नेट) की कमाई की. इसके साथ ही भारत में फिल्म का कुल कलेक्शन 1,057 करोड़ रुपये हो गया है. गुरुवार को फिल्म ने 4.50 करोड़ रुपये कमाए थे, वहीं गुरुवार को रामायण का ओवरसीज कलेक्शन 2 करोड़ रुपये रहा.
+
+फिल्म की शुरुआत काफी दमदार रही थी; पहले हफ्ते में इसने 564.60 करोड़ रुपये की कमाई की. दूसरे हफ्ते में फिल्म ने 299.15 करोड़ रुपये, तीसरे हफ्ते में 128.35 करोड़ रुपये और चौथे हफ्ते में 62.25 करोड़ रुपये कमाए.
+
+दुनिया भर के बॉक्स ऑफिस पर 'रामायण' ने 1,887 करोड़ रुपये से ज़्यादा की कमाई कर ली है. यह अब दूसरी सबसे ज्यादा कमाई करने वाली भारतीय फिल्म बन गई है. इसी बीच, सलमान खान की 'मातृभूमि' और श्रद्धा कपूर की ' ईठा ' भी सिनेमाघरों में रिलीज़ हो गई हैं. इन फिल्मों ने अपने पहले दिन क्रमशः 6.75 करोड़ रुपये और 6.15 करोड़ रुपये की कमाई की है.
+
+'रामायण' के बारे में 'रामायण' एक भव्य पौराणिक फिल्म है, जिसका निर्देशन नितेश तिवारी ने किया है. फिल्म वाल्मीकि द्वारा रचित प्राचीन हिंदू महाकाव्य 'रामायण' पर आधारित है. इसे दो पार्ट वाली फिल्म में कई कलाकार हैं, जिनमें रणबीर कपूर (राम के रूप में), साई पल्लवी (सीता) और यश (रावण) शामिल हैं.
+
+दोनों पार्ट को मिलाकर लगभग 4,000 करोड़ रुपये के बजट वाली 'रामायण', भारत और दुनिया भर में बनी अब तक की सबसे महंगी फिल्मों में से एक है. 'रामायण' का दूसरा पार्ट 2028 में रिलीज होने वाला है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-day-30-ranbir-kapoor-yash-film-slowing-maatrubhumi-eetha-hit-screens-tmovg-dskc-2714556-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Ramayana Box Office Collection Day 30: ईठा और मातृभूमि का असर, 30वें दिन रामायण की कमाई गिरी - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+{
     id: 646,
     title: `Australia's selections for New Zealand make sense, but not all have done`,
     slug: `australias-selections-for-new-zealand-make-sense-but-not-all-have-2026`,
