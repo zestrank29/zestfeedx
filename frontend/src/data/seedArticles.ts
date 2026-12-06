@@ -66,7 +66,1695 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 700,
+    title: `Deflated Bangladesh desperate to get on the board`,
+    slug: `deflated-bangladesh-desperate-to-get-on-the-board-2026`,
+    original_title: `Deflated Bangladesh desperate to get on the board`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:57Z`,
+    updated_at: `2026-12-06T13:48:57Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Deflated Bangladesh desperate to get on the board`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep`,
+    content: `South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS)`,
+    title_en: `Deflated Bangladesh desperate to get on the board`,
+    summary_en: `South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep`,
+    content_en: `South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-south-africa-vs-bangladesh-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-06 19:18:57 IST`,
+    detected_at: `2026-12-06T13:48:56Z`,
+    verified_at: `2026-12-06T13:48:57Z`,
+    approved_at: `2026-12-06T13:48:57Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Deflated Bangladesh desperate to get on the board.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 701,
+    title: `BCB cancels nine Bangladesh players' NOCs for Super 90 League`,
+    slug: `bcb-cancels-nine-bangladesh-players-nocs-for-super-90-league-2026`,
+    original_title: `BCB cancels nine Bangladesh players' NOCs for Super 90 League`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:57Z`,
+    updated_at: `2026-12-06T13:48:57Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `BCB cancels nine Bangladesh players' NOCs for Super 90 League`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `"There is no use for our cricketers playing these tournaments. We have said that we will show zero-tolerance with such matters," BCB president Tamim said`,
+    content: `"There is no use for our cricketers playing these tournaments. We have said that we will show zero-tolerance with such matters," BCB president Tamim said
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS)`,
+    title_en: `BCB cancels nine Bangladesh players' NOCs for Super 90 League`,
+    summary_en: `"There is no use for our cricketers playing these tournaments. We have said that we will show zero-tolerance with such matters," BCB president Tamim said`,
+    content_en: `"There is no use for our cricketers playing these tournaments. We have said that we will show zero-tolerance with such matters," BCB president Tamim said
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565887.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-701`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-06 19:18:57 IST`,
+    detected_at: `2026-12-06T13:48:56Z`,
+    verified_at: `2026-12-06T13:48:57Z`,
+    approved_at: `2026-12-06T13:48:57Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding BCB cancels nine Bangladesh players' NOCs for Super 90 League.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 684,
+    title: `Ganjam’s son who put India on global medical research map - The Hans India`,
+    slug: `ganjams-son-who-put-india-on-global-medical-research-map-the-hans-indi-2026`,
+    original_title: `Ganjam’s son who put India on global medical research map - The Hans India`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:04Z`,
+    updated_at: `2026-12-06T13:48:04Z`,
+    source_name: `The Hans India`,
+    source_url: `https://www.thehansindia.com/amp/odisha/ganjams-son-who-put-india-on-global-medical-research-map-1148833`,
+    source_courtesy: `Source: The Hans India`,
+    image_url: `/images/articles/ganjams-son-who-put-india-on-global-medical-research-map-the-hans-indi-2026.webp`,
+    image_alt: `Ganjam’s son who put India on global medical research map - The Hans India`,
+    image_courtesy: `Image: The Hans India (External Source Attribution)`,
+    image_photographer: `The Hans India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `From the cultural soil of Brahmapur to the highest echelons of India’s medical research establishment, Dr Sriram Prasad Tripathy’s extraordinary journey stands as a matter of pride for Ganjam and Odisha. A distinguished medical scientist wh`,
+    content: `From the cultural soil of Brahmapur to the highest echelons of India’s medical research establishment, Dr Sriram Prasad Tripathy’s extraordinary journey stands as a matter of pride for Ganjam and Odisha. A distinguished medical scientist who played a pioneering role in shaping India’s fight against tuberculosis and HIV, he brought national and international recognition to his home state through his outstanding contributions to medical research and public health.
+
+His demise on November 29 at the age of 92 in Pune has brought to an end a remarkable chapter in India’s medical research history.The son of renowned Ayurvedic scholar and physician Kaviraj Ananta Tripathy Sharma, Dr Tripathy was born in Brahmapur on March 24, 1934. Carrying forward a family legacy of medical knowledge and intellectual excellence, he pursued modern medical education at SCB Medical College, Kataka, and went on to establish himself as an internationally respected medical scientist and administrator.
+
+His scientific career was closely associated with Tuberculosis Research Centre (TRC), now known as ICMR-NIRT, in Chennai, where he served as Director for more than two decades. His leadership and research contributions played a significant role in the development of short-course chemotherapy for tuberculosis, which brought a major change in the treatment of the disease and influenced tuberculosis control programmes across the world.
+
+He also played an important role in the early detection of HIV in India during the mid-1980s. Research and testing conducted under his supervision in Chennai helped establish the presence of the virus in the country and contributed to the foundation of India’s efforts to combat the emerging AIDS epidemic.
+
+Recognising his exceptional contribution to medical science, the government of India appointed him Director General of the Indian Council of Medical Research (ICMR) in October 1991. He served in the prestigious position until May 1994, strengthening the country’s medical research infrastructure and encouraging scientific investigation into major public health challenges.
+
+He also held an important position as Director of Research and Family Health at the World Health Organisation’s South-East Asia Regional Office.His achievements extended beyond scientific research to the development of healthcare institutions in Odisha. His contribution to bringing Brahmapur Ayurvedic College at Ankushpur under government control is particularly remembered by the people associated with the institution.
+
+In 1992, he hosted the then Odisha chief minister Biju Patnaik at his residence in Delhi and extended assistance during the latter’s eye surgery and recovery. During a subsequent interaction in 1993, Dr Tripathy reportedly urged Biju Patnaik to take steps to bring the Brahmapur Ayurvedic College under government control.
+
+His initiative is remembered as an important contribution to the institution’s development. Dr Tripathy maintained a deep emotional connection with his birthplace and its institutions. In 2003, he visited the Brahmapur Ayurvedic College for the last time to participate in its Silver Jubilee celebrations.
+
+Recalling his personal association with the eminent scientist, senior Ayurvedic physician Dr Sagar Ranjan Tripathy said he was fortunate to have met him on two occasions. He recalled personally welcoming Dr Sriram Tripathy at Bhubaneswar airport in 1993, following which the latter held discussions with Biju Patnaik at Naveen Niwas.
+
+Dr Sagar Tripathy also recalled that during his 2003 visit to Brahmapur, Dr Sriram Tripathy telephoned him the following morning and proposed the establishment of a foundation in memory of his father, Kaviraj Ananta Tripathy Sharma. He suggested that Dr Sagar Tripathy should serve as its secretary, while the Principal of the Ayurvedic College would head it as president.
+
+The proposal reflected his desire to preserve his father’s legacy and promote the institution’s activities on a larger scale. “His demise is not merely a loss to Odisha. The entire Indian medical community has lost an eminent mentor and guiding force,” Dr Sagar Tripathy observed.
+
+Describing his death as a major loss to the State, intellectuals and medical professionals in Brahmapur have expressed hope that the Odisha government will accord him a fitting tribute in recognition of his extraordinary achievements.
+
+---
+
+**Original Source:** [The Hans India](https://www.thehansindia.com/amp/odisha/ganjams-son-who-put-india-on-global-medical-research-map-1148833)`,
+    title_en: `Ganjam’s son who put India on global medical research map - The Hans India`,
+    summary_en: `From the cultural soil of Brahmapur to the highest echelons of India’s medical research establishment, Dr Sriram Prasad Tripathy’s extraordinary journey stands as a matter of pride for Ganjam and Odisha. A distinguished medical scientist wh`,
+    content_en: `From the cultural soil of Brahmapur to the highest echelons of India’s medical research establishment, Dr Sriram Prasad Tripathy’s extraordinary journey stands as a matter of pride for Ganjam and Odisha. A distinguished medical scientist who played a pioneering role in shaping India’s fight against tuberculosis and HIV, he brought national and international recognition to his home state through his outstanding contributions to medical research and public health.
+
+His demise on November 29 at the age of 92 in Pune has brought to an end a remarkable chapter in India’s medical research history.The son of renowned Ayurvedic scholar and physician Kaviraj Ananta Tripathy Sharma, Dr Tripathy was born in Brahmapur on March 24, 1934. Carrying forward a family legacy of medical knowledge and intellectual excellence, he pursued modern medical education at SCB Medical College, Kataka, and went on to establish himself as an internationally respected medical scientist and administrator.
+
+His scientific career was closely associated with Tuberculosis Research Centre (TRC), now known as ICMR-NIRT, in Chennai, where he served as Director for more than two decades. His leadership and research contributions played a significant role in the development of short-course chemotherapy for tuberculosis, which brought a major change in the treatment of the disease and influenced tuberculosis control programmes across the world.
+
+He also played an important role in the early detection of HIV in India during the mid-1980s. Research and testing conducted under his supervision in Chennai helped establish the presence of the virus in the country and contributed to the foundation of India’s efforts to combat the emerging AIDS epidemic.
+
+Recognising his exceptional contribution to medical science, the government of India appointed him Director General of the Indian Council of Medical Research (ICMR) in October 1991. He served in the prestigious position until May 1994, strengthening the country’s medical research infrastructure and encouraging scientific investigation into major public health challenges.
+
+He also held an important position as Director of Research and Family Health at the World Health Organisation’s South-East Asia Regional Office.His achievements extended beyond scientific research to the development of healthcare institutions in Odisha. His contribution to bringing Brahmapur Ayurvedic College at Ankushpur under government control is particularly remembered by the people associated with the institution.
+
+In 1992, he hosted the then Odisha chief minister Biju Patnaik at his residence in Delhi and extended assistance during the latter’s eye surgery and recovery. During a subsequent interaction in 1993, Dr Tripathy reportedly urged Biju Patnaik to take steps to bring the Brahmapur Ayurvedic College under government control.
+
+His initiative is remembered as an important contribution to the institution’s development. Dr Tripathy maintained a deep emotional connection with his birthplace and its institutions. In 2003, he visited the Brahmapur Ayurvedic College for the last time to participate in its Silver Jubilee celebrations.
+
+Recalling his personal association with the eminent scientist, senior Ayurvedic physician Dr Sagar Ranjan Tripathy said he was fortunate to have met him on two occasions. He recalled personally welcoming Dr Sriram Tripathy at Bhubaneswar airport in 1993, following which the latter held discussions with Biju Patnaik at Naveen Niwas.
+
+Dr Sagar Tripathy also recalled that during his 2003 visit to Brahmapur, Dr Sriram Tripathy telephoned him the following morning and proposed the establishment of a foundation in memory of his father, Kaviraj Ananta Tripathy Sharma. He suggested that Dr Sagar Tripathy should serve as its secretary, while the Principal of the Ayurvedic College would head it as president.
+
+The proposal reflected his desire to preserve his father’s legacy and promote the institution’s activities on a larger scale. “His demise is not merely a loss to Odisha. The entire Indian medical community has lost an eminent mentor and guiding force,” Dr Sagar Tripathy observed.
+
+Describing his death as a major loss to the State, intellectuals and medical professionals in Brahmapur have expressed hope that the Odisha government will accord him a fitting tribute in recognition of his extraordinary achievements.
+
+---
+
+**Original Source:** [The Hans India](https://www.thehansindia.com/amp/odisha/ganjams-son-who-put-india-on-global-medical-research-map-1148833)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hans India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Ganjam’s son who put India on global medical research map - The Hans India.`,
+    primary_source: `The Hans India`,
+  },
+  {
+    id: 685,
+    title: `Aaj Ki Taza Khabar: पढ़ें 06 दिसंबर 2026 की शाम की बड़ी खबरें और अन्य समाचार - AajTak`,
+    slug: `aaj-ki-taza-khabar-06-2026-aajtak-2026`,
+    original_title: `Aaj Ki Taza Khabar: पढ़ें 06 दिसंबर 2026 की शाम की बड़ी खबरें और अन्य समाचार - AajTak`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:10Z`,
+    updated_at: `2026-12-06T13:48:10Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/india/news/story/aaj-ki-taza-khabar-6-december-2026-evening-top-news-headlines-ntc-dskc-2715732-2026-12-06`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b154e516a89c-corona-virus-063700595.jpg`,
+    image_alt: `Aaj Ki Taza Khabar: पढ़ें 06 दिसंबर 2026 की शाम की बड़ी खबरें और अन्य समाचार - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Aaj Ki Taza Khabar: पढ़ें 06 दिसंबर 2026 की शाम की बड़ी खबरें और अन्य समाचार AajTak फिर बढ़ रहा कोरोना का खतरा, 18 देशों में फैला सब-वेरिएंट PJ.2.1, WHO ने क्या बताया? AajTak 7 दिन में PJ.2.1 के 3000 केस, WHO ने बताया कितनी तबाही मचाएगा पेरी`,
+    content: `### कोरोना वायरस का नया सब-वेरिएंट PJ.2.1 18 देशों में पाया गया है और WHO ने इसे निगरानी वाले वेरिएंट की श्रेणी में रखा है. यह वेरिएंट स्पाइक प्रोटीन में बदलाव के कारण तेजी से फैल रहा है.
+
+कोरोना वायरस के नए सब-वेरिएंट PJ.2.1 अब तक 18 देशों में पाया जा चुका है. वहीं, टीएमसी के संयुक्त राष्ट्रीय सचिव डेरेक ओ'ब्रायन ने साफ किया कि कीर्ति आजाद की पार्टी में वापसी नहीं होगी. इन खबरों के अलावा, बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने 6 दिसंबर को बांग्लादेश-भारत मैत्री दिवस के मौके पर भारत के लोगों और सरकार को बधाई दी है. पढ़ें रविवार शाम की बड़ी खबरें
+
+फिर बढ़ रहा कोरोना का खतरा, 18 देशों में फैला सब-वेरिएंट PJ.2.1, WHO ने क्या बताया?
+
+कोरोना वायरस के नए सब-वेरिएंट PJ.2.1 ने दुनिया के स्वास्थ्य विशेषज्ञों का ध्यान खींचा है. यह अब तक 18 देशों में पाया जा चुका है. WHO के शुरुआती आकलन के मुताबिक, इससे फिलहाल कोई गंभीर खतरा नहीं है. इसके बढ़ते मामलों को देखते हुए विश्व स्वास्थ्य संगठन ने अब इसको निगरानी वाले वेरिएंट की श्रेणी में रखा है.
+
+कल जम्मू-कश्मीर जाएंगे राहुल और प्रियंका गांधी, खीर भवानी मंदिर में करेंगे पूजा-अर्चना
+
+कांग्रेस नेता राहुल गांधी और प्रियंका गांधी वाड्रा सोमवार को जम्मू-कश्मीर के गांदरबल जिले में स्थित खीर भवानी मंदिर जाएंगे. राहुल गांधी और प्रियंका गांधी के इस दौरे को लेकर मंदिर परिसर में तैयारियां की जा रही हैं. दोनों नेताओं के मंदिर पहुंचने के दौरान सुरक्षा व्यवस्था भी कड़ी रहने की उम्मीद है.
+
+AIIMS में 2 हजार से ज्यादा रोबोटिक सर्जरी की गई, जल्द बनेगा नया OPD ब्लॉक
+
+AIIMS दिल्ली ने सर्जरी के क्षेत्र में महत्वपूर्ण उपलब्धियां हासिल की हैं. संस्थान में अब तक 2 हजार से ज्यादा रोबोटिक सर्जरी की जा चुकी हैं. इसके अलावा अस्पताल में पहली बार पैंक्रियाज ट्रांसप्लांट भी किया गया है. जल्द ही एम्स में नया ओपीडी ब्लॉक भी बनना शुरू हो जाएगा, जिससे मरीजों को काफी सुविधाएं मिलेंगी.
+
+क्रॉस-वोटिंग पर कीर्ति आजाद होंगे TMC से बाहर? पार्टी ने लोकसभा स्पीकर को भेजा नोटिस
+
+लोकसभा में बिल के पक्ष में वोट करने वाले टीएमसी सांसद कीर्ति आजाद के खिलाफ पार्टी के भीतर से ही सुर उठने लगे हैं. टीएमसी के संयुक्त राष्ट्रीय सचिव डेरेक ओ'ब्रायन ने साफ किया कि कीर्ति आजाद की पार्टी में वापसी नहीं होगी. उन्होंने साथ ही यह भी ऐलान किया कि आजाद की सदस्यता रद्द करने की मांग को लेकर स्पीकर को नोटिस भी भेजा जा चुका है.
+
+कश्मीर और हिमाचल के पहाड़ों पर सीजन की पहली बर्फबारी, 11 दिसंबर तक फिर बदलेगा मौसम; उत्तर भारत में बारिश के आसार
+
+जम्मू-कश्मीर और हिमाचल प्रदेश के कई ऊंचाई वाले इलाकों में सीजन की पहली बर्फबारी हुई है. गुलमर्ग, सोनमर्ग, पहलगाम और हिमाचल के छितकुल में बर्फ की सफेद चादर बिछ गई है. सक्रिय पश्चिमी विक्षोभ के कारण तापमान में गिरावट आई है. हिमाचल प्रदेश के किन्नौर जिले में स्थित चिटकुल में भी ताजा हिमपात हुआ है.
+
+बांग्लादेश-भारत मैत्री दिवस पर शेख हसीना ने दी बधाई, 1971 के मुक्ति संग्राम में भारत के सहयोग और बलिदान को किया याद
+
+बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने 6 दिसंबर को बांग्लादेश-भारत मैत्री दिवस के मौके पर भारत के लोगों और सरकार को बधाई दी. बांग्लादेश अवामी लीग की ओर से एक्स पर शेयर किए गए पोस्ट में शेख हसीना ने 1971 के मुक्ति संग्राम के दौरान भारत के समर्थन, सहयोग और बलिदान को दोनों देशों के इतिहास का अहम हिस्सा बताया.
+
+Tanushree Dutta Strict Legal Action: 'जंग लड़ने जा रही हूं', तुनश्री दत्ता ने दी वॉर्निंग, किया बड़ा ऐलान
+
+एक्ट्रेस तनुश्री दत्ता ने कहा है कि सालों से उनके खिलाफ बदनामी के अभियान चल रहे हैं और उनके करियर को नुकसान पहुंचाने की कोशिशें हो रही हैं. उन्होंने चेतावनी दी कि जो भी इसमें शामिल पाया गया, उस पर सख्त कानूनी कार्रवाई होगी. एक्ट्रेस ने ये भी कहा कि अब वो चुप नहीं रहेंगी. उन्होंने कहा कि वो अब आत्मनिर्भर बनने का सफर शुरू कर रही हैं.
+
+पाकिस्तान की खदान पर हमले के बाद कनाडा की कंपनी ने रोका काम, 8 लोगों की गई थी जान
+
+पाकिस्तान के बलूचिस्तान में खदान पर हमले के बाद कनाडा की कंपनी ने खनन का काम रोक दिया है. शुक्रवार को खनन परियोजना के कैंप पर बलूच विद्रोहियों ने हमला कर कर्मचारियों को बंधक बना लिया था. इसके बाद पाकिस्तानी सेना ने हमलावरों को मार गिराया और बंधकों को भी छुड़ा लिया, लेकिन इस हमले में 3 विदेशी कर्मचारियों समेत कुल 8 लोगों की मौत हो गई.
+
+भारतीय बाजार के दीवाने हुए ये निवेशक, खोला खजाना... सिर्फ 4 दिन में ₹12733Cr निवेश
+
+भारतीय शेयर बाजार में विदेशी निवेशकों का पैसे लगाने का सिलसिला दिसंबर की शुरुआत में भी जारी है. विदेशी पोर्टफोलियो निवेशकों ने दिसंबर में भारतीय शेयरों में अपनी खरीदारी जारी रखते हुए पहले चार कारोबारी दिनों में ही तगड़ा निवेश किया. नवंबर के महीने में बंपर इन्वेस्टमेंट के बाद 12,700 करोड़ रुपये से ज्यादा का निवेश आया है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/india/news/story/aaj-ki-taza-khabar-6-december-2026-evening-top-news-headlines-ntc-dskc-2715732-2026-12-06)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Aaj Ki Taza Khabar: पढ़ें 06 दिसंबर 2026 की शाम की बड़ी खबरें और अन्य समाचार - AajTak`,
+    summary_hi: `Aaj Ki Taza Khabar: पढ़ें 06 दिसंबर 2026 की शाम की बड़ी खबरें और अन्य समाचार AajTak फिर बढ़ रहा कोरोना का खतरा, 18 देशों में फैला सब-वेरिएंट PJ.2.1, WHO ने क्या बताया? AajTak 7 दिन में PJ.2.1 के 3000 केस, WHO ने बताया कितनी तबाही मचाएगा पेरी`,
+    content_hi: `### कोरोना वायरस का नया सब-वेरिएंट PJ.2.1 18 देशों में पाया गया है और WHO ने इसे निगरानी वाले वेरिएंट की श्रेणी में रखा है. यह वेरिएंट स्पाइक प्रोटीन में बदलाव के कारण तेजी से फैल रहा है.
+
+कोरोना वायरस के नए सब-वेरिएंट PJ.2.1 अब तक 18 देशों में पाया जा चुका है. वहीं, टीएमसी के संयुक्त राष्ट्रीय सचिव डेरेक ओ'ब्रायन ने साफ किया कि कीर्ति आजाद की पार्टी में वापसी नहीं होगी. इन खबरों के अलावा, बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने 6 दिसंबर को बांग्लादेश-भारत मैत्री दिवस के मौके पर भारत के लोगों और सरकार को बधाई दी है. पढ़ें रविवार शाम की बड़ी खबरें
+
+फिर बढ़ रहा कोरोना का खतरा, 18 देशों में फैला सब-वेरिएंट PJ.2.1, WHO ने क्या बताया?
+
+कोरोना वायरस के नए सब-वेरिएंट PJ.2.1 ने दुनिया के स्वास्थ्य विशेषज्ञों का ध्यान खींचा है. यह अब तक 18 देशों में पाया जा चुका है. WHO के शुरुआती आकलन के मुताबिक, इससे फिलहाल कोई गंभीर खतरा नहीं है. इसके बढ़ते मामलों को देखते हुए विश्व स्वास्थ्य संगठन ने अब इसको निगरानी वाले वेरिएंट की श्रेणी में रखा है.
+
+कल जम्मू-कश्मीर जाएंगे राहुल और प्रियंका गांधी, खीर भवानी मंदिर में करेंगे पूजा-अर्चना
+
+कांग्रेस नेता राहुल गांधी और प्रियंका गांधी वाड्रा सोमवार को जम्मू-कश्मीर के गांदरबल जिले में स्थित खीर भवानी मंदिर जाएंगे. राहुल गांधी और प्रियंका गांधी के इस दौरे को लेकर मंदिर परिसर में तैयारियां की जा रही हैं. दोनों नेताओं के मंदिर पहुंचने के दौरान सुरक्षा व्यवस्था भी कड़ी रहने की उम्मीद है.
+
+AIIMS में 2 हजार से ज्यादा रोबोटिक सर्जरी की गई, जल्द बनेगा नया OPD ब्लॉक
+
+AIIMS दिल्ली ने सर्जरी के क्षेत्र में महत्वपूर्ण उपलब्धियां हासिल की हैं. संस्थान में अब तक 2 हजार से ज्यादा रोबोटिक सर्जरी की जा चुकी हैं. इसके अलावा अस्पताल में पहली बार पैंक्रियाज ट्रांसप्लांट भी किया गया है. जल्द ही एम्स में नया ओपीडी ब्लॉक भी बनना शुरू हो जाएगा, जिससे मरीजों को काफी सुविधाएं मिलेंगी.
+
+क्रॉस-वोटिंग पर कीर्ति आजाद होंगे TMC से बाहर? पार्टी ने लोकसभा स्पीकर को भेजा नोटिस
+
+लोकसभा में बिल के पक्ष में वोट करने वाले टीएमसी सांसद कीर्ति आजाद के खिलाफ पार्टी के भीतर से ही सुर उठने लगे हैं. टीएमसी के संयुक्त राष्ट्रीय सचिव डेरेक ओ'ब्रायन ने साफ किया कि कीर्ति आजाद की पार्टी में वापसी नहीं होगी. उन्होंने साथ ही यह भी ऐलान किया कि आजाद की सदस्यता रद्द करने की मांग को लेकर स्पीकर को नोटिस भी भेजा जा चुका है.
+
+कश्मीर और हिमाचल के पहाड़ों पर सीजन की पहली बर्फबारी, 11 दिसंबर तक फिर बदलेगा मौसम; उत्तर भारत में बारिश के आसार
+
+जम्मू-कश्मीर और हिमाचल प्रदेश के कई ऊंचाई वाले इलाकों में सीजन की पहली बर्फबारी हुई है. गुलमर्ग, सोनमर्ग, पहलगाम और हिमाचल के छितकुल में बर्फ की सफेद चादर बिछ गई है. सक्रिय पश्चिमी विक्षोभ के कारण तापमान में गिरावट आई है. हिमाचल प्रदेश के किन्नौर जिले में स्थित चिटकुल में भी ताजा हिमपात हुआ है.
+
+बांग्लादेश-भारत मैत्री दिवस पर शेख हसीना ने दी बधाई, 1971 के मुक्ति संग्राम में भारत के सहयोग और बलिदान को किया याद
+
+बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने 6 दिसंबर को बांग्लादेश-भारत मैत्री दिवस के मौके पर भारत के लोगों और सरकार को बधाई दी. बांग्लादेश अवामी लीग की ओर से एक्स पर शेयर किए गए पोस्ट में शेख हसीना ने 1971 के मुक्ति संग्राम के दौरान भारत के समर्थन, सहयोग और बलिदान को दोनों देशों के इतिहास का अहम हिस्सा बताया.
+
+Tanushree Dutta Strict Legal Action: 'जंग लड़ने जा रही हूं', तुनश्री दत्ता ने दी वॉर्निंग, किया बड़ा ऐलान
+
+एक्ट्रेस तनुश्री दत्ता ने कहा है कि सालों से उनके खिलाफ बदनामी के अभियान चल रहे हैं और उनके करियर को नुकसान पहुंचाने की कोशिशें हो रही हैं. उन्होंने चेतावनी दी कि जो भी इसमें शामिल पाया गया, उस पर सख्त कानूनी कार्रवाई होगी. एक्ट्रेस ने ये भी कहा कि अब वो चुप नहीं रहेंगी. उन्होंने कहा कि वो अब आत्मनिर्भर बनने का सफर शुरू कर रही हैं.
+
+पाकिस्तान की खदान पर हमले के बाद कनाडा की कंपनी ने रोका काम, 8 लोगों की गई थी जान
+
+पाकिस्तान के बलूचिस्तान में खदान पर हमले के बाद कनाडा की कंपनी ने खनन का काम रोक दिया है. शुक्रवार को खनन परियोजना के कैंप पर बलूच विद्रोहियों ने हमला कर कर्मचारियों को बंधक बना लिया था. इसके बाद पाकिस्तानी सेना ने हमलावरों को मार गिराया और बंधकों को भी छुड़ा लिया, लेकिन इस हमले में 3 विदेशी कर्मचारियों समेत कुल 8 लोगों की मौत हो गई.
+
+भारतीय बाजार के दीवाने हुए ये निवेशक, खोला खजाना... सिर्फ 4 दिन में ₹12733Cr निवेश
+
+भारतीय शेयर बाजार में विदेशी निवेशकों का पैसे लगाने का सिलसिला दिसंबर की शुरुआत में भी जारी है. विदेशी पोर्टफोलियो निवेशकों ने दिसंबर में भारतीय शेयरों में अपनी खरीदारी जारी रखते हुए पहले चार कारोबारी दिनों में ही तगड़ा निवेश किया. नवंबर के महीने में बंपर इन्वेस्टमेंट के बाद 12,700 करोड़ रुपये से ज्यादा का निवेश आया है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/india/news/story/aaj-ki-taza-khabar-6-december-2026-evening-top-news-headlines-ntc-dskc-2715732-2026-12-06)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Aaj Ki Taza Khabar: पढ़ें 06 दिसंबर 2026 की शाम की बड़ी खबरें और अन्य समाचार - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 686,
+    title: `PM in Madurai LIVE: PM Modi participates in a public meeting; a four-foot-tall ‘vel’ is presented to him`,
+    slug: `pm-in-madurai-live-pm-modi-participates-in-a-public-meeting-a-four-foo-2026`,
+    original_title: `PM in Madurai LIVE: PM Modi participates in a public meeting; a four-foot-tall ‘vel’ is presented to him`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:10Z`,
+    updated_at: `2026-12-06T13:48:10Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/pm-in-madurai-live-pm-modi-participates-in-a-public-meeting-a-four-foo-2026.jpg`,
+    image_alt: `PM in Madurai LIVE: PM Modi participates in a public meeting; a four-foot-tall ‘vel’ is presented to him`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `You don’t have any Active Subscription.`,
+    content: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News December 6, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### PM Modi slams Congress, allies over Thirupparankundram issue; says they do not honour people's beliefs, culture, Constitution
+
+Updated - December 06, 2026 07:07 pm IST
+
+PM Narendra Modi at a public meeting at Madurai. Photo credit: X/@narendramodi
+
+Prime Minister Narendra Modi offers prayers at the famous Arulmigu Subramania Swamy temple at Thirupparankundram on Sunday (December 6, 2026), with his visit coming days after the Karthigai deepam was lit on the ‘Deepathoon’ at the shrine following a Supreme Court order.
+
+Police sources said that the Prime Minister would offer prayers only inside the temple and would not go atop the hillock where Karthigai Deepam is lit.
+
+After the darshan at the first Abode of Lord Murgan, the Prime Minister will address a public meeting to be held on a college ground in Thirupparankundram. Madurai has been placed under a high-alert , multi-tier security blanket ahead of Mr. Modi’s scheduled arrival.
+
+Prime Minister performs ‘deeparathana’ from a dais put up near a 16-pillar mandapam.
+
+No other government at Centre did as much to spread Tamil culture like NDA, we installed Sengol in Parliament, PM Modi said at the meeting in Madurai.
+
+“With support of Sengol’s blessings, historic Women’s Reservation Bill passed in Parliament,” he said.
+
+PM Modi hails Kashi Tamil Sangamam initiative, says lot of children in Varanasi now learn Tamil.
+
+Thirupparankundram is found in Sangam literature, said PM Modi in his speech at a public meeting. “The air around the hillock is reverberating with the chanting of ‘Arohara’, he said.
+
+BJP State president, Nainar Nagendran, and former Telangana Govenor, Tamilisai Soundararajan, are seated along with Mr. Modi on the dais.
+
+Modi honours the family members of Poornachandran, a resident of Madurai, who ended his life last year over the State Government’s failure to light the Karthigai deepam on the ‘deepathoon’ as directed by Madras High Court.
+
+Women cadres of the BJP are presenting a statue of Goddess Meenakshi to Mr. Modi.
+
+PM Modi is greeted by “Bharat Mata Ki Jai” and “Vetrivel Muruganukku Arogara” slogans by his partymen.
+
+“The spiritual splendour of Thirupparankundram and the boundless devotion of the Tamil people are a source of inspiration for the entire nation,” said PM Modi in his X post.
+
+A young girl named Diya welcomed the Prime Minister by singing Thiruppugazh hymns composed by Saint Arunagirinathar in praise of Lord Murugan of Thirupparankundram.
+
+After showering of flower petals, PM Modi returned to the airport and started to proceed by road to the Subramaniaswamy Temple to offer prayers. Meanwhile, as part of the security arrangements for the VVIP visit, the Madurai City Police have banned the flying of drones in and around Thirupparankundram.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece)`,
+    title_en: `PM in Madurai LIVE: PM Modi participates in a public meeting; a four-foot-tall ‘vel’ is presented to him`,
+    summary_en: `You don’t have any Active Subscription.`,
+    content_en: `You don’t have any Active Subscription.
+
+Account subscription benefits alongside Premium Stories, Editorials,
+              Opinions and more. Unlock these with Subscription
+
+Weather News December 6, 2026 e-Paper
+
+The View From India Looking at World Affairs from the Indian perspective.
+
+First Day First Show News and reviews from the world of cinema and streaming.
+
+Today's Cache Your download of the top 5 technology stories of the day.
+
+Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!
+
+Data Point Decoding the headlines with facts, figures, and numbers
+
+THEdge At the cutting edge of education and careers
+
+Health Matters Ramya Kannan writes to you on getting to good health, and staying there
+
+Gender Agenda Stories from beyond the binary.
+
+The Hindu On Books Books of the week, reviews, excerpts, new titles and features.
+
+### PM Modi slams Congress, allies over Thirupparankundram issue; says they do not honour people's beliefs, culture, Constitution
+
+Updated - December 06, 2026 07:07 pm IST
+
+PM Narendra Modi at a public meeting at Madurai. Photo credit: X/@narendramodi
+
+Prime Minister Narendra Modi offers prayers at the famous Arulmigu Subramania Swamy temple at Thirupparankundram on Sunday (December 6, 2026), with his visit coming days after the Karthigai deepam was lit on the ‘Deepathoon’ at the shrine following a Supreme Court order.
+
+Police sources said that the Prime Minister would offer prayers only inside the temple and would not go atop the hillock where Karthigai Deepam is lit.
+
+After the darshan at the first Abode of Lord Murgan, the Prime Minister will address a public meeting to be held on a college ground in Thirupparankundram. Madurai has been placed under a high-alert , multi-tier security blanket ahead of Mr. Modi’s scheduled arrival.
+
+Prime Minister performs ‘deeparathana’ from a dais put up near a 16-pillar mandapam.
+
+No other government at Centre did as much to spread Tamil culture like NDA, we installed Sengol in Parliament, PM Modi said at the meeting in Madurai.
+
+“With support of Sengol’s blessings, historic Women’s Reservation Bill passed in Parliament,” he said.
+
+PM Modi hails Kashi Tamil Sangamam initiative, says lot of children in Varanasi now learn Tamil.
+
+Thirupparankundram is found in Sangam literature, said PM Modi in his speech at a public meeting. “The air around the hillock is reverberating with the chanting of ‘Arohara’, he said.
+
+BJP State president, Nainar Nagendran, and former Telangana Govenor, Tamilisai Soundararajan, are seated along with Mr. Modi on the dais.
+
+Modi honours the family members of Poornachandran, a resident of Madurai, who ended his life last year over the State Government’s failure to light the Karthigai deepam on the ‘deepathoon’ as directed by Madras High Court.
+
+Women cadres of the BJP are presenting a statue of Goddess Meenakshi to Mr. Modi.
+
+PM Modi is greeted by “Bharat Mata Ki Jai” and “Vetrivel Muruganukku Arogara” slogans by his partymen.
+
+“The spiritual splendour of Thirupparankundram and the boundless devotion of the Tamil people are a source of inspiration for the entire nation,” said PM Modi in his X post.
+
+A young girl named Diya welcomed the Prime Minister by singing Thiruppugazh hymns composed by Saint Arunagirinathar in praise of Lord Murugan of Thirupparankundram.
+
+After showering of flower petals, PM Modi returned to the airport and started to proceed by road to the Subramaniaswamy Temple to offer prayers. Meanwhile, as part of the security arrangements for the VVIP visit, the Madurai City Police have banned the flying of drones in and around Thirupparankundram.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for PM in Madurai LIVE: PM Modi participates in a public meeting; a four-foot-tall ‘vel’ is presented to him.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 687,
+    title: `ईरानी सेना का दावा: होर्मुज़ स्ट्रेट में नियमों का उल्लंघन करने वाले एक तेल टैंकर में लगी आग`,
+    slug: `politics-breaking-report-22451-687-2026`,
+    original_title: `ईरानी सेना का दावा: होर्मुज़ स्ट्रेट में नियमों का उल्लंघन करने वाले एक तेल टैंकर में लगी आग`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:12Z`,
+    updated_at: `2026-12-06T13:48:12Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/live/c5y4jw2nm0gvt`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-22451-687-2026.png`,
+    image_alt: `ईरानी सेना का दावा: होर्मुज़ स्ट्रेट में नियमों का उल्लंघन करने वाले एक तेल टैंकर में लगी आग`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `ईरानी सेना का दावा: होर्मुज़ स्ट्रेट में नियमों का उल्लंघन करने वाले एक तेल टैंकर में लगी आग BBC LIVE: मदुरई पहुंचे पीएम मोदी, थोड़ी देर में करेंगे तिरुप्परनकुंड्रम में भगवान मुरुगन के दर्शन AajTak क्या दक्षिण भारत का अयोध्या बन सकता है मदु`,
+    content: `### 11 मिनट पहले तमिलनाडु: मदुरै में पीएम मोदी ने कांग्रेस और सहयोगियों पर साधा निशाना, क्या कहा
+
+प्रधानमंत्री नरेंद्र मोदी ने रविवार को तमिलनाडु के मदुरै में तिरुपरनकुंद्रम दीपम विवाद को लेकर कांग्रेस और उसके सहयोगी दलों पर निशाना साधा.
+
+उन्होंने आरोप लगाया कि कांग्रेस और उसके सहयोगियों ने धार्मिक भावनाओं को ठेस पहुंचाई है और तमिल संस्कृति के साथ-साथ संविधान का भी अपमान किया है.
+
+मदुरै में एक जनसभा को संबोधित करते हुए प्रधानमंत्री मोदी ने कहा कि कार्तिगई दीपम का दीप जलाने की परंपरा को बाधित करने की कोशिश करने वालों को कभी माफ़ नहीं किया जा सकता.
+
+उन्होंने कहा, "जिन लोगों ने राजनीतिक स्वार्थ के लिए इस परंपरा को बाधित करने की कोशिश की, उन्हें कभी माफ़ नहीं किया जा सकता. उन्होंने तमिल लोगों को डराया-धमकाया और बीजेपी के कई कार्यकर्ताओं और पदाधिकारियों को उनके घरों में नज़रबंद कर दिया गया."
+
+प्रधानमंत्री ने तमिलनाडु के लोगों से सवाल किया, "क्या किसी को अपने आराध्य देवता के सामने दीप जलाने के लिए अदालत जाना पड़ता है? क्या सिर्फ़ एक दीप जलाने के लिए इतनी मुश्किलें झेलनी पड़ती हैं?"
+
+उन्होंने कांग्रेस और उसके सहयोगी दलों पर भगवान मुरुगन का विरोध करने और संविधान के साथ-साथ सुप्रीम कोर्ट का अपमान करने का भी आरोप लगाया.
+
+मोदी ने कहा, "भगवान मुरुगन का विरोध करके कांग्रेस और उसके सहयोगियों ने दिखा दिया है कि उन्हें न तो भारत की आस्था पर विश्वास है, न तमिल संस्कृति पर और न ही भारत के संविधान पर. कांग्रेस के नेता दिल्ली में संविधान की बात करते हैं, लेकिन यहां खुलेआम उसी संविधान और सुप्रीम कोर्ट की अवमानना करते हैं."
+
+तिरुपरनकुंद्रम पहाड़ी पर हर साल होने वाले कार्तिगई दीपम समारोह में दीप जलाने की जगह को लेकर विवाद हुआ था.
+
+परंपरागत रूप से पहाड़ी की निचली ढलान पर स्थित उचिपिल्लैयार मंदिर के पास दीप जलाया जाता था. हालांकि, कुछ हिंदू संगठनों ने पहाड़ी की चोटी के पास स्थित दीपथून पत्थर के स्तंभ पर दीप जलाने की अनुमति मांगी थी.
+
+20 नवंबर को सुप्रीम कोर्ट ने अंतरिम आदेश देते हुए 24 नवंबर को एक बार के लिए दीपथून स्तंभ पर दीप जलाने की अनुमति दी थी.
+
+हालांकि, 24 नवंबर को दीप सिर्फ़ पारंपरिक उचिपिल्लैयार मंदिर वाली जगह पर जलाया गया. बाद में मदुरै के ज़िला कलेक्टर ने अदालत को बताया कि मंदिर के न्यासी बोर्ड ने पहाड़ी की चोटी पर दीप जलाने के लिए एक टीम को अधिकृत करने से इनकार कर दिया था.
+
+27 नवंबर को सुप्रीम कोर्ट ने अपने आदेश का कथित तौर पर पालन नहीं करने को लेकर राज्य प्रशासन को फटकार लगाई और अधिकारियों तथा पुलिसकर्मियों समेत 13 लोगों को अवमानना के नोटिस जारी किए.
+
+इसके अगले दिन यानी 28 नवंबर को सीआरपीएफ़ की सुरक्षा और न्यायिक निगरानी में सीमित संख्या में श्रद्धालुओं की मौजूदगी में दीपथून स्तंभ पर दीप जलाया गया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/c5y4jw2nm0gvt)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ईरानी सेना का दावा: होर्मुज़ स्ट्रेट में नियमों का उल्लंघन करने वाले एक तेल टैंकर में लगी आग`,
+    summary_hi: `ईरानी सेना का दावा: होर्मुज़ स्ट्रेट में नियमों का उल्लंघन करने वाले एक तेल टैंकर में लगी आग BBC LIVE: मदुरई पहुंचे पीएम मोदी, थोड़ी देर में करेंगे तिरुप्परनकुंड्रम में भगवान मुरुगन के दर्शन AajTak क्या दक्षिण भारत का अयोध्या बन सकता है मदु`,
+    content_hi: `### 11 मिनट पहले तमिलनाडु: मदुरै में पीएम मोदी ने कांग्रेस और सहयोगियों पर साधा निशाना, क्या कहा
+
+प्रधानमंत्री नरेंद्र मोदी ने रविवार को तमिलनाडु के मदुरै में तिरुपरनकुंद्रम दीपम विवाद को लेकर कांग्रेस और उसके सहयोगी दलों पर निशाना साधा.
+
+उन्होंने आरोप लगाया कि कांग्रेस और उसके सहयोगियों ने धार्मिक भावनाओं को ठेस पहुंचाई है और तमिल संस्कृति के साथ-साथ संविधान का भी अपमान किया है.
+
+मदुरै में एक जनसभा को संबोधित करते हुए प्रधानमंत्री मोदी ने कहा कि कार्तिगई दीपम का दीप जलाने की परंपरा को बाधित करने की कोशिश करने वालों को कभी माफ़ नहीं किया जा सकता.
+
+उन्होंने कहा, "जिन लोगों ने राजनीतिक स्वार्थ के लिए इस परंपरा को बाधित करने की कोशिश की, उन्हें कभी माफ़ नहीं किया जा सकता. उन्होंने तमिल लोगों को डराया-धमकाया और बीजेपी के कई कार्यकर्ताओं और पदाधिकारियों को उनके घरों में नज़रबंद कर दिया गया."
+
+प्रधानमंत्री ने तमिलनाडु के लोगों से सवाल किया, "क्या किसी को अपने आराध्य देवता के सामने दीप जलाने के लिए अदालत जाना पड़ता है? क्या सिर्फ़ एक दीप जलाने के लिए इतनी मुश्किलें झेलनी पड़ती हैं?"
+
+उन्होंने कांग्रेस और उसके सहयोगी दलों पर भगवान मुरुगन का विरोध करने और संविधान के साथ-साथ सुप्रीम कोर्ट का अपमान करने का भी आरोप लगाया.
+
+मोदी ने कहा, "भगवान मुरुगन का विरोध करके कांग्रेस और उसके सहयोगियों ने दिखा दिया है कि उन्हें न तो भारत की आस्था पर विश्वास है, न तमिल संस्कृति पर और न ही भारत के संविधान पर. कांग्रेस के नेता दिल्ली में संविधान की बात करते हैं, लेकिन यहां खुलेआम उसी संविधान और सुप्रीम कोर्ट की अवमानना करते हैं."
+
+तिरुपरनकुंद्रम पहाड़ी पर हर साल होने वाले कार्तिगई दीपम समारोह में दीप जलाने की जगह को लेकर विवाद हुआ था.
+
+परंपरागत रूप से पहाड़ी की निचली ढलान पर स्थित उचिपिल्लैयार मंदिर के पास दीप जलाया जाता था. हालांकि, कुछ हिंदू संगठनों ने पहाड़ी की चोटी के पास स्थित दीपथून पत्थर के स्तंभ पर दीप जलाने की अनुमति मांगी थी.
+
+20 नवंबर को सुप्रीम कोर्ट ने अंतरिम आदेश देते हुए 24 नवंबर को एक बार के लिए दीपथून स्तंभ पर दीप जलाने की अनुमति दी थी.
+
+हालांकि, 24 नवंबर को दीप सिर्फ़ पारंपरिक उचिपिल्लैयार मंदिर वाली जगह पर जलाया गया. बाद में मदुरै के ज़िला कलेक्टर ने अदालत को बताया कि मंदिर के न्यासी बोर्ड ने पहाड़ी की चोटी पर दीप जलाने के लिए एक टीम को अधिकृत करने से इनकार कर दिया था.
+
+27 नवंबर को सुप्रीम कोर्ट ने अपने आदेश का कथित तौर पर पालन नहीं करने को लेकर राज्य प्रशासन को फटकार लगाई और अधिकारियों तथा पुलिसकर्मियों समेत 13 लोगों को अवमानना के नोटिस जारी किए.
+
+इसके अगले दिन यानी 28 नवंबर को सीआरपीएफ़ की सुरक्षा और न्यायिक निगरानी में सीमित संख्या में श्रद्धालुओं की मौजूदगी में दीपथून स्तंभ पर दीप जलाया गया.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/live/c5y4jw2nm0gvt)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ईरानी सेना का दावा: होर्मुज़ स्ट्रेट में नियमों का उल्लंघन करने वाले एक तेल टैंकर में लगी आग से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 688,
+    title: `Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concern`,
+    slug: `unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-2026`,
+    original_title: `Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concern`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:19Z`,
+    updated_at: `2026-12-06T13:48:19Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-2026.jpg`,
+    image_alt: `Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concern`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Unreleased artificial intelligence models developed by OpenAI and Anthropic have separately identified weaknesses in some of the complex mathematical problems used to protect information online, raising concerns about the security of digita`,
+    content: `Unreleased artificial intelligence models developed by OpenAI and Anthropic have separately identified weaknesses in some of the complex mathematical problems used to protect information online, raising concerns about the security of digital systems, the companies said on Saturday.The vulnerabilities were discovered in recent months while researchers were testing the companies' unreleased AI models.Both firms said they had reported their findings to the US government and were working with officials on how and when to disclose the information, according to a joint statement.The companies stressed that the findings “aren't an immediate threat to the public”.
+
+However, the discoveries have added to concerns about how advances in AI and computing could make existing encryption systems more vulnerable, potentially affecting online banking, private messages, hospital records and critical infrastructure.The companies did not disclose the methods used by their models to identify the weaknesses or the precise timeline of their discoveries.Anthropic said access to the findings had been restricted and security around its most capable models had been tightened, Reuters reported.How AI models found weaknesses in encryptionModern cryptography relies on mathematical problems that are extremely difficult to solve, making it possible to encrypt information and prevent unauthorised access.
+
+The process scrambles data so that it can only be read by someone with the correct decryption key.OpenAI and Anthropic said the weaknesses identified by their respective models existed in the underlying mathematics used by current cryptographic systems.The discoveries did not mean that the models had created a new way to break encryption, but showed that increasingly capable AI systems could help researchers identify vulnerabilities that had previously gone undetected.Anthropic also clarified that these findings were separate from another discovery by its AI models: a new theoretical method that could potentially be used to solve the mathematical problems underpinning encryption in the future.The companies said they were testing the cryptographic capabilities of their AI models before making them publicly available, allowing them to identify and address potential risks ahead of release.Both firms are also strengthening safeguards around their commercial and internal models to prevent them from being used to develop new attacks against widely used cryptographic systems.US authorities push for quantum-resistant encryptionThe findings come amid growing concern among cybersecurity agencies about the future threat posed by increasingly powerful quantum computers.Such computers could eventually solve certain mathematical problems much faster than conventional machines, potentially undermining encryption methods currently used to protect sensitive information.The US National Security Agency (NSA) has been urging organisations to prepare for this risk by moving towards post-quantum cryptography — encryption standards designed to withstand attacks from quantum computers.The agency has warned that US adversaries are already collecting encrypted information with the intention of decrypting it in the future.
+
+This has added urgency to efforts to upgrade existing security systems, even though authorities have said there is no immediate, widespread threat.American cybersecurity authorities and their British counterparts have set a target of moving to quantum-resistant encryption by the beginning of 2031.Earlier this week, OpenAI, Anthropic, Google and other major US technology companies issued a joint statement supporting the government's call for organisations to adopt the latest digital security standards.OpenAI and Anthropic said they were accelerating their own transition to the new systems.“Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier,” the companies said in their joint statement on Saturday.They also said they strongly supported accelerating the shift to post-quantum cryptography, adding that the new standards did not share the weaknesses identified by their models.Companies tighten safeguards around AI modelsThe two companies said they had taken steps to limit access to the findings and strengthen protections around their most capable AI models.They have also avoided publishing their methods and exact discovery timelines while working with the US government on responsible disclosure, Reuters reported.The developments highlight a growing challenge for cybersecurity authorities: while advanced AI systems can help identify weaknesses in digital infrastructure, they could also potentially be misused to develop ways to exploit them.OpenAI and Anthropic said their testing of unreleased models was intended to understand these capabilities before making the systems available, giving them time to address security concerns.The companies' findings are separate from the longer-term threat posed by quantum computers, but both developments have increased the focus on updating encryption systems before existing protections can be exploited.Money habits form by age 7.
+
+Is your child learning the right ones? Join the TOI Money Masterclass.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms)`,
+    title_en: `Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concern`,
+    summary_en: `Unreleased artificial intelligence models developed by OpenAI and Anthropic have separately identified weaknesses in some of the complex mathematical problems used to protect information online, raising concerns about the security of digita`,
+    content_en: `Unreleased artificial intelligence models developed by OpenAI and Anthropic have separately identified weaknesses in some of the complex mathematical problems used to protect information online, raising concerns about the security of digital systems, the companies said on Saturday.The vulnerabilities were discovered in recent months while researchers were testing the companies' unreleased AI models.Both firms said they had reported their findings to the US government and were working with officials on how and when to disclose the information, according to a joint statement.The companies stressed that the findings “aren't an immediate threat to the public”.
+
+However, the discoveries have added to concerns about how advances in AI and computing could make existing encryption systems more vulnerable, potentially affecting online banking, private messages, hospital records and critical infrastructure.The companies did not disclose the methods used by their models to identify the weaknesses or the precise timeline of their discoveries.Anthropic said access to the findings had been restricted and security around its most capable models had been tightened, Reuters reported.How AI models found weaknesses in encryptionModern cryptography relies on mathematical problems that are extremely difficult to solve, making it possible to encrypt information and prevent unauthorised access.
+
+The process scrambles data so that it can only be read by someone with the correct decryption key.OpenAI and Anthropic said the weaknesses identified by their respective models existed in the underlying mathematics used by current cryptographic systems.The discoveries did not mean that the models had created a new way to break encryption, but showed that increasingly capable AI systems could help researchers identify vulnerabilities that had previously gone undetected.Anthropic also clarified that these findings were separate from another discovery by its AI models: a new theoretical method that could potentially be used to solve the mathematical problems underpinning encryption in the future.The companies said they were testing the cryptographic capabilities of their AI models before making them publicly available, allowing them to identify and address potential risks ahead of release.Both firms are also strengthening safeguards around their commercial and internal models to prevent them from being used to develop new attacks against widely used cryptographic systems.US authorities push for quantum-resistant encryptionThe findings come amid growing concern among cybersecurity agencies about the future threat posed by increasingly powerful quantum computers.Such computers could eventually solve certain mathematical problems much faster than conventional machines, potentially undermining encryption methods currently used to protect sensitive information.The US National Security Agency (NSA) has been urging organisations to prepare for this risk by moving towards post-quantum cryptography — encryption standards designed to withstand attacks from quantum computers.The agency has warned that US adversaries are already collecting encrypted information with the intention of decrypting it in the future.
+
+This has added urgency to efforts to upgrade existing security systems, even though authorities have said there is no immediate, widespread threat.American cybersecurity authorities and their British counterparts have set a target of moving to quantum-resistant encryption by the beginning of 2031.Earlier this week, OpenAI, Anthropic, Google and other major US technology companies issued a joint statement supporting the government's call for organisations to adopt the latest digital security standards.OpenAI and Anthropic said they were accelerating their own transition to the new systems.“Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier,” the companies said in their joint statement on Saturday.They also said they strongly supported accelerating the shift to post-quantum cryptography, adding that the new standards did not share the weaknesses identified by their models.Companies tighten safeguards around AI modelsThe two companies said they had taken steps to limit access to the findings and strengthen protections around their most capable AI models.They have also avoided publishing their methods and exact discovery timelines while working with the US government on responsible disclosure, Reuters reported.The developments highlight a growing challenge for cybersecurity authorities: while advanced AI systems can help identify weaknesses in digital infrastructure, they could also potentially be misused to develop ways to exploit them.OpenAI and Anthropic said their testing of unreleased models was intended to understand these capabilities before making the systems available, giving them time to address security concerns.The companies' findings are separate from the longer-term threat posed by quantum computers, but both developments have increased the focus on updating encryption systems before existing protections can be exploited.Money habits form by age 7.
+
+Is your child learning the right ones? Join the TOI Money Masterclass.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concern.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 689,
+    title: `Upcoming IPO Next Week: अगले हफ्ते आ रहे हैं 13 नए आईपीओ, किसका GMP उड़ा रहा गर्दा? चेक करें - Jagran`,
+    slug: `upcoming-ipo-next-week-13-gmp-jagran-2026`,
+    original_title: `Upcoming IPO Next Week: अगले हफ्ते आ रहे हैं 13 नए आईपीओ, किसका GMP उड़ा रहा गर्दा? चेक करें - Jagran`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:21Z`,
+    updated_at: `2026-12-06T13:48:21Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/business/share-market-13-upcoming-ipos-next-week-mainboard-and-sme-listings-check-gmp-of-all-these-40459478.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/upcoming-ipo-next-week-13-gmp-jagran-2026.webp`,
+    image_alt: `Upcoming IPO Next Week: अगले हफ्ते आ रहे हैं 13 नए आईपीओ, किसका GMP उड़ा रहा गर्दा? चेक करें - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `अगले हफ्ते शेयर बाजार में 13 नए आईपीओ आने वाले हैं, जिनमें 7 मेनबोर्ड और 6 एसएमई कैटेगरी के होंगे। इनमें क्लाउड इंटीरियर्स, योगीराज पावरटेक और गुजरात विक्ट्री फोर्जिंग जैसी कई कंपनियां शामिल हैं।`,
+    content: `अगले हफ्ते शेयर बाजार में 13 नए आईपीओ आने वाले हैं, जिनमें 7 मेनबोर्ड और 6 एसएमई कैटेगरी के होंगे। इनमें क्लाउड इंटीरियर्स, योगीराज पावरटेक और गुजरात विक्ट्री फोर्जिंग जैसी कई कंपनियां शामिल हैं।
+
+अगले हफ्ते आएंगे 13 नए आईपीओ (AI फोटो)
+
+अगले हफ्ते 13 नए आईपीओ बाजार में दस्तक देने वाले हैं
+
+इनमें 7 मेनबोर्ड और 6 एसएमई कैटेगरी के आईपीओ शामिल हैं
+
+क्लाउड इंटीरियर्स, योगीराज पावरटेक सहित कई कंपनियां ला रही हैं आईपीओ
+
+बिजनेस डेस्क, नई दिल्ली। अगले हफ्ते 13 नए आईपीओ (Upcoming IPO Next Week) आने वाले हैं। इनमें से 7 मेनबोर्ड के होंगे, जबकि 6 आईपीओ एसएमई कैटेगरी के होंगे। जो कंपनियां आईपीओ ला रही हैं, उनमें क्लाउड इंटीरियर्स, योगीराज पावरटेक, गुजरात विक्ट्री फोर्जिंग, श्रेयस फैबटेक, मेहता हाईटेक इंडस्ट्रीज, मदर एग्री फूड, माइलस्टोन गियर्स, आदित्य क्रिएटिव ऑर्नामेंट्स, इनक्रेड होल्डिंग्स, सोबो फिल्म्स होल्डिंग्स, वेरिटास फाइनेंस, सोशल वर्थ टेक्नोलॉजीज और लालबाबा इंजीनियरिंग शामिल हैं। आइए जानते हैं इन सभी के आईपीओ की डिटेल और चेक करते हैं कि किसका जीएमपी सबसे अधिक है।
+
+ये भी पढ़ें - पिता की विरासत को बनाया साम्राज्य: कैसे सज्जन जिंदल ने एक छोटी यूनिट को बनाया स्टील की दुनिया का बादशाह? दिलचस्प कहानी
+
+"शेयर से जुड़े अपने सवाल आप हमें business@jagrannewmedia.com पर भेज सकते हैं।"
+
+(डिस्क्लेमर: यहां शेयर बाजार की जानकारी दी गयी है, निवेश की सलाह नहीं। जागरण बिजनेस निवेश की सलाह नहीं दे रहा है। स्टॉक मार्केट में निवेश बाजार जोखिमों के अधीन है, इसलिए निवेश करने से पहले किसी सर्टिफाइड इन्वेस्टमेंट एडवाइजर से परामर्श जरूर करें।)
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/business/share-market-13-upcoming-ipos-next-week-mainboard-and-sme-listings-check-gmp-of-all-these-40459478.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Upcoming IPO Next Week: अगले हफ्ते आ रहे हैं 13 नए आईपीओ, किसका GMP उड़ा रहा गर्दा? चेक करें - Jagran`,
+    summary_hi: `अगले हफ्ते शेयर बाजार में 13 नए आईपीओ आने वाले हैं, जिनमें 7 मेनबोर्ड और 6 एसएमई कैटेगरी के होंगे। इनमें क्लाउड इंटीरियर्स, योगीराज पावरटेक और गुजरात विक्ट्री फोर्जिंग जैसी कई कंपनियां शामिल हैं।`,
+    content_hi: `अगले हफ्ते शेयर बाजार में 13 नए आईपीओ आने वाले हैं, जिनमें 7 मेनबोर्ड और 6 एसएमई कैटेगरी के होंगे। इनमें क्लाउड इंटीरियर्स, योगीराज पावरटेक और गुजरात विक्ट्री फोर्जिंग जैसी कई कंपनियां शामिल हैं।
+
+अगले हफ्ते आएंगे 13 नए आईपीओ (AI फोटो)
+
+अगले हफ्ते 13 नए आईपीओ बाजार में दस्तक देने वाले हैं
+
+इनमें 7 मेनबोर्ड और 6 एसएमई कैटेगरी के आईपीओ शामिल हैं
+
+क्लाउड इंटीरियर्स, योगीराज पावरटेक सहित कई कंपनियां ला रही हैं आईपीओ
+
+बिजनेस डेस्क, नई दिल्ली। अगले हफ्ते 13 नए आईपीओ (Upcoming IPO Next Week) आने वाले हैं। इनमें से 7 मेनबोर्ड के होंगे, जबकि 6 आईपीओ एसएमई कैटेगरी के होंगे। जो कंपनियां आईपीओ ला रही हैं, उनमें क्लाउड इंटीरियर्स, योगीराज पावरटेक, गुजरात विक्ट्री फोर्जिंग, श्रेयस फैबटेक, मेहता हाईटेक इंडस्ट्रीज, मदर एग्री फूड, माइलस्टोन गियर्स, आदित्य क्रिएटिव ऑर्नामेंट्स, इनक्रेड होल्डिंग्स, सोबो फिल्म्स होल्डिंग्स, वेरिटास फाइनेंस, सोशल वर्थ टेक्नोलॉजीज और लालबाबा इंजीनियरिंग शामिल हैं। आइए जानते हैं इन सभी के आईपीओ की डिटेल और चेक करते हैं कि किसका जीएमपी सबसे अधिक है।
+
+ये भी पढ़ें - पिता की विरासत को बनाया साम्राज्य: कैसे सज्जन जिंदल ने एक छोटी यूनिट को बनाया स्टील की दुनिया का बादशाह? दिलचस्प कहानी
+
+"शेयर से जुड़े अपने सवाल आप हमें business@jagrannewmedia.com पर भेज सकते हैं।"
+
+(डिस्क्लेमर: यहां शेयर बाजार की जानकारी दी गयी है, निवेश की सलाह नहीं। जागरण बिजनेस निवेश की सलाह नहीं दे रहा है। स्टॉक मार्केट में निवेश बाजार जोखिमों के अधीन है, इसलिए निवेश करने से पहले किसी सर्टिफाइड इन्वेस्टमेंट एडवाइजर से परामर्श जरूर करें।)
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/business/share-market-13-upcoming-ipos-next-week-mainboard-and-sme-listings-check-gmp-of-all-these-40459478.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Upcoming IPO Next Week: अगले हफ्ते आ रहे हैं 13 नए आईपीओ, किसका GMP उड़ा रहा गर्दा? चेक करें - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 690,
+    title: `Xiaomi 18 Pro Could Arrive Soon, Colour Variants Teased Ahead Of Launch; Check Expected India Price - Mashable India`,
+    slug: `xiaomi-18-pro-could-arrive-soon-colour-variants-teased-ahead-of-launch-2026`,
+    original_title: `Xiaomi 18 Pro Could Arrive Soon, Colour Variants Teased Ahead Of Launch; Check Expected India Price - Mashable India`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:24Z`,
+    updated_at: `2026-12-06T13:48:24Z`,
+    source_name: `Mashable India`,
+    source_url: `https://in.mashable.com/tech/116943/xiaomi-18-pro-could-arrive-soon-colour-variants-teased-ahead-of-launch-check-expected-india-price`,
+    source_courtesy: `Source: Mashable India`,
+    image_url: `/images/articles/xiaomi-18-pro-could-arrive-soon-colour-variants-teased-ahead-of-launch-2026.jpg`,
+    image_alt: `Xiaomi 18 Pro Could Arrive Soon, Colour Variants Teased Ahead Of Launch; Check Expected India Price - Mashable India`,
+    image_courtesy: `Image: Mashable India (External Source Attribution)`,
+    image_photographer: `Mashable India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Xiaomi has teased the launch of its Xiaomi 18 Pro in India, revealing a sneak peek of two colour options for the device, ahead of its slated launch in 2027. The company has showcased the Velvet Red and Cosmic Blue finishes and it looks like`,
+    content: `Xiaomi has teased the launch of its Xiaomi 18 Pro in India, revealing a sneak peek of two colour options for the device, ahead of its slated launch in 2027. The company has showcased the Velvet Red and Cosmic Blue finishes and it looks like both these might be offered in the Indian market. More information about the smartphone should be known in the coming months.
+
+The Xiaomi 18 Pro may also launch with a more premium Pro Max variant in India. However, Xiaomi has not confirmed the launch of either variant or disclosed their full specs. Xiaomi launched the 18 Pro series in China last September.
+
+You've been waiting. #Xiaomi18Pro coming 2027. https://t.co/0x9JDGa7Ce
+
+### Xiaomi 18 Pro Colour Options Revealed Ahead Of India Launch
+
+Teaser image of Xiaomi 18 Pro's Colors of the Year, Velvet Red & Cosmic Blue, has been shared by Xiaomi India on X this Friday, along with the hashtag #Xiaomi18Pro & the caption "Coming 2027", hinting at the expected launch of the smartphone in India next year.
+
+While Xiaomi has not officially announced whether the two color options would be available in all variants, it is expected that both Velvet Red and Cosmic Blue could be part of the Indian Xiaomi 18 Pro lineups.
+
+The recent reveal comes after a previously revealed teaser image of the design of the smartphone for India. As per the images, the Xiaomi 18 Pro has a flat back design with a horizontally placed camera island. Additionally, there is also a secondary display integrated within the camera module.
+
+As per the camera configuration, the smartphone is expected to come with three rear cameras that have Leica tuning, with LED flash. Other elements seen in the design include the metal frame with power and volume buttons located on the right side.
+
+### Xiaomi 18 Pro India Launch Timeline And Expected Price
+
+The smartphone brand confirmed in December that their Xiaomi 18 Pro series will be available in India in the year 2027. This phone series consists of two types, that include the standard Xiaomi 18 Pro and the Xiaomi 18 Pro Max. These phones will be reintroduced to the Indian market after a period of more than three years since the previous phones in the series.
+
+The last device from this series to hit the Indian market was the Xiaomi 13 Pro, launched in March 2023.
+
+With regard to the cost of these devices, it was leaked previously that the Xiaomi 18 Pro would have a price range of between Rs. 1.6 lakh to Rs. 1.7 lakh. However, this cost has been estimated to cover the import charges. Notably, the leak has failed to indicate the RAM and storage configuration of the device.
+
+Xiaomi has not released any information regarding the pricing, specifications, and availability of the new phones in India.
+
+Also See: Apple Music Users Can Now Sing Along, Record Videos and Share Performances With Selfie Sing
+
+---
+
+**Original Source:** [Mashable India](https://in.mashable.com/tech/116943/xiaomi-18-pro-could-arrive-soon-colour-variants-teased-ahead-of-launch-check-expected-india-price)`,
+    title_en: `Xiaomi 18 Pro Could Arrive Soon, Colour Variants Teased Ahead Of Launch; Check Expected India Price - Mashable India`,
+    summary_en: `Xiaomi has teased the launch of its Xiaomi 18 Pro in India, revealing a sneak peek of two colour options for the device, ahead of its slated launch in 2027. The company has showcased the Velvet Red and Cosmic Blue finishes and it looks like`,
+    content_en: `Xiaomi has teased the launch of its Xiaomi 18 Pro in India, revealing a sneak peek of two colour options for the device, ahead of its slated launch in 2027. The company has showcased the Velvet Red and Cosmic Blue finishes and it looks like both these might be offered in the Indian market. More information about the smartphone should be known in the coming months.
+
+The Xiaomi 18 Pro may also launch with a more premium Pro Max variant in India. However, Xiaomi has not confirmed the launch of either variant or disclosed their full specs. Xiaomi launched the 18 Pro series in China last September.
+
+You've been waiting. #Xiaomi18Pro coming 2027. https://t.co/0x9JDGa7Ce
+
+### Xiaomi 18 Pro Colour Options Revealed Ahead Of India Launch
+
+Teaser image of Xiaomi 18 Pro's Colors of the Year, Velvet Red & Cosmic Blue, has been shared by Xiaomi India on X this Friday, along with the hashtag #Xiaomi18Pro & the caption "Coming 2027", hinting at the expected launch of the smartphone in India next year.
+
+While Xiaomi has not officially announced whether the two color options would be available in all variants, it is expected that both Velvet Red and Cosmic Blue could be part of the Indian Xiaomi 18 Pro lineups.
+
+The recent reveal comes after a previously revealed teaser image of the design of the smartphone for India. As per the images, the Xiaomi 18 Pro has a flat back design with a horizontally placed camera island. Additionally, there is also a secondary display integrated within the camera module.
+
+As per the camera configuration, the smartphone is expected to come with three rear cameras that have Leica tuning, with LED flash. Other elements seen in the design include the metal frame with power and volume buttons located on the right side.
+
+### Xiaomi 18 Pro India Launch Timeline And Expected Price
+
+The smartphone brand confirmed in December that their Xiaomi 18 Pro series will be available in India in the year 2027. This phone series consists of two types, that include the standard Xiaomi 18 Pro and the Xiaomi 18 Pro Max. These phones will be reintroduced to the Indian market after a period of more than three years since the previous phones in the series.
+
+The last device from this series to hit the Indian market was the Xiaomi 13 Pro, launched in March 2023.
+
+With regard to the cost of these devices, it was leaked previously that the Xiaomi 18 Pro would have a price range of between Rs. 1.6 lakh to Rs. 1.7 lakh. However, this cost has been estimated to cover the import charges. Notably, the leak has failed to indicate the RAM and storage configuration of the device.
+
+Xiaomi has not released any information regarding the pricing, specifications, and availability of the new phones in India.
+
+Also See: Apple Music Users Can Now Sing Along, Record Videos and Share Performances With Selfie Sing
+
+---
+
+**Original Source:** [Mashable India](https://in.mashable.com/tech/116943/xiaomi-18-pro-could-arrive-soon-colour-variants-teased-ahead-of-launch-check-expected-india-price)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Mashable India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Xiaomi 18 Pro Could Arrive Soon, Colour Variants Teased Ahead Of Launch; Check Expected India Price - Mashable India.`,
+    primary_source: `Mashable India`,
+  },
+  {
+    id: 691,
+    title: `एयरपोर्ट पर लैपटॉप की अलग जांच क्यों होती है, इसके पीछे है खास वजह! - AajTak`,
+    slug: `tech-breaking-report-35227-691-2026`,
+    original_title: `एयरपोर्ट पर लैपटॉप की अलग जांच क्यों होती है, इसके पीछे है खास वजह! - AajTak`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:25Z`,
+    updated_at: `2026-12-06T13:48:25Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/visualstories/technology/why-laptops-must-be-removed-at-airport-security-check-prym-288097-06-12-2026`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `/images/articles/tech-breaking-report-35227-691-2026.jpg`,
+    image_alt: `एयरपोर्ट पर लैपटॉप की अलग जांच क्यों होती है, इसके पीछे है खास वजह! - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `एयरपोर्ट पर सिक्योरिटी चेक के दौरान  बैग से लैपटॉप निकालने को कहा जाता है. कई बार लोग इसे बेवजह की परेशानी समझते हैं, लेकिन इसके पीछे एक खास वजह है.`,
+    content: `एयरपोर्ट पर सिक्योरिटी चेक के दौरान  बैग से लैपटॉप निकालने को कहा जाता है. कई बार लोग इसे बेवजह की परेशानी समझते हैं, लेकिन इसके पीछे एक खास वजह है.
+
+एयरपोर्ट पर लगे स्कैनर एक्स-रे की मदद से बैग के अंदर रखी चीजों की तस्वीर बनाते हैं. मशीन यह समझने की कोशिश करती है कि अंदर कौन-सा सामान है. वह किस मटेरियल से बना है.
+
+Dual-Energy X-ray मशीन दो तरह की एक्स-रे बीम भेजती है. एक कम ताकत वाली और दूसरी ज्यादा ताकत वाली.
+
+एक्स-रे स्क्रीन पर अलग-अलग मटेरियल अलग रंगों में दिखाई देते हैं. ऑरेंज रंग आमतौर पर प्लास्टिक जैसी चीजों को दिखाता है. ब्लू रंग मेटल को दिखाता है.
+
+एक्स-रे मशीन जब बैग को स्कैन करती है, तो आमतौर पर एक एंगल से उसकी तस्वीर बनती है. ऐसे में बैग में रखी चीजें एक-दूसरे के ऊपर दिखाई देती हैं.
+
+लैपटॉप सिर्फ प्लास्टिक का डिब्बा नहीं होता. इसमें लिथियम बैटरी, कॉपर से बना मदरबोर्ड और एल्युमिनियम की बॉडी जैसे कई हिस्से होते हैं. इनकी वजह से घनी परतें बन सकती हैं.
+
+जब लैपटॉप बैग में दूसरी चीजों के ऊपर रखा होता है, तो उसकी मोटी और घनी बनावट पीछे रखे सामान को ढक सकती है.
+
+लैपटॉप को बैग से निकालकर अलग ट्रे में रखने से उसकी जांच आसान हो जाती है. इससे सिक्योरिटी स्टाफ को बैग में रखे बाकी सामान को अलग-अलग देखने का मौका मिलता है.
+
+अब कुछ एयरपोर्ट पर नई CT स्कैनर तकनीक इस्तेमाल हो रही है. यह बैग की 3D तस्वीर बनाती है, जिससे सिक्योरिटी स्टाफ सामान को अलग-अलग एंगल से देख सकता है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/visualstories/technology/why-laptops-must-be-removed-at-airport-security-check-prym-288097-06-12-2026)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `एयरपोर्ट पर लैपटॉप की अलग जांच क्यों होती है, इसके पीछे है खास वजह! - AajTak`,
+    summary_hi: `एयरपोर्ट पर सिक्योरिटी चेक के दौरान  बैग से लैपटॉप निकालने को कहा जाता है. कई बार लोग इसे बेवजह की परेशानी समझते हैं, लेकिन इसके पीछे एक खास वजह है.`,
+    content_hi: `एयरपोर्ट पर सिक्योरिटी चेक के दौरान  बैग से लैपटॉप निकालने को कहा जाता है. कई बार लोग इसे बेवजह की परेशानी समझते हैं, लेकिन इसके पीछे एक खास वजह है.
+
+एयरपोर्ट पर लगे स्कैनर एक्स-रे की मदद से बैग के अंदर रखी चीजों की तस्वीर बनाते हैं. मशीन यह समझने की कोशिश करती है कि अंदर कौन-सा सामान है. वह किस मटेरियल से बना है.
+
+Dual-Energy X-ray मशीन दो तरह की एक्स-रे बीम भेजती है. एक कम ताकत वाली और दूसरी ज्यादा ताकत वाली.
+
+एक्स-रे स्क्रीन पर अलग-अलग मटेरियल अलग रंगों में दिखाई देते हैं. ऑरेंज रंग आमतौर पर प्लास्टिक जैसी चीजों को दिखाता है. ब्लू रंग मेटल को दिखाता है.
+
+एक्स-रे मशीन जब बैग को स्कैन करती है, तो आमतौर पर एक एंगल से उसकी तस्वीर बनती है. ऐसे में बैग में रखी चीजें एक-दूसरे के ऊपर दिखाई देती हैं.
+
+लैपटॉप सिर्फ प्लास्टिक का डिब्बा नहीं होता. इसमें लिथियम बैटरी, कॉपर से बना मदरबोर्ड और एल्युमिनियम की बॉडी जैसे कई हिस्से होते हैं. इनकी वजह से घनी परतें बन सकती हैं.
+
+जब लैपटॉप बैग में दूसरी चीजों के ऊपर रखा होता है, तो उसकी मोटी और घनी बनावट पीछे रखे सामान को ढक सकती है.
+
+लैपटॉप को बैग से निकालकर अलग ट्रे में रखने से उसकी जांच आसान हो जाती है. इससे सिक्योरिटी स्टाफ को बैग में रखे बाकी सामान को अलग-अलग देखने का मौका मिलता है.
+
+अब कुछ एयरपोर्ट पर नई CT स्कैनर तकनीक इस्तेमाल हो रही है. यह बैग की 3D तस्वीर बनाती है, जिससे सिक्योरिटी स्टाफ सामान को अलग-अलग एंगल से देख सकता है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/visualstories/technology/why-laptops-must-be-removed-at-airport-security-check-prym-288097-06-12-2026)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक एयरपोर्ट पर लैपटॉप की अलग जांच क्यों होती है, इसके पीछे है खास वजह! - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 692,
+    title: `Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood`,
+    slug: `firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood-2026`,
+    original_title: `Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:26Z`,
+    updated_at: `2026-12-06T13:48:26Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Fort Hood (US) Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 i`,
+    content: `Fort Hood (US) Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan.
+
+https://www.thehindu.com/news/international/Nidal-Hasan-charged-with-13-counts-of-murder/article16891839.ece An officer’s shout of “Ready, aim, fire” marked the first US military execution since 1961 and the only one by a firing squad since 1945. About 55 people watched, including relatives of the victims and some of the 30 or so people wounded in the attack.
+
+Military personnel, legal representatives and journalists also observed. What are the debates surrounding Nidal Hasan’s execution? | Explained What are the debates surrounding Nidal Hasan’s execution? | Explained The move to make livestream the execution by firing squad has drawn criticism from activists, lawmakers across party lines, other nations, and international organisations alike for its “barbaric” nature and symbolism linked to autocracy and anarchy What are the debates surrounding Nidal Hasan’s execution?
+
+| Explained storyline 1 Media witnesses said Hasan did not speak and noted what appeared to be gauze near his mouth. Hasan was strapped to a chair in an enclosed outside area where vehicles were normally stored. He was wearing a burgundy red jumpsuit and a hood was placed over his head.
+
+Media witnesses were limited to two reporters selected by the Pentagon. Lucas Tomlinson of Fox News and Phil Stewart of Reuters said at a news conference that Hasan’s body barely moved as the bullets hit him. The Army said in a statement that the 13 soldiers who volunteered for the firing squad were armed with sniper rifles and scopes.
+
+Four had live ammunition and nine fired blanks. An officer stood behind them to shout the order to fire. Stewart and Tomlinson noted the soldiers wore dress uniforms. A doctor pronounced Hasan dead at 1.17 p.m. CST, about two minutes after he was shot. Hegseth wanted execution to be livestreamed President Donald Trump approved Hasan’s execution in October.
+
+Defence Secretary Pete Hegseth said the execution would be livestreamed, and the Pentagon later confirmed that plan. The bipartisan outcry that followed spurred Mr. Trump to announce the livestream wouldn’t happen. Hasan was a “vicious murderer”, Mr. Trump said in a social media post on Saturday.
+
+“So much grief and pain, so many families ripped apart by this terrorist’s monstrous actions,” Mr. Trump said. “Under my leadership, the United States will never be a safe haven for terrorists who brutally murder and attack innocent Americans.” Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief More than 50 family members of victims and survivors returned to Fort Hood to witness the U.S.
+
+military's first execution since 1961 Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief storyline 1 Hasan’s lawyers spent his final hours on a series of appeals, including one the U.S. Supreme Court denied about 10 minutes before the execution. Not long after, his attorneys released a statement saying Hasan had been denied due process.
+
+Hasan planned shooting for weeks On November 5, 2009, Hasan, a former Army psychiatrist, walked into a building where unarmed soldiers were waiting to receive medical clearance for deployment. He shouted “Allahu akbar!” – Arabic for “God is great!” – and opened fire. A police sergeant shot and paralysed him during the attack.
+
+Hasan spent weeks planning the Fort Hood shooting, including buying the handgun and seeking advice on how to reload the magazine with speed and precision. Witnesses testified that Hasan’s rapid reloading made it all but impossible to stop the massacre. Investigators said he had 400 rounds of ammunition, and they recovered 146 shell casings inside the medical building and dozens more outside, where Hasan shot soldiers in the back as they fled.
+
+All but one of the people killed were military personnel. Hasan acknowledged he was the shooter Hasan, who acted as his own attorney and made almost no attempt to defend himself at trial, acknowledged he was the shooter and described himself as a soldier who had “switched sides.” He said he wanted to stop troops from being deployed to Afghanistan, where they would kill his fellow Muslims.
+
+He said he wanted to protect Taliban fighters in what he termed an “illegal war”. Hasan was found guilty and sentenced to death in August 2013. He told a panel of mental health experts he “would still be a martyr ” if he was executed. Hasan’s attorney says execution unlawful Allowing the execution to move forward Saturday “eviscerated the rule of law”, especially the due process rights of military personnel, John G Baker, one of Hasan’s lawyers, said.
+
+“I understand how easily we can misdirect our grief and fury over horrific crimes at the time-consuming work that courts and lawyers do to ensure due process,” Baker said in a statement. “But these principles and procedures are not impediments to justice. They are the bedrock of our rule of law.” Mr.
+
+Hegseth heralded Hasan’s execution while speaking at a national defence event in Simi Valley, California. “Speaking of Islamist terrorists, one of the worst of our generation was just executed by firing squad at Fort Hood,” Hegseth said at the event at the Ronald Reagan Presidential Library.
+
+“The first military firing squad since World War II. Justice.” Rev Jeff Hood, who is associated with the national anti-capital punishment organisation Execution Intervention Project, said Hasan’s death made Americans “the mockery of the world”. “The thirteen people he killed remain dead.
+
+Not one grave opened. Not one victim sprang up from the ground,” Mr. Hood wrote in a statement. “Hasan wanted to die a martyr. We gave him exactly what he asked for before a global audience.”
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece)`,
+    title_en: `Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood`,
+    summary_en: `Fort Hood (US) Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 i`,
+    content_en: `Fort Hood (US) Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan.
+
+https://www.thehindu.com/news/international/Nidal-Hasan-charged-with-13-counts-of-murder/article16891839.ece An officer’s shout of “Ready, aim, fire” marked the first US military execution since 1961 and the only one by a firing squad since 1945. About 55 people watched, including relatives of the victims and some of the 30 or so people wounded in the attack.
+
+Military personnel, legal representatives and journalists also observed. What are the debates surrounding Nidal Hasan’s execution? | Explained What are the debates surrounding Nidal Hasan’s execution? | Explained The move to make livestream the execution by firing squad has drawn criticism from activists, lawmakers across party lines, other nations, and international organisations alike for its “barbaric” nature and symbolism linked to autocracy and anarchy What are the debates surrounding Nidal Hasan’s execution?
+
+| Explained storyline 1 Media witnesses said Hasan did not speak and noted what appeared to be gauze near his mouth. Hasan was strapped to a chair in an enclosed outside area where vehicles were normally stored. He was wearing a burgundy red jumpsuit and a hood was placed over his head.
+
+Media witnesses were limited to two reporters selected by the Pentagon. Lucas Tomlinson of Fox News and Phil Stewart of Reuters said at a news conference that Hasan’s body barely moved as the bullets hit him. The Army said in a statement that the 13 soldiers who volunteered for the firing squad were armed with sniper rifles and scopes.
+
+Four had live ammunition and nine fired blanks. An officer stood behind them to shout the order to fire. Stewart and Tomlinson noted the soldiers wore dress uniforms. A doctor pronounced Hasan dead at 1.17 p.m. CST, about two minutes after he was shot. Hegseth wanted execution to be livestreamed President Donald Trump approved Hasan’s execution in October.
+
+Defence Secretary Pete Hegseth said the execution would be livestreamed, and the Pentagon later confirmed that plan. The bipartisan outcry that followed spurred Mr. Trump to announce the livestream wouldn’t happen. Hasan was a “vicious murderer”, Mr. Trump said in a social media post on Saturday.
+
+“So much grief and pain, so many families ripped apart by this terrorist’s monstrous actions,” Mr. Trump said. “Under my leadership, the United States will never be a safe haven for terrorists who brutally murder and attack innocent Americans.” Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief More than 50 family members of victims and survivors returned to Fort Hood to witness the U.S.
+
+military's first execution since 1961 Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief storyline 1 Hasan’s lawyers spent his final hours on a series of appeals, including one the U.S. Supreme Court denied about 10 minutes before the execution. Not long after, his attorneys released a statement saying Hasan had been denied due process.
+
+Hasan planned shooting for weeks On November 5, 2009, Hasan, a former Army psychiatrist, walked into a building where unarmed soldiers were waiting to receive medical clearance for deployment. He shouted “Allahu akbar!” – Arabic for “God is great!” – and opened fire. A police sergeant shot and paralysed him during the attack.
+
+Hasan spent weeks planning the Fort Hood shooting, including buying the handgun and seeking advice on how to reload the magazine with speed and precision. Witnesses testified that Hasan’s rapid reloading made it all but impossible to stop the massacre. Investigators said he had 400 rounds of ammunition, and they recovered 146 shell casings inside the medical building and dozens more outside, where Hasan shot soldiers in the back as they fled.
+
+All but one of the people killed were military personnel. Hasan acknowledged he was the shooter Hasan, who acted as his own attorney and made almost no attempt to defend himself at trial, acknowledged he was the shooter and described himself as a soldier who had “switched sides.” He said he wanted to stop troops from being deployed to Afghanistan, where they would kill his fellow Muslims.
+
+He said he wanted to protect Taliban fighters in what he termed an “illegal war”. Hasan was found guilty and sentenced to death in August 2013. He told a panel of mental health experts he “would still be a martyr ” if he was executed. Hasan’s attorney says execution unlawful Allowing the execution to move forward Saturday “eviscerated the rule of law”, especially the due process rights of military personnel, John G Baker, one of Hasan’s lawyers, said.
+
+“I understand how easily we can misdirect our grief and fury over horrific crimes at the time-consuming work that courts and lawyers do to ensure due process,” Baker said in a statement. “But these principles and procedures are not impediments to justice. They are the bedrock of our rule of law.” Mr.
+
+Hegseth heralded Hasan’s execution while speaking at a national defence event in Simi Valley, California. “Speaking of Islamist terrorists, one of the worst of our generation was just executed by firing squad at Fort Hood,” Hegseth said at the event at the Ronald Reagan Presidential Library.
+
+“The first military firing squad since World War II. Justice.” Rev Jeff Hood, who is associated with the national anti-capital punishment organisation Execution Intervention Project, said Hasan’s death made Americans “the mockery of the world”. “The thirteen people he killed remain dead.
+
+Not one grave opened. Not one victim sprang up from the ground,” Mr. Hood wrote in a statement. “Hasan wanted to die a martyr. We gave him exactly what he asked for before a global audience.”
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 693,
+    title: `गाजा में इजरायल का बड़ा हमला, हमास का नया मिलिट्री चीफ नाफेज सबीह ढेर - AajTak`,
+    slug: `world-breaking-report-13132-693-2026`,
+    original_title: `गाजा में इजरायल का बड़ा हमला, हमास का नया मिलिट्री चीफ नाफेज सबीह ढेर - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:31Z`,
+    updated_at: `2026-12-06T13:48:31Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/world/story/gaza-israel-strike-hamas-military-chief-nafez-sabih-killed-ntc-aktw-dskc-2715545-2026-12-06`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1519703c6a8-israel-claims-head-of-hamas-military-wing-in-gaza-killed-in-airstrike-061439509.png`,
+    image_alt: `गाजा में इजरायल का बड़ा हमला, हमास का नया मिलिट्री चीफ नाफेज सबीह ढेर - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `गाजा में इजरायल का बड़ा हमला, हमास का नया मिलिट्री चीफ नाफेज सबीह ढेर AajTak गाजा में हमास के सैन्य कमांडर नफेज सबीह की मौत, इजरायली हमले में गई जान Navbharat Live इजराइल का दावा है कि उसने हमास के सैन्य विंग के नेता को मार गिराया है। Vietn`,
+    content: `### इजरायली हमले में हमास की सैन्य विंग के प्रमुख नफेज सबीह के मारे जाने की खबर है. इजरायल के प्रधानमंत्री बेंजामिन नेतन्याहू और रक्षा मंत्री इजराइल काट्ज ने संयुक्त बयान जारी कर इसकी पुष्टि की. IDF के मुताबिक, सबीह ने हाल के महीनों में मोहम्मद ओदेह और इज्ज अल-दीन अल-हद्दाद के मारे जाने के बाद यह जिम्मेदारी संभाली थी.
+
+गाजा में इजरायल ने हमास की सैन्य विंग के प्रमुख नफेज सबीह को निशाना बनाया है. इजरायल के प्रधानमंत्री बेंजामिन नेतन्याहू और रक्षा मंत्री इजराइल काट्ज ने संयुक्त बयान जारी कर दावा किया कि रविवार रात किए गए हमले में सबीह मारा गया. इजरायली सेना (IDF) ने भी इसकी पुष्टि की है.
+
+गाजा के मीडिया संस्थानों ने भी सबीह की मौत की खबर दी है. फिलिस्तीनी मीडिया के अनुसार, हमले में तीन अन्य लोगों की भी मौत हुई है. इनमें छह साल का एक बच्चा भी शामिल है. हमास की ओर से अब तक इस हमले पर कोई बयान नहीं आया है.
+
+इजरायल ी सेना का कहना है कि, नफेज सबीह ने हाल के महीनों में हमास की सैन्य विंग के गाजा प्रमुख की जिम्मेदारी संभाली थी. इससे पहले वह संगठन में कई अहम पदों पर काम कर चुका था. IDF ने बताया कि सबीह दराज-तुफ्फा बटालियन का कमांडर, गाजा सिटी ब्रिगेड का डिप्टी कमांडर और सैन्य खुफिया विभाग का प्रमुख रह चुका था.
+
+इजरायली सेना का आरोप है कि उसके नेतृत्व में हमास अपनी सैन्य क्षमताओं को फिर से मजबूत करने की कोशिश कर रहा था. साथ ही वह सीजफायर समझौते के तहत हथियार छोड़ने की प्रक्रिया में बाधा डाल रहा था. इजरायल ने इसी खतरे को खत्म करने के लिए उसे निशाना बनाने की बात कही है.
+
+🔴 HEAD OF HAMAS’ MILITARY WING IN GAZA ELIMINATED Nafid Zibeh was eliminated in an IDF & ISA strike in Gaza City overnight. He assumed the position following the elimination of Mohammed Odeh and Izz al-Din al-Haddad in recent months. He previously held several senior positions within Hamas, including Commander of the Daraj Tuffah Battalion, Deputy Commander of the Gaza City Brigade & Head of Military Intelligence. Recently, Hamas under his leadership continued efforts to restore its capabilities and obstruct disarmament, in violation of the ceasefire agreement. The terrorist was eliminated in order to remove the threat he posed.
+
+हमास की सैन्य विंग का पांचवां प्रमुख मारा गया
+
+इजरायल के प्रधानमंत्री नेतन्याहू और रक्षा मंत्री इजराइल काट्ज के संयुक्त बयान में कहा गया कि सबीह हमास की सैन्य विंग का पांचवां प्रमुख था, जो युद्ध शुरू होने के बाद मारा गया है. बयान में याह्या सिनवार और उनके बाद संगठन का नेतृत्व संभालने वाले लोगों का भी जिक्र किया गया.
+
+IDF के मुताबिक, सबीह ने मोहम्मद ओदेह और इज्ज अल-दीन अल-हद्दाद के मारे जाने के बाद यह जिम्मेदारी संभाली थी. इजरायल ने इस कार्रवाई को अपने नागरिकों और सेना के खिलाफ हमलों के खतरे को खत्म करने की कोशिश बताया है. हालांकि, हमले में मारे गए अन्य लोगों की पहचान और उनकी भूमिका को लेकर अभी विस्तृत जानकारी सामने नहीं आई है.
+
+Joint Statement by Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz: Under the directive of Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz, the IDF carried out a strike tonight [Sunday, 6 December 2026] in Gaza, in a joint operation with the Shin Bet, against Nafez Sabih, head of the Hamas terrorist organization's military wing in the Gaza Strip, who was involved in a series of terrorist attacks against Israeli citizens and IDF soldiers over the past several years. Sabih is the fifth head of Hamas's military wing since the start of the war, following the elimination of Yahya Sinwar and his successors. We commend the IDF and the Shin Bet for their relentless efforts to thwart terrorist threats against the State of Israel.
+
+मीडिया रिपोर्ट्स के मुताबिक, गाजा सिटी में एक रिहायशी टावर के अपार्टमेंट को निशाना बनाकर हमला किया गया. फिलिस्तीनी मीडिया ने चार लोगों की मौत की खबर दी है. इनमें सबीह के अलावा तीन अन्य लोग शामिल बताए गए हैं.
+
+हमले में छह साल के बच्चे की मौत की खबर भी सामने आई है. फिलहाल हमास ने न तो सबीह की मौत पर कोई आधिकारिक बयान दिया है और न ही हमले को लेकर अपनी प्रतिक्रिया जारी की है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/gaza-israel-strike-hamas-military-chief-nafez-sabih-killed-ntc-aktw-dskc-2715545-2026-12-06)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गाजा में इजरायल का बड़ा हमला, हमास का नया मिलिट्री चीफ नाफेज सबीह ढेर - AajTak`,
+    summary_hi: `गाजा में इजरायल का बड़ा हमला, हमास का नया मिलिट्री चीफ नाफेज सबीह ढेर AajTak गाजा में हमास के सैन्य कमांडर नफेज सबीह की मौत, इजरायली हमले में गई जान Navbharat Live इजराइल का दावा है कि उसने हमास के सैन्य विंग के नेता को मार गिराया है। Vietn`,
+    content_hi: `### इजरायली हमले में हमास की सैन्य विंग के प्रमुख नफेज सबीह के मारे जाने की खबर है. इजरायल के प्रधानमंत्री बेंजामिन नेतन्याहू और रक्षा मंत्री इजराइल काट्ज ने संयुक्त बयान जारी कर इसकी पुष्टि की. IDF के मुताबिक, सबीह ने हाल के महीनों में मोहम्मद ओदेह और इज्ज अल-दीन अल-हद्दाद के मारे जाने के बाद यह जिम्मेदारी संभाली थी.
+
+गाजा में इजरायल ने हमास की सैन्य विंग के प्रमुख नफेज सबीह को निशाना बनाया है. इजरायल के प्रधानमंत्री बेंजामिन नेतन्याहू और रक्षा मंत्री इजराइल काट्ज ने संयुक्त बयान जारी कर दावा किया कि रविवार रात किए गए हमले में सबीह मारा गया. इजरायली सेना (IDF) ने भी इसकी पुष्टि की है.
+
+गाजा के मीडिया संस्थानों ने भी सबीह की मौत की खबर दी है. फिलिस्तीनी मीडिया के अनुसार, हमले में तीन अन्य लोगों की भी मौत हुई है. इनमें छह साल का एक बच्चा भी शामिल है. हमास की ओर से अब तक इस हमले पर कोई बयान नहीं आया है.
+
+इजरायल ी सेना का कहना है कि, नफेज सबीह ने हाल के महीनों में हमास की सैन्य विंग के गाजा प्रमुख की जिम्मेदारी संभाली थी. इससे पहले वह संगठन में कई अहम पदों पर काम कर चुका था. IDF ने बताया कि सबीह दराज-तुफ्फा बटालियन का कमांडर, गाजा सिटी ब्रिगेड का डिप्टी कमांडर और सैन्य खुफिया विभाग का प्रमुख रह चुका था.
+
+इजरायली सेना का आरोप है कि उसके नेतृत्व में हमास अपनी सैन्य क्षमताओं को फिर से मजबूत करने की कोशिश कर रहा था. साथ ही वह सीजफायर समझौते के तहत हथियार छोड़ने की प्रक्रिया में बाधा डाल रहा था. इजरायल ने इसी खतरे को खत्म करने के लिए उसे निशाना बनाने की बात कही है.
+
+🔴 HEAD OF HAMAS’ MILITARY WING IN GAZA ELIMINATED Nafid Zibeh was eliminated in an IDF & ISA strike in Gaza City overnight. He assumed the position following the elimination of Mohammed Odeh and Izz al-Din al-Haddad in recent months. He previously held several senior positions within Hamas, including Commander of the Daraj Tuffah Battalion, Deputy Commander of the Gaza City Brigade & Head of Military Intelligence. Recently, Hamas under his leadership continued efforts to restore its capabilities and obstruct disarmament, in violation of the ceasefire agreement. The terrorist was eliminated in order to remove the threat he posed.
+
+हमास की सैन्य विंग का पांचवां प्रमुख मारा गया
+
+इजरायल के प्रधानमंत्री नेतन्याहू और रक्षा मंत्री इजराइल काट्ज के संयुक्त बयान में कहा गया कि सबीह हमास की सैन्य विंग का पांचवां प्रमुख था, जो युद्ध शुरू होने के बाद मारा गया है. बयान में याह्या सिनवार और उनके बाद संगठन का नेतृत्व संभालने वाले लोगों का भी जिक्र किया गया.
+
+IDF के मुताबिक, सबीह ने मोहम्मद ओदेह और इज्ज अल-दीन अल-हद्दाद के मारे जाने के बाद यह जिम्मेदारी संभाली थी. इजरायल ने इस कार्रवाई को अपने नागरिकों और सेना के खिलाफ हमलों के खतरे को खत्म करने की कोशिश बताया है. हालांकि, हमले में मारे गए अन्य लोगों की पहचान और उनकी भूमिका को लेकर अभी विस्तृत जानकारी सामने नहीं आई है.
+
+Joint Statement by Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz: Under the directive of Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz, the IDF carried out a strike tonight [Sunday, 6 December 2026] in Gaza, in a joint operation with the Shin Bet, against Nafez Sabih, head of the Hamas terrorist organization's military wing in the Gaza Strip, who was involved in a series of terrorist attacks against Israeli citizens and IDF soldiers over the past several years. Sabih is the fifth head of Hamas's military wing since the start of the war, following the elimination of Yahya Sinwar and his successors. We commend the IDF and the Shin Bet for their relentless efforts to thwart terrorist threats against the State of Israel.
+
+मीडिया रिपोर्ट्स के मुताबिक, गाजा सिटी में एक रिहायशी टावर के अपार्टमेंट को निशाना बनाकर हमला किया गया. फिलिस्तीनी मीडिया ने चार लोगों की मौत की खबर दी है. इनमें सबीह के अलावा तीन अन्य लोग शामिल बताए गए हैं.
+
+हमले में छह साल के बच्चे की मौत की खबर भी सामने आई है. फिलहाल हमास ने न तो सबीह की मौत पर कोई आधिकारिक बयान दिया है और न ही हमले को लेकर अपनी प्रतिक्रिया जारी की है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/gaza-israel-strike-hamas-military-chief-nafez-sabih-killed-ntc-aktw-dskc-2715545-2026-12-06)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गाजा में इजरायल का बड़ा हमला, हमास का नया मिलिट्री चीफ नाफेज सबीह ढेर - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 694,
+    title: `Blood clot in brain: Vinod Kambli admitted to hospital, undergoing robotic therapy`,
+    slug: `blood-clot-in-brain-vinod-kambli-admitted-to-hospital-undergoing-robot-2026`,
+    original_title: `Blood clot in brain: Vinod Kambli admitted to hospital, undergoing robotic therapy`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:36Z`,
+    updated_at: `2026-12-06T13:48:36Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/sports/cricket/news/blood-clot-in-brain-vinod-kambli-admitted-to-hospital-undergoing-robotic-therapy/articleshow/136499884.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/blood-clot-in-brain-vinod-kambli-admitted-to-hospital-undergoing-robot-2026.jpg`,
+    image_alt: `Blood clot in brain: Vinod Kambli admitted to hospital, undergoing robotic therapy`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `NEW DELHI: Former India cricketer Vinod Kambli is receiving robotic therapy at a hospital for a neurological condition linked to a blood clot in his brain. The 54-year-old was admitted on Thursday after suffering discomfort at home a few da`,
+    content: `NEW DELHI: Former India cricketer Vinod Kambli is receiving robotic therapy at a hospital for a neurological condition linked to a blood clot in his brain. The 54-year-old was admitted on Thursday after suffering discomfort at home a few days earlier.Kambli has also been facing blood pressure-related issues but is responding well to the treatment.
+
+He was diagnosed with a blood clot in his brain a few years ago and now needs robotic therapy as part of his neurological physiotherapy.The former batter played 17 Tests and 102 ODIs for India between 1993 and 2000.Nadim Memon, a Mumbai Cricket Association apex council member and a close friend of the Kambli family, told PTI that the former cricketer was comfortable in hospital and responding well to the treatment.“Vinod has been responding well to the treatment.
+
+He is very comfortable at the hospital and in fact, he went in there walking on his feet,” Memon said.MCA official unhappy with people taking advantage of Kambli's situationMemon also criticised those who have portrayed Kambli negatively despite the changes he has made to his lifestyle over the past few years.“He has not had any alcohol or smoked a cigarette for the last few years but still some people portray him negatively.
+
+In between, there were also a few people who wanted to take advantage of his presence with them by clicking photos and videos with him,” he said.A source close to the family also revealed that a hospital where Kambli was treated recently has not yet provided the medical documents related to his treatment.Get the latest Sports News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/blood-clot-in-brain-vinod-kambli-admitted-to-hospital-undergoing-robotic-therapy/articleshow/136499884.cms)`,
+    title_en: `Blood clot in brain: Vinod Kambli admitted to hospital, undergoing robotic therapy`,
+    summary_en: `NEW DELHI: Former India cricketer Vinod Kambli is receiving robotic therapy at a hospital for a neurological condition linked to a blood clot in his brain. The 54-year-old was admitted on Thursday after suffering discomfort at home a few da`,
+    content_en: `NEW DELHI: Former India cricketer Vinod Kambli is receiving robotic therapy at a hospital for a neurological condition linked to a blood clot in his brain. The 54-year-old was admitted on Thursday after suffering discomfort at home a few days earlier.Kambli has also been facing blood pressure-related issues but is responding well to the treatment.
+
+He was diagnosed with a blood clot in his brain a few years ago and now needs robotic therapy as part of his neurological physiotherapy.The former batter played 17 Tests and 102 ODIs for India between 1993 and 2000.Nadim Memon, a Mumbai Cricket Association apex council member and a close friend of the Kambli family, told PTI that the former cricketer was comfortable in hospital and responding well to the treatment.“Vinod has been responding well to the treatment.
+
+He is very comfortable at the hospital and in fact, he went in there walking on his feet,” Memon said.MCA official unhappy with people taking advantage of Kambli's situationMemon also criticised those who have portrayed Kambli negatively despite the changes he has made to his lifestyle over the past few years.“He has not had any alcohol or smoked a cigarette for the last few years but still some people portray him negatively.
+
+In between, there were also a few people who wanted to take advantage of his presence with them by clicking photos and videos with him,” he said.A source close to the family also revealed that a hospital where Kambli was treated recently has not yet provided the medical documents related to his treatment.Get the latest Sports News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/blood-clot-in-brain-vinod-kambli-admitted-to-hospital-undergoing-robotic-therapy/articleshow/136499884.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Blood clot in brain: Vinod Kambli admitted to hospital, undergoing robotic therapy.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 695,
+    title: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    slug: `sports-breaking-report-34943-695-2026`,
+    original_title: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:37Z`,
+    updated_at: `2026-12-06T13:48:37Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cmpdw8wv8413o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-34943-695-2026.jpg`,
+    image_alt: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.`,
+    content: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.
+
+मशहूर गीतकार और फ़िल्म पटकथा लेखक जावेद अख़्तर, पूर्व भारतीय कप्तान कपिल देव और मोहम्मद अज़हरुद्दीन ने गंभीर के बयान की आलोचना की है.
+
+वहीं, पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास ने भी इस विवाद पर प्रतिक्रिया देते हुए गंभीर को सम्मान और 'ज़िम्मेदारी का पाठ' पढ़ाया है.
+
+ज़हीर अब्बास ने उस वक़्त को याद किया जब भारत और पाकिस्तान के बीच जंग चल रही थी, तब वो और गावस्कर एक ही ड्रेसिंग रूम में थे.
+
+हालांकि, इस विवाद के बीच पूर्व क्रिकेटर योगराज सिंह ने गंभीर का समर्थन किया है. उन्होंने भारतीय टीम के मुख्य कोच की तारीफ़ की है.
+
+दरअसल, गौतम गंभीर ने न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सिरीज़ ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस में पूर्व क्रिकेटरों और कमेंटेटरों पर तीखी टिप्पणी की थी.
+
+उन्होंने कहा था कि ड्रेसिंग रूम के बाहर के लोगों की राय उनके लिए मायने नहीं रखती और "उतना ही बोलना जितना ले पाओ".
+
+बिना नाम लिए उन्होंने कमेंटेटरों पर निशाना साधते हुए कहा कि वे कौन हैं, जो सालों से 'एनआरआई स्टेटस' बनाए हुए हैं या 20 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने यह भी कहा था कि कुछ कमेंटेटरों ने कभी क्रिकेट बैट को हाथ तक नहीं लगाया.
+
+इन बयानों को सुनील गावस्कर, रवि शास्त्री और हर्षा भोगले से जोड़कर देखा गया. इसके बाद कई दिग्गज क्रिकेटरों और खेल विशेषज्ञों ने गंभीर के बयान की आलोचना की.
+
+### पूर्व पाकिस्तानी क्रिकेटर ज़हीर अब्बास ने क्या कहा
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+गौतम गंभीर और पूर्व क्रिकेटरों के बीच जारी विवाद में अब पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास की टिप्पणी भी सामने आई है. उन्होंने गंभीर की टिप्पणियों की आलोचना करते हुए कहा कि भारतीय टीम के मुख्य कोच को अपने पद की गरिमा और ज़िम्मेदारी का ध्यान रखना चाहिए.
+
+'द टेलीग्राफ ऑनलाइन' से बातचीत में ज़हीर अब्बास ने 1971 के भारत-पाकिस्तान युद्ध के दौरान ऑस्ट्रेलिया में सुनील गावस्कर के साथ बिताए समय को याद किया.
+
+उन्होंने बताया कि उस समय दोनों देशों के बीच युद्ध चल रहा था, लेकिन भारत और पाकिस्तान के क्रिकेटर एक ही टीम के ड्रेसिंग रूम में साथ थे
+
+दरअसल, तब वर्ल्ड इलेवन के दौरे पर आई टीम में शामिल 17 खिलाड़ियों में से छह भारत और पाकिस्तान के थे. गावस्कर, बिशन सिंह बेदी और फ़ारुख़ इंजीनियर तीन भारतीय खिलाड़ी थे.
+
+वहीं,अब्बास, इंतिख़ाब आलम और आसिफ़ मसूद, तीन पाकिस्तानी खिलाड़ी थे. यह दौरा दिसंबर में हुए उस युद्ध के दौरान था, जिसके बाद बांग्लादेश एक अलग देश बना था.
+
+ज़हीर अब्बास ने इस घटना का ज़िक्र करते हुए कहा कि राजनीतिक और राष्ट्रीय मतभेदों से ऊपर खेल में एक-दूसरे के प्रति सम्मान होना चाहिए.
+
+उन्होंने गंभीर को संदेश देते हुए कहा कि मुख्य कोच के तौर पर उनके शब्दों और व्यवहार का असर युवा खिलाड़ियों के साथ-साथ पूरे समाज पर पड़ता है.
+
+अब्बास ने कहा, "मैं गौतम गंभीर से कहना चाहता हूं कि सबसे पहली और महत्वपूर्ण बात सम्मान है. सम्मान इसलिए ज़रूरी है, क्योंकि इससे युवा क्रिकेटरों और समाज को एक अहम संदेश मिलता है. जब भारतीय टीम का हेड कोच इस तरह की भाषा का इस्तेमाल करता है, तो क्रिकेट को फ़ॉलो करने वाले लोगों और युवा खिलाड़ियों के बीच क्या संदेश जाएगा? भारत में क्रिकेट सबसे बड़ा खेल है और ऐसे में आपकी ज़िम्मेदारी भी बढ़ जाती है."
+
+'एशियन ब्रैडमैन' के नाम से मशहूर अब्बास ने कहा, "आज भी पाकिस्तान में गावस्कर का सम्मान किया जाता है, क्योंकि वह एक महान खिलाड़ी थे. वह खेल को अच्छी तरह समझते हैं. मैं आज की युवा पीढ़ी को याद दिलाना चाहता हूं कि 1971 के युद्ध के दौरान भारतीय और पाकिस्तानी खिलाड़ियों ने एक-दूसरे के ख़िलाफ़ भी खेला था और एक ही टीम में साथ भी खेले थे."
+
+वर्ल्ड इलेवन के ड्रेसिंग रूम में साथ बिताए समय को याद करते हुए अब्बास ने कहा, "साथी क्रिकेटर होने के नाते हम खेल भावना, ईमानदारी और सम्मान के महत्व को समझते थे. ये ऐसी बातें हैं जो मैदान की सीमा से भी आगे जाती हैं."
+
+ज़हीर अब्बास ने भारतीय क्रिकेट कंट्रोल बोर्ड (बीसीसीआई ) से भी इस मामले में हस्तक्षेप करने की अपील की.
+
+उन्होंने कहा कि बोर्ड को गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना का जवाब इस तरह नहीं दिया जाता.
+
+अब्बास के मुताबिक़, कमेंटेटर्स का काम खेल का विश्लेषण करना और खिलाड़ियों और टीम के प्रदर्शन पर अपनी राय रखना है. ऐसे में गंभीर को उनकी आलोचनाओं का जवाब मर्यादित भाषा में देना चाहिए था.
+
+उन्होंने कहा, "जनता हर चीज़ देख रही है और बीसीसीआई को गौतम गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना से निपटने का यह तरीक़ा नहीं है. कमेंटेटर्स का काम खेल का विश्लेषण करना और आलोचनात्मक टिप्पणियां करना है. फिर इस तरह की भाषा इस्तेमाल करने की क्या ज़रूरत थी?"
+
+### जावेद अख़्तर ने कहा- माफ़ी मांगों या इस्तीफ़ा दो
+
+जावेद अख़्तर ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर सुनील गावस्कर का समर्थन करते हुए उनकी जमकर तारीफ़ की.
+
+उन्होंने गावस्कर को भारतीय क्रिकेट का नेशनल आइकन बताते हुए कहा कि उनका अपमान किसी भी सूरत में स्वीकार नहीं किया जा सकता.
+
+अख़्तर ने अपनी पोस्ट में लिखा , "एक भारतीय होने के नाते मुझे गर्व है कि सुनील गावस्कर जैसे व्यक्ति का जन्म मेरे देश में हुआ. वह अब तक के महानतम खिलाड़ियों में से एक हैं. महान क्रिकेटर होने के साथ-साथ वह बेहद शालीन और सभ्य इंसान भी हैं. हम सभी को उन पर गर्व है. वह हमारे नेशनल आइकन हैं."
+
+उन्होंने आगे लिखा, "उनका अपमान करना हमारे लिए राष्ट्रीय ध्वज के अपमान जैसा है. यह स्वीकार्य नहीं है. गौतम गंभीर को या तो माफ़ी मांगनी चाहिए या अपने पद से इस्तीफ़ा दे देना चाहिए."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmpdw8wv8413o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    summary_hi: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.`,
+    content_hi: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.
+
+मशहूर गीतकार और फ़िल्म पटकथा लेखक जावेद अख़्तर, पूर्व भारतीय कप्तान कपिल देव और मोहम्मद अज़हरुद्दीन ने गंभीर के बयान की आलोचना की है.
+
+वहीं, पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास ने भी इस विवाद पर प्रतिक्रिया देते हुए गंभीर को सम्मान और 'ज़िम्मेदारी का पाठ' पढ़ाया है.
+
+ज़हीर अब्बास ने उस वक़्त को याद किया जब भारत और पाकिस्तान के बीच जंग चल रही थी, तब वो और गावस्कर एक ही ड्रेसिंग रूम में थे.
+
+हालांकि, इस विवाद के बीच पूर्व क्रिकेटर योगराज सिंह ने गंभीर का समर्थन किया है. उन्होंने भारतीय टीम के मुख्य कोच की तारीफ़ की है.
+
+दरअसल, गौतम गंभीर ने न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सिरीज़ ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस में पूर्व क्रिकेटरों और कमेंटेटरों पर तीखी टिप्पणी की थी.
+
+उन्होंने कहा था कि ड्रेसिंग रूम के बाहर के लोगों की राय उनके लिए मायने नहीं रखती और "उतना ही बोलना जितना ले पाओ".
+
+बिना नाम लिए उन्होंने कमेंटेटरों पर निशाना साधते हुए कहा कि वे कौन हैं, जो सालों से 'एनआरआई स्टेटस' बनाए हुए हैं या 20 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने यह भी कहा था कि कुछ कमेंटेटरों ने कभी क्रिकेट बैट को हाथ तक नहीं लगाया.
+
+इन बयानों को सुनील गावस्कर, रवि शास्त्री और हर्षा भोगले से जोड़कर देखा गया. इसके बाद कई दिग्गज क्रिकेटरों और खेल विशेषज्ञों ने गंभीर के बयान की आलोचना की.
+
+### पूर्व पाकिस्तानी क्रिकेटर ज़हीर अब्बास ने क्या कहा
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+गौतम गंभीर और पूर्व क्रिकेटरों के बीच जारी विवाद में अब पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास की टिप्पणी भी सामने आई है. उन्होंने गंभीर की टिप्पणियों की आलोचना करते हुए कहा कि भारतीय टीम के मुख्य कोच को अपने पद की गरिमा और ज़िम्मेदारी का ध्यान रखना चाहिए.
+
+'द टेलीग्राफ ऑनलाइन' से बातचीत में ज़हीर अब्बास ने 1971 के भारत-पाकिस्तान युद्ध के दौरान ऑस्ट्रेलिया में सुनील गावस्कर के साथ बिताए समय को याद किया.
+
+उन्होंने बताया कि उस समय दोनों देशों के बीच युद्ध चल रहा था, लेकिन भारत और पाकिस्तान के क्रिकेटर एक ही टीम के ड्रेसिंग रूम में साथ थे
+
+दरअसल, तब वर्ल्ड इलेवन के दौरे पर आई टीम में शामिल 17 खिलाड़ियों में से छह भारत और पाकिस्तान के थे. गावस्कर, बिशन सिंह बेदी और फ़ारुख़ इंजीनियर तीन भारतीय खिलाड़ी थे.
+
+वहीं,अब्बास, इंतिख़ाब आलम और आसिफ़ मसूद, तीन पाकिस्तानी खिलाड़ी थे. यह दौरा दिसंबर में हुए उस युद्ध के दौरान था, जिसके बाद बांग्लादेश एक अलग देश बना था.
+
+ज़हीर अब्बास ने इस घटना का ज़िक्र करते हुए कहा कि राजनीतिक और राष्ट्रीय मतभेदों से ऊपर खेल में एक-दूसरे के प्रति सम्मान होना चाहिए.
+
+उन्होंने गंभीर को संदेश देते हुए कहा कि मुख्य कोच के तौर पर उनके शब्दों और व्यवहार का असर युवा खिलाड़ियों के साथ-साथ पूरे समाज पर पड़ता है.
+
+अब्बास ने कहा, "मैं गौतम गंभीर से कहना चाहता हूं कि सबसे पहली और महत्वपूर्ण बात सम्मान है. सम्मान इसलिए ज़रूरी है, क्योंकि इससे युवा क्रिकेटरों और समाज को एक अहम संदेश मिलता है. जब भारतीय टीम का हेड कोच इस तरह की भाषा का इस्तेमाल करता है, तो क्रिकेट को फ़ॉलो करने वाले लोगों और युवा खिलाड़ियों के बीच क्या संदेश जाएगा? भारत में क्रिकेट सबसे बड़ा खेल है और ऐसे में आपकी ज़िम्मेदारी भी बढ़ जाती है."
+
+'एशियन ब्रैडमैन' के नाम से मशहूर अब्बास ने कहा, "आज भी पाकिस्तान में गावस्कर का सम्मान किया जाता है, क्योंकि वह एक महान खिलाड़ी थे. वह खेल को अच्छी तरह समझते हैं. मैं आज की युवा पीढ़ी को याद दिलाना चाहता हूं कि 1971 के युद्ध के दौरान भारतीय और पाकिस्तानी खिलाड़ियों ने एक-दूसरे के ख़िलाफ़ भी खेला था और एक ही टीम में साथ भी खेले थे."
+
+वर्ल्ड इलेवन के ड्रेसिंग रूम में साथ बिताए समय को याद करते हुए अब्बास ने कहा, "साथी क्रिकेटर होने के नाते हम खेल भावना, ईमानदारी और सम्मान के महत्व को समझते थे. ये ऐसी बातें हैं जो मैदान की सीमा से भी आगे जाती हैं."
+
+ज़हीर अब्बास ने भारतीय क्रिकेट कंट्रोल बोर्ड (बीसीसीआई ) से भी इस मामले में हस्तक्षेप करने की अपील की.
+
+उन्होंने कहा कि बोर्ड को गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना का जवाब इस तरह नहीं दिया जाता.
+
+अब्बास के मुताबिक़, कमेंटेटर्स का काम खेल का विश्लेषण करना और खिलाड़ियों और टीम के प्रदर्शन पर अपनी राय रखना है. ऐसे में गंभीर को उनकी आलोचनाओं का जवाब मर्यादित भाषा में देना चाहिए था.
+
+उन्होंने कहा, "जनता हर चीज़ देख रही है और बीसीसीआई को गौतम गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना से निपटने का यह तरीक़ा नहीं है. कमेंटेटर्स का काम खेल का विश्लेषण करना और आलोचनात्मक टिप्पणियां करना है. फिर इस तरह की भाषा इस्तेमाल करने की क्या ज़रूरत थी?"
+
+### जावेद अख़्तर ने कहा- माफ़ी मांगों या इस्तीफ़ा दो
+
+जावेद अख़्तर ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर सुनील गावस्कर का समर्थन करते हुए उनकी जमकर तारीफ़ की.
+
+उन्होंने गावस्कर को भारतीय क्रिकेट का नेशनल आइकन बताते हुए कहा कि उनका अपमान किसी भी सूरत में स्वीकार नहीं किया जा सकता.
+
+अख़्तर ने अपनी पोस्ट में लिखा , "एक भारतीय होने के नाते मुझे गर्व है कि सुनील गावस्कर जैसे व्यक्ति का जन्म मेरे देश में हुआ. वह अब तक के महानतम खिलाड़ियों में से एक हैं. महान क्रिकेटर होने के साथ-साथ वह बेहद शालीन और सभ्य इंसान भी हैं. हम सभी को उन पर गर्व है. वह हमारे नेशनल आइकन हैं."
+
+उन्होंने आगे लिखा, "उनका अपमान करना हमारे लिए राष्ट्रीय ध्वज के अपमान जैसा है. यह स्वीकार्य नहीं है. गौतम गंभीर को या तो माफ़ी मांगनी चाहिए या अपने पद से इस्तीफ़ा दे देना चाहिए."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmpdw8wv8413o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 696,
+    title: `Diljit Dosanjh shocked to see female fan turn up at his Lucknow concert as a bride hours before her pheras, dances with her. Watch | Hindustan Times - Hindustan Times`,
+    slug: `diljit-dosanjh-shocked-to-see-female-fan-turn-up-at-his-lucknow-concer-2026`,
+    original_title: `Diljit Dosanjh shocked to see female fan turn up at his Lucknow concert as a bride hours before her pheras, dances with her. Watch | Hindustan Times - Hindustan Times`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:40Z`,
+    updated_at: `2026-12-06T13:48:40Z`,
+    source_name: `Hindustan Times`,
+    source_url: `https://www.hindustantimes.com/entertainment/music/diljit-dosanjh-shocked-to-see-female-fan-turn-up-at-his-lucknow-concert-as-a-bride-hours-before-her-pheras-dances-with-her-watch-101796550104523.html`,
+    source_courtesy: `Source: Hindustan Times`,
+    image_url: `https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Diljit Dosanjh shocked to see female fan turn up at his Lucknow concert as a bride hours before her pheras, dances with her. Watch | Hindustan Times - Hindustan Times`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Diljit Dosanjh's Lucknow concert as part of the RuPay Aura India Tour took place on Saturday, December 5, at the 19th National Jamboree Ground. The concert drew a huge ground and the singer delivered an amazing performance, as seen from all`,
+    content: `Diljit Dosanjh's Lucknow concert as part of the RuPay Aura India Tour took place on Saturday, December 5, at the 19th National Jamboree Ground. The concert drew a huge ground and the singer delivered an amazing performance, as seen from all the videos uploaded by fans on social media.
+
+One particular moment from the concert stole the spotlight when the singer discovered that a bride had come to enjoy the concert just hours before her wedding pheras.A bride arrives on stage during the concertDuring the concert, Diljit brought up a female fan on stage who was seen in a red bridal outfit.
+
+The singer was surprised to see her at the concert in full wedding attire, and asked, "Aap shadi se aaye hain yahan ki aapne ye dress pehni hai (Are you coming from a wedding or are you wearing it tonight)?"The woman replied, "Phere hain mere 12 baje (I have my wedding pheras at 12 am)," which left him visibly shocked.
+
+Diljit then gave her a hug, and inquired for the groom too. Turns out, both bride and groom had come to the concert together. The singer then shook a leg with the two of them, as the audiencer cheered loudly. About recent controversies over Diljit's songsDiljit's Lucknow concert faced restrictions on songs glorifying alcohol, opium and tobacco.
+
+The advisory was issued on December 2, 2026, ahead of his December 5 performance at the 19th National Jamboree Ground in Lucknow. However, another video from the concert showed Diljit performing his song Patiala Peg despite the restrictions and inviting a child on stage.Meanwhile, ahead of his November 15 concert in Indore and November 21 show in Ahmedabad, child protection authorities issued notices asking organisers to ensure that Diljit did not perform certain songs.
+
+The four tracks flagged were Patiala Peg, 5 Taara, Jeb Vicho Afeem (also known as Case) and Jatt Fire Karda. Authorities argued that the lyrics could negatively influence children. The notices also raised concerns about children being invited on stage, citing loud music and flashing lights at concerts.During his November 21 concert at Ahmedabad's Narendra Modi Stadium, Diljit addressed the restrictions and questioned why he was being singled out when international artistes were allowed to perform songs with similar references.
+
+Drawing a comparison with British band Coldplay, which performed at the same stadium in January 2025, he told the audience, “When Coldplay sings – 'I'm feeling drunk and high' – then nobody has a problem. I love that song, but if Diljit sings, there is a problem. Why this double standard?
+
+You have to place restrictions only on me?”
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/entertainment/music/diljit-dosanjh-shocked-to-see-female-fan-turn-up-at-his-lucknow-concert-as-a-bride-hours-before-her-pheras-dances-with-her-watch-101796550104523.html)`,
+    title_en: `Diljit Dosanjh shocked to see female fan turn up at his Lucknow concert as a bride hours before her pheras, dances with her. Watch | Hindustan Times - Hindustan Times`,
+    summary_en: `Diljit Dosanjh's Lucknow concert as part of the RuPay Aura India Tour took place on Saturday, December 5, at the 19th National Jamboree Ground. The concert drew a huge ground and the singer delivered an amazing performance, as seen from all`,
+    content_en: `Diljit Dosanjh's Lucknow concert as part of the RuPay Aura India Tour took place on Saturday, December 5, at the 19th National Jamboree Ground. The concert drew a huge ground and the singer delivered an amazing performance, as seen from all the videos uploaded by fans on social media.
+
+One particular moment from the concert stole the spotlight when the singer discovered that a bride had come to enjoy the concert just hours before her wedding pheras.A bride arrives on stage during the concertDuring the concert, Diljit brought up a female fan on stage who was seen in a red bridal outfit.
+
+The singer was surprised to see her at the concert in full wedding attire, and asked, "Aap shadi se aaye hain yahan ki aapne ye dress pehni hai (Are you coming from a wedding or are you wearing it tonight)?"The woman replied, "Phere hain mere 12 baje (I have my wedding pheras at 12 am)," which left him visibly shocked.
+
+Diljit then gave her a hug, and inquired for the groom too. Turns out, both bride and groom had come to the concert together. The singer then shook a leg with the two of them, as the audiencer cheered loudly. About recent controversies over Diljit's songsDiljit's Lucknow concert faced restrictions on songs glorifying alcohol, opium and tobacco.
+
+The advisory was issued on December 2, 2026, ahead of his December 5 performance at the 19th National Jamboree Ground in Lucknow. However, another video from the concert showed Diljit performing his song Patiala Peg despite the restrictions and inviting a child on stage.Meanwhile, ahead of his November 15 concert in Indore and November 21 show in Ahmedabad, child protection authorities issued notices asking organisers to ensure that Diljit did not perform certain songs.
+
+The four tracks flagged were Patiala Peg, 5 Taara, Jeb Vicho Afeem (also known as Case) and Jatt Fire Karda. Authorities argued that the lyrics could negatively influence children. The notices also raised concerns about children being invited on stage, citing loud music and flashing lights at concerts.During his November 21 concert at Ahmedabad's Narendra Modi Stadium, Diljit addressed the restrictions and questioned why he was being singled out when international artistes were allowed to perform songs with similar references.
+
+Drawing a comparison with British band Coldplay, which performed at the same stadium in January 2025, he told the audience, “When Coldplay sings – 'I'm feeling drunk and high' – then nobody has a problem. I love that song, but if Diljit sings, there is a problem. Why this double standard?
+
+You have to place restrictions only on me?”
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/entertainment/music/diljit-dosanjh-shocked-to-see-female-fan-turn-up-at-his-lucknow-concert-as-a-bride-hours-before-her-pheras-dances-with-her-watch-101796550104523.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Hindustan Times.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Diljit Dosanjh shocked to see female fan turn up at his Lucknow concert as a bride hours before her pheras, dances with her. Watch | Hindustan Times - Hindustan Times.`,
+    primary_source: `Hindustan Times`,
+  },
+  {
+    id: 697,
+    title: `Salman Khan Loneliness: तन्हा हैं 60 साल के सलमान खान, जिंदगी में छाया अकेलापन, 'दोस्त' सूरज बड़जात्या ने बताई दिल की बात - AajTak`,
+    slug: `salman-khan-loneliness-60-aajtak-2026`,
+    original_title: `Salman Khan Loneliness: तन्हा हैं 60 साल के सलमान खान, जिंदगी में छाया अकेलापन, 'दोस्त' सूरज बड़जात्या ने बताई दिल की बात - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:44Z`,
+    updated_at: `2026-12-06T13:48:44Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/sooraj-barjatya-says-salman-khan-is-lonely-emotional-previous-relationship-aishwarya-rai-katrina-kaif-tmovj-dskc-2714209-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b12a64a9560a-sooraj-barjatya-shares-salman-khan-emotional-side-043849582.jpg`,
+    image_alt: `Salman Khan Loneliness: तन्हा हैं 60 साल के सलमान खान, जिंदगी में छाया अकेलापन, 'दोस्त' सूरज बड़जात्या ने बताई दिल की बात - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `बॉलीवुड के सुपरस्टार सलमान खान का पब्लिक में एक अलग &#039;औरा&#039; है. उनकी दमदार पर्सनैलिटी पर सारी दुनिया अपनी जान हारती है. मगर सलमान का इमोशनल साइड बेहद कम ही बार सामने दिखता है. पर्दे के पीछे सुपरस्टार की जिंदगी में कितना दर्द छिपा है`,
+    content: `बॉलीवुड के सुपरस्टार सलमान खान का पब्लिक में एक अलग &#039;औरा&#039; है. उनकी दमदार पर्सनैलिटी पर सारी दुनिया अपनी जान हारती है. मगर सलमान का इमोशनल साइड बेहद कम ही बार सामने दिखता है. पर्दे के पीछे सुपरस्टार की जिंदगी में कितना दर्द छिपा है, इसका अंदाजा किसी को नहीं है. हाल ही में सूरज बड़जात्या ने सलमान की इमोशनल साइड का जिक्र किया है.
+
+और पढ़ेंसलमान के इमोशनल साइड पर क्या बोले सूरज बड़जात्यासूरज बड़जात्या ने द न्यूज बुक यूट्यूब चैनल को बताया कि सलमान बेहद इमोशनल इंसान हैं. वो बाहर से कड़क दिखते हैं, मगर बहुत जल्द उन्हें दुख भी पहुंचता है. सूरज ने कहा- मैंने सलमान को बहुत करीब से जानता हूं. वो बहुत अकेले हैं. उनकी जिंदगी में एक अकेलापन है, जो वो कभी दिखाते नहीं हैं.
+
+उनका दिल बहुत बड़ा है, और उन्हें अपने बड़े दिल के कारण कई बार दुखी भी होना पड़ता है. वो सिर्फ बाहर से सख्त हैं. सलमान को लेकर सूरज का ये बयान उनकी पर्सनल लाइफ से जुड़ी भी कई सारी बातों को सामने रखता है. सुपरस्टार ने अपनी जिंदगी में कई लोगों को डेट किया. मगर 60 साल की उम्र में भी वो सिंगल लाइफ जी रहे हैं.
+
+सलमान की शादी का लोगों को हमेशा से इंतजार रहा है. उनके फैंस ने हमेशा चाहा है कि सलमान का घर बस जाए. Advertisement        फिल्मों से कई ज्यादा बड़ा है दोनों का रिश्तासूरज बड़जात्या ने आगे सलमान संग अपने 37 साल पुराने बॉन्ड पर भी बात की. उन्होंने कहा कि उनका रिश्ता अब फिल्मों से काफी ऊपर उठ चुका है.
+
+दोनों ने ही अपने करियर की शुरुआत साथ की थी, और सक्सेस साथ पाई इसलिए उनका रिश्ता समय के साथ और गहरा हुआ. डायरेक्टर ने कहा- हम दोनों 21 साल की उम्र में मिले थे. तब हमें कोई अंदाजा नहीं था कि जिंदगी में आगे क्या लिखा है. हम मुंबई के बैंडस्टैंड पर एकसाथ बैठा करते थे और यही चिंता होती थी कि हमारे करियर का क्या होगा.
+
+ब्लॉकबस्टर है सूरज-सलमान की जोड़ीबता दें कि सूरज बड़जात्या और सलमान खान ने अपने फिल्मी करियर की शुरुआत लगभग साथ की थी. 1989 में आई मैंने प्यार किया दोनों के करियर को चमकाने में अहम थी. इसके बाद वो कई फिल्मों के लिए साथ आए. सूरज और उनके &#039;प्रेम&#039; सलमान ने एक साथ काफी समय बिताया.
+
+मैंने प्यार किया के बाद, दोनों हम आपके हैं कौन, हम साथ साथ हैं और प्रेम रतन धन पायो के लिए साथ आए थे. सलमान और सूरज बड़जात्या का कोलैब सुपरहिट रहा है. बात करें सलमान और सूरज के प्रोजेक्ट्स की, तो डायरेक्टर की फिल्म ये प्रेम मोल लिया पिछले हफ्ते ही रिलीज हुई जिसे ऑडियंस से मिक्स रिस्पॉन्स मिला.
+
+मगर बॉक्स ऑफिस पर इसको सफलता नहीं मिल पाई. वहीं, सलमान की आज मातृभूमि रिलीज हुई है जिसे भी जनता से मिक्स रिस्पॉन्स मिला है. अब देखना है कि बॉक्स ऑफिस पर ये कैसा करती है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/sooraj-barjatya-says-salman-khan-is-lonely-emotional-previous-relationship-aishwarya-rai-katrina-kaif-tmovj-dskc-2714209-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Salman Khan Loneliness: तन्हा हैं 60 साल के सलमान खान, जिंदगी में छाया अकेलापन, 'दोस्त' सूरज बड़जात्या ने बताई दिल की बात - AajTak`,
+    summary_hi: `बॉलीवुड के सुपरस्टार सलमान खान का पब्लिक में एक अलग &#039;औरा&#039; है. उनकी दमदार पर्सनैलिटी पर सारी दुनिया अपनी जान हारती है. मगर सलमान का इमोशनल साइड बेहद कम ही बार सामने दिखता है. पर्दे के पीछे सुपरस्टार की जिंदगी में कितना दर्द छिपा है`,
+    content_hi: `बॉलीवुड के सुपरस्टार सलमान खान का पब्लिक में एक अलग &#039;औरा&#039; है. उनकी दमदार पर्सनैलिटी पर सारी दुनिया अपनी जान हारती है. मगर सलमान का इमोशनल साइड बेहद कम ही बार सामने दिखता है. पर्दे के पीछे सुपरस्टार की जिंदगी में कितना दर्द छिपा है, इसका अंदाजा किसी को नहीं है. हाल ही में सूरज बड़जात्या ने सलमान की इमोशनल साइड का जिक्र किया है.
+
+और पढ़ेंसलमान के इमोशनल साइड पर क्या बोले सूरज बड़जात्यासूरज बड़जात्या ने द न्यूज बुक यूट्यूब चैनल को बताया कि सलमान बेहद इमोशनल इंसान हैं. वो बाहर से कड़क दिखते हैं, मगर बहुत जल्द उन्हें दुख भी पहुंचता है. सूरज ने कहा- मैंने सलमान को बहुत करीब से जानता हूं. वो बहुत अकेले हैं. उनकी जिंदगी में एक अकेलापन है, जो वो कभी दिखाते नहीं हैं.
+
+उनका दिल बहुत बड़ा है, और उन्हें अपने बड़े दिल के कारण कई बार दुखी भी होना पड़ता है. वो सिर्फ बाहर से सख्त हैं. सलमान को लेकर सूरज का ये बयान उनकी पर्सनल लाइफ से जुड़ी भी कई सारी बातों को सामने रखता है. सुपरस्टार ने अपनी जिंदगी में कई लोगों को डेट किया. मगर 60 साल की उम्र में भी वो सिंगल लाइफ जी रहे हैं.
+
+सलमान की शादी का लोगों को हमेशा से इंतजार रहा है. उनके फैंस ने हमेशा चाहा है कि सलमान का घर बस जाए. Advertisement        फिल्मों से कई ज्यादा बड़ा है दोनों का रिश्तासूरज बड़जात्या ने आगे सलमान संग अपने 37 साल पुराने बॉन्ड पर भी बात की. उन्होंने कहा कि उनका रिश्ता अब फिल्मों से काफी ऊपर उठ चुका है.
+
+दोनों ने ही अपने करियर की शुरुआत साथ की थी, और सक्सेस साथ पाई इसलिए उनका रिश्ता समय के साथ और गहरा हुआ. डायरेक्टर ने कहा- हम दोनों 21 साल की उम्र में मिले थे. तब हमें कोई अंदाजा नहीं था कि जिंदगी में आगे क्या लिखा है. हम मुंबई के बैंडस्टैंड पर एकसाथ बैठा करते थे और यही चिंता होती थी कि हमारे करियर का क्या होगा.
+
+ब्लॉकबस्टर है सूरज-सलमान की जोड़ीबता दें कि सूरज बड़जात्या और सलमान खान ने अपने फिल्मी करियर की शुरुआत लगभग साथ की थी. 1989 में आई मैंने प्यार किया दोनों के करियर को चमकाने में अहम थी. इसके बाद वो कई फिल्मों के लिए साथ आए. सूरज और उनके &#039;प्रेम&#039; सलमान ने एक साथ काफी समय बिताया.
+
+मैंने प्यार किया के बाद, दोनों हम आपके हैं कौन, हम साथ साथ हैं और प्रेम रतन धन पायो के लिए साथ आए थे. सलमान और सूरज बड़जात्या का कोलैब सुपरहिट रहा है. बात करें सलमान और सूरज के प्रोजेक्ट्स की, तो डायरेक्टर की फिल्म ये प्रेम मोल लिया पिछले हफ्ते ही रिलीज हुई जिसे ऑडियंस से मिक्स रिस्पॉन्स मिला.
+
+मगर बॉक्स ऑफिस पर इसको सफलता नहीं मिल पाई. वहीं, सलमान की आज मातृभूमि रिलीज हुई है जिसे भी जनता से मिक्स रिस्पॉन्स मिला है. अब देखना है कि बॉक्स ऑफिस पर ये कैसा करती है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/sooraj-barjatya-says-salman-khan-is-lonely-emotional-previous-relationship-aishwarya-rai-katrina-kaif-tmovj-dskc-2714209-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Salman Khan Loneliness: तन्हा हैं 60 साल के सलमान खान, जिंदगी में छाया अकेलापन, 'दोस्त' सूरज बड़जात्या ने बताई दिल की बात - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 698,
+    title: `Shashi Tharoor calls out intolerance over 'Ramayana' retellings, says no single version can claim authent`,
+    slug: `shashi-tharoor-calls-out-intolerance-over-ramayana-retellings-says-no-2026`,
+    original_title: `Shashi Tharoor calls out intolerance over 'Ramayana' retellings, says no single version can claim authent`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:50Z`,
+    updated_at: `2026-12-06T13:48:50Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shashi-tharoor-calls-out-intolerance-over-ramayana-retellings-says-no-single-version-can-claim-authenticity/articleshow/136480532.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/shashi-tharoor-calls-out-intolerance-over-ramayana-retellings-says-no-2026.jpg`,
+    image_alt: `Shashi Tharoor calls out intolerance over 'Ramayana' retellings, says no single version can claim authent`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `The Ramayana has gone far beyond India's borders and exists in different forms and interpretations across many cultures. The writer and politician Shashi Tharoor recently addressed the need to preserve these different interpretations. He ch`,
+    content: `The Ramayana has gone far beyond India's borders and exists in different forms and interpretations across many cultures. The writer and politician Shashi Tharoor recently addressed the need to preserve these different interpretations. He challenged those who believe there is only one authentic version of the epic.
+
+He believes that the freedom to retell ancient stories is an important part of India's cultural identity.Shashi Tharoor criticises intolerance towards different versions of RamayanaSpeaking to PTI, Shashi Tharoor expressed his disappointment with people who oppose alternative versions of the Ramayana.
+
+He described them as "naraaz phuphas" and said he had little patience for such narrow-minded views. "Our culture has survived for 3,000 years precisely because these stories were told and retold in different parts of our country, and indeed, as we discover, in different parts of Asia," he said.
+
+Shashi Tharoor added that claiming only one version is authentic does a great disservice to India's rich civilisation and cultural history.Shashi Tharoor explores Ramayana's journey across Southeast Asia in Discovery seriesShashi Tharoor is hosting Discovery India's four-part documentary series 'Itihasa: Ramayana Beyond Borders', which explores how the epic travelled from India to Sri Lanka and several Southeast Asian countries.
+
+Speaking about his interest in the subject, he recalled discovering different versions during his time heading a United Nations office in Singapore. He mentioned Indonesia's Wayang Kulit puppet performances, Thailand's association with the name Rama and the Ramayana's presence in Cambodia and the Philippines.
+
+The story is also known by different names, including Ramakien in Thailand and Reamker in Cambodia.Shashi Tharoor shares thoughts on Ramayana adaptations and Ranbir Kapoor's filmShashi Tharoor also spoke about his interest in retelling epics, recalling that his first novel was a satirical interpretation of the Mahabharata.
+
+When asked about the upcoming Ramayana adaptation featuring Ranbir Kapoor, Sai Pallavi and Yash, he said he had not watched it yet due to his busy political schedule and work on his next book about Indian liberalism. He also recalled growing up in Kerala, where his grandmother regularly read the Ramayana during the traditional Ramayana Masam.The upcoming series will premiere on December 7 at 9 pm.
+
+New episodes will be released every week, with the show available in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada. Through the series, Shashi Tharoor hopes more Indians will discover how an epic rooted in their culture has found a home across different countries and communities.Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shashi-tharoor-calls-out-intolerance-over-ramayana-retellings-says-no-single-version-can-claim-authenticity/articleshow/136480532.cms)`,
+    title_en: `Shashi Tharoor calls out intolerance over 'Ramayana' retellings, says no single version can claim authent`,
+    summary_en: `The Ramayana has gone far beyond India's borders and exists in different forms and interpretations across many cultures. The writer and politician Shashi Tharoor recently addressed the need to preserve these different interpretations. He ch`,
+    content_en: `The Ramayana has gone far beyond India's borders and exists in different forms and interpretations across many cultures. The writer and politician Shashi Tharoor recently addressed the need to preserve these different interpretations. He challenged those who believe there is only one authentic version of the epic.
+
+He believes that the freedom to retell ancient stories is an important part of India's cultural identity.Shashi Tharoor criticises intolerance towards different versions of RamayanaSpeaking to PTI, Shashi Tharoor expressed his disappointment with people who oppose alternative versions of the Ramayana.
+
+He described them as "naraaz phuphas" and said he had little patience for such narrow-minded views. "Our culture has survived for 3,000 years precisely because these stories were told and retold in different parts of our country, and indeed, as we discover, in different parts of Asia," he said.
+
+Shashi Tharoor added that claiming only one version is authentic does a great disservice to India's rich civilisation and cultural history.Shashi Tharoor explores Ramayana's journey across Southeast Asia in Discovery seriesShashi Tharoor is hosting Discovery India's four-part documentary series 'Itihasa: Ramayana Beyond Borders', which explores how the epic travelled from India to Sri Lanka and several Southeast Asian countries.
+
+Speaking about his interest in the subject, he recalled discovering different versions during his time heading a United Nations office in Singapore. He mentioned Indonesia's Wayang Kulit puppet performances, Thailand's association with the name Rama and the Ramayana's presence in Cambodia and the Philippines.
+
+The story is also known by different names, including Ramakien in Thailand and Reamker in Cambodia.Shashi Tharoor shares thoughts on Ramayana adaptations and Ranbir Kapoor's filmShashi Tharoor also spoke about his interest in retelling epics, recalling that his first novel was a satirical interpretation of the Mahabharata.
+
+When asked about the upcoming Ramayana adaptation featuring Ranbir Kapoor, Sai Pallavi and Yash, he said he had not watched it yet due to his busy political schedule and work on his next book about Indian liberalism. He also recalled growing up in Kerala, where his grandmother regularly read the Ramayana during the traditional Ramayana Masam.The upcoming series will premiere on December 7 at 9 pm.
+
+New episodes will be released every week, with the show available in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada. Through the series, Shashi Tharoor hopes more Indians will discover how an epic rooted in their culture has found a home across different countries and communities.Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shashi-tharoor-calls-out-intolerance-over-ramayana-retellings-says-no-single-version-can-claim-authenticity/articleshow/136480532.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Shashi Tharoor calls out intolerance over 'Ramayana' retellings, says no single version can claim authent.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 699,
+    title: `ललितपुर के मड़ावरा में 3 दिन चला अखण्ड रामायण पाठ: रविवार को समापन, प्रसाद वितरण और कन्याभोज हुआ - Dainik Bhaskar`,
+    slug: `3-dainik-bhaskar-2026`,
+    original_title: `ललितपुर के मड़ावरा में 3 दिन चला अखण्ड रामायण पाठ: रविवार को समापन, प्रसाद वितरण और कन्याभोज हुआ - Dainik Bhaskar`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T13:48:54Z`,
+    updated_at: `2026-12-06T13:48:54Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/uttar-pradesh/lalitpur/madawara/news/madawara-lalitpur-akhand-ramayan-path-samapan-prasad-vitran-139903432.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/3-dainik-bhaskar-2026.jpg`,
+    image_alt: `ललितपुर के मड़ावरा में 3 दिन चला अखण्ड रामायण पाठ: रविवार को समापन, प्रसाद वितरण और कन्याभोज हुआ - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `ललितपुर के मड़ावरा नगर में मदनपुर रोड स्थित शिव मंदिर में तीन दिन तक अखण्ड श्रीरामायण पाठ हुआ। स्वर्गीय बाबूलाल कुशवाहा भदौरिया की पुण्य स्मृति में यह आयोजन शुक्रवार 4 दिसंबर से शुरू हुआ। रविवार को रामायण पाठ के समापन के साथ सुंदरकांड पाठ र`,
+    content: `ललितपुर के मड़ावरा नगर में मदनपुर रोड स्थित शिव मंदिर में तीन दिन तक अखण्ड श्रीरामायण पाठ हुआ। स्वर्गीय बाबूलाल कुशवाहा भदौरिया की पुण्य स्मृति में यह आयोजन शुक्रवार 4 दिसंबर से शुरू हुआ। रविवार को रामायण पाठ के समापन के साथ सुंदरकांड पाठ रखा गया।
+
+शुक्रवार से मंदिर परिसर में सुबह से देर रात तक जय श्रीराम के जयकारे गूंजते रहे। रामायण पाठ के साथ भजन-कीर्तन भी हुए। श्रद्धालु बारी-बारी से पाठ में शामिल हुए और भगवान श्रीराम की आराधना की। आयोजन में श्रद्धालुओं के लिए प्रसाद वितरण की व्यवस्था भी की गई।
+
+रविवार दोपहर अखण्ड रामायण पाठ का समापन हुआ। इस मौके पर सुंदरकांड पाठ, हवन-पूजन, प्रसाद वितरण और कन्याभोज रखा गया। आयोजन के लिए मंदिर परिसर में तैयारियां की गईं।
+
+आयोजन समिति ने धर्मप्रेमियों, ग्रामवासियों और क्षेत्रवासियों से कार्यक्रम में शामिल होने की अपील की।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/lalitpur/madawara/news/madawara-lalitpur-akhand-ramayan-path-samapan-prasad-vitran-139903432.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ललितपुर के मड़ावरा में 3 दिन चला अखण्ड रामायण पाठ: रविवार को समापन, प्रसाद वितरण और कन्याभोज हुआ - Dainik Bhaskar`,
+    summary_hi: `ललितपुर के मड़ावरा नगर में मदनपुर रोड स्थित शिव मंदिर में तीन दिन तक अखण्ड श्रीरामायण पाठ हुआ। स्वर्गीय बाबूलाल कुशवाहा भदौरिया की पुण्य स्मृति में यह आयोजन शुक्रवार 4 दिसंबर से शुरू हुआ। रविवार को रामायण पाठ के समापन के साथ सुंदरकांड पाठ र`,
+    content_hi: `ललितपुर के मड़ावरा नगर में मदनपुर रोड स्थित शिव मंदिर में तीन दिन तक अखण्ड श्रीरामायण पाठ हुआ। स्वर्गीय बाबूलाल कुशवाहा भदौरिया की पुण्य स्मृति में यह आयोजन शुक्रवार 4 दिसंबर से शुरू हुआ। रविवार को रामायण पाठ के समापन के साथ सुंदरकांड पाठ रखा गया।
+
+शुक्रवार से मंदिर परिसर में सुबह से देर रात तक जय श्रीराम के जयकारे गूंजते रहे। रामायण पाठ के साथ भजन-कीर्तन भी हुए। श्रद्धालु बारी-बारी से पाठ में शामिल हुए और भगवान श्रीराम की आराधना की। आयोजन में श्रद्धालुओं के लिए प्रसाद वितरण की व्यवस्था भी की गई।
+
+रविवार दोपहर अखण्ड रामायण पाठ का समापन हुआ। इस मौके पर सुंदरकांड पाठ, हवन-पूजन, प्रसाद वितरण और कन्याभोज रखा गया। आयोजन के लिए मंदिर परिसर में तैयारियां की गईं।
+
+आयोजन समिति ने धर्मप्रेमियों, ग्रामवासियों और क्षेत्रवासियों से कार्यक्रम में शामिल होने की अपील की।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/uttar-pradesh/lalitpur/madawara/news/madawara-lalitpur-akhand-ramayan-path-samapan-prasad-vitran-139903432.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ललितपुर के मड़ावरा में 3 दिन चला अखण्ड रामायण पाठ: रविवार को समापन, प्रसाद वितरण और कन्याभोज हुआ - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+{
     id: 682,
     title: `Bangladesh drop Fahima Khatun and Fariha Trisna for New Zealand tour`,
     slug: `bangladesh-drop-fahima-khatun-and-fariha-trisna-for-new-zealand-t-2026`,
