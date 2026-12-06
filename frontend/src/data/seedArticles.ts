@@ -64,7 +64,1831 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 682,
+    title: `Bangladesh drop Fahima Khatun and Fariha Trisna for New Zealand tour`,
+    slug: `bangladesh-drop-fahima-khatun-and-fariha-trisna-for-new-zealand-t-2026`,
+    original_title: `Bangladesh drop Fahima Khatun and Fariha Trisna for New Zealand tour`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:09:15Z`,
+    updated_at: `2026-12-06T04:09:15Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565273.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Bangladesh drop Fahima Khatun and Fariha Trisna for New Zealand tour`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Nigar Sultana and Nahida Akter will captain the ODI and T20I sides respectively`,
+    content: `Nigar Sultana and Nahida Akter will captain the ODI and T20I sides respectively
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565273.html?ex_cid=OTC-RSS)`,
+    title_en: `Bangladesh drop Fahima Khatun and Fariha Trisna for New Zealand tour`,
+    summary_en: `Nigar Sultana and Nahida Akter will captain the ODI and T20I sides respectively`,
+    content_en: `Nigar Sultana and Nahida Akter will captain the ODI and T20I sides respectively
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565273.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-new-zealand-vs-bangladesh-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-06 09:39:15 IST`,
+    detected_at: `2026-12-06T04:09:14Z`,
+    verified_at: `2026-12-06T04:09:15Z`,
+    approved_at: `2026-12-06T04:09:15Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Bangladesh drop Fahima Khatun and Fariha Trisna for New Zealand tour.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 683,
+    title: `Chelmsford to host Ireland Test against Bangladesh in 2027`,
+    slug: `chelmsford-to-host-ireland-test-against-bangladesh-in-2027-2026`,
+    original_title: `Chelmsford to host Ireland Test against Bangladesh in 2027`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:09:15Z`,
+    updated_at: `2026-12-06T04:09:15Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565250.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Chelmsford to host Ireland Test against Bangladesh in 2027`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Essex HQ will become UK's newest Test ground, in wake of successful ODI series in 2023`,
+    content: `Essex HQ will become UK's newest Test ground, in wake of successful ODI series in 2023
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565250.html?ex_cid=OTC-RSS)`,
+    title_en: `Chelmsford to host Ireland Test against Bangladesh in 2027`,
+    summary_en: `Essex HQ will become UK's newest Test ground, in wake of successful ODI series in 2023`,
+    content_en: `Essex HQ will become UK's newest Test ground, in wake of successful ODI series in 2023
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565250.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-683`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-06 09:39:15 IST`,
+    detected_at: `2026-12-06T04:09:14Z`,
+    verified_at: `2026-12-06T04:09:15Z`,
+    approved_at: `2026-12-06T04:09:15Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Chelmsford to host Ireland Test against Bangladesh in 2027.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 666,
+    title: `Real-time snakebite watch dashboard mooted - The New Indian Express`,
+    slug: `real-time-snakebite-watch-dashboard-mooted-the-new-indian-express-2026`,
+    original_title: `Real-time snakebite watch dashboard mooted - The New Indian Express`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:14Z`,
+    updated_at: `2026-12-06T04:08:14Z`,
+    source_name: `The New Indian Express`,
+    source_url: `https://www.newindianexpress.com/thesundaystandard/2026/Dec/06/real-time-snakebite-watch-dashboard-mooted`,
+    source_courtesy: `Source: The New Indian Express`,
+    image_url: `/images/articles/real-time-snakebite-watch-dashboard-mooted-the-new-indian-express-2026.jpg`,
+    image_alt: `Real-time snakebite watch dashboard mooted - The New Indian Express`,
+    image_courtesy: `Image: The New Indian Express (External Source Attribution)`,
+    image_photographer: `The New Indian Express`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `NEW DELHI: The Indian Council of Medical Research (ICMR) aims to develop and operationalise a digital snakebite dashboard for real-time documentation and monitoring of snake rescues, kills, sightings, and related deaths.The real-time dashbo`,
+    content: `NEW DELHI: The Indian Council of Medical Research (ICMR) aims to develop and operationalise a digital snakebite dashboard for real-time documentation and monitoring of snake rescues, kills, sightings, and related deaths.The real-time dashboard will be one of the end goals of the ICMR-funded Snakebite Awareness, Response, Prevention and Action (SARPA) programme, undertaken across 14 high-burden blocks in seven states, including Kerala and Odisha.The need for such a system was felt, as India is considered the snakebite capital of the world, reporting an estimated 58,000 deaths annually.“The development of a real-time snakebite surveillance dashboard will enable systematic tracking of snake rescues, sightings, killings, incidence and mortality,” according to the study on the SARPA project published in BMJ Open.“This tool will provide timely data to inform preventive strategies, support resource allocation and strengthen regional and national snakebite control policies,” it added..Speaking with this newspaper, Dr Jaideep C Menon, the study’s lead author, said, “In the pilot project, we have started working on the dashboard in these seven blocks.
+
+By the end of the four-year project, we will be able to launch a full-scale real-time snakebite dashboard.”“The real-time dashboard would give us numbers of snakebite, snakebite envenomation, deaths and hospitalisations over the period of the study,” said Dr Menon, Associate Dean of Research and Professor of Adult Cardiology, Amrita Institute of Medical Sciences, Kochi.
+
+The four-year multicentre research project was undertaken as it was found that of the nearly 60,000 snakebite deaths, as many as 29% occur outside hospitals.Dr Rahul Gajbhiye, Scientist E, ICMR-National Institute for Research on Women’s Health (NIRWoH) Mumbai, said, “We aim to develop and evaluate an evidence-based model that can reduce preventable snakebite deaths and disabilities.”The researchers from ICMR-NIRWoH and the Model Rural Health Research Unit Vani, Maharashtra, State Institute of Health and Family Welfare, Himachal Pradesh, and the ICMR-National Institute for Health and Care Research, Bhubaneswar, focused on developing interventions and identifying opportunities to strengthen healthcare services..Follow The New Indian Express channel on WhatsApp Download the TNIE app to stay with us and follow the latest
+
+---
+
+**Original Source:** [The New Indian Express](https://www.newindianexpress.com/thesundaystandard/2026/Dec/06/real-time-snakebite-watch-dashboard-mooted)`,
+    title_en: `Real-time snakebite watch dashboard mooted - The New Indian Express`,
+    summary_en: `NEW DELHI: The Indian Council of Medical Research (ICMR) aims to develop and operationalise a digital snakebite dashboard for real-time documentation and monitoring of snake rescues, kills, sightings, and related deaths.The real-time dashbo`,
+    content_en: `NEW DELHI: The Indian Council of Medical Research (ICMR) aims to develop and operationalise a digital snakebite dashboard for real-time documentation and monitoring of snake rescues, kills, sightings, and related deaths.The real-time dashboard will be one of the end goals of the ICMR-funded Snakebite Awareness, Response, Prevention and Action (SARPA) programme, undertaken across 14 high-burden blocks in seven states, including Kerala and Odisha.The need for such a system was felt, as India is considered the snakebite capital of the world, reporting an estimated 58,000 deaths annually.“The development of a real-time snakebite surveillance dashboard will enable systematic tracking of snake rescues, sightings, killings, incidence and mortality,” according to the study on the SARPA project published in BMJ Open.“This tool will provide timely data to inform preventive strategies, support resource allocation and strengthen regional and national snakebite control policies,” it added..Speaking with this newspaper, Dr Jaideep C Menon, the study’s lead author, said, “In the pilot project, we have started working on the dashboard in these seven blocks.
+
+By the end of the four-year project, we will be able to launch a full-scale real-time snakebite dashboard.”“The real-time dashboard would give us numbers of snakebite, snakebite envenomation, deaths and hospitalisations over the period of the study,” said Dr Menon, Associate Dean of Research and Professor of Adult Cardiology, Amrita Institute of Medical Sciences, Kochi.
+
+The four-year multicentre research project was undertaken as it was found that of the nearly 60,000 snakebite deaths, as many as 29% occur outside hospitals.Dr Rahul Gajbhiye, Scientist E, ICMR-National Institute for Research on Women’s Health (NIRWoH) Mumbai, said, “We aim to develop and evaluate an evidence-based model that can reduce preventable snakebite deaths and disabilities.”The researchers from ICMR-NIRWoH and the Model Rural Health Research Unit Vani, Maharashtra, State Institute of Health and Family Welfare, Himachal Pradesh, and the ICMR-National Institute for Health and Care Research, Bhubaneswar, focused on developing interventions and identifying opportunities to strengthen healthcare services..Follow The New Indian Express channel on WhatsApp Download the TNIE app to stay with us and follow the latest
+
+---
+
+**Original Source:** [The New Indian Express](https://www.newindianexpress.com/thesundaystandard/2026/Dec/06/real-time-snakebite-watch-dashboard-mooted)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The New Indian Express.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Real-time snakebite watch dashboard mooted - The New Indian Express.`,
+    primary_source: `The New Indian Express`,
+  },
+  {
+    id: 667,
+    title: `अमेरिका में कोविड-19 के मामलों की संख्या एक नए प्रकार के संक्रमण के कारण असामान्य रूप से बढ़ रही है। - Vietnam.vn`,
+    slug: `19-vietnamvn-2026`,
+    original_title: `अमेरिका में कोविड-19 के मामलों की संख्या एक नए प्रकार के संक्रमण के कारण असामान्य रूप से बढ़ रही है। - Vietnam.vn`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:17Z`,
+    updated_at: `2026-12-06T04:08:17Z`,
+    source_name: `Vietnam.vn`,
+    source_url: `https://www.vietnam.vn/hi/so-ca-covid-19-tai-my-tang-bat-thuong-do-bien-the-moi`,
+    source_courtesy: `Source: Vietnam.vn`,
+    image_url: `/images/articles/19-vietnamvn-2026.webp`,
+    image_alt: `अमेरिका में कोविड-19 के मामलों की संख्या एक नए प्रकार के संक्रमण के कारण असामान्य रूप से बढ़ रही है। - Vietnam.vn`,
+    image_courtesy: `Image: Vietnam.vn (External Source Attribution)`,
+    image_photographer: `Vietnam.vn`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `अमेरिका में इस साल फ्लू का मौसम जल्दी शुरू होने और साथ ही श्वसन संबंधी बीमारियों के फैलने के कारण कोविड-19 के मामलों में असामान्य रूप से वृद्धि हो रही है। माना जा रहा है कि यह वृद्धि नए PJ.2.1 वेरिएंट से जुड़ी है, जो गर्मियों में सामने आया `,
+    content: `अमेरिका में इस साल फ्लू का मौसम जल्दी शुरू होने और साथ ही श्वसन संबंधी बीमारियों के फैलने के कारण कोविड-19 के मामलों में असामान्य रूप से वृद्धि हो रही है। माना जा रहा है कि यह वृद्धि नए PJ.2.1 वेरिएंट से जुड़ी है, जो गर्मियों में सामने आया था और अब अमेरिका में सबसे आम वेरिएंट में से एक बन गया है।
+
+वाशिंगटन स्थित वियतनाम न्यूज़ एजेंसी के संवाददाता के अनुसार, पीजे.2.1 वेरिएंट, जिसे "पेरिजोव" (बृहस्पति की कक्षा पर स्थित पेरिगी) नाम दिया गया है, पिछले वेरिएंट की तुलना में कई उत्परिवर्तन प्रदर्शित करता है। ब्राउन विश्वविद्यालय के महामारी केंद्र की निदेशक डॉ. जेनिफर नुज़ो ने बताया कि शरद ऋतु में कोविड-19 और इन्फ्लूएंजा के मामलों में एक साथ वृद्धि काफी असामान्य है, क्योंकि ये दोनों वायरस आमतौर पर अलग-अलग समय पर चरम पर पहुंचते हैं।
+
+हालांकि कोविड-19 संक्रमणों और अस्पताल में भर्ती होने वालों की संख्या वर्तमान में महामारी के शुरुआती वर्षों के चरम काल की तुलना में काफी कम है, लेकिन संयुक्त राज्य अमेरिका में यह बीमारी मौसमी हो गई है। आमतौर पर, गर्मियों के अंत में मामलों की संख्या में थोड़ी वृद्धि होती है और सर्दियों के दौरान यह वृद्धि जारी रहती है।
+
+हालांकि, अमेरिकी रोग नियंत्रण एवं रोकथाम केंद्र (सीडीसी) के आंकड़ों के अनुसार, इस वर्ष अगस्त और सितंबर में कोविड-19 के मामलों में वृद्धि हुई, लेकिन ये वसंत और ग्रीष्म ऋतु की शुरुआत में देखे गए स्तर तक नहीं पहुंचे। इसलिए, जैसे-जैसे छुट्टियों का मौसम नजदीक आ रहा है, संक्रमण दर अपेक्षाकृत अधिक बनी हुई है, जिससे सर्दियों के दौरान लोगों की गतिविधियों, यात्रा योजनाओं और समारोहों पर महामारी के संभावित प्रभाव को लेकर चिंताएं बढ़ रही हैं।
+
+प्रकाशित जानकारी के अनुसार, PJ.2.1 वेरिएंट कम से कम 18 देशों में पाया गया है। विश्व स्वास्थ्य संगठन (WHO) ने नवंबर में जारी अपनी जोखिम मूल्यांकन रिपोर्ट में कहा है कि इस वेरिएंट के स्पाइक प्रोटीन में इसके निकटतम पूर्वज स्ट्रेन की तुलना में कम से कम 24 उत्परिवर्तन हैं। वैज्ञानिक वर्तमान में PJ.2.1 की विशेषताओं का अध्ययन कर रहे हैं, जिसमें इसकी संचरण क्षमता और सार्वजनिक स्वास्थ्य पर संभावित प्रभाव शामिल हैं।
+
+जानकारों के अनुसार, शरद ऋतु में कोविड-19 और इन्फ्लूएंजा में एक साथ हुई वृद्धि इस बात का संकेत देती है कि सर्दियों के दौरान श्वसन संबंधी बीमारियों से अमेरिकी स्वास्थ्य सेवा प्रणाली पर दबाव पड़ने का खतरा है।
+
+PJ.2.1 वेरिएंट, जिसमें कई उत्परिवर्तन हैं, संक्रमण के निरंतर प्रसार में योगदान दे सकता है, लेकिन इसके खतरे का स्तर और प्रतिरक्षा प्रणाली को भेदने की क्षमता का अभी और अध्ययन किया जाना बाकी है। साल के अंत में छुट्टियों के दौरान यात्रा और लोगों के एकत्र होने में वृद्धि को देखते हुए, विशेषज्ञ लोगों को, विशेष रूप से उच्च जोखिम वाले लोगों को, निवारक उपाय करते रहने की सलाह देते हैं।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/so-ca-covid-19-tai-my-tang-bat-thuong-do-bien-the-moi)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `अमेरिका में कोविड-19 के मामलों की संख्या एक नए प्रकार के संक्रमण के कारण असामान्य रूप से बढ़ रही है। - Vietnam.vn`,
+    summary_hi: `अमेरिका में इस साल फ्लू का मौसम जल्दी शुरू होने और साथ ही श्वसन संबंधी बीमारियों के फैलने के कारण कोविड-19 के मामलों में असामान्य रूप से वृद्धि हो रही है। माना जा रहा है कि यह वृद्धि नए PJ.2.1 वेरिएंट से जुड़ी है, जो गर्मियों में सामने आया `,
+    content_hi: `अमेरिका में इस साल फ्लू का मौसम जल्दी शुरू होने और साथ ही श्वसन संबंधी बीमारियों के फैलने के कारण कोविड-19 के मामलों में असामान्य रूप से वृद्धि हो रही है। माना जा रहा है कि यह वृद्धि नए PJ.2.1 वेरिएंट से जुड़ी है, जो गर्मियों में सामने आया था और अब अमेरिका में सबसे आम वेरिएंट में से एक बन गया है।
+
+वाशिंगटन स्थित वियतनाम न्यूज़ एजेंसी के संवाददाता के अनुसार, पीजे.2.1 वेरिएंट, जिसे "पेरिजोव" (बृहस्पति की कक्षा पर स्थित पेरिगी) नाम दिया गया है, पिछले वेरिएंट की तुलना में कई उत्परिवर्तन प्रदर्शित करता है। ब्राउन विश्वविद्यालय के महामारी केंद्र की निदेशक डॉ. जेनिफर नुज़ो ने बताया कि शरद ऋतु में कोविड-19 और इन्फ्लूएंजा के मामलों में एक साथ वृद्धि काफी असामान्य है, क्योंकि ये दोनों वायरस आमतौर पर अलग-अलग समय पर चरम पर पहुंचते हैं।
+
+हालांकि कोविड-19 संक्रमणों और अस्पताल में भर्ती होने वालों की संख्या वर्तमान में महामारी के शुरुआती वर्षों के चरम काल की तुलना में काफी कम है, लेकिन संयुक्त राज्य अमेरिका में यह बीमारी मौसमी हो गई है। आमतौर पर, गर्मियों के अंत में मामलों की संख्या में थोड़ी वृद्धि होती है और सर्दियों के दौरान यह वृद्धि जारी रहती है।
+
+हालांकि, अमेरिकी रोग नियंत्रण एवं रोकथाम केंद्र (सीडीसी) के आंकड़ों के अनुसार, इस वर्ष अगस्त और सितंबर में कोविड-19 के मामलों में वृद्धि हुई, लेकिन ये वसंत और ग्रीष्म ऋतु की शुरुआत में देखे गए स्तर तक नहीं पहुंचे। इसलिए, जैसे-जैसे छुट्टियों का मौसम नजदीक आ रहा है, संक्रमण दर अपेक्षाकृत अधिक बनी हुई है, जिससे सर्दियों के दौरान लोगों की गतिविधियों, यात्रा योजनाओं और समारोहों पर महामारी के संभावित प्रभाव को लेकर चिंताएं बढ़ रही हैं।
+
+प्रकाशित जानकारी के अनुसार, PJ.2.1 वेरिएंट कम से कम 18 देशों में पाया गया है। विश्व स्वास्थ्य संगठन (WHO) ने नवंबर में जारी अपनी जोखिम मूल्यांकन रिपोर्ट में कहा है कि इस वेरिएंट के स्पाइक प्रोटीन में इसके निकटतम पूर्वज स्ट्रेन की तुलना में कम से कम 24 उत्परिवर्तन हैं। वैज्ञानिक वर्तमान में PJ.2.1 की विशेषताओं का अध्ययन कर रहे हैं, जिसमें इसकी संचरण क्षमता और सार्वजनिक स्वास्थ्य पर संभावित प्रभाव शामिल हैं।
+
+जानकारों के अनुसार, शरद ऋतु में कोविड-19 और इन्फ्लूएंजा में एक साथ हुई वृद्धि इस बात का संकेत देती है कि सर्दियों के दौरान श्वसन संबंधी बीमारियों से अमेरिकी स्वास्थ्य सेवा प्रणाली पर दबाव पड़ने का खतरा है।
+
+PJ.2.1 वेरिएंट, जिसमें कई उत्परिवर्तन हैं, संक्रमण के निरंतर प्रसार में योगदान दे सकता है, लेकिन इसके खतरे का स्तर और प्रतिरक्षा प्रणाली को भेदने की क्षमता का अभी और अध्ययन किया जाना बाकी है। साल के अंत में छुट्टियों के दौरान यात्रा और लोगों के एकत्र होने में वृद्धि को देखते हुए, विशेषज्ञ लोगों को, विशेष रूप से उच्च जोखिम वाले लोगों को, निवारक उपाय करते रहने की सलाह देते हैं।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/so-ca-covid-19-tai-my-tang-bat-thuong-do-bien-the-moi)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Vietnam.vn के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक अमेरिका में कोविड-19 के मामलों की संख्या एक नए प्रकार के संक्रमण के कारण असामान्य रूप से बढ़ रही है। - Vietnam.vn से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Vietnam.vn`,
+  },
+  {
+    id: 668,
+    title: `Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood`,
+    slug: `firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood-2026`,
+    original_title: `Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:18Z`,
+    updated_at: `2026-12-06T04:08:18Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood-2026.jpg`,
+    image_alt: `Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Fort Hood (US) Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 i`,
+    content: `Fort Hood (US) Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan.
+
+https://www.thehindu.com/news/international/Nidal-Hasan-charged-with-13-counts-of-murder/article16891839.ece An officer’s shout of “Ready, aim, fire” marked the first US military execution since 1961 and the only one by a firing squad since 1945. About 55 people watched, including relatives of the victims and some of the 30 or so people wounded in the attack.
+
+Military personnel, legal representatives and journalists also observed. What are the debates surrounding Nidal Hasan’s execution? | Explained What are the debates surrounding Nidal Hasan’s execution? | Explained The move to make livestream the execution by firing squad has drawn criticism from activists, lawmakers across party lines, other nations, and international organisations alike for its “barbaric” nature and symbolism linked to autocracy and anarchy What are the debates surrounding Nidal Hasan’s execution?
+
+| Explained storyline 1 Media witnesses said Hasan did not speak and noted what appeared to be gauze near his mouth. Hasan was strapped to a chair in an enclosed outside area where vehicles were normally stored. He was wearing a burgundy red jumpsuit and a hood was placed over his head.
+
+Media witnesses were limited to two reporters selected by the Pentagon. Lucas Tomlinson of Fox News and Phil Stewart of Reuters said at a news conference that Hasan’s body barely moved as the bullets hit him. The Army said in a statement that the 13 soldiers who volunteered for the firing squad were armed with sniper rifles and scopes.
+
+Four had live ammunition and nine fired blanks. An officer stood behind them to shout the order to fire. Stewart and Tomlinson noted the soldiers wore dress uniforms. A doctor pronounced Hasan dead at 1.17 p.m. CST, about two minutes after he was shot. Hegseth wanted execution to be livestreamed President Donald Trump approved Hasan’s execution in October.
+
+Defence Secretary Pete Hegseth said the execution would be livestreamed, and the Pentagon later confirmed that plan. The bipartisan outcry that followed spurred Mr. Trump to announce the livestream wouldn’t happen. Hasan was a “vicious murderer”, Mr. Trump said in a social media post on Saturday.
+
+“So much grief and pain, so many families ripped apart by this terrorist’s monstrous actions,” Mr. Trump said. “Under my leadership, the United States will never be a safe haven for terrorists who brutally murder and attack innocent Americans.” Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief More than 50 family members of victims and survivors returned to Fort Hood to witness the U.S.
+
+military's first execution since 1961 Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief storyline 1 Hasan’s lawyers spent his final hours on a series of appeals, including one the U.S. Supreme Court denied about 10 minutes before the execution. Not long after, his attorneys released a statement saying Hasan had been denied due process.
+
+Hasan planned shooting for weeks On November 5, 2009, Hasan, a former Army psychiatrist, walked into a building where unarmed soldiers were waiting to receive medical clearance for deployment. He shouted “Allahu akbar!” – Arabic for “God is great!” – and opened fire. A police sergeant shot and paralysed him during the attack.
+
+Hasan spent weeks planning the Fort Hood shooting, including buying the handgun and seeking advice on how to reload the magazine with speed and precision. Witnesses testified that Hasan’s rapid reloading made it all but impossible to stop the massacre. Investigators said he had 400 rounds of ammunition, and they recovered 146 shell casings inside the medical building and dozens more outside, where Hasan shot soldiers in the back as they fled.
+
+All but one of the people killed were military personnel. Hasan acknowledged he was the shooter Hasan, who acted as his own attorney and made almost no attempt to defend himself at trial, acknowledged he was the shooter and described himself as a soldier who had “switched sides.” He said he wanted to stop troops from being deployed to Afghanistan, where they would kill his fellow Muslims.
+
+He said he wanted to protect Taliban fighters in what he termed an “illegal war”. Hasan was found guilty and sentenced to death in August 2013. He told a panel of mental health experts he “would still be a martyr ” if he was executed. Hasan’s attorney says execution unlawful Allowing the execution to move forward Saturday “eviscerated the rule of law”, especially the due process rights of military personnel, John G Baker, one of Hasan’s lawyers, said.
+
+“I understand how easily we can misdirect our grief and fury over horrific crimes at the time-consuming work that courts and lawyers do to ensure due process,” Baker said in a statement. “But these principles and procedures are not impediments to justice. They are the bedrock of our rule of law.” Mr.
+
+Hegseth heralded Hasan’s execution while speaking at a national defence event in Simi Valley, California. “Speaking of Islamist terrorists, one of the worst of our generation was just executed by firing squad at Fort Hood,” Hegseth said at the event at the Ronald Reagan Presidential Library.
+
+“The first military firing squad since World War II. Justice.” Rev Jeff Hood, who is associated with the national anti-capital punishment organisation Execution Intervention Project, said Hasan’s death made Americans “the mockery of the world”. “The thirteen people he killed remain dead.
+
+Not one grave opened. Not one victim sprang up from the ground,” Mr. Hood wrote in a statement. “Hasan wanted to die a martyr. We gave him exactly what he asked for before a global audience.”
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece)`,
+    title_en: `Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood`,
+    summary_en: `Fort Hood (US) Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 i`,
+    content_en: `Fort Hood (US) Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad on Saturday (December 5, 2026) by a 13-member volunteer firing squad at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan.
+
+https://www.thehindu.com/news/international/Nidal-Hasan-charged-with-13-counts-of-murder/article16891839.ece An officer’s shout of “Ready, aim, fire” marked the first US military execution since 1961 and the only one by a firing squad since 1945. About 55 people watched, including relatives of the victims and some of the 30 or so people wounded in the attack.
+
+Military personnel, legal representatives and journalists also observed. What are the debates surrounding Nidal Hasan’s execution? | Explained What are the debates surrounding Nidal Hasan’s execution? | Explained The move to make livestream the execution by firing squad has drawn criticism from activists, lawmakers across party lines, other nations, and international organisations alike for its “barbaric” nature and symbolism linked to autocracy and anarchy What are the debates surrounding Nidal Hasan’s execution?
+
+| Explained storyline 1 Media witnesses said Hasan did not speak and noted what appeared to be gauze near his mouth. Hasan was strapped to a chair in an enclosed outside area where vehicles were normally stored. He was wearing a burgundy red jumpsuit and a hood was placed over his head.
+
+Media witnesses were limited to two reporters selected by the Pentagon. Lucas Tomlinson of Fox News and Phil Stewart of Reuters said at a news conference that Hasan’s body barely moved as the bullets hit him. The Army said in a statement that the 13 soldiers who volunteered for the firing squad were armed with sniper rifles and scopes.
+
+Four had live ammunition and nine fired blanks. An officer stood behind them to shout the order to fire. Stewart and Tomlinson noted the soldiers wore dress uniforms. A doctor pronounced Hasan dead at 1.17 p.m. CST, about two minutes after he was shot. Hegseth wanted execution to be livestreamed President Donald Trump approved Hasan’s execution in October.
+
+Defence Secretary Pete Hegseth said the execution would be livestreamed, and the Pentagon later confirmed that plan. The bipartisan outcry that followed spurred Mr. Trump to announce the livestream wouldn’t happen. Hasan was a “vicious murderer”, Mr. Trump said in a social media post on Saturday.
+
+“So much grief and pain, so many families ripped apart by this terrorist’s monstrous actions,” Mr. Trump said. “Under my leadership, the United States will never be a safe haven for terrorists who brutally murder and attack innocent Americans.” Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief More than 50 family members of victims and survivors returned to Fort Hood to witness the U.S.
+
+military's first execution since 1961 Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief storyline 1 Hasan’s lawyers spent his final hours on a series of appeals, including one the U.S. Supreme Court denied about 10 minutes before the execution. Not long after, his attorneys released a statement saying Hasan had been denied due process.
+
+Hasan planned shooting for weeks On November 5, 2009, Hasan, a former Army psychiatrist, walked into a building where unarmed soldiers were waiting to receive medical clearance for deployment. He shouted “Allahu akbar!” – Arabic for “God is great!” – and opened fire. A police sergeant shot and paralysed him during the attack.
+
+Hasan spent weeks planning the Fort Hood shooting, including buying the handgun and seeking advice on how to reload the magazine with speed and precision. Witnesses testified that Hasan’s rapid reloading made it all but impossible to stop the massacre. Investigators said he had 400 rounds of ammunition, and they recovered 146 shell casings inside the medical building and dozens more outside, where Hasan shot soldiers in the back as they fled.
+
+All but one of the people killed were military personnel. Hasan acknowledged he was the shooter Hasan, who acted as his own attorney and made almost no attempt to defend himself at trial, acknowledged he was the shooter and described himself as a soldier who had “switched sides.” He said he wanted to stop troops from being deployed to Afghanistan, where they would kill his fellow Muslims.
+
+He said he wanted to protect Taliban fighters in what he termed an “illegal war”. Hasan was found guilty and sentenced to death in August 2013. He told a panel of mental health experts he “would still be a martyr ” if he was executed. Hasan’s attorney says execution unlawful Allowing the execution to move forward Saturday “eviscerated the rule of law”, especially the due process rights of military personnel, John G Baker, one of Hasan’s lawyers, said.
+
+“I understand how easily we can misdirect our grief and fury over horrific crimes at the time-consuming work that courts and lawyers do to ensure due process,” Baker said in a statement. “But these principles and procedures are not impediments to justice. They are the bedrock of our rule of law.” Mr.
+
+Hegseth heralded Hasan’s execution while speaking at a national defence event in Simi Valley, California. “Speaking of Islamist terrorists, one of the worst of our generation was just executed by firing squad at Fort Hood,” Hegseth said at the event at the Ronald Reagan Presidential Library.
+
+“The first military firing squad since World War II. Justice.” Rev Jeff Hood, who is associated with the national anti-capital punishment organisation Execution Intervention Project, said Hasan’s death made Americans “the mockery of the world”. “The thirteen people he killed remain dead.
+
+Not one grave opened. Not one victim sprang up from the ground,” Mr. Hood wrote in a statement. “Hasan wanted to die a martyr. We gave him exactly what he asked for before a global audience.”
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 669,
+    title: `परिसीमन बिल पर आरजेडी के तीन सांसदों का रुख़ क्या पार्टी की साख के लिए बनेगा चुनौती?`,
+    slug: `politics-breaking-report-94002-669-2026`,
+    original_title: `परिसीमन बिल पर आरजेडी के तीन सांसदों का रुख़ क्या पार्टी की साख के लिए बनेगा चुनौती?`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:19Z`,
+    updated_at: `2026-12-06T04:08:19Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cm0evrld7vweo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-94002-669-2026.jpg`,
+    image_alt: `परिसीमन बिल पर आरजेडी के तीन सांसदों का रुख़ क्या पार्टी की साख के लिए बनेगा चुनौती?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `परिसीमन बिल पर आरजेडी के तीन सांसदों का रुख़ क्या पार्टी की साख के लिए बनेगा चुनौती?`,
+    summary_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.`,
+    content_hi: `सेक्यूलर छवि के लिए पहचाने जाने वाली लालू प्रसाद यादव की पार्टी राष्ट्रीय जनता दल (आरजेडी) परिसीमन बिल पर वोटिंग को लेकर अब सवालों के घेरे में है.
+
+सवाल सिर्फ़ आम जनता ही नहीं, बल्कि उनके अपने परिवार वाले भी उठा रहे हैं. पार्टी के तीन सांसदों पर आरोप था कि उन्होंने लोकसभा में परिसीमन बिल के पक्ष में वोटिंग की है और इन सांसदों ने सत्तापक्ष का समर्थन किया है.
+
+इन तीन सांसदों में एक लालू प्रसाद यादव की बड़ी बेटी मीसा भारती भी शामिल हैं. उनके अलावा अभय कुमार सिन्हा और सुरेंद्र प्रसाद यादव के बारे में भी कहा जा रहा है कि उन्होंने इस बिल के पक्ष में वोटिंग की है. पहले मीसा भारती ने इन आरोपों से इनकार किया था.
+
+लेकिन बाद में मीसा भारती ने खुद स्वीकार किया कि उन्होंने इस बिल के पक्ष में वोट किया है.
+
+मीसा भारती ने मीडिया से बात करते हुए कहा, "मैं सरकार का समर्थन नहीं करती, न ही मैं बीजेपी का समर्थन करती हूं. लालू प्रसाद यादव और आरजेडी ने कभी बीजेपी का समर्थन नहीं किया है. लेकिन मैंने सिर्फ़ बिल का समर्थन किया है, क्योंकि मैं चाहती हूं कि महिलाओं को आरक्षण मिले."
+
+आजेडी की ओर से सुधाकर सिंह ही इकलौते ऐसे सांसद हैं जिन्होंने लोकसभा में इस बिल के ख़िलाफ़ वोटिंग की है.
+
+आरजेडी को लंबे वक़्त से कवर करने वाले पटना के वरिष्ठ पत्रकार फ़ैज़ान अहमद कहते हैं कि 'लोकसभा में आरजेडी के चार में से तीन सांसदों ने बिल के पक्ष में वोट किया है और इनमें लालू प्रसाद यादव की बेटी भी शामिल हैं. इसलिए ये पार्टी के बिना सहमति के ऐसा फ़ैसला नहीं लिया जा सकता.'
+
+उन्होंने इस बात पर ज़ोर दिया कि पार्टी का नेतृत्व फ़िलहाल आरजेडी नेता तेजस्वी यादव के हाथ में है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+आरजेडी नेता सुधाकर सिंह ने शुक्रवार को कहा कि परिसीमन बिल के पक्ष में वोट देने के आरोपों पर पार्टी ने तीनों सांसदों को नोटिस जारी किया है.
+
+उन्होंने दावा किया कि अगले एक हफ़्ते में तीनों सांसदों को पार्टी से निष्कासित कर दिया जाएगा.
+
+सुधाकर सिंह ने कहा, "आरजेडी हमेशा सांप्रदायिकता के ख़िलाफ़ और सामाजिक न्याय के समर्थन में लड़ती रही है. लालू प्रसाद यादव के निर्देश पर मैंने ख़ुद परिसीमन और बीजेपी के ख़िलाफ़ वोट किया. आरजेडी परिसीमन के पूरी तरह ख़िलाफ़ है."
+
+पटना के वरिष्ठ पत्रकार पुष्यमित्र ने बीबीसी न्यूज़ हिन्दी से बात करते हुए कहा कि मीसा भारती को पार्टी से निष्कासित करना मुश्किल होगा क्योंकि उन्होंने बिना तेजस्वी यादव की इजाज़त के ये क़दम नहीं उठाया होगा.
+
+पुष्यमित्र का मानना है, "शायद पार्टी में मीसा भारती और तेजस्वी का कद कम कर दिया जाए लेकिन पार्टी के लिए उन्हें निष्कासित करना मुश्किल है. क्योंकि पार्टी पहले से मुश्किल दौर से गुज़र रही है और इस वक़्त तो उन्हें पार्टी से नहीं निकाला जाएगा."
+
+पुष्यमित्र आरजेडी के रुख़ में आए बदलाव की वजह 'आईआरसीटीसी और लैंड फ़ॉर जॉब' मामले को मानते हैं.
+
+दोनों मामलों का संबंध उस समय से है, जब लालू प्रसाद यादव केंद्र में रेल मंत्री थे. इन मामलों में आरोप है कि रेलवे से जुड़े फ़ैसलों और नौकरियों के बदले लालू परिवार को ज़मीन और संपत्ति का फ़ायदा पहुंचाया गया.
+
+लैंड फ़ॉर जॉब केस में लालू यादव समेत तेजस्वी और मीसा भारती का भी नाम है.
+
+वरिष्ठ पत्रकार फ़ैज़ान अहमद ने लालू प्रसाद यादव की सेक्युलर राजनीति और बीजेपी के साथ समझौता न करने के उनके रुख़ का ज़िक्र किया. हालांकि, उनका मानना है कि परिवार की मौजूदा पीढ़ी शायद क़ानूनी परेशानियों से बचने के लिए अलग रास्ता अपना रही है.
+
+शुक्रवार को ही दिल्ली की राउज एवेन्यू कोर्ट ने आईआरसीटीसी होटल मनी-लॉन्ड्रिंग मामले में आरोप तय करने का आदेश टाल दिया है. अब अगली सुनवाई 21 दिसंबर 2026 को होगी.
+
+प्रवर्तन निदेशालय (ईडी) ने इस मामले में कुल 16 लोगों को अभियुक्त बनाया था. इनमें से पिछली अदालत ने 10 सितंबर को सात आरोपियों को आरोपमुक्त कर दिया था.
+
+न्यूज़ एजेंसी पीटीआई के अनुसार, फ़िलहाल इस मामले से जुड़ी कार्यवाही दिल्ली हाईकोर्ट में लंबित है.
+
+क्रॉस वोटिंग पर लालू यादव की बेटी रोहिणी आचार्य और बड़े बटे तेज़प्रताप यादव ने गुरुवार को इसे लोकतंत्र के लिए दुखद बताया. ये दोनों पार्टी पिछले कुछ वक़्त से तेजस्वी यादव के आलोचक रहे हैं.
+
+तेज़ प्रताप यादव ने गुरुवार एक्स पर पोस्ट कर कहा, "आज मेरा मन बहुत आहत है."
+
+बीबीसी संवाददाता सीटू तिवारी के मुताबिक़, शुक्रवार की रात रोहिणी आचार्य ने लालू यादव का कौटिल्य नगर वाला घर छोड़ दिया है.
+
+उन्होंने कहा कि उन्हें मीडिया से बात करने से मना किया जा रहा है.
+
+संजय यादव का नाम लेते हुए उन्होंने संजय को हरियाणा का संघी कहा और तेजस्वी/मीसा पर हमलावर रही.
+
+उन्होंने पत्रकारों से कहा , "ऐसा इसलिए हो रहा है क्योंकि कोई लगातार दखल दे रहा है और सबको उकसा रहा है. क्या कोई माता-पिता ऐसा होते हुए चुपचाप देखते रहेंगे? नहीं, बिल्कुल नहीं."
+
+"लालू जी अब भी बहुत मजबूत हैं. ऐसी छोटी-मोटी बाधाएं जिंदगी का हिस्सा हैं. इनसे कोई कमजोर नहीं पड़ता. हम अपनी पार्टी के सभी कार्यकर्ताओं और समर्थकों के साथ मिलकर इन 'दीमकों' यानी घुसपैठियों से निपटेंगे."
+
+आरजेडी अपनी सेक्युलर छवि के लिए जानी जाती है. पार्टी हमेशा इसका ज़िक्र करती रही है कि 'लालू प्रसाद यादव ने जेल जाना पसंद किया, मगर अपने सिद्धांतों से समझौता नहीं किया.'
+
+पत्रकार पुष्यमित्र कहते हैं कि इससे आरजेडी की सेक्युलरिज़्म वाली छवि पर ज़रूर फ़र्क़ पड़ेगा.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cm0evrld7vweo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक परिसीमन बिल पर आरजेडी के तीन सांसदों का रुख़ क्या पार्टी की साख के लिए बनेगा चुनौती? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 670,
+    title: `Bland times for India's SpiceJet: Airline halts flights over cash woes - DW.com`,
+    slug: `bland-times-for-indias-spicejet-airline-halts-flights-over-cash-woes-d-2026`,
+    original_title: `Bland times for India's SpiceJet: Airline halts flights over cash woes - DW.com`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:21Z`,
+    updated_at: `2026-12-06T04:08:21Z`,
+    source_name: `DW.com`,
+    source_url: `https://www.dw.com/en/bland-times-for-indias-spicejet-airline-halts-flights-over-cash-woes/live-80147575`,
+    source_courtesy: `Source: DW.com`,
+    image_url: `/images/articles/bland-times-for-indias-spicejet-airline-halts-flights-over-cash-woes-d-2026.jpg`,
+    image_alt: `Bland times for India's SpiceJet: Airline halts flights over cash woes - DW.com`,
+    image_courtesy: `Image: DW.com (External Source Attribution)`,
+    image_photographer: `DW.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `India's SpiceJet airline is experiencing financial turbulence. Parliament will begin its winter session December 21. Political heat is likely to soar following the approval of a bill to expand the legislature. Follow DW.`,
+    content: `India's SpiceJet airline is experiencing financial turbulence. Parliament will begin its winter session December 21. Political heat is likely to soar following the approval of a bill to expand the legislature. Follow DW.
+
+Here is our coverage of developments in India on Saturday, December 5 and Sunday, December 6:
+
+No SpiceJet commercial planes will take off for the next six days as the airline grapples with cash troubles
+
+The winter session of the parliament will be held from December 21 to 30
+
+### Indian-flagged tanker targeted in projectile attack near UAE's Fujairah, no injuries — shipping minister
+
+A crude oil tanker with 33 Indian seafarers on board was targeted in an "unknown projectile attack" on Saturday near United Arab Emirates' Fujairah, India's shipping minister Sarbananda Sonowal said in a statement on X.
+
+The Indian-flagged crude oil vessel, identified by Sonowal as MT DESH VIRAAT, was at the Fujairah Anchorage when the incident took place.
+
+Sonowal said that there were no injuries and all the crew members were safe and accounted for.
+
+"We are continuously monitoring the situation and remain in regular contact with the ship management company to ensure the ongoing security and wellbeing of our seafarers," the minister added.
+
+### Indian seafarers pay the price in US-Iran war
+
+To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
+
+### WATCH — India's ASHA workers risk safety to save lives
+
+India's Accredited Social Health Activists (ASHAs) are the backbone of frontline healthcare, supporting pregnant women and vulnerable patients. But many say they regularly face harassment, danger and poor protection.
+
+The government says it has introduced accident and disability insurance, adding that conditions are improving.
+
+ASHA workers and their representatives are still calling for stronger legal protections, dedicated support systems, emergency helplines, better pay and minimum-wage guarantees to ensure their safety and recognition.
+
+DW talks to ASHA workers in Indian-administered Kashmir’s Kupwara in this report:
+
+### India's ASHA workers risk safety to save lives
+
+### Parliament's winter Session announced, both houses to convene from December 21
+
+The winter session of the Indian parliament will steam-ahead from December 21 to 30, Union Minister of Parliamentary Affairs Kiren Rijiju announced Saturday.
+
+Lawmakers will return to the Lok Sabha and the Rajya Sabha, more than two weeks after a fierce debate erupted in the two houses during a special sitting called by Prime Minister Narendra Modi's government to table its divisive bill for the expansion of national and state legislatures.
+
+The legislation was passed by the parliament on Thursday despite an opposition pushback, setting in motion a change to India's electoral map.
+
+The bill has now been sent to the state legislatures to be ratified.
+
+The bill proposes bumping up the seats in Lok Sabha, the lower house by at least 50%, from 543 to as many as 850, through a redrawing of voting boundaries. It would also expedite plans to reserve one-third of the seats in the lower house for women.
+
+The ruling government says it is a step to improve representation but critics and opposition fear that  Modi's Bharatiya Janata Party could manipulate the redrawing of electoral boundaries to its advantage.
+
+### Cash-strapped SpiceJet halts all flights from December 5 to 10
+
+India's SpiceJet airline from today has canceled the entirety of its flight schedule, a suspension that the carrier says will last six days.
+
+The development comes as the budget airline struggles with financial and legal difficulties.
+
+Indian media reported earlier that the cash-strapped SpiceJet —  which has canceled several flights in recent weeks —  had not operated a single commercial flight on Thursday.
+
+Reports also say that the airline has delayed salary payments to its employees.
+
+On Friday, SpiceJet said in a statement that it had "voluntarily" sought permission from the government to suspend all its scheduled flights from December 5 to 10.
+
+---
+
+**Original Source:** [DW.com](https://www.dw.com/en/bland-times-for-indias-spicejet-airline-halts-flights-over-cash-woes/live-80147575)`,
+    title_en: `Bland times for India's SpiceJet: Airline halts flights over cash woes - DW.com`,
+    summary_en: `India's SpiceJet airline is experiencing financial turbulence. Parliament will begin its winter session December 21. Political heat is likely to soar following the approval of a bill to expand the legislature. Follow DW.`,
+    content_en: `India's SpiceJet airline is experiencing financial turbulence. Parliament will begin its winter session December 21. Political heat is likely to soar following the approval of a bill to expand the legislature. Follow DW.
+
+Here is our coverage of developments in India on Saturday, December 5 and Sunday, December 6:
+
+No SpiceJet commercial planes will take off for the next six days as the airline grapples with cash troubles
+
+The winter session of the parliament will be held from December 21 to 30
+
+### Indian-flagged tanker targeted in projectile attack near UAE's Fujairah, no injuries — shipping minister
+
+A crude oil tanker with 33 Indian seafarers on board was targeted in an "unknown projectile attack" on Saturday near United Arab Emirates' Fujairah, India's shipping minister Sarbananda Sonowal said in a statement on X.
+
+The Indian-flagged crude oil vessel, identified by Sonowal as MT DESH VIRAAT, was at the Fujairah Anchorage when the incident took place.
+
+Sonowal said that there were no injuries and all the crew members were safe and accounted for.
+
+"We are continuously monitoring the situation and remain in regular contact with the ship management company to ensure the ongoing security and wellbeing of our seafarers," the minister added.
+
+### Indian seafarers pay the price in US-Iran war
+
+To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video
+
+### WATCH — India's ASHA workers risk safety to save lives
+
+India's Accredited Social Health Activists (ASHAs) are the backbone of frontline healthcare, supporting pregnant women and vulnerable patients. But many say they regularly face harassment, danger and poor protection.
+
+The government says it has introduced accident and disability insurance, adding that conditions are improving.
+
+ASHA workers and their representatives are still calling for stronger legal protections, dedicated support systems, emergency helplines, better pay and minimum-wage guarantees to ensure their safety and recognition.
+
+DW talks to ASHA workers in Indian-administered Kashmir’s Kupwara in this report:
+
+### India's ASHA workers risk safety to save lives
+
+### Parliament's winter Session announced, both houses to convene from December 21
+
+The winter session of the Indian parliament will steam-ahead from December 21 to 30, Union Minister of Parliamentary Affairs Kiren Rijiju announced Saturday.
+
+Lawmakers will return to the Lok Sabha and the Rajya Sabha, more than two weeks after a fierce debate erupted in the two houses during a special sitting called by Prime Minister Narendra Modi's government to table its divisive bill for the expansion of national and state legislatures.
+
+The legislation was passed by the parliament on Thursday despite an opposition pushback, setting in motion a change to India's electoral map.
+
+The bill has now been sent to the state legislatures to be ratified.
+
+The bill proposes bumping up the seats in Lok Sabha, the lower house by at least 50%, from 543 to as many as 850, through a redrawing of voting boundaries. It would also expedite plans to reserve one-third of the seats in the lower house for women.
+
+The ruling government says it is a step to improve representation but critics and opposition fear that  Modi's Bharatiya Janata Party could manipulate the redrawing of electoral boundaries to its advantage.
+
+### Cash-strapped SpiceJet halts all flights from December 5 to 10
+
+India's SpiceJet airline from today has canceled the entirety of its flight schedule, a suspension that the carrier says will last six days.
+
+The development comes as the budget airline struggles with financial and legal difficulties.
+
+Indian media reported earlier that the cash-strapped SpiceJet —  which has canceled several flights in recent weeks —  had not operated a single commercial flight on Thursday.
+
+Reports also say that the airline has delayed salary payments to its employees.
+
+On Friday, SpiceJet said in a statement that it had "voluntarily" sought permission from the government to suspend all its scheduled flights from December 5 to 10.
+
+---
+
+**Original Source:** [DW.com](https://www.dw.com/en/bland-times-for-indias-spicejet-airline-halts-flights-over-cash-woes/live-80147575)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to DW.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Bland times for India's SpiceJet: Airline halts flights over cash woes - DW.com.`,
+    primary_source: `DW.com`,
+  },
+  {
+    id: 671,
+    title: `28,500 तक पहुंच जाएगा Nifty, गोल्‍डमैन सैक्‍स का आया बड़ा टारगेट - AajTak`,
+    slug: `28500-nifty-aajtak-2026`,
+    original_title: `28,500 तक पहुंच जाएगा Nifty, गोल्‍डमैन सैक्‍स का आया बड़ा टारगेट - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:29Z`,
+    updated_at: `2026-12-06T04:08:29Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/business/news/story/goldman-sachs-nifty-target-by-2027-last-check-details-tutd-dskc-2715015-2026-12-05`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b13fa67c0ff5-on-friday--nifty-closed-at-25-60720-down-277-pts-and-sensex-ended-98933-pts-lower-at-83-33926-302903451.jpg`,
+    image_alt: `28,500 तक पहुंच जाएगा Nifty, गोल्‍डमैन सैक्‍स का आया बड़ा टारगेट - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `28,500 तक पहुंच जाएगा Nifty, गोल्‍डमैन सैक्‍स का आया बड़ा टारगेट AajTak Goldman Sachs ने Nifty 50 का 2027 टारगेट 28,500 दिया Inshorts भारत की अर्थव्यवस्था मजबूत, इक्विटी बाजार वित्त वर्ष 27 में कर सकता है बेहतर प्रदर्शन: गोल्डमैन सैश IANS L`,
+    content: `### गोल्‍डमैन सैक्‍स ने निफ्टी को लेकर बड़ा टारगेट दे दिया है. उनका कहना है कि 2027 के आखिरी तक निफ्टी 28,500 के लेवल को पार कर सकता है. हालांकि, इस बीच में कुछ रुकावटें भी रहेंगी.
+
+भारतीय शेयर बाजार ने पिछले महीने कमाल की तेजी दिखाई थी और अब फिर से तेजी के साइन बन रहे हैं. इस बीच, गोल्‍डमैन सैक्‍स रिसर्च ने बड़ा दांवा किया है. विदेशी ब्रोकरेज का कहना है कि निफ्टी यहां से शानदार तेजी दिखाने वाला है, क्‍योंकि भारतीय इक्विटीज़ लगातार दो साल तक एशिया-पैसिफिक के बड़े मार्केट्स से पीछे रहने के बाद 2027 में वापसी करने की स्थिति में हैं.
+
+स्ट्रैटेजिस्ट्स का अनुमान है कि भारत का बेंचमार्क NIFTY 50 इंडेक्स 2027 के आखिर तक 28,500 तक पहुंच जाएगा, जो 27 नवंबर को 25,607 था. क्योंकि ग्लोबल इन्वेस्टर्स आर्टिफिशियल इंटेलिजेंस-हैवी मार्केट्स से दूर डायवर्सिफाई करना चाहते हैं और भारत जैसे सेफ असेट में पैसा लगाने पर विचार कर रहे हैं.
+
+पिछले दो सालों में, MSCI इंडिया इंडेक्स बनाम MSCI एशिया पैसिफिक एक्स-जापान इंडेक्स के आधार पर भारतीय स्टॉक्स बड़े क्षेत्र से पीछे रहे हैं. यह तुलनात्मक गिरावट 2024 के मध्य के पीक से 2026 के अंत के निचले स्तर तक 83 प्रतिशत पॉइंट की गिरावट पर पहुंच गई, जिसके पीछे घरेलू विकास में मंदी के साथ-साथ तेल के झटके, करेंसी की कमजोरी, US टैरिफ और इक्विटी पोर्टफोलियो का आउटफ्लो शामिल है. पिछले 30 सालों में लगातार दो सालों तक रीजनल लेवल पर खराब परफॉर्मेंस बहुत कम देखने को मिला था. लेकिन पिछले दो साल में भारतीय बाजार ने निवेशकों को बेहतर रिटर्न नहीं दिया है.
+
+भारतीय शेयर बाजार काफी बेहतर गोल्डमैन सैक्स रिसर्च के स्ट्रेटजिस्ट अमोरिता गोयल और सुनील कौल ने रिपोर्ट में लिखा है कि भारतीय इक्विटी में डाइवर्सिफिकेशन मिलता है, क्योंकि साउथ कोरिया और ताइवान जैसे टेक्नोलॉजी-हैवी मार्केट की तुलना में मार्केट में AI का एक्सपोजर कम है, जहां कमाई कम होने की उम्मीद है. उनका अनुमान है कि MSCI इंडिया इंडेक्स में कंपनियों की कमाई 2027 और 2028 दोनों में 15% बढ़ेगी, जो 2026 में 11% से ज्‍यादा होगी, क्योंकि कॉर्पोरेट कमाई लगातार पांच तिमाहियों में उम्मीद से बेहतर रही है.
+
+भारत की ग्रोथ मजबूत गोयल और कौल ने लिखा कि US टैरिफ, इक्विटी पोर्टफोलियो आउटफ्लो और मिडिल ईस्ट संघर्ष से हुए हालिया एनर्जी शॉक के बावजूद भारत की ग्रोथ मजबूत बनी हुई है. समय पर फिस्कल सपोर्ट, पहले मॉनेटरी ढील और मजबूत क्रेडिट ग्रोथ ने एक्टिविटी को सहारा दिया.
+
+फिर भी, आउटलुक में मैक्रो हेडविंड बने हुए हैं. गोल्डमैन सैक्स के इकोनॉमिस्ट ने अनुमान लगाया है कि 2027 में भारत में एल नीनो मौसम की रुकावटों और ज्‍यादा इनपुट कॉस्ट के बीच हेडलाइन महंगाई 5.7% रहेगी. यह एक ऐसा डायनामिक है जो रेट बढ़ाने और सख्त मॉनेटरी हालात के साथ-साथ थोड़ी कम GDP ग्रोथ के अनुमान को बढ़ावा दे सकता है. तेल की कीमतें भी विदेशी सेंटिमेंट और वैल्यूएशन के लिए एक अहम स्विंग फैक्टर बनी हुई हैं, जो बुल-केस सिनेरियो में 7-8% बढ़ सकती हैं या तेल की दिशा के आधार पर 10-12% गिर सकती हैं.
+
+(नोट- किसी भी शेयर में निवेश से पहले अपने वित्तीय सलाहकार की मदद जरूर लें.)
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/news/story/goldman-sachs-nifty-target-by-2027-last-check-details-tutd-dskc-2715015-2026-12-05)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `28,500 तक पहुंच जाएगा Nifty, गोल्‍डमैन सैक्‍स का आया बड़ा टारगेट - AajTak`,
+    summary_hi: `28,500 तक पहुंच जाएगा Nifty, गोल्‍डमैन सैक्‍स का आया बड़ा टारगेट AajTak Goldman Sachs ने Nifty 50 का 2027 टारगेट 28,500 दिया Inshorts भारत की अर्थव्यवस्था मजबूत, इक्विटी बाजार वित्त वर्ष 27 में कर सकता है बेहतर प्रदर्शन: गोल्डमैन सैश IANS L`,
+    content_hi: `### गोल्‍डमैन सैक्‍स ने निफ्टी को लेकर बड़ा टारगेट दे दिया है. उनका कहना है कि 2027 के आखिरी तक निफ्टी 28,500 के लेवल को पार कर सकता है. हालांकि, इस बीच में कुछ रुकावटें भी रहेंगी.
+
+भारतीय शेयर बाजार ने पिछले महीने कमाल की तेजी दिखाई थी और अब फिर से तेजी के साइन बन रहे हैं. इस बीच, गोल्‍डमैन सैक्‍स रिसर्च ने बड़ा दांवा किया है. विदेशी ब्रोकरेज का कहना है कि निफ्टी यहां से शानदार तेजी दिखाने वाला है, क्‍योंकि भारतीय इक्विटीज़ लगातार दो साल तक एशिया-पैसिफिक के बड़े मार्केट्स से पीछे रहने के बाद 2027 में वापसी करने की स्थिति में हैं.
+
+स्ट्रैटेजिस्ट्स का अनुमान है कि भारत का बेंचमार्क NIFTY 50 इंडेक्स 2027 के आखिर तक 28,500 तक पहुंच जाएगा, जो 27 नवंबर को 25,607 था. क्योंकि ग्लोबल इन्वेस्टर्स आर्टिफिशियल इंटेलिजेंस-हैवी मार्केट्स से दूर डायवर्सिफाई करना चाहते हैं और भारत जैसे सेफ असेट में पैसा लगाने पर विचार कर रहे हैं.
+
+पिछले दो सालों में, MSCI इंडिया इंडेक्स बनाम MSCI एशिया पैसिफिक एक्स-जापान इंडेक्स के आधार पर भारतीय स्टॉक्स बड़े क्षेत्र से पीछे रहे हैं. यह तुलनात्मक गिरावट 2024 के मध्य के पीक से 2026 के अंत के निचले स्तर तक 83 प्रतिशत पॉइंट की गिरावट पर पहुंच गई, जिसके पीछे घरेलू विकास में मंदी के साथ-साथ तेल के झटके, करेंसी की कमजोरी, US टैरिफ और इक्विटी पोर्टफोलियो का आउटफ्लो शामिल है. पिछले 30 सालों में लगातार दो सालों तक रीजनल लेवल पर खराब परफॉर्मेंस बहुत कम देखने को मिला था. लेकिन पिछले दो साल में भारतीय बाजार ने निवेशकों को बेहतर रिटर्न नहीं दिया है.
+
+भारतीय शेयर बाजार काफी बेहतर गोल्डमैन सैक्स रिसर्च के स्ट्रेटजिस्ट अमोरिता गोयल और सुनील कौल ने रिपोर्ट में लिखा है कि भारतीय इक्विटी में डाइवर्सिफिकेशन मिलता है, क्योंकि साउथ कोरिया और ताइवान जैसे टेक्नोलॉजी-हैवी मार्केट की तुलना में मार्केट में AI का एक्सपोजर कम है, जहां कमाई कम होने की उम्मीद है. उनका अनुमान है कि MSCI इंडिया इंडेक्स में कंपनियों की कमाई 2027 और 2028 दोनों में 15% बढ़ेगी, जो 2026 में 11% से ज्‍यादा होगी, क्योंकि कॉर्पोरेट कमाई लगातार पांच तिमाहियों में उम्मीद से बेहतर रही है.
+
+भारत की ग्रोथ मजबूत गोयल और कौल ने लिखा कि US टैरिफ, इक्विटी पोर्टफोलियो आउटफ्लो और मिडिल ईस्ट संघर्ष से हुए हालिया एनर्जी शॉक के बावजूद भारत की ग्रोथ मजबूत बनी हुई है. समय पर फिस्कल सपोर्ट, पहले मॉनेटरी ढील और मजबूत क्रेडिट ग्रोथ ने एक्टिविटी को सहारा दिया.
+
+फिर भी, आउटलुक में मैक्रो हेडविंड बने हुए हैं. गोल्डमैन सैक्स के इकोनॉमिस्ट ने अनुमान लगाया है कि 2027 में भारत में एल नीनो मौसम की रुकावटों और ज्‍यादा इनपुट कॉस्ट के बीच हेडलाइन महंगाई 5.7% रहेगी. यह एक ऐसा डायनामिक है जो रेट बढ़ाने और सख्त मॉनेटरी हालात के साथ-साथ थोड़ी कम GDP ग्रोथ के अनुमान को बढ़ावा दे सकता है. तेल की कीमतें भी विदेशी सेंटिमेंट और वैल्यूएशन के लिए एक अहम स्विंग फैक्टर बनी हुई हैं, जो बुल-केस सिनेरियो में 7-8% बढ़ सकती हैं या तेल की दिशा के आधार पर 10-12% गिर सकती हैं.
+
+(नोट- किसी भी शेयर में निवेश से पहले अपने वित्तीय सलाहकार की मदद जरूर लें.)
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/news/story/goldman-sachs-nifty-target-by-2027-last-check-details-tutd-dskc-2715015-2026-12-05)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक 28,500 तक पहुंच जाएगा Nifty, गोल्‍डमैन सैक्‍स का आया बड़ा टारगेट - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 672,
+    title: `Wordle today: The answer and hints for December 4, 2026 - Mashable`,
+    slug: `wordle-today-the-answer-and-hints-for-december-4-2026-mashable-2026`,
+    original_title: `Wordle today: The answer and hints for December 4, 2026 - Mashable`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:30Z`,
+    updated_at: `2026-12-06T04:08:30Z`,
+    source_name: `Mashable`,
+    source_url: `https://mashable.com/entertainment/wordle-today-answer-december-4-2026`,
+    source_courtesy: `Source: Mashable`,
+    image_url: `/images/articles/wordle-today-the-answer-and-hints-for-december-4-2026-mashable-2026.webp`,
+    image_alt: `Wordle today: The answer and hints for December 4, 2026 - Mashable`,
+    image_courtesy: `Image: Mashable (External Source Attribution)`,
+    image_photographer: `Mashable`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Today's Wordle answer should be easy to solve if you're combative.If you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading`,
+    content: `Today's Wordle answer should be easy to solve if you're combative.If you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading for some clues, tips, and strategies to assist you.
+
+SEE ALSO:
+        
+            Mahjong, Sudoku, free crossword, and more: Play games on Mashable
+            
+        
+    
+
+        SEE ALSO:
+        
+            NYT Connections hints today: Clues, answers for December 4, 2026
+            
+        
+    
+Where did Wordle come from?Originally created by engineer Josh Wardle as a gift for his partner, Wordle rapidly spread to become an international phenomenon, with thousands of people around the globe playing every day.
+
+Alternate Wordle versions created by fans also sprang up, including battle royale Squabble, music identification game Heardle, and variations like Dordle and Quordle that make you guess multiple words at once.&nbsp;Wordle eventually became so popular that it was purchased by the New York Times, and TikTok creators even livestream themselves playing.What's the best Wordle starting word?The best Wordle starting word is the one that speaks to you.
+
+But if you prefer to be strategic in your approach, we have a few ideas to help you pick a word that might help you find the solution faster. One tip is to select a word that includes at least two different vowels, plus some common consonants like S, T, R, or N.What happened to the Wordle archive?The entire archive of past Wordle puzzles was originally available for anyone to enjoy whenever they felt like it, but it was later taken down, with the website's creator stating it was done at the request of the New York Times.
+
+However, the New York Times then rolled out its own Wordle Archive, available only to NYT Games subscribers. Is Wordle getting harder?It might feel like Wordle is getting harder, but it actually isn't any more difficult than when it first began. You can turn on Wordle's Hard Mode if you're after more of a challenge, though.Here's a subtle hint for today's Wordle answer:Scuffle.Does today's Wordle answer have a double letter?No letter appears twice.Want more tech and digital culture news delivered to your inbox daily or sent straight to your device?
+
+Sign up for Mashable's Top Stories newsletter or get Mashable push alerts today.Today's Wordle is a 5-letter word that starts with...Today's Wordle starts with the letter F.The Wordle answer today is...Get your last guesses in now, because it's your final chance to solve today's Wordle before we reveal the solution.Drumroll please!The solution to today's Wordle is...FIGHTDon't feel down if you didn't manage to guess it this time.
+
+There will be a new Wordle for you to stretch your brain with tomorrow, and we'll be back again to guide you with more helpful hints. Are you also playing NYT Strands? See hints and answers for today's Strands.Reporting by Chance Townsend, Caitlin Welsh, Sam Haysom, Amanda Yeo, Shannon Connellan, Cecily Mauran, Mike Pearl, and Adam Rosenberg contributed to this article.Meet The Mashable 101: Our list of the content creators shaping the internet todayIf you're looking for more puzzles, Mashable's got games now!
+
+Check out our games hub for Mahjong, Sudoku, free crossword, and more.
+
+---
+
+**Original Source:** [Mashable](https://mashable.com/entertainment/wordle-today-answer-december-4-2026)`,
+    title_en: `Wordle today: The answer and hints for December 4, 2026 - Mashable`,
+    summary_en: `Today's Wordle answer should be easy to solve if you're combative.If you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading`,
+    content_en: `Today's Wordle answer should be easy to solve if you're combative.If you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading for some clues, tips, and strategies to assist you.
+
+SEE ALSO:
+        
+            Mahjong, Sudoku, free crossword, and more: Play games on Mashable
+            
+        
+    
+
+        SEE ALSO:
+        
+            NYT Connections hints today: Clues, answers for December 4, 2026
+            
+        
+    
+Where did Wordle come from?Originally created by engineer Josh Wardle as a gift for his partner, Wordle rapidly spread to become an international phenomenon, with thousands of people around the globe playing every day.
+
+Alternate Wordle versions created by fans also sprang up, including battle royale Squabble, music identification game Heardle, and variations like Dordle and Quordle that make you guess multiple words at once.&nbsp;Wordle eventually became so popular that it was purchased by the New York Times, and TikTok creators even livestream themselves playing.What's the best Wordle starting word?The best Wordle starting word is the one that speaks to you.
+
+But if you prefer to be strategic in your approach, we have a few ideas to help you pick a word that might help you find the solution faster. One tip is to select a word that includes at least two different vowels, plus some common consonants like S, T, R, or N.What happened to the Wordle archive?The entire archive of past Wordle puzzles was originally available for anyone to enjoy whenever they felt like it, but it was later taken down, with the website's creator stating it was done at the request of the New York Times.
+
+However, the New York Times then rolled out its own Wordle Archive, available only to NYT Games subscribers. Is Wordle getting harder?It might feel like Wordle is getting harder, but it actually isn't any more difficult than when it first began. You can turn on Wordle's Hard Mode if you're after more of a challenge, though.Here's a subtle hint for today's Wordle answer:Scuffle.Does today's Wordle answer have a double letter?No letter appears twice.Want more tech and digital culture news delivered to your inbox daily or sent straight to your device?
+
+Sign up for Mashable's Top Stories newsletter or get Mashable push alerts today.Today's Wordle is a 5-letter word that starts with...Today's Wordle starts with the letter F.The Wordle answer today is...Get your last guesses in now, because it's your final chance to solve today's Wordle before we reveal the solution.Drumroll please!The solution to today's Wordle is...FIGHTDon't feel down if you didn't manage to guess it this time.
+
+There will be a new Wordle for you to stretch your brain with tomorrow, and we'll be back again to guide you with more helpful hints. Are you also playing NYT Strands? See hints and answers for today's Strands.Reporting by Chance Townsend, Caitlin Welsh, Sam Haysom, Amanda Yeo, Shannon Connellan, Cecily Mauran, Mike Pearl, and Adam Rosenberg contributed to this article.Meet The Mashable 101: Our list of the content creators shaping the internet todayIf you're looking for more puzzles, Mashable's got games now!
+
+Check out our games hub for Mahjong, Sudoku, free crossword, and more.
+
+---
+
+**Original Source:** [Mashable](https://mashable.com/entertainment/wordle-today-answer-december-4-2026)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Mashable.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Wordle today: The answer and hints for December 4, 2026 - Mashable.`,
+    primary_source: `Mashable`,
+  },
+  {
+    id: 673,
+    title: `10,000 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, MediaTek प्रोसेसर और 44W फास्ट चार्जिंग भी - Jagran`,
+    slug: `10000-mah-vivo-5g-mediatek-44w-jagran-2026`,
+    original_title: `10,000 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, MediaTek प्रोसेसर और 44W फास्ट चार्जिंग भी - Jagran`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:32Z`,
+    updated_at: `2026-12-06T04:08:32Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/technology/tech-news-vivo-s2-fe-discount-offer-via-flipkart-10000-mah-battery-mediatek-processor-phone-under-40000-40459398.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/10000-mah-vivo-5g-mediatek-44w-jagran-2026.webp`,
+    image_alt: `10,000 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, MediaTek प्रोसेसर और 44W फास्ट चार्जिंग भी - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Vivo S2 FE 5G स्मार्टफोन Flipkart पर भारी डिस्काउंट के साथ उपलब्ध है। इसमें 10,000 mAh बैटरी, MediaTek Dimensity प्रोसेसर और 50MP कैमरा जैसे दमदार फीचर्स मिलते हैं।`,
+    content: `Vivo S2 FE 5G स्मार्टफोन Flipkart पर भारी डिस्काउंट के साथ उपलब्ध है। इसमें 10,000 mAh बैटरी, MediaTek Dimensity प्रोसेसर और 50MP कैमरा जैसे दमदार फीचर्स मिलते हैं।
+
+10,000 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, MediaTek प्रोसेसर और 44W फास्ट चार्जिंग भी
+
+जानिए मुख्य बातें और खबर का सार एक नजर में
+
+टेक्नोलॉजी डेस्क, नई दिल्ली। क्या आप भी काफी वक्त से कोई बड़ी बैटरी वाला 5G फोन खरीदने की सोच रहे हैं तो Vivo का एक शानदार 5G स्मार्टफोन अब ई-कॉमर्स प्लेटफॉर्म Flipkart पर सस्ते में खरीदने का मौका मिल रहा है। जी हां, कंपनी Vivo S2 FE पर छूट दे रही है। इस फोन में MediaTek Dimensity प्रोसेसर, 120Hz रिफ्रेश रेट वाला 1.5K AMOLED डिस्प्ले मिल रहा है।
+
+साथ ही इस फोन में 50MP कैमरा मिल रहा है। फोन में IP68 और IP69 रेटिंग भी मिल रही है। अगर आप बड़ी बैटरी और दमदार फीचर्स वाला 5G स्मार्टफोन लेने की सोच रहे हैं, तो Vivo S2 FE पर मिल रहा ये डिस्काउंट आपके लिए अच्छा मौका हो सकता है।
+
+डिस्काउंट ऑफर की बात करें तो Flipkart पर Vivo S2 FE के 6GB RAM और 128GB स्टोरेज वैरिएंट को 41% डिस्काउंट के साथ 38,999 रुपये में लिस्ट किया गया है। जबकि इसकी ओरिजिनल कीमत 65,999 रुपये बताई गई है। Flipkart पर ये फोन 35,149 रुपये की इफेक्टिव कीमत पर भी खरीदने का मौका मिल रहा है। हालांकि ये कीमत बैंक ऑफर्स के साथ मिलेगी।
+
+Flipkart Axis Bank या SBI क्रेडिट कार्ड से पेमेंट करने पर 3,850 रुपये की छूट मिल सकती है। इतना ही नहीं पुराने स्मार्टफोन को एक्सचेंज करके भी 37,100 रुपये तक की एक्सचेंज वैल्यू मिल रही है। हालांकि, एक्सचेंज वैल्यू आपके पुराने फोन के मॉडल और उसकी कंडीशन पर डिपेंड करेगी।
+
+स्पेसिफिकेशन्स की बात करें तो Vivo S2 FE में 6.83 इंच की 1.5K AMOLED डिस्प्ले मिल रही है। साथ ही इसमें 120Hz तक का रिफ्रेश रेट और 2,000 निट्स पीक ब्राइटनेस भी मिल रही है। फोन को पावर देने के लिए इसमें MediaTek Dimensity 7300e प्रोसेसर और 8GB तक RAM के साथ 128GB स्टोरेज मिल रही है।
+
+फोन में 50MP का Sony प्राइमरी कैमरा और 32MP का फ्रंट कैमरा मिल रहा है। फोन की सबसे बड़ी खासियत इसकी 10,000mAh की सिलिकॉन-कार्बन बैटरी है, जो 44W फास्ट चार्जिंग सपोर्ट करती है। इसके अलावा डिवाइस में IP68 और IP69 रेटिंग भी मिल रही है।
+
+यह भी पढ़ें- Black Friday Sale: 7200 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, 120Hz डिस्प्ले और 32MP सेल्फी कैमरा
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/technology/tech-news-vivo-s2-fe-discount-offer-via-flipkart-10000-mah-battery-mediatek-processor-phone-under-40000-40459398.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `10,000 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, MediaTek प्रोसेसर और 44W फास्ट चार्जिंग भी - Jagran`,
+    summary_hi: `Vivo S2 FE 5G स्मार्टफोन Flipkart पर भारी डिस्काउंट के साथ उपलब्ध है। इसमें 10,000 mAh बैटरी, MediaTek Dimensity प्रोसेसर और 50MP कैमरा जैसे दमदार फीचर्स मिलते हैं।`,
+    content_hi: `Vivo S2 FE 5G स्मार्टफोन Flipkart पर भारी डिस्काउंट के साथ उपलब्ध है। इसमें 10,000 mAh बैटरी, MediaTek Dimensity प्रोसेसर और 50MP कैमरा जैसे दमदार फीचर्स मिलते हैं।
+
+10,000 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, MediaTek प्रोसेसर और 44W फास्ट चार्जिंग भी
+
+जानिए मुख्य बातें और खबर का सार एक नजर में
+
+टेक्नोलॉजी डेस्क, नई दिल्ली। क्या आप भी काफी वक्त से कोई बड़ी बैटरी वाला 5G फोन खरीदने की सोच रहे हैं तो Vivo का एक शानदार 5G स्मार्टफोन अब ई-कॉमर्स प्लेटफॉर्म Flipkart पर सस्ते में खरीदने का मौका मिल रहा है। जी हां, कंपनी Vivo S2 FE पर छूट दे रही है। इस फोन में MediaTek Dimensity प्रोसेसर, 120Hz रिफ्रेश रेट वाला 1.5K AMOLED डिस्प्ले मिल रहा है।
+
+साथ ही इस फोन में 50MP कैमरा मिल रहा है। फोन में IP68 और IP69 रेटिंग भी मिल रही है। अगर आप बड़ी बैटरी और दमदार फीचर्स वाला 5G स्मार्टफोन लेने की सोच रहे हैं, तो Vivo S2 FE पर मिल रहा ये डिस्काउंट आपके लिए अच्छा मौका हो सकता है।
+
+डिस्काउंट ऑफर की बात करें तो Flipkart पर Vivo S2 FE के 6GB RAM और 128GB स्टोरेज वैरिएंट को 41% डिस्काउंट के साथ 38,999 रुपये में लिस्ट किया गया है। जबकि इसकी ओरिजिनल कीमत 65,999 रुपये बताई गई है। Flipkart पर ये फोन 35,149 रुपये की इफेक्टिव कीमत पर भी खरीदने का मौका मिल रहा है। हालांकि ये कीमत बैंक ऑफर्स के साथ मिलेगी।
+
+Flipkart Axis Bank या SBI क्रेडिट कार्ड से पेमेंट करने पर 3,850 रुपये की छूट मिल सकती है। इतना ही नहीं पुराने स्मार्टफोन को एक्सचेंज करके भी 37,100 रुपये तक की एक्सचेंज वैल्यू मिल रही है। हालांकि, एक्सचेंज वैल्यू आपके पुराने फोन के मॉडल और उसकी कंडीशन पर डिपेंड करेगी।
+
+स्पेसिफिकेशन्स की बात करें तो Vivo S2 FE में 6.83 इंच की 1.5K AMOLED डिस्प्ले मिल रही है। साथ ही इसमें 120Hz तक का रिफ्रेश रेट और 2,000 निट्स पीक ब्राइटनेस भी मिल रही है। फोन को पावर देने के लिए इसमें MediaTek Dimensity 7300e प्रोसेसर और 8GB तक RAM के साथ 128GB स्टोरेज मिल रही है।
+
+फोन में 50MP का Sony प्राइमरी कैमरा और 32MP का फ्रंट कैमरा मिल रहा है। फोन की सबसे बड़ी खासियत इसकी 10,000mAh की सिलिकॉन-कार्बन बैटरी है, जो 44W फास्ट चार्जिंग सपोर्ट करती है। इसके अलावा डिवाइस में IP68 और IP69 रेटिंग भी मिल रही है।
+
+यह भी पढ़ें- Black Friday Sale: 7200 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, 120Hz डिस्प्ले और 32MP सेल्फी कैमरा
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/technology/tech-news-vivo-s2-fe-discount-offer-via-flipkart-10000-mah-battery-mediatek-processor-phone-under-40000-40459398.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक 10,000 mAh बैटरी वाले Vivo के 5G फोन पर डिस्काउंट, MediaTek प्रोसेसर और 44W फास्ट चार्जिंग भी - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 674,
+    title: `India slams Pakistan over ‘Indian proxy’ link to Balochistan attack`,
+    slug: `india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack-2026`,
+    original_title: `India slams Pakistan over ‘Indian proxy’ link to Balochistan attack`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:33Z`,
+    updated_at: `2026-12-06T04:08:33Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack/article71781927.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack-2026.jpg`,
+    image_alt: `India slams Pakistan over ‘Indian proxy’ link to Balochistan attack`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `NEW DELHI Government sources in New Delhi denied allegations by the Chief Minister of Pakistan’s Balochistan province, who had blamed an “Indian proxy” group for the terror attack at the Reko Diq mining project. Foreigners among hostages se`,
+    content: `NEW DELHI Government sources in New Delhi denied allegations by the Chief Minister of Pakistan’s Balochistan province, who had blamed an “Indian proxy” group for the terror attack at the Reko Diq mining project. Foreigners among hostages seized in militant attack on Pakistan mine Foreigners among hostages seized in militant attack on Pakistan mine Balochistan’s government said an operation was under way for the “safe release” of the hostages after the attack on the Reko Diq project run by Canada’s Barrick Mining Corporation, which the BLF claimed Pakistan says all attackers are dead in mining camp attack;  eight hostages killed storyline 1 On Saturday (December 5, 2026), Balochistan Chief Minister Sarfraz Bugti said in a social media post that the attack on the camp had been carried out by the “Fitna al Hindustan”, a term coined by Pakistan’s government, that refers to separatist group Balochistan Liberation Army and its affiliates.
+
+“The targeting of Pakistani and foreign nationals engaged in economic and development activities is a reprehensible and unacceptable act of terrorism by this Indian proxy,” Mr. Bugti said. Indian government sources dismissed the allegations as “propaganda”, indicating the attack was a result of the internal insurgency.
+
+“Statements from official Pakistani sources about the attack, attributing it to so-called Indian proxies, are part of the usual baseless propaganda by a state that is failing at getting its own house in order,” a government source said. Pakistan routinely accuses India of backing separatist militants in Balochistan and in the past has accused Indian intelligence agencies of attempting to disrupt projects in the province, a charge India has consistently denied.
+
+I strongly condemn the heinous terrorist attack at Reko Diq, which claimed the precious lives of three foreign nationals, five innocent Pakistani civilians and one brave soldier. I express my deepest sorrow and extend heartfelt condolences to the bereaved families, as well as to the Governments and people of Australia and South Africa.
+
+I must acknowledge and recognize the dedication and sacrifices of the fallen including foreign nationals who laid their lives while contributing to the prosperity of the people of Balochistan and Pakistan. Entire nation values their devotion and wholeheartedly acknowledges their sacrifice.
+
+I commend our security forces and law enforcement agencies for their professionalism and courage in successfully concluding the rescue operation and safely evacuating over 1000 local and foreign employees. The nature and targets of this attack, especially against foreigners, expose the real agenda of Fitna-ul-Hindustan, which seeks to undermine Pakistan’s security and economic progress.
+
+Fitna-ul-Hindustan is an international terrorist organization backed by foreign proxy masters. We are resolute in bringing all perpetrators, facilitators and sponsors of this atrocious terrorist attack to justice. Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan.&mdash; Shehbaz Sharif (@CMShehbaz) December 5, 2026  I strongly condemn the heinous terrorist attack at Reko Diq, which claimed the precious lives of three foreign nationals, five innocent Pakistani civilians and one brave soldier.
+
+I express my deepest sorrow and extend heartfelt condolences to the bereaved families, as well as to the Governments and people of Australia and South Africa. I must acknowledge and recognize the dedication and sacrifices of the fallen including foreign nationals who laid their lives while contributing to the prosperity of the people of Balochistan and Pakistan.
+
+Entire nation values their devotion and wholeheartedly acknowledges their sacrifice. I commend our security forces and law enforcement agencies for their professionalism and courage in successfully concluding the rescue operation and safely evacuating over 1000 local and foreign employees.
+
+The nature and targets of this attack, especially against foreigners, expose the real agenda of Fitna-ul-Hindustan, which seeks to undermine Pakistan’s security and economic progress. Fitna-ul-Hindustan is an international terrorist organization backed by foreign proxy masters. We are resolute in bringing all perpetrators, facilitators and sponsors of this atrocious terrorist attack to justice.
+
+Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan.&mdash; Shehbaz Sharif (@CMShehbaz) December 5, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack/article71781927.ece)`,
+    title_en: `India slams Pakistan over ‘Indian proxy’ link to Balochistan attack`,
+    summary_en: `NEW DELHI Government sources in New Delhi denied allegations by the Chief Minister of Pakistan’s Balochistan province, who had blamed an “Indian proxy” group for the terror attack at the Reko Diq mining project. Foreigners among hostages se`,
+    content_en: `NEW DELHI Government sources in New Delhi denied allegations by the Chief Minister of Pakistan’s Balochistan province, who had blamed an “Indian proxy” group for the terror attack at the Reko Diq mining project. Foreigners among hostages seized in militant attack on Pakistan mine Foreigners among hostages seized in militant attack on Pakistan mine Balochistan’s government said an operation was under way for the “safe release” of the hostages after the attack on the Reko Diq project run by Canada’s Barrick Mining Corporation, which the BLF claimed Pakistan says all attackers are dead in mining camp attack;  eight hostages killed storyline 1 On Saturday (December 5, 2026), Balochistan Chief Minister Sarfraz Bugti said in a social media post that the attack on the camp had been carried out by the “Fitna al Hindustan”, a term coined by Pakistan’s government, that refers to separatist group Balochistan Liberation Army and its affiliates.
+
+“The targeting of Pakistani and foreign nationals engaged in economic and development activities is a reprehensible and unacceptable act of terrorism by this Indian proxy,” Mr. Bugti said. Indian government sources dismissed the allegations as “propaganda”, indicating the attack was a result of the internal insurgency.
+
+“Statements from official Pakistani sources about the attack, attributing it to so-called Indian proxies, are part of the usual baseless propaganda by a state that is failing at getting its own house in order,” a government source said. Pakistan routinely accuses India of backing separatist militants in Balochistan and in the past has accused Indian intelligence agencies of attempting to disrupt projects in the province, a charge India has consistently denied.
+
+I strongly condemn the heinous terrorist attack at Reko Diq, which claimed the precious lives of three foreign nationals, five innocent Pakistani civilians and one brave soldier. I express my deepest sorrow and extend heartfelt condolences to the bereaved families, as well as to the Governments and people of Australia and South Africa.
+
+I must acknowledge and recognize the dedication and sacrifices of the fallen including foreign nationals who laid their lives while contributing to the prosperity of the people of Balochistan and Pakistan. Entire nation values their devotion and wholeheartedly acknowledges their sacrifice.
+
+I commend our security forces and law enforcement agencies for their professionalism and courage in successfully concluding the rescue operation and safely evacuating over 1000 local and foreign employees. The nature and targets of this attack, especially against foreigners, expose the real agenda of Fitna-ul-Hindustan, which seeks to undermine Pakistan’s security and economic progress.
+
+Fitna-ul-Hindustan is an international terrorist organization backed by foreign proxy masters. We are resolute in bringing all perpetrators, facilitators and sponsors of this atrocious terrorist attack to justice. Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan.&mdash; Shehbaz Sharif (@CMShehbaz) December 5, 2026  I strongly condemn the heinous terrorist attack at Reko Diq, which claimed the precious lives of three foreign nationals, five innocent Pakistani civilians and one brave soldier.
+
+I express my deepest sorrow and extend heartfelt condolences to the bereaved families, as well as to the Governments and people of Australia and South Africa. I must acknowledge and recognize the dedication and sacrifices of the fallen including foreign nationals who laid their lives while contributing to the prosperity of the people of Balochistan and Pakistan.
+
+Entire nation values their devotion and wholeheartedly acknowledges their sacrifice. I commend our security forces and law enforcement agencies for their professionalism and courage in successfully concluding the rescue operation and safely evacuating over 1000 local and foreign employees.
+
+The nature and targets of this attack, especially against foreigners, expose the real agenda of Fitna-ul-Hindustan, which seeks to undermine Pakistan’s security and economic progress. Fitna-ul-Hindustan is an international terrorist organization backed by foreign proxy masters. We are resolute in bringing all perpetrators, facilitators and sponsors of this atrocious terrorist attack to justice.
+
+Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan.&mdash; Shehbaz Sharif (@CMShehbaz) December 5, 2026
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack/article71781927.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for India slams Pakistan over ‘Indian proxy’ link to Balochistan attack.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 675,
+    title: `पाकिस्तान: खनन प्रोजेक्ट कैंप पर हमले में 3 विदेशी नागरिकों समेत 16 की मौत, अब तक क्या पता है?`,
+    slug: `world-breaking-report-87388-675-2026`,
+    original_title: `पाकिस्तान: खनन प्रोजेक्ट कैंप पर हमले में 3 विदेशी नागरिकों समेत 16 की मौत, अब तक क्या पता है?`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:33Z`,
+    updated_at: `2026-12-06T04:08:33Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/c623jzvy8k37o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/world-breaking-report-87388-675-2026.jpg`,
+    image_alt: `पाकिस्तान: खनन प्रोजेक्ट कैंप पर हमले में 3 विदेशी नागरिकों समेत 16 की मौत, अब तक क्या पता है?`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि एक चरमपंथी हमले में तीन विदेशी नागरिकों समेत 9 लोगों की मौत हो गई है. सुरक्षाबलों की कार्रवाई में 7 हमलावर भी मारे गए हैं.`,
+    content: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि एक चरमपंथी हमले में तीन विदेशी नागरिकों समेत 9 लोगों की मौत हो गई है. सुरक्षाबलों की कार्रवाई में 7 हमलावर भी मारे गए हैं.
+
+बीबीसी उर्दू के मुताबिक़ मारे गए लोगों में ऑस्ट्रेलिया का एक और दक्षिण अफ़्रीका के दो नागरिक शामिल हैं. हमले में 14 लोग घायल हुए हैं.
+
+बलूचिस्तान प्रांत के अधिकारियों ने बताया था कि शुक्रवार रात को हथियारबंद लोगों ने रेको डिक़ खनन परियोजना में काम करने वाले लोगों पर हमला किया और उन्हें बंधक भी बना लिया था.
+
+इस प्रोजेक्ट साइट के कैंप पर हमले के 24 घंटे बाद पाकिस्तान सरकार ने सुरक्षाबलों के अभियान के ख़त्म होने की घोषणा की.
+
+पाकिस्तान के प्रधानमंत्री शहबाज़ शरीफ़ और विदेश मंत्री इसहाक़ डार ने इस हमले की निंदा की है.
+
+बलूचिस्तान के मुख्यमंत्री सरफराज़ बुगती ने सोशल मीडिया एक्स पर बताया कि विदेशी नागरिकों सहित 950 से अधिक लोगों को सुरक्षित स्थान पर पहुंचाया जा चुका है.
+
+बुगती ने दावा किया कि यह हमला 'फितना-उल-हिंदुस्तान' से जुड़े लोगों ने किया है.
+
+पाकिस्तान में अधिकारी बलूचिस्तान में सक्रिय प्रतिबंधित अलगाववादी संगठनों के लिए आधिकारिक तौर पर 'फितना-उल-हिंदुस्तान' शब्द का इस्तेमाल करते हैं.
+
+बलूचिस्तान लिबरेशन फ्रंट (बीएलएफ़) ने रेको डिक़ खनन परियोजना पर हुए हमले की ज़िम्मेदारी ली है. संगठन ने दावा किया कि उसने 46 लोगों को बंधक बनाया, जिनमें दो दक्षिण अफ्रीका और दो ऑस्ट्रेलिया के नागरिक हैं.
+
+पाकिस्तान के पश्चिमी हिस्से में अलगाववादी हिंसा की घटनाएं होती रहती हैं. बीएलएफ़ भी उन चरमपंथी संगठनों में शामिल है, जो इस क्षेत्र की आज़ादी की मांग कर रहे हैं.
+
+सरकार ने बताया कि हमलावरों ने 'प्रोपेगेंडा वीडियो' बनाने के बाद बंधकों की "बेरहमी से और जल्दबाज़ी में हत्या कर दी."
+
+पाकिस्तानी सरकार के मुताबिक़, बचाव अभियान के दौरान खदान में काम करने वाले 1,000 से अधिक कर्मचारियों को सुरक्षित बाहर निकाला गया. यह खदान तांबे और सोने के दुनिया के सबसे बड़े अविकसित भंडार वाले इलाकों में से एक में स्थित है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+मुख्यमंत्री सरफराज़ बुगती ने शनिवार को अपने बयान में कहा था कि अंतरराष्ट्रीय स्तर पर चरमपंथी संगठन घोषित बलूचिस्तान लिबरेशन आर्मी (बीएलए) और उससे जुड़े संगठन न तो बलूचिस्तान के लोगों का प्रतिनिधित्व करते हैं और न ही उनका इस्लाम की शिक्षाओं से कोई संबंध है.
+
+मुख्यमंत्री के बयान में कहा गया है कि इन लोगों ने जो किया है वह बलूचिस्तान के निर्दोष लोगों और उनके आर्थिक विकास और समृद्धि के ख़िलाफ़ हैं.
+
+पाकिस्तान ने हमले के पीछे सक्रिय नेटवर्क को समर्थन देने का आरोप अपने पुराने प्रतिद्वंद्वी भारत पर भी लगाया है. हालांकि, भारत ने किसी भी तरह की संलिप्तता से इनकार किया है और इस आरोप को 'बेबुनियाद' बताया है.
+
+पाकिस्तानी सरकार के साथ खदान का संयुक्त स्वामित्व रखने वाली कंपनी बैरिक माइनिंग कॉरपोरेशन ने बताया कि उसके चार कर्मचारियों और चार कॉन्ट्रैक्टरों की मौत हुई है. कंपनी ने कहा कि मृतकों के परिवारों को इसकी सूचना दे दी गई है.
+
+कंपनी के अध्यक्ष मार्क हिल ने कहा कि बैरिक माइनिंग पाकिस्तान के साथ मिलकर "अपने बाकी सभी कर्मचारियों की सुरक्षा सुनिश्चित करने के लिए लगातार काम कर रही है." उन्होंने बताया कि रेको डिक़ में सभी कामकाज रोक दिए गए हैं.
+
+ऑस्ट्रेलिया ने इससे पहले पुष्टि की थी कि परियोजना में बंधक बनाए गए करीब 30 खनिकों में उसके कम से कम दो नागरिक शामिल थे.
+
+ऑस्ट्रेलिया की विदेश मंत्री पेनी वोंग ने कहा कि पाकिस्तानी सरकार ने पुष्टि की है कि हमले से प्रभावित कई अन्य ऑस्ट्रेलियाई नागरिक अब सुरक्षित हैं.
+
+इस्लामाबाद स्थित दक्षिण अफ्रीकी उच्चायोग ने भी बीबीसी को बताया कि उसे आशंका है कि कम से कम दो दक्षिण अफ्रीकी नागरिकों को बंधक बनाया गया था.
+
+### रेको डिक़ माइनः सोने और तांबे का भंडार
+
+वॉशिंगटन स्थित थिंक टैंक 'विल्सन सेंटर' में दक्षिण एशिया मामलों के जानकार माइकल कुगेलमैन का कहना है, "यह पाकिस्तान में बड़े निवेश से जुड़ी एक महत्वपूर्ण परियोजना पर हुआ अभूतपूर्व हमला है. इसके ख़ासकर महत्वपूर्ण खनिजों के क्षेत्र में होने वाले निवेश पर गंभीर असर हो सकते हैं."
+
+रेको डिक परियोजना को सोने और तांबे के दुनिया के सबसे बड़े भंडारों में से एक माना जाता है.
+
+यह परियोजना हाल ही में बने चागाई पश्चिम ज़िले की नोकुंडी तहसील में स्थित है. परियोजना का शिविर ज़िला मुख्यालय नोकुंडी से 80 किलोमीटर उत्तर-पश्चिम में है.
+
+पूर्व मुख्यमंत्री नवाब असलम रायसानी की सरकार के कार्यकाल में एक विवाद के चलते परियोजना का काम रोक दिया गया था. इसके बाद बैरिक गोल्ड कंपनी को अंतरराष्ट्रीय मध्यस्थता संस्थानों का रुख़ करना पड़ा.
+
+एक अंतरराष्ट्रीय मध्यस्थता मंच ने अनुबंध का उल्लंघन करने के मामले में पाकिस्तान सरकार के ख़िलाफ़ फैसला सुनाया था.
+
+हालांकि, बाद में विदेशी कंपनी और पाकिस्तान सरकार के बीच समझौता हुआ. इसके बाद बैरिक गोल्ड कंपनी ने 2022 में परियोजना पर काम फिर से शुरू कर दिया.
+
+चागाई पश्चिम और चागाई पूर्व, दोनों ज़िलों में खनिज परियोजनाओं पर हमले हुए हैं, लेकिन रेको डिक परियोजना पर इस तरह का यह पहला हमला है.
+
+बलूचिस्तान को पाकिस्तान का खनिज केंद्र माना जाता है, जहाँ सोना, तांबा, कोयला, क्रोमाइट, सीसा और जस्ता सहित विभिन्न खनिजों के भंडार मौजूद हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c623jzvy8k37o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पाकिस्तान: खनन प्रोजेक्ट कैंप पर हमले में 3 विदेशी नागरिकों समेत 16 की मौत, अब तक क्या पता है?`,
+    summary_hi: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि एक चरमपंथी हमले में तीन विदेशी नागरिकों समेत 9 लोगों की मौत हो गई है. सुरक्षाबलों की कार्रवाई में 7 हमलावर भी मारे गए हैं.`,
+    content_hi: `पाकिस्तान के बलूचिस्तान प्रांत के अधिकारियों का कहना है कि एक चरमपंथी हमले में तीन विदेशी नागरिकों समेत 9 लोगों की मौत हो गई है. सुरक्षाबलों की कार्रवाई में 7 हमलावर भी मारे गए हैं.
+
+बीबीसी उर्दू के मुताबिक़ मारे गए लोगों में ऑस्ट्रेलिया का एक और दक्षिण अफ़्रीका के दो नागरिक शामिल हैं. हमले में 14 लोग घायल हुए हैं.
+
+बलूचिस्तान प्रांत के अधिकारियों ने बताया था कि शुक्रवार रात को हथियारबंद लोगों ने रेको डिक़ खनन परियोजना में काम करने वाले लोगों पर हमला किया और उन्हें बंधक भी बना लिया था.
+
+इस प्रोजेक्ट साइट के कैंप पर हमले के 24 घंटे बाद पाकिस्तान सरकार ने सुरक्षाबलों के अभियान के ख़त्म होने की घोषणा की.
+
+पाकिस्तान के प्रधानमंत्री शहबाज़ शरीफ़ और विदेश मंत्री इसहाक़ डार ने इस हमले की निंदा की है.
+
+बलूचिस्तान के मुख्यमंत्री सरफराज़ बुगती ने सोशल मीडिया एक्स पर बताया कि विदेशी नागरिकों सहित 950 से अधिक लोगों को सुरक्षित स्थान पर पहुंचाया जा चुका है.
+
+बुगती ने दावा किया कि यह हमला 'फितना-उल-हिंदुस्तान' से जुड़े लोगों ने किया है.
+
+पाकिस्तान में अधिकारी बलूचिस्तान में सक्रिय प्रतिबंधित अलगाववादी संगठनों के लिए आधिकारिक तौर पर 'फितना-उल-हिंदुस्तान' शब्द का इस्तेमाल करते हैं.
+
+बलूचिस्तान लिबरेशन फ्रंट (बीएलएफ़) ने रेको डिक़ खनन परियोजना पर हुए हमले की ज़िम्मेदारी ली है. संगठन ने दावा किया कि उसने 46 लोगों को बंधक बनाया, जिनमें दो दक्षिण अफ्रीका और दो ऑस्ट्रेलिया के नागरिक हैं.
+
+पाकिस्तान के पश्चिमी हिस्से में अलगाववादी हिंसा की घटनाएं होती रहती हैं. बीएलएफ़ भी उन चरमपंथी संगठनों में शामिल है, जो इस क्षेत्र की आज़ादी की मांग कर रहे हैं.
+
+सरकार ने बताया कि हमलावरों ने 'प्रोपेगेंडा वीडियो' बनाने के बाद बंधकों की "बेरहमी से और जल्दबाज़ी में हत्या कर दी."
+
+पाकिस्तानी सरकार के मुताबिक़, बचाव अभियान के दौरान खदान में काम करने वाले 1,000 से अधिक कर्मचारियों को सुरक्षित बाहर निकाला गया. यह खदान तांबे और सोने के दुनिया के सबसे बड़े अविकसित भंडार वाले इलाकों में से एक में स्थित है.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+मुख्यमंत्री सरफराज़ बुगती ने शनिवार को अपने बयान में कहा था कि अंतरराष्ट्रीय स्तर पर चरमपंथी संगठन घोषित बलूचिस्तान लिबरेशन आर्मी (बीएलए) और उससे जुड़े संगठन न तो बलूचिस्तान के लोगों का प्रतिनिधित्व करते हैं और न ही उनका इस्लाम की शिक्षाओं से कोई संबंध है.
+
+मुख्यमंत्री के बयान में कहा गया है कि इन लोगों ने जो किया है वह बलूचिस्तान के निर्दोष लोगों और उनके आर्थिक विकास और समृद्धि के ख़िलाफ़ हैं.
+
+पाकिस्तान ने हमले के पीछे सक्रिय नेटवर्क को समर्थन देने का आरोप अपने पुराने प्रतिद्वंद्वी भारत पर भी लगाया है. हालांकि, भारत ने किसी भी तरह की संलिप्तता से इनकार किया है और इस आरोप को 'बेबुनियाद' बताया है.
+
+पाकिस्तानी सरकार के साथ खदान का संयुक्त स्वामित्व रखने वाली कंपनी बैरिक माइनिंग कॉरपोरेशन ने बताया कि उसके चार कर्मचारियों और चार कॉन्ट्रैक्टरों की मौत हुई है. कंपनी ने कहा कि मृतकों के परिवारों को इसकी सूचना दे दी गई है.
+
+कंपनी के अध्यक्ष मार्क हिल ने कहा कि बैरिक माइनिंग पाकिस्तान के साथ मिलकर "अपने बाकी सभी कर्मचारियों की सुरक्षा सुनिश्चित करने के लिए लगातार काम कर रही है." उन्होंने बताया कि रेको डिक़ में सभी कामकाज रोक दिए गए हैं.
+
+ऑस्ट्रेलिया ने इससे पहले पुष्टि की थी कि परियोजना में बंधक बनाए गए करीब 30 खनिकों में उसके कम से कम दो नागरिक शामिल थे.
+
+ऑस्ट्रेलिया की विदेश मंत्री पेनी वोंग ने कहा कि पाकिस्तानी सरकार ने पुष्टि की है कि हमले से प्रभावित कई अन्य ऑस्ट्रेलियाई नागरिक अब सुरक्षित हैं.
+
+इस्लामाबाद स्थित दक्षिण अफ्रीकी उच्चायोग ने भी बीबीसी को बताया कि उसे आशंका है कि कम से कम दो दक्षिण अफ्रीकी नागरिकों को बंधक बनाया गया था.
+
+### रेको डिक़ माइनः सोने और तांबे का भंडार
+
+वॉशिंगटन स्थित थिंक टैंक 'विल्सन सेंटर' में दक्षिण एशिया मामलों के जानकार माइकल कुगेलमैन का कहना है, "यह पाकिस्तान में बड़े निवेश से जुड़ी एक महत्वपूर्ण परियोजना पर हुआ अभूतपूर्व हमला है. इसके ख़ासकर महत्वपूर्ण खनिजों के क्षेत्र में होने वाले निवेश पर गंभीर असर हो सकते हैं."
+
+रेको डिक परियोजना को सोने और तांबे के दुनिया के सबसे बड़े भंडारों में से एक माना जाता है.
+
+यह परियोजना हाल ही में बने चागाई पश्चिम ज़िले की नोकुंडी तहसील में स्थित है. परियोजना का शिविर ज़िला मुख्यालय नोकुंडी से 80 किलोमीटर उत्तर-पश्चिम में है.
+
+पूर्व मुख्यमंत्री नवाब असलम रायसानी की सरकार के कार्यकाल में एक विवाद के चलते परियोजना का काम रोक दिया गया था. इसके बाद बैरिक गोल्ड कंपनी को अंतरराष्ट्रीय मध्यस्थता संस्थानों का रुख़ करना पड़ा.
+
+एक अंतरराष्ट्रीय मध्यस्थता मंच ने अनुबंध का उल्लंघन करने के मामले में पाकिस्तान सरकार के ख़िलाफ़ फैसला सुनाया था.
+
+हालांकि, बाद में विदेशी कंपनी और पाकिस्तान सरकार के बीच समझौता हुआ. इसके बाद बैरिक गोल्ड कंपनी ने 2022 में परियोजना पर काम फिर से शुरू कर दिया.
+
+चागाई पश्चिम और चागाई पूर्व, दोनों ज़िलों में खनिज परियोजनाओं पर हमले हुए हैं, लेकिन रेको डिक परियोजना पर इस तरह का यह पहला हमला है.
+
+बलूचिस्तान को पाकिस्तान का खनिज केंद्र माना जाता है, जहाँ सोना, तांबा, कोयला, क्रोमाइट, सीसा और जस्ता सहित विभिन्न खनिजों के भंडार मौजूद हैं.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c623jzvy8k37o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पाकिस्तान: खनन प्रोजेक्ट कैंप पर हमले में 3 विदेशी नागरिकों समेत 16 की मौत, अब तक क्या पता है? से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 676,
+    title: `EXCLUSIVE | 'I haven't achieved anything yet': Gulveer Singh targets 1500m and 5000m at LA Olympics`,
+    slug: `exclusive-i-havent-achieved-anything-yet-gulveer-singh-targets-1500m-a-2026`,
+    original_title: `EXCLUSIVE | 'I haven't achieved anything yet': Gulveer Singh targets 1500m and 5000m at LA Olympics`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `8 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:36Z`,
+    updated_at: `2026-12-06T04:08:36Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/sports/toisa/exclusive-i-havent-achieved-anything-yet-gulveer-singh-targets-1500m-and-5000m-at-la-olympics/articleshow/136489137.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/exclusive-i-havent-achieved-anything-yet-gulveer-singh-targets-1500m-a-2026.jpg`,
+    image_alt: `EXCLUSIVE | 'I haven't achieved anything yet': Gulveer Singh targets 1500m and 5000m at LA Olympics`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `DEHRADUN: Five medals across the Commonwealth Games and Asian Games, a sub-four-minute mile and a sub-one-hour half marathon would make for a memorable year for any Indian distance runner. But for Gulveer Singh, there is little room for sat`,
+    content: `DEHRADUN: Five medals across the Commonwealth Games and Asian Games, a sub-four-minute mile and a sub-one-hour half marathon would make for a memorable year for any Indian distance runner. But for Gulveer Singh, there is little room for satisfaction just yet."I haven't achieved anything yet," Gulveer told TimesofIndia.com on the sidelines of the ninth edition of the Times of India Sports Awards (TOISA), hosted by the Government of Uttarakhand.Having won medals in the 1500m, 5000m and 10,000m at the Asian Games in Japan, Gulveer now has his eyes on direct qualification for the 1500m and 5000m at the 2028 Los Angeles Olympics, besides securing a berth at next year's World Championships.The Indian distance runner, whose weekly training mileage already goes up to 200 kilometres, spoke about the demands of competing across multiple events, proving his fellow athletes wrong at the Asian Games, his journey from preparing for Army recruitment to representing India, and what it will take to compete with the world's best.Excerpts:Five medals across the Commonwealth Games and Asian Games.
+
+How would you describe 2026?It has been a good year for me because of consistent training, hard workouts and the continuous support I have received from my foundation, the central government, SAI, JSW and the Army Sports Institute in Pune.All these organisations have been very helpful because, without them, these medals would not have been possible.
+
+We are the ones doing the training, but there is also a lot of support behind us.Have you achieved the targets you and your coach had set for 2026?I haven't achieved anything yet. If we become satisfied with what we have achieved so far, that desire within us to do more might diminish.
+
+We might not feel like pushing ourselves further.The more you polish something, the more refined it becomes. Right now, we don't have it in our minds that we should stop here or put a full stop to what we are doing.There is still so much desire within me to do even better. Whatever silver and bronze medals we have won this time, we should try to turn them into gold and silver next time.You broke the four-minute barrier in the mile and the one-hour barrier in the half marathon this year.
+
+How did you prepare for two such different events?Initially, my focus was on completing the half marathon in under 60 minutes. The coach prepared the programme for the one-mile race later. I ran the mile on the first day and the 1500m on the second day.We had a long season with the Commonwealth Games and Asian Games, so we were continuously working on endurance.
+
+Once the half marathon was over, we started working on speed.We didn't have to work separately on endurance again because we had already been doing a lot of long-distance running and endurance workouts. We continued with the long-distance running to maintain that endurance while also doing speed workouts.How special was the 1500m silver at the Asian Games, considering the 5000m and 10,000m are your main events?There was more pressure on my mind regarding the 1500m.
+
+There was a qualifying round followed by the final. There was a little more pressure in that event, and the speed was also higher.Some of the athletes from other countries had told me that I wouldn't win a medal in the 1500m.I said, let's see how much God supports me. God gave me his full support.How did you manage four races in five days at the Asian Games?We come into these competitions after doing hard training beforehand.
+
+When you have already done hard workouts and made everything difficult for yourself during training, things start feeling a little easier during competition.After the competition, I would come back and work on recovery, massage, physiotherapy and muscle release.On the 26th, there was the 10,000m, and on the 27th, there was the qualifying round of the 1500m.
+
+There was one day of rest, and then there were two consecutive days of competition.You have to keep recovering continuously. We had already worked on these things during our preparation. In the US, for instance, I ran the one-mile race on the first day and the 1500m the following day.What are your targets for 2027?If we set a particular benchmark or time, that will become the only point of focus in our minds.I haven't set any particular time or benchmark that I have to achieve.
+
+Whatever is within our capacity, we will do it to the best of our ability and keep moving forward.In February 2025, I ran 12:59 and qualified for the World Championships. What we have in mind now is to qualify for the World Championships again in 2027, just as we did in 2025.With the Los Angeles Olympics less than two years away, which events are you looking to focus on?If we are able to qualify in the 1500m, we will try to do well in both the 1500m and 5000m.
+
+We will try to improve as much as we can and qualify.Hopefully, we will qualify directly and get there rather than going through the rankings. If we miss the qualification mark by a little, then we will try through the rankings. But the intention is to get there through direct qualification.What does a normal training week look like for you?
+
+How many kilometres do you run?We have easy runs, but even those are not really light because we have to complete our mileage. The coach prepares a plan according to how many kilometres we have to cover in a week.Since there is no competition until January, he plans how much long-distance running we need to do accordingly.It is about building endurance and developing power in our muscles, including the smaller muscles.
+
+It is like how you apply manure to help a plant grow. In the same way, our muscles gradually become stronger.Our weekly mileage goes up to around 200 kilometres. It is not that difficult for us. We manage to do it according to the way our training is progressing.What will it take to make the transition from winning medals at the Asian level to competing for medals at the global level?Just as I did when I started, I have to progress gradually, step by step.We did a slightly different kind of training in 2026.
+
+In the planning for next year, the coach will make some changes accordingly. The training will be hard. It will become even harder.You have to gradually increase your capacity. If you suddenly put too much pressure on someone, the body will not be able to withstand it. We are not engines.
+
+We are human beings.In 2026, I was covering 190 kilometres. Now, the coach has increased it a little further. He might give me an average of 220 kilometres or 210 kilometres in a week. He will plan it accordingly.What differences do you notice between the way Indian distance runners train and how the world's leading athletes prepare?The way we train and the way they train is quite similar.
+
+It is not as though they have completely different facilities.The difference is perhaps in the training groups. In India, we have to train alone.If you look at sports in India, particularly athletics, there has been a lot of change over the past two or three years. The foundations are doing a lot of work, and the government is also doing a lot of work.Compared to earlier, things have become much better now.
+
+Earlier, we didn't win so many medals.You initially started running to join the Army. When did you discover competitive athletics?Before I started competing, I used to do a little bit of preparation in the village, only to prepare for Army recruitment.It was after joining the Army that I started getting some idea about competitive sport.
+
+I completed the entire Army training and continued training alongside performing my duties.There is a 12km cross-country race in the Army, and I participated in that. After that, there was an officer, Rajkumar sir, who continued to train me.Has your success changed the sporting aspirations of youngsters in your village?Yes, there has been a change compared to earlier.
+
+When I go to my village now, people talk about how much recognition someone's son from their village has earned.Earlier, not many people knew my father. Now, when he goes somewhere, people identify him as Gulveer's father.Even the elderly people in the village tell the youngsters, 'Become like him.
+
+Work hard like him, and you can also go as far as he has.'Even before me, there were a lot of people from my village who were in the Army. People continuously prepared for that, to join the Army. Things are changing a little now.How special is it to be recognised alongside some of India's finest athletes at a platform like TOISA?This is my first time in Dehradun.
+
+I would like to thank everyone for organising this awards function because this is the first time I have attended a function like this.Otherwise, I don't usually attend such functions because I focus more on my training. I had a little time, and some of my seniors also told me that I should come here.I felt good about coming because there are so many athletes, whether from hockey, boxing or other sports, who are coming here.
+
+It will be nice to meet them.Is there a particular sportsperson you are excited to meet at TOISA?When I look at others and see how popular they are, like cricketers, for example, I feel that you should build yourself up to that level.You should work on yourself. It should not be that we simply look at other people and feel happy.
+
+You should develop something within yourself and ask why they are becoming popular and why we aren't.Get the latest Sports News and Live updates. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/toisa/exclusive-i-havent-achieved-anything-yet-gulveer-singh-targets-1500m-and-5000m-at-la-olympics/articleshow/136489137.cms)`,
+    title_en: `EXCLUSIVE | 'I haven't achieved anything yet': Gulveer Singh targets 1500m and 5000m at LA Olympics`,
+    summary_en: `DEHRADUN: Five medals across the Commonwealth Games and Asian Games, a sub-four-minute mile and a sub-one-hour half marathon would make for a memorable year for any Indian distance runner. But for Gulveer Singh, there is little room for sat`,
+    content_en: `DEHRADUN: Five medals across the Commonwealth Games and Asian Games, a sub-four-minute mile and a sub-one-hour half marathon would make for a memorable year for any Indian distance runner. But for Gulveer Singh, there is little room for satisfaction just yet."I haven't achieved anything yet," Gulveer told TimesofIndia.com on the sidelines of the ninth edition of the Times of India Sports Awards (TOISA), hosted by the Government of Uttarakhand.Having won medals in the 1500m, 5000m and 10,000m at the Asian Games in Japan, Gulveer now has his eyes on direct qualification for the 1500m and 5000m at the 2028 Los Angeles Olympics, besides securing a berth at next year's World Championships.The Indian distance runner, whose weekly training mileage already goes up to 200 kilometres, spoke about the demands of competing across multiple events, proving his fellow athletes wrong at the Asian Games, his journey from preparing for Army recruitment to representing India, and what it will take to compete with the world's best.Excerpts:Five medals across the Commonwealth Games and Asian Games.
+
+How would you describe 2026?It has been a good year for me because of consistent training, hard workouts and the continuous support I have received from my foundation, the central government, SAI, JSW and the Army Sports Institute in Pune.All these organisations have been very helpful because, without them, these medals would not have been possible.
+
+We are the ones doing the training, but there is also a lot of support behind us.Have you achieved the targets you and your coach had set for 2026?I haven't achieved anything yet. If we become satisfied with what we have achieved so far, that desire within us to do more might diminish.
+
+We might not feel like pushing ourselves further.The more you polish something, the more refined it becomes. Right now, we don't have it in our minds that we should stop here or put a full stop to what we are doing.There is still so much desire within me to do even better. Whatever silver and bronze medals we have won this time, we should try to turn them into gold and silver next time.You broke the four-minute barrier in the mile and the one-hour barrier in the half marathon this year.
+
+How did you prepare for two such different events?Initially, my focus was on completing the half marathon in under 60 minutes. The coach prepared the programme for the one-mile race later. I ran the mile on the first day and the 1500m on the second day.We had a long season with the Commonwealth Games and Asian Games, so we were continuously working on endurance.
+
+Once the half marathon was over, we started working on speed.We didn't have to work separately on endurance again because we had already been doing a lot of long-distance running and endurance workouts. We continued with the long-distance running to maintain that endurance while also doing speed workouts.How special was the 1500m silver at the Asian Games, considering the 5000m and 10,000m are your main events?There was more pressure on my mind regarding the 1500m.
+
+There was a qualifying round followed by the final. There was a little more pressure in that event, and the speed was also higher.Some of the athletes from other countries had told me that I wouldn't win a medal in the 1500m.I said, let's see how much God supports me. God gave me his full support.How did you manage four races in five days at the Asian Games?We come into these competitions after doing hard training beforehand.
+
+When you have already done hard workouts and made everything difficult for yourself during training, things start feeling a little easier during competition.After the competition, I would come back and work on recovery, massage, physiotherapy and muscle release.On the 26th, there was the 10,000m, and on the 27th, there was the qualifying round of the 1500m.
+
+There was one day of rest, and then there were two consecutive days of competition.You have to keep recovering continuously. We had already worked on these things during our preparation. In the US, for instance, I ran the one-mile race on the first day and the 1500m the following day.What are your targets for 2027?If we set a particular benchmark or time, that will become the only point of focus in our minds.I haven't set any particular time or benchmark that I have to achieve.
+
+Whatever is within our capacity, we will do it to the best of our ability and keep moving forward.In February 2025, I ran 12:59 and qualified for the World Championships. What we have in mind now is to qualify for the World Championships again in 2027, just as we did in 2025.With the Los Angeles Olympics less than two years away, which events are you looking to focus on?If we are able to qualify in the 1500m, we will try to do well in both the 1500m and 5000m.
+
+We will try to improve as much as we can and qualify.Hopefully, we will qualify directly and get there rather than going through the rankings. If we miss the qualification mark by a little, then we will try through the rankings. But the intention is to get there through direct qualification.What does a normal training week look like for you?
+
+How many kilometres do you run?We have easy runs, but even those are not really light because we have to complete our mileage. The coach prepares a plan according to how many kilometres we have to cover in a week.Since there is no competition until January, he plans how much long-distance running we need to do accordingly.It is about building endurance and developing power in our muscles, including the smaller muscles.
+
+It is like how you apply manure to help a plant grow. In the same way, our muscles gradually become stronger.Our weekly mileage goes up to around 200 kilometres. It is not that difficult for us. We manage to do it according to the way our training is progressing.What will it take to make the transition from winning medals at the Asian level to competing for medals at the global level?Just as I did when I started, I have to progress gradually, step by step.We did a slightly different kind of training in 2026.
+
+In the planning for next year, the coach will make some changes accordingly. The training will be hard. It will become even harder.You have to gradually increase your capacity. If you suddenly put too much pressure on someone, the body will not be able to withstand it. We are not engines.
+
+We are human beings.In 2026, I was covering 190 kilometres. Now, the coach has increased it a little further. He might give me an average of 220 kilometres or 210 kilometres in a week. He will plan it accordingly.What differences do you notice between the way Indian distance runners train and how the world's leading athletes prepare?The way we train and the way they train is quite similar.
+
+It is not as though they have completely different facilities.The difference is perhaps in the training groups. In India, we have to train alone.If you look at sports in India, particularly athletics, there has been a lot of change over the past two or three years. The foundations are doing a lot of work, and the government is also doing a lot of work.Compared to earlier, things have become much better now.
+
+Earlier, we didn't win so many medals.You initially started running to join the Army. When did you discover competitive athletics?Before I started competing, I used to do a little bit of preparation in the village, only to prepare for Army recruitment.It was after joining the Army that I started getting some idea about competitive sport.
+
+I completed the entire Army training and continued training alongside performing my duties.There is a 12km cross-country race in the Army, and I participated in that. After that, there was an officer, Rajkumar sir, who continued to train me.Has your success changed the sporting aspirations of youngsters in your village?Yes, there has been a change compared to earlier.
+
+When I go to my village now, people talk about how much recognition someone's son from their village has earned.Earlier, not many people knew my father. Now, when he goes somewhere, people identify him as Gulveer's father.Even the elderly people in the village tell the youngsters, 'Become like him.
+
+Work hard like him, and you can also go as far as he has.'Even before me, there were a lot of people from my village who were in the Army. People continuously prepared for that, to join the Army. Things are changing a little now.How special is it to be recognised alongside some of India's finest athletes at a platform like TOISA?This is my first time in Dehradun.
+
+I would like to thank everyone for organising this awards function because this is the first time I have attended a function like this.Otherwise, I don't usually attend such functions because I focus more on my training. I had a little time, and some of my seniors also told me that I should come here.I felt good about coming because there are so many athletes, whether from hockey, boxing or other sports, who are coming here.
+
+It will be nice to meet them.Is there a particular sportsperson you are excited to meet at TOISA?When I look at others and see how popular they are, like cricketers, for example, I feel that you should build yourself up to that level.You should work on yourself. It should not be that we simply look at other people and feel happy.
+
+You should develop something within yourself and ask why they are becoming popular and why we aren't.Get the latest Sports News and Live updates. Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/toisa/exclusive-i-havent-achieved-anything-yet-gulveer-singh-targets-1500m-and-5000m-at-la-olympics/articleshow/136489137.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for EXCLUSIVE | 'I haven't achieved anything yet': Gulveer Singh targets 1500m and 5000m at LA Olympics.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 677,
+    title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    slug: `sports-breaking-report-42854-677-2026`,
+    original_title: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:54Z`,
+    updated_at: `2026-12-06T04:08:54Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cqglr89jlzg1o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-42854-677-2026.jpg`,
+    image_alt: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी`,
+    summary_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामन`,
+    content_hi: `न्यूज़ीलैंड के ख़िलाफ़ दूसरा टेस्ट मैच ड्रॉ होने के बाद हुई प्रेस कॉन्फ़्रेंस में भारतीय पुरुष क्रिकेट टीम के हेड कोच गौतम गंभीर ने पूर्व क्रिकेटरों और कमेंटेटर्स पर टिप्पणी की थी. इसके बाद अब कुछ पूर्व क्रिकेटरों और कमेंटेटर्स के बयान सामने आए हैं.
+
+पूर्व भारतीय कोच रवि शास्त्री, कमेंटेटर हर्षा भोगले, पूर्व तेज़ गेंदबाज़ वेंकटेश प्रसाद और पूर्व बल्लेबाज़ संजय मांजरेकर ने गंभीर की टिप्पणियों पर प्रतिक्रिया दी है.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भी टीम में स्पिनर न रखने के फ़ैसले पर सवाल उठाए.
+
+वहीं, पूर्व भारतीय कप्तान सुनील गावस्कर ने फ़िलहाल इस विवाद पर कुछ भी कहने से परहेज़ किया है.
+
+दरअसल, भारत और न्यूज़ीलैंड के बीच दो टेस्ट मैचों की सिरीज़ 0-0 से ड्रॉ रही. पर न्यूज़ीलैंड के ख़िलाफ़ दोनों टेस्ट मैचों में मोहम्मद सिराज को प्लेइंग इलेवन में जगह नहीं मिली.
+
+रविंद्र जडेजा को भी दोनों टेस्ट में बाहर रखा गया.
+
+तभी से गौतम गंभीर की रणनीति पर सवाल उठने शुरू हुए थे.
+
+रवि शास्त्री ने एक्स पर लिखा "भारत के हेड कोच को सलाम! एक ऐसी टीम के साथ टेस्ट सिरीज़ ड्रॉ कराना, जो हमेशा ही बदलाव के दौर से गुजर रही हो, वाकई एक बड़ी उपलब्धि है! यहाँ अनुभव होना न होना मायने नहीं रखता, बदलाव तो बस स्थायी है. बहुत बढ़िया!"
+
+न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सीरीज़ के पहले मैच में मोहम्मद सिराज को शामिल न करने पर गावस्कर समेत कई एक्सपर्ट्स ने नाराज़गी जताई थी.
+
+पूर्व भारतीय क्रिकेटर और कमेंटेटर सुनील गावस्कर ने सोनी स्पोर्ट्स पर एक चर्चा के दौरान कहा, "जब उन्होंने आख़िरी वनडे खेला तो मुझे लगा था कि वे उन्हें टेस्ट में खिलाने जा रहे हैं. लेकिन यह एक हैरानी की बात है. मुझे नहीं लगता कि उन्होंने भारत को निराश किया है. उन्होंने भारत को कभी निराश नहीं किया."
+
+भारत दोनों टेस्ट ड्रॉ कराने में सफल रहा, लेकिन गेंदबाज़ी के सेलेक्शन पर सवाल उठे थे.
+
+पूर्व भारतीय स्पिनर रविचंद्रन अश्विन ने भारतीय टीम के सेलेक्शन के एक और फ़ैसले पर सवाल उठाया.
+
+इंडियन एक्सप्रेस के मुताबिक़ उन्होंने क्रीकइन्फो से बात करते हुए बताया, "टीम मैनेजमेंट ने न्यूज़ीलैंड की पिचों को देखे बिना ही टेस्ट सिरीज़ में स्पेशलिस्ट स्पिनर की ज़रूरत नहीं होने का फ़ैसला कर लिया.''
+
+उन्होंने कहा कि कुलदीप को भारतीय टेस्ट टीम में चुना गया था, लेकिन दोनों टेस्ट मैच शुरू होने से पहले ही यह तय कर लिया गया कि टीम को स्पिनर की ज़रूरत नहीं है.
+
+अश्विन ने सवाल किया कि अगर न्यूज़ीलैंड भारत के ख़िलाफ़ अपनी पिचों को स्पिन के मुताबिक़ बना देता तो भारतीय टीम क्या करती?
+
+उन्होंने कहा कि न्यूज़ीलैंड ने भारत को उसके घरेलू माहौल में स्पिन वाली पिचों पर हराया था. ऐसे में वह भी भारत के ख़िलाफ़ वैसी ही रणनीति अपना सकता था.
+
+अश्विन ने इन फ़ैसलों को हैरान करने वाला बताया और कहा कि हाल में जो कुछ हुआ उससे टीम की  स्ट्रेटजी और दिशा को लेकर सवाल पैदा होते हैं."
+
+### गौतम गंभीर ने प्रेस कॉन्फ़्रेंस में क्या कहा
+
+प्रेस कॉन्फ़्रेंस के दौरान उन्होंने आलोचना करने वाले कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर निशाना साधा.
+
+गौतम गंभीर ने कहा, "मेरे फ़ैसलों पर सवाल उठाए जा सकते हैं, लेकिन मेरी नीयत पर सवाल उठाने का किसी को अधिकार नहीं है. ड्रेसिंग रूम में बैठे लोग भारतीय क्रिकेट की चिंता बाहर बैठे लोगों से ज़्यादा करते हैं और यही हक़ीक़त है."
+
+गंभीर ने कुछ पूर्व क्रिकेटर्स और कमेंटेटर्स पर तंज़ करते हुए कहा, "उनसे इतना ही कहूंगा कि उतना ही बोलना जितना ले पाओ, क्योंकि मुझमें लेने की हिम्मत है, उनमें लेने की हिम्मत नहीं होगी."
+
+गंभीर ने कुछ कमेंटेटर्स के एनआरआई स्टेटस और उनके क्रिकेट अनुभव पर भी सवाल उठाए.
+
+उन्होंने कहा कि ड्रेसिंग रूम में ऐसे लोगों की राय का कोई अहमियत नहीं है और भारतीय क्रिकेट में उनका कॉन्ट्रीब्यूशन भी अब कुछ नहीं है. हालांकि, गंभीर ने किसी का नाम नहीं लिया.
+
+गौतम गंभीर की इन टिप्पणियों पर कई लोगों ने आपत्ति जताई है.
+
+### कमेंटेटर हर्षा भोगले का क्रिकेटिंग अंदाज़ में जवाब
+
+हर्षा भोगले ने भी गंभीर की टिप्पणी पर प्रतिक्रिया दी. उन्होंने किसी का नाम लिए बिना क्रिकेट की भाषा में जवाब दिया.
+
+भोगले ने एक्स पर लिखा, "जैसा कि सभी अच्छे बल्लेबाज़ जानते हैं, लंबी पारी खेलने के लिए ऑफ़ स्टंप के बाहर की कुछ गेंदें छोड़नी पड़ती हैं. ऐसा करने पर गेंदबाज़ की आक्रामकता बेकार हो जाती है. मैंने लंबी पारी खेली है. एक और गेंद छोड़ रहा हूं और अगली गेंद खेलने के लिए अपना गार्ड ले रहा हूं."
+
+पूर्व भारतीय तेज़ गेंदबाज़ वेंकटेश प्रसाद ने गंभीर की टिप्पणी की तीखी आलोचना की. उन्होंने कहा कि एक कोच के तौर पर गंभीर की भाषा और रवैया ठीक नहीं था.
+
+प्रसाद ने लिखा कि गंभीर भावुक स्वभाव के हैं और आलोचना को व्यक्तिगत तौर पर लेते हैं.
+
+उनके मुताबिक़, पूर्व क्रिकेटरों ने भारतीय टीम की आलोचना करते हुए काफ़ी संयम बरता है.
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cqglr89jlzg1o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर बनाम पूर्व क्रिकेटर्स: आलोचना, तल्ख़ी और पलटवार की पूरी कहानी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 678,
+    title: `King': Shah Rukh Khan and Kareena Kapoor Khan's 'Daddy Cool' song plays during Barcelona vs Celta Vigo h`,
+    slug: `king-shah-rukh-khan-and-kareena-kapoor-khans-daddy-cool-song-plays-dur-2026`,
+    original_title: `King': Shah Rukh Khan and Kareena Kapoor Khan's 'Daddy Cool' song plays during Barcelona vs Celta Vigo h`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:08:56Z`,
+    updated_at: `2026-12-06T04:08:56Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-shah-rukh-khan-and-kareena-kapoor-khans-daddy-cool-song-plays-during-barcelona-vs-celta-vigo-half-time-bollywood-fans-react-watch/articleshow/136491715.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/king-shah-rukh-khan-and-kareena-kapoor-khans-daddy-cool-song-plays-dur-2026.jpg`,
+    image_alt: `King': Shah Rukh Khan and Kareena Kapoor Khan's 'Daddy Cool' song plays during Barcelona vs Celta Vigo h`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Shah Rukh Khan has found an unexpected international platform to promote his upcoming film ‘King’ - LaLiga matches.Those who tuned in to watch the Barcelona vs Celta Vigo football match at Camp Nou Stadium on Saturday, were pleasantly surpr`,
+    content: `Shah Rukh Khan has found an unexpected international platform to promote his upcoming film ‘King’ - LaLiga matches.Those who tuned in to watch the Barcelona vs Celta Vigo football match at Camp Nou Stadium on Saturday, were pleasantly surprised to hear a Bollywood song, ‘Daddy Cool’, from the upcoming action film, blasting on speakers at the stadium during the half-time break.
+
+The unexpected moment caught the attention of fans who were tuning in to watch the match on their television sets.Capturing the moment on their phones, fans of the Bollywood superstar took to social media to express their excitement. Reacting to the moment, one fan wrote, "its Crazy", while another said, "Legend SRK seems to have revived Daddy Cool globally".
+
+A third fan shared their excitement, writing, "Being a fan of both Barcelona and Shah Rukh Khan has me going absolutely crazy right now!"The song's appearance at the football match comes amid growing anticipation for ‘King’, which is scheduled to release in theatres on December 24.
+
+Although releasing amid a crowded box office window, with 'Avengers: Doomsday' and 'Dune: Part Three' releasing just a week prior, the film has managed to get a firm footing at the box office.With advance bookings now open in overseas territories, the film's opening-day collections have reportedly reached nearly USD 87,000 across nine territories, with the total rising to more than USD 108,000 with the inclusion of blocked seats.The film has also received a public show of support from filmmaker Karan Johar, who recently spoke about it during an interview marking the legacy of ‘Kabhi Khushi Kabhie Gham’.
+
+"Shah Rukh Khan has a massive movie coming out in December, and he's kept away from everything coz he rightfully wants to explode. I'm so rooting for King because Suhana is in it too. I know it's going to be a massive blockbuster," Johar said.Directed by Siddharth Anand, ‘King’ reunites Shah Rukh Khan with his ‘Pathaan’ collaborator.
+
+The film features Deepika Padukone, Suhana Khan, who makes her acting debut with the project, Abhishek Bachchan and others.Meanwhile, an unconfirmed plot summary circulating online describes the film as "A deadly assassin navigates the underworld while confronting high-stakes emotional conflicts and a romantic relationship." As per reports, the film is rumoured to be one of SRK's longest films to date, with an estimated runtime of over 3 hours.
+
+However, an official confirmation on the same is still awaited.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-shah-rukh-khan-and-kareena-kapoor-khans-daddy-cool-song-plays-during-barcelona-vs-celta-vigo-half-time-bollywood-fans-react-watch/articleshow/136491715.cms)`,
+    title_en: `King': Shah Rukh Khan and Kareena Kapoor Khan's 'Daddy Cool' song plays during Barcelona vs Celta Vigo h`,
+    summary_en: `Shah Rukh Khan has found an unexpected international platform to promote his upcoming film ‘King’ - LaLiga matches.Those who tuned in to watch the Barcelona vs Celta Vigo football match at Camp Nou Stadium on Saturday, were pleasantly surpr`,
+    content_en: `Shah Rukh Khan has found an unexpected international platform to promote his upcoming film ‘King’ - LaLiga matches.Those who tuned in to watch the Barcelona vs Celta Vigo football match at Camp Nou Stadium on Saturday, were pleasantly surprised to hear a Bollywood song, ‘Daddy Cool’, from the upcoming action film, blasting on speakers at the stadium during the half-time break.
+
+The unexpected moment caught the attention of fans who were tuning in to watch the match on their television sets.Capturing the moment on their phones, fans of the Bollywood superstar took to social media to express their excitement. Reacting to the moment, one fan wrote, "its Crazy", while another said, "Legend SRK seems to have revived Daddy Cool globally".
+
+A third fan shared their excitement, writing, "Being a fan of both Barcelona and Shah Rukh Khan has me going absolutely crazy right now!"The song's appearance at the football match comes amid growing anticipation for ‘King’, which is scheduled to release in theatres on December 24.
+
+Although releasing amid a crowded box office window, with 'Avengers: Doomsday' and 'Dune: Part Three' releasing just a week prior, the film has managed to get a firm footing at the box office.With advance bookings now open in overseas territories, the film's opening-day collections have reportedly reached nearly USD 87,000 across nine territories, with the total rising to more than USD 108,000 with the inclusion of blocked seats.The film has also received a public show of support from filmmaker Karan Johar, who recently spoke about it during an interview marking the legacy of ‘Kabhi Khushi Kabhie Gham’.
+
+"Shah Rukh Khan has a massive movie coming out in December, and he's kept away from everything coz he rightfully wants to explode. I'm so rooting for King because Suhana is in it too. I know it's going to be a massive blockbuster," Johar said.Directed by Siddharth Anand, ‘King’ reunites Shah Rukh Khan with his ‘Pathaan’ collaborator.
+
+The film features Deepika Padukone, Suhana Khan, who makes her acting debut with the project, Abhishek Bachchan and others.Meanwhile, an unconfirmed plot summary circulating online describes the film as "A deadly assassin navigates the underworld while confronting high-stakes emotional conflicts and a romantic relationship." As per reports, the film is rumoured to be one of SRK's longest films to date, with an estimated runtime of over 3 hours.
+
+However, an official confirmation on the same is still awaited.Get the latest Bollywood & Entertainment News, and more. Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-shah-rukh-khan-and-kareena-kapoor-khans-daddy-cool-song-plays-during-barcelona-vs-celta-vigo-half-time-bollywood-fans-react-watch/articleshow/136491715.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for King': Shah Rukh Khan and Kareena Kapoor Khan's 'Daddy Cool' song plays during Barcelona vs Celta Vigo h.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 679,
+    title: `Maatrubhumi Vs Eetha Day 2 Collection: 'मातृभूमि' और 'ईठा' में महाजंग, सलमान-श्रद्धा में कौन किसपर भारी? - AajTak`,
+    slug: `maatrubhumi-vs-eetha-day-2-collection-aajtak-2026`,
+    original_title: `Maatrubhumi Vs Eetha Day 2 Collection: 'मातृभूमि' और 'ईठा' में महाजंग, सलमान-श्रद्धा में कौन किसपर भारी? - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:09:01Z`,
+    updated_at: `2026-12-06T04:09:01Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/maatrubhumi-vs-eetha-box-office-day-2-collection-salman-khan-shraddha-kapoor-akshara-singh-movie-review-tmovf-dskc-2715283-2026-12-06`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b14c84e23d9a-maatrubhumi-vs-eetha-box-office-collection-062828963.jpg`,
+    image_alt: `Maatrubhumi Vs Eetha Day 2 Collection: 'मातृभूमि' और 'ईठा' में महाजंग, सलमान-श्रद्धा में कौन किसपर भारी? - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Maatrubhumi Vs Eetha Day 2 Collection: 'मातृभूमि' और 'ईठा' में महाजंग, सलमान-श्रद्धा में कौन किसपर भारी? AajTak 'ईठा' देखकर खुद को रोक नहीं पाए श्रद्धा कपूर के भाई सिद्धांत, बहन को गले लगाकर फूट-फूटकर रोए, वायरल हुआ वीड India TV Hindi ईठा: `,
+    content: `### Maatrubhumi Vs Eetha Box Office Day 2: देसी थिएटर्स में 'ईठा' ने दर्शकों की भीड़ खींची, तो विदेशी बाजार में 'मातृभूमि' ने नोट छापे. दो दिन बीतने के बाद भारत में 'ईठा' आगे है, मगर वर्ल्डवाइड कमाई में 'मातृभूमि' ने बढ़त बना ली है.
+
+बॉक्स ऑफिस पर 'मातृभूमि' और 'ईठा' के बीच का मुकाबला किसी रोमांचक क्लाइमेक्स से कम नहीं है. दूसरे दिन के आंकड़ों ने पूरे खेल की तस्वीर बदल दी है. जहां श्रद्धा कपूर की 'ईठा' ने घरेलू दर्शकों का भरोसा जीतकर देसी बॉक्स ऑफिस पर दबदबा बनाया है, वहीं सलमान खान की 'मातृभूमि' ने विदेशी बाजार में अच्छी कमाई के दम पर कुल स्कोरबोर्ड पर बढ़त बना ली है. आइए जानते हैं कि दूसरे दिन दोनों फिल्मों ने बॉक्स ऑफिस पर क्या कमाल दिखाया.
+
+'मातृभूमि' का बॉक्स ऑफिस कलेक्शन 'मातृभूमि' ने दूसरे दिन देशभर के 9,339 शोज से 6.75 करोड़ रुपये का नेट कलेक्शन किया है. इस रफ्तार के साथ फिल्म का दो दिनों का कुल इंडिया नेट कलेक्शन 13.50 करोड़ रुपये और इंडिया ग्रॉस कलेक्शन 16.00 करोड़ रुपये तक जा पहुंचा है.
+
+विदेशी बाजार में भी फिल्म अच्छा कमा रही है. दूसरे दिन 4.00 करोड़ रुपये की कमाई के साथ इसका कुल विदेशी ग्रॉस कलेक्शन 7.75 करोड़ रुपये हो गया है. भारत और विदेश की कुल कमाई मिलाकर 'मातृभूमि' का दो दिनों का वर्ल्डवाइड ग्रॉस कलेक्शन 23.75 करोड़ रुपये जा पहुंचा है. हालांकि, ये आंकड़े उम्मीद से थोड़े कम हैं. अब हर किसी की नजरें रविवार के कलेक्शन पर टिकी हैं.
+
+' ईठा ' का बॉक्स ऑफिस कलेक्शन 'ईठा' ने दूसरे दिन कम शोज होने के बावजूद थिएटर्स में जबरदस्त उछाल दिखाई है. फिल्म ने 8,788 शोज से 9.50 करोड़ रुपये का नेट कलेक्शन किया है. दो दिन पूरे होने तक 'ईठा' का कुल इंडिया नेट कलेक्शन 15.65 करोड़ रुपये और इंडिया ग्रॉस कलेक्शन 18.50 करोड़ रुपये पहुंच चुका है.
+
+विदेशी बाजार की बात करें तो फिल्म ने दूसरे दिन 2.00 करोड़ रुपये कमाए, जिससे इसका कुल ओवरसीज ग्रॉस 3.35 करोड़ रुपये हो गया है. इस तरह दो दिनों में 'ईठा' का कुल वर्ल्डवाइड ग्रॉस कलेक्शन 21.85 करोड़ रुपये रहा.
+
+दो दिन में किसने मारी बाजी? दोनों फिल्मों के आंकड़ों का हिसाब-किताब देखें तो घरेलू और विदेशी बाजार में अलग-अलग बादशाह दिखते हैं. भारतीय बॉक्स ऑफिस पर 'ईठा' ने 'मातृभूमि' को पीछे छोड़ दिया है. श्रद्धा की फिल्म इंडिया नेट में 2.15 करोड़ रुपये और इंडिया ग्रॉस में 2.50 करोड़ रुपये आगे चल रही है. दूसरे दिन की कमाई में भी 'ईठा' ने 'मातृभूमि' से 2.75 करोड़ रुपये ज्यादा कमाकर अपनी ताकत दिखाई.
+
+मगर ओवरसीज मार्केट में 'मातृभूमि' ने 'ईठा' से 4.40 करोड़ रुपये ज्यादा जुटाकर पूरा पासा पलट दिया. इसी विदेशी बढ़त की ताकत से दो दिनों के बाद कुल वर्ल्डवाइड ग्रॉस कलेक्शन में 'मातृभूमि' ने बाजी मार ली है और वह 'ईठा' से 1.90 करोड़ रुपये आगे निकल गई है. अब देखना दिलचस्प होगा कि रविवार कौन सी फिल्म किसपर भारी पड़ती है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/maatrubhumi-vs-eetha-box-office-day-2-collection-salman-khan-shraddha-kapoor-akshara-singh-movie-review-tmovf-dskc-2715283-2026-12-06)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Maatrubhumi Vs Eetha Day 2 Collection: 'मातृभूमि' और 'ईठा' में महाजंग, सलमान-श्रद्धा में कौन किसपर भारी? - AajTak`,
+    summary_hi: `Maatrubhumi Vs Eetha Day 2 Collection: 'मातृभूमि' और 'ईठा' में महाजंग, सलमान-श्रद्धा में कौन किसपर भारी? AajTak 'ईठा' देखकर खुद को रोक नहीं पाए श्रद्धा कपूर के भाई सिद्धांत, बहन को गले लगाकर फूट-फूटकर रोए, वायरल हुआ वीड India TV Hindi ईठा: `,
+    content_hi: `### Maatrubhumi Vs Eetha Box Office Day 2: देसी थिएटर्स में 'ईठा' ने दर्शकों की भीड़ खींची, तो विदेशी बाजार में 'मातृभूमि' ने नोट छापे. दो दिन बीतने के बाद भारत में 'ईठा' आगे है, मगर वर्ल्डवाइड कमाई में 'मातृभूमि' ने बढ़त बना ली है.
+
+बॉक्स ऑफिस पर 'मातृभूमि' और 'ईठा' के बीच का मुकाबला किसी रोमांचक क्लाइमेक्स से कम नहीं है. दूसरे दिन के आंकड़ों ने पूरे खेल की तस्वीर बदल दी है. जहां श्रद्धा कपूर की 'ईठा' ने घरेलू दर्शकों का भरोसा जीतकर देसी बॉक्स ऑफिस पर दबदबा बनाया है, वहीं सलमान खान की 'मातृभूमि' ने विदेशी बाजार में अच्छी कमाई के दम पर कुल स्कोरबोर्ड पर बढ़त बना ली है. आइए जानते हैं कि दूसरे दिन दोनों फिल्मों ने बॉक्स ऑफिस पर क्या कमाल दिखाया.
+
+'मातृभूमि' का बॉक्स ऑफिस कलेक्शन 'मातृभूमि' ने दूसरे दिन देशभर के 9,339 शोज से 6.75 करोड़ रुपये का नेट कलेक्शन किया है. इस रफ्तार के साथ फिल्म का दो दिनों का कुल इंडिया नेट कलेक्शन 13.50 करोड़ रुपये और इंडिया ग्रॉस कलेक्शन 16.00 करोड़ रुपये तक जा पहुंचा है.
+
+विदेशी बाजार में भी फिल्म अच्छा कमा रही है. दूसरे दिन 4.00 करोड़ रुपये की कमाई के साथ इसका कुल विदेशी ग्रॉस कलेक्शन 7.75 करोड़ रुपये हो गया है. भारत और विदेश की कुल कमाई मिलाकर 'मातृभूमि' का दो दिनों का वर्ल्डवाइड ग्रॉस कलेक्शन 23.75 करोड़ रुपये जा पहुंचा है. हालांकि, ये आंकड़े उम्मीद से थोड़े कम हैं. अब हर किसी की नजरें रविवार के कलेक्शन पर टिकी हैं.
+
+' ईठा ' का बॉक्स ऑफिस कलेक्शन 'ईठा' ने दूसरे दिन कम शोज होने के बावजूद थिएटर्स में जबरदस्त उछाल दिखाई है. फिल्म ने 8,788 शोज से 9.50 करोड़ रुपये का नेट कलेक्शन किया है. दो दिन पूरे होने तक 'ईठा' का कुल इंडिया नेट कलेक्शन 15.65 करोड़ रुपये और इंडिया ग्रॉस कलेक्शन 18.50 करोड़ रुपये पहुंच चुका है.
+
+विदेशी बाजार की बात करें तो फिल्म ने दूसरे दिन 2.00 करोड़ रुपये कमाए, जिससे इसका कुल ओवरसीज ग्रॉस 3.35 करोड़ रुपये हो गया है. इस तरह दो दिनों में 'ईठा' का कुल वर्ल्डवाइड ग्रॉस कलेक्शन 21.85 करोड़ रुपये रहा.
+
+दो दिन में किसने मारी बाजी? दोनों फिल्मों के आंकड़ों का हिसाब-किताब देखें तो घरेलू और विदेशी बाजार में अलग-अलग बादशाह दिखते हैं. भारतीय बॉक्स ऑफिस पर 'ईठा' ने 'मातृभूमि' को पीछे छोड़ दिया है. श्रद्धा की फिल्म इंडिया नेट में 2.15 करोड़ रुपये और इंडिया ग्रॉस में 2.50 करोड़ रुपये आगे चल रही है. दूसरे दिन की कमाई में भी 'ईठा' ने 'मातृभूमि' से 2.75 करोड़ रुपये ज्यादा कमाकर अपनी ताकत दिखाई.
+
+मगर ओवरसीज मार्केट में 'मातृभूमि' ने 'ईठा' से 4.40 करोड़ रुपये ज्यादा जुटाकर पूरा पासा पलट दिया. इसी विदेशी बढ़त की ताकत से दो दिनों के बाद कुल वर्ल्डवाइड ग्रॉस कलेक्शन में 'मातृभूमि' ने बाजी मार ली है और वह 'ईठा' से 1.90 करोड़ रुपये आगे निकल गई है. अब देखना दिलचस्प होगा कि रविवार कौन सी फिल्म किसपर भारी पड़ती है.
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/maatrubhumi-vs-eetha-box-office-day-2-collection-salman-khan-shraddha-kapoor-akshara-singh-movie-review-tmovf-dskc-2715283-2026-12-06)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Maatrubhumi Vs Eetha Day 2 Collection: 'मातृभूमि' और 'ईठा' में महाजंग, सलमान-श्रद्धा में कौन किसपर भारी? - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 680,
+    title: `‘Ramayana Across the Seas’ Showcases Shared Cultural Heritage of India and Southeast Asia at Swaraj Dweep - - Nicobar Times`,
+    slug: `ramayana-across-the-seas-showcases-shared-cultural-heritage-of-india-a-2026`,
+    original_title: `‘Ramayana Across the Seas’ Showcases Shared Cultural Heritage of India and Southeast Asia at Swaraj Dweep - - Nicobar Times`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:09:06Z`,
+    updated_at: `2026-12-06T04:09:06Z`,
+    source_name: `Nicobar Times`,
+    source_url: `https://nicobartimes.com/local-news/ramayana-across-the-seas-showcases-shared-cultural-heritage-of-india-and-southeast-asia-at-swaraj-dweep/`,
+    source_courtesy: `Source: Nicobar Times`,
+    image_url: `/images/articles/ramayana-across-the-seas-showcases-shared-cultural-heritage-of-india-a-2026.jpg`,
+    image_alt: `‘Ramayana Across the Seas’ Showcases Shared Cultural Heritage of India and Southeast Asia at Swaraj Dweep - - Nicobar Times`,
+    image_courtesy: `Image: Nicobar Times (External Source Attribution)`,
+    image_photographer: `Nicobar Times`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `The closing evening of the two-day ASEAN-India Conference on Maritime Adventure Tourism & Cultural Linkages 2026 at Swaraj Dweep witnessed a grand cultural presentation titled ‘Ramayana Across the Seas’, showcasing the shared cultural herit`,
+    content: `The closing evening of the two-day ASEAN-India Conference on Maritime Adventure Tourism & Cultural Linkages 2026 at Swaraj Dweep witnessed a grand cultural presentation titled ‘Ramayana Across the Seas’, showcasing the shared cultural heritage and civilizational connections between India and Southeast Asian countries.
+
+The presentation highlighted the diverse Ramayana traditions followed across the region, including Indonesia’s ‘Kakawin Ramayana’, Thailand’s ‘Ramakien’, Cambodia’s ‘Reamker’, Laos’s ‘Phra Lak Phra Lam’, Myanmar’s ‘Yama Zatdaw’, Malaysia’s ‘Hikayat Seri Rama’ and the Philippines’ ‘Maranaw Radia Mangandiri’.
+
+The cultural showcase demonstrated how the story of Lord Shri Ram transcends geographical boundaries and continues to serve as a symbol of shared cultural consciousness, historical connections and civilizational ties between India and Southeast Asia.
+
+The programme was attended by Chief Secretary, Mr. Gyanesh Bharati; Principal Chief Conservator of Forests; Deputy Commissioner, South Andaman; Superintendent of Police; Secretary (Tourism); representatives from participating countries and the ASEAN Secretariat, besides investors, travel industry stakeholders and local entrepreneurs.
+
+Among those present were Ms. Reina Lee Dosdos (Brunei), Ms. Kanlayakorn Longwaree (Thailand), Ms. Adhisti Kinanti (Indonesia), Ms. Nuwal Fadhilah Ku Azmi (Malaysia), Dr. Thet Lwin Toh (Myanmar), Mr. Inacio Maria de Assis Araujo (Timor-Leste) and Mr. Kyongko of the ASEAN Secretariat.
+
+Your email address will not be published. Required fields are marked *
+
+Save my name, email, and website in this browser for the next time I comment.
+
+---
+
+**Original Source:** [Nicobar Times](https://nicobartimes.com/local-news/ramayana-across-the-seas-showcases-shared-cultural-heritage-of-india-and-southeast-asia-at-swaraj-dweep/)`,
+    title_en: `‘Ramayana Across the Seas’ Showcases Shared Cultural Heritage of India and Southeast Asia at Swaraj Dweep - - Nicobar Times`,
+    summary_en: `The closing evening of the two-day ASEAN-India Conference on Maritime Adventure Tourism & Cultural Linkages 2026 at Swaraj Dweep witnessed a grand cultural presentation titled ‘Ramayana Across the Seas’, showcasing the shared cultural herit`,
+    content_en: `The closing evening of the two-day ASEAN-India Conference on Maritime Adventure Tourism & Cultural Linkages 2026 at Swaraj Dweep witnessed a grand cultural presentation titled ‘Ramayana Across the Seas’, showcasing the shared cultural heritage and civilizational connections between India and Southeast Asian countries.
+
+The presentation highlighted the diverse Ramayana traditions followed across the region, including Indonesia’s ‘Kakawin Ramayana’, Thailand’s ‘Ramakien’, Cambodia’s ‘Reamker’, Laos’s ‘Phra Lak Phra Lam’, Myanmar’s ‘Yama Zatdaw’, Malaysia’s ‘Hikayat Seri Rama’ and the Philippines’ ‘Maranaw Radia Mangandiri’.
+
+The cultural showcase demonstrated how the story of Lord Shri Ram transcends geographical boundaries and continues to serve as a symbol of shared cultural consciousness, historical connections and civilizational ties between India and Southeast Asia.
+
+The programme was attended by Chief Secretary, Mr. Gyanesh Bharati; Principal Chief Conservator of Forests; Deputy Commissioner, South Andaman; Superintendent of Police; Secretary (Tourism); representatives from participating countries and the ASEAN Secretariat, besides investors, travel industry stakeholders and local entrepreneurs.
+
+Among those present were Ms. Reina Lee Dosdos (Brunei), Ms. Kanlayakorn Longwaree (Thailand), Ms. Adhisti Kinanti (Indonesia), Ms. Nuwal Fadhilah Ku Azmi (Malaysia), Dr. Thet Lwin Toh (Myanmar), Mr. Inacio Maria de Assis Araujo (Timor-Leste) and Mr. Kyongko of the ASEAN Secretariat.
+
+Your email address will not be published. Required fields are marked *
+
+Save my name, email, and website in this browser for the next time I comment.
+
+---
+
+**Original Source:** [Nicobar Times](https://nicobartimes.com/local-news/ramayana-across-the-seas-showcases-shared-cultural-heritage-of-india-and-southeast-asia-at-swaraj-dweep/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Nicobar Times.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ‘Ramayana Across the Seas’ Showcases Shared Cultural Heritage of India and Southeast Asia at Swaraj Dweep - - Nicobar Times.`,
+    primary_source: `Nicobar Times`,
+  },
+  {
+    id: 681,
+    title: `Ramayana Box Office Collection Day 31: रामायण का बॉक्स ऑफिस पर दबदबा कायम, एक महीने बाद कैसी हो रही कमाई? - AajTak`,
+    slug: `ramayana-box-office-collection-day-31-aajtak-2026`,
+    original_title: `Ramayana Box Office Collection Day 31: रामायण का बॉक्स ऑफिस पर दबदबा कायम, एक महीने बाद कैसी हो रही कमाई? - AajTak`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T04:09:13Z`,
+    updated_at: `2026-12-06T04:09:13Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-day-31-ranbir-kapoor-yash-maatrubhumi-eetha-collection-tmovj-dskc-2715087-2026-12-06`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b144d335ac5a-ramayana-vs-maatrubhumi-vs-eetha-bollywood-box-office-05431473.jpg`,
+    image_alt: `Ramayana Box Office Collection Day 31: रामायण का बॉक्स ऑफिस पर दबदबा कायम, एक महीने बाद कैसी हो रही कमाई? - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `रणबीर कपूर और यश स्टारर रामायण को रिलीज हुए एक महीना हो चुका है, लेकिन फिल्म का बॉक्स ऑफिस पर जलवा अब भी कायम है. नई फिल्मों की रिलीज के बीच भी ये करोड़ों में कमाई कर रही है. इस शुक्रवार 4 दिसंबर को सलमान खान की मातृभूमि और श्रद्धा कपूर की `,
+    content: `रणबीर कपूर और यश स्टारर रामायण को रिलीज हुए एक महीना हो चुका है, लेकिन फिल्म का बॉक्स ऑफिस पर जलवा अब भी कायम है. नई फिल्मों की रिलीज के बीच भी ये करोड़ों में कमाई कर रही है. इस शुक्रवार 4 दिसंबर को सलमान खान की मातृभूमि और श्रद्धा कपूर की ईठा रिलीज हुई. तीनों फिल्मों के बीच भी बॉक्स ऑफिस पर टक्कर देखने को मिल रही है.
+
+और पढ़ेंखास बात ये है कि दूसरे दिन श्रद्धा की फिल्म ने कमाई के मामले में सलमान की फिल्म को पीछे छोड़ दिया है. वहीं, रामायण की कमाई सलमान की मातृभूमि के लगभग बराबर रही.रामायण ने एक महीने बाद भी नहीं मानी हारसैकनिल्क की रिपोर्ट अनुसार, रामायण ने अपने 31वें दिन भारत में 5.08 करोड़ रुपये नेट कमाए हैं.
+
+फिल्म का कुल कलेक्शन नेट 1,062.53 करोड़ रुपये हो गया है. फिल्म ने पहले हफ्ते में 564.60 करोड़, दूसरे हफ्ते में 299.15 करोड़ और तीसरे हफ्ते में 128.35 करोड़ रुपये कमाए थे. चौथे हफ्ते भी कमाई अच्छी रही थी, और अब पांचवें हफ्ते में भी फिल्म बॉक्स ऑफिस पर मजबूती से टिकी हुई है.ईठा ने दूसरे दिन मारी बाजी, मातृभूमि का क्या हाल?वहीं, श्रद्धा कपूर की फिल्म ईठा ने बॉक्स ऑफिस पर शुरुआत थोड़ी धीमी की थी, लेकिन दूसरे दिन इसकी कमाई में अच्छी बढ़त देखने को मिली.
+
+फिल्म ने दूसरे दिन 9.50 करोड़ रुपये कमाए. इसका कुल नेट कलेक्शन 15.65 करोड़ रुपये हो गया है. फिल्म को दर्शकों और क्रिटिक्स से मिले-जुले रिव्यू मिले हैं. इसके गाने, डांस और क्लाइमैक्स की तारीफ हुई, लेकिन कहानी और स्क्रीनप्ले को लेकर सवाल उठे हैं. Advertisement        हालांकि सलमान खान की फिल्म मातृभूमि का बॉक्स ऑफिस पर परफॉर्मेंस थोड़ा धीमा रहा है.
+
+फिल्म ने दूसरे दिन 6.75 करोड़ रुपये कमाए. इसके साथ ही इसका कुल नेट कलेक्शन 13.50 करोड़ रुपये हो गया है. पहले दिन भी फिल्म ने इतनी ही कमाई की थी और अब दूसरे दिन इसके कलेक्शन में कोई खास बढ़त नहीं हुई.तीनों फिल्मों में कौन आगे?अगर तीनों फिल्मों के दूसरे दिन के कलेक्शन की तुलना करें, तो ईठा 9.50 करोड़ रुपये के साथ सबसे आगे है.
+
+सलमान की फिल्म को श्रद्धा की फिल्म से जबरदस्त टक्कर मिल रही है. वहीं, रामायण भी उसके आसपास है. रामायण ने अपने एक महीने में काफी कमाई कर ली है. अब नई फिल्में आने के साथ-साथ उसकी कमाई पर असर देखने मिलता रहेगा. देखना है कि श्रद्धा कपूर, सलमान खान और रणबीर-यश स्टारर फिल्में अपना लाइफटाइम कितना कमाती हैं.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-day-31-ranbir-kapoor-yash-maatrubhumi-eetha-collection-tmovj-dskc-2715087-2026-12-06)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Ramayana Box Office Collection Day 31: रामायण का बॉक्स ऑफिस पर दबदबा कायम, एक महीने बाद कैसी हो रही कमाई? - AajTak`,
+    summary_hi: `रणबीर कपूर और यश स्टारर रामायण को रिलीज हुए एक महीना हो चुका है, लेकिन फिल्म का बॉक्स ऑफिस पर जलवा अब भी कायम है. नई फिल्मों की रिलीज के बीच भी ये करोड़ों में कमाई कर रही है. इस शुक्रवार 4 दिसंबर को सलमान खान की मातृभूमि और श्रद्धा कपूर की `,
+    content_hi: `रणबीर कपूर और यश स्टारर रामायण को रिलीज हुए एक महीना हो चुका है, लेकिन फिल्म का बॉक्स ऑफिस पर जलवा अब भी कायम है. नई फिल्मों की रिलीज के बीच भी ये करोड़ों में कमाई कर रही है. इस शुक्रवार 4 दिसंबर को सलमान खान की मातृभूमि और श्रद्धा कपूर की ईठा रिलीज हुई. तीनों फिल्मों के बीच भी बॉक्स ऑफिस पर टक्कर देखने को मिल रही है.
+
+और पढ़ेंखास बात ये है कि दूसरे दिन श्रद्धा की फिल्म ने कमाई के मामले में सलमान की फिल्म को पीछे छोड़ दिया है. वहीं, रामायण की कमाई सलमान की मातृभूमि के लगभग बराबर रही.रामायण ने एक महीने बाद भी नहीं मानी हारसैकनिल्क की रिपोर्ट अनुसार, रामायण ने अपने 31वें दिन भारत में 5.08 करोड़ रुपये नेट कमाए हैं.
+
+फिल्म का कुल कलेक्शन नेट 1,062.53 करोड़ रुपये हो गया है. फिल्म ने पहले हफ्ते में 564.60 करोड़, दूसरे हफ्ते में 299.15 करोड़ और तीसरे हफ्ते में 128.35 करोड़ रुपये कमाए थे. चौथे हफ्ते भी कमाई अच्छी रही थी, और अब पांचवें हफ्ते में भी फिल्म बॉक्स ऑफिस पर मजबूती से टिकी हुई है.ईठा ने दूसरे दिन मारी बाजी, मातृभूमि का क्या हाल?वहीं, श्रद्धा कपूर की फिल्म ईठा ने बॉक्स ऑफिस पर शुरुआत थोड़ी धीमी की थी, लेकिन दूसरे दिन इसकी कमाई में अच्छी बढ़त देखने को मिली.
+
+फिल्म ने दूसरे दिन 9.50 करोड़ रुपये कमाए. इसका कुल नेट कलेक्शन 15.65 करोड़ रुपये हो गया है. फिल्म को दर्शकों और क्रिटिक्स से मिले-जुले रिव्यू मिले हैं. इसके गाने, डांस और क्लाइमैक्स की तारीफ हुई, लेकिन कहानी और स्क्रीनप्ले को लेकर सवाल उठे हैं. Advertisement        हालांकि सलमान खान की फिल्म मातृभूमि का बॉक्स ऑफिस पर परफॉर्मेंस थोड़ा धीमा रहा है.
+
+फिल्म ने दूसरे दिन 6.75 करोड़ रुपये कमाए. इसके साथ ही इसका कुल नेट कलेक्शन 13.50 करोड़ रुपये हो गया है. पहले दिन भी फिल्म ने इतनी ही कमाई की थी और अब दूसरे दिन इसके कलेक्शन में कोई खास बढ़त नहीं हुई.तीनों फिल्मों में कौन आगे?अगर तीनों फिल्मों के दूसरे दिन के कलेक्शन की तुलना करें, तो ईठा 9.50 करोड़ रुपये के साथ सबसे आगे है.
+
+सलमान की फिल्म को श्रद्धा की फिल्म से जबरदस्त टक्कर मिल रही है. वहीं, रामायण भी उसके आसपास है. रामायण ने अपने एक महीने में काफी कमाई कर ली है. अब नई फिल्में आने के साथ-साथ उसकी कमाई पर असर देखने मिलता रहेगा. देखना है कि श्रद्धा कपूर, सलमान खान और रणबीर-यश स्टारर फिल्में अपना लाइफटाइम कितना कमाती हैं.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/ramayana-box-office-day-31-ranbir-kapoor-yash-maatrubhumi-eetha-collection-tmovj-dskc-2715087-2026-12-06)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Ramayana Box Office Collection Day 31: रामायण का बॉक्स ऑफिस पर दबदबा कायम, एक महीने बाद कैसी हो रही कमाई? - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+{
     id: 664,
     title: `Rickelton: People see players as 'robots' who can 'rock up and turn it on'`,
     slug: `rickelton-people-see-players-as-robots-who-can-rock-up-and-turn-i-2026`,
