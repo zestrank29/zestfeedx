@@ -68,7 +68,1793 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 718,
+    title: `Du Plessis: Jansen has put value on international cricket and ODI World Cup`,
+    slug: `du-plessis-jansen-has-put-value-on-international-cricket-and-odi-2026`,
+    original_title: `Du Plessis: Jansen has put value on international cricket and ODI World Cup`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:01:15Z`,
+    updated_at: `2026-12-06T22:01:15Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565790.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Du Plessis: Jansen has put value on international cricket and ODI World Cup`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Faf du Plessis also gave the example of many other T20 leagues around the world that are giving players the option to pick and choose`,
+    content: `Faf du Plessis also gave the example of many other T20 leagues around the world that are giving players the option to pick and choose
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565790.html?ex_cid=OTC-RSS)`,
+    title_en: `Du Plessis: Jansen has put value on international cricket and ODI World Cup`,
+    summary_en: `Faf du Plessis also gave the example of many other T20 leagues around the world that are giving players the option to pick and choose`,
+    content_en: `Faf du Plessis also gave the example of many other T20 leagues around the world that are giving players the option to pick and choose
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565790.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-718`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-07 03:31:15 IST`,
+    detected_at: `2026-12-06T22:01:15Z`,
+    verified_at: `2026-12-06T22:01:15Z`,
+    approved_at: `2026-12-06T22:01:15Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Du Plessis: Jansen has put value on international cricket and ODI World Cup.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 719,
+    title: `'I hope it doesn't happen' - Head on Australia potentially getting booed in Perth`,
+    slug: `i-hope-it-doesnt-happen-head-on-australia-potentially-getting-boo-2026`,
+    original_title: `'I hope it doesn't happen' - Head on Australia potentially getting booed in Perth`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:01:15Z`,
+    updated_at: `2026-12-06T22:01:15Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `'I hope it doesn't happen' - Head on Australia potentially getting booed in Perth`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `"I hope that what everyone comes to enjoy is the cricket," Head said about the possibility of Western Australian fans booing the Australians to support their local hero Cameron Bancroft`,
+    content: `"I hope that what everyone comes to enjoy is the cricket," Head said about the possibility of Western Australian fans booing the Australians to support their local hero Cameron Bancroft
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS)`,
+    title_en: `'I hope it doesn't happen' - Head on Australia potentially getting booed in Perth`,
+    summary_en: `"I hope that what everyone comes to enjoy is the cricket," Head said about the possibility of Western Australian fans booing the Australians to support their local hero Cameron Bancroft`,
+    content_en: `"I hope that what everyone comes to enjoy is the cricket," Head said about the possibility of Western Australian fans booing the Australians to support their local hero Cameron Bancroft
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565788.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-719`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-07 03:31:15 IST`,
+    detected_at: `2026-12-06T22:01:15Z`,
+    verified_at: `2026-12-06T22:01:15Z`,
+    approved_at: `2026-12-06T22:01:15Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding 'I hope it doesn't happen' - Head on Australia potentially getting booed in Perth.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 702,
+    title: `ICMR reviews malaria control measures in East Singhbhum`,
+    slug: `icmr-reviews-malaria-control-measures-in-east-singhbhum-2026`,
+    original_title: `ICMR reviews malaria control measures in East Singhbhum`,
+    category: `health`,
+    topic: `seasonal-illnesses`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:13Z`,
+    updated_at: `2026-12-06T22:00:13Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `ICMR reviews malaria control measures in East Singhbhum`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by D`,
+    content: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by Dr Vineet Kumar, consultant with ICMR’s National Vector Borne Disease Control Programme, the team visited Chardih village, where two children reportedly died of cerebral malaria in Nov.
+
+The experts met the bereaved parents and collected details on the circumstances that led to the deaths of Govind Sardar (5) and Priya Sardar (10), both Chardih residents, who allegedly died on Nov 29.The team, which included an entomologist and a laboratory technician, reviewed malaria control measures being implemented by the district health department and examined treatment protocols for patients diagnosed with the disease.
+
+It visited homes of villagers diagnosed with cerebral malaria and asked about medicines prescribed and supplied by district health authorities, officials accompanying the team said.At Potka Community Health Centre (CHC), the experts inspected stocks of anti-malarial drugs and questioned local health officials on standard operating procedures followed after patients test positive for malaria.
+
+They also interacted with Sahiyas (community health workers) to assess their responsibilities and role in containing transmission.The ICMR members examined sanitation and cleanliness in affected villages and reviewed awareness campaigns meant to educate residents on malaria prevention.
+
+State health department programme officer Dr Ranjit Prasad and malaria inspector-cum-state consultant Anil Prasad Singh accompanied the team during the field visit.Civil surgeon Dr Sahir Pall said, “The ICMR team would meet him on Saturday to discuss its observations in detail and work out an effective roadmap for controlling malaria in the district.”The visit comes as East Singhbhum district recorded more than 6,500 vector-borne disease cases between January and October this year, with seven deaths reported during the same period.Stay updated with the latest Ranchi news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms)`,
+    title_en: `ICMR reviews malaria control measures in East Singhbhum`,
+    summary_en: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by D`,
+    content_en: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by Dr Vineet Kumar, consultant with ICMR’s National Vector Borne Disease Control Programme, the team visited Chardih village, where two children reportedly died of cerebral malaria in Nov.
+
+The experts met the bereaved parents and collected details on the circumstances that led to the deaths of Govind Sardar (5) and Priya Sardar (10), both Chardih residents, who allegedly died on Nov 29.The team, which included an entomologist and a laboratory technician, reviewed malaria control measures being implemented by the district health department and examined treatment protocols for patients diagnosed with the disease.
+
+It visited homes of villagers diagnosed with cerebral malaria and asked about medicines prescribed and supplied by district health authorities, officials accompanying the team said.At Potka Community Health Centre (CHC), the experts inspected stocks of anti-malarial drugs and questioned local health officials on standard operating procedures followed after patients test positive for malaria.
+
+They also interacted with Sahiyas (community health workers) to assess their responsibilities and role in containing transmission.The ICMR members examined sanitation and cleanliness in affected villages and reviewed awareness campaigns meant to educate residents on malaria prevention.
+
+State health department programme officer Dr Ranjit Prasad and malaria inspector-cum-state consultant Anil Prasad Singh accompanied the team during the field visit.Civil surgeon Dr Sahir Pall said, “The ICMR team would meet him on Saturday to discuss its observations in detail and work out an effective roadmap for controlling malaria in the district.”The visit comes as East Singhbhum district recorded more than 6,500 vector-borne disease cases between January and October this year, with seven deaths reported during the same period.Stay updated with the latest Ranchi news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR reviews malaria control measures in East Singhbhum.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 703,
+    title: `गुरुग्राम में HIV जागरूकता अभियान में अहम संदेश: संक्रमित व्यक्ति से न करें भेदभाव, वो भी जी सकता है सामान्य जीवन - Jagran`,
+    slug: `hiv-jagran-2026`,
+    original_title: `गुरुग्राम में HIV जागरूकता अभियान में अहम संदेश: संक्रमित व्यक्ति से न करें भेदभाव, वो भी जी सकता है सामान्य जीवन - Jagran`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:15Z`,
+    updated_at: `2026-12-06T22:00:15Z`,
+    source_name: `Jagran`,
+    source_url: `https://www.jagran.com/haryana/gurgaon-gurugram-hiv-awareness-timely-testing-nondiscrimination-40459800.html`,
+    source_courtesy: `Source: Jagran`,
+    image_url: `/images/articles/hiv-jagran-2026.webp`,
+    image_alt: `गुरुग्राम में HIV जागरूकता अभियान में अहम संदेश: संक्रमित व्यक्ति से न करें भेदभाव, वो भी जी सकता है सामान्य जीवन - Jagran`,
+    image_courtesy: `Image: Jagran (External Source Attribution)`,
+    image_photographer: `Jagran`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `एचआईवी संक्रमण को लेकर समाज में फैली भ्रांतियों और भेदभाव को दूर करने पर जोर दिया गया। गुरुग्राम के एनएसजी परिसर में जागरूकता कार्यक्रम आयोजित हुआ, जिसमें समय पर जांच और उपचार की महत्ता बताई गई।`,
+    content: `एचआईवी संक्रमण को लेकर समाज में फैली भ्रांतियों और भेदभाव को दूर करने पर जोर दिया गया। गुरुग्राम के एनएसजी परिसर में जागरूकता कार्यक्रम आयोजित हुआ, जिसमें समय पर जांच और उपचार की महत्ता बताई गई।
+
+गुरुग्राम में एचआईवी जागरूकता ( फोटो स्रोत : जागरण )
+
+एचआईवी संक्रमितों के प्रति समाज में भेदभाव न करें।
+
+समय पर जांच और उचित उपचार से सामान्य जीवन जिएं।
+
+एनएसजी भोंडसी में एचआईवी जागरूकता रैली का आयोजन।
+
+वरूण त्रिवेदी, गुरुग्राम। एचआईवी संक्रमण को लेकर समाज में फैली भ्रांतियां और भेदभाव संक्रमित व्यक्ति के लिए बड़ी चुनौती बन जाते हैं। ऐसे में जरूरी है कि संक्रमण के प्रति डरने के बजाय सही जानकारी अपनाई जाए।
+
+इसी संदेश के साथ रविवार को भोंडसी स्थित राष्ट्रीय सुरक्षा गार्ड (एनएसजी) परिसर में जिला एड्स नियंत्रण कार्यक्रम के तहत जागरूकता कार्यक्रम और रैली का आयोजन किया गया।
+
+### HIV संक्रमित व्यक्ति भी जी सकता है सामान्य जीवन
+
+कार्यक्रम में एनएसजी के अधिकारियों और जवानों को बताया गया कि एचआईवी संक्रमण की समय पर जांच और उचित उपचार से संक्रमित व्यक्ति भी सामान्य जीवन जी सकता है।
+
+बतौर अतिथि पीएमओ डॉ नीना गठवाल ने कहा कि एचआईवी/एड्स केवल चिकित्सा से जुड़ा विषय नहीं है, बल्कि इससे सामाजिक जागरूकता और संवेदनशीलता भी जुड़ी है। संक्रमित व्यक्ति के साथ भेदभाव करने के बजाय उसे सहयोग और सही उपचार उपलब्ध कराने की जरूरत है।
+
+उन्होंने सुरक्षित व्यवहार अपनाने, समय पर जांच कराने और संक्रमण से जुड़ी गलत धारणाओं को दूर करने की अपील की।
+
+इस दौरान जिला एड्स नियंत्रण अधिकारी (डीएसीओ) डॉ मोनिका यादव और एसएमओ डॉ अरुण, डीआइजी मेडिकल डॉ बीएस बिशारिया, डॉ सौरभ और एनएसजी के डॉ मनीष सहित अन्य अधिकारी मौजूद रहे। जागरूकता रैली निकालकर भेदभाव मुक्त समाज और एचआईवी से बचाव का संदेश दिया गया।
+
+यह भी पढ़ें- उत्तराखंड में सात महीने में मिले 900 नए एचआईवी पॉजिटिव, दो जिलों में सबसे ज्यादा केस, पीछे ये वजह
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/haryana/gurgaon-gurugram-hiv-awareness-timely-testing-nondiscrimination-40459800.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गुरुग्राम में HIV जागरूकता अभियान में अहम संदेश: संक्रमित व्यक्ति से न करें भेदभाव, वो भी जी सकता है सामान्य जीवन - Jagran`,
+    summary_hi: `एचआईवी संक्रमण को लेकर समाज में फैली भ्रांतियों और भेदभाव को दूर करने पर जोर दिया गया। गुरुग्राम के एनएसजी परिसर में जागरूकता कार्यक्रम आयोजित हुआ, जिसमें समय पर जांच और उपचार की महत्ता बताई गई।`,
+    content_hi: `एचआईवी संक्रमण को लेकर समाज में फैली भ्रांतियों और भेदभाव को दूर करने पर जोर दिया गया। गुरुग्राम के एनएसजी परिसर में जागरूकता कार्यक्रम आयोजित हुआ, जिसमें समय पर जांच और उपचार की महत्ता बताई गई।
+
+गुरुग्राम में एचआईवी जागरूकता ( फोटो स्रोत : जागरण )
+
+एचआईवी संक्रमितों के प्रति समाज में भेदभाव न करें।
+
+समय पर जांच और उचित उपचार से सामान्य जीवन जिएं।
+
+एनएसजी भोंडसी में एचआईवी जागरूकता रैली का आयोजन।
+
+वरूण त्रिवेदी, गुरुग्राम। एचआईवी संक्रमण को लेकर समाज में फैली भ्रांतियां और भेदभाव संक्रमित व्यक्ति के लिए बड़ी चुनौती बन जाते हैं। ऐसे में जरूरी है कि संक्रमण के प्रति डरने के बजाय सही जानकारी अपनाई जाए।
+
+इसी संदेश के साथ रविवार को भोंडसी स्थित राष्ट्रीय सुरक्षा गार्ड (एनएसजी) परिसर में जिला एड्स नियंत्रण कार्यक्रम के तहत जागरूकता कार्यक्रम और रैली का आयोजन किया गया।
+
+### HIV संक्रमित व्यक्ति भी जी सकता है सामान्य जीवन
+
+कार्यक्रम में एनएसजी के अधिकारियों और जवानों को बताया गया कि एचआईवी संक्रमण की समय पर जांच और उचित उपचार से संक्रमित व्यक्ति भी सामान्य जीवन जी सकता है।
+
+बतौर अतिथि पीएमओ डॉ नीना गठवाल ने कहा कि एचआईवी/एड्स केवल चिकित्सा से जुड़ा विषय नहीं है, बल्कि इससे सामाजिक जागरूकता और संवेदनशीलता भी जुड़ी है। संक्रमित व्यक्ति के साथ भेदभाव करने के बजाय उसे सहयोग और सही उपचार उपलब्ध कराने की जरूरत है।
+
+उन्होंने सुरक्षित व्यवहार अपनाने, समय पर जांच कराने और संक्रमण से जुड़ी गलत धारणाओं को दूर करने की अपील की।
+
+इस दौरान जिला एड्स नियंत्रण अधिकारी (डीएसीओ) डॉ मोनिका यादव और एसएमओ डॉ अरुण, डीआइजी मेडिकल डॉ बीएस बिशारिया, डॉ सौरभ और एनएसजी के डॉ मनीष सहित अन्य अधिकारी मौजूद रहे। जागरूकता रैली निकालकर भेदभाव मुक्त समाज और एचआईवी से बचाव का संदेश दिया गया।
+
+यह भी पढ़ें- उत्तराखंड में सात महीने में मिले 900 नए एचआईवी पॉजिटिव, दो जिलों में सबसे ज्यादा केस, पीछे ये वजह
+
+---
+
+**मूल स्रोत (Original Source):** [Jagran](https://www.jagran.com/haryana/gurgaon-gurugram-hiv-awareness-timely-testing-nondiscrimination-40459800.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Jagran के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गुरुग्राम में HIV जागरूकता अभियान में अहम संदेश: संक्रमित व्यक्ति से न करें भेदभाव, वो भी जी सकता है सामान्य जीवन - Jagran से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Jagran`,
+  },
+  {
+    id: 704,
+    title: `India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’ | India News - Hindustan Times`,
+    slug: `india-rejects-pakistans-allegations-over-reko-diq-mine-attack-in-baloc-2026`,
+    original_title: `India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’ | India News - Hindustan Times`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:17Z`,
+    updated_at: `2026-12-06T22:00:17Z`,
+    source_name: `Hindustan Times`,
+    source_url: `https://www.hindustantimes.com/india-news/india-rejects-pakistan-s-allegations-over-reko-diq-mine-attack-in-balochistan-slams-gimmick-to-point-fingers-101796570928200.html`,
+    source_courtesy: `Source: Hindustan Times`,
+    image_url: `/images/articles/india-rejects-pakistans-allegations-over-reko-diq-mine-attack-in-baloc-2026.jpg`,
+    image_alt: `India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’ | India News - Hindustan Times`,
+    image_courtesy: `Image: Hindustan Times (External Source Attribution)`,
+    image_photographer: `Hindustan Times`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `India on Sunday dismissed claims by Pakistan’s top leadership about an Indian role in backing a militant attack on a mining project in Balochistan that killed eight people, including three foreign nationals.The Balochistan Liberation Front `,
+    content: `India on Sunday dismissed claims by Pakistan’s top leadership about an Indian role in backing a militant attack on a mining project in Balochistan that killed eight people, including three foreign nationals.The Balochistan Liberation Front (BLF) claimed the attack on the Reko Diq copper mining project operated jointly by Barrick Mining Corporation, one of the world's largest gold mining companies, and the Pakistan government.
+
+Pakistan Prime Minister Shehbaz Sharif and Balochistan chief minister Sarfraz Bugti had accused “Fitna-ul-Hindustan” or so-called proxies backed by India for the attack.'Baseless allegations'The external affairs ministry rejected what it said were “baseless allegations” from Pakistan's leadership regarding the incident.“We categorically reject the baseless allegations being made by Pakistan authorities regarding the attack in Balochistan,” the ministry said in a statement.
+
+“Such poorly orchestrated gimmicks by Pakistan to point fingers at others have not worked in the past and will not be able to mask its failings on this occasion either.”The Indian side said it was “high time it [Pakistan] stopped blaming others for its internal failures and instead addressed issues at home”.1 Australian, 2 South Africans among the deadOne Australian and two South Africans were among the dead, Pakistan's foreign ministry said.
+
+Besides the eight people killed, another 14 were injured in the attack. Seven attackers were also killed in a hostage rescue operation, Pakistani officials said.The Reko Diq project is located 500 km west of Balochistan capital Quetta, near Pakistan's borders with Afghanistan and Iran.ALSO READ: Canada condemns deadly attack on Pakistan’s Reko Diq mine, Barrick suspends all operationsThe BLF claimed it had taken 46 hostages, including two South Africans and two Australians.The Pakistan government said more than 1,000 employees at the mine had been evacuated during the rescue operation.
+
+The people who were killed had been “murdered in cold blood” after the attackers made “propaganda videos”, the Pakistan government said.ALSO READ: Pakistan Reko Diq mine attack: All attackers dead, 3 foreigners among 8 hostages killedSharif said in a social media post that the attack against foreigners exposed the “real agenda of Fitna-ul-Hindustan”, an “international terrorist organization backed by foreign proxy masters”.
+
+He added: “Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan.”Bugti alleged an “Indian proxy” had targeted Pakistanis and foreigners engaged in developmental activities. The Pakistan Army’s media arm too blamed the attack on “Fitna-ul-Hindustan”.
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/india-news/india-rejects-pakistan-s-allegations-over-reko-diq-mine-attack-in-balochistan-slams-gimmick-to-point-fingers-101796570928200.html)`,
+    title_en: `India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’ | India News - Hindustan Times`,
+    summary_en: `India on Sunday dismissed claims by Pakistan’s top leadership about an Indian role in backing a militant attack on a mining project in Balochistan that killed eight people, including three foreign nationals.The Balochistan Liberation Front `,
+    content_en: `India on Sunday dismissed claims by Pakistan’s top leadership about an Indian role in backing a militant attack on a mining project in Balochistan that killed eight people, including three foreign nationals.The Balochistan Liberation Front (BLF) claimed the attack on the Reko Diq copper mining project operated jointly by Barrick Mining Corporation, one of the world's largest gold mining companies, and the Pakistan government.
+
+Pakistan Prime Minister Shehbaz Sharif and Balochistan chief minister Sarfraz Bugti had accused “Fitna-ul-Hindustan” or so-called proxies backed by India for the attack.'Baseless allegations'The external affairs ministry rejected what it said were “baseless allegations” from Pakistan's leadership regarding the incident.“We categorically reject the baseless allegations being made by Pakistan authorities regarding the attack in Balochistan,” the ministry said in a statement.
+
+“Such poorly orchestrated gimmicks by Pakistan to point fingers at others have not worked in the past and will not be able to mask its failings on this occasion either.”The Indian side said it was “high time it [Pakistan] stopped blaming others for its internal failures and instead addressed issues at home”.1 Australian, 2 South Africans among the deadOne Australian and two South Africans were among the dead, Pakistan's foreign ministry said.
+
+Besides the eight people killed, another 14 were injured in the attack. Seven attackers were also killed in a hostage rescue operation, Pakistani officials said.The Reko Diq project is located 500 km west of Balochistan capital Quetta, near Pakistan's borders with Afghanistan and Iran.ALSO READ: Canada condemns deadly attack on Pakistan’s Reko Diq mine, Barrick suspends all operationsThe BLF claimed it had taken 46 hostages, including two South Africans and two Australians.The Pakistan government said more than 1,000 employees at the mine had been evacuated during the rescue operation.
+
+The people who were killed had been “murdered in cold blood” after the attackers made “propaganda videos”, the Pakistan government said.ALSO READ: Pakistan Reko Diq mine attack: All attackers dead, 3 foreigners among 8 hostages killedSharif said in a social media post that the attack against foreigners exposed the “real agenda of Fitna-ul-Hindustan”, an “international terrorist organization backed by foreign proxy masters”.
+
+He added: “Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan.”Bugti alleged an “Indian proxy” had targeted Pakistanis and foreigners engaged in developmental activities. The Pakistan Army’s media arm too blamed the attack on “Fitna-ul-Hindustan”.
+
+---
+
+**Original Source:** [Hindustan Times](https://www.hindustantimes.com/india-news/india-rejects-pakistan-s-allegations-over-reko-diq-mine-attack-in-balochistan-slams-gimmick-to-point-fingers-101796570928200.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Hindustan Times.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’ | India News - Hindustan Times.`,
+    primary_source: `Hindustan Times`,
+  },
+  {
+    id: 705,
+    title: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    slug: `politics-breaking-report-32482-705-2026`,
+    original_title: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:19Z`,
+    updated_at: `2026-12-06T22:00:19Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/c8qlqgq010vqo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-32482-705-2026.jpg`,
+    image_alt: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.`,
+    content: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.
+
+रविवार को धार्मिक सद्भावना जन गठबंधन की ओर से तिरुपरनकुंद्रम प्रधानमंत्री मोदी के ख़िलाफ़ प्रदर्शन किया गया.
+
+प्रदर्शनकारियों का कहना है कि 6 दिसंबर को बाबरी मस्जिद गिराने की बरसी है, ऐसे में प्रधानमंत्री मोदी का तिरुपरनकुंद्रम आना निंदनीय है.
+
+उन्होंने यह भी कहा कि तिरुपरनकुंद्रम में दीप जलाने से जुड़े मामले की सुनवाई सुप्रीम कोर्ट में लंबित है, ऐसे में प्रधानमंत्री का यहां आना उचित नहीं है.
+
+मदुरै धार्मिक सद्भावना जन गठबंधन के संयोजक एम.टी. पांडियन ने बीबीसी तमिल से कहा कि तिरुपरनकुंद्रम विवाद के बाद मदुरै में तनावपूर्ण स्थिति बनी हुई है, ऐसे में प्रधानमंत्री का दौरे को मंजूर नहीं किया जा सकता.
+
+प्रदर्शन स्थल पर पुलिसकर्मियों को सुरक्षा व्यवस्था में तैनात किया गया है. पीएम के दौर के ख़िलाफ़ इस प्रदर्शन में डीएमके से निष्कासित पूर्व मंत्री मनो थंगराज भी शामिल हुए.
+
+पीपुल्स लिबरेशन फ़्रंट समेत कई संगठनों के लोग भी प्रदर्शन में शामिल हुए.
+
+### सांप्रदायिक ध्रुवीकरण बढ़ाने का आरोप
+
+इस प्रदर्शन में शामिल एआईएडीएमके से जुड़े वकील पसुम्पोन पांडियन ने बीबीसी तमिल से कहा कि भारत का प्रधानमंत्री किसी एक समुदाय या धर्म का नेता नहीं होना चाहिए, बल्कि पूरे देश के लोगों का प्रधानमंत्री होना चाहिए.
+
+उन्होंने कहा कि प्रधानमंत्री को भारतीय संविधान का सम्मान करना चाहिए. तिरुपरनकुंद्रम से जुड़ा मामला सुप्रीम कोर्ट में लंबित होने के दौरान उनका यहां आना सही नहीं है.
+
+मनो थंगराज ने बीबीसी तमिल से बातचीत में कहा कि उन्हें डीएमके से निष्कासित किया गया है, लेकिन वैचारिक रूप से वह अब भी द्रविड़ आंदोलन से जुड़े हुए हैं.
+
+उन्होंने कहा कि इस विचारधारा के आधार पर वह उन गतिविधियों का विरोध करते रहेंगे, जो उन्हें गलत लगती हैं.
+
+प्रदर्शन में शामिल सभी लोगों को पुलिस ने पहले गिरफ़्तार किया और फिर बसों में बिठाकर वहां से ले गई.
+
+कुछ लोगों का कहना है कि प्रधानमंत्री यहां आकर तमिलनाडु में सांप्रदायिक ध्रुवीकरण को बढ़ावा देने की कोशिश कर रहे हैं.
+
+प्रधानमंत्री मोदी के तिरुपरनकुंद्रम दौरे का विरोध करते हुए मंत्री वन्नी अरसु ने सोशल मीडिया प्लेटफॉर्म एक्स पर लिखा, "उत्तर में राम और दक्षिण में मुरुगन के नाम पर धार्मिक कट्टरता की राजनीति कर लोगों को बांटने वाले मोदी को वापस लौट जाना चाहिए."
+
+उन्होंने आगे लिखा, "संविधान को कमजोर करने और वंचितों और अल्पसंख्यकों के अधिकार छीनने वाले परिसीमन कानून को पारित करने वाले मोदी को वापस लौट जाना चाहिए."
+
+तमिलनाडु बीजेपी अध्यक्ष नैनार नागेंद्रन ने कहा, "प्रधानमंत्री मोदी केवल मुरुगन की पूजा करने के लिए आ रहे हैं. इसमें कोई राजनीति नहीं है. कुछ विपक्षी दलों ने इसे राजनीतिक दौरा बताया, लेकिन यह सच नहीं है. तिरुपति में पूजा करने के बाद वह यहां आकर मुरुगन की पूजा करेंगे, जनसभा में शामिल होंगे और फिर दिल्ली लौट जाएंगे."
+
+### 'तमिलनाडु के सतर्क होने का समय आ गया है'
+
+सुप्रीम कोर्ट के आदेश के मुताबिक़ 27 नवंबर को तमिलनाडु के मदुरै स्थित तिरुपरनकुंद्रम पहाड़ी पर शनिवार शाम कार्तिगई दीपम प्रज्ज्वलित किया गया था.
+
+तमिलनाडु के मदुरै में स्थित तिरुपरनकुंद्रम पहाड़ी हिन्दुओं और मुसलमानों, दोनों के लिए धार्मिक महत्व रखती है. पहाड़ी पर एक ओर प्रसिद्ध तिरुपरनकुंद्रम सुब्रमण्य स्वामी मंदिर है, जो भगवान मुरुगन के छह प्रमुख तीर्थस्थलों (आरुपडई वीडु) में से एक माना जाता है.
+
+वहीं पहाड़ी पर सिकंदर दरगाह भी स्थित है, जहां मुस्लिम समुदाय के लोग जाते हैं.
+
+पिछले साल मद्रास हाई कोर्ट ने इसी मामले में आदेश दिया था, लेकिन तमिलनाडु सरकार ने उसे लागू नहीं किया था.
+
+इस काम को सुनिश्चित करने के लिए सुप्रीम कोर्ट ने रिटायर्ड जजों को रिसीवर नियुक्त करते हुए तिरुपरनकुंद्रम मंदिर के ट्रस्टियों के बोर्ड को निलंबित कर दिया था.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+सुप्रीम कोर्ट ने कार्तिगई दीपम दिवस (24 नवंबर) पर तिरुपरनकुंद्रम पहाड़ी की चोटी पर स्थित पत्थर के स्तंभ पर एक बार दीपक जलाने की अनुमति दी थी, लेकिन उस दिन भी हमेशा की तरह उचिपिल्लैयार मंदिर के पास स्थित दीपम मंडपम में ही दीपक जलाया गया.
+
+हालांकि, इस बार सरकार के लिए सुप्रीम कोर्ट के आदेश को लागू करने से बचना मुश्किल हो गया था.
+
+कोर्ट ने चेतावनी दी थी कि आदेश का पालन नहीं करने पर गंभीर नतीजे भुगतने पड़ सकते हैं.
+
+अदालत के इस आदेश के बाद अदालत की ही निगरानी में कार्तिगाई दीप जलाया गया.
+
+प्रधानमंत्री मोदी की यात्रा का विरोध करने वालों का कहना है कि तमिलनाडु में इसके ज़रिये 'धार्मिक ध्रुवीकरण की कोशिश' हो रही है.
+
+सीपीएम के तमिलनाडु सचिव पी षणमुगम ने उनकी यात्रा का विरोध करते हुए एक्स पर लिखा, "अगर प्रधानमंत्री 6 दिसंबर को, जिस दिन अयोध्या में बाबरी मस्जिद को गिराया गया था, तिरुपरनकुंद्रम आ रहे हैं, तो यह मान लेना चाहिए कि वे किसी उद्देश्य से आ रहे हैं."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c8qlqgq010vqo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    summary_hi: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.`,
+    content_hi: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.
+
+रविवार को धार्मिक सद्भावना जन गठबंधन की ओर से तिरुपरनकुंद्रम प्रधानमंत्री मोदी के ख़िलाफ़ प्रदर्शन किया गया.
+
+प्रदर्शनकारियों का कहना है कि 6 दिसंबर को बाबरी मस्जिद गिराने की बरसी है, ऐसे में प्रधानमंत्री मोदी का तिरुपरनकुंद्रम आना निंदनीय है.
+
+उन्होंने यह भी कहा कि तिरुपरनकुंद्रम में दीप जलाने से जुड़े मामले की सुनवाई सुप्रीम कोर्ट में लंबित है, ऐसे में प्रधानमंत्री का यहां आना उचित नहीं है.
+
+मदुरै धार्मिक सद्भावना जन गठबंधन के संयोजक एम.टी. पांडियन ने बीबीसी तमिल से कहा कि तिरुपरनकुंद्रम विवाद के बाद मदुरै में तनावपूर्ण स्थिति बनी हुई है, ऐसे में प्रधानमंत्री का दौरे को मंजूर नहीं किया जा सकता.
+
+प्रदर्शन स्थल पर पुलिसकर्मियों को सुरक्षा व्यवस्था में तैनात किया गया है. पीएम के दौर के ख़िलाफ़ इस प्रदर्शन में डीएमके से निष्कासित पूर्व मंत्री मनो थंगराज भी शामिल हुए.
+
+पीपुल्स लिबरेशन फ़्रंट समेत कई संगठनों के लोग भी प्रदर्शन में शामिल हुए.
+
+### सांप्रदायिक ध्रुवीकरण बढ़ाने का आरोप
+
+इस प्रदर्शन में शामिल एआईएडीएमके से जुड़े वकील पसुम्पोन पांडियन ने बीबीसी तमिल से कहा कि भारत का प्रधानमंत्री किसी एक समुदाय या धर्म का नेता नहीं होना चाहिए, बल्कि पूरे देश के लोगों का प्रधानमंत्री होना चाहिए.
+
+उन्होंने कहा कि प्रधानमंत्री को भारतीय संविधान का सम्मान करना चाहिए. तिरुपरनकुंद्रम से जुड़ा मामला सुप्रीम कोर्ट में लंबित होने के दौरान उनका यहां आना सही नहीं है.
+
+मनो थंगराज ने बीबीसी तमिल से बातचीत में कहा कि उन्हें डीएमके से निष्कासित किया गया है, लेकिन वैचारिक रूप से वह अब भी द्रविड़ आंदोलन से जुड़े हुए हैं.
+
+उन्होंने कहा कि इस विचारधारा के आधार पर वह उन गतिविधियों का विरोध करते रहेंगे, जो उन्हें गलत लगती हैं.
+
+प्रदर्शन में शामिल सभी लोगों को पुलिस ने पहले गिरफ़्तार किया और फिर बसों में बिठाकर वहां से ले गई.
+
+कुछ लोगों का कहना है कि प्रधानमंत्री यहां आकर तमिलनाडु में सांप्रदायिक ध्रुवीकरण को बढ़ावा देने की कोशिश कर रहे हैं.
+
+प्रधानमंत्री मोदी के तिरुपरनकुंद्रम दौरे का विरोध करते हुए मंत्री वन्नी अरसु ने सोशल मीडिया प्लेटफॉर्म एक्स पर लिखा, "उत्तर में राम और दक्षिण में मुरुगन के नाम पर धार्मिक कट्टरता की राजनीति कर लोगों को बांटने वाले मोदी को वापस लौट जाना चाहिए."
+
+उन्होंने आगे लिखा, "संविधान को कमजोर करने और वंचितों और अल्पसंख्यकों के अधिकार छीनने वाले परिसीमन कानून को पारित करने वाले मोदी को वापस लौट जाना चाहिए."
+
+तमिलनाडु बीजेपी अध्यक्ष नैनार नागेंद्रन ने कहा, "प्रधानमंत्री मोदी केवल मुरुगन की पूजा करने के लिए आ रहे हैं. इसमें कोई राजनीति नहीं है. कुछ विपक्षी दलों ने इसे राजनीतिक दौरा बताया, लेकिन यह सच नहीं है. तिरुपति में पूजा करने के बाद वह यहां आकर मुरुगन की पूजा करेंगे, जनसभा में शामिल होंगे और फिर दिल्ली लौट जाएंगे."
+
+### 'तमिलनाडु के सतर्क होने का समय आ गया है'
+
+सुप्रीम कोर्ट के आदेश के मुताबिक़ 27 नवंबर को तमिलनाडु के मदुरै स्थित तिरुपरनकुंद्रम पहाड़ी पर शनिवार शाम कार्तिगई दीपम प्रज्ज्वलित किया गया था.
+
+तमिलनाडु के मदुरै में स्थित तिरुपरनकुंद्रम पहाड़ी हिन्दुओं और मुसलमानों, दोनों के लिए धार्मिक महत्व रखती है. पहाड़ी पर एक ओर प्रसिद्ध तिरुपरनकुंद्रम सुब्रमण्य स्वामी मंदिर है, जो भगवान मुरुगन के छह प्रमुख तीर्थस्थलों (आरुपडई वीडु) में से एक माना जाता है.
+
+वहीं पहाड़ी पर सिकंदर दरगाह भी स्थित है, जहां मुस्लिम समुदाय के लोग जाते हैं.
+
+पिछले साल मद्रास हाई कोर्ट ने इसी मामले में आदेश दिया था, लेकिन तमिलनाडु सरकार ने उसे लागू नहीं किया था.
+
+इस काम को सुनिश्चित करने के लिए सुप्रीम कोर्ट ने रिटायर्ड जजों को रिसीवर नियुक्त करते हुए तिरुपरनकुंद्रम मंदिर के ट्रस्टियों के बोर्ड को निलंबित कर दिया था.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+सुप्रीम कोर्ट ने कार्तिगई दीपम दिवस (24 नवंबर) पर तिरुपरनकुंद्रम पहाड़ी की चोटी पर स्थित पत्थर के स्तंभ पर एक बार दीपक जलाने की अनुमति दी थी, लेकिन उस दिन भी हमेशा की तरह उचिपिल्लैयार मंदिर के पास स्थित दीपम मंडपम में ही दीपक जलाया गया.
+
+हालांकि, इस बार सरकार के लिए सुप्रीम कोर्ट के आदेश को लागू करने से बचना मुश्किल हो गया था.
+
+कोर्ट ने चेतावनी दी थी कि आदेश का पालन नहीं करने पर गंभीर नतीजे भुगतने पड़ सकते हैं.
+
+अदालत के इस आदेश के बाद अदालत की ही निगरानी में कार्तिगाई दीप जलाया गया.
+
+प्रधानमंत्री मोदी की यात्रा का विरोध करने वालों का कहना है कि तमिलनाडु में इसके ज़रिये 'धार्मिक ध्रुवीकरण की कोशिश' हो रही है.
+
+सीपीएम के तमिलनाडु सचिव पी षणमुगम ने उनकी यात्रा का विरोध करते हुए एक्स पर लिखा, "अगर प्रधानमंत्री 6 दिसंबर को, जिस दिन अयोध्या में बाबरी मस्जिद को गिराया गया था, तिरुपरनकुंद्रम आ रहे हैं, तो यह मान लेना चाहिए कि वे किसी उद्देश्य से आ रहे हैं."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c8qlqgq010vqo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 706,
+    title: `Gold price crash: No reason to worry about gold loans, says Sitharaman; borrowers should get time to reclaim jewellery - Livemint`,
+    slug: `gold-price-crash-no-reason-to-worry-about-gold-loans-says-sitharaman-b-2026`,
+    original_title: `Gold price crash: No reason to worry about gold loans, says Sitharaman; borrowers should get time to reclaim jewellery - Livemint`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:22Z`,
+    updated_at: `2026-12-06T22:00:22Z`,
+    source_name: `Livemint`,
+    source_url: `https://www.livemint.com/money/personal-finance/gold-price-crash-no-reason-to-worry-about-gold-loan-market-says-nirmala-sitharaman-borrowers-should-get-time-to-recla-11796558283233.html`,
+    source_courtesy: `Source: Livemint`,
+    image_url: `https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Gold price crash: No reason to worry about gold loans, says Sitharaman; borrowers should get time to reclaim jewellery - Livemint`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `The sharp correction in gold prices is not a cause for concern for the Indian economy, Finance Minister Nirmala Sitharaman has said, even as falling collateral values put pressure on gold loan borrowers and lenders.In an interview with Netw`,
+    content: `The sharp correction in gold prices is not a cause for concern for the Indian economy, Finance Minister Nirmala Sitharaman has said, even as falling collateral values put pressure on gold loan borrowers and lenders.In an interview with Network18 on Saturday, 5 December, Sitharaman acknowledged that the decline in gold prices had created some turmoil in the gold loan market.
+
+However, she said the situation did not warrant alarm, adding that borrowers who have pledged jewellery should be given reasonable time to reclaim it.Her comments come amid a sharp correction in domestic gold prices from their January 2026 peak, which has increased the risk of loan-to-value (LTV) breaches and prompted some lenders to issue auction notices for pledged jewellery.“When gold prices went up, people wanted to use that as leverage and take more loans by pledging their gold.
+
+But when prices are falling, banks are equally worried about whether they have adequate security and whether there was over-leveraging,” Sitharaman said.Why falling gold prices are creating problems for borrowersGold loans are typically sanctioned against the value of jewellery pledged by borrowers.
+
+When gold prices rise, the value of the collateral increases, allowing borrowers to access larger loans. However, a sharp reversal in prices can leave lenders with a smaller collateral cushion against the outstanding loan.This is particularly relevant for borrowers who took loans when gold prices were near their January highs.
+
+Even if they have not borrowed any additional money, the fall in the value of their pledged jewellery can push their LTV ratio above the permissible limit.For instance, a borrower who took a loan of  ₹75,000 against gold valued at  ₹1 lakh initially had an LTV ratio of 75%. If the value of the pledged gold falls to  ₹75,000 while the outstanding loan remains unchanged, the LTV ratio rises to 100%.This can prompt lenders to ask borrowers to repay part of the outstanding amount or provide additional collateral.
+
+If borrowers fail to address the shortfall and the loan remains unpaid, lenders can eventually initiate the auction process.The correction has already triggered action from some lenders. Several financial institutions, including Bajaj Finance and Federal Bank-owned Fedbank Financial Services, have issued auction notices for pledged jewellery, bringing the risk of borrowers losing family gold into focus.RBI says gold loan stress is not a systemic concernThe finance minister's comments follow the Reserve Bank of India's (RBI) assessment that the correction in gold prices has not created a system-wide risk for the gold loan market.On 4 December, RBI Governor Sanjay Malhotra said the central bank was alert to stress at individual lenders but did not see any broader risk in the sector.
+
+He attributed this to the loan-to-value cushion in the system and the strong asset quality of banks.Banks account for around 75-80% of the gold loan market, and their asset quality remains healthy, Malhotra said.RBI Deputy Governor J Swaminathan, meanwhile, said the central bank was monitoring specific lenders that could be facing stress.
+
+He urged them to proactively review their loan portfolios, engage with borrowers and give them time to provide additional security or address LTV breaches.He also cautioned lenders against rushing to auction pledged jewellery, saying it should be the last option.No immediate relief announced for gold loan borrowersWhile Sitharaman's remarks indicate support for giving borrowers more time, they do not amount to an announcement of a loan restructuring package or a relaxation of RBI's lending norms.The central bank has also said that it has not received requests from banks seeking special relief for gold loans and is not considering any relaxation at present.
+
+Instead, it is engaging with lenders facing stress and asking them to take a calibrated approach to recoveries.The price correction has been significant. The domestic benchmark price of 24-carat gold fell from around  ₹1,75,340 per 10 grams on 29 January to approximately  ₹1,26,585 on 1 December, a decline of nearly 28%.
+
+Sitharaman referred to a decline of about 35% in her interview, although the extent of the fall varies with the benchmark and reference dates used.For borrowers, the immediate concern is not simply the fall in gold prices but the possibility of losing jewellery pledged against loans.
+
+They should keep track of outstanding dues, respond to communications from lenders and check whether they need to repay part of the loan or provide additional collateral to address an LTV breach.Sitharaman's remarks offer reassurance that the government does not view the correction as an economic threat.
+
+However, for households with gold pledged against loans, the priority remains getting sufficient time to settle dues and reclaim their jewellery before lenders resort to auctions.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/money/personal-finance/gold-price-crash-no-reason-to-worry-about-gold-loan-market-says-nirmala-sitharaman-borrowers-should-get-time-to-recla-11796558283233.html)`,
+    title_en: `Gold price crash: No reason to worry about gold loans, says Sitharaman; borrowers should get time to reclaim jewellery - Livemint`,
+    summary_en: `The sharp correction in gold prices is not a cause for concern for the Indian economy, Finance Minister Nirmala Sitharaman has said, even as falling collateral values put pressure on gold loan borrowers and lenders.In an interview with Netw`,
+    content_en: `The sharp correction in gold prices is not a cause for concern for the Indian economy, Finance Minister Nirmala Sitharaman has said, even as falling collateral values put pressure on gold loan borrowers and lenders.In an interview with Network18 on Saturday, 5 December, Sitharaman acknowledged that the decline in gold prices had created some turmoil in the gold loan market.
+
+However, she said the situation did not warrant alarm, adding that borrowers who have pledged jewellery should be given reasonable time to reclaim it.Her comments come amid a sharp correction in domestic gold prices from their January 2026 peak, which has increased the risk of loan-to-value (LTV) breaches and prompted some lenders to issue auction notices for pledged jewellery.“When gold prices went up, people wanted to use that as leverage and take more loans by pledging their gold.
+
+But when prices are falling, banks are equally worried about whether they have adequate security and whether there was over-leveraging,” Sitharaman said.Why falling gold prices are creating problems for borrowersGold loans are typically sanctioned against the value of jewellery pledged by borrowers.
+
+When gold prices rise, the value of the collateral increases, allowing borrowers to access larger loans. However, a sharp reversal in prices can leave lenders with a smaller collateral cushion against the outstanding loan.This is particularly relevant for borrowers who took loans when gold prices were near their January highs.
+
+Even if they have not borrowed any additional money, the fall in the value of their pledged jewellery can push their LTV ratio above the permissible limit.For instance, a borrower who took a loan of  ₹75,000 against gold valued at  ₹1 lakh initially had an LTV ratio of 75%. If the value of the pledged gold falls to  ₹75,000 while the outstanding loan remains unchanged, the LTV ratio rises to 100%.This can prompt lenders to ask borrowers to repay part of the outstanding amount or provide additional collateral.
+
+If borrowers fail to address the shortfall and the loan remains unpaid, lenders can eventually initiate the auction process.The correction has already triggered action from some lenders. Several financial institutions, including Bajaj Finance and Federal Bank-owned Fedbank Financial Services, have issued auction notices for pledged jewellery, bringing the risk of borrowers losing family gold into focus.RBI says gold loan stress is not a systemic concernThe finance minister's comments follow the Reserve Bank of India's (RBI) assessment that the correction in gold prices has not created a system-wide risk for the gold loan market.On 4 December, RBI Governor Sanjay Malhotra said the central bank was alert to stress at individual lenders but did not see any broader risk in the sector.
+
+He attributed this to the loan-to-value cushion in the system and the strong asset quality of banks.Banks account for around 75-80% of the gold loan market, and their asset quality remains healthy, Malhotra said.RBI Deputy Governor J Swaminathan, meanwhile, said the central bank was monitoring specific lenders that could be facing stress.
+
+He urged them to proactively review their loan portfolios, engage with borrowers and give them time to provide additional security or address LTV breaches.He also cautioned lenders against rushing to auction pledged jewellery, saying it should be the last option.No immediate relief announced for gold loan borrowersWhile Sitharaman's remarks indicate support for giving borrowers more time, they do not amount to an announcement of a loan restructuring package or a relaxation of RBI's lending norms.The central bank has also said that it has not received requests from banks seeking special relief for gold loans and is not considering any relaxation at present.
+
+Instead, it is engaging with lenders facing stress and asking them to take a calibrated approach to recoveries.The price correction has been significant. The domestic benchmark price of 24-carat gold fell from around  ₹1,75,340 per 10 grams on 29 January to approximately  ₹1,26,585 on 1 December, a decline of nearly 28%.
+
+Sitharaman referred to a decline of about 35% in her interview, although the extent of the fall varies with the benchmark and reference dates used.For borrowers, the immediate concern is not simply the fall in gold prices but the possibility of losing jewellery pledged against loans.
+
+They should keep track of outstanding dues, respond to communications from lenders and check whether they need to repay part of the loan or provide additional collateral to address an LTV breach.Sitharaman's remarks offer reassurance that the government does not view the correction as an economic threat.
+
+However, for households with gold pledged against loans, the priority remains getting sufficient time to settle dues and reclaim their jewellery before lenders resort to auctions.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/money/personal-finance/gold-price-crash-no-reason-to-worry-about-gold-loan-market-says-nirmala-sitharaman-borrowers-should-get-time-to-recla-11796558283233.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Livemint.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Gold price crash: No reason to worry about gold loans, says Sitharaman; borrowers should get time to reclaim jewellery - Livemint.`,
+    primary_source: `Livemint`,
+  },
+  {
+    id: 707,
+    title: `आने वाले हफ्ते बाजार में तेजी की उम्मीद: अमेरिकी फेड बैठक सहित 4 फैक्टर्स पर रहेगी निवेशकों की नजर; बीते हफ... - Dainik Bhaskar`,
+    slug: `4-dainik-bhaskar-2026`,
+    original_title: `आने वाले हफ्ते बाजार में तेजी की उम्मीद: अमेरिकी फेड बैठक सहित 4 फैक्टर्स पर रहेगी निवेशकों की नजर; बीते हफ... - Dainik Bhaskar`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:23Z`,
+    updated_at: `2026-12-06T22:00:23Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/g/business/news/us-fed-meeting-market-outlook-sensex-investors-guide-139903211.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/4-dainik-bhaskar-2026.jpg`,
+    image_alt: `आने वाले हफ्ते बाजार में तेजी की उम्मीद: अमेरिकी फेड बैठक सहित 4 फैक्टर्स पर रहेगी निवेशकों की नजर; बीते हफ... - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `7 दिसंबर से शुरू होने वाले हफ्ते में शेयर बाजार की दिशा तय करने में कई घरेलू और ग्लोबल फैक्टर अहम भूमिका निभाएंगे। निवेशकों की नजर अमेरिकी फेडरल रिजर्व की बैठक, विदेशी और घरेलू निवेशकों की खरीदारी-बिकवाली और कच्चे तेल की कीमतों जैसे फैक्टर्`,
+    content: `7 दिसंबर से शुरू होने वाले हफ्ते में शेयर बाजार की दिशा तय करने में कई घरेलू और ग्लोबल फैक्टर अहम भूमिका निभाएंगे। निवेशकों की नजर अमेरिकी फेडरल रिजर्व की बैठक, विदेशी और घरेलू निवेशकों की खरीदारी-बिकवाली और कच्चे तेल की कीमतों जैसे फैक्टर्स पर टिकी रहेगी।
+
+चलिए समझते हैं कि इस हफ्ते बाजार में क्या हो सकता है…
+
+वेल्थव्यू एनालिटिक्स के डायरेक्टर हर्षुभ शाह के मुताबिक आने वाले हफ्ते में तेजी रहने की उम्मीद है।सोमवार, 7 दिसंबर को बाजार में किसी एक तरफ तेज और एकतरफा चाल दिख सकती है।
+
+निफ्टी के सपोर्ट और रेजिस्टेंस लेवेल्स
+
+सपोर्ट: 25,630 | 25,566 | 25,494 | 25,424 | 25,330 | 25,260 | 25,150
+
+सपोर्ट यानी, वह स्तर जहां शेयर या इंडेक्स को नीचे गिरने से सहारा मिलता है। यहां खरीदारी बढ़ने से कीमत आसानी से नीचे नहीं जाती। इन स्तरों पर खरीदारी का मौका मिल सकता है।
+
+रेजिस्टेंस: 25,718 | 25,766 | 25,860 | 25,935 | 26,180 | 26,250 | 26,340
+
+रेजिस्टेंस वह स्तर है जहां शेयर या इंडेक्स को ऊपर जाने में रुकावट आती है। ऐसा बिकवाली बढ़ने से होता है। अगर निफ्टी रजिस्टेंस जोन पार करता है, तो तेजी आ सकती है।
+
+अब 4 फैक्टर्स जो बाजार की दिशा तय कर सकते हैं…
+
+8-9 दिसंबर को होने वाली अमेरिकी फेडरल रिजर्व की बैठक में निवेशकों की नजर इस बात पर रहेगी कि फेड आगे ब्याज दरें कब और कितनी घटाएगा या बढ़ाएगा, खासकर 2027 के लिए उसके अनुमान क्या हैं। इसका सीधा असर डॉलर, बॉन्ड यील्ड और भारत में आने वाले विदेशी निवेश पर पड़ेगा।
+
+अगर अमेरिका में महंगाई उम्मीद से ज्यादा रही या फेड का रुख सख्त दिखा, तो शेयर बाजारों पर दबाव बढ़ सकता है। साथ ही, AI से जुड़े टेक शेयरों के ऊंचे दामों पर भी निवेशक नजर रखेंगे।
+
+2. विदेशी निवेशकों की मामूली बिकवाली
+
+नवंबर में विदेशी निवेशकों की अच्छी खरीदारी के बाद RBI नीति के आसपास हल्की बिकवाली दिखी है। अगर विदेशी निवेशक इस हफ्ते बिकवाली करते हैं तो इंडेक्स पर दबाव बन सकता है।
+
+नोट: FIIs और DIIs की नेट खरीदारी/बिकवाली के आंकड़े करोड़ रुपए में हैं।
+
+ब्रेंट क्रूड करीब 91 डॉलर प्रति बैरल और रुपया डॉलर के मुकाबले 92.96 के आसपास चल रहा है, जिससे देश में बाहर से आने वाली चीजों के महंगे होने यानी आयातित महंगाई का खतरा बना हुआ है। निवेशक कच्चे तेल और रुपए की चाल के साथ-साथ दुनिया भर के तनाव पर भी नजर रखेंगे।
+
+4. निफ्टी के अहम लेवल और चार्ट का संकेत
+
+सीमित दायरे में रह सकता है है बाजार
+
+मार्केट एक्सपर्ट पोनमुडी का कहना है कि RBI की उम्मीद से ज्यादा ब्याज दर बढ़ोतरी के बावजूद बाजार का संभला रहना एक अच्छा संकेत है। हालांकि, निफ्टी का 26,000 के पार न जा पाना और बैंक निफ्टी का रिकॉर्ड स्तर से फिसलना बताता है कि ऊंचे स्तरों पर निवेशक अभी सतर्क हैं।
+
+बाजार में टिकाऊ तेजी के लिए शुक्रवार की रिकवरी का बने रहना और शुरुआती रेजिस्टेंस को पार करना जरूरी है। कुल मिलाकर बाजार का रुख सकारात्मक है, लेकिन महंगे वैल्युएशन और सख्त पॉलिसी का ब्याज दरों से जुड़े सेक्टर्स पर असर होने से बीच-बीच में बाजार सीमित दायरे में रह सकता है।
+
+निफ्टी का 25,500 के ऊपर टिके रहना जरूरी
+
+बजाज ब्रोकिंग के पवित्र मुखर्जी ने कहा कि निफ्टी का 25,500 के ऊपर टिके रहना जरूरी है। यह स्तर बना रहता है तो बाजार का रुझान मजबूत रह सकता है और 26,373 के रिकॉर्ड हाई तक जा सकता है।
+
+लेकिन 25,500 टूटने पर गिरावट 25,300 और 25,000 के मजबूत सपोर्ट जोन तक बढ़ सकती है, जहां दो हफ्ते के निचले स्तर, 20-डे EMA और 23.6% फिबोनाची रिट्रेसमेंट एक साथ मिलते हैं।
+
+पूरी हफ्ते में सेंसेक्स 0.55% चढ़ा था सेंसेक्स
+
+पूरे हफ्ते में सेंसेक्स 0.55% चढ़कर 83,796.94 पर बंद हुआ, जबकि निफ्टी 50 में 0.36% की तेजी रही और यह 25,698.90 पर है। वहीं शुक्रवार को सेंसेक्स 0.52% चढ़कर बंद हुआ था।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/g/business/news/us-fed-meeting-market-outlook-sensex-investors-guide-139903211.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `आने वाले हफ्ते बाजार में तेजी की उम्मीद: अमेरिकी फेड बैठक सहित 4 फैक्टर्स पर रहेगी निवेशकों की नजर; बीते हफ... - Dainik Bhaskar`,
+    summary_hi: `7 दिसंबर से शुरू होने वाले हफ्ते में शेयर बाजार की दिशा तय करने में कई घरेलू और ग्लोबल फैक्टर अहम भूमिका निभाएंगे। निवेशकों की नजर अमेरिकी फेडरल रिजर्व की बैठक, विदेशी और घरेलू निवेशकों की खरीदारी-बिकवाली और कच्चे तेल की कीमतों जैसे फैक्टर्`,
+    content_hi: `7 दिसंबर से शुरू होने वाले हफ्ते में शेयर बाजार की दिशा तय करने में कई घरेलू और ग्लोबल फैक्टर अहम भूमिका निभाएंगे। निवेशकों की नजर अमेरिकी फेडरल रिजर्व की बैठक, विदेशी और घरेलू निवेशकों की खरीदारी-बिकवाली और कच्चे तेल की कीमतों जैसे फैक्टर्स पर टिकी रहेगी।
+
+चलिए समझते हैं कि इस हफ्ते बाजार में क्या हो सकता है…
+
+वेल्थव्यू एनालिटिक्स के डायरेक्टर हर्षुभ शाह के मुताबिक आने वाले हफ्ते में तेजी रहने की उम्मीद है।सोमवार, 7 दिसंबर को बाजार में किसी एक तरफ तेज और एकतरफा चाल दिख सकती है।
+
+निफ्टी के सपोर्ट और रेजिस्टेंस लेवेल्स
+
+सपोर्ट: 25,630 | 25,566 | 25,494 | 25,424 | 25,330 | 25,260 | 25,150
+
+सपोर्ट यानी, वह स्तर जहां शेयर या इंडेक्स को नीचे गिरने से सहारा मिलता है। यहां खरीदारी बढ़ने से कीमत आसानी से नीचे नहीं जाती। इन स्तरों पर खरीदारी का मौका मिल सकता है।
+
+रेजिस्टेंस: 25,718 | 25,766 | 25,860 | 25,935 | 26,180 | 26,250 | 26,340
+
+रेजिस्टेंस वह स्तर है जहां शेयर या इंडेक्स को ऊपर जाने में रुकावट आती है। ऐसा बिकवाली बढ़ने से होता है। अगर निफ्टी रजिस्टेंस जोन पार करता है, तो तेजी आ सकती है।
+
+अब 4 फैक्टर्स जो बाजार की दिशा तय कर सकते हैं…
+
+8-9 दिसंबर को होने वाली अमेरिकी फेडरल रिजर्व की बैठक में निवेशकों की नजर इस बात पर रहेगी कि फेड आगे ब्याज दरें कब और कितनी घटाएगा या बढ़ाएगा, खासकर 2027 के लिए उसके अनुमान क्या हैं। इसका सीधा असर डॉलर, बॉन्ड यील्ड और भारत में आने वाले विदेशी निवेश पर पड़ेगा।
+
+अगर अमेरिका में महंगाई उम्मीद से ज्यादा रही या फेड का रुख सख्त दिखा, तो शेयर बाजारों पर दबाव बढ़ सकता है। साथ ही, AI से जुड़े टेक शेयरों के ऊंचे दामों पर भी निवेशक नजर रखेंगे।
+
+2. विदेशी निवेशकों की मामूली बिकवाली
+
+नवंबर में विदेशी निवेशकों की अच्छी खरीदारी के बाद RBI नीति के आसपास हल्की बिकवाली दिखी है। अगर विदेशी निवेशक इस हफ्ते बिकवाली करते हैं तो इंडेक्स पर दबाव बन सकता है।
+
+नोट: FIIs और DIIs की नेट खरीदारी/बिकवाली के आंकड़े करोड़ रुपए में हैं।
+
+ब्रेंट क्रूड करीब 91 डॉलर प्रति बैरल और रुपया डॉलर के मुकाबले 92.96 के आसपास चल रहा है, जिससे देश में बाहर से आने वाली चीजों के महंगे होने यानी आयातित महंगाई का खतरा बना हुआ है। निवेशक कच्चे तेल और रुपए की चाल के साथ-साथ दुनिया भर के तनाव पर भी नजर रखेंगे।
+
+4. निफ्टी के अहम लेवल और चार्ट का संकेत
+
+सीमित दायरे में रह सकता है है बाजार
+
+मार्केट एक्सपर्ट पोनमुडी का कहना है कि RBI की उम्मीद से ज्यादा ब्याज दर बढ़ोतरी के बावजूद बाजार का संभला रहना एक अच्छा संकेत है। हालांकि, निफ्टी का 26,000 के पार न जा पाना और बैंक निफ्टी का रिकॉर्ड स्तर से फिसलना बताता है कि ऊंचे स्तरों पर निवेशक अभी सतर्क हैं।
+
+बाजार में टिकाऊ तेजी के लिए शुक्रवार की रिकवरी का बने रहना और शुरुआती रेजिस्टेंस को पार करना जरूरी है। कुल मिलाकर बाजार का रुख सकारात्मक है, लेकिन महंगे वैल्युएशन और सख्त पॉलिसी का ब्याज दरों से जुड़े सेक्टर्स पर असर होने से बीच-बीच में बाजार सीमित दायरे में रह सकता है।
+
+निफ्टी का 25,500 के ऊपर टिके रहना जरूरी
+
+बजाज ब्रोकिंग के पवित्र मुखर्जी ने कहा कि निफ्टी का 25,500 के ऊपर टिके रहना जरूरी है। यह स्तर बना रहता है तो बाजार का रुझान मजबूत रह सकता है और 26,373 के रिकॉर्ड हाई तक जा सकता है।
+
+लेकिन 25,500 टूटने पर गिरावट 25,300 और 25,000 के मजबूत सपोर्ट जोन तक बढ़ सकती है, जहां दो हफ्ते के निचले स्तर, 20-डे EMA और 23.6% फिबोनाची रिट्रेसमेंट एक साथ मिलते हैं।
+
+पूरी हफ्ते में सेंसेक्स 0.55% चढ़ा था सेंसेक्स
+
+पूरे हफ्ते में सेंसेक्स 0.55% चढ़कर 83,796.94 पर बंद हुआ, जबकि निफ्टी 50 में 0.36% की तेजी रही और यह 25,698.90 पर है। वहीं शुक्रवार को सेंसेक्स 0.52% चढ़कर बंद हुआ था।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/g/business/news/us-fed-meeting-market-outlook-sensex-investors-guide-139903211.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक आने वाले हफ्ते बाजार में तेजी की उम्मीद: अमेरिकी फेड बैठक सहित 4 फैक्टर्स पर रहेगी निवेशकों की नजर; बीते हफ... - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 708,
+    title: `Minecraft Deep Freeze Update Set for December 8 Release - India News Network`,
+    slug: `minecraft-deep-freeze-update-set-for-december-8-release-india-news-net-2026`,
+    original_title: `Minecraft Deep Freeze Update Set for December 8 Release - India News Network`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:26Z`,
+    updated_at: `2026-12-06T22:00:26Z`,
+    source_name: `India News Network`,
+    source_url: `https://www.indianewsnetwork.com/en/minecraft-deep-freeze-update-set-december-8-release-20261206`,
+    source_courtesy: `Source: India News Network`,
+    image_url: `/images/articles/minecraft-deep-freeze-update-set-for-december-8-release-india-news-net-2026.webp`,
+    image_alt: `Minecraft Deep Freeze Update Set for December 8 Release - India News Network`,
+    image_courtesy: `Image: India News Network (External Source Attribution)`,
+    image_photographer: `India News Network`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Mojang Studios has confirmed that the Minecraft Deep Freeze update will launch on December 8. The update is part of the Minecraft 26.4 release and will be available for both Minecraft: Java Edition and Minecraft: Bedrock Edition. The offici`,
+    content: `Mojang Studios has confirmed that the Minecraft Deep Freeze update will launch on December 8. The update is part of the Minecraft 26.4 release and will be available for both Minecraft: Java Edition and Minecraft: Bedrock Edition. The official Minecraft X account stated that the drop is coming very soon and highlighted the Frostbite mob and Ice Caves biome as key features.
+
+The Deep Freeze update introduces the Ice Caves biome, which generates beneath the surface of the Overworld. These underground areas contain glowing Ice Crystals and hanging icicles that can fall and injure players. Brittle Ice blocks are another hazard; if players remain on them for too long, they will break and drop into the depths.
+
+The update also adds crevasses as an environmental danger, requiring players to be cautious while exploring. A new zombie variant called the Frostbite is included in the update. These hostile mobs can attack players by throwing ice balls or using melee punches, applying a Freezing effect that slows movement.
+
+Baby Frostbites, which move faster than adult variants, are also introduced. Regular Zombies, Husks, and Drowned can transform into Frostbites after being trapped in powder snow for approximately 30 seconds. The update introduces two new brick sets: Packed Ice Bricks and Snow Bricks.
+
+Both sets include components such as pillars, stairs, slabs, walls, and chiseled bricks, providing more options for winter-themed builds. The Calcite block family is also expanded with regular and polished variants, along with additional pieces like pillars, stairs, walls, and slabs.
+
+Mojang has also updated the jukebox system, allowing players to place a chest on top of a jukebox to store and automatically play multiple music discs in sequence. A new music disc called the Flurry, composed by Hyper Potions, will be available and can be found in igloo basements.
+
+The Java Edition 26.4 release candidate was made available on December 3, 2026, following earlier pre-release testing. Players can test this version through the Minecraft Launcher by enabling snapshots in the Installations tab. Mojang has warned that testing versions can corrupt game worlds and advised players to back up their saves or use a separate folder.
+
+The official Minecraft account confirmed the countdown to the icy adventure begins on December 8. (Source: CNBC TV18, Techgenyz)
+
+---
+
+**Original Source:** [India News Network](https://www.indianewsnetwork.com/en/minecraft-deep-freeze-update-set-december-8-release-20261206)`,
+    title_en: `Minecraft Deep Freeze Update Set for December 8 Release - India News Network`,
+    summary_en: `Mojang Studios has confirmed that the Minecraft Deep Freeze update will launch on December 8. The update is part of the Minecraft 26.4 release and will be available for both Minecraft: Java Edition and Minecraft: Bedrock Edition. The offici`,
+    content_en: `Mojang Studios has confirmed that the Minecraft Deep Freeze update will launch on December 8. The update is part of the Minecraft 26.4 release and will be available for both Minecraft: Java Edition and Minecraft: Bedrock Edition. The official Minecraft X account stated that the drop is coming very soon and highlighted the Frostbite mob and Ice Caves biome as key features.
+
+The Deep Freeze update introduces the Ice Caves biome, which generates beneath the surface of the Overworld. These underground areas contain glowing Ice Crystals and hanging icicles that can fall and injure players. Brittle Ice blocks are another hazard; if players remain on them for too long, they will break and drop into the depths.
+
+The update also adds crevasses as an environmental danger, requiring players to be cautious while exploring. A new zombie variant called the Frostbite is included in the update. These hostile mobs can attack players by throwing ice balls or using melee punches, applying a Freezing effect that slows movement.
+
+Baby Frostbites, which move faster than adult variants, are also introduced. Regular Zombies, Husks, and Drowned can transform into Frostbites after being trapped in powder snow for approximately 30 seconds. The update introduces two new brick sets: Packed Ice Bricks and Snow Bricks.
+
+Both sets include components such as pillars, stairs, slabs, walls, and chiseled bricks, providing more options for winter-themed builds. The Calcite block family is also expanded with regular and polished variants, along with additional pieces like pillars, stairs, walls, and slabs.
+
+Mojang has also updated the jukebox system, allowing players to place a chest on top of a jukebox to store and automatically play multiple music discs in sequence. A new music disc called the Flurry, composed by Hyper Potions, will be available and can be found in igloo basements.
+
+The Java Edition 26.4 release candidate was made available on December 3, 2026, following earlier pre-release testing. Players can test this version through the Minecraft Launcher by enabling snapshots in the Installations tab. Mojang has warned that testing versions can corrupt game worlds and advised players to back up their saves or use a separate folder.
+
+The official Minecraft account confirmed the countdown to the icy adventure begins on December 8. (Source: CNBC TV18, Techgenyz)
+
+---
+
+**Original Source:** [India News Network](https://www.indianewsnetwork.com/en/minecraft-deep-freeze-update-set-december-8-release-20261206)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to India News Network.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Minecraft Deep Freeze Update Set for December 8 Release - India News Network.`,
+    primary_source: `India News Network`,
+  },
+  {
+    id: 709,
+    title: `ऐसी अफवाह है कि iPhone 18 में तीन उल्लेखनीय अपग्रेड होंगे: 4,430mAh की बैटरी, एक मानक A20 चिप और 9GB रैम। - Vietnam.vn`,
+    slug: `iphone-18-4430mah-a20-9gb-vietnamvn-2026`,
+    original_title: `ऐसी अफवाह है कि iPhone 18 में तीन उल्लेखनीय अपग्रेड होंगे: 4,430mAh की बैटरी, एक मानक A20 चिप और 9GB रैम। - Vietnam.vn`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:28Z`,
+    updated_at: `2026-12-06T22:00:28Z`,
+    source_name: `Vietnam.vn`,
+    source_url: `https://www.vietnam.vn/hi/iphone-18-duoc-don-doan-co-3-nang-cap-dang-chu-y-pin-4-430mah-chip-a20-tieu-chuan-va-ram-9gb`,
+    source_courtesy: `Source: Vietnam.vn`,
+    image_url: `/images/articles/iphone-18-4430mah-a20-9gb-vietnamvn-2026.webp`,
+    image_alt: `ऐसी अफवाह है कि iPhone 18 में तीन उल्लेखनीय अपग्रेड होंगे: 4,430mAh की बैटरी, एक मानक A20 चिप और 9GB रैम। - Vietnam.vn`,
+    image_courtesy: `Image: Vietnam.vn (External Source Attribution)`,
+    image_photographer: `Vietnam.vn`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `अफवाहों के अनुसार, iPhone 18 में लगभग 20% बड़ी बैटरी होगी, प्रो सीरीज के बाहर पहली बार A20 चिप का उपयोग किया जाएगा, और रैम को बढ़ाकर 9GB कर दिया जाएगा, हालांकि डिजाइन पिछली पीढ़ी से काफी हद तक अपरिवर्तित रहेगा।`,
+    content: `अफवाहों के अनुसार, iPhone 18 में लगभग 20% बड़ी बैटरी होगी, प्रो सीरीज के बाहर पहली बार A20 चिप का उपयोग किया जाएगा, और रैम को बढ़ाकर 9GB कर दिया जाएगा, हालांकि डिजाइन पिछली पीढ़ी से काफी हद तक अपरिवर्तित रहेगा।
+
+ऐसी अफवाहें हैं कि Apple iPhone 18 में तीन बड़े हार्डवेयर अपग्रेड ला रहा है: एक बड़ी बैटरी, A20 चिप का स्टैंडर्ड वर्जन और 9GB तक बढ़ी हुई RAM। ये सिर्फ अफवाहें हैं, लेकिन अगर ये सही साबित होती हैं, तो डिवाइस की बैटरी लाइफ लंबी होगी, प्रोसेसिंग तेज होगी और iOS 27 के नए फीचर्स को सपोर्ट मिलेगा।
+
+हालाँकि iPhone 18 में बड़े डिज़ाइन परिवर्तन होने की उम्मीद नहीं है, फिर भी यह रोज़मर्रा के उपयोग में कई व्यावहारिक सुधार ला सकता है। यहाँ प्रत्येक अपग्रेड का विवरण दिया गया है।
+
+### 4,430mAh की बैटरी और 2nm चिप: बैटरी लाइफ बढ़ाने का तरीका।
+
+आईफोन 17 की बैटरी लाइफ की पहले ही काफी तारीफ हो चुकी है। एप्पल के अनुसार, यह लगातार 30 घंटे तक वीडियो चला सकता है, जो आईफोन 16 के 22 घंटे से काफी अधिक है।
+
+नई लीक से पता चलता है कि दो बदलावों के चलते iPhone 18 की बैटरी लाइफ में और सुधार हो सकता है। पहला, बैटरी की क्षमता में वृद्धि: अफवाहों के अनुसार, इसमें 4,430mAh की बैटरी होगी, जबकि iPhone 17 में 3,692mAh की बैटरी थी। यदि यह जानकारी सही है, तो यह पिछली पीढ़ी के मुकाबले लगभग 20% की वृद्धि होगी।
+
+दूसरा, 2nm प्रक्रिया से निर्मित A20 चिप से अधिक ऊर्जा-कुशलता की उम्मीद है। यह महत्वपूर्ण है क्योंकि चिप की ऊर्जा दक्षता से वास्तविक उपयोग का समय बढ़ सकता है, भले ही उपयोगकर्ता अक्सर अधिक भार वाले कार्य करते हों। एक बड़ी बैटरी और एक कुशल चिप का संयोजन iPhone 18 को अब तक के सबसे बेहतरीन बैटरी लाइफ वाले मानक iPhone मॉडलों में से एक बना सकता है।
+
+### स्टैंडर्ड A20 चिप: प्रो लाइन के बाहर पहली बार दिखाई दी।
+
+सूत्रों के अनुसार, Apple ने iPhone 18 Pro और iPhone Duo में A20 Pro चिप लॉन्च की और फिर iPad mini के लिए इसका एक डाउनग्रेडेड वर्जन जारी किया। हालांकि, रेगुलर A20 वर्जन अभी तक सामने नहीं आया है। अफवाहों के मुताबिक, iPhone 18 Pro लाइन के बाहर A20 चिप का इस्तेमाल करने वाला पहला डिवाइस होगा।
+
+इस प्रोसेसर का प्रदर्शन A20 Pro से कम रहने की उम्मीद है, लेकिन रोजमर्रा के कामों में यह अंतर शायद ज्यादा महसूस न हो। A19 चिप इसका एक उदाहरण है: इसमें A19 Pro की तुलना में एक GPU कोर कम है, जबकि अन्य स्पेसिफिकेशन काफी हद तक समान हैं। इससे संकेत मिलता है कि Apple A20 जेनरेशन में भी इसी कॉन्फ़िगरेशन को जारी रख सकता है।
+
+फिर भी, A20 से A19 की तुलना में प्रदर्शन और बिजली दक्षता में महत्वपूर्ण सुधार की उम्मीद है। विशेष रूप से, मानक चिप में उच्च-स्तरीय संस्करण में पाए जाने वाले डुअल 16-कोर न्यूरल इंजन की सुविधा नहीं हो सकती है। साथ ही, प्रो मॉडल से इसे स्पष्ट रूप से अलग करने के उद्देश्य से, इसमें शामिल मेमोरी क्षमता भी कम बताई जा रही है।
+
+### 9GB रैम: यह एक मामूली वृद्धि है, लेकिन यह iOS 27 के लिए रास्ता तैयार करती है।
+
+तीसरा अपग्रेड रैम क्षमता में मामूली वृद्धि है। शुरुआती लीक से पता चला था कि A20 चिप 12GB रैम के साथ आएगी, लेकिन हाल के सूत्रों से संकेत मिलता है कि Apple iPhone 18 में केवल 9GB रैम ही दे सकता है। यह iPhone 17 की 8GB रैम से अधिक है।
+
+अतिरिक्त स्टोरेज क्षमता मल्टीटास्किंग को बेहतर बना सकती है और iOS 27 में उन उन्नत सुविधाओं के लिए मार्ग प्रशस्त कर सकती है जिनका iPhone 17 समर्थन नहीं करता है।
+
+यह संभव है कि शुरुआत में Apple ने अधिक RAM का उपयोग करने का इरादा किया हो, लेकिन बाजार में मेमोरी की कीमतों में भारी वृद्धि ने कंपनी को इसमें बदलाव करने के लिए मजबूर कर दिया हो। घटकों की उच्च लागत को देखते हुए, उचित मूल्य बनाए रखना शायद सर्वोच्च प्राथमिकता रही हो, इसलिए Apple ने उच्च विशिष्टताओं के पीछे भागने के बजाय पर्याप्त क्षमता वाली RAM को ही चुना होगा।
+
+### अफवाहों में घिरे iPhone 17 और iPhone 18 की एक संक्षिप्त तुलना।
+
+### नया रंग शायद सबसे ध्यान देने योग्य अंतर होगा।
+
+तीन हार्डवेयर अपग्रेड के अलावा, iPhone 18 में नए रंग विकल्प होने की संभावना है। Apple आमतौर पर हर साल iPhone के रंगों को अपडेट करता है, इसलिए इसकी उम्मीद पहले से ही थी। फिलहाल, विशिष्ट रंगों के बारे में कोई विश्वसनीय जानकारी लीक नहीं हुई है, लेकिन लॉन्च की तारीख नजदीक आने के साथ, आने वाले हफ्तों में और अधिक विवरण सामने आ सकते हैं।
+
+बाहरी डिज़ाइन में मामूली बदलाव होने की बात कही जा रही है, इसलिए नया रंग सबसे ज़्यादा ध्यान खींचने वाले बदलावों में से एक हो सकता है। कुल मिलाकर, ऊपर बताई गई सभी बातें अभी अफवाहें हैं और Apple से आधिकारिक पुष्टि की आवश्यकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/iphone-18-duoc-don-doan-co-3-nang-cap-dang-chu-y-pin-4-430mah-chip-a20-tieu-chuan-va-ram-9gb)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `ऐसी अफवाह है कि iPhone 18 में तीन उल्लेखनीय अपग्रेड होंगे: 4,430mAh की बैटरी, एक मानक A20 चिप और 9GB रैम। - Vietnam.vn`,
+    summary_hi: `अफवाहों के अनुसार, iPhone 18 में लगभग 20% बड़ी बैटरी होगी, प्रो सीरीज के बाहर पहली बार A20 चिप का उपयोग किया जाएगा, और रैम को बढ़ाकर 9GB कर दिया जाएगा, हालांकि डिजाइन पिछली पीढ़ी से काफी हद तक अपरिवर्तित रहेगा।`,
+    content_hi: `अफवाहों के अनुसार, iPhone 18 में लगभग 20% बड़ी बैटरी होगी, प्रो सीरीज के बाहर पहली बार A20 चिप का उपयोग किया जाएगा, और रैम को बढ़ाकर 9GB कर दिया जाएगा, हालांकि डिजाइन पिछली पीढ़ी से काफी हद तक अपरिवर्तित रहेगा।
+
+ऐसी अफवाहें हैं कि Apple iPhone 18 में तीन बड़े हार्डवेयर अपग्रेड ला रहा है: एक बड़ी बैटरी, A20 चिप का स्टैंडर्ड वर्जन और 9GB तक बढ़ी हुई RAM। ये सिर्फ अफवाहें हैं, लेकिन अगर ये सही साबित होती हैं, तो डिवाइस की बैटरी लाइफ लंबी होगी, प्रोसेसिंग तेज होगी और iOS 27 के नए फीचर्स को सपोर्ट मिलेगा।
+
+हालाँकि iPhone 18 में बड़े डिज़ाइन परिवर्तन होने की उम्मीद नहीं है, फिर भी यह रोज़मर्रा के उपयोग में कई व्यावहारिक सुधार ला सकता है। यहाँ प्रत्येक अपग्रेड का विवरण दिया गया है।
+
+### 4,430mAh की बैटरी और 2nm चिप: बैटरी लाइफ बढ़ाने का तरीका।
+
+आईफोन 17 की बैटरी लाइफ की पहले ही काफी तारीफ हो चुकी है। एप्पल के अनुसार, यह लगातार 30 घंटे तक वीडियो चला सकता है, जो आईफोन 16 के 22 घंटे से काफी अधिक है।
+
+नई लीक से पता चलता है कि दो बदलावों के चलते iPhone 18 की बैटरी लाइफ में और सुधार हो सकता है। पहला, बैटरी की क्षमता में वृद्धि: अफवाहों के अनुसार, इसमें 4,430mAh की बैटरी होगी, जबकि iPhone 17 में 3,692mAh की बैटरी थी। यदि यह जानकारी सही है, तो यह पिछली पीढ़ी के मुकाबले लगभग 20% की वृद्धि होगी।
+
+दूसरा, 2nm प्रक्रिया से निर्मित A20 चिप से अधिक ऊर्जा-कुशलता की उम्मीद है। यह महत्वपूर्ण है क्योंकि चिप की ऊर्जा दक्षता से वास्तविक उपयोग का समय बढ़ सकता है, भले ही उपयोगकर्ता अक्सर अधिक भार वाले कार्य करते हों। एक बड़ी बैटरी और एक कुशल चिप का संयोजन iPhone 18 को अब तक के सबसे बेहतरीन बैटरी लाइफ वाले मानक iPhone मॉडलों में से एक बना सकता है।
+
+### स्टैंडर्ड A20 चिप: प्रो लाइन के बाहर पहली बार दिखाई दी।
+
+सूत्रों के अनुसार, Apple ने iPhone 18 Pro और iPhone Duo में A20 Pro चिप लॉन्च की और फिर iPad mini के लिए इसका एक डाउनग्रेडेड वर्जन जारी किया। हालांकि, रेगुलर A20 वर्जन अभी तक सामने नहीं आया है। अफवाहों के मुताबिक, iPhone 18 Pro लाइन के बाहर A20 चिप का इस्तेमाल करने वाला पहला डिवाइस होगा।
+
+इस प्रोसेसर का प्रदर्शन A20 Pro से कम रहने की उम्मीद है, लेकिन रोजमर्रा के कामों में यह अंतर शायद ज्यादा महसूस न हो। A19 चिप इसका एक उदाहरण है: इसमें A19 Pro की तुलना में एक GPU कोर कम है, जबकि अन्य स्पेसिफिकेशन काफी हद तक समान हैं। इससे संकेत मिलता है कि Apple A20 जेनरेशन में भी इसी कॉन्फ़िगरेशन को जारी रख सकता है।
+
+फिर भी, A20 से A19 की तुलना में प्रदर्शन और बिजली दक्षता में महत्वपूर्ण सुधार की उम्मीद है। विशेष रूप से, मानक चिप में उच्च-स्तरीय संस्करण में पाए जाने वाले डुअल 16-कोर न्यूरल इंजन की सुविधा नहीं हो सकती है। साथ ही, प्रो मॉडल से इसे स्पष्ट रूप से अलग करने के उद्देश्य से, इसमें शामिल मेमोरी क्षमता भी कम बताई जा रही है।
+
+### 9GB रैम: यह एक मामूली वृद्धि है, लेकिन यह iOS 27 के लिए रास्ता तैयार करती है।
+
+तीसरा अपग्रेड रैम क्षमता में मामूली वृद्धि है। शुरुआती लीक से पता चला था कि A20 चिप 12GB रैम के साथ आएगी, लेकिन हाल के सूत्रों से संकेत मिलता है कि Apple iPhone 18 में केवल 9GB रैम ही दे सकता है। यह iPhone 17 की 8GB रैम से अधिक है।
+
+अतिरिक्त स्टोरेज क्षमता मल्टीटास्किंग को बेहतर बना सकती है और iOS 27 में उन उन्नत सुविधाओं के लिए मार्ग प्रशस्त कर सकती है जिनका iPhone 17 समर्थन नहीं करता है।
+
+यह संभव है कि शुरुआत में Apple ने अधिक RAM का उपयोग करने का इरादा किया हो, लेकिन बाजार में मेमोरी की कीमतों में भारी वृद्धि ने कंपनी को इसमें बदलाव करने के लिए मजबूर कर दिया हो। घटकों की उच्च लागत को देखते हुए, उचित मूल्य बनाए रखना शायद सर्वोच्च प्राथमिकता रही हो, इसलिए Apple ने उच्च विशिष्टताओं के पीछे भागने के बजाय पर्याप्त क्षमता वाली RAM को ही चुना होगा।
+
+### अफवाहों में घिरे iPhone 17 और iPhone 18 की एक संक्षिप्त तुलना।
+
+### नया रंग शायद सबसे ध्यान देने योग्य अंतर होगा।
+
+तीन हार्डवेयर अपग्रेड के अलावा, iPhone 18 में नए रंग विकल्प होने की संभावना है। Apple आमतौर पर हर साल iPhone के रंगों को अपडेट करता है, इसलिए इसकी उम्मीद पहले से ही थी। फिलहाल, विशिष्ट रंगों के बारे में कोई विश्वसनीय जानकारी लीक नहीं हुई है, लेकिन लॉन्च की तारीख नजदीक आने के साथ, आने वाले हफ्तों में और अधिक विवरण सामने आ सकते हैं।
+
+बाहरी डिज़ाइन में मामूली बदलाव होने की बात कही जा रही है, इसलिए नया रंग सबसे ज़्यादा ध्यान खींचने वाले बदलावों में से एक हो सकता है। कुल मिलाकर, ऊपर बताई गई सभी बातें अभी अफवाहें हैं और Apple से आधिकारिक पुष्टि की आवश्यकता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/iphone-18-duoc-don-doan-co-3-nang-cap-dang-chu-y-pin-4-430mah-chip-a20-tieu-chuan-va-ram-9gb)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Vietnam.vn के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक ऐसी अफवाह है कि iPhone 18 में तीन उल्लेखनीय अपग्रेड होंगे: 4,430mAh की बैटरी, एक मानक A20 चिप और 9GB रैम। - Vietnam.vn से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Vietnam.vn`,
+  },
+  {
+    id: 710,
+    title: `Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat`,
+    slug: `saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-afte-2026`,
+    original_title: `Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:30Z`,
+    updated_at: `2026-12-06T22:00:30Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-afte-2026.jpg`,
+    image_alt: `Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `Saudi Arabia's iconic Al Faisaliah Tower in the capital Riyadh was struck by a drone on Sunday, a day after Iran-backed Houthi rebels threatened to target the 267-metre high skyscraper.According to Reuters, a drone flew low over the city be`,
+    content: `Saudi Arabia's iconic Al Faisaliah Tower in the capital Riyadh was struck by a drone on Sunday, a day after Iran-backed Houthi rebels threatened to target the 267-metre high skyscraper.According to Reuters, a drone flew low over the city before slamming into the tower in a busy commercial district, triggering a fireball.The 267-metre (876-foot) skyscraper, completed in 2000, is a mixed-use complex featuring offices, a shopping mall, a luxury hotel, conference facilities and apartments.The Houthis had on Saturday warned that they would strike the tower and a Saudi Aramco facility if the Saudi-led coalition carried out its threatened attacks on Yemen's capital, Sanaa.In a statement on X, Houthi military spokesperson Yahya Saree said the group would target Al Faisaliah Tower and Aramco's headquarters in Riyadh.
+
+He urged employees at both locations to evacuate "immediately" and asked people in nearby areas to stay away, Xinhua News Agency reported.The threats came after the Saudi-led coalition issued an evacuation warning for civilians near the Yemen Petroleum Company's Al-Sabahah central fuel station in Sanaa.You use AI every day.
+
+Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms)`,
+    title_en: `Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat`,
+    summary_en: `Saudi Arabia's iconic Al Faisaliah Tower in the capital Riyadh was struck by a drone on Sunday, a day after Iran-backed Houthi rebels threatened to target the 267-metre high skyscraper.According to Reuters, a drone flew low over the city be`,
+    content_en: `Saudi Arabia's iconic Al Faisaliah Tower in the capital Riyadh was struck by a drone on Sunday, a day after Iran-backed Houthi rebels threatened to target the 267-metre high skyscraper.According to Reuters, a drone flew low over the city before slamming into the tower in a busy commercial district, triggering a fireball.The 267-metre (876-foot) skyscraper, completed in 2000, is a mixed-use complex featuring offices, a shopping mall, a luxury hotel, conference facilities and apartments.The Houthis had on Saturday warned that they would strike the tower and a Saudi Aramco facility if the Saudi-led coalition carried out its threatened attacks on Yemen's capital, Sanaa.In a statement on X, Houthi military spokesperson Yahya Saree said the group would target Al Faisaliah Tower and Aramco's headquarters in Riyadh.
+
+He urged employees at both locations to evacuate "immediately" and asked people in nearby areas to stay away, Xinhua News Agency reported.The threats came after the Saudi-led coalition issued an evacuation warning for civilians near the Yemen Petroleum Company's Al-Sabahah central fuel station in Sanaa.You use AI every day.
+
+Now get your AI Quotient. Take the AIQ test.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 711,
+    title: `दावा- ईरान दिसंबर के आखिर तक तेल नहीं बेच पाएगा: CIA चीफ का तंज- अब सिर्फ आतंकवाद फैलाएगा तेहरान, 47 साल से... - Dainik Bhaskar`,
+    slug: `cia-47-dainik-bhaskar-2026`,
+    original_title: `दावा- ईरान दिसंबर के आखिर तक तेल नहीं बेच पाएगा: CIA चीफ का तंज- अब सिर्फ आतंकवाद फैलाएगा तेहरान, 47 साल से... - Dainik Bhaskar`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:32Z`,
+    updated_at: `2026-12-06T22:00:32Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/g/international/news/cia-chief-ratcliffe-iran-oil-export-ban-statement-tehran-terrorism-139903441.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/cia-47-dainik-bhaskar-2026.jpg`,
+    image_alt: `दावा- ईरान दिसंबर के आखिर तक तेल नहीं बेच पाएगा: CIA चीफ का तंज- अब सिर्फ आतंकवाद फैलाएगा तेहरान, 47 साल से... - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `अमेरिका ने रविवार को दावा किया है कि ईरान दिसंबर के आखिर तक तेल नहीं बेच पाएगा।`,
+    content: `अमेरिका ने रविवार को दावा किया है कि ईरान दिसंबर के आखिर तक तेल नहीं बेच पाएगा।
+
+अमेरिकी खुफिया एजेंसी CIA के चीफ जॉन रैटक्लिफ ने तंज कसते हुए कहा कि 47 साल से तेल बेचने और आतंकवाद फैलाने वाला ईरान अब सिर्फ आतंकवाद फैलाएगा।
+
+ANI के मुताबिक, उन्होंने कहा कि अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प को ईरान के साथ किसी समझौते की जरूरत नहीं है। यह सिर्फ समय की बात है।
+
+ट्रम्प ने कहा था- ईरान के साथ कोई समझौता नहीं चाहता
+
+इससे पहले मंगलवार को ट्रम्प ने भी कहा था कि अमेरिका अब ईरान के साथ कोई समझौता नहीं करना चाहता। उन्होंने कहा कि उनका प्रशासन कुछ समय के लिए युद्ध रोकने के बजाय इसे लंबे समय तक खत्म करने की दिशा में काम कर रहा है।
+
+व्हाइट हाउस में ट्रम्प ने पत्रकारों से कहा,
+
+हमें नहीं लगता कि अब किसी समझौते की जरूरत है। अगर ईरान ने उन बातों को पूरा नहीं किया है, जिन्हें उसे करना था, तो मैं उसकी स्थिति को अच्छी तरह समझता हूं। मैं उन्हें अच्छी तरह जानता हूं। हम किसी भी तरह का समझौता नहीं चाहते।
+
+CIA चीफ बोले- परमाणु कार्यक्रम छोड़ेगा तो ही बच पाएगा ईरान
+
+रैटक्लिफ ने एक कार्यक्रम के दौरान कहा कि ईरान को अपना परमाणु कार्यक्रम छोड़ना होगा। ऐसा करने पर ही उसका अस्तित्व बच सकता है। उन्होंने कहा कि अगर ईरान अपना परमाणु कार्यक्रम बंद करने को तैयार हो जाता है, तो वह बच सकता है।
+
+उन्होंने कहा कि अमेरिका को ईरान के परमाणु कार्यक्रम के बारे में काफी सटीक और सीक्रेट जानकारी है। CIA चीफ के मुताबिक, अमेरिका को पता है कि ईरान का परमाणु कार्यक्रम कहां चल रहा है और उससे जुड़ी क्या गतिविधियां हो रही हैं।
+
+हेगसेथ बोले- ईरान को परमाणु हथियार नहीं बनाने देंगे
+
+अमेरिका के रक्षा मंत्री पीट हेगसेथ ने रविवार को ईरान के खिलाफ अमेरिकी हमलों का बचाव किया। उन्होंने कहा कि अमेरिका यह पक्का करेगा कि ईरान कभी परमाणु हथियार न बना सके।
+
+हेगसेथ ने कहा कि अमेरिकी हमलों से ईरान की सैन्य ताकत तबाह हो चुकी है। अब अमेरिका उसकी अर्थव्यवस्था को कमजोर कर रहा है। उन्होंने इसे ऐतिहासिक सैन्य अभियान बताते हुए कहा कि ईरान की समुद्री नाकेबंदी पूरी सख्ती से जारी है।
+
+उन्होंने आगे कहा कि अमेरिका मिडिल ईस्ट और दुनिया के दूसरे हिस्सों में अपनी सैन्य ताकत बढ़ाएगा। इसके लिए अमेरिकी सेना ऐसी तैयारी करेगी, जिससे जरूरत पड़ने पर दुश्मनों पर बड़े हमले किए जा सकें।
+
+परमाणु कार्यक्रम पर दोनों देशों में विवाद
+
+ईरान का परमाणु कार्यक्रम अमेरिका के साथ समझौते की राह में बड़ी रुकावट बना हुआ है। दरअसल, अमेरिका चाहता है कि ईरान यूरेनियम को एनरिच न करें। साथ ही जितना भी एनरिच्ड यूरेनियम ईरान के पास है वो उसे सौंप दें।
+
+एनरिच्ड यूरेनियम वह होता है, जिसमें एक खास तरह के परमाणु की मात्रा बढ़ाई जाती है। इसका इस्तेमाल परमाणु ऊर्जा बनाने के साथ परमाणु हथियारों में भी हो सकता है।
+
+अमेरिका, इजराइल और कई पश्चिमी देश लंबे समय से ईरान पर परमाणु हथियार बनाने की कोशिश करने का आरोप लगाते रहे हैं। इन देशों की चिंता की एक बड़ी वजह ईरान का यूरेनियम को 60% तक एनरिच्ड करना है।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/g/international/news/cia-chief-ratcliffe-iran-oil-export-ban-statement-tehran-terrorism-139903441.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `दावा- ईरान दिसंबर के आखिर तक तेल नहीं बेच पाएगा: CIA चीफ का तंज- अब सिर्फ आतंकवाद फैलाएगा तेहरान, 47 साल से... - Dainik Bhaskar`,
+    summary_hi: `अमेरिका ने रविवार को दावा किया है कि ईरान दिसंबर के आखिर तक तेल नहीं बेच पाएगा।`,
+    content_hi: `अमेरिका ने रविवार को दावा किया है कि ईरान दिसंबर के आखिर तक तेल नहीं बेच पाएगा।
+
+अमेरिकी खुफिया एजेंसी CIA के चीफ जॉन रैटक्लिफ ने तंज कसते हुए कहा कि 47 साल से तेल बेचने और आतंकवाद फैलाने वाला ईरान अब सिर्फ आतंकवाद फैलाएगा।
+
+ANI के मुताबिक, उन्होंने कहा कि अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प को ईरान के साथ किसी समझौते की जरूरत नहीं है। यह सिर्फ समय की बात है।
+
+ट्रम्प ने कहा था- ईरान के साथ कोई समझौता नहीं चाहता
+
+इससे पहले मंगलवार को ट्रम्प ने भी कहा था कि अमेरिका अब ईरान के साथ कोई समझौता नहीं करना चाहता। उन्होंने कहा कि उनका प्रशासन कुछ समय के लिए युद्ध रोकने के बजाय इसे लंबे समय तक खत्म करने की दिशा में काम कर रहा है।
+
+व्हाइट हाउस में ट्रम्प ने पत्रकारों से कहा,
+
+हमें नहीं लगता कि अब किसी समझौते की जरूरत है। अगर ईरान ने उन बातों को पूरा नहीं किया है, जिन्हें उसे करना था, तो मैं उसकी स्थिति को अच्छी तरह समझता हूं। मैं उन्हें अच्छी तरह जानता हूं। हम किसी भी तरह का समझौता नहीं चाहते।
+
+CIA चीफ बोले- परमाणु कार्यक्रम छोड़ेगा तो ही बच पाएगा ईरान
+
+रैटक्लिफ ने एक कार्यक्रम के दौरान कहा कि ईरान को अपना परमाणु कार्यक्रम छोड़ना होगा। ऐसा करने पर ही उसका अस्तित्व बच सकता है। उन्होंने कहा कि अगर ईरान अपना परमाणु कार्यक्रम बंद करने को तैयार हो जाता है, तो वह बच सकता है।
+
+उन्होंने कहा कि अमेरिका को ईरान के परमाणु कार्यक्रम के बारे में काफी सटीक और सीक्रेट जानकारी है। CIA चीफ के मुताबिक, अमेरिका को पता है कि ईरान का परमाणु कार्यक्रम कहां चल रहा है और उससे जुड़ी क्या गतिविधियां हो रही हैं।
+
+हेगसेथ बोले- ईरान को परमाणु हथियार नहीं बनाने देंगे
+
+अमेरिका के रक्षा मंत्री पीट हेगसेथ ने रविवार को ईरान के खिलाफ अमेरिकी हमलों का बचाव किया। उन्होंने कहा कि अमेरिका यह पक्का करेगा कि ईरान कभी परमाणु हथियार न बना सके।
+
+हेगसेथ ने कहा कि अमेरिकी हमलों से ईरान की सैन्य ताकत तबाह हो चुकी है। अब अमेरिका उसकी अर्थव्यवस्था को कमजोर कर रहा है। उन्होंने इसे ऐतिहासिक सैन्य अभियान बताते हुए कहा कि ईरान की समुद्री नाकेबंदी पूरी सख्ती से जारी है।
+
+उन्होंने आगे कहा कि अमेरिका मिडिल ईस्ट और दुनिया के दूसरे हिस्सों में अपनी सैन्य ताकत बढ़ाएगा। इसके लिए अमेरिकी सेना ऐसी तैयारी करेगी, जिससे जरूरत पड़ने पर दुश्मनों पर बड़े हमले किए जा सकें।
+
+परमाणु कार्यक्रम पर दोनों देशों में विवाद
+
+ईरान का परमाणु कार्यक्रम अमेरिका के साथ समझौते की राह में बड़ी रुकावट बना हुआ है। दरअसल, अमेरिका चाहता है कि ईरान यूरेनियम को एनरिच न करें। साथ ही जितना भी एनरिच्ड यूरेनियम ईरान के पास है वो उसे सौंप दें।
+
+एनरिच्ड यूरेनियम वह होता है, जिसमें एक खास तरह के परमाणु की मात्रा बढ़ाई जाती है। इसका इस्तेमाल परमाणु ऊर्जा बनाने के साथ परमाणु हथियारों में भी हो सकता है।
+
+अमेरिका, इजराइल और कई पश्चिमी देश लंबे समय से ईरान पर परमाणु हथियार बनाने की कोशिश करने का आरोप लगाते रहे हैं। इन देशों की चिंता की एक बड़ी वजह ईरान का यूरेनियम को 60% तक एनरिच्ड करना है।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/g/international/news/cia-chief-ratcliffe-iran-oil-export-ban-statement-tehran-terrorism-139903441.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक दावा- ईरान दिसंबर के आखिर तक तेल नहीं बेच पाएगा: CIA चीफ का तंज- अब सिर्फ आतंकवाद फैलाएगा तेहरान, 47 साल से... - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 712,
+    title: `Axe should have fallen on Abhishek': Former cricketer questions Sanju Samson's omission from India squad`,
+    slug: `axe-should-have-fallen-on-abhishek-former-cricketer-questions-sanju-sa-2026`,
+    original_title: `Axe should have fallen on Abhishek': Former cricketer questions Sanju Samson's omission from India squad`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:36Z`,
+    updated_at: `2026-12-06T22:00:36Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/sports/cricket/news/axe-should-have-fallen-on-abhishek-former-cricketer-questions-sanju-samsons-omission-from-india-squad/articleshow/136502471.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/axe-should-have-fallen-on-abhishek-former-cricketer-questions-sanju-sa-2026.jpg`,
+    image_alt: `Axe should have fallen on Abhishek': Former cricketer questions Sanju Samson's omission from India squad`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `India's latest T20I squad selection has sparked a debate over the team's opening combination, with former India opener Aakash Chopra questioning the decision to leave out Sanju Samson while retaining Abhishek Sharma. Chopra believes that if`,
+    content: `India's latest T20I squad selection has sparked a debate over the team's opening combination, with former India opener Aakash Chopra questioning the decision to leave out Sanju Samson while retaining Abhishek Sharma. Chopra believes that if the team management wanted to accommodate teenage sensation Vaibhav Sooryavanshi while maintaining a right-left opening combination, Abhishek should ideally have been the one to make way.The selectors announced India's squads for the upcoming white-ball series against Sri Lanka on Friday, with Sooryavanshi's inclusion emerging as one of the biggest talking points.
+
+The 15-year-old's remarkable performances have made him difficult to overlook, but his arrival has also intensified competition for places at the top of the batting order.Aakash Chopra questions India's decision to drop Sanju SamsonSpeaking on his YouTube channel, Chopra argued that the selection decision did not entirely align with the team's apparent preference for a right-left combination at the top.
+
+He felt Abhishek should have been considered for omission, although he acknowledged that the left-hander's exceptional recent form may have worked in his favour."With Sooryavanshi's arrival, someone had to go out. Ideally, when you want the left-right combination, the axe should have fallen on Abhishek Sharma.
+
+But Abhishek is batting too well at the moment. You can't keep Sooryavanshi out, and Ishan Kishan is already batting at 3 because of it, and so because of a lack of spots, the axe keeps falling on Sanju," Chopra said.The former opener also expressed sympathy for Samson, pointing out that the wicketkeeper-batter has repeatedly faced uncertainty over his place in the Indian team."There have been so many occasions of in and out with him that at some stage, you start seeking answers on what exactly is happening with him.
+
+It's also unfortunate for Samson that exactly at this time, Suryavanshi has arrived. He is an unavoidable and a non-negotiable player who has to be in the team. He's not just promising but a generational talent," he added.Vaibhav Sooryavanshi's arrival intensifies opening competitionSooryavanshi's inclusion has created a selection dilemma for the Indian team management, given the presence of established opening options in Abhishek Sharma and Samson.The 15-year-old has made a strong case for himself with his explosive batting performances, making his exclusion from the playing XI increasingly difficult.
+
+With Samson missing from the latest squad, Sooryavanshi is now expected to compete for the opening position alongside Abhishek.India have also included Prabhsimran Singh as a wicketkeeping option in Samson's absence, while all-rounder Shahbaz Ahmed has earned a place in the squad.Get the latest Sports News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/axe-should-have-fallen-on-abhishek-former-cricketer-questions-sanju-samsons-omission-from-india-squad/articleshow/136502471.cms)`,
+    title_en: `Axe should have fallen on Abhishek': Former cricketer questions Sanju Samson's omission from India squad`,
+    summary_en: `India's latest T20I squad selection has sparked a debate over the team's opening combination, with former India opener Aakash Chopra questioning the decision to leave out Sanju Samson while retaining Abhishek Sharma. Chopra believes that if`,
+    content_en: `India's latest T20I squad selection has sparked a debate over the team's opening combination, with former India opener Aakash Chopra questioning the decision to leave out Sanju Samson while retaining Abhishek Sharma. Chopra believes that if the team management wanted to accommodate teenage sensation Vaibhav Sooryavanshi while maintaining a right-left opening combination, Abhishek should ideally have been the one to make way.The selectors announced India's squads for the upcoming white-ball series against Sri Lanka on Friday, with Sooryavanshi's inclusion emerging as one of the biggest talking points.
+
+The 15-year-old's remarkable performances have made him difficult to overlook, but his arrival has also intensified competition for places at the top of the batting order.Aakash Chopra questions India's decision to drop Sanju SamsonSpeaking on his YouTube channel, Chopra argued that the selection decision did not entirely align with the team's apparent preference for a right-left combination at the top.
+
+He felt Abhishek should have been considered for omission, although he acknowledged that the left-hander's exceptional recent form may have worked in his favour."With Sooryavanshi's arrival, someone had to go out. Ideally, when you want the left-right combination, the axe should have fallen on Abhishek Sharma.
+
+But Abhishek is batting too well at the moment. You can't keep Sooryavanshi out, and Ishan Kishan is already batting at 3 because of it, and so because of a lack of spots, the axe keeps falling on Sanju," Chopra said.The former opener also expressed sympathy for Samson, pointing out that the wicketkeeper-batter has repeatedly faced uncertainty over his place in the Indian team."There have been so many occasions of in and out with him that at some stage, you start seeking answers on what exactly is happening with him.
+
+It's also unfortunate for Samson that exactly at this time, Suryavanshi has arrived. He is an unavoidable and a non-negotiable player who has to be in the team. He's not just promising but a generational talent," he added.Vaibhav Sooryavanshi's arrival intensifies opening competitionSooryavanshi's inclusion has created a selection dilemma for the Indian team management, given the presence of established opening options in Abhishek Sharma and Samson.The 15-year-old has made a strong case for himself with his explosive batting performances, making his exclusion from the playing XI increasingly difficult.
+
+With Samson missing from the latest squad, Sooryavanshi is now expected to compete for the opening position alongside Abhishek.India have also included Prabhsimran Singh as a wicketkeeping option in Samson's absence, while all-rounder Shahbaz Ahmed has earned a place in the squad.Get the latest Sports News and Live updates.
+
+Download the TOI app.
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/sports/cricket/news/axe-should-have-fallen-on-abhishek-former-cricketer-questions-sanju-samsons-omission-from-india-squad/articleshow/136502471.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Axe should have fallen on Abhishek': Former cricketer questions Sanju Samson's omission from India squad.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 713,
+    title: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    slug: `sports-breaking-report-73673-713-2026`,
+    original_title: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:53Z`,
+    updated_at: `2026-12-06T22:00:53Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cmpdw8wv8413o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-73673-713-2026.jpg`,
+    image_alt: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.`,
+    content: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.
+
+मशहूर गीतकार और फ़िल्म पटकथा लेखक जावेद अख़्तर, पूर्व भारतीय कप्तान कपिल देव और मोहम्मद अज़हरुद्दीन ने गंभीर के बयान की आलोचना की है.
+
+वहीं, पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास ने भी इस विवाद पर प्रतिक्रिया देते हुए गंभीर को सम्मान और 'ज़िम्मेदारी का पाठ' पढ़ाया है.
+
+ज़हीर अब्बास ने उस वक़्त को याद किया जब भारत और पाकिस्तान के बीच जंग चल रही थी, तब वो और गावस्कर एक ही ड्रेसिंग रूम में थे.
+
+हालांकि, इस विवाद के बीच पूर्व क्रिकेटर योगराज सिंह ने गंभीर का समर्थन किया है. उन्होंने भारतीय टीम के मुख्य कोच की तारीफ़ की है.
+
+दरअसल, गौतम गंभीर ने न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सिरीज़ ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस में पूर्व क्रिकेटरों और कमेंटेटरों पर तीखी टिप्पणी की थी.
+
+उन्होंने कहा था कि ड्रेसिंग रूम के बाहर के लोगों की राय उनके लिए मायने नहीं रखती और "उतना ही बोलना जितना ले पाओ".
+
+बिना नाम लिए उन्होंने कमेंटेटरों पर निशाना साधते हुए कहा कि वे कौन हैं, जो सालों से 'एनआरआई स्टेटस' बनाए हुए हैं या 20 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने यह भी कहा था कि कुछ कमेंटेटरों ने कभी क्रिकेट बैट को हाथ तक नहीं लगाया.
+
+इन बयानों को सुनील गावस्कर, रवि शास्त्री और हर्षा भोगले से जोड़कर देखा गया. इसके बाद कई दिग्गज क्रिकेटरों और खेल विशेषज्ञों ने गंभीर के बयान की आलोचना की.
+
+### पूर्व पाकिस्तानी क्रिकेटर ज़हीर अब्बास ने क्या कहा
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+गौतम गंभीर और पूर्व क्रिकेटरों के बीच जारी विवाद में अब पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास की टिप्पणी भी सामने आई है. उन्होंने गंभीर की टिप्पणियों की आलोचना करते हुए कहा कि भारतीय टीम के मुख्य कोच को अपने पद की गरिमा और ज़िम्मेदारी का ध्यान रखना चाहिए.
+
+'द टेलीग्राफ ऑनलाइन' से बातचीत में ज़हीर अब्बास ने 1971 के भारत-पाकिस्तान युद्ध के दौरान ऑस्ट्रेलिया में सुनील गावस्कर के साथ बिताए समय को याद किया.
+
+उन्होंने बताया कि उस समय दोनों देशों के बीच युद्ध चल रहा था, लेकिन भारत और पाकिस्तान के क्रिकेटर एक ही टीम के ड्रेसिंग रूम में साथ थे
+
+दरअसल, तब वर्ल्ड इलेवन के दौरे पर आई टीम में शामिल 17 खिलाड़ियों में से छह भारत और पाकिस्तान के थे. गावस्कर, बिशन सिंह बेदी और फ़ारुख़ इंजीनियर तीन भारतीय खिलाड़ी थे.
+
+वहीं,अब्बास, इंतिख़ाब आलम और आसिफ़ मसूद, तीन पाकिस्तानी खिलाड़ी थे. यह दौरा दिसंबर में हुए उस युद्ध के दौरान था, जिसके बाद बांग्लादेश एक अलग देश बना था.
+
+ज़हीर अब्बास ने इस घटना का ज़िक्र करते हुए कहा कि राजनीतिक और राष्ट्रीय मतभेदों से ऊपर खेल में एक-दूसरे के प्रति सम्मान होना चाहिए.
+
+उन्होंने गंभीर को संदेश देते हुए कहा कि मुख्य कोच के तौर पर उनके शब्दों और व्यवहार का असर युवा खिलाड़ियों के साथ-साथ पूरे समाज पर पड़ता है.
+
+अब्बास ने कहा, "मैं गौतम गंभीर से कहना चाहता हूं कि सबसे पहली और महत्वपूर्ण बात सम्मान है. सम्मान इसलिए ज़रूरी है, क्योंकि इससे युवा क्रिकेटरों और समाज को एक अहम संदेश मिलता है. जब भारतीय टीम का हेड कोच इस तरह की भाषा का इस्तेमाल करता है, तो क्रिकेट को फ़ॉलो करने वाले लोगों और युवा खिलाड़ियों के बीच क्या संदेश जाएगा? भारत में क्रिकेट सबसे बड़ा खेल है और ऐसे में आपकी ज़िम्मेदारी भी बढ़ जाती है."
+
+'एशियन ब्रैडमैन' के नाम से मशहूर अब्बास ने कहा, "आज भी पाकिस्तान में गावस्कर का सम्मान किया जाता है, क्योंकि वह एक महान खिलाड़ी थे. वह खेल को अच्छी तरह समझते हैं. मैं आज की युवा पीढ़ी को याद दिलाना चाहता हूं कि 1971 के युद्ध के दौरान भारतीय और पाकिस्तानी खिलाड़ियों ने एक-दूसरे के ख़िलाफ़ भी खेला था और एक ही टीम में साथ भी खेले थे."
+
+वर्ल्ड इलेवन के ड्रेसिंग रूम में साथ बिताए समय को याद करते हुए अब्बास ने कहा, "साथी क्रिकेटर होने के नाते हम खेल भावना, ईमानदारी और सम्मान के महत्व को समझते थे. ये ऐसी बातें हैं जो मैदान की सीमा से भी आगे जाती हैं."
+
+ज़हीर अब्बास ने भारतीय क्रिकेट कंट्रोल बोर्ड (बीसीसीआई ) से भी इस मामले में हस्तक्षेप करने की अपील की.
+
+उन्होंने कहा कि बोर्ड को गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना का जवाब इस तरह नहीं दिया जाता.
+
+अब्बास के मुताबिक़, कमेंटेटर्स का काम खेल का विश्लेषण करना और खिलाड़ियों और टीम के प्रदर्शन पर अपनी राय रखना है. ऐसे में गंभीर को उनकी आलोचनाओं का जवाब मर्यादित भाषा में देना चाहिए था.
+
+उन्होंने कहा, "जनता हर चीज़ देख रही है और बीसीसीआई को गौतम गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना से निपटने का यह तरीक़ा नहीं है. कमेंटेटर्स का काम खेल का विश्लेषण करना और आलोचनात्मक टिप्पणियां करना है. फिर इस तरह की भाषा इस्तेमाल करने की क्या ज़रूरत थी?"
+
+### जावेद अख़्तर ने कहा- माफ़ी मांगों या इस्तीफ़ा दो
+
+जावेद अख़्तर ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर सुनील गावस्कर का समर्थन करते हुए उनकी जमकर तारीफ़ की.
+
+उन्होंने गावस्कर को भारतीय क्रिकेट का नेशनल आइकन बताते हुए कहा कि उनका अपमान किसी भी सूरत में स्वीकार नहीं किया जा सकता.
+
+अख़्तर ने अपनी पोस्ट में लिखा , "एक भारतीय होने के नाते मुझे गर्व है कि सुनील गावस्कर जैसे व्यक्ति का जन्म मेरे देश में हुआ. वह अब तक के महानतम खिलाड़ियों में से एक हैं. महान क्रिकेटर होने के साथ-साथ वह बेहद शालीन और सभ्य इंसान भी हैं. हम सभी को उन पर गर्व है. वह हमारे नेशनल आइकन हैं."
+
+उन्होंने आगे लिखा, "उनका अपमान करना हमारे लिए राष्ट्रीय ध्वज के अपमान जैसा है. यह स्वीकार्य नहीं है. गौतम गंभीर को या तो माफ़ी मांगनी चाहिए या अपने पद से इस्तीफ़ा दे देना चाहिए."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmpdw8wv8413o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    summary_hi: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.`,
+    content_hi: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.
+
+मशहूर गीतकार और फ़िल्म पटकथा लेखक जावेद अख़्तर, पूर्व भारतीय कप्तान कपिल देव और मोहम्मद अज़हरुद्दीन ने गंभीर के बयान की आलोचना की है.
+
+वहीं, पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास ने भी इस विवाद पर प्रतिक्रिया देते हुए गंभीर को सम्मान और 'ज़िम्मेदारी का पाठ' पढ़ाया है.
+
+ज़हीर अब्बास ने उस वक़्त को याद किया जब भारत और पाकिस्तान के बीच जंग चल रही थी, तब वो और गावस्कर एक ही ड्रेसिंग रूम में थे.
+
+हालांकि, इस विवाद के बीच पूर्व क्रिकेटर योगराज सिंह ने गंभीर का समर्थन किया है. उन्होंने भारतीय टीम के मुख्य कोच की तारीफ़ की है.
+
+दरअसल, गौतम गंभीर ने न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सिरीज़ ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस में पूर्व क्रिकेटरों और कमेंटेटरों पर तीखी टिप्पणी की थी.
+
+उन्होंने कहा था कि ड्रेसिंग रूम के बाहर के लोगों की राय उनके लिए मायने नहीं रखती और "उतना ही बोलना जितना ले पाओ".
+
+बिना नाम लिए उन्होंने कमेंटेटरों पर निशाना साधते हुए कहा कि वे कौन हैं, जो सालों से 'एनआरआई स्टेटस' बनाए हुए हैं या 20 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने यह भी कहा था कि कुछ कमेंटेटरों ने कभी क्रिकेट बैट को हाथ तक नहीं लगाया.
+
+इन बयानों को सुनील गावस्कर, रवि शास्त्री और हर्षा भोगले से जोड़कर देखा गया. इसके बाद कई दिग्गज क्रिकेटरों और खेल विशेषज्ञों ने गंभीर के बयान की आलोचना की.
+
+### पूर्व पाकिस्तानी क्रिकेटर ज़हीर अब्बास ने क्या कहा
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+गौतम गंभीर और पूर्व क्रिकेटरों के बीच जारी विवाद में अब पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास की टिप्पणी भी सामने आई है. उन्होंने गंभीर की टिप्पणियों की आलोचना करते हुए कहा कि भारतीय टीम के मुख्य कोच को अपने पद की गरिमा और ज़िम्मेदारी का ध्यान रखना चाहिए.
+
+'द टेलीग्राफ ऑनलाइन' से बातचीत में ज़हीर अब्बास ने 1971 के भारत-पाकिस्तान युद्ध के दौरान ऑस्ट्रेलिया में सुनील गावस्कर के साथ बिताए समय को याद किया.
+
+उन्होंने बताया कि उस समय दोनों देशों के बीच युद्ध चल रहा था, लेकिन भारत और पाकिस्तान के क्रिकेटर एक ही टीम के ड्रेसिंग रूम में साथ थे
+
+दरअसल, तब वर्ल्ड इलेवन के दौरे पर आई टीम में शामिल 17 खिलाड़ियों में से छह भारत और पाकिस्तान के थे. गावस्कर, बिशन सिंह बेदी और फ़ारुख़ इंजीनियर तीन भारतीय खिलाड़ी थे.
+
+वहीं,अब्बास, इंतिख़ाब आलम और आसिफ़ मसूद, तीन पाकिस्तानी खिलाड़ी थे. यह दौरा दिसंबर में हुए उस युद्ध के दौरान था, जिसके बाद बांग्लादेश एक अलग देश बना था.
+
+ज़हीर अब्बास ने इस घटना का ज़िक्र करते हुए कहा कि राजनीतिक और राष्ट्रीय मतभेदों से ऊपर खेल में एक-दूसरे के प्रति सम्मान होना चाहिए.
+
+उन्होंने गंभीर को संदेश देते हुए कहा कि मुख्य कोच के तौर पर उनके शब्दों और व्यवहार का असर युवा खिलाड़ियों के साथ-साथ पूरे समाज पर पड़ता है.
+
+अब्बास ने कहा, "मैं गौतम गंभीर से कहना चाहता हूं कि सबसे पहली और महत्वपूर्ण बात सम्मान है. सम्मान इसलिए ज़रूरी है, क्योंकि इससे युवा क्रिकेटरों और समाज को एक अहम संदेश मिलता है. जब भारतीय टीम का हेड कोच इस तरह की भाषा का इस्तेमाल करता है, तो क्रिकेट को फ़ॉलो करने वाले लोगों और युवा खिलाड़ियों के बीच क्या संदेश जाएगा? भारत में क्रिकेट सबसे बड़ा खेल है और ऐसे में आपकी ज़िम्मेदारी भी बढ़ जाती है."
+
+'एशियन ब्रैडमैन' के नाम से मशहूर अब्बास ने कहा, "आज भी पाकिस्तान में गावस्कर का सम्मान किया जाता है, क्योंकि वह एक महान खिलाड़ी थे. वह खेल को अच्छी तरह समझते हैं. मैं आज की युवा पीढ़ी को याद दिलाना चाहता हूं कि 1971 के युद्ध के दौरान भारतीय और पाकिस्तानी खिलाड़ियों ने एक-दूसरे के ख़िलाफ़ भी खेला था और एक ही टीम में साथ भी खेले थे."
+
+वर्ल्ड इलेवन के ड्रेसिंग रूम में साथ बिताए समय को याद करते हुए अब्बास ने कहा, "साथी क्रिकेटर होने के नाते हम खेल भावना, ईमानदारी और सम्मान के महत्व को समझते थे. ये ऐसी बातें हैं जो मैदान की सीमा से भी आगे जाती हैं."
+
+ज़हीर अब्बास ने भारतीय क्रिकेट कंट्रोल बोर्ड (बीसीसीआई ) से भी इस मामले में हस्तक्षेप करने की अपील की.
+
+उन्होंने कहा कि बोर्ड को गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना का जवाब इस तरह नहीं दिया जाता.
+
+अब्बास के मुताबिक़, कमेंटेटर्स का काम खेल का विश्लेषण करना और खिलाड़ियों और टीम के प्रदर्शन पर अपनी राय रखना है. ऐसे में गंभीर को उनकी आलोचनाओं का जवाब मर्यादित भाषा में देना चाहिए था.
+
+उन्होंने कहा, "जनता हर चीज़ देख रही है और बीसीसीआई को गौतम गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना से निपटने का यह तरीक़ा नहीं है. कमेंटेटर्स का काम खेल का विश्लेषण करना और आलोचनात्मक टिप्पणियां करना है. फिर इस तरह की भाषा इस्तेमाल करने की क्या ज़रूरत थी?"
+
+### जावेद अख़्तर ने कहा- माफ़ी मांगों या इस्तीफ़ा दो
+
+जावेद अख़्तर ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर सुनील गावस्कर का समर्थन करते हुए उनकी जमकर तारीफ़ की.
+
+उन्होंने गावस्कर को भारतीय क्रिकेट का नेशनल आइकन बताते हुए कहा कि उनका अपमान किसी भी सूरत में स्वीकार नहीं किया जा सकता.
+
+अख़्तर ने अपनी पोस्ट में लिखा , "एक भारतीय होने के नाते मुझे गर्व है कि सुनील गावस्कर जैसे व्यक्ति का जन्म मेरे देश में हुआ. वह अब तक के महानतम खिलाड़ियों में से एक हैं. महान क्रिकेटर होने के साथ-साथ वह बेहद शालीन और सभ्य इंसान भी हैं. हम सभी को उन पर गर्व है. वह हमारे नेशनल आइकन हैं."
+
+उन्होंने आगे लिखा, "उनका अपमान करना हमारे लिए राष्ट्रीय ध्वज के अपमान जैसा है. यह स्वीकार्य नहीं है. गौतम गंभीर को या तो माफ़ी मांगनी चाहिए या अपने पद से इस्तीफ़ा दे देना चाहिए."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmpdw8wv8413o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 714,
+    title: `Salman Khan’s Maatrubhumi Opening Signals a Box Office Shift - Dadasaheb Phalke International Film Festival | DPIFF`,
+    slug: `salman-khans-maatrubhumi-opening-signals-a-box-office-shift-dadasaheb-2026`,
+    original_title: `Salman Khan’s Maatrubhumi Opening Signals a Box Office Shift - Dadasaheb Phalke International Film Festival | DPIFF`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:54Z`,
+    updated_at: `2026-12-06T22:00:54Z`,
+    source_name: `Dadasaheb Phalke International Film Festival | DPIFF`,
+    source_url: `https://dpiff.in/news/salman-khan-maatrubhhumi-opening-box-office/`,
+    source_courtesy: `Source: Dadasaheb Phalke International Film Festival | DPIFF`,
+    image_url: `/images/articles/salman-khans-maatrubhumi-opening-signals-a-box-office-shift-dadasaheb-2026.webp`,
+    image_alt: `Salman Khan’s Maatrubhumi Opening Signals a Box Office Shift - Dadasaheb Phalke International Film Festival | DPIFF`,
+    image_courtesy: `Image: Dadasaheb Phalke International Film Festival | DPIFF (External Source Attribution)`,
+    image_photographer: `Dadasaheb Phalke International Film Festival | DPIFF`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Salman Khan’s recent theatrical openings have come under renewed scrutiny after Maatrubhumi reportedly opened with approximately ₹6.75 crore net in India on December 4, 2026. The figure, shared in a Dadasaheb Phalke International Film Festi`,
+    content: `Salman Khan’s recent theatrical openings have come under renewed scrutiny after Maatrubhumi reportedly opened with approximately ₹6.75 crore net in India on December 4, 2026. The figure, shared in a Dadasaheb Phalke International Film Festival Instagram post , is being viewed as a significant moment in the discussion around the actor’s long-established box office appeal.
+
+According to the DPIFF post, the opening is Salman Khan’s lowest for a full-fledged solo-lead theatrical release since Wanted in 2009. The comparison places the performance in the context of a broader decline across his recent releases, rather than treating the first-day number as an isolated result.
+
+The figures highlighted by DPIFF show a notable movement across Salman Khan’s recent theatrical releases. Tiger 3 opened at approximately ₹44.50 crore, followed by an estimated ₹26 crore for Sikandar and ₹15.81 crore for Kisi Ka Bhai Kisi Ki Jaan . The reported ₹6.75 crore opening for Maatrubhumi represents a further drop in first-day collections.
+
+Opening-day numbers are influenced by several factors, including release timing, ticket pricing, screen availability, advance bookings, audience sentiment, competition and the commercial strength of the film itself. For that reason, a first-day collection cannot by itself determine a film’s final box-office outcome. It does, however, offer an early indication of the level of immediate theatrical demand.
+
+For readers seeking the wider film and industry context, DPIFF’s official news section remains the appropriate place to follow its continuing coverage of Indian cinema, while Salman Khan’s official Instagram profile provides updates directly associated with the actor.
+
+Salman Khan has been one of Hindi cinema’s most recognisable theatrical stars for more than three decades. His strongest commercial phases were built not only on individual films but also on the expectation that his name could generate substantial opening-day footfall. That expectation has made the performance of every new release part of a larger conversation about the durability of stardom.
+
+The Maatrubhumi figure suggests that star power alone may no longer guarantee the level of opening associated with Salman Khan’s peak commercial years. Audiences increasingly appear to be evaluating a film through multiple factors: its genre, trailer, writing, reviews, word of mouth, franchise value and perceived theatrical urgency.
+
+This does not mean that established stars have lost their relevance. Rather, the relationship between a star and the audience is becoming more conditional. A familiar face can still provide visibility and initial curiosity, but sustained box-office performance depends increasingly on whether the film gives audiences a compelling reason to buy a cinema ticket.
+
+The trend also raises questions about film selection. When a major star’s opening declines across successive releases, the discussion naturally extends beyond the actor to the material, positioning and marketing of each project. A film may carry significant pre-release awareness yet struggle to convert that awareness into strong theatrical attendance if its concept does not create urgency.
+
+For the Hindi film industry, this is an important development. The market has become more fragmented, with audiences moving between theatrical releases, streaming platforms and other forms of entertainment. Big-budget films must now compete not only with other cinema releases but also with a wider range of viewing choices.
+
+The comparison also needs to be read carefully. The reported figures concern opening-day net collections in India and do not establish the final verdict on any of the films mentioned. A strong second day, favourable word of mouth or an extended holiday period can change a film’s trajectory. Conversely, a weak opening may be difficult to overcome when audience interest remains limited.
+
+The editorial discussion is based on the DPIFF Instagram post on Salman Khan’s recent box-office openings . The post frames Maatrubhumi as a point of comparison and asks whether audience expectations of superstardom are changing. The figures in this article are therefore presented as reported in that post and should be read alongside final trade figures and subsequent box-office updates when available.
+
+“Even the biggest superstars are not immune to changing audience expectations.”
+
+DPIFF publishes continuing editorial coverage of cinema, artists, awards and developments across the Indian entertainment industry. Readers can explore the latest verified stories through the DPIFF news archive , where current articles and festival-related updates are listed.
+
+Because individual recent article links are not included in the source material for this report, no unverified titles or URLs have been added here. This preserves the accuracy of the publication record while directing readers to DPIFF’s official archive for the latest coverage.
+
+Dadasaheb Phalke International Film Festival is an Indian film festival and entertainment platform that recognises creative work across cinema and related screen industries. DPIFF’s editorial channels cover films, performers, filmmakers, awards, cultural developments and significant conversations shaping Indian entertainment. Its coverage aims to provide readers with accessible, relevant and responsible film-industry information.
+
+The reported Maatrubhumi opening does not by itself define Salman Khan’s career or the film’s final commercial result. It does, however, offer a useful snapshot of how the Hindi film audience may be reassessing the value of star-led releases—and of how much more a film may need to offer beyond a familiar name.
+
+DPIFF Spotlight: Five Actresses Bringing Power to the Screen
+
+Sanju: How Ranbir Kapoor Recreated Sanjay Dutt’s Life on Screen
+
+DPIFF Highlights Top 10 Netflix India Web Series
+
+Dunesday 2026: Why Dune 3 and Avengers: Doomsday Could Create Cinema’s Next Double-Feature Moment
+
+---
+
+**Original Source:** [Dadasaheb Phalke International Film Festival | DPIFF](https://dpiff.in/news/salman-khan-maatrubhhumi-opening-box-office/)`,
+    title_en: `Salman Khan’s Maatrubhumi Opening Signals a Box Office Shift - Dadasaheb Phalke International Film Festival | DPIFF`,
+    summary_en: `Salman Khan’s recent theatrical openings have come under renewed scrutiny after Maatrubhumi reportedly opened with approximately ₹6.75 crore net in India on December 4, 2026. The figure, shared in a Dadasaheb Phalke International Film Festi`,
+    content_en: `Salman Khan’s recent theatrical openings have come under renewed scrutiny after Maatrubhumi reportedly opened with approximately ₹6.75 crore net in India on December 4, 2026. The figure, shared in a Dadasaheb Phalke International Film Festival Instagram post , is being viewed as a significant moment in the discussion around the actor’s long-established box office appeal.
+
+According to the DPIFF post, the opening is Salman Khan’s lowest for a full-fledged solo-lead theatrical release since Wanted in 2009. The comparison places the performance in the context of a broader decline across his recent releases, rather than treating the first-day number as an isolated result.
+
+The figures highlighted by DPIFF show a notable movement across Salman Khan’s recent theatrical releases. Tiger 3 opened at approximately ₹44.50 crore, followed by an estimated ₹26 crore for Sikandar and ₹15.81 crore for Kisi Ka Bhai Kisi Ki Jaan . The reported ₹6.75 crore opening for Maatrubhumi represents a further drop in first-day collections.
+
+Opening-day numbers are influenced by several factors, including release timing, ticket pricing, screen availability, advance bookings, audience sentiment, competition and the commercial strength of the film itself. For that reason, a first-day collection cannot by itself determine a film’s final box-office outcome. It does, however, offer an early indication of the level of immediate theatrical demand.
+
+For readers seeking the wider film and industry context, DPIFF’s official news section remains the appropriate place to follow its continuing coverage of Indian cinema, while Salman Khan’s official Instagram profile provides updates directly associated with the actor.
+
+Salman Khan has been one of Hindi cinema’s most recognisable theatrical stars for more than three decades. His strongest commercial phases were built not only on individual films but also on the expectation that his name could generate substantial opening-day footfall. That expectation has made the performance of every new release part of a larger conversation about the durability of stardom.
+
+The Maatrubhumi figure suggests that star power alone may no longer guarantee the level of opening associated with Salman Khan’s peak commercial years. Audiences increasingly appear to be evaluating a film through multiple factors: its genre, trailer, writing, reviews, word of mouth, franchise value and perceived theatrical urgency.
+
+This does not mean that established stars have lost their relevance. Rather, the relationship between a star and the audience is becoming more conditional. A familiar face can still provide visibility and initial curiosity, but sustained box-office performance depends increasingly on whether the film gives audiences a compelling reason to buy a cinema ticket.
+
+The trend also raises questions about film selection. When a major star’s opening declines across successive releases, the discussion naturally extends beyond the actor to the material, positioning and marketing of each project. A film may carry significant pre-release awareness yet struggle to convert that awareness into strong theatrical attendance if its concept does not create urgency.
+
+For the Hindi film industry, this is an important development. The market has become more fragmented, with audiences moving between theatrical releases, streaming platforms and other forms of entertainment. Big-budget films must now compete not only with other cinema releases but also with a wider range of viewing choices.
+
+The comparison also needs to be read carefully. The reported figures concern opening-day net collections in India and do not establish the final verdict on any of the films mentioned. A strong second day, favourable word of mouth or an extended holiday period can change a film’s trajectory. Conversely, a weak opening may be difficult to overcome when audience interest remains limited.
+
+The editorial discussion is based on the DPIFF Instagram post on Salman Khan’s recent box-office openings . The post frames Maatrubhumi as a point of comparison and asks whether audience expectations of superstardom are changing. The figures in this article are therefore presented as reported in that post and should be read alongside final trade figures and subsequent box-office updates when available.
+
+“Even the biggest superstars are not immune to changing audience expectations.”
+
+DPIFF publishes continuing editorial coverage of cinema, artists, awards and developments across the Indian entertainment industry. Readers can explore the latest verified stories through the DPIFF news archive , where current articles and festival-related updates are listed.
+
+Because individual recent article links are not included in the source material for this report, no unverified titles or URLs have been added here. This preserves the accuracy of the publication record while directing readers to DPIFF’s official archive for the latest coverage.
+
+Dadasaheb Phalke International Film Festival is an Indian film festival and entertainment platform that recognises creative work across cinema and related screen industries. DPIFF’s editorial channels cover films, performers, filmmakers, awards, cultural developments and significant conversations shaping Indian entertainment. Its coverage aims to provide readers with accessible, relevant and responsible film-industry information.
+
+The reported Maatrubhumi opening does not by itself define Salman Khan’s career or the film’s final commercial result. It does, however, offer a useful snapshot of how the Hindi film audience may be reassessing the value of star-led releases—and of how much more a film may need to offer beyond a familiar name.
+
+DPIFF Spotlight: Five Actresses Bringing Power to the Screen
+
+Sanju: How Ranbir Kapoor Recreated Sanjay Dutt’s Life on Screen
+
+DPIFF Highlights Top 10 Netflix India Web Series
+
+Dunesday 2026: Why Dune 3 and Avengers: Doomsday Could Create Cinema’s Next Double-Feature Moment
+
+---
+
+**Original Source:** [Dadasaheb Phalke International Film Festival | DPIFF](https://dpiff.in/news/salman-khan-maatrubhhumi-opening-box-office/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Dadasaheb Phalke International Film Festival | DPIFF.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Salman Khan’s Maatrubhumi Opening Signals a Box Office Shift - Dadasaheb Phalke International Film Festival | DPIFF.`,
+    primary_source: `Dadasaheb Phalke International Film Festival | DPIFF`,
+  },
+  {
+    id: 715,
+    title: `O Saathi Re Review: प्यार, शादी और तलाक के बीच उलझी कहानी, कहां चूक गए इम्तियाज अली? - AajTak`,
+    slug: `o-saathi-re-review-aajtak-2026`,
+    original_title: `O Saathi Re Review: प्यार, शादी और तलाक के बीच उलझी कहानी, कहां चूक गए इम्तियाज अली? - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:00:58Z`,
+    updated_at: `2026-12-06T22:00:58Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/film-review/story/o-saathi-re-review-aditi-rao-hydari-avinash-tiwary-arjun-rampal-imtiaz-ali-tmovg-dskc-2714957-2026-12-06`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b13daf878017-o-saathi-re-review-053551254.jpg`,
+    image_alt: `O Saathi Re Review: प्यार, शादी और तलाक के बीच उलझी कहानी, कहां चूक गए इम्तियाज अली? - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `अविनाश तिवारी, अदिति राव हैदरी और अर्जुन रामपाल स्टारर वेब सीरीज &#039;ओ साथी रे&#039; नेटफ्लिक्स पर रिलीज हो चुकी है. यह सीरीज एक शादीशुदा कपल के रिश्ते, अफेयर और तलाक की उलझनों के इर्द-गिर्द घूमती है. इम्तियाज अली के जुड़ाव की वजह से इस स`,
+    content: `अविनाश तिवारी, अदिति राव हैदरी और अर्जुन रामपाल स्टारर वेब सीरीज &#039;ओ साथी रे&#039; नेटफ्लिक्स पर रिलीज हो चुकी है. यह सीरीज एक शादीशुदा कपल के रिश्ते, अफेयर और तलाक की उलझनों के इर्द-गिर्द घूमती है. इम्तियाज अली के जुड़ाव की वजह से इस सीरीज को लेकर काफी चर्चा थी, लेकिन देखने के बाद कहानी और किरदारों के ट्रीटमेंट को लेकर कई सवाल खड़े होते हैं.
+
+और पढ़ेंखास तौर पर अदिति राव हैदरी द्वारा निभाया गया &#039;रोशनी&#039; का किरदार. इसे देखने के बाद ऐसा लगता है शायद महिला किरदारों को लिखने में उतने माहिर नहीं हैं. सीरीज में जब भी अमिताभ बच्चन की सुपरहिट फिल्म &#039;मुकद्दर का सिकंदर&#039; में &#039;ओ साथी रे&#039; गाने प्ले होता है तो आप समझ जाते है कि फिल्म में उसका एक गहरा अर्थ था, जो फिल्म की भावनाओं और कहानी के साथ पूरी तरह जस्टिफाई होता है.
+
+उस फिल्म में एक आदमी को इसलिए दुख पहुंचता है क्योंकि जिस औरत से वह प्यार करता है, वह असल में उसके सबसे अच्छे दोस्त से प्यार करती है. लीड एक्टर हालात को समझ जाता है और मान लेता है कि उन दोनों की शादी हो जानी चाहिए. इसके बिल्कुल उलट, वेब सीरीज &#039;ओ साथी रे&#039; में कहानी की दिशा ही अलग है.
+
+यहां सिर्फ उलट ही नहीं है, बल्कि चीटिंग को ही रोमांटिसाइज किया जा रहा है. इसमें एक शादीशुदा कपल दिखाया गया है, जहां पत्नी का किसी और के साथ अफेयर चल रहा है. अपनी पत्नी को दोष देने या स्थिति का सामना करने के बजाय, पति सारा दोष खुद पर ले लेता है. कितनी अजीब और निराशाजनक चीज है. ऐसा ख्याल आखिर कौन और क्यों लाता है, यह समझ से परे है.
+
+Advertisement        क्या है इस सीरीज की कहानी?यह सीरीज करण (अविनाश तिवारी) और रोशनी (अदिति राव हैदरी) की कहानी है. दोनों शादीशुदा हैं और दोनों की लव-मैरिज हुई है. लेकिन करण को जब पता चलता है कि उसकी पत्नी का किसी और के साथ अफेयर चल रहा है, तो उनकी शादी तलाक की कगार पर पहुंच जाती है.
+
+इनकी लव स्टोरी मसूरी से शुरू हुई थी, जब करण एक आम लड़का था और रोशनी की खूबसूरती पर पूरी तरह फिदा था. सीरीज के हिसाब से तो वह एक तरह का &#039;स्टॉकर&#039; था. शादी के बाद वे दोनों मुंबई आ गए क्योंकि करण, रोशनी के &#039;क्लास&#039; के स्तर से मेल खाना चाहता था. उसके पास पैसा तो है, लेकिन जैसा कि कहा जाता है- यानी रोशनी की मां के शब्दों में पैसे से &#039;क्लास&#039; नहीं खरीदी जा सकती.खैर, शादी के कुछ साल बाद करण और रोशनी की दुनिया तब बिखर जाती है जब रोशनी, प्रद्युम्न नाम के एक आदमी की तरफ अट्रैक्ट होने लगती है, जो अमीर है, सिंगल है, हैंडसम है और अच्छी यूनिवर्सिटी से पढ़ा-लिखा है.
+
+लेकिन ये अट्रैक्शन आया कैसे? ये बड़ा सवाल है. क्योंकि आपके पास तो एक ऐसा पति है, जिसने पिता से भी ज्यादा आपको प्यार किया और आपकी इच्छाओं को पूरा किया है. (रोशनी के शब्दों में) Advertisement        अब उनकी जिंदगी तलाक की ओर बढ़ जाती है, लेकिन क्या वे सच में अलग होना चाहते हैं? क्या उनका प्यार खत्म हो गया है या वे अभी भी प्यार करते हैं?
+
+क्या कोई उनकी इस उलझन को सुलझा सकता है? यही सब सवाल और उतार-चढ़ाव इस 6 एपिसोड वाली वेब सीरीज की कहानी है.&#039;ओ साथी रे&#039; सीरीज का रिव्यूमुझे सबसे ज्यादा परेशानी रोशनी (अदिति राव हैदरी) के किरदार से हुई. आखिर उन्हें इस सीरीज से क्या मिला? मतलब आजादी का मतलब किसी के साथ फिजिकल रिलेशन में आना ही होता है क्या?
+
+उसे किसी अच्छी फैमिली की हाई-प्रोफाइल सेक्स वर्कर की तरह क्यों दिखाया गया, जिसका पति वफादार है, लेकिन वह बार-बार सिर्फ शारीरिक सुख के लिए प्रद्युम्न (अर्जुन रामपाल) के पास चली जाती है? हर मुलाकात के बाद वह बस यही कहती है, &#039;हम इसके बाद नहीं मिलेंगे,&#039; लेकिन अगले ही पल वह उसे मैसेज करने लग जाती है और प्रद्युम्न के इशारों पर ही नाचती है.
+
+मतलब कोई किरदार इतना कमजोर और उलझा हुआ कैसे दिखाया जा सकता है? कोई किसी महिला किरदार को कितना बेकार लिख सकता है, वह इसकी राइटिंग में झलकता है.दूसरी ओर, करण (अविनाश तिवारी) के किरदार ने भी मुझे अंत तक परेशान किया. वह अपनी पत्नी की चीटिंग में मदद करता है और इसका जिम्मेदार भी खुद को मानता है.
+
+वह अपनी पत्नी के लिए अपने ही परिवार से लड़ता है, लेकिन क्यों? यह कैसी सोच और फैंटेसी है? हद तो तब हो जाती है जब साथ थे तब इनके बीच कोई फिजिकल रिलेशन नहीं बना, लेकिन तलाक होते ही दोनों इंटीमेट हो जाते हैं. यह किस तरह की कहानी और सोच है? Advertisement        वहीं पूरी सीरीज में प्रद्युम्न (अर्जुन रामपाल) का क्या रोल था?
+
+अपनी इच्छाएं पूरी करने के लिए दूसरे की पत्नी से फ्लर्ट करना, शारीरिक संबंध बनाना और फिर अंत में एक नासमझ आदमी के रूप में बदल जाना यही सब इस किरदार के हिस्से आया है.मैंने इस सीरीज को इम्तियाज अली के नाम और जुड़ाव की वजह से देखना शुरू किया था. &#039;मैं वापस आऊंगा&#039; जैसी फिल्म के बाद उन्हें लेकर मैं सुपर एक्साइटेड था.
+
+लेकिन प्लीज जिस कलम से &#039;ओ साथी रे&#039; लिखी गई है, उसे तोड़ दीजिए, क्योंकि इसमें रिश्तों, तलाक, प्यार, इमोशंस और समझदारी- सबकी धज्जियां उड़ा दी गई हैं. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/film-review/story/o-saathi-re-review-aditi-rao-hydari-avinash-tiwary-arjun-rampal-imtiaz-ali-tmovg-dskc-2714957-2026-12-06)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `O Saathi Re Review: प्यार, शादी और तलाक के बीच उलझी कहानी, कहां चूक गए इम्तियाज अली? - AajTak`,
+    summary_hi: `अविनाश तिवारी, अदिति राव हैदरी और अर्जुन रामपाल स्टारर वेब सीरीज &#039;ओ साथी रे&#039; नेटफ्लिक्स पर रिलीज हो चुकी है. यह सीरीज एक शादीशुदा कपल के रिश्ते, अफेयर और तलाक की उलझनों के इर्द-गिर्द घूमती है. इम्तियाज अली के जुड़ाव की वजह से इस स`,
+    content_hi: `अविनाश तिवारी, अदिति राव हैदरी और अर्जुन रामपाल स्टारर वेब सीरीज &#039;ओ साथी रे&#039; नेटफ्लिक्स पर रिलीज हो चुकी है. यह सीरीज एक शादीशुदा कपल के रिश्ते, अफेयर और तलाक की उलझनों के इर्द-गिर्द घूमती है. इम्तियाज अली के जुड़ाव की वजह से इस सीरीज को लेकर काफी चर्चा थी, लेकिन देखने के बाद कहानी और किरदारों के ट्रीटमेंट को लेकर कई सवाल खड़े होते हैं.
+
+और पढ़ेंखास तौर पर अदिति राव हैदरी द्वारा निभाया गया &#039;रोशनी&#039; का किरदार. इसे देखने के बाद ऐसा लगता है शायद महिला किरदारों को लिखने में उतने माहिर नहीं हैं. सीरीज में जब भी अमिताभ बच्चन की सुपरहिट फिल्म &#039;मुकद्दर का सिकंदर&#039; में &#039;ओ साथी रे&#039; गाने प्ले होता है तो आप समझ जाते है कि फिल्म में उसका एक गहरा अर्थ था, जो फिल्म की भावनाओं और कहानी के साथ पूरी तरह जस्टिफाई होता है.
+
+उस फिल्म में एक आदमी को इसलिए दुख पहुंचता है क्योंकि जिस औरत से वह प्यार करता है, वह असल में उसके सबसे अच्छे दोस्त से प्यार करती है. लीड एक्टर हालात को समझ जाता है और मान लेता है कि उन दोनों की शादी हो जानी चाहिए. इसके बिल्कुल उलट, वेब सीरीज &#039;ओ साथी रे&#039; में कहानी की दिशा ही अलग है.
+
+यहां सिर्फ उलट ही नहीं है, बल्कि चीटिंग को ही रोमांटिसाइज किया जा रहा है. इसमें एक शादीशुदा कपल दिखाया गया है, जहां पत्नी का किसी और के साथ अफेयर चल रहा है. अपनी पत्नी को दोष देने या स्थिति का सामना करने के बजाय, पति सारा दोष खुद पर ले लेता है. कितनी अजीब और निराशाजनक चीज है. ऐसा ख्याल आखिर कौन और क्यों लाता है, यह समझ से परे है.
+
+Advertisement        क्या है इस सीरीज की कहानी?यह सीरीज करण (अविनाश तिवारी) और रोशनी (अदिति राव हैदरी) की कहानी है. दोनों शादीशुदा हैं और दोनों की लव-मैरिज हुई है. लेकिन करण को जब पता चलता है कि उसकी पत्नी का किसी और के साथ अफेयर चल रहा है, तो उनकी शादी तलाक की कगार पर पहुंच जाती है.
+
+इनकी लव स्टोरी मसूरी से शुरू हुई थी, जब करण एक आम लड़का था और रोशनी की खूबसूरती पर पूरी तरह फिदा था. सीरीज के हिसाब से तो वह एक तरह का &#039;स्टॉकर&#039; था. शादी के बाद वे दोनों मुंबई आ गए क्योंकि करण, रोशनी के &#039;क्लास&#039; के स्तर से मेल खाना चाहता था. उसके पास पैसा तो है, लेकिन जैसा कि कहा जाता है- यानी रोशनी की मां के शब्दों में पैसे से &#039;क्लास&#039; नहीं खरीदी जा सकती.खैर, शादी के कुछ साल बाद करण और रोशनी की दुनिया तब बिखर जाती है जब रोशनी, प्रद्युम्न नाम के एक आदमी की तरफ अट्रैक्ट होने लगती है, जो अमीर है, सिंगल है, हैंडसम है और अच्छी यूनिवर्सिटी से पढ़ा-लिखा है.
+
+लेकिन ये अट्रैक्शन आया कैसे? ये बड़ा सवाल है. क्योंकि आपके पास तो एक ऐसा पति है, जिसने पिता से भी ज्यादा आपको प्यार किया और आपकी इच्छाओं को पूरा किया है. (रोशनी के शब्दों में) Advertisement        अब उनकी जिंदगी तलाक की ओर बढ़ जाती है, लेकिन क्या वे सच में अलग होना चाहते हैं? क्या उनका प्यार खत्म हो गया है या वे अभी भी प्यार करते हैं?
+
+क्या कोई उनकी इस उलझन को सुलझा सकता है? यही सब सवाल और उतार-चढ़ाव इस 6 एपिसोड वाली वेब सीरीज की कहानी है.&#039;ओ साथी रे&#039; सीरीज का रिव्यूमुझे सबसे ज्यादा परेशानी रोशनी (अदिति राव हैदरी) के किरदार से हुई. आखिर उन्हें इस सीरीज से क्या मिला? मतलब आजादी का मतलब किसी के साथ फिजिकल रिलेशन में आना ही होता है क्या?
+
+उसे किसी अच्छी फैमिली की हाई-प्रोफाइल सेक्स वर्कर की तरह क्यों दिखाया गया, जिसका पति वफादार है, लेकिन वह बार-बार सिर्फ शारीरिक सुख के लिए प्रद्युम्न (अर्जुन रामपाल) के पास चली जाती है? हर मुलाकात के बाद वह बस यही कहती है, &#039;हम इसके बाद नहीं मिलेंगे,&#039; लेकिन अगले ही पल वह उसे मैसेज करने लग जाती है और प्रद्युम्न के इशारों पर ही नाचती है.
+
+मतलब कोई किरदार इतना कमजोर और उलझा हुआ कैसे दिखाया जा सकता है? कोई किसी महिला किरदार को कितना बेकार लिख सकता है, वह इसकी राइटिंग में झलकता है.दूसरी ओर, करण (अविनाश तिवारी) के किरदार ने भी मुझे अंत तक परेशान किया. वह अपनी पत्नी की चीटिंग में मदद करता है और इसका जिम्मेदार भी खुद को मानता है.
+
+वह अपनी पत्नी के लिए अपने ही परिवार से लड़ता है, लेकिन क्यों? यह कैसी सोच और फैंटेसी है? हद तो तब हो जाती है जब साथ थे तब इनके बीच कोई फिजिकल रिलेशन नहीं बना, लेकिन तलाक होते ही दोनों इंटीमेट हो जाते हैं. यह किस तरह की कहानी और सोच है? Advertisement        वहीं पूरी सीरीज में प्रद्युम्न (अर्जुन रामपाल) का क्या रोल था?
+
+अपनी इच्छाएं पूरी करने के लिए दूसरे की पत्नी से फ्लर्ट करना, शारीरिक संबंध बनाना और फिर अंत में एक नासमझ आदमी के रूप में बदल जाना यही सब इस किरदार के हिस्से आया है.मैंने इस सीरीज को इम्तियाज अली के नाम और जुड़ाव की वजह से देखना शुरू किया था. &#039;मैं वापस आऊंगा&#039; जैसी फिल्म के बाद उन्हें लेकर मैं सुपर एक्साइटेड था.
+
+लेकिन प्लीज जिस कलम से &#039;ओ साथी रे&#039; लिखी गई है, उसे तोड़ दीजिए, क्योंकि इसमें रिश्तों, तलाक, प्यार, इमोशंस और समझदारी- सबकी धज्जियां उड़ा दी गई हैं. ---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/film-review/story/o-saathi-re-review-aditi-rao-hydari-avinash-tiwary-arjun-rampal-imtiaz-ali-tmovg-dskc-2714957-2026-12-06)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक O Saathi Re Review: प्यार, शादी और तलाक के बीच उलझी कहानी, कहां चूक गए इम्तियाज अली? - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 716,
+    title: `Shashi Tharoor To Host Ramayana Docuseries On Discovery - INDToday`,
+    slug: `shashi-tharoor-to-host-ramayana-docuseries-on-discovery-indtoday-2026`,
+    original_title: `Shashi Tharoor To Host Ramayana Docuseries On Discovery - INDToday`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:01:07Z`,
+    updated_at: `2026-12-06T22:01:07Z`,
+    source_name: `INDToday`,
+    source_url: `https://indtoday.com/shashi-tharoor-to-host-ramayana-docuseries-on-discovery/`,
+    source_courtesy: `Source: INDToday`,
+    image_url: `/images/articles/shashi-tharoor-to-host-ramayana-docuseries-on-discovery-indtoday-2026.webp`,
+    image_alt: `Shashi Tharoor To Host Ramayana Docuseries On Discovery - INDToday`,
+    image_courtesy: `Image: INDToday (External Source Attribution)`,
+    image_photographer: `INDToday`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Mumbai, Dec. 4: Congress MP Shashi Tharoor will host the four-part Ramayana docuseries, “Itihasa: Ramayana Beyond Borders”, premiering on Discovery India on December 7.`,
+    content: `Mumbai, Dec. 4: Congress MP Shashi Tharoor will host the four-part Ramayana docuseries, “Itihasa: Ramayana Beyond Borders”, premiering on Discovery India on December 7.
+
+The series explores the epic’s journey from India to Sri Lanka and Southeast Asia, examining how different cultures have adapted its characters and stories.
+
+### Shashi Tharoor  | Ramayana Docuseries Explores Epic’s Cultural Journey
+
+The docuseries will release one episode every week and will be available in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.
+
+Tharoor said the Ramayana had travelled across borders, taking new forms and becoming part of different cultural traditions.
+
+He said the series explores the epic’s diverse interpretations and hopes to encourage audiences to rediscover its global legacy.
+
+The four episodes will focus on the central characters Rama, Sita, Hanuman and Ravana.
+
+Rama, revered in India for his ideals of duty and righteous rule, is portrayed as Preah Ream, a compassionate Bodhisattva in Cambodia. Thailand’s Phra Ram represents ideals of kingship.
+
+Sita’s character takes different forms across cultures. She appears as a fearless warrior in Indonesia and a woman who determines her own destiny in Cambodia.
+
+Hanuman, traditionally celebrated for his devotion to Rama, is portrayed in Thailand as a fearless general and resourceful hero.
+
+The series also explores different interpretations of Ravana, including his portrayal as a learned ruler in Sri Lanka and a tragic patriarch in Cambodia.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, the production features landscapes, ancient temple art and living traditions.
+
+Historians, scholars and cultural practitioners from India, Sri Lanka, Cambodia, Indonesia and the Philippines discuss the historical and cultural influences behind the epic’s interpretations.
+
+Sai Abishek, Head of Factual Entertainment, Lifestyle and Kids, South Asia, Skydance, said the series reflects Discovery’s focus on stories rooted in India with global relevance.
+
+---
+
+**Original Source:** [INDToday](https://indtoday.com/shashi-tharoor-to-host-ramayana-docuseries-on-discovery/)`,
+    title_en: `Shashi Tharoor To Host Ramayana Docuseries On Discovery - INDToday`,
+    summary_en: `Mumbai, Dec. 4: Congress MP Shashi Tharoor will host the four-part Ramayana docuseries, “Itihasa: Ramayana Beyond Borders”, premiering on Discovery India on December 7.`,
+    content_en: `Mumbai, Dec. 4: Congress MP Shashi Tharoor will host the four-part Ramayana docuseries, “Itihasa: Ramayana Beyond Borders”, premiering on Discovery India on December 7.
+
+The series explores the epic’s journey from India to Sri Lanka and Southeast Asia, examining how different cultures have adapted its characters and stories.
+
+### Shashi Tharoor  | Ramayana Docuseries Explores Epic’s Cultural Journey
+
+The docuseries will release one episode every week and will be available in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.
+
+Tharoor said the Ramayana had travelled across borders, taking new forms and becoming part of different cultural traditions.
+
+He said the series explores the epic’s diverse interpretations and hopes to encourage audiences to rediscover its global legacy.
+
+The four episodes will focus on the central characters Rama, Sita, Hanuman and Ravana.
+
+Rama, revered in India for his ideals of duty and righteous rule, is portrayed as Preah Ream, a compassionate Bodhisattva in Cambodia. Thailand’s Phra Ram represents ideals of kingship.
+
+Sita’s character takes different forms across cultures. She appears as a fearless warrior in Indonesia and a woman who determines her own destiny in Cambodia.
+
+Hanuman, traditionally celebrated for his devotion to Rama, is portrayed in Thailand as a fearless general and resourceful hero.
+
+The series also explores different interpretations of Ravana, including his portrayal as a learned ruler in Sri Lanka and a tragic patriarch in Cambodia.
+
+Co-directed by Sujata Kulshreshtha and Abhimanyu Tewari of Wide Angle Films, the production features landscapes, ancient temple art and living traditions.
+
+Historians, scholars and cultural practitioners from India, Sri Lanka, Cambodia, Indonesia and the Philippines discuss the historical and cultural influences behind the epic’s interpretations.
+
+Sai Abishek, Head of Factual Entertainment, Lifestyle and Kids, South Asia, Skydance, said the series reflects Discovery’s focus on stories rooted in India with global relevance.
+
+---
+
+**Original Source:** [INDToday](https://indtoday.com/shashi-tharoor-to-host-ramayana-docuseries-on-discovery/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to INDToday.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Shashi Tharoor To Host Ramayana Docuseries On Discovery - INDToday.`,
+    primary_source: `INDToday`,
+  },
+  {
+    id: 717,
+    title: `क्रिटिक्स चॉइस अवॉर्ड्स में 'द ओडिसी' ने तोड़ा 'बार्बी' का रिकॉर्ड, 19 नॉमिनेशन के बीच 'रामायण' को झटका - Navbharat Live`,
+    slug: `19-navbharat-live-2026`,
+    original_title: `क्रिटिक्स चॉइस अवॉर्ड्स में 'द ओडिसी' ने तोड़ा 'बार्बी' का रिकॉर्ड, 19 नॉमिनेशन के बीच 'रामायण' को झटका - Navbharat Live`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-06T22:01:13Z`,
+    updated_at: `2026-12-06T22:01:13Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/entertainment/christopher-nolan-the-odyssey-19-critics-choice-awards-nominations-barbie-record-ramayana-misses-out-2027-yss14`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/19-navbharat-live-2026.jpg`,
+    image_alt: `क्रिटिक्स चॉइस अवॉर्ड्स में 'द ओडिसी' ने तोड़ा 'बार्बी' का रिकॉर्ड, 19 नॉमिनेशन के बीच 'रामायण' को झटका - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Highlightsक्रिस्टोफर नोलन की द ओडिसी को 32वें क्रिटिक्स चॉइस अवॉर्ड्स में 19 नामांकन मिले। फिल्म द ओडिसी ने बार्बी के 18 नॉमिनेशन का रिकॉर्ड तोड़ दिया है। मैट डेमन, ऐन हैथवे, रॉबर्ट पैटिनसन और सामंथा मॉर्टन को एक्टिंग कटैगरी में नामांकन मिल`,
+    content: `Highlightsक्रिस्टोफर नोलन की द ओडिसी को 32वें क्रिटिक्स चॉइस अवॉर्ड्स में 19 नामांकन मिले। फिल्म द ओडिसी ने बार्बी के 18 नॉमिनेशन का रिकॉर्ड तोड़ दिया है। मैट डेमन, ऐन हैथवे, रॉबर्ट पैटिनसन और सामंथा मॉर्टन को एक्टिंग कटैगरी में नामांकन मिला है। नितेश तिवारी की रामायण 2 तकनीकी कटैगरी की शॉर्टलिस्ट में पहुंची, लेकिन आखिरी लिस्ट से बाहर हो गई।.The Odyssey 19 Critics Choice Nominations: क्रिस्टोफर नोलन के डायरेक्शन में बनी द ओडिसी ने अवॉर्ड सीजन की शुरुआत में ही बड़ा रिकॉर्ड बना दिया है।
+
+32वें क्रिटिक्स चॉइस अवॉर्ड्स में इस फिल्म को टोटल 19 श्रेणियों में जगह मिली है। इससे पहले सबसे ज्यादा 18 नॉमिनेशन पाने का रिकॉर्ड बार्बी के नाम था। .दूसरी तरफ भारतीय दर्शकों के लिए निराशा की बात यह रही कि नितेश तिवारी के डायरेक्शन में बनी रामायण शॉर्टलिस्ट होने के बाद भी आखिरी नॉमिनेशन लिस्ट में जगह नहीं बना सकी।
+
+एक आम दर्शक के नजरिए से देखें तो ग्लोबल मंच पर जहां नोलन की फिल्म का दबदबा दिखा, वहीं रामायण के बाहर होने से चर्चा आम बात है।.तकनीकी से एक्टिंग तक हर कटैगरी में छाया दबदबाद ओडिसी को केवल किसी एक क्षेत्र में नहीं, बल्कि 19 अलग-अलग कटैगरी में नॉमिनेशन मिला है। इनमें बेस्ट पिक्चर, बेस्ट डायरेक्टर, बेस्ट एक्टर, बेस्ट सपोर्टिंग एक्टर और बेस्ट सपोर्टिंग एक्ट्रेस शामिल हैं।
+
+इसके अलावा बेस्ट अडैप्टेड स्क्रीनप्ले, बेस्ट कास्टिंग एंड एन्सेंबल, बेस्ट सिनेमैटोग्राफी और बेस्ट प्रोडक्शन डिजाइन जैसे वर्ग भी लिस्ट में हैं। .फिल्म को बेस्ट एडिटिंग, बेस्ट कॉस्ट्यूम डिजाइन, बेस्ट हेयर एंड मेकअप, बेस्ट विजुअल इफेक्ट्स और बेस्ट स्टंट डिजाइन के लिए भी सलेक्ट किया गया है।
+
+म्यूजिक और साउंड से जुड़े बेस्ट स्कोर, बेस्ट साउंड और बेस्ट सॉन्ग वर्ग में भी इसे जगह मिली है।.5 कलाकारों और नोलन के हिस्से आई खास सफलताइस फिल्म के 5 स्टार्स को अलग-अलग एक्टिंग कटैगरी में नॉमिनेट किया गया है। मैट डेमन को बेस्ट एक्टर के लिए चुना गया है। वहीं जॉन लेगुइजामो और रॉबर्ट पैटिनसन बेस्ट सपोर्टिंग एक्टर, जबकि ऐन हैथवे और सामंथा मॉर्टन को बेस्ट सपोर्टिंग एक्ट्रेस के लिए नॉमिनेट किया गया है।
+
+.Ramayana Box Office Day 30: रणबीर कपूर की रामायण ने 30 दिन में कमाए 1887 करोड़, क्या टूटेगा दंगल का रिकॉर्ड?.डायरेक्टर क्रिस्टोफर नोलन भी 3 कटैगरी में शामिल हैं, जिनमें बेस्ट डायरेक्टर, बेस्ट अडैप्टेड स्क्रीनप्ले और गाने व्हेन आई एम होम के को-राइटर के तौर पर बेस्ट सॉन्ग शामिल है।
+
+क्रिटिक्स चॉइस अवॉर्ड्स में नोलन का यह 5वां बेस्ट डायरेक्टर नॉमिनेशन है, इससे पहले वह द डार्क नाइट, इंसेप्शन, डनकर्क और ओपेनहाइमर के लिए चुने जा चुके हैं और ओपेनहाइमर के लिए जीत भी हासिल कर चुके हैं।.रामायण को मिला झटका और बाकी फिल्मों का हालनितेश तिवारी की फिल्म रामायण दो कटैगरी की शॉर्टलिस्ट में जरूर पहुंची थी, लेकिन आखिरी ऐलान में जगह न मिलने से फैंस को झटका लगा।
+
+बड़े बजट और विजुअल इफेक्ट्स के कारण इस फिल्म से काफी उम्मीदें जुड़ी थीं, हालांकि शॉर्टलिस्ट तक पहुंचना भी एक उपलब्धि माना जा रहा है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/christopher-nolan-the-odyssey-19-critics-choice-awards-nominations-barbie-record-ramayana-misses-out-2027-yss14)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `क्रिटिक्स चॉइस अवॉर्ड्स में 'द ओडिसी' ने तोड़ा 'बार्बी' का रिकॉर्ड, 19 नॉमिनेशन के बीच 'रामायण' को झटका - Navbharat Live`,
+    summary_hi: `Highlightsक्रिस्टोफर नोलन की द ओडिसी को 32वें क्रिटिक्स चॉइस अवॉर्ड्स में 19 नामांकन मिले। फिल्म द ओडिसी ने बार्बी के 18 नॉमिनेशन का रिकॉर्ड तोड़ दिया है। मैट डेमन, ऐन हैथवे, रॉबर्ट पैटिनसन और सामंथा मॉर्टन को एक्टिंग कटैगरी में नामांकन मिल`,
+    content_hi: `Highlightsक्रिस्टोफर नोलन की द ओडिसी को 32वें क्रिटिक्स चॉइस अवॉर्ड्स में 19 नामांकन मिले। फिल्म द ओडिसी ने बार्बी के 18 नॉमिनेशन का रिकॉर्ड तोड़ दिया है। मैट डेमन, ऐन हैथवे, रॉबर्ट पैटिनसन और सामंथा मॉर्टन को एक्टिंग कटैगरी में नामांकन मिला है। नितेश तिवारी की रामायण 2 तकनीकी कटैगरी की शॉर्टलिस्ट में पहुंची, लेकिन आखिरी लिस्ट से बाहर हो गई।.The Odyssey 19 Critics Choice Nominations: क्रिस्टोफर नोलन के डायरेक्शन में बनी द ओडिसी ने अवॉर्ड सीजन की शुरुआत में ही बड़ा रिकॉर्ड बना दिया है।
+
+32वें क्रिटिक्स चॉइस अवॉर्ड्स में इस फिल्म को टोटल 19 श्रेणियों में जगह मिली है। इससे पहले सबसे ज्यादा 18 नॉमिनेशन पाने का रिकॉर्ड बार्बी के नाम था। .दूसरी तरफ भारतीय दर्शकों के लिए निराशा की बात यह रही कि नितेश तिवारी के डायरेक्शन में बनी रामायण शॉर्टलिस्ट होने के बाद भी आखिरी नॉमिनेशन लिस्ट में जगह नहीं बना सकी।
+
+एक आम दर्शक के नजरिए से देखें तो ग्लोबल मंच पर जहां नोलन की फिल्म का दबदबा दिखा, वहीं रामायण के बाहर होने से चर्चा आम बात है।.तकनीकी से एक्टिंग तक हर कटैगरी में छाया दबदबाद ओडिसी को केवल किसी एक क्षेत्र में नहीं, बल्कि 19 अलग-अलग कटैगरी में नॉमिनेशन मिला है। इनमें बेस्ट पिक्चर, बेस्ट डायरेक्टर, बेस्ट एक्टर, बेस्ट सपोर्टिंग एक्टर और बेस्ट सपोर्टिंग एक्ट्रेस शामिल हैं।
+
+इसके अलावा बेस्ट अडैप्टेड स्क्रीनप्ले, बेस्ट कास्टिंग एंड एन्सेंबल, बेस्ट सिनेमैटोग्राफी और बेस्ट प्रोडक्शन डिजाइन जैसे वर्ग भी लिस्ट में हैं। .फिल्म को बेस्ट एडिटिंग, बेस्ट कॉस्ट्यूम डिजाइन, बेस्ट हेयर एंड मेकअप, बेस्ट विजुअल इफेक्ट्स और बेस्ट स्टंट डिजाइन के लिए भी सलेक्ट किया गया है।
+
+म्यूजिक और साउंड से जुड़े बेस्ट स्कोर, बेस्ट साउंड और बेस्ट सॉन्ग वर्ग में भी इसे जगह मिली है।.5 कलाकारों और नोलन के हिस्से आई खास सफलताइस फिल्म के 5 स्टार्स को अलग-अलग एक्टिंग कटैगरी में नॉमिनेट किया गया है। मैट डेमन को बेस्ट एक्टर के लिए चुना गया है। वहीं जॉन लेगुइजामो और रॉबर्ट पैटिनसन बेस्ट सपोर्टिंग एक्टर, जबकि ऐन हैथवे और सामंथा मॉर्टन को बेस्ट सपोर्टिंग एक्ट्रेस के लिए नॉमिनेट किया गया है।
+
+.Ramayana Box Office Day 30: रणबीर कपूर की रामायण ने 30 दिन में कमाए 1887 करोड़, क्या टूटेगा दंगल का रिकॉर्ड?.डायरेक्टर क्रिस्टोफर नोलन भी 3 कटैगरी में शामिल हैं, जिनमें बेस्ट डायरेक्टर, बेस्ट अडैप्टेड स्क्रीनप्ले और गाने व्हेन आई एम होम के को-राइटर के तौर पर बेस्ट सॉन्ग शामिल है।
+
+क्रिटिक्स चॉइस अवॉर्ड्स में नोलन का यह 5वां बेस्ट डायरेक्टर नॉमिनेशन है, इससे पहले वह द डार्क नाइट, इंसेप्शन, डनकर्क और ओपेनहाइमर के लिए चुने जा चुके हैं और ओपेनहाइमर के लिए जीत भी हासिल कर चुके हैं।.रामायण को मिला झटका और बाकी फिल्मों का हालनितेश तिवारी की फिल्म रामायण दो कटैगरी की शॉर्टलिस्ट में जरूर पहुंची थी, लेकिन आखिरी ऐलान में जगह न मिलने से फैंस को झटका लगा।
+
+बड़े बजट और विजुअल इफेक्ट्स के कारण इस फिल्म से काफी उम्मीदें जुड़ी थीं, हालांकि शॉर्टलिस्ट तक पहुंचना भी एक उपलब्धि माना जा रहा है।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/entertainment/christopher-nolan-the-odyssey-19-critics-choice-awards-nominations-barbie-record-ramayana-misses-out-2027-yss14)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक क्रिटिक्स चॉइस अवॉर्ड्स में 'द ओडिसी' ने तोड़ा 'बार्बी' का रिकॉर्ड, 19 नॉमिनेशन के बीच 'रामायण' को झटका - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+{
     id: 700,
     title: `Deflated Bangladesh desperate to get on the board`,
     slug: `deflated-bangladesh-desperate-to-get-on-the-board-2026`,
