@@ -64,7 +64,7 @@ export default function NewsletterBanner() {
               <span>Presented with support from</span>
               <span className="font-semibold text-slate-200">ZestFeedX Corporate Partners</span>
               <span>•</span>
-              <a href="/privacy-policy" className="underline hover:text-white">
+              <a href="/privacy-policy/" className="underline hover:text-white">
                 DPDP 2023 Compliant
               </a>
             </div>

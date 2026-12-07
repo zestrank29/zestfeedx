@@ -34,25 +34,8 @@ export const metadata: Metadata = {
   },
   description:
     "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
-  keywords: [
-    "Latest News",
-    "Breaking News",
-    "India News",
-    "Top Headlines Today",
-    "Live News Updates",
-    "ZestFeedX",
-    "Business News",
-    "Sensex Nifty Analysis",
-    "Indian Economy",
-    "Tech News India",
-    "Current Affairs",
-    "World News",
-    "Delhi AQI",
-    "Indian Diaspora",
-    "Pankhudi Sharma"
-  ],
-  authors: [{ name: "Pankhudi Sharma", url: "https://zestfeedx.com/author/pankhudi-sharma/" }],
-  creator: "Pankhudi Sharma",
+  authors: [{ name: "ZestFeedX Editorial Desk", url: "https://zestfeedx.com/about/" }],
+  creator: "ZestFeedX Editorial Desk",
   publisher: "ZestFeedX",
   alternates: {
     languages: {
@@ -95,12 +78,18 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  verification: {
-    google: "zestfeedx-broadsheet-search-console-verification",
-    other: {
-      "msvalidate.01": "zestfeedx-bing-verification-token",
-    },
-  },
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+    ? {
+        verification: {
+          ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+            ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+            : {}),
+          ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+            ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } }
+            : {}),
+        },
+      }
+    : {}),
 };
 
 export default function RootLayout({

@@ -4,6 +4,7 @@ import React, { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
+import SetHtmlLang from "@/components/SetHtmlLang";
 import BreakingStrip, { BreakingItem } from "@/components/BreakingStrip";
 import LiveIndiaPulse from "@/components/LiveIndiaPulse";
 import HeroGrid from "@/components/HeroGrid";
@@ -143,7 +144,8 @@ export function HomePageContent({
   const isHindi = currentLanguage === "hi";
 
   return (
-    <div className={`min-h-screen flex flex-col bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] transition-colors ${isHindi ? "font-hindi" : ""}`}>
+    <div lang={isHindi ? "hi" : "en"} className={`min-h-screen flex flex-col bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] transition-colors ${isHindi ? "font-hindi" : ""}`}>
+      <SetHtmlLang lang={isHindi ? "hi" : "en"} />
       {/* Breaking Strip */}
       <BreakingStrip currentLanguage={currentLanguage} items={breakingItems} />
 

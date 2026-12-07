@@ -24,6 +24,7 @@ import {
 import { OriginalArticle } from "@/data/demoContent";
 import { getArticleBySlug, getAllPublishedArticles } from "@/db/queries/articles";
 import { formatISTDate } from "@/lib/utils";
+import SetHtmlLang from "@/components/SetHtmlLang";
 import ReadingProgressBar from "./ReadingProgressBar";
 import ArticleShareBar from "./ArticleShareBar";
 import ReaderCounter from "@/components/ReaderCounter";
@@ -214,7 +215,8 @@ export default async function ArticlePage({ params }: Props) {
 
   // Extract AIO/GEO FAQ pairs from markdown (**Q: ...** / **A: ...**) for FAQPage JSON-LD
   return (
-    <div className={`min-h-screen flex flex-col bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] transition-colors ${isHindi ? "font-hindi" : ""}`}>
+    <div lang={isHindi ? "hi" : "en"} className={`min-h-screen flex flex-col bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] transition-colors ${isHindi ? "font-hindi" : ""}`}>
+      <SetHtmlLang lang={isHindi ? "hi" : "en"} />
       {/* Scroll Reading Progress Bar */}
       <ReadingProgressBar />
 

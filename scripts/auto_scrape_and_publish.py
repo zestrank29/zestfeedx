@@ -256,15 +256,36 @@ def clean_html(text):
     return clean.strip()
 
 # Collision-Proof Slug Generation
+_DEVANAGARI_MAP = {
+    "अ": "a", "आ": "aa", "इ": "i", "ई": "ee", "उ": "u", "ऊ": "oo", "ऋ": "ri",
+    "ए": "e", "ऐ": "ai", "ओ": "o", "औ": "au", "अं": "am", "अः": "ah",
+    "क": "k", "ख": "kh", "ग": "g", "घ": "gh", "ङ": "n",
+    "च": "ch", "छ": "chh", "ज": "j", "झ": "jh", "ञ": "n",
+    "ट": "t", "ठ": "th", "ड": "d", "ढ": "dh", "ण": "n",
+    "त": "t", "थ": "th", "द": "d", "ध": "dh", "न": "n",
+    "प": "p", "फ": "ph", "ब": "b", "भ": "bh", "म": "m",
+    "य": "y", "र": "r", "ल": "l", "व": "v", "श": "sh", "ष": "sh", "स": "s", "ह": "h",
+    "क्ष": "ksh", "त्र": "tr", "ज्ञ": "gy",
+    "ा": "a", "ि": "i", "ी": "ee", "ु": "u", "ू": "oo", "ृ": "ri",
+    "े": "e", "ै": "ai", "ो": "o", "ौ": "au", "ं": "n", "ः": "h", "ँ": "n", "्": "",
+    "०": "0", "१": "1", "२": "2", "३": "3", "४": "4", "५": "5", "६": "6", "७": "7", "८": "8", "९": "9",
+}
+
+def _transliterate_devanagari(text):
+    out = []
+    for ch in text:
+        out.append(_DEVANAGARI_MAP.get(ch, ch))
+    return "".join(out)
+
 def make_slug(title, category="news", art_id=0):
-    clean = re.sub(r'[^a-zA-Z0-9\s-]', '', title).strip().lower()
+    latin = _transliterate_devanagari(title)
+    clean = re.sub(r'[^a-zA-Z0-9\s-]', '', latin).strip().lower()
     clean = re.sub(r'[-\s]+', '-', clean).strip('-')
     
-    # If title was Hindi or non-latin characters, clean is empty
+    # Fallback only if transliterated slug is still too short or starts with wire brand
     if len(clean) < 8 or clean.startswith(("dainik-", "jagran", "aajtak", "india-tv", "news18", "bbc", "hindustan")):
-        # Calculate consistent character checksum from title
-        h = abs(hash(title)) % 100000
-        clean = f"{category}-breaking-report-{h}-{art_id}"
+        h = int(hashlib.sha1(title.encode("utf-8")).hexdigest()[:6], 16) % 100000
+        clean = f"{category}-report-{h}-{art_id}"
     
     slug = f"{clean[:70].strip('-')}-2026"
     return slug

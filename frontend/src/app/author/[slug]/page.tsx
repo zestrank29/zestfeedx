@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const canonicalUrl = `https://zestfeedx.com/author/${author.slug}/`;
 
   return {
-    title: `${author.name} | Senior Editorial Desk | ZestFeedX`,
+    title: `${author.name} — Editorial Desk`,
     description: author.bio,
     alternates: {
       canonical: canonicalUrl,
