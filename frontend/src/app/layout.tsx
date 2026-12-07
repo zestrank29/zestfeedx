@@ -128,18 +128,11 @@ export default function RootLayout({
           "https://twitter.com/zestfeedx",
           "https://www.instagram.com/zestfeedx",
           "https://www.linkedin.com/company/zestfeedx",
-          "https://github.com/zestrank29/zestfeedx",
         ],
         publishingPrinciples: "https://zestfeedx.com/editorial-policy/",
         correctionsPolicy: "https://zestfeedx.com/corrections/",
         ethicsPolicy: "https://zestfeedx.com/editorial-policy/#ethics",
         diversityPolicy: "https://zestfeedx.com/editorial-policy/#diversity",
-        founder: {
-          "@type": "Person",
-          name: "Pankhudi Sharma",
-          jobTitle: "Senior Digital Editor",
-          url: "https://zestfeedx.com/author/pankhudi-sharma/",
-        },
       },
       {
         "@type": "WebSite",
@@ -148,41 +141,6 @@ export default function RootLayout({
         name: "ZestFeedX",
         publisher: { "@id": "https://zestfeedx.com/#organization" },
         inLanguage: ["en-IN", "hi-IN"],
-        potentialAction: {
-          "@type": "SearchAction",
-          target: "https://zestfeedx.com/?q={search_term_string}",
-          "query-input": "required name=search_term_string",
-        },
-      },
-      {
-        "@type": "Service",
-        "@id": "https://zestfeedx.com/#news-service",
-        name: "ZestFeedX Bilingual News & Live Telemetry Feed",
-        serviceType: "Digital News & Live Market/Cricket Information Service",
-        provider: { "@id": "https://zestfeedx.com/#organization" },
-        areaServed: "IN",
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://zestfeedx.com/#faq",
-        mainEntity: [
-          {
-            "@type": "Question",
-            name: "What languages does ZestFeedX publish news in?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "ZestFeedX publishes separate English (https://zestfeedx.com/) and Hindi (https://zestfeedx.com/hi/) editions covering India policy, health, markets, technology, cricket, and world affairs.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "Does ZestFeedX provide live cricket scores and Indian market updates?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Yes. ZestFeedX provides real-time cricket scoreboards (/category/cricket/), live Sensex/Nifty and gold/silver prices, and Delhi AQI updates.",
-            },
-          },
-        ],
       },
     ],
   };
