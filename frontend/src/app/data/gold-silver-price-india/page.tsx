@@ -1,15 +1,16 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, Info } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import Footer from "@/components/Footer";
+import LiveBullionTracker from "@/components/LiveBullionTracker";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Gold & Silver Rates in India | ZestFeedX",
+    absolute: "Live Gold & Silver Parity Rates (India) | ZestFeedX",
   },
   description:
-    "Gold and silver bullion rate tracker status on ZestFeedX. Licensed market feed integration pending.",
+    "Live COMEX gold and silver prices converted to INR using real-time USD/INR exchange rates.",
   robots: {
     index: false,
     follow: false,
@@ -36,23 +37,25 @@ export default function GoldSilverPricePage() {
         </div>
       </div>
 
-      <main className="flex-1 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 w-full">
-        <div className="p-8 rounded-xl bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] text-center space-y-4">
-          <Info className="w-10 h-10 text-[#FF5A1F] mx-auto" />
-          <h1 className="font-display text-3xl font-bold tracking-tight">
-            Gold &amp; Silver Rates in India
+      <main className="flex-1 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full space-y-8">
+        <div className="space-y-2">
+          <h1 className="font-display text-3xl sm:text-4xl font-bold tracking-tight">
+            Gold &amp; Silver Rates (Live International Parity)
           </h1>
           <p className="text-base text-[#525866] dark:text-[#94A3B8]">
-            Rates unavailable — awaiting a licensed bullion data feed. We do not display estimated or unverified commodity prices.
+            Real-time COMEX Gold &amp; Silver quotes converted to INR at the live USD/INR exchange rate.
           </p>
-          <div className="pt-2">
-            <Link
-              href="/category/markets/"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#0B1020] dark:bg-white text-white dark:text-[#0B1020] text-sm font-bold"
-            >
-              Browse Markets News
-            </Link>
-          </div>
+        </div>
+
+        <LiveBullionTracker />
+
+        <div className="pt-2">
+          <Link
+            href="/category/markets/"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#0B1020] dark:bg-white text-white dark:text-[#0B1020] text-sm font-bold"
+          >
+            Browse Markets News
+          </Link>
         </div>
       </main>
 

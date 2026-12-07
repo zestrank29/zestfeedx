@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Latest News, Breaking News, India News & Top Headlines | ZestFeedX",
     description:
-    "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
+      "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
     url: "https://zestfeedx.com/",
     siteName: "ZestFeedX",
     locale: "en_IN",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Latest News, Breaking News, India News & Top Headlines | ZestFeedX",
     description:
-    "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
+      "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
   },
   robots: {
     index: true,
@@ -80,15 +80,15 @@ export const metadata: Metadata = {
   },
   ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
     ? {
-        verification: {
-          ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-            ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
-            : {}),
-          ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
-            ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } }
-            : {}),
-        },
-      }
+      verification: {
+        ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+          ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+          : {}),
+        ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+          ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } }
+          : {}),
+      },
+    }
     : {}),
 };
 
