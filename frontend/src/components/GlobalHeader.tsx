@@ -3,7 +3,6 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { motion, AnimatePresence } from "framer-motion";
 import {
   Search,
   Menu,
@@ -18,13 +17,12 @@ import {
   Sparkles,
   Layers,
 } from "lucide-react";
-import {
-  MARKET_TICKERS,
-  CITY_METRICS,
-  DIASPORA_TICKERS,
-  DIASPORA_HUBS,
-  MarketTicker,
-} from "@/data/demoContent";
+import type { MarketTicker } from "@/data/types";
+
+const MARKET_TICKERS: MarketTicker[] = [];
+const CITY_METRICS: { city: string; aqi: number; aqi_label: string; aqi_color: string; temp: string }[] = [];
+const DIASPORA_TICKERS: MarketTicker[] = [];
+const DIASPORA_HUBS: { city: string; time_zone: string; temp: string; label: string }[] = [];
 
 export const CATEGORIES = [
   { id: "all", label: "Front Page", label_hi: "मुख्य पृष्ठ", href: "/", icon: "📰" },
@@ -471,10 +469,8 @@ export default function GlobalHeader() {
                     )}
                   </Link>
                   {isSelected && (
-                    <motion.div
-                      layoutId="globalActiveCategory"
-                      className="absolute bottom-0 left-2 right-2 h-0.5 bg-[#FF5A1F]"
-                      transition={{ type: "spring", stiffness: 450, damping: 35 }}
+                    <div
+                      className="absolute bottom-0 left-2 right-2 h-0.5 bg-[#FF5A1F] transition-all"
                     />
                   )}
                 </li>
@@ -496,34 +492,26 @@ export default function GlobalHeader() {
       </nav>
 
       {/* Mobile Categories Slide-Over Drawer (Accessible, Full Screen Height, Escape & Keyboard Trapping) */}
-      <AnimatePresence>
-        {mobileDrawerOpen && (
-          <div className="fixed inset-0 z-50 flex justify-end">
-            {/* Backdrop */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              onClick={() => {
-                setMobileDrawerOpen(false);
-                categoriesTriggerRef.current?.focus();
-              }}
-              className="fixed inset-0 bg-black/60 backdrop-blur-xs"
-              aria-hidden="true"
-            />
+      {mobileDrawerOpen && (
+        <div className="fixed inset-0 z-50 flex justify-end">
+          {/* Backdrop */}
+          <div
+            onClick={() => {
+              setMobileDrawerOpen(false);
+              categoriesTriggerRef.current?.focus();
+            }}
+            className="fixed inset-0 bg-black/60 backdrop-blur-xs"
+            aria-hidden="true"
+          />
 
-            {/* Drawer Panel */}
-            <motion.div
-              id="mobile-categories-drawer"
-              role="dialog"
-              aria-modal="true"
-              aria-label="All News Categories"
-              initial={{ x: "100%" }}
-              animate={{ x: 0 }}
-              exit={{ x: "100%" }}
-              transition={{ type: "spring", damping: 30, stiffness: 300 }}
-              className="relative w-full max-w-xs sm:max-w-sm bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] shadow-2xl flex flex-col h-full z-10 border-l border-[#E8E4DC] dark:border-[#1E293B]"
-            >
+          {/* Drawer Panel */}
+          <div
+            id="mobile-categories-drawer"
+            role="dialog"
+            aria-modal="true"
+            aria-label="All News Categories"
+            className="relative w-full max-w-xs sm:max-w-sm bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] shadow-2xl flex flex-col h-full z-10 border-l border-[#E8E4DC] dark:border-[#1E293B]"
+          >
               {/* Drawer Header */}
               <div className="p-4 border-b border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between bg-white dark:bg-[#0F172A]">
                 <div>
@@ -622,10 +610,9 @@ export default function GlobalHeader() {
                   </Link>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
-        )}
-      </AnimatePresence>
+      )}
 
       {/* Traditional Quick Dropdown for Search or Edition */}
     </header>

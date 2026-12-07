@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { HelpCircle, ArrowRight, Lightbulb } from "lucide-react";
-import { EXPLAINER_STORIES } from "@/data/demoContent";
+import { EXPLAINER_STORIES } from "@/data/editorialWidgets";
 
 interface ExplainerCarouselProps {
   currentLanguage?: "en" | "hi";

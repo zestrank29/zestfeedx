@@ -3,39 +3,24 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { BREAKING_DISPATCH } from "@/data/demoContent";
-import { SEED_ARTICLES } from "@/data/seedArticles";
+
+export interface BreakingItem {
+  headline: string;
+  headline_hi?: string;
+  slug: string;
+  source: string;
+}
 
 interface BreakingStripProps {
   currentLanguage: "en" | "hi";
+  items?: BreakingItem[];
 }
 
-export default function BreakingStrip({ currentLanguage }: BreakingStripProps) {
+export default function BreakingStrip({ currentLanguage, items = [] }: BreakingStripProps) {
   const isHindi = currentLanguage === "hi";
+  const tickerItems = items;
 
-  // Filter breaking dispatches strictly by current language: pure English or pure Hindi
-  const filteredSeeds = React.useMemo(() => {
-    return (SEED_ARTICLES || []).filter((art) => {
-      const isArtHindi = art.language === "hi" || /[\u0900-\u097F]/.test(art.title || "");
-      return isHindi ? isArtHindi : !isArtHindi;
-    });
-  }, [isHindi]);
-
-  const tickerItems = (filteredSeeds.length > 0)
-    ? filteredSeeds.slice(0, 5).map((art) => ({
-      headline: isHindi ? (art.title_hi || art.title) : (art.title_en || art.title),
-      headline_hi: art.title_hi || art.title,
-      slug: art.slug,
-      source: art.source_name || "Bureau Wire",
-    }))
-    : [
-      {
-        headline: isHindi ? BREAKING_DISPATCH.headline_hi : BREAKING_DISPATCH.headline,
-        headline_hi: BREAKING_DISPATCH.headline_hi,
-        slug: BREAKING_DISPATCH.slug,
-        source: BREAKING_DISPATCH.source_note,
-      },
-    ];
+  if (tickerItems.length === 0) return null;
 
   return (
     <aside

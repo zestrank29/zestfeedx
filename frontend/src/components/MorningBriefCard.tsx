@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Compass, CheckCircle2 } from "lucide-react";
-import { MORNING_BRIEF } from "@/data/demoContent";
+import { MORNING_BRIEF } from "@/data/editorialWidgets";
 
 interface MorningBriefCardProps {
   currentLanguage?: "en" | "hi";

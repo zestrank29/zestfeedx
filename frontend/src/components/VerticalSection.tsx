@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Clock, ChevronRight } from "lucide-react";
-import { OriginalArticle, CuratedBrief } from "@/data/demoContent";
+import type { OriginalArticle, CuratedBrief } from "@/data/types";
 import { formatRelativeTimeIST } from "@/lib/utils";
 import ReaderCounter from "@/components/ReaderCounter";
 

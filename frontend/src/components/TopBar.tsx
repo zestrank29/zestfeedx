@@ -2,7 +2,12 @@
 
 import React, { useState, useEffect } from "react";
 import { Moon, Sun, Globe, TrendingUp, TrendingDown, CloudSun, MapPin, Building2, Radio } from "lucide-react";
-import { MARKET_TICKERS, CITY_METRICS, DIASPORA_TICKERS, DIASPORA_HUBS, MarketTicker } from "@/data/demoContent";
+import type { MarketTicker } from "@/data/types";
+
+const MARKET_TICKERS: MarketTicker[] = [];
+const CITY_METRICS: { city: string; aqi: number; aqi_label: string; aqi_color: string; temp: string }[] = [];
+const DIASPORA_TICKERS: MarketTicker[] = [];
+const DIASPORA_HUBS: { city: string; time_zone: string; temp: string; label: string }[] = [];
 
 interface TopBarProps {
   currentLanguage: "en" | "hi";

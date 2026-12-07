@@ -3,7 +3,7 @@
 import React, { useState, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import confetti from "canvas-confetti";
+
 import { Clock, Eye, Share2, Check, ShieldCheck, UserCheck, Flame, Zap, Sparkles, ArrowUpRight, Calendar } from "lucide-react";
 import { Article } from "@/types/news";
 
@@ -187,12 +187,6 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
     const shareUrl = `${window.location.origin}/article/${article.slug}/`;
     const shareText = `${displayTitle}\n\n${shareUrl}`;
 
-    confetti({
-      particleCount: 25,
-      spread: 60,
-      origin: { y: 0.8 },
-    });
-
     if (navigator.share) {
       navigator.share({
         title: displayTitle,
@@ -209,15 +203,6 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
   const handleReaction = (e: React.MouseEvent, type: "fire" | "shock" | "boost") => {
     e.stopPropagation();
     setReactions((prev) => ({ ...prev, [type]: prev[type] + 1 }));
-    confetti({
-      particleCount: 15,
-      spread: 45,
-      ticks: 150,
-      origin: {
-        x: e.clientX / window.innerWidth,
-        y: e.clientY / window.innerHeight,
-      },
-    });
   };
 
   return (

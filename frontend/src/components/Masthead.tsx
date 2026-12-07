@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
 import { Search, Bell, Menu, X, ArrowUpRight } from "lucide-react";
 
 export const CATEGORIES = [
@@ -150,10 +149,8 @@ export default function Masthead({
                     {title}
                   </Link>
                   {isSelected && (
-                    <motion.div
-                      layoutId="categoryActiveIndicator"
-                      className="absolute bottom-0 left-2 right-2 h-0.5 bg-[#FF5A1F]"
-                      transition={{ type: "spring", stiffness: 450, damping: 35 }}
+                    <div
+                      className="absolute bottom-0 left-2 right-2 h-0.5 bg-[#FF5A1F] transition-all"
                     />
                   )}
                 </li>

@@ -3,9 +3,8 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { Clock, User, ArrowUpRight, ChevronRight } from "lucide-react";
-import { OriginalArticle, CuratedBrief } from "@/data/demoContent";
+import type { OriginalArticle, CuratedBrief } from "@/data/types";
 import { formatRelativeTimeIST } from "@/lib/utils";
 import ReaderCounter from "@/components/ReaderCounter";
 

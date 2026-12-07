@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import confetti from "canvas-confetti";
+
 import {
   X,
   Volume2,
@@ -202,31 +202,15 @@ export default function ArticleModal({
       [emoji]: (prev[emoji] || 0) + 1,
     }));
     setUserReacted(emoji);
-
-    confetti({
-      particleCount: 30,
-      spread: 50,
-      origin: { y: 0.8 },
-    });
   };
 
   const handleWhatsAppShare = () => {
-    confetti({
-      particleCount: 30,
-      spread: 60,
-      origin: { y: 0.6 },
-    });
     const url = `${window.location.origin}/article/${article.slug}/`;
     const text = `*${displayTitle}*\n\nRead full report on ZestFeedX:\n${url}`;
     window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, "_blank");
   };
 
   const handleCopyLink = () => {
-    confetti({
-      particleCount: 25,
-      spread: 50,
-      origin: { y: 0.6 },
-    });
     const url = `${window.location.origin}/article/${article.slug}/`;
     navigator.clipboard.writeText(url);
     setCopied(true);

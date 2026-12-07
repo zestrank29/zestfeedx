@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { Suspense } from "react";
 import { HomePageContent } from "@/components/HomePageClient";
+import { getHomePageData } from "@/lib/homeData";
 
 export const metadata: Metadata = {
   title: {
@@ -43,9 +44,16 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
+  const data = getHomePageData("en");
   return (
     <Suspense fallback={<div className="min-h-screen bg-[#FAF8F4] dark:bg-[#080C16]" />}>
-      <HomePageContent initialLanguage="en" />
+      <HomePageContent
+        initialLanguage="en"
+        initialArticles={data.initialArticles}
+        initialCuratedReads={data.curatedReads}
+        initialCuratedBriefs={data.curatedBriefs}
+        breakingItems={data.breakingItems}
+      />
     </Suspense>
   );
 }

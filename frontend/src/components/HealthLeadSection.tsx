@@ -15,7 +15,7 @@ import {
   FileText,
   Sparkles,
 } from "lucide-react";
-import { OriginalArticle } from "@/data/demoContent";
+import type { OriginalArticle } from "@/data/types";
 import { formatRelativeTimeIST } from "@/lib/utils";
 
 interface HealthLeadSectionProps {
