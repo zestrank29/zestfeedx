@@ -49,7 +49,7 @@ export default function AdSlot({ format, className = "", slotId = "default" }: A
         className={`my-6 mx-auto flex flex-col items-center justify-center ${config.widthClass} ${className}`}
         data-ad-slot={slotId}
       >
-        <span className="text-[9px] uppercase tracking-widest font-mono text-slate-400 mb-1">
+        <span className="text-xs uppercase tracking-widest font-mono text-slate-400 mb-1">
           Advertisement
         </span>
         <ins
@@ -75,17 +75,17 @@ export default function AdSlot({ format, className = "", slotId = "default" }: A
       >
         <div className="max-w-xl">
           <div className="flex items-center gap-2 mb-1.5">
-            <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold uppercase tracking-wider bg-red-100 text-red-800 dark:bg-red-950/70 dark:text-red-300">
+            <span className="px-2 py-0.5 rounded text-xs font-mono font-bold uppercase tracking-wider bg-red-100 text-red-800 dark:bg-red-950/70 dark:text-red-300">
               Executive Briefing
             </span>
-            <span className="text-[11px] font-mono text-slate-500">
+            <span className="text-xs font-mono text-slate-500">
               ZestFeedX Intelligence Wire
             </span>
           </div>
           <p className="text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 mb-1">
             Independent, fact-checked dispatches covering Indian macro policy, capital markets, and civilizational heritage.
           </p>
-          <p className="text-[11px] text-slate-500 dark:text-slate-400">
+          <p className="text-xs text-slate-500 dark:text-slate-400">
             Read by over 250,000 leaders, analysts, and global diaspora readers daily.
           </p>
         </div>

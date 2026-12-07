@@ -3,39 +3,24 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { BREAKING_DISPATCH } from "@/data/demoContent";
-import { SEED_ARTICLES } from "@/data/seedArticles";
+
+export interface BreakingItem {
+  headline: string;
+  headline_hi?: string;
+  slug: string;
+  source: string;
+}
 
 interface BreakingStripProps {
   currentLanguage: "en" | "hi";
+  items?: BreakingItem[];
 }
 
-export default function BreakingStrip({ currentLanguage }: BreakingStripProps) {
+export default function BreakingStrip({ currentLanguage, items = [] }: BreakingStripProps) {
   const isHindi = currentLanguage === "hi";
+  const tickerItems = items;
 
-  // Filter breaking dispatches strictly by current language: pure English or pure Hindi
-  const filteredSeeds = React.useMemo(() => {
-    return (SEED_ARTICLES || []).filter((art) => {
-      const isArtHindi = art.language === "hi" || /[\u0900-\u097F]/.test(art.title || "");
-      return isHindi ? isArtHindi : !isArtHindi;
-    });
-  }, [isHindi]);
-
-  const tickerItems = (filteredSeeds.length > 0)
-    ? filteredSeeds.slice(0, 5).map((art) => ({
-      headline: isHindi ? (art.title_hi || art.title) : (art.title_en || art.title),
-      headline_hi: art.title_hi || art.title,
-      slug: art.slug,
-      source: art.source_name || "Bureau Wire",
-    }))
-    : [
-      {
-        headline: isHindi ? BREAKING_DISPATCH.headline_hi : BREAKING_DISPATCH.headline,
-        headline_hi: BREAKING_DISPATCH.headline_hi,
-        slug: BREAKING_DISPATCH.slug,
-        source: BREAKING_DISPATCH.source_note,
-      },
-    ];
+  if (tickerItems.length === 0) return null;
 
   return (
     <aside
@@ -44,7 +29,7 @@ export default function BreakingStrip({ currentLanguage }: BreakingStripProps) {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-3">
         {/* Pulsing Breaking Badge */}
-        <div className="shrink-0 flex items-center gap-1.5 bg-[#D7263D] text-white px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest shadow-xs">
+        <div className="shrink-0 flex items-center gap-1.5 bg-[#D7263D] text-white px-2.5 py-0.5 rounded text-xs font-bold uppercase tracking-widest shadow-xs">
           <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping" />
           <span>{isHindi ? "ताज़ा ख़बर" : "Breaking"}</span>
         </div>
@@ -63,7 +48,7 @@ export default function BreakingStrip({ currentLanguage }: BreakingStripProps) {
                     <span className={`font-semibold underline-offset-4 group-hover:underline ${isHindi ? "font-hindi text-sm" : ""}`}>
                       {activeHeadline}
                     </span>
-                    <span className="text-[10px] text-[#525866] dark:text-[#94A3B8] font-mono">
+                    <span className="text-xs text-[#525866] dark:text-[#94A3B8] font-mono">
                       [{item.source}]
                     </span>
                     <ArrowRight className="w-3 h-3 text-[#FF5A1F] group-hover:translate-x-0.5 transition-transform" />

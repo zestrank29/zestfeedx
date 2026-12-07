@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
+import { isAdminAuthorized, unauthorizedAdminResponse } from "@/lib/adminAuth";
 
 export const dynamic = "force-dynamic";
 
@@ -89,6 +90,7 @@ function replaceFieldInBlock(block: string, field: string, newVal: string): stri
 }
 
 export async function GET(req: NextRequest) {
+  if (!isAdminAuthorized(req)) return unauthorizedAdminResponse();
   try {
     if (!fs.existsSync(SEED_FILE)) {
       return NextResponse.json({ articles: [], total: 0 });
@@ -127,6 +129,7 @@ export async function GET(req: NextRequest) {
 }
 
 export async function PATCH(req: NextRequest) {
+  if (!isAdminAuthorized(req)) return unauthorizedAdminResponse();
   try {
     const body = await req.json();
     const id = Number(body.id);
@@ -180,6 +183,7 @@ export async function PATCH(req: NextRequest) {
 }
 
 export async function DELETE(req: NextRequest) {
+  if (!isAdminAuthorized(req)) return unauthorizedAdminResponse();
   try {
     const body = await req.json();
     const ids: number[] = Array.isArray(body.ids)

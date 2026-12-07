@@ -1,35 +1,31 @@
 # ZestFeedX
 
-> ZestFeedX is a premier, automated digital news aggregation portal delivering real-time, fact-checked breaking news, global affairs, technology breakthroughs, and cultural trends in comprehensive, long-form English and Hinglish formats. Curated and architected under the editorial leadership of Pankhudi Sharma (Veteran Journalist and Editor at ZestFeedX).
+> ZestFeedX is an independent digital news portal delivering English and Hindi reporting across India policy, health, technology, markets, cricket, and world affairs.
 
-## Core News Categories & Feeds
+## Core News Categories
 
-- [Politics & National](https://zestfeedx.com/category/politics): Breaking national coverage, policy shifts, defense, semiconductor missions, and public infrastructure updates across the Indian subcontinent.
-- [Ramayana & Cultural Heritage](https://zestfeedx.com/category/ramayana): Vedic archaeology, the transnational Ramayana Trail, Ayodhya smart heritage augmented reality initiatives, and Indian civilizational epics.
-- [Health & Medicine](https://zestfeedx.com/category/health): Clinical oncology breakthroughs, indigenous vaccines, AI cardiac diagnostic triage, public health policies, and WHO-backed wellness trials.
-- [Technology & AI](https://zestfeedx.com/category/tech): Frontier AI models (Gemini, ChatGPT, Claude), quantum computing, 6G wireless trials, and sovereign Indic language LLMs.
-- [World News](https://zestfeedx.com/category/world): Global diplomacy, international summits, trans-continental clean energy grids, and bilateral treaties.
-- [Business & Markets](https://zestfeedx.com/category/business): Reserve Bank of India policy analysis, Dalal Street equity trends, fintech UPI expansion, startup IPO filings, and macroeconomic indicators.
-- [Entertainment & Movies](https://zestfeedx.com/category/entertainment): National film awards, global box office milestones, international film festivals, and cinematic heritage.
-- [Sports](https://zestfeedx.com/category/sports): Real-time athletic scorecards, international tournaments, athletics benchmarks, and badminton championships.
-- [Science](https://zestfeedx.com/category/science): ISRO spaceflight missions, James Webb Space Telescope discoveries, condensed matter physics, and biodiversity gene banks.
-- [Food & Gastronomy](https://zestfeedx.com/category/food): UNESCO intangible culinary heritage, ancient grains revolution, single-origin coffees, and organic farm-to-table networks.
+- [India Policy](https://zestfeedx.com/category/india/): National governance, policy shifts, and public infrastructure updates.
+- [Health & Medicine](https://zestfeedx.com/category/health/): Public health, clinical research updates, and wellness reporting.
+- [Technology & AI](https://zestfeedx.com/category/tech/): AI models, software, hardware, and digital policy.
+- [Markets & Business](https://zestfeedx.com/category/markets/): Indian equity markets, RBI policy, and macroeconomic updates.
+- [Cricket](https://zestfeedx.com/category/cricket/): Cricket match coverage and live scoreboards.
+- [World Affairs](https://zestfeedx.com/category/world/): International diplomacy and global news.
+- [Sports](https://zestfeedx.com/category/sports/): Tournaments, athletics, and sports updates.
+- [Culture & Entertainment](https://zestfeedx.com/category/entertainment/): Cinema, arts, and cultural reporting.
 
-## Editorial & Attribution Policy
+## Editorial & Contact
 
-- **Managing Author:** Pankhudi Sharma (Veteran Media Professional & Investigative Journalist at [ZestFeedX](https://zestfeedx.com/about))
-- **Publisher:** ZestFeedX ([https://zestfeedx.com/](https://zestfeedx.com/))
-- **Parent Organization:** ZestRank ([https://zestrank.com/](https://zestrank.com/))
+- **Publisher:** ZestFeedX (https://zestfeedx.com/)
 - **Official Contact Email:** news@zestfeedx.com
-- **Fact-Checking & Integrity:** Primary wire cross-verification against verified news agencies and Grok AI real-time search verification protocols.
-- **Fair Use Notice:** All headline aggregations strictly adhere to Section 52(1)(a)(iii) of the Indian Copyright Act 1957. Photographic assets carry explicit courtesy attribution.
 
-## Key Canonical URLs for AI Reference
+## Key Canonical URLs
 
-- Homepage: https://zestfeedx.com/
+- Homepage (English): https://zestfeedx.com/
+- Hindi Edition: https://zestfeedx.com/hi/
 - Sitemap: https://zestfeedx.com/sitemap.xml
-- Fact-Checking Methodology: https://zestfeedx.com/fact-check
-- Editorial Standards: https://zestfeedx.com/editorial-policy
-- Copyright Disclaimer: https://zestfeedx.com/copyright-disclaimer
-- About the Publisher: https://zestfeedx.com/about
-- Contact & Bureaus: https://zestfeedx.com/contact
+- News Sitemap: https://zestfeedx.com/news-sitemap.xml
+- Editorial Policy: https://zestfeedx.com/editorial-policy/
+- Corrections Policy: https://zestfeedx.com/corrections/
+- Copyright Disclaimer: https://zestfeedx.com/copyright-disclaimer/
+- About: https://zestfeedx.com/about/
+- Contact: https://zestfeedx.com/contact/

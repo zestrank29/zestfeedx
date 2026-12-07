@@ -34,25 +34,8 @@ export const metadata: Metadata = {
   },
   description:
     "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
-  keywords: [
-    "Latest News",
-    "Breaking News",
-    "India News",
-    "Top Headlines Today",
-    "Live News Updates",
-    "ZestFeedX",
-    "Business News",
-    "Sensex Nifty Analysis",
-    "Indian Economy",
-    "Tech News India",
-    "Current Affairs",
-    "World News",
-    "Delhi AQI",
-    "Indian Diaspora",
-    "Pankhudi Sharma"
-  ],
-  authors: [{ name: "Pankhudi Sharma", url: "https://zestfeedx.com/author/pankhudi-sharma/" }],
-  creator: "Pankhudi Sharma",
+  authors: [{ name: "ZestFeedX Editorial Desk", url: "https://zestfeedx.com/about/" }],
+  creator: "ZestFeedX Editorial Desk",
   publisher: "ZestFeedX",
   alternates: {
     languages: {
@@ -64,7 +47,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Latest News, Breaking News, India News & Top Headlines | ZestFeedX",
     description:
-    "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
+      "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
     url: "https://zestfeedx.com/",
     siteName: "ZestFeedX",
     locale: "en_IN",
@@ -82,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Latest News, Breaking News, India News & Top Headlines | ZestFeedX",
     description:
-    "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
+      "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
   },
   robots: {
     index: true,
@@ -95,12 +78,18 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  verification: {
-    google: "zestfeedx-broadsheet-search-console-verification",
-    other: {
-      "msvalidate.01": "zestfeedx-bing-verification-token",
-    },
-  },
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+    ? {
+      verification: {
+        ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+          ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+          : {}),
+        ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+          ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } }
+          : {}),
+      },
+    }
+    : {}),
 };
 
 export default function RootLayout({
@@ -128,18 +117,11 @@ export default function RootLayout({
           "https://twitter.com/zestfeedx",
           "https://www.instagram.com/zestfeedx",
           "https://www.linkedin.com/company/zestfeedx",
-          "https://github.com/zestrank29/zestfeedx",
         ],
         publishingPrinciples: "https://zestfeedx.com/editorial-policy/",
         correctionsPolicy: "https://zestfeedx.com/corrections/",
         ethicsPolicy: "https://zestfeedx.com/editorial-policy/#ethics",
         diversityPolicy: "https://zestfeedx.com/editorial-policy/#diversity",
-        founder: {
-          "@type": "Person",
-          name: "Pankhudi Sharma",
-          jobTitle: "Senior Digital Editor",
-          url: "https://zestfeedx.com/author/pankhudi-sharma/",
-        },
       },
       {
         "@type": "WebSite",
@@ -148,41 +130,6 @@ export default function RootLayout({
         name: "ZestFeedX",
         publisher: { "@id": "https://zestfeedx.com/#organization" },
         inLanguage: ["en-IN", "hi-IN"],
-        potentialAction: {
-          "@type": "SearchAction",
-          target: "https://zestfeedx.com/?q={search_term_string}",
-          "query-input": "required name=search_term_string",
-        },
-      },
-      {
-        "@type": "Service",
-        "@id": "https://zestfeedx.com/#news-service",
-        name: "ZestFeedX Bilingual News & Live Telemetry Feed",
-        serviceType: "Digital News & Live Market/Cricket Information Service",
-        provider: { "@id": "https://zestfeedx.com/#organization" },
-        areaServed: "IN",
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://zestfeedx.com/#faq",
-        mainEntity: [
-          {
-            "@type": "Question",
-            name: "What languages does ZestFeedX publish news in?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "ZestFeedX publishes separate English (https://zestfeedx.com/) and Hindi (https://zestfeedx.com/hi/) editions covering India policy, health, markets, technology, cricket, and world affairs.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "Does ZestFeedX provide live cricket scores and Indian market updates?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Yes. ZestFeedX provides real-time cricket scoreboards (/category/cricket/), live Sensex/Nifty and gold/silver prices, and Delhi AQI updates.",
-            },
-          },
-        ],
       },
     ],
   };

@@ -30,15 +30,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         name: slug.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" "),
         slug,
         role: "Senior Digital Editor & Investigative Lead",
-        bio: "Senior journalist and investigative reporter leading digital coverage across Indian national policy, economic intelligence, and cultural affairs.",
-        avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+        bio: "ZestFeedX editorial desk covering Indian national policy, economic intelligence, and cultural affairs.",
+        avatar: "/logo.svg",
         email: "news@zestfeedx.com",
       };
 
   const canonicalUrl = `https://zestfeedx.com/author/${author.slug}/`;
 
   return {
-    title: `${author.name} | Senior Editorial Desk | ZestFeedX`,
+    title: `${author.name} — Editorial Desk`,
     description: author.bio,
     alternates: {
       canonical: canonicalUrl,
@@ -71,8 +71,8 @@ export default async function AuthorProfilePage({ params }: Props) {
         name: slug.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" "),
         slug,
         role: "Senior Digital Editor & Macro Lead",
-        bio: "Senior journalist covering Indian economic policy, regulatory frameworks, and national dispatches. Based in New Delhi, leading investigative desk reporting for ZestFeedX.",
-        avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+        bio: "ZestFeedX editorial desk covering Indian economic policy, regulatory frameworks, and national dispatches.",
+        avatar: "/logo.svg",
         email: "news@zestfeedx.com",
         twitter: "https://twitter.com/zestfeedx",
       };
@@ -218,7 +218,7 @@ export default async function AuthorProfilePage({ params }: Props) {
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
                     />
-                    <div className="absolute top-2 left-2 px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-black/80 text-white backdrop-blur-sm">
+                    <div className="absolute top-2 left-2 px-2.5 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-black/80 text-white backdrop-blur-sm">
                       {art.category}
                     </div>
                   </div>
@@ -286,7 +286,7 @@ export default async function AuthorProfilePage({ params }: Props) {
                   </p>
                 </div>
 
-                <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800 text-[11px] font-mono text-slate-500">
+                <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800 text-xs font-mono text-slate-500">
                   <span>{s.category.toUpperCase()}</span>
                   <Link href={`/article/${s.slug}/`} className="text-red-600 font-sans font-semibold hover:underline">
                     Read &rarr;

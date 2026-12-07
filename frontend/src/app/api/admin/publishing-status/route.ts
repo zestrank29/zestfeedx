@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
+import { isAdminAuthorized, unauthorizedAdminResponse } from "@/lib/adminAuth";
 import defaultCalendar from "@/data/editorial_calendar.json";
 import defaultCricketTelemetry from "@/data/cricket_telemetry.json";
 import defaultSourceRegistry from "@/data/source_registry.json";
@@ -14,6 +15,7 @@ const CALENDAR_FILE = path.join(process.cwd(), "src/data/editorial_calendar.json
 const CRICKET_FILE = path.join(process.cwd(), "src/data/cricket_telemetry.json");
 
 export async function GET(req: NextRequest) {
+  if (!isAdminAuthorized(req)) return unauthorizedAdminResponse();
   try {
     let statusData = {
       last_run_at: new Date().toISOString(),

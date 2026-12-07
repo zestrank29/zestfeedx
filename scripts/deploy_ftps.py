@@ -5,12 +5,12 @@ import ftplib
 import time
 
 def deploy():
-    server = os.environ.get("HOSTINGER_FTP_SERVER") or os.environ.get("FTP_SERVER") or "ftp.zestfeedx.com"
-    username = os.environ.get("HOSTINGER_FTP_USERNAME") or os.environ.get("FTP_USERNAME") or "u340027669"
+    server = os.environ.get("HOSTINGER_FTP_SERVER") or os.environ.get("FTP_SERVER") or ""
+    username = os.environ.get("HOSTINGER_FTP_USERNAME") or os.environ.get("FTP_USERNAME") or ""
     password = os.environ.get("HOSTINGER_FTP_PASSWORD") or os.environ.get("FTP_PASSWORD") or ""
 
-    if not password:
-        print("💡 HOSTINGER_FTP_PASSWORD is not set in environment. Skipping cloud FTPS.")
+    if not server or not username or not password:
+        print("💡 HOSTINGER_FTP_SERVER / HOSTINGER_FTP_USERNAME / HOSTINGER_FTP_PASSWORD not set. Skipping cloud FTPS.")
         return 0
 
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -22,10 +22,10 @@ def deploy():
 
     print(f"🚀 Connecting to Hostinger FTPS: {server} as {username}...")
 
-    # Relax SSL certificate verification to handle Hostinger's shared SSL cert (*.hostinger.com)
+    # Verify TLS certificate strictly using default CA store
     ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode = ssl.CERT_NONE
+    ctx.check_hostname = True
+    ctx.verify_mode = ssl.CERT_REQUIRED
 
     try:
         ftp = ftplib.FTP_TLS(context=ctx, timeout=30)

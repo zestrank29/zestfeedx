@@ -26,7 +26,7 @@ export default function Footer() {
             <p className="text-xs leading-relaxed max-w-sm">
               An independent, original-first digital broadsheet delivering verified investigative journalism, macroeconomics, tech policy, and cultural intelligence for India and the global diaspora.
             </p>
-            <div className="text-[11px] space-y-1 pt-1 font-mono">
+            <div className="text-xs space-y-1 pt-1 font-mono">
               <p className="flex items-center gap-1.5 text-[#0B1020] dark:text-[#F1F5F9]">
                 <MapPin className="w-3.5 h-3.5 text-[#FF5A1F]" />
                 <span>Editorial Bureau: Connaught Place, New Delhi 110001, India</span>
@@ -132,9 +132,9 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar: Copyright & Back to Top */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] gap-3">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs gap-3">
           <p>
-            © {new Date().getFullYear()} ZestFeedX Media Group. All rights reserved. Registered under the Press and Registration of Periodicals Act.
+            © {new Date().getFullYear()} ZestFeedX. All rights reserved.
           </p>
           <button
             onClick={scrollToTop}

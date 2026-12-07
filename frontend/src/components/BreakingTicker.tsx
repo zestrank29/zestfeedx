@@ -70,10 +70,10 @@ export default function BreakingTicker({
             {/* News Title & Category */}
             <div className="flex flex-col justify-center min-w-0 pr-1">
               <div className="flex items-center gap-2">
-                <span className="text-[9px] font-black uppercase tracking-wider text-red-700 dark:text-rose-300 bg-red-50 dark:bg-rose-950/80 px-1.5 py-0.2 rounded border border-red-200 dark:border-rose-800/60 shadow-xs">
+                <span className="text-xs font-black uppercase tracking-wider text-red-700 dark:text-rose-300 bg-red-50 dark:bg-rose-950/80 px-1.5 py-0.2 rounded border border-red-200 dark:border-rose-800/60 shadow-xs">
                   {art.category}
                 </span>
-                <span className="text-[10px] text-slate-500 dark:text-cyan-400 font-mono">
+                <span className="text-xs text-slate-500 dark:text-cyan-400 font-mono">
                   {art.read_time || "4 min"}
                 </span>
               </div>

@@ -15,7 +15,7 @@ import {
   FileText,
   Sparkles,
 } from "lucide-react";
-import { OriginalArticle } from "@/data/demoContent";
+import type { OriginalArticle } from "@/data/types";
 import { formatRelativeTimeIST } from "@/lib/utils";
 
 interface HealthLeadSectionProps {
@@ -121,11 +121,11 @@ export default function HealthLeadSection({
                   className="object-cover group-hover:scale-[1.02] transition-transform duration-500 ease-out"
                 />
                 <div className="absolute top-3 left-3 flex flex-wrap gap-2">
-                  <span className="bg-[#0E7C86] text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded shadow-xs">
+                  <span className="bg-[#0E7C86] text-white text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded shadow-xs">
                     Lead Health Investigation
                   </span>
                   {leadHealth.medical_reviewed && (
-                    <span className="bg-emerald-600/95 backdrop-blur-xs text-white text-[10px] font-bold px-2 py-1 rounded shadow-xs flex items-center gap-1">
+                    <span className="bg-emerald-600/95 backdrop-blur-xs text-white text-xs font-bold px-2 py-1 rounded shadow-xs flex items-center gap-1">
                       <ShieldCheck className="w-3 h-3" />
                       Clinically Reviewed
                     </span>
@@ -134,7 +134,7 @@ export default function HealthLeadSection({
               </Link>
 
               <div className="p-6">
-                <div className="flex items-center gap-2 text-[11px] text-[#525866] dark:text-[#94A3B8] mb-2 font-mono">
+                <div className="flex items-center gap-2 text-xs text-[#525866] dark:text-[#94A3B8] mb-2 font-mono">
                   <Clock className="w-3.5 h-3.5" />
                   <span>{formatRelativeTimeIST(leadHealth.published_at)}</span>
                   <span>•</span>
@@ -211,7 +211,7 @@ export default function HealthLeadSection({
                 </Link>
 
                 <div className="flex-1 min-w-0">
-                  <div className="flex items-center gap-2 text-[10px] text-[#525866] dark:text-[#94A3B8] mb-1 font-mono">
+                  <div className="flex items-center gap-2 text-xs text-[#525866] dark:text-[#94A3B8] mb-1 font-mono">
                     <span>{formatRelativeTimeIST(item.published_at)}</span>
                     {item.medical_reviewed && (
                       <span className="text-emerald-600 font-bold flex items-center gap-0.5">
@@ -227,7 +227,7 @@ export default function HealthLeadSection({
                     </h5>
                   </Link>
 
-                  <p className="text-[11px] text-[#525866] dark:text-[#94A3B8] mt-1 line-clamp-2 leading-relaxed">
+                  <p className="text-xs text-[#525866] dark:text-[#94A3B8] mt-1 line-clamp-2 leading-relaxed">
                     {isHindi && item.deck_hi ? item.deck_hi : item.deck}
                   </p>
                 </div>
@@ -244,14 +244,14 @@ export default function HealthLeadSection({
                   <h6 className="text-xs font-bold text-[#0B1020] dark:text-white">
                     Live Delhi NCR AQI Tracker
                   </h6>
-                  <p className="text-[10px] text-[#525866] dark:text-[#94A3B8]">
+                  <p className="text-xs text-[#525866] dark:text-[#94A3B8]">
                     Real-time CPCB telemetry across Anand Vihar, IGI & NCR
                   </p>
                 </div>
               </div>
               <Link
                 href="/topic/delhi-aqi/"
-                className="px-3 py-1.5 rounded-lg bg-[#0E7C86] text-white text-[11px] font-bold hover:bg-[#0E7C86]/90 transition-colors shadow-2xs"
+                className="px-3 py-1.5 rounded-lg bg-[#0E7C86] text-white text-xs font-bold hover:bg-[#0E7C86]/90 transition-colors shadow-2xs"
               >
                 View AQI
               </Link>

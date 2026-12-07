@@ -130,14 +130,8 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-6 not-prose">
               {/* Pankhudi */}
               <div className="p-6 bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-xl flex gap-5">
-                <div className="relative w-20 h-20 rounded-full overflow-hidden shrink-0 border border-[#DDD7CD] dark:border-[#334155]">
-                  <Image
-                    src={pankhudi.avatar}
-                    alt={pankhudi.name}
-                    fill
-                    sizes="80px"
-                    className="object-cover"
-                  />
+                <div className="w-16 h-16 rounded-full shrink-0 border border-[#DDD7CD] dark:border-[#334155] bg-[#0B1020] text-white flex items-center justify-center font-display font-bold text-lg">
+                  PS
                 </div>
                 <div>
                   <h3 className="font-display text-lg font-bold text-[#0B1020] dark:text-[#F1F5F9]">
@@ -147,20 +141,14 @@ export default function AboutPage() {
                   <p className="text-xs text-[#525866] dark:text-[#94A3B8] mt-2 line-clamp-3">
                     {pankhudi.bio}
                   </p>
-                  <p className="text-[10px] text-[#94A3B8] font-mono mt-2">{pankhudi.email}</p>
+                  <p className="text-xs text-[#94A3B8] font-mono mt-2">{pankhudi.email}</p>
                 </div>
               </div>
 
               {/* Rohan */}
               <div className="p-6 bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-xl flex gap-5">
-                <div className="relative w-20 h-20 rounded-full overflow-hidden shrink-0 border border-[#DDD7CD] dark:border-[#334155]">
-                  <Image
-                    src={rohan.avatar}
-                    alt={rohan.name}
-                    fill
-                    sizes="80px"
-                    className="object-cover"
-                  />
+                <div className="w-16 h-16 rounded-full shrink-0 border border-[#DDD7CD] dark:border-[#334155] bg-[#0E7C86] text-white flex items-center justify-center font-display font-bold text-lg">
+                  RS
                 </div>
                 <div>
                   <h3 className="font-display text-lg font-bold text-[#0B1020] dark:text-[#F1F5F9]">
@@ -170,7 +158,7 @@ export default function AboutPage() {
                   <p className="text-xs text-[#525866] dark:text-[#94A3B8] mt-2 line-clamp-3">
                     {rohan.bio}
                   </p>
-                  <p className="text-[10px] text-[#94A3B8] font-mono mt-2">{rohan.email}</p>
+                  <p className="text-xs text-[#94A3B8] font-mono mt-2">{rohan.email}</p>
                 </div>
               </div>
             </div>

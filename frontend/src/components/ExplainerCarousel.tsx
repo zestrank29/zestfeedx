@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { HelpCircle, ArrowRight, Lightbulb } from "lucide-react";
-import { EXPLAINER_STORIES } from "@/data/demoContent";
+import { EXPLAINER_STORIES } from "@/data/editorialWidgets";
 
 interface ExplainerCarouselProps {
   currentLanguage?: "en" | "hi";
@@ -47,10 +47,10 @@ export default function ExplainerCarousel({ currentLanguage = "en" }: ExplainerC
             >
               <div>
                 <div className="flex items-center justify-between mb-2">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF5A1F] bg-[#FF5A1F]/10 px-2 py-0.5 rounded">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#FF5A1F] bg-[#FF5A1F]/10 px-2 py-0.5 rounded">
                     {item.badge}
                   </span>
-                  <span className="text-[10px] text-[#94A3B8] font-mono">
+                  <span className="text-xs text-[#94A3B8] font-mono">
                     {item.read_time.replace("min read", isHindi ? "मिनट" : "min read")}
                   </span>
                 </div>
@@ -66,7 +66,7 @@ export default function ExplainerCarousel({ currentLanguage = "en" }: ExplainerC
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-[#F0ECE1] dark:border-[#1E293B] mt-4 flex items-center justify-between text-[11px]">
+              <div className="pt-4 border-t border-[#F0ECE1] dark:border-[#1E293B] mt-4 flex items-center justify-between text-xs">
                 <span className="text-[#94A3B8]">{item.date}</span>
                 <Link
                   href={`/article/${item.slug}/`}

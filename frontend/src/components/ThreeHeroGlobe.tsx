@@ -361,7 +361,7 @@ export default function ThreeHeroGlobe({
       <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-96 h-96 bg-rose-500/10 rounded-full blur-3xl pointer-events-none" />
 
       {/* 3D Drag Tip Badge */}
-      <div className="absolute top-4 right-4 z-20 hidden sm:flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 backdrop-blur-md border border-cyan-500/40 text-[11px] text-cyan-300 shadow-md">
+      <div className="absolute top-4 right-4 z-20 hidden sm:flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/80 backdrop-blur-md border border-cyan-500/40 text-xs text-cyan-300 shadow-md">
         <Globe2 className="w-3.5 h-3.5 text-cyan-400 animate-spin" />
         <span>3D Interactive Sphere • Drag to Spin</span>
       </div>
@@ -382,7 +382,7 @@ export default function ThreeHeroGlobe({
 
           <div className="hidden md:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-xs font-medium backdrop-blur-md">
             <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-            <span>Grok AI Fact-Checked</span>
+            <span>Editorial Desk</span>
           </div>
         </div>
 

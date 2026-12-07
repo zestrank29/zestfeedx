@@ -3,7 +3,6 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { motion, AnimatePresence } from "framer-motion";
 import {
   Search,
   Menu,
@@ -18,13 +17,12 @@ import {
   Sparkles,
   Layers,
 } from "lucide-react";
-import {
-  MARKET_TICKERS,
-  CITY_METRICS,
-  DIASPORA_TICKERS,
-  DIASPORA_HUBS,
-  MarketTicker,
-} from "@/data/demoContent";
+import type { MarketTicker } from "@/data/types";
+
+const MARKET_TICKERS: MarketTicker[] = [];
+const CITY_METRICS: { city: string; aqi: number; aqi_label: string; aqi_color: string; temp: string }[] = [];
+const DIASPORA_TICKERS: MarketTicker[] = [];
+const DIASPORA_HUBS: { city: string; time_zone: string; temp: string; label: string }[] = [];
 
 export const CATEGORIES = [
   { id: "all", label: "Front Page", label_hi: "मुख्य पृष्ठ", href: "/", icon: "📰" },
@@ -189,6 +187,7 @@ export default function GlobalHeader() {
   const activeCityList = currentEdition === "world" ? DIASPORA_HUBS : CITY_METRICS;
 
   useEffect(() => {
+    if (activeCityList.length === 0) return;
     const timer = setInterval(() => {
       setActiveCityIdx((prev) => (prev + 1) % activeCityList.length);
     }, 5000);
@@ -196,8 +195,8 @@ export default function GlobalHeader() {
   }, [activeCityList.length]);
 
   const activeTickers = currentEdition === "world" ? DIASPORA_TICKERS : liveMarketTickers;
-  const currentCity = CITY_METRICS[activeCityIdx % CITY_METRICS.length];
-  const currentDiasporaHub = DIASPORA_HUBS[activeCityIdx % DIASPORA_HUBS.length];
+  const currentCity = CITY_METRICS.length > 0 ? CITY_METRICS[activeCityIdx % CITY_METRICS.length] : null;
+  const currentDiasporaHub = DIASPORA_HUBS.length > 0 ? DIASPORA_HUBS[activeCityIdx % DIASPORA_HUBS.length] : null;
 
   const todayIST = new Intl.DateTimeFormat("en-IN", {
     timeZone: "Asia/Kolkata",
@@ -210,7 +209,7 @@ export default function GlobalHeader() {
   return (
     <header className="w-full bg-[#FAF8F4] dark:bg-[#080C16] border-b border-[#E8E4DC] dark:border-[#1E293B] transition-colors relative z-40">
       {/* 1. Slim Top Bar */}
-      <div className="w-full bg-[#FAF8F4] dark:bg-[#080C16] border-b border-[#E8E4DC] dark:border-[#1E293B] text-[11px] font-medium tracking-tight text-[#525866] dark:text-[#94A3B8]">
+      <div className="w-full bg-[#FAF8F4] dark:bg-[#080C16] border-b border-[#E8E4DC] dark:border-[#1E293B] text-xs font-medium tracking-tight text-[#525866] dark:text-[#94A3B8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2">
           {/* Left: Edition & Language & Weather/AQI */}
           <div className="flex items-center gap-3 sm:gap-4 overflow-x-auto py-0.5 scrollbar-none">
@@ -218,7 +217,7 @@ export default function GlobalHeader() {
             <div className="flex items-center bg-[#ECE7DE] dark:bg-[#0F172A] rounded p-0.5 border border-[#DDD7CD] dark:border-[#1E293B]">
               <button
                 onClick={() => setCurrentEdition("india")}
-                className={`px-2 py-0.5 rounded text-[10px] font-semibold transition-all ${currentEdition === "india"
+                className={`px-2 py-0.5 rounded text-xs font-semibold transition-all ${currentEdition === "india"
                     ? "bg-[#FFFFFF] dark:bg-[#1E293B] text-[#0B1020] dark:text-[#F1F5F9] shadow-xs"
                     : "text-[#525866] dark:text-[#94A3B8] hover:text-[#0B1020] dark:hover:text-[#FFFFFF]"
                   }`}
@@ -227,7 +226,7 @@ export default function GlobalHeader() {
               </button>
               <button
                 onClick={() => setCurrentEdition("world")}
-                className={`px-2 py-0.5 rounded text-[10px] font-semibold transition-all ${currentEdition === "world"
+                className={`px-2 py-0.5 rounded text-xs font-semibold transition-all ${currentEdition === "world"
                     ? "bg-[#FFFFFF] dark:bg-[#1E293B] text-[#0B1020] dark:text-[#F1F5F9] shadow-xs"
                     : "text-[#525866] dark:text-[#94A3B8] hover:text-[#0B1020] dark:hover:text-[#FFFFFF]"
                   }`}
@@ -261,27 +260,29 @@ export default function GlobalHeader() {
             </div>
 
             {/* Weather / AQI Chip */}
-            <div className="hidden lg:flex items-center gap-1.5 pl-3 border-l border-[#E8E4DC] dark:border-[#1E293B]">
-              <span className="text-[#0B1020] dark:text-[#F1F5F9] font-semibold">
-                {currentEdition === "world" ? currentDiasporaHub.city : currentCity.city}
-              </span>
-              <span>•</span>
-              <span className="text-[#0E7C86] font-semibold">
-                {currentEdition === "world" ? currentDiasporaHub.temp : currentCity.temp}
-              </span>
-              {currentEdition === "india" && (
-                <>
-                  <span>•</span>
-                  <span className="text-[#525866] dark:text-[#94A3B8]">AQI:</span>
-                  <span
-                    className="font-mono font-bold px-1 py-0.2 rounded text-[10px] text-white"
-                    style={{ backgroundColor: currentCity.aqi_color }}
-                  >
-                    {currentCity.aqi}
-                  </span>
-                </>
-              )}
-            </div>
+            {(currentEdition === "world" ? currentDiasporaHub : currentCity) && (
+              <div className="hidden lg:flex items-center gap-1.5 pl-3 border-l border-[#E8E4DC] dark:border-[#1E293B]">
+                <span className="text-[#0B1020] dark:text-[#F1F5F9] font-semibold">
+                  {currentEdition === "world" ? currentDiasporaHub?.city : currentCity?.city}
+                </span>
+                <span>•</span>
+                <span className="text-[#0E7C86] font-semibold">
+                  {currentEdition === "world" ? currentDiasporaHub?.temp : currentCity?.temp}
+                </span>
+                {currentEdition === "india" && currentCity && (
+                  <>
+                    <span>•</span>
+                    <span className="text-[#525866] dark:text-[#94A3B8]">AQI:</span>
+                    <span
+                      className="font-mono font-bold px-1 py-0.2 rounded text-xs text-white"
+                      style={{ backgroundColor: currentCity.aqi_color }}
+                    >
+                      {currentCity.aqi}
+                    </span>
+                  </>
+                )}
+              </div>
+            )}
           </div>
 
           {/* Right: Real-time Live Financial Tickers & Dark Mode */}
@@ -290,7 +291,7 @@ export default function GlobalHeader() {
               {/* Pulsing Live Badge for Markets */}
               <div className="flex items-center gap-1.5 mr-0.5 shrink-0">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping" />
-                <span className="text-[9px] font-bold tracking-widest text-emerald-600 dark:text-emerald-400 uppercase">
+                <span className="text-xs font-bold tracking-widest text-emerald-600 dark:text-emerald-400 uppercase">
                   LIVE
                 </span>
               </div>
@@ -325,9 +326,9 @@ export default function GlobalHeader() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
         <div className="flex items-center justify-between">
           {/* Left Metadata in IST */}
-          <div className="hidden sm:block text-[11px] text-[#525866] dark:text-[#94A3B8] font-serif leading-tight">
+          <div className="hidden sm:block text-xs text-[#525866] dark:text-[#94A3B8] font-serif leading-tight">
             <p className="font-semibold text-[#0B1020] dark:text-[#F1F5F9]">{todayIST}</p>
-            <p className="text-[10px] tracking-wide text-[#FF5A1F] uppercase font-sans font-bold">
+            <p className="text-xs tracking-wide text-[#FF5A1F] uppercase font-sans font-bold">
               New Delhi • London • Singapore • New York
             </p>
           </div>
@@ -338,7 +339,7 @@ export default function GlobalHeader() {
               <span className="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#0B1020] dark:text-[#F1F5F9] hover:opacity-95 transition-opacity">
                 ZestFeed<span className="text-[#FF5A1F] italic font-serif">X</span>
               </span>
-              <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.25em] font-sans text-[#525866] dark:text-[#94A3B8] mt-0.5 font-medium">
+              <p className="text-xs sm:text-xs uppercase tracking-[0.25em] font-sans text-[#525866] dark:text-[#94A3B8] mt-0.5 font-medium">
                 Journalism of Record for India & the Diaspora
               </p>
             </Link>
@@ -356,7 +357,7 @@ export default function GlobalHeader() {
 
             <Link
               href="/#newsletter"
-              className="hidden sm:inline-flex items-center gap-1 bg-[#0B1020] dark:bg-[#F1F5F9] text-white dark:text-[#0B1020] hover:bg-[#FF5A1F] dark:hover:bg-[#FF5A1F] dark:hover:text-white px-3 py-1.5 rounded text-[11px] font-semibold tracking-wide transition-all shadow-xs"
+              className="hidden sm:inline-flex items-center gap-1 bg-[#0B1020] dark:bg-[#F1F5F9] text-white dark:text-[#0B1020] hover:bg-[#FF5A1F] dark:hover:bg-[#FF5A1F] dark:hover:text-white px-3 py-1.5 rounded text-xs font-semibold tracking-wide transition-all shadow-xs"
             >
               <span>The Dispatch</span>
               <ArrowUpRight className="w-3 h-3" />
@@ -449,7 +450,7 @@ export default function GlobalHeader() {
                   <Link
                     href={cat.href}
                     data-active={isSelected ? "true" : "false"}
-                    className={`px-3 py-1.5 rounded-md transition-all text-[11px] sm:text-xs font-semibold tracking-tight inline-flex items-center gap-1.5 whitespace-nowrap focus-visible:ring-2 focus-visible:ring-[#FF5A1F] focus-visible:outline-none ${isSelected
+                    className={`px-3 py-1.5 rounded-md transition-all text-xs sm:text-xs font-semibold tracking-tight inline-flex items-center gap-1.5 whitespace-nowrap focus-visible:ring-2 focus-visible:ring-[#FF5A1F] focus-visible:outline-none ${isSelected
                         ? "text-[#FF5A1F] bg-[#FF5A1F]/10 dark:bg-[#FF5A1F]/15 font-bold"
                         : "text-[#525866] dark:text-[#94A3B8] hover:text-[#0B1020] dark:hover:text-[#FFFFFF] hover:bg-[#ECE7DE]/50 dark:hover:bg-[#1E293B]/50"
                       }`}
@@ -458,7 +459,7 @@ export default function GlobalHeader() {
                     <span>{title}</span>
                     {cat.badge && (
                       <span
-                        className={`text-[9px] font-bold px-1.5 py-0.2 rounded uppercase tracking-wider ${cat.badge === "Lead"
+                        className={`text-xs font-bold px-1.5 py-0.2 rounded uppercase tracking-wider ${cat.badge === "Lead"
                             ? "bg-[#0E7C86] text-white"
                             : "bg-[#D7263D] text-white animate-pulse"
                           }`}
@@ -468,10 +469,8 @@ export default function GlobalHeader() {
                     )}
                   </Link>
                   {isSelected && (
-                    <motion.div
-                      layoutId="globalActiveCategory"
-                      className="absolute bottom-0 left-2 right-2 h-0.5 bg-[#FF5A1F]"
-                      transition={{ type: "spring", stiffness: 450, damping: 35 }}
+                    <div
+                      className="absolute bottom-0 left-2 right-2 h-0.5 bg-[#FF5A1F] transition-all"
                     />
                   )}
                 </li>
@@ -493,41 +492,33 @@ export default function GlobalHeader() {
       </nav>
 
       {/* Mobile Categories Slide-Over Drawer (Accessible, Full Screen Height, Escape & Keyboard Trapping) */}
-      <AnimatePresence>
-        {mobileDrawerOpen && (
-          <div className="fixed inset-0 z-50 flex justify-end">
-            {/* Backdrop */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              onClick={() => {
-                setMobileDrawerOpen(false);
-                categoriesTriggerRef.current?.focus();
-              }}
-              className="fixed inset-0 bg-black/60 backdrop-blur-xs"
-              aria-hidden="true"
-            />
+      {mobileDrawerOpen && (
+        <div className="fixed inset-0 z-50 flex justify-end">
+          {/* Backdrop */}
+          <div
+            onClick={() => {
+              setMobileDrawerOpen(false);
+              categoriesTriggerRef.current?.focus();
+            }}
+            className="fixed inset-0 bg-black/60 backdrop-blur-xs"
+            aria-hidden="true"
+          />
 
-            {/* Drawer Panel */}
-            <motion.div
-              id="mobile-categories-drawer"
-              role="dialog"
-              aria-modal="true"
-              aria-label="All News Categories"
-              initial={{ x: "100%" }}
-              animate={{ x: 0 }}
-              exit={{ x: "100%" }}
-              transition={{ type: "spring", damping: 30, stiffness: 300 }}
-              className="relative w-full max-w-xs sm:max-w-sm bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] shadow-2xl flex flex-col h-full z-10 border-l border-[#E8E4DC] dark:border-[#1E293B]"
-            >
+          {/* Drawer Panel */}
+          <div
+            id="mobile-categories-drawer"
+            role="dialog"
+            aria-modal="true"
+            aria-label="All News Categories"
+            className="relative w-full max-w-xs sm:max-w-sm bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] shadow-2xl flex flex-col h-full z-10 border-l border-[#E8E4DC] dark:border-[#1E293B]"
+          >
               {/* Drawer Header */}
               <div className="p-4 border-b border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between bg-white dark:bg-[#0F172A]">
                 <div>
                   <h3 className="font-serif text-lg font-bold text-[#0B1020] dark:text-white">
                     {currentLanguage === "hi" ? "सभी समाचार श्रेणियां" : "All Categories"}
                   </h3>
-                  <p className="text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                  <p className="text-xs text-[#525866] dark:text-[#94A3B8]">
                     {currentLanguage === "hi" ? "प्रत्येक श्रेणी सीधे सुलभ है" : "Reachable & scrollable across mobile"}
                   </p>
                 </div>
@@ -564,7 +555,7 @@ export default function GlobalHeader() {
                         <div>
                           <span>{title}</span>
                           {currentLanguage !== "hi" && cat.label_hi && (
-                            <span className="block text-[10px] text-opacity-80 font-normal">
+                            <span className="block text-xs text-opacity-80 font-normal">
                               {cat.label_hi}
                             </span>
                           )}
@@ -574,7 +565,7 @@ export default function GlobalHeader() {
                       <div className="flex items-center gap-1.5">
                         {cat.badge && (
                           <span
-                            className={`text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider ${cat.badge === "Lead"
+                            className={`text-xs font-bold px-2 py-0.5 rounded-full uppercase tracking-wider ${cat.badge === "Lead"
                                 ? "bg-[#0E7C86] text-white"
                                 : "bg-[#D7263D] text-white"
                               }`}
@@ -619,10 +610,9 @@ export default function GlobalHeader() {
                   </Link>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
-        )}
-      </AnimatePresence>
+      )}
 
       {/* Traditional Quick Dropdown for Search or Edition */}
     </header>

@@ -5,6 +5,11 @@ import { SEED_ARTICLES } from "@/data/seedArticles";
 
 function seedToArticle(s: any): OriginalArticle {
   const isHindi = s.language === "hi" || /[\u0900-\u097F]/.test(s.title || "");
+  const contentMd = isHindi ? (s.content_hi || s.content || "") : (s.content_en || s.content || "");
+  const computedWordCount = contentMd.trim() ? contentMd.trim().split(/\s+/).length : 0;
+  const computedReadMins = Math.max(1, Math.round(computedWordCount / 200));
+  const authorName = (s.author_name && s.author_name !== "Pankhudi Sharma") ? s.author_name : "ZestFeedX Desk";
+
   return {
     id: `seed-${s.id}`,
     slug: s.slug,
@@ -14,42 +19,32 @@ function seedToArticle(s: any): OriginalArticle {
     deck: isHindi ? (s.summary_hi || s.summary) : (s.summary_en || s.summary),
     category: (s.category || "india") as any,
     author: {
-      id: "auth-1",
-      name: "Pankhudi Sharma",
-      slug: "pankhudi-sharma",
-      role: isHindi ? "वरिष्ठ डिजिटल संपादक एवं ब्यूरो प्रमुख" : "Senior Digital Editor & Bureau Chief",
-      bio: isHindi
-        ? "राष्ट्रीय नीति, प्रौद्योगिकी और आर्थिक रुझानों पर 15 वर्षों से अधिक के अनुभव के साथ खोजी पत्रकारिता।"
-        : "Covering national affairs, Indian regulatory policy, and macroeconomic trends.",
-      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+      id: "zestfeedx-desk",
+      name: authorName,
+      slug: "zestfeedx-desk",
+      role: isHindi ? "संपादकीय डेस्क" : "Editorial Desk",
+      bio: s.author_bio || (isHindi ? "ZestFeedX संपादकीय डेस्क।" : "ZestFeedX Editorial Desk."),
+      avatar: "/google-news/square-logo-512.png",
       email: "news@zestfeedx.com",
     },
     published_at: s.published_at || new Date().toISOString(),
-    reading_time_mins: 7,
-    word_count: 1050,
-    hero_image: s.image_url || "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1600&q=85",
+    reading_time_mins: computedReadMins,
+    word_count: computedWordCount,
+    hero_image: s.image_url || "/google-news/wide-logo-light.png",
     hero_image_caption: isHindi ? (s.title_hi || s.title) : (s.title_en || s.title),
-    hero_image_credit: s.source_name || "Bureau Wire & Primary Records",
-    key_takeaways: isHindi
-      ? [
-          "विभागीय समीक्षा एवं उच्चस्तरीय वैधानिक निगरानी सक्रिय।",
-          "विधिक दिशा-निर्देशों के अनुरूप शत-प्रतिशत अनुपालन सुनिश्चित।",
-          "संपादकीय अनुसंधान डेस्क द्वारा नीतिगत प्रभावों का लगातार विश्लेषण।",
-        ]
-      : [
-          "Rigorous statutory verification confirmed across primary administrative sources.",
-          "Comprehensive multi-source corroboration ensuring full factual integrity.",
-          "Immediate strategic and regulatory implications for national stakeholders.",
-        ],
-    content_markdown: isHindi ? (s.content_hi || s.content || "") : (s.content_en || s.content || ""),
+    hero_image_credit: s.source_name || "ZestFeedX",
+    key_takeaways: [],
+    content_markdown: contentMd,
     why_it_matters: isHindi ? (s.summary_hi || s.summary) : (s.summary_en || s.summary),
-    citations: [
-      {
-        label: s.source_name || "Official Administrative Gazette",
-        url: s.source_url || s.url || "https://zestfeedx.com",
-        publisher: s.source_name || "Verified Press Wire",
-      },
-    ],
+    citations: s.source_url
+      ? [
+          {
+            label: s.source_name || "Primary Source",
+            url: s.source_url,
+            publisher: s.source_name || "External Source",
+          },
+        ]
+      : [],
     is_lead_story: false,
     is_secondary_story: false,
     tags: [s.category || "national"],

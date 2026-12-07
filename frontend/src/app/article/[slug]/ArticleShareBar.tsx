@@ -66,14 +66,14 @@ export default function ArticleShareBar({ title, url }: ArticleShareBarProps) {
   return (
     <div className="py-2.5 flex flex-wrap items-center justify-between gap-3 text-xs text-[#525866] dark:text-[#94A3B8]">
       <div className="flex items-center gap-1.5 flex-wrap">
-        <span className="text-[10px] uppercase font-bold tracking-wider text-[#94A3B8] mr-1">
+        <span className="text-xs uppercase font-bold tracking-wider text-[#94A3B8] mr-1">
           Share Story:
         </span>
 
         {/* Copy Link */}
         <button
           onClick={handleCopyLink}
-          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-[#0B1020] dark:hover:text-white transition flex items-center gap-1 text-[11px]"
+          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-[#0B1020] dark:hover:text-white transition flex items-center gap-1 text-xs"
           title="Copy Article Link"
         >
           {copied ? <Check className="w-3.5 h-3.5 text-emerald-500" /> : <Link2 className="w-3.5 h-3.5" />}
@@ -83,7 +83,7 @@ export default function ArticleShareBar({ title, url }: ArticleShareBarProps) {
         {/* X / Twitter */}
         <button
           onClick={shareOnTwitter}
-          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-[#0B1020] dark:hover:text-white transition flex items-center gap-1 text-[11px]"
+          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-[#0B1020] dark:hover:text-white transition flex items-center gap-1 text-xs"
           title="Share to X"
         >
           <svg className="w-3 h-3 fill-current" viewBox="0 0 24 24">
@@ -95,7 +95,7 @@ export default function ArticleShareBar({ title, url }: ArticleShareBarProps) {
         {/* WhatsApp */}
         <button
           onClick={shareOnWhatsApp}
-          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-emerald-600 transition flex items-center gap-1 text-[11px]"
+          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-emerald-600 transition flex items-center gap-1 text-xs"
           title="Share to WhatsApp"
         >
           <MessageCircle className="w-3.5 h-3.5" />
@@ -105,7 +105,7 @@ export default function ArticleShareBar({ title, url }: ArticleShareBarProps) {
         {/* LinkedIn */}
         <button
           onClick={shareOnLinkedIn}
-          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-blue-600 transition flex items-center gap-1 text-[11px]"
+          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-blue-600 transition flex items-center gap-1 text-xs"
           title="Share to LinkedIn"
         >
           <svg className="w-3 h-3 fill-current" viewBox="0 0 24 24">
@@ -117,7 +117,7 @@ export default function ArticleShareBar({ title, url }: ArticleShareBarProps) {
         {/* Facebook */}
         <button
           onClick={shareOnFacebook}
-          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-blue-700 transition flex items-center gap-1 text-[11px]"
+          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-blue-700 transition flex items-center gap-1 text-xs"
           title="Share to Facebook"
         >
           <svg className="w-3 h-3 fill-current" viewBox="0 0 24 24">
@@ -129,7 +129,7 @@ export default function ArticleShareBar({ title, url }: ArticleShareBarProps) {
         {/* Telegram */}
         <button
           onClick={shareOnTelegram}
-          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-sky-500 transition flex items-center gap-1 text-[11px]"
+          className="p-1.5 rounded hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] hover:text-sky-500 transition flex items-center gap-1 text-xs"
           title="Share to Telegram"
         >
           <Send className="w-3.5 h-3.5" />
@@ -140,7 +140,7 @@ export default function ArticleShareBar({ title, url }: ArticleShareBarProps) {
       {/* Bookmark */}
       <button
         onClick={() => setBookmarked(!bookmarked)}
-        className={`flex items-center gap-1 px-2.5 py-1 rounded transition text-[11px] ${
+        className={`flex items-center gap-1 px-2.5 py-1 rounded transition text-xs ${
           bookmarked
             ? "bg-[#FF5A1F]/10 text-[#FF5A1F] font-bold"
             : "hover:bg-[#ECE7DE] dark:hover:bg-[#1E293B] text-[#525866] dark:text-[#94A3B8]"

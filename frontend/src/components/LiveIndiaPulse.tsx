@@ -45,7 +45,7 @@ export default function LiveIndiaPulse({ currentLanguage }: { currentLanguage: "
 
   return (
     <div className="w-full bg-white dark:bg-[#0B1020] border-b border-[#E8E4DC] dark:border-[#1E293B] py-2">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-3 overflow-x-auto scrollbar-none text-[11px] font-medium">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-3 overflow-x-auto scrollbar-none text-xs font-medium">
         <span className="shrink-0 font-bold uppercase tracking-wider text-[#FF5A1F] flex items-center gap-1">
           <Radio className="w-3 h-3 animate-pulse" />
           {isHindi ? "लाइव पल्स" : "India Pulse"}
@@ -91,31 +91,15 @@ export default function LiveIndiaPulse({ currentLanguage }: { currentLanguage: "
         )}
 
         {/* Gold */}
-        <Link
-          href="/data/gold-silver-price-india/"
-          className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FAF8F4] dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] hover:border-amber-500 transition-colors"
-        >
-          <Coins className="w-3 h-3 text-amber-500" />
-          <span>{gold ? `Gold ${gold.value}` : isHindi ? "सोना-चांदी भाव" : "Gold & Silver"}</span>
-        </Link>
-
-        {/* Delhi AQI */}
-        <Link
-          href="/topic/delhi-aqi/"
-          className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FAF8F4] dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] hover:border-[#0E7C86] transition-colors"
-        >
-          <Wind className="w-3 h-3 text-[#0E7C86]" />
-          <span>{isHindi ? "दिल्ली AQI" : "Delhi AQI"}</span>
-        </Link>
-
-        {/* Fuel */}
-        <Link
-          href="/data/petrol-diesel-price-india/"
-          className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FAF8F4] dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] hover:border-[#FF5A1F] transition-colors"
-        >
-          <Fuel className="w-3 h-3 text-[#FF5A1F]" />
-          <span>{isHindi ? "पेट्रोल-डीज़ल" : "Fuel Rates"}</span>
-        </Link>
+        {gold && (
+          <Link
+            href="/category/markets/"
+            className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FAF8F4] dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] hover:border-amber-500 transition-colors"
+          >
+            <Coins className="w-3 h-3 text-amber-500" />
+            <span>Gold {gold.value}</span>
+          </Link>
+        )}
       </div>
     </div>
   );

@@ -256,7 +256,7 @@ export default function PublishingStatusPage() {
                 {status.status}
               </span>
             </div>
-            <p className="text-[11px] text-[#525866] dark:text-[#94A3B8] mt-1">
+            <p className="text-xs text-[#525866] dark:text-[#94A3B8] mt-1">
               File lock & retry protections active
             </p>
           </div>
@@ -269,7 +269,7 @@ export default function PublishingStatusPage() {
             <div className="mt-3 text-2xl font-bold text-[#D7263D]">
               {cricket.monitoring_intervals?.live_cricket || "2–5 mins"}
             </div>
-            <p className="text-[11px] text-[#525866] dark:text-[#94A3B8] mt-1">
+            <p className="text-xs text-[#525866] dark:text-[#94A3B8] mt-1">
               Latency: {cricket.measured_pipeline_delay_seconds || 1.45}s measured delay
             </p>
           </div>
@@ -282,7 +282,7 @@ export default function PublishingStatusPage() {
             <div className="mt-3 text-2xl font-bold text-[#0B1020] dark:text-white">
               {status.published_count}
             </div>
-            <p className="text-[11px] text-[#525866] dark:text-[#94A3B8] mt-1">
+            <p className="text-xs text-[#525866] dark:text-[#94A3B8] mt-1">
               Live in seed repository & sitemaps
             </p>
           </div>
@@ -295,7 +295,7 @@ export default function PublishingStatusPage() {
             <div className="mt-3 text-2xl font-bold text-[#0B1020] dark:text-white">
               {status.configured_daily_time_ist}
             </div>
-            <p className="text-[11px] text-[#525866] dark:text-[#94A3B8] mt-1">
+            <p className="text-xs text-[#525866] dark:text-[#94A3B8] mt-1">
               {status.timezone}
             </p>
           </div>
@@ -335,14 +335,14 @@ export default function PublishingStatusPage() {
                   <tr key={ev.id} className="hover:bg-[#FAF8F4] dark:hover:bg-[#1E293B]/40">
                     <td className="py-3 font-semibold text-[#0B1020] dark:text-white">
                       <div>{ev.name}</div>
-                      <span className="text-[10px] text-[#525866] dark:text-[#94A3B8] font-normal">
+                      <span className="text-xs text-[#525866] dark:text-[#94A3B8] font-normal">
                         {ev.country_region} • {ev.event_type}
                       </span>
                     </td>
                     <td className="py-3 font-mono">{ev.event_date_formatted || ev.event_date}</td>
                     <td className="py-3">
                       <span
-                        className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase ${ev.priority === "major"
+                        className={`px-2 py-0.5 rounded text-xs font-bold uppercase ${ev.priority === "major"
                           ? "bg-red-50 text-red-700 border border-red-200 dark:bg-red-950/40 dark:text-red-300"
                           : "bg-blue-50 text-blue-700 border border-blue-200 dark:bg-blue-950/40 dark:text-blue-300"
                           }`}
@@ -353,12 +353,12 @@ export default function PublishingStatusPage() {
                     <td className="py-3 text-[#525866] dark:text-[#94A3B8]">
                       Prep {ev.lead_time_prepare_days}d / Pub {ev.lead_time_publish_days}d
                     </td>
-                    <td className="py-3 font-mono text-[11px] text-[#FF5A1F]">
+                    <td className="py-3 font-mono text-xs text-[#FF5A1F]">
                       {ev.scheduled_publish_ist}
                     </td>
                     <td className="py-3">
                       <span
-                        className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold ${ev.status === "published"
+                        className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-bold ${ev.status === "published"
                           ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"
                           : "bg-amber-50 text-amber-700 dark:bg-amber-950 dark:text-amber-300"
                           }`}
@@ -408,12 +408,12 @@ export default function PublishingStatusPage() {
                   <tr key={src.id} className="hover:bg-[#FAF8F4] dark:hover:bg-[#1E293B]/40">
                     <td className="py-3 font-semibold text-[#0B1020] dark:text-white">
                       <div>{src.name}</div>
-                      <span className="text-[10px] text-[#525866] dark:text-[#94A3B8] font-normal truncate block max-w-xs">
+                      <span className="text-xs text-[#525866] dark:text-[#94A3B8] font-normal truncate block max-w-xs">
                         {src.url}
                       </span>
                     </td>
                     <td className="py-3">
-                      <span className="font-mono uppercase font-bold text-[10px] px-2 py-0.5 rounded bg-[#FAF8F4] dark:bg-[#1E293B] border border-[#E8E4DC] dark:border-[#334155]">
+                      <span className="font-mono uppercase font-bold text-xs px-2 py-0.5 rounded bg-[#FAF8F4] dark:bg-[#1E293B] border border-[#E8E4DC] dark:border-[#334155]">
                         {src.category}
                       </span>
                     </td>
@@ -421,7 +421,7 @@ export default function PublishingStatusPage() {
                       {src.polling_interval_minutes ? `${src.polling_interval_minutes}m` : "On-Demand"}
                     </td>
                     <td className="py-3">
-                      <div className="flex gap-1 text-[10px]">
+                      <div className="flex gap-1 text-xs">
                         <span className={`px-1.5 py-0.5 rounded ${src.allowed_uses?.headlines ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300" : "bg-gray-100 text-gray-500 dark:bg-gray-800"}`}>Headlines</span>
                         <span className={`px-1.5 py-0.5 rounded ${src.allowed_uses?.text ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300" : "bg-gray-100 text-gray-500 dark:bg-gray-800"}`}>Text</span>
                         <span className={`px-1.5 py-0.5 rounded ${src.allowed_uses?.images ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300" : "bg-gray-100 text-gray-500 dark:bg-gray-800"}`}>Images</span>
@@ -441,7 +441,7 @@ export default function PublishingStatusPage() {
                         </span>
                       )}
                     </td>
-                    <td className="py-3 text-[11px] text-[#525866] dark:text-[#94A3B8] italic">
+                    <td className="py-3 text-xs text-[#525866] dark:text-[#94A3B8] italic">
                       {src.attribution_label}
                     </td>
                   </tr>

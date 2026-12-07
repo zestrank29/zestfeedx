@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import confetti from "canvas-confetti";
+
 import {
   X,
   Volume2,
@@ -202,31 +202,15 @@ export default function ArticleModal({
       [emoji]: (prev[emoji] || 0) + 1,
     }));
     setUserReacted(emoji);
-
-    confetti({
-      particleCount: 30,
-      spread: 50,
-      origin: { y: 0.8 },
-    });
   };
 
   const handleWhatsAppShare = () => {
-    confetti({
-      particleCount: 30,
-      spread: 60,
-      origin: { y: 0.6 },
-    });
     const url = `${window.location.origin}/article/${article.slug}/`;
     const text = `*${displayTitle}*\n\nRead full report on ZestFeedX:\n${url}`;
     window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, "_blank");
   };
 
   const handleCopyLink = () => {
-    confetti({
-      particleCount: 25,
-      spread: 50,
-      origin: { y: 0.6 },
-    });
     const url = `${window.location.origin}/article/${article.slug}/`;
     navigator.clipboard.writeText(url);
     setCopied(true);
@@ -387,7 +371,7 @@ export default function ArticleModal({
               className="object-cover"
             />
           </div>
-          <div className="text-[11px] text-slate-500 italic">
+          <div className="text-xs text-slate-500 italic">
             <span>
               {article.image_courtesy || `Photo Courtesy: ${article.source_name || "Press Wire Archive"}`}
             </span>
@@ -398,10 +382,10 @@ export default function ArticleModal({
             <ShieldCheck className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
             <div>
               <p className="text-xs font-bold text-emerald-300 uppercase tracking-wide mb-0.5">
-                {article.fact_check_status || "Fact Checked & Verified by Grok AI Desk"}
+                {article.fact_check_status || "Editorial Review"}
               </p>
               <p className="text-xs text-emerald-200/90 leading-relaxed">
-                This report is cross-checked across primary press wires, official government communiqués, and real-time verification algorithms powered by Grok AI fact-checking protocols. Zero factual inaccuracies detected.
+                This report is cross-checked against primary sources and official releases where cited.
               </p>
             </div>
           </div>
@@ -457,7 +441,7 @@ export default function ArticleModal({
                       ? "Audio paused"
                       : "Native Desi Audio Reader"}
                   </span>
-                  <span className="text-[10px] text-slate-400">
+                  <span className="text-xs text-slate-400">
                     Natural Indian accent & accurate pronunciation
                   </span>
                 </div>
@@ -564,7 +548,7 @@ export default function ArticleModal({
                     {caption && (
                       <figcaption className="p-3 text-xs text-slate-700 dark:text-slate-300 bg-slate-200/90 dark:bg-slate-900/90 border-t border-slate-300 dark:border-slate-800 flex items-center justify-between gap-3">
                         <span className="font-medium text-slate-800 dark:text-slate-200">{caption}</span>
-                        <span className="text-[11px] text-slate-500 dark:text-slate-400 shrink-0 uppercase tracking-wider">
+                        <span className="text-xs text-slate-500 dark:text-slate-400 shrink-0 uppercase tracking-wider">
                           Editorial Wire
                         </span>
                       </figcaption>
@@ -701,7 +685,7 @@ export default function ArticleModal({
                   {/* Editorial In-Article Executive Briefing Callout */}
                   {index === 3 && (
                     <div className="my-8 p-5 rounded-xl bg-slate-100/80 dark:bg-[#0e172a] border-l-4 border-red-600 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-sans shadow-sm">
-                      <div className="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px] mb-1 flex items-center gap-1.5">
+                      <div className="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-xs mb-1 flex items-center gap-1.5">
                         <Sparkles className="w-3.5 h-3.5 text-red-600" />
                         ZestFeedX Editorial Briefing
                       </div>
@@ -737,12 +721,12 @@ export default function ArticleModal({
           {/* Enhanced Author Profile Card (Pankhudi Sharma) */}
           <div className="my-8 p-6 bg-slate-50 dark:bg-[#0a0f1d] border border-slate-200 dark:border-slate-800 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 shadow-sm dark:shadow-xl">
             <div className="flex items-start sm:items-center gap-4">
-              <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-emerald-500/60 shadow-lg shrink-0 bg-slate-200 dark:bg-slate-800">
+              <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-emerald-500/60 shadow-lg shrink-0 bg-slate-200 dark:bg-slate-800 flex items-center justify-center">
                 <Image
-                  src="/images/pankhudi-sharma.jpg"
-                  alt="Pankhudi Sharma - Senior Digital Editor at ZestFeedX"
+                  src="/logo.svg"
+                  alt="ZestFeedX Editorial Desk"
                   fill
-                  className="object-cover"
+                  className="object-contain p-2"
                 />
               </div>
               <div>
@@ -751,14 +735,14 @@ export default function ArticleModal({
                     href="https://zestfeedx.com/about/"
                     className="font-bold text-slate-900 dark:text-white hover:text-red-500 transition-colors text-base sm:text-lg underline"
                   >
-                    Pankhudi Sharma
+                    {article.author_name || "ZestFeedX Editorial Desk"}
                   </a>
-                  <span className="text-[10px] bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-800 px-2 py-0.5 rounded font-semibold">
-                    Senior Digital Editor
+                  <span className="text-xs bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-800 px-2 py-0.5 rounded font-semibold">
+                    Editorial Desk
                   </span>
                 </div>
                 <p className="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                  Senior Digital Editor covering national policy, frontier tech, and lifestyle trends with over 15 years of newsroom experience delivering high-impact investigative reporting and ground-reality journalism.
+                  Reporting on national policy, markets, technology, and public-interest developments at ZestFeedX.
                 </p>
                 <div className="flex items-center gap-3 mt-2 text-xs text-slate-500 dark:text-slate-400 flex-wrap">
                   <span>Newsroom: <strong className="text-slate-800 dark:text-slate-200">ZestFeedX National Bureau</strong></span>
@@ -788,7 +772,7 @@ export default function ArticleModal({
                 <Video className="w-6 h-6 text-red-500 animate-pulse" />
               </div>
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-wider text-red-400 block">
+                <span className="text-xs font-bold uppercase tracking-wider text-red-400 block">
                   Ground Wire Video Report
                 </span>
                 <p className="font-serif text-sm sm:text-base font-bold text-white">
@@ -809,7 +793,7 @@ export default function ArticleModal({
           </div>
 
           {/* Legal Attribution Notice */}
-          <div className="mt-8 pt-4 border-t border-slate-800 text-[11px] text-slate-500">
+          <div className="mt-8 pt-4 border-t border-slate-800 text-xs text-slate-500">
             <p className="font-semibold text-slate-400 mb-1">Copyright & Fair Use Notice:</p>
             <p>
               Images used under editorial press license, official press releases, and Creative Commons Attribution (CC-BY). Google News India RSS headlines cited under fair use for educational reporting and news aggregation. For copyright disputes, contact our grievance officer.
@@ -846,7 +830,7 @@ export default function ArticleModal({
               {article.tags.split(",").map((t, idx) => (
                 <span
                   key={idx}
-                  className="px-2 py-0.5 bg-slate-800 border border-slate-700 text-[11px] text-slate-300 font-medium rounded"
+                  className="px-2 py-0.5 bg-slate-800 border border-slate-700 text-xs text-slate-300 font-medium rounded"
                 >
                   #{t.trim()}
                 </span>

@@ -116,8 +116,8 @@ export const DEMO_AUTHORS: Record<string, Author> = {
     name: "Pankhudi Sharma",
     slug: "pankhudi-sharma",
     role: "Senior Digital Editor & Macro Lead",
-    bio: "Pankhudi reports on Indian monetary policy, capital markets, and national governance. Formerly covering economic affairs for regional broadsheets, she leads the ZestFeedX desk in New Delhi.",
-    avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+    bio: "Pankhudi reports on Indian monetary policy, capital markets, and national governance at ZestFeedX.",
+    avatar: "/logo.svg",
     twitter: "https://twitter.com/pankhudi_sharma",
     email: "pankhudi@zestfeedx.com",
   },
@@ -126,42 +126,20 @@ export const DEMO_AUTHORS: Record<string, Author> = {
     name: "Rohan Sen",
     slug: "rohan-sen",
     role: "Frontier Tech & Industry Correspondent",
-    bio: "Rohan tracks India's semiconductor manufacturing, space technology, and consumer electronics supply chains from Bengaluru.",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    bio: "Rohan tracks India's semiconductor manufacturing, space technology, and consumer electronics supply chains.",
+    avatar: "/logo.svg",
     twitter: "https://twitter.com/rohan_sen_tech",
     email: "rohan@zestfeedx.com",
   },
 };
 
-export const MARKET_TICKERS: MarketTicker[] = [
-  { symbol: "SENSEX", name: "BSE Sensex", value: "81,029.65", change: "+0.04%", is_positive: true, time_label: "Delayed 15m" },
-  { symbol: "NIFTY50", name: "Nifty 50", value: "24,985.45", change: "-0.02%", is_positive: false, time_label: "Delayed 15m" },
-  { symbol: "GOLD", name: "Gold (24K / 10g)", value: "₹77,450", change: "+0.35%", is_positive: true, time_label: "MCX Spot" },
-  { symbol: "SILVER", name: "Silver (1kg)", value: "₹93,200", change: "-0.45%", is_positive: false, time_label: "MCX Spot" },
-  { symbol: "USDINR", name: "USD / INR", value: "₹84.38", change: "+0.02%", is_positive: true, time_label: "RBI Ref" },
-];
+export const MARKET_TICKERS: MarketTicker[] = [];
 
-export const CITY_METRICS: CityMetric[] = [
-  { city: "Delhi NCR", aqi: 342, aqi_label: "Very Poor", aqi_color: "#D7263D", temp: "24°C" },
-  { city: "Mumbai", aqi: 118, aqi_label: "Moderate", aqi_color: "#EAB308", temp: "29°C" },
-  { city: "Bengaluru", aqi: 54, aqi_label: "Satisfactory", aqi_color: "#10B981", temp: "22°C" },
-];
+export const CITY_METRICS: CityMetric[] = [];
 
-export const DIASPORA_TICKERS: MarketTicker[] = [
-  { symbol: "USDINR", name: "USD / INR", value: "₹84.38", change: "+0.02%", is_positive: true, time_label: "RBI Spot" },
-  { symbol: "AEDINR", name: "AED / INR", value: "₹22.97", change: "+0.01%", is_positive: true, time_label: "LCS Direct" },
-  { symbol: "GBPINR", name: "GBP / INR", value: "₹107.12", change: "-0.15%", is_positive: false, time_label: "FX Spot" },
-  { symbol: "CADINR", name: "CAD / INR", value: "₹61.20", change: "+0.08%", is_positive: true, time_label: "FX Spot" },
-  { symbol: "SGDINR", name: "SGD / INR", value: "₹63.45", change: "+0.05%", is_positive: true, time_label: "PayNow Direct" },
-];
+export const DIASPORA_TICKERS: MarketTicker[] = [];
 
-export const DIASPORA_HUBS = [
-  { city: "London", time_zone: "Europe/London", temp: "11°C", label: "UK Desk" },
-  { city: "Dubai", time_zone: "Asia/Dubai", temp: "28°C", label: "Gulf Corridor" },
-  { city: "Singapore", time_zone: "Asia/Singapore", temp: "30°C", label: "ASEAN Hub" },
-  { city: "New York", time_zone: "America/New_York", temp: "13°C", label: "US Bureau" },
-  { city: "Toronto", time_zone: "America/Toronto", temp: "8°C", label: "Canada Desk" },
-];
+export const DIASPORA_HUBS: { city: string; time_zone: string; temp: string; label: string }[] = [];
 
 export const BREAKING_DISPATCH = {
   headline: "Exclusive Investigation: The Untold Story Behind the ₹12,000 Cr Bastar Corridor That Has Insurgents in Retreat",

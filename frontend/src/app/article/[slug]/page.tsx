@@ -24,6 +24,7 @@ import {
 import { OriginalArticle } from "@/data/demoContent";
 import { getArticleBySlug, getAllPublishedArticles } from "@/db/queries/articles";
 import { formatISTDate } from "@/lib/utils";
+import SetHtmlLang from "@/components/SetHtmlLang";
 import ReadingProgressBar from "./ReadingProgressBar";
 import ArticleShareBar from "./ArticleShareBar";
 import ReaderCounter from "@/components/ReaderCounter";
@@ -213,44 +214,23 @@ export default async function ArticlePage({ params }: Props) {
   };
 
   // Extract AIO/GEO FAQ pairs from markdown (**Q: ...** / **A: ...**) for FAQPage JSON-LD
-  const faqMatches = Array.from(
-    (article.content_markdown || "").matchAll(/\*\*Q\d*[:.]?\s*([^\n*]+)\*\*\s*\n+(?:\*\*A\d*[:.]?\*\*\s*)?([^\n]+(?:\n(?!\*\*Q)[^\n]+)*)/gi)
-  ).slice(0, 6);
-  const faqJsonLd = faqMatches.length > 0
-    ? {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqMatches.map((m) => ({
-          "@type": "Question",
-          name: m[1].trim(),
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: m[2].replace(/\*\*/g, "").trim(),
-          },
-        })),
-      }
-    : null;
-
   return (
-    <div className={`min-h-screen flex flex-col bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] transition-colors ${isHindi ? "font-hindi" : ""}`}>
+    <div lang={isHindi ? "hi" : "en"} className={`min-h-screen flex flex-col bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] transition-colors ${isHindi ? "font-hindi" : ""}`}>
+      <SetHtmlLang lang={isHindi ? "hi" : "en"} />
       {/* Scroll Reading Progress Bar */}
       <ReadingProgressBar />
 
       {/* Structured Data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      {!article.id.startsWith("seed-") && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      {faqJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-        />
-      )}
 
       {/* Main Article Container */}
       <main className="flex-1 py-8">
@@ -269,7 +249,7 @@ export default async function ArticlePage({ params }: Props) {
               <li>
                 <Link
                   href={`/category/${article.category}/`}
-                  className="hover:text-[#0B1020] dark:hover:text-white uppercase font-bold text-[10px] text-[#0E7C86]"
+                  className="hover:text-[#0B1020] dark:hover:text-white uppercase font-bold text-xs text-[#0E7C86]"
                 >
                   {article.category}
                 </Link>
@@ -310,7 +290,7 @@ export default async function ArticlePage({ params }: Props) {
                   >
                     {article.author.name}
                   </Link>
-                  <p className="text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                  <p className="text-xs text-[#525866] dark:text-[#94A3B8]">
                     {article.author.role}
                   </p>
                 </div>
@@ -333,7 +313,7 @@ export default async function ArticlePage({ params }: Props) {
                     <span>Updated: {formatISTDate(article.updated_at!, true)}</span>
                   </div>
                 )}
-                <div className="flex items-center gap-2 mt-0.5 text-[11px]">
+                <div className="flex items-center gap-2 mt-0.5 text-xs">
                   <span className="flex items-center gap-1">
                     <Clock className="w-3 h-3" />
                     <span>{article.reading_time_mins} min read</span>
@@ -352,17 +332,19 @@ export default async function ArticlePage({ params }: Props) {
               <LiveCricketWidget compact />
             )}
 
-            {/* Medical / Clinical Review Verified Banner (Only when review happened) */}
-            {article.medical_reviewed && (
+            {/* Medical / Clinical Review Verified Banner (Only when a real reviewer is recorded) */}
+            {article.medical_reviewed && article.medical_reviewer_name && (
               <div className="mt-4 p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-500/30 flex items-start gap-3">
                 <CheckCircle className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                 <div className="text-xs">
                   <h4 className="font-bold text-emerald-800 dark:text-emerald-300">
-                    Clinically Reviewed by {article.medical_reviewer_name || "Dr. Ananya Mukherjee, MBBS, MD"}
+                    Clinically Reviewed by {article.medical_reviewer_name}
                   </h4>
-                  <p className="text-emerald-700 dark:text-emerald-400/90 mt-0.5 leading-relaxed">
-                    Credentials: {article.medical_reviewer_credentials || "MBBS, MD (Internal Medicine), Clinical Consultant"}. This health dispatch has undergone independent medical fact-checking to verify pharmacological, dosage, and diagnostic claims against ICMR and WHO clinical benchmarks.
-                  </p>
+                  {article.medical_reviewer_credentials && (
+                    <p className="text-emerald-700 dark:text-emerald-400/90 mt-0.5 leading-relaxed">
+                      Credentials: {article.medical_reviewer_credentials}
+                    </p>
+                  )}
                 </div>
               </div>
             )}
@@ -376,7 +358,7 @@ export default async function ArticlePage({ params }: Props) {
                     <span className="font-bold uppercase tracking-wider text-amber-900 dark:text-amber-300">
                       {article.event_type}
                     </span>
-                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-200 dark:bg-amber-900 text-amber-900 dark:text-amber-100">
+                    <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-amber-200 dark:bg-amber-900 text-amber-900 dark:text-amber-100">
                       Advance Verified Preview
                     </span>
                   </div>
@@ -395,7 +377,7 @@ export default async function ArticlePage({ params }: Props) {
                     <span className="w-2 h-2 rounded-full bg-[#D7263D] animate-ping" />
                     Live Cricket Match Centre
                   </span>
-                  <span className="font-mono text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                  <span className="font-mono text-xs text-[#525866] dark:text-[#94A3B8]">
                     Score verified: {article.score_verified_at || formatISTDate(article.updated_at || article.published_at, true)}
                   </span>
                 </div>
@@ -439,11 +421,11 @@ export default async function ArticlePage({ params }: Props) {
               <span className="leading-snug">{article.hero_image_caption}</span>
               <div className="flex items-center gap-2 shrink-0 flex-wrap">
                 {article.is_preview && (
-                  <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-700 dark:text-amber-400 border border-amber-500/20">
+                  <span className="text-xs font-bold px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-700 dark:text-amber-400 border border-amber-500/20">
                     File Photo
                   </span>
                 )}
-                <span className="font-mono text-[10px] text-[#94A3B8] dark:text-[#64748B]">
+                <span className="font-mono text-xs text-[#94A3B8] dark:text-[#64748B]">
                   {article.image_photographer
                     ? `Photo: ${article.image_photographer} (${article.image_license || "Editorial Wire"})`
                     : `Photo: ${article.hero_image_credit}`}
@@ -453,7 +435,7 @@ export default async function ArticlePage({ params }: Props) {
                     href={article.citations[0].url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[10px] font-semibold text-[#FF5A1F] hover:underline flex items-center gap-0.5"
+                    className="text-xs font-semibold text-[#FF5A1F] hover:underline flex items-center gap-0.5"
                     title="View original primary source report"
                   >
                     <span>Source Link</span>
@@ -464,26 +446,28 @@ export default async function ArticlePage({ params }: Props) {
             </figcaption>
           </figure>
 
-          {/* Key Takeaways Box */}
-          <section
-            aria-label="Key Takeaways"
-            className="mb-8 p-5 sm:p-6 bg-[#F6F2EA] dark:bg-[#0F172A] border-l-4 border-[#FF5A1F] rounded-r-lg"
-          >
-            <div className="flex items-center gap-2 mb-3">
-              <BookOpen className="w-4 h-4 text-[#FF5A1F]" />
-              <h2 className="font-display text-sm font-bold uppercase tracking-wider text-[#0B1020] dark:text-[#F1F5F9]">
-                Executive Takeaways
-              </h2>
-            </div>
-            <ul className="space-y-2.5">
-              {article.key_takeaways.map((point, i) => (
-                <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#0B1020] dark:text-[#F1F5F9] leading-relaxed">
-                  <CheckCircle className="w-4 h-4 text-[#0E7C86] shrink-0 mt-0.5" />
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
-          </section>
+          {/* Key Takeaways Box (only shown when real takeaways exist) */}
+          {article.key_takeaways && article.key_takeaways.length > 0 && (
+            <section
+              aria-label="Key Takeaways"
+              className="mb-8 p-5 sm:p-6 bg-[#F6F2EA] dark:bg-[#0F172A] border-l-4 border-[#FF5A1F] rounded-r-lg"
+            >
+              <div className="flex items-center gap-2 mb-3">
+                <BookOpen className="w-4 h-4 text-[#FF5A1F]" />
+                <h2 className="font-display text-sm font-bold uppercase tracking-wider text-[#0B1020] dark:text-[#F1F5F9]">
+                  Executive Takeaways
+                </h2>
+              </div>
+              <ul className="space-y-2.5">
+                {article.key_takeaways.map((point, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#0B1020] dark:text-[#F1F5F9] leading-relaxed">
+                    <CheckCircle className="w-4 h-4 text-[#0E7C86] shrink-0 mt-0.5" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {/* Article Main Text Content with 60-Second Brief vs Full Deep-Dive Toggle */}
           <ArticleReaderToggle
@@ -604,7 +588,7 @@ export default async function ArticlePage({ params }: Props) {
               <ul className="space-y-1.5 text-xs">
                 {article.citations.map((c, i) => (
                   <li key={i} className="flex items-center gap-1.5">
-                    <span className="text-[#0E7C86] font-mono text-[10px]">[{i + 1}]</span>
+                    <span className="text-[#0E7C86] font-mono text-xs">[{i + 1}]</span>
                     <a
                       href={c.url}
                       target="_blank"
@@ -637,7 +621,7 @@ export default async function ArticlePage({ params }: Props) {
                   <h4 className="font-display text-base font-bold text-[#0B1020] dark:text-[#F1F5F9]">
                     About {article.author.name}
                   </h4>
-                  <p className="text-[11px] text-[#0E7C86] font-semibold">{article.author.role}</p>
+                  <p className="text-xs text-[#0E7C86] font-semibold">{article.author.role}</p>
                 </div>
                 <Link
                   href={`/author/${article.author.slug}/`}
@@ -673,7 +657,7 @@ export default async function ArticlePage({ params }: Props) {
                         className="object-cover group-hover:scale-105 transition-transform duration-300"
                       />
                     </Link>
-                    <span className="text-[10px] font-bold uppercase text-[#0E7C86]">
+                    <span className="text-xs font-bold uppercase text-[#0E7C86]">
                       {rel.category}
                     </span>
                     <Link href={`/article/${rel.slug}/`} className="block">

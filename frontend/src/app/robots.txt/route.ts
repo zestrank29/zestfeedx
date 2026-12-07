@@ -7,12 +7,6 @@ export async function GET() {
 Allow: /
 Disallow: /api/
 Disallow: /admin/
-Disallow: /_next/
-Content-Signal: search=yes, ai-train=no
-
-User-Agent: GPTBot
-Allow: /
-Disallow: /api/
 Content-Signal: search=yes, ai-train=no
 
 Host: https://zestfeedx.com

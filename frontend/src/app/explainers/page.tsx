@@ -80,7 +80,7 @@ export default function ExplainersIndexPage() {
         <div className="mb-8 border-b-2 border-[#0B1020] dark:border-[#F1F5F9] pb-6">
           <div className="flex items-center gap-2 mb-2">
             <Lightbulb className="w-5 h-5 text-[#FF5A1F]" />
-            <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF5A1F] font-mono">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#FF5A1F] font-mono">
               The Explainer Desk • Analytical Primers
             </span>
           </div>
@@ -102,10 +102,10 @@ export default function ExplainersIndexPage() {
             >
               <div>
                 <div className="flex items-center justify-between mb-3">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF5A1F] bg-[#FF5A1F]/10 px-2 py-0.5 rounded font-mono">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#FF5A1F] bg-[#FF5A1F]/10 px-2 py-0.5 rounded font-mono">
                     {item.badge}
                   </span>
-                  <span className="text-[11px] text-[#94A3B8] font-mono flex items-center gap-1">
+                  <span className="text-xs text-[#94A3B8] font-mono flex items-center gap-1">
                     <Clock className="w-3 h-3" />
                     {item.read_time}
                   </span>
@@ -123,7 +123,7 @@ export default function ExplainersIndexPage() {
               </div>
 
               <div className="pt-4 border-t border-[#F0ECE1] dark:border-[#1E293B] mt-6 flex items-center justify-between text-xs">
-                <span className="text-[#94A3B8] text-[11px]">{item.date}</span>
+                <span className="text-[#94A3B8] text-xs">{item.date}</span>
                 <Link
                   href={`/article/${item.slug}/`}
                   className="font-bold text-[#FF5A1F] flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"

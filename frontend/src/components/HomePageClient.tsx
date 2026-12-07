@@ -4,7 +4,8 @@ import React, { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import BreakingStrip from "@/components/BreakingStrip";
+import SetHtmlLang from "@/components/SetHtmlLang";
+import BreakingStrip, { BreakingItem } from "@/components/BreakingStrip";
 import LiveIndiaPulse from "@/components/LiveIndiaPulse";
 import HeroGrid from "@/components/HeroGrid";
 import AdSlot from "@/components/AdSlot";
@@ -18,94 +19,10 @@ import ReaderCounter from "@/components/ReaderCounter";
 import { Globe, Clock, CheckCircle2, Eye, Flame, ChevronRight, Sparkles } from "lucide-react";
 import { formatRelativeTimeIST } from "@/lib/utils";
 
-import {
-  ORIGINAL_ARTICLES,
-  CURATED_BRIEFS,
+import type {
   OriginalArticle,
   CuratedBrief,
-} from "@/data/demoContent";
-import { SEED_ARTICLES } from "@/data/seedArticles";
-
-function seedToOriginalArticle(art: any): OriginalArticle {
-  const isHi = art.language === "hi" || /[\u0900-\u097F]/.test(art.title || "");
-  const cat = (art.category || "india").toLowerCase();
-  const validCat = ["markets", "tech", "india", "world", "sports", "entertainment", "health", "explainers", "cricket", "festivals"].includes(cat)
-    ? cat
-    : cat === "politics" ? "india" : (cat === "ramayana" ? "festivals" : "markets");
-
-  return {
-    id: `seed-${art.id}`,
-    slug: art.slug,
-    language: isHi ? "hi" : "en",
-    title: isHi ? (art.title_hi || art.title) : (art.title_en || art.title),
-    title_hi: art.title_hi || art.title,
-    deck: isHi ? (art.summary_hi || art.summary || "") : (art.summary_en || art.summary || ""),
-    deck_hi: art.summary_hi || art.summary || "",
-    category: validCat as any,
-    topic: art.topic,
-    medical_reviewed: art.medical_reviewed,
-    medical_reviewer_name: art.medical_reviewer_name,
-    medical_reviewer_credentials: art.medical_reviewer_credentials,
-    updated_at: art.updated_at,
-    why_it_matters_today: art.why_it_matters_today,
-    who_is_affected: art.who_is_affected,
-    what_readers_are_searching_for: art.what_readers_are_searching_for,
-    primary_source: art.primary_source,
-    image_license: art.image_license,
-    image_photographer: art.image_photographer,
-    event_date: art.event_date,
-    event_date_formatted: art.event_date_formatted,
-    event_type: art.event_type,
-    event_region: art.event_region,
-    is_preview: art.is_preview,
-    is_live_cricket: art.is_live_cricket,
-    match_id: art.match_id,
-    live_score: art.live_score,
-    match_status: art.match_status,
-    score_verified_at: art.score_verified_at,
-    author: {
-      id: "pankhudi-sharma",
-      name: art.author_name || "Pankhudi Sharma",
-      slug: "pankhudi-sharma",
-      role: isHi ? "वरिष्ठ डिजिटल संपादक" : "Senior Digital Editor",
-      bio: isHi
-        ? "राष्ट्रीय नीति, प्रौद्योगिकी और आर्थिक रुझानों पर 15 वर्षों से अधिक के अनुभव के साथ खोजी पत्रकारिता।"
-        : (art.author_bio || "Senior Digital Editor covering national policy, frontier tech, and lifestyle trends with over 15 years of investigative journalism experience."),
-      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
-      email: "news@zestfeedx.com",
-    },
-    published_at: art.published_at || new Date().toISOString(),
-    reading_time_mins: parseInt(art.read_time) || 6,
-    word_count: 1100,
-    hero_image: art.image_url || "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1600&q=85",
-    hero_image_caption: art.image_alt || art.title,
-    hero_image_credit: art.image_courtesy || "ZestFeedX Digital Archives",
-    key_takeaways: isHi
-      ? [
-        "विभागीय समीक्षा एवं उच्चस्तरीय वैधानिक निगरानी सक्रिय।",
-        "विधिक दिशा-निर्देशों के अनुरूप शत-प्रतिशत अनुपालन सुनिश्चित।",
-        "संपादकीय अनुसंधान डेस्क द्वारा नीतिगत प्रभावों का लगातार विश्लेषण।",
-      ]
-      : [
-        art.summary_en || art.summary || "Verified multi-source investigative dispatch.",
-        "Primary agency and gazette cross-verification completed.",
-        "Strategic implications monitored by editorial research desk.",
-      ],
-    content_markdown: isHi ? (art.content_hi || art.content || "") : (art.content_en || art.content || ""),
-    why_it_matters: isHi ? (art.summary_hi || art.summary || "") : (art.summary_en || art.summary || ""),
-    citations: [
-      {
-        label: art.source_name || "Verified Press Wire",
-        url: art.source_url || `https://zestfeedx.com/article/${art.slug}`,
-        publisher: art.source_name || "Official Wire",
-      },
-    ],
-    tags: art.tags ? (typeof art.tags === "string" ? art.tags.split(",").map((t: string) => t.trim()) : art.tags) : [art.category, "Breaking"],
-    is_lead_story: false,
-    is_secondary_story: false,
-    is_trending: true,
-  };
-}
+} from "@/data/types";
 
 function SearchParamsWatcher({
   onParams,
@@ -124,11 +41,19 @@ function SearchParamsWatcher({
 interface HomePageContentProps {
   initialLanguage?: "en" | "hi";
   initialEdition?: "india" | "world";
+  initialArticles?: OriginalArticle[];
+  initialCuratedReads?: CuratedBrief[];
+  initialCuratedBriefs?: CuratedBrief[];
+  breakingItems?: BreakingItem[];
 }
 
 export function HomePageContent({
   initialLanguage = "en",
   initialEdition = "india",
+  initialArticles = [],
+  initialCuratedReads = [],
+  initialCuratedBriefs = [],
+  breakingItems = [],
 }: HomePageContentProps) {
   const [currentLanguage, setCurrentLanguage] = useState<"en" | "hi">(initialLanguage);
   const [currentEdition, setCurrentEdition] = useState<"india" | "world">(initialEdition);
@@ -148,77 +73,26 @@ export function HomePageContent({
     []
   );
 
-  // Merge newest seed articles (hourly verified scraper) with flagship original investigations
-  const convertedSeeds = React.useMemo(() => {
-    return (SEED_ARTICLES || []).map(seedToOriginalArticle);
-  }, []);
-
-  const allArticles = React.useMemo(() => {
-    let list: OriginalArticle[] = [];
-    const hasDevanagari = (t?: string) => /[\u0900-\u097F]/.test(t || "");
-    if (currentLanguage === "hi") {
-      list = convertedSeeds.filter((a) => a.language === "hi" || hasDevanagari(a.title));
-    } else {
-      const enSeeds = convertedSeeds.filter((a) => a.language === "en" && !hasDevanagari(a.title));
-      list = [...enSeeds, ...ORIGINAL_ARTICLES];
-    }
-    // Sort strictly by actual ZestFeedX published_at timestamp descending
-    return list.sort((a, b) => {
-      const dateA = a.published_at ? new Date(a.published_at).getTime() : 0;
-      const dateB = b.published_at ? new Date(b.published_at).getTime() : 0;
-      return dateB - dateA;
-    });
-  }, [convertedSeeds, currentLanguage]);
+  const allArticles = initialArticles;
 
   // Edition-specific story prioritization
   const leadStory = React.useMemo(() => {
     if (currentEdition === "world") {
-      return (
-        allArticles.find((a) => a.category === "world") ||
-        ORIGINAL_ARTICLES.find((a) => a.id === "art-2") ||
-        allArticles[0]
-      );
+      return allArticles.find((a) => a.category === "world") || allArticles[0];
     }
-    // Lead story is ALWAYS the newest hourly verified breaking dispatch
-    return allArticles[0] || ORIGINAL_ARTICLES[0];
+    return allArticles[0];
   }, [currentEdition, allArticles]);
 
   const secondaryStories = React.useMemo(() => {
+    if (!leadStory) return [];
     if (currentEdition === "world") {
       const worldArticles = allArticles.filter((a) => a.category === "world" && a.slug !== leadStory.slug);
       if (worldArticles.length >= 2) return worldArticles.slice(0, 2);
-      return [
-        ORIGINAL_ARTICLES.find((a) => a.id === "art-9") || allArticles[1],
-        ORIGINAL_ARTICLES.find((a) => a.id === "art-3") || allArticles[2],
-      ];
     }
-    // Next 2 freshest stories
     return allArticles.filter((a) => a.slug !== leadStory.slug).slice(0, 2);
   }, [currentEdition, allArticles, leadStory]);
 
-  // Top 5 Curated Reads on the right side of the Hero Grid
-  const curatedReads: CuratedBrief[] = React.useMemo(() => {
-    const rawSeeds = SEED_ARTICLES || [];
-    const filteredSeeds = rawSeeds.filter((s) => {
-      const isHi = s.language === "hi" || /[\u0900-\u097F]/.test(s.title || "");
-      return currentLanguage === "hi" ? isHi : !isHi;
-    });
-
-    if (filteredSeeds.length >= 8) {
-      return filteredSeeds.slice(3, 8).map((s) => ({
-        id: `brief-${s.id}`,
-        title: currentLanguage === "hi" ? (s.title_hi || s.title) : (s.title_en || s.title),
-        title_hi: s.title_hi || s.title,
-        summary: currentLanguage === "hi" ? (s.summary_hi || s.summary || "") : (s.summary_en || s.summary || ""),
-        source_name: s.source_name || "Verified Press Wire",
-        source_url: `/article/${s.slug}`,
-        published_at: s.published_at || new Date().toISOString(),
-        category: (s.category || "india") as any,
-        language: currentLanguage,
-      }));
-    }
-    return CURATED_BRIEFS;
-  }, [currentLanguage]);
+  const curatedReads: CuratedBrief[] = initialCuratedReads;
 
   // Group by vertical for Section 7 (Markets, Tech, India Policy)
   const marketsOriginal = React.useMemo(() => {
@@ -234,16 +108,16 @@ export function HomePageContent({
   }, [allArticles]);
 
   const marketsCurated = React.useMemo(() => {
-    return CURATED_BRIEFS.filter((b) => b.category === "markets" || b.category === "tech");
-  }, []);
+    return initialCuratedBriefs.filter((b) => b.category === "markets" || b.category === "tech");
+  }, [initialCuratedBriefs]);
 
   const techCurated = React.useMemo(() => {
-    return CURATED_BRIEFS.filter((b) => b.category === "tech");
-  }, []);
+    return initialCuratedBriefs.filter((b) => b.category === "tech");
+  }, [initialCuratedBriefs]);
 
   const indiaCurated = React.useMemo(() => {
-    return CURATED_BRIEFS.filter((b) => b.category === "india" || b.category === "health" || b.category === "world");
-  }, []);
+    return initialCuratedBriefs.filter((b) => b.category === "india" || b.category === "health" || b.category === "world");
+  }, [initialCuratedBriefs]);
 
   // Filter 24x7 Wire Dispatches
   const wireArticles = React.useMemo(() => {
@@ -270,9 +144,10 @@ export function HomePageContent({
   const isHindi = currentLanguage === "hi";
 
   return (
-    <div className={`min-h-screen flex flex-col bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] transition-colors ${isHindi ? "font-hindi" : ""}`}>
+    <div lang={isHindi ? "hi" : "en"} className={`min-h-screen flex flex-col bg-[#FAF8F4] dark:bg-[#080C16] text-[#0B1020] dark:text-[#F1F5F9] transition-colors ${isHindi ? "font-hindi" : ""}`}>
+      <SetHtmlLang lang={isHindi ? "hi" : "en"} />
       {/* Breaking Strip */}
-      <BreakingStrip currentLanguage={currentLanguage} />
+      <BreakingStrip currentLanguage={currentLanguage} items={breakingItems} />
 
       {/* Compact Live India Pulse Bar */}
       <LiveIndiaPulse currentLanguage={currentLanguage} />
@@ -317,7 +192,7 @@ export function HomePageContent({
                     className="p-4 bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-lg flex flex-col justify-between"
                   >
                     <div>
-                      <span className="text-[10px] uppercase font-bold text-[#FF5A1F]">
+                      <span className="text-xs uppercase font-bold text-[#FF5A1F]">
                         {art.category}
                       </span>
                       <Link href={`/article/${art.slug}/`}>
@@ -329,7 +204,7 @@ export function HomePageContent({
                         {isHindi && art.deck_hi ? art.deck_hi : art.deck}
                       </p>
                     </div>
-                    <div className="mt-4 pt-3 border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                    <div className="mt-4 pt-3 border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-xs text-[#525866] dark:text-[#94A3B8]">
                       <span>{art.author.name}</span>
                       <ReaderCounter slug={art.slug} compact={true} />
                     </div>
@@ -427,14 +302,14 @@ export function HomePageContent({
                             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                             className="object-cover group-hover:scale-105 transition-transform duration-500"
                           />
-                          <span className="absolute top-2.5 left-2.5 bg-[#0B1020]/90 backdrop-blur-xs text-white text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded shadow-xs">
+                          <span className="absolute top-2.5 left-2.5 bg-[#0B1020]/90 backdrop-blur-xs text-white text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded shadow-xs">
                             {article.category}
                           </span>
                         </Link>
 
                         {/* Content */}
                         <div className="p-4">
-                          <div className="flex items-center gap-2 text-[10px] text-[#525866] dark:text-[#94A3B8] mb-2 font-mono">
+                          <div className="flex items-center gap-2 text-xs text-[#525866] dark:text-[#94A3B8] mb-2 font-mono">
                             <Clock className="w-3 h-3" />
                             <span>{formatRelativeTimeIST(article.published_at)}</span>
                             <span>•</span>
@@ -457,7 +332,7 @@ export function HomePageContent({
                       </div>
 
                       {/* Footer Byline & Stats */}
-                      <div className="px-4 py-3 bg-white dark:bg-[#0F172A] border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                      <div className="px-4 py-3 bg-white dark:bg-[#0F172A] border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-xs text-[#525866] dark:text-[#94A3B8]">
                         <span className="font-medium text-[#0B1020] dark:text-[#F1F5F9]">
                           {article.author.name}
                         </span>

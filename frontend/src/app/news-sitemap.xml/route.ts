@@ -2,6 +2,10 @@ import { NextResponse } from "next/server";
 import { ORIGINAL_ARTICLES } from "@/data/demoContent";
 import { SEED_ARTICLES } from "@/data/seedArticles";
 
+export const dynamic = "force-dynamic";
+
+const BASE_URL = "https://zestfeedx.com";
+
 function escapeXml(str: string): string {
   return str
     .replace(/&/g, "&amp;")
@@ -11,78 +15,67 @@ function escapeXml(str: string): string {
     .replace(/'/g, "&apos;");
 }
 
-function toIso8601(dateStr: string): string {
-  try {
-    const d = new Date(dateStr);
-    if (!isNaN(d.getTime())) {
-      return d.toISOString();
-    }
-  } catch { }
-  return new Date().toISOString();
+function isOriginalDeskItem(art: any): boolean {
+  const src = (art.source_name || "").toLowerCase();
+  if (!src) return true;
+  return src.includes("zestfeedx");
 }
 
 export async function GET() {
-  const baseUrl = "https://zestfeedx.com";
-  const now = Date.now();
-  const twoDaysMs = 48 * 60 * 60 * 1000;
+  const cutoffMs = Date.now() - 48 * 60 * 60 * 1000;
+  const seen = new Set<string>();
+  const urls: string[] = [];
 
-  // Filter articles published in the last 48 hours for Google News compliance
-  const allArticles = [
+  const candidates = [
     ...ORIGINAL_ARTICLES.map((a) => ({
       slug: a.slug,
       title: a.title,
       published_at: a.published_at,
-      lang: "en",
-      timestamp: new Date(a.published_at).getTime(),
+      language: a.language || "en",
+      original: true,
     })),
-    ...SEED_ARTICLES.map((s) => ({
-      slug: s.slug,
-      title: s.title_en || s.title,
-      published_at: s.published_at,
-      lang: (s.language === "hi" || /[\u0900-\u097F]/.test(s.title)) ? "hi" : "en",
-      timestamp: new Date(s.published_at).getTime(),
+    ...SEED_ARTICLES.filter(isOriginalDeskItem).map((a) => ({
+      slug: a.slug,
+      title: a.language === "hi" ? (a.title_hi || a.title) : (a.title_en || a.title),
+      published_at: a.published_at,
+      language: a.language === "hi" || /[\u0900-\u097F]/.test(a.title || "") ? "hi" : "en",
+      original: true,
     })),
   ];
 
-  allArticles.sort((a, b) => b.timestamp - a.timestamp);
+  for (const item of candidates) {
+    if (!item.slug || !item.published_at) continue;
+    const pubMs = new Date(item.published_at).getTime();
+    if (Number.isNaN(pubMs) || pubMs < cutoffMs) continue;
+    const url = `${BASE_URL}/article/${item.slug}/`;
+    if (seen.has(url)) continue;
+    seen.add(url);
 
-  let recent = allArticles.filter((a) => !isNaN(a.timestamp) && now - a.timestamp <= twoDaysMs);
-  if (recent.length === 0) {
-    recent = allArticles.slice(0, 30).map((a) => ({
-      ...a,
-      published_at: new Date().toISOString(),
-    }));
-  } else if (recent.length > 50) {
-    recent = recent.slice(0, 50);
-  }
-
-  const xmlEntries = recent
-    .map(
-      (a) => `  <url>
-    <loc>${baseUrl}/article/${a.slug}/</loc>
+    const pubIso = new Date(pubMs).toISOString();
+    urls.push(`  <url>
+    <loc>${escapeXml(url)}</loc>
     <news:news>
       <news:publication>
         <news:name>ZestFeedX</news:name>
-        <news:language>${a.lang}</news:language>
+        <news:language>${item.language}</news:language>
       </news:publication>
-      <news:publication_date>${toIso8601(a.published_at)}</news:publication_date>
-      <news:title>${escapeXml(a.title)}</news:title>
+      <news:publication_date>${pubIso}</news:publication_date>
+      <news:title>${escapeXml(item.title || "")}</news:title>
     </news:news>
-  </url>`
-    )
-    .join("\n");
+  </url>`);
+  }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-${xmlEntries}
+${urls.join("\n")}
 </urlset>`;
 
   return new NextResponse(xml, {
     status: 200,
     headers: {
       "Content-Type": "application/xml; charset=utf-8",
-      "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=600",
+      "Cache-Control": "public, max-age=300",
     },
   });
 }

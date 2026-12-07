@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
 import { Search, Bell, Menu, X, ArrowUpRight } from "lucide-react";
 
 export const CATEGORIES = [
@@ -50,9 +49,9 @@ export default function Masthead({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-3">
         <div className="flex items-center justify-between border-b border-[#E8E4DC] dark:border-[#1E293B] pb-3">
           {/* Left Metadata */}
-          <div className="hidden sm:block text-[11px] text-[#525866] dark:text-[#94A3B8] font-serif leading-tight">
+          <div className="hidden sm:block text-xs text-[#525866] dark:text-[#94A3B8] font-serif leading-tight">
             <p className="font-semibold text-[#0B1020] dark:text-[#F1F5F9]">{todayIST}</p>
-            <p className="text-[10px] tracking-wide text-[#FF5A1F] uppercase font-sans font-bold">
+            <p className="text-xs tracking-wide text-[#FF5A1F] uppercase font-sans font-bold">
               New Delhi • London • Singapore • New York
             </p>
           </div>
@@ -63,7 +62,7 @@ export default function Masthead({
               <div className="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#0B1020] dark:text-[#F1F5F9] hover:opacity-95 transition-opacity">
                 ZestFeed<span className="text-[#FF5A1F] italic font-serif">X</span>
               </div>
-              <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.25em] font-sans text-[#525866] dark:text-[#94A3B8] mt-0.5 font-medium">
+              <p className="text-xs sm:text-xs uppercase tracking-[0.25em] font-sans text-[#525866] dark:text-[#94A3B8] mt-0.5 font-medium">
                 Journalism of Record for India & the Diaspora
               </p>
             </Link>
@@ -83,7 +82,7 @@ export default function Masthead({
             {/* Subscribe / Newsletter CTA */}
             <Link
               href="#newsletter"
-              className="hidden sm:inline-flex items-center gap-1 bg-[#0B1020] dark:bg-[#F1F5F9] text-white dark:text-[#0B1020] hover:bg-[#FF5A1F] dark:hover:bg-[#FF5A1F] dark:hover:text-white px-3 py-1.5 rounded text-[11px] font-semibold tracking-wide transition-all shadow-xs"
+              className="hidden sm:inline-flex items-center gap-1 bg-[#0B1020] dark:bg-[#F1F5F9] text-white dark:text-[#0B1020] hover:bg-[#FF5A1F] dark:hover:bg-[#FF5A1F] dark:hover:text-white px-3 py-1.5 rounded text-xs font-semibold tracking-wide transition-all shadow-xs"
             >
               <span>The Dispatch</span>
               <ArrowUpRight className="w-3 h-3" />
@@ -116,7 +115,7 @@ export default function Masthead({
               {searchQuery && (
                 <button
                   onClick={() => onSearchChange("")}
-                  className="absolute right-3 top-2 text-[10px] text-[#94A3B8] hover:text-[#0B1020] dark:hover:text-white"
+                  className="absolute right-3 top-2 text-xs text-[#94A3B8] hover:text-[#0B1020] dark:hover:text-white"
                 >
                   Clear
                 </button>
@@ -141,7 +140,7 @@ export default function Masthead({
                       onSelectCategory(cat.id);
                       setMobileMenuOpen(false);
                     }}
-                    className={`px-3 py-1.5 rounded-sm transition-colors text-[11px] sm:text-xs font-semibold tracking-tight inline-block ${
+                    className={`px-3 py-1.5 rounded-sm transition-colors text-xs sm:text-xs font-semibold tracking-tight inline-block ${
                       isSelected
                         ? "text-[#FF5A1F]"
                         : "text-[#525866] dark:text-[#94A3B8] hover:text-[#0B1020] dark:hover:text-[#FFFFFF]"
@@ -150,10 +149,8 @@ export default function Masthead({
                     {title}
                   </Link>
                   {isSelected && (
-                    <motion.div
-                      layoutId="categoryActiveIndicator"
-                      className="absolute bottom-0 left-2 right-2 h-0.5 bg-[#FF5A1F]"
-                      transition={{ type: "spring", stiffness: 450, damping: 35 }}
+                    <div
+                      className="absolute bottom-0 left-2 right-2 h-0.5 bg-[#FF5A1F] transition-all"
                     />
                   )}
                 </li>
@@ -166,7 +163,7 @@ export default function Masthead({
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
         <div className="sm:hidden border-t border-[#E8E4DC] dark:border-[#1E293B] bg-[#FAF8F4] dark:bg-[#0F172A] px-4 py-4 space-y-3">
-          <p className="text-[10px] uppercase font-bold tracking-widest text-[#94A3B8]">Categories</p>
+          <p className="text-xs uppercase font-bold tracking-widest text-[#94A3B8]">Categories</p>
           <div className="grid grid-cols-2 gap-2 text-xs">
             {CATEGORIES.map((cat) => (
               <Link

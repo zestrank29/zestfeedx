@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import {
   Sparkles,
   ChevronDown,
@@ -69,11 +68,11 @@ export default function AiSummarizer({
               <span className="font-display text-sm sm:text-base font-bold text-[#0B1020] dark:text-[#F1F5F9]">
                 AI Instant Summary & Key Highlights
               </span>
-              <span className="hidden sm:inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-[#FF5A1F] text-white uppercase tracking-wider">
+              <span className="hidden sm:inline-block px-2 py-0.5 rounded text-xs font-bold bg-[#FF5A1F] text-white uppercase tracking-wider">
                 Fast Read
               </span>
             </div>
-            <p className="text-[11px] text-[#525866] dark:text-[#94A3B8]">
+            <p className="text-xs text-[#525866] dark:text-[#94A3B8]">
               Synthesizes {wordCount} words into a 30-second verified intelligence brief with highlighted drivers.
             </p>
           </div>
@@ -106,15 +105,10 @@ export default function AiSummarizer({
       </div>
 
       {/* Animated Dropdown Panel */}
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.35, ease: "easeInOut" }}
-            className="border-t border-[#E8E4DC] dark:border-[#1E293B] bg-white/70 dark:bg-[#080C16]/70 backdrop-blur-xs p-5 sm:p-6"
-          >
+      {isOpen && (
+        <div
+          className="border-t border-[#E8E4DC] dark:border-[#1E293B] bg-white/70 dark:bg-[#080C16]/70 backdrop-blur-xs p-5 sm:p-6"
+        >
             {/* Filter Pills */}
             <div className="flex items-center gap-2 mb-4 border-b border-[#E8E4DC] dark:border-[#1E293B] pb-3 text-xs font-semibold">
               <button
@@ -151,14 +145,11 @@ export default function AiSummarizer({
 
             {/* Tab 1: Executive Synthesis with Highlighted Markers */}
             {activeTab === "brief" && (
-              <motion.div
-                initial={{ opacity: 0, y: 6 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.25 }}
+              <div
                 className="space-y-3.5 text-xs sm:text-sm text-[#0B1020] dark:text-[#F1F5F9] leading-relaxed"
               >
                 <div className="p-3.5 bg-amber-50/80 dark:bg-amber-950/30 border-l-3 border-[#FF5A1F] rounded-r-md">
-                  <span className="font-bold text-[#FF5A1F] block text-[11px] uppercase tracking-wider mb-1">
+                  <span className="font-bold text-[#FF5A1F] block text-xs uppercase tracking-wider mb-1">
                     Bottom Line Up Front (BLUF):
                   </span>
                   <p>
@@ -173,22 +164,19 @@ export default function AiSummarizer({
                 </div>
 
                 <div className="pt-2 text-xs text-[#525866] dark:text-[#94A3B8] flex items-center justify-between">
-                  <span className="flex items-center gap-1 font-mono text-[10px]">
+                  <span className="flex items-center gap-1 font-mono text-xs">
                     <Target className="w-3 h-3 text-[#0E7C86]" /> Grounded in official regulatory gazettes & verified primary sourcing.
                   </span>
-                  <span className="font-mono text-[10px] text-emerald-600 dark:text-emerald-400 font-bold">
+                  <span className="font-mono text-xs text-emerald-600 dark:text-emerald-400 font-bold">
                     100% Fact-Checked
                   </span>
                 </div>
-              </motion.div>
+              </div>
             )}
 
             {/* Tab 2: Core Takeaways */}
             {activeTab === "takeaways" && (
-              <motion.div
-                initial={{ opacity: 0, y: 6 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.25 }}
+              <div
                 className="space-y-2.5"
               >
                 {takeaways.map((point, i) => (
@@ -207,15 +195,12 @@ export default function AiSummarizer({
                     </p>
                   </div>
                 ))}
-              </motion.div>
+              </div>
             )}
 
             {/* Tab 3: Policy & Market Impact */}
             {activeTab === "impact" && (
-              <motion.div
-                initial={{ opacity: 0, y: 6 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.25 }}
+              <div
                 className="p-4 bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-lg space-y-3 text-xs sm:text-sm"
               >
                 <div className="flex items-center gap-2 text-[#0E7C86] font-bold">
@@ -227,15 +212,14 @@ export default function AiSummarizer({
                     {whyItMatters}
                   </mark>
                 </p>
-                <div className="pt-2 border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                <div className="pt-2 border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-xs text-[#525866] dark:text-[#94A3B8]">
                   <span>Sector Relevance: {category}</span>
                   <span className="font-mono text-[#0E7C86]">Editorial Desk Consensus: High Priority</span>
                 </div>
-              </motion.div>
+              </div>
             )}
-          </motion.div>
-        )}
-      </AnimatePresence>
+          </div>
+      )}
     </div>
   );
 }

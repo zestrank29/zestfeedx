@@ -69,7 +69,7 @@ export default function ArticleReaderToggle({
       {mode === "brief" && (
         <div className="mb-8 space-y-5 p-6 rounded-xl bg-white dark:bg-[#0F172A] border-2 border-[#FF5A1F]/40 shadow-sm">
           <div>
-            <span className="text-[11px] font-bold uppercase tracking-widest text-[#FF5A1F]">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#FF5A1F]">
               {isHindi ? "60-सेकंड मुख्य सारांश" : "60-Second Intelligence Brief"}
             </span>
             <p className="mt-2 text-base font-medium leading-relaxed text-[#0B1020] dark:text-[#F1F5F9]">
