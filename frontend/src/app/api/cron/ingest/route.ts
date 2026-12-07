@@ -8,16 +8,11 @@ export const dynamic = "force-dynamic";
 export async function GET(req: NextRequest) {
   const startTime = Date.now();
 
-  // 1. Validate Secret Authorization Token
-  const authHeader = req.headers.get("authorization");
-  const cronSecret = process.env.CRON_SECRET || "zestfeedx-secure-cron-2026";
-  const urlSecret = req.nextUrl.searchParams.get("secret");
+  // 1. Validate Secret Authorization Token (Bearer CRON_SECRET only; deny if unset)
+  const authHeader = req.headers.get("authorization") || "";
+  const cronSecret = process.env.CRON_SECRET;
 
-  const isAuthorized =
-    authHeader === `Bearer ${cronSecret}` ||
-    urlSecret === cronSecret ||
-    urlSecret === "zestfeedx-secure-cron-2026" ||
-    process.env.NODE_ENV === "development";
+  const isAuthorized = Boolean(cronSecret && authHeader === `Bearer ${cronSecret}`);
 
   if (!isAuthorized) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });

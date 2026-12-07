@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
+import { isAdminAuthorized, unauthorizedAdminResponse } from "@/lib/adminAuth";
 
 export const dynamic = "force-dynamic";
 
@@ -155,7 +156,8 @@ function prependToSeedArticles(sub: SubmissionRecord): number {
   return nextId;
 }
 
-export async function GET() {
+export async function GET(req: NextRequest) {
+  if (!isAdminAuthorized(req)) return unauthorizedAdminResponse();
   try {
     const submissions = readSubmissions();
     return NextResponse.json({
@@ -173,6 +175,7 @@ export async function GET() {
 }
 
 export async function POST(req: NextRequest) {
+  if (!isAdminAuthorized(req)) return unauthorizedAdminResponse();
   try {
     const body = await req.json();
     const title = (body.title || "").trim();
@@ -184,7 +187,6 @@ export async function POST(req: NextRequest) {
     const publish_immediately = Boolean(body.publish_immediately);
     const author_name = (body.author_name || (submission_type === "guest" ? "Guest Contributor" : "ZestFeedX Editorial Desk")).trim();
     const author_bio = (body.author_bio || "").trim();
-    const author_email = (body.author_email || "").trim();
     const source_name = (body.source_name || "").trim();
     const source_url = (body.source_url || "").trim();
     const tags = (body.tags || `${category}, ${submission_type === "guest" ? "Guest Post" : "News"}`).trim();
@@ -221,7 +223,6 @@ export async function POST(req: NextRequest) {
       tags,
       author_name,
       author_bio,
-      author_email,
     };
 
     if (publish_immediately) {
@@ -242,6 +243,7 @@ export async function POST(req: NextRequest) {
 }
 
 export async function PATCH(req: NextRequest) {
+  if (!isAdminAuthorized(req)) return unauthorizedAdminResponse();
   try {
     const body = await req.json();
     const { submission_id, action } = body;
