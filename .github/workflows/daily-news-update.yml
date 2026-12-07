@@ -1,15 +1,7 @@
-name: Automated News Pipeline & Hostinger Deploy
+name: Build & Deploy (Manual)
 
 on:
-  push:
-    branches:
-      - main
-  schedule:
-    # 10:00 AM IST (04:30 UTC) - Site Owner's Configured Daily Slot
-    - cron: '30 4 * * *'
-    # Hourly cadence (minute 25) ensures immediate publication of breaking news
-    - cron: '25 * * * *'
-  workflow_dispatch: # Allows 1-click manual trigger anytime from GitHub Actions tab
+  workflow_dispatch: # Manual trigger only; scraping is separated from build/deploy
 
 # Prevent overlapping runs
 concurrency:
@@ -17,10 +9,10 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  scrape-build-and-deploy:
+  build-and-deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
@@ -34,17 +26,6 @@ jobs:
           fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: 🐍 Setup Python 3.11
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-          cache: 'pip'
-
-      - name: 📦 Install Python Dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install Pillow googlenewsdecoder beautifulsoup4
-
       - name: ⚙️ Setup Node.js 20
         uses: actions/setup-node@v4
         with:
@@ -57,14 +38,7 @@ jobs:
           cd frontend
           npm install
 
-      - name: 🔄 Scrape Latest News & Generate Dispatches
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: |
-          python scripts/auto_scrape_and_publish.py
-          node scripts/generate_news_sitemap.js
-
-      - name: 🏗️ Build Static Next.js Frontend & Sitemaps
+      - name: 🏗️ Build Next.js Frontend
         run: |
           cd frontend
           npm run build
@@ -73,33 +47,13 @@ jobs:
         run: |
           cp frontend/public/.htaccess frontend/out/.htaccess || true
 
-      - name: 💾 Commit & Push Updated Dispatches to Repository
-        continue-on-error: true
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add frontend/src/data/seedArticles.ts frontend/public/
-          if git diff --staged --quiet; then
-            echo "No new dispatches to commit. Repository is up-to-date."
-          else
-            git commit -m "Auto-update latest news dispatches & sitemaps [skip ci]" || true
-            git pull --rebase origin main || true
-            git push origin main || true
-          fi
-
       - name: 🚀 Deploy to Hostinger via FTPS
-        continue-on-error: true
         if: env.HOSTINGER_FTP_PASSWORD != '' || env.FTP_PASSWORD != ''
         env:
           HOSTINGER_FTP_SERVER: ${{ secrets.HOSTINGER_FTP_SERVER || secrets.FTP_SERVER || 'ftp.zestfeedx.com' }}
-          HOSTINGER_FTP_USERNAME: ${{ secrets.HOSTINGER_FTP_USERNAME || secrets.FTP_USERNAME || 'u340027669' }}
+          HOSTINGER_FTP_USERNAME: ${{ secrets.HOSTINGER_FTP_USERNAME || secrets.FTP_USERNAME }}
           HOSTINGER_FTP_PASSWORD: ${{ secrets.HOSTINGER_FTP_PASSWORD || secrets.FTP_PASSWORD }}
           HOSTINGER_FTP_DIR: ${{ secrets.HOSTINGER_FTP_DIR }}
         run: |
           python scripts/deploy_ftps.py
-
-      - name: 📡 Auto-Submit Sitemaps & News to Google Search Console & IndexNow
-        continue-on-error: true
-        run: |
-          node scripts/auto_submit_search_console.js
 

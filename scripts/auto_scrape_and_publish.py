@@ -541,7 +541,24 @@ def fetch_feed_items(url, category, error_log):
         })
     return items
 
-def build_complete_article(art_id, item, seen_images):
+def build_unpublished_draft(item):
+    """Create an unpublished draft (headline + source link only; no copied body or source image)."""
+    raw_title = item["title"]
+    clean_title = re.sub(r'^[\"\']|[\"\']$', '', raw_title)
+    clean_title = re.sub(r'\s*-\s*(ANI News|The Hindu|The Times of India|NDTV|BBC|Reuters|Business Standard|Rediff|News On AIR|DD News|PIB).*$', '', clean_title).strip()
+    source_url = decode_source_url(item.get("link", ""))
+    source_name = item.get("source_name", "Official Wire")
+    is_hindi = bool(re.search(r'[\u0900-\u097F]', clean_title))
+
+    return {
+        "title": clean_title,
+        "category": item["category"],
+        "language": "hi" if is_hindi else "en",
+        "source_name": source_name,
+        "source_url": source_url,
+        "collected_at": now_utc().strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "status": "unpublished_draft",
+    }
     raw_title = item["title"]
     clean_title = re.sub(r'^[\"\']|[\"\']$', '', raw_title)
     clean_title = re.sub(r'\s*-\s*(ANI News|The Hindu|The Times of India|NDTV|BBC|Reuters|Business Standard|Rediff|News On AIR|DD News|PIB).*$', '', clean_title).strip()
@@ -783,150 +800,40 @@ def main():
                         if test_slug in existing_slugs or any(a.get("slug") == test_slug for a in queue.get("approved", [])):
                             continue
 
-                        art = build_complete_article(current_id, item, seen_images)
-                        if art is None:
-                            print(f"  - Skipped incomplete source: {title[:55]}...")
-                            continue
-                        collected_this_run.append(art)
-                        existing_slugs.add(art["slug"])
+                        draft = build_unpublished_draft(item)
+                        collected_this_run.append(draft)
                         existing_titles.add(title)
-                        current_id += 1
                         lang_collected += 1
-                        print(f"  ✓ Collected: [{cat.upper()}/{lang.upper()}] {art['title'][:60]}... ({art['source_name']})")
+                        print(f"  ✓ Draft queued: [{cat.upper()}/{lang.upper()}] {draft['title'][:60]}... ({draft['source_name']})")
 
                         if lang_collected >= 1:
                             break
                     if lang_collected >= 1:
                         break
 
-        # Step 2: Editorial Approval Pipeline
-        print(f"\n--- PHASE 2: EDITORIAL APPROVAL & SCHEDULING ({len(collected_this_run)} items) ---")
-        now_dt = now_utc()
-        approved_items = queue.get("approved", [])
-
-        for art in collected_this_run:
-            # Set scheduled publishing time: immediately or at target 10:00 AM IST slot
-            art["scheduled_for"] = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-            art["editorial_approved"] = True
-            art["approved_at"] = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-            approved_items.append(art)
-            print(f"  ✓ Approved: {art['slug']} (Scheduled for: {art['scheduled_for']})")
-
-        queue["approved"] = approved_items
-
-        # Step 3: Process Overdue & Scheduled Publishing
-        print("\n--- PHASE 3: SCHEDULED PUBLISHING & RETRY PROCESSING ---")
-        now_iso = now_utc().strftime("%Y-%m-%dT%H:%M:%SZ")
-        to_publish = []
-        remaining_approved = []
-
-        for item in approved_items:
-            # If item scheduled_for <= now, publish it! (Guarantees missed runs are processed immediately)
-            if item.get("scheduled_for", "") <= now_iso:
-                to_publish.append(item)
-            else:
-                remaining_approved.append(item)
-
-        if to_publish:
-            print(f"Publishing {len(to_publish)} approved stories (including overdue queue)...")
-            # Format into TypeScript blocks
-            new_blocks = []
-            for art in to_publish:
-                block = "  {\n"
-                for k, v in art.items():
-                    if k in ["editorial_approved", "approved_at", "scheduled_for"]:
-                        continue # Internal queue fields
-                    if isinstance(v, bool):
-                        block += f"    {k}: {'true' if v else 'false'},\n"
-                    elif isinstance(v, (int, float)):
-                        block += f"    {k}: {v},\n"
-                    elif isinstance(v, str):
-                        clean_str = v.replace("\\", "\\\\").replace("`", "\\`").replace("${", "\\${")
-                        block += f"    {k}: `{clean_str}`,\n"
-                block += "  },"
-                new_blocks.append(block)
-
-            insert_str = "\n".join(new_blocks) + "\n"
-
-            # Prepend into SEED_ARTICLES
-            with open(SEED_FILE, "r", encoding="utf-8") as f:
-                old_content = f.read()
-
-            pattern = r'(export const SEED_ARTICLES: Article\[\] = \[\s*)'
-            updated_content = re.sub(pattern, r'\1\n' + insert_str, old_content, count=1)
-
-            with open(SEED_FILE, "w", encoding="utf-8") as f:
-                f.write(updated_content)
-
-            published_count = len(to_publish)
-            print(f"✅ Successfully wrote {published_count} new articles to {SEED_FILE}")
-
-            # Keep published history
-            queue["published_history"] = (queue.get("published_history", []) + [a["slug"] for a in to_publish])[-100:]
-            queue["approved"] = remaining_approved
-            save_queue(queue)
-
-            # Step 4: Advance Festival Previews & Fast Cricket Monitoring
-            print("\n--- PHASE 4: FESTIVAL CALENDAR & CRICKET MONITOR ---")
-            try:
-                fest_script = os.path.join(SCRIPTS_DIR, "festival_publisher.py")
-                if os.path.exists(fest_script):
-                    subprocess.run([sys.executable, fest_script], check=False)
-            except Exception as e:
-                print(f"[Festival Publisher] Notice: {e}")
-
-            try:
-                cricket_script = os.path.join(SCRIPTS_DIR, "cricket_monitor.py")
-                if os.path.exists(cricket_script):
-                    subprocess.run([sys.executable, cricket_script], check=False)
-            except Exception as e:
-                print(f"[Cricket Monitor] Notice: {e}")
-
-            # Step 5: Regenerate sitemaps & feeds
-            print("\n--- PHASE 5: SITEMAP & DISCOVERY CACHE REFRESH ---")
-            gen_script = os.path.join(SCRIPTS_DIR, "generate_news_sitemap.js")
-            if os.path.exists(gen_script):
-                subprocess.run(["node", gen_script], check=False)
-            
-            # Step 6: Instant Engine Submission (IndexNow & Google)
-            idx_script = os.path.join(SCRIPTS_DIR, "auto_submit_search_console.js")
-            if os.path.exists(idx_script):
-                subprocess.run(["node", idx_script], check=False)
-
-        else:
-            print("No items scheduled for publication in this exact window.")
-            save_queue(queue)
-
-        # Calculate next scheduled run in IST
-        now_i = now_ist()
-        # Next hourly slot at :25, and owner's fixed daily slot at 10:00 AM IST
-        next_hourly = (now_i + timedelta(hours=1)).replace(minute=25, second=0, microsecond=0)
-        daily_10am = now_i.replace(hour=10, minute=0, second=0, microsecond=0)
-        if now_i >= daily_10am:
-            daily_10am += timedelta(days=1)
-
-        next_str = f"{format_ist(next_hourly)} (Hourly slot) & {format_ist(daily_10am)} (Owner 10:00 AM slot)"
+        # Store ONLY unpublished drafts (headline + link) in collected queue for human writers
+        existing_collected = queue.get("collected", [])
+        queue["collected"] = (collected_this_run + existing_collected)[:100]
+        save_queue(queue)
 
         update_status({
             "last_run_at": now_utc().strftime("%Y-%m-%dT%H:%M:%SZ"),
             "last_run_ist": format_ist(),
-            "next_scheduled_run_ist": next_str,
             "timezone": "Asia/Kolkata (IST, UTC+05:30)",
-            "configured_daily_time_ist": "10:00 AM IST",
             "status": "healthy" if len(recent_errors) < 3 else "warning",
             "approved_queue_size": len(queue.get("approved", [])),
-            "published_count": len(existing_slugs) + published_count,
+            "published_count": len(existing_slugs),
             "failure_count": len(recent_errors),
             "recent_errors": recent_errors[-10:],
-            "last_run_summary": f"Published {published_count} new articles. {len(queue.get('approved', []))} items currently in approved queue."
+            "last_run_summary": f"Queued {len(collected_this_run)} unpublished headline+link drafts for human review. Auto-publishing disabled."
         })
 
-        print(f"\n🎉 Publishing cycle completed! Published: {published_count}, Queue: {len(queue.get('approved', []))}")
+        print(f"\n✅ Queued {len(collected_this_run)} unpublished drafts in {QUEUE_FILE}. Auto-publishing is disabled.")
 
     finally:
         release_lock()
 
-    return published_count
+    return len(collected_this_run)
 
 if __name__ == "__main__":
     main()
