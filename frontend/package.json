@@ -28,7 +28,7 @@
     "next": "16.4.6",
     "playwright": "^1.65.1",
     "postcss": "^8.5.32",
-    "postgres": "^4.1.1",
+    "postgres": "^4.2.0",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "tailwind-merge": "^3.7.0",
