@@ -1,151 +1,83 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 import { ORIGINAL_ARTICLES } from "@/data/demoContent";
 import { SEED_ARTICLES } from "@/data/seedArticles";
+import { ALL_CATEGORIES } from "@/data/categories";
 
 export const dynamic = "force-static";
 
+const BASE_URL = "https://zestfeedx.com";
+
+function toValidDate(value?: string): Date | undefined {
+  if (!value) return undefined;
+  const d = new Date(value);
+  return Number.isNaN(d.getTime()) ? undefined : d;
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://zestfeedx.com";
+  const seen = new Set<string>();
+  const entries: MetadataRoute.Sitemap = [];
 
-  const staticRoutes: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/`,
-      lastModified: new Date(),
-      changeFrequency: "hourly",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/hi/`,
-      lastModified: new Date(),
-      changeFrequency: "hourly",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/topic/delhi-aqi/`,
-      lastModified: new Date(),
-      changeFrequency: "hourly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/data/gold-silver-price-india/`,
-      lastModified: new Date(),
-      changeFrequency: "hourly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/data/petrol-diesel-price-india/`,
-      lastModified: new Date(),
-      changeFrequency: "daily",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/explainers/`,
-      lastModified: new Date(),
-      changeFrequency: "daily",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/advertise/`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/about/`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/editorial-policy/`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/fact-check/`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.75,
-    },
-    {
-      url: `${baseUrl}/privacy-policy/`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/terms/`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/copyright-disclaimer/`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/contact/`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/corrections/`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/author/pankhudi-sharma/`,
-      lastModified: new Date(),
-      changeFrequency: "daily",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/author/rohan-sen/`,
-      lastModified: new Date(),
-      changeFrequency: "daily",
-      priority: 0.85,
-    },
+  const add = (url: string, lastModified?: Date) => {
+    if (seen.has(url)) return;
+    seen.add(url);
+    entries.push(lastModified ? { url, lastModified } : { url });
+  };
+
+  // Compute latest real article timestamp for section/home pages
+  let latestArticleDate: Date | undefined;
+  for (const a of [...SEED_ARTICLES, ...ORIGINAL_ARTICLES]) {
+    const d = toValidDate((a as any).updated_at || a.published_at);
+    if (d && (!latestArticleDate || d > latestArticleDate)) {
+      latestArticleDate = d;
+    }
+  }
+
+  // Core landing & language pages
+  add(`${BASE_URL}/`, latestArticleDate);
+  add(`${BASE_URL}/en/`, latestArticleDate);
+  add(`${BASE_URL}/hi/`, latestArticleDate);
+
+  // Editorial & institutional pages (excluding noindexed/unavailable data pages)
+  const staticPaths = [
+    "/about/",
+    "/contact/",
+    "/editorial-policy/",
+    "/fact-check/",
+    "/corrections/",
+    "/copyright-disclaimer/",
+    "/privacy-policy/",
+    "/terms/",
+    "/advertise/",
+    "/explainers/",
+    "/author/pankhudi-sharma/",
+    "/author/rohan-sen/",
   ];
+  for (const p of staticPaths) {
+    add(`${BASE_URL}${p}`);
+  }
 
-  const activeCategories = [
-    "markets",
-    "tech",
-    "india",
-    "politics",
-    "world",
-    "health",
-    "sports",
-    "entertainment",
-    "ramayana",
-    "explainers",
-  ];
+  // Category pages
+  for (const cat of ALL_CATEGORIES) {
+    add(`${BASE_URL}/category/${cat}/`, latestArticleDate);
+  }
 
-  const categoryRoutes: MetadataRoute.Sitemap = activeCategories.map((cat) => ({
-    url: `${baseUrl}/category/${cat}/`,
-    lastModified: new Date(),
-    changeFrequency: "daily",
-    priority: 0.85,
-  }));
+  // Original articles
+  for (const art of ORIGINAL_ARTICLES) {
+    if (!art.slug) continue;
+    add(
+      `${BASE_URL}/article/${art.slug}/`,
+      toValidDate(art.updated_at || art.published_at)
+    );
+  }
 
-  // Index all broadsheet articles (original investigations and verified dispatches)
-  const originalRoutes: MetadataRoute.Sitemap = ORIGINAL_ARTICLES.map((art) => ({
-    url: `${baseUrl}/article/${art.slug}/`,
-    lastModified: new Date(art.published_at),
-    changeFrequency: "hourly",
-    priority: art.is_lead_story ? 1.0 : 0.9,
-  }));
+  // Seed articles (deduplicated by URL)
+  for (const art of SEED_ARTICLES) {
+    if (!art.slug) continue;
+    add(
+      `${BASE_URL}/article/${art.slug}/`,
+      toValidDate((art as any).updated_at || art.published_at)
+    );
+  }
 
-  const seedRoutes: MetadataRoute.Sitemap = SEED_ARTICLES.map((art) => ({
-    url: `${baseUrl}/article/${art.slug}/`,
-    lastModified: new Date(art.published_at || Date.now()),
-    changeFrequency: "daily",
-    priority: 0.85,
-  }));
-
-  return [...staticRoutes, ...categoryRoutes, ...originalRoutes, ...seedRoutes];
+  return entries;
 }

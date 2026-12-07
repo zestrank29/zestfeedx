@@ -13,20 +13,9 @@ import { ORIGINAL_ARTICLES } from "@/data/demoContent";
 import CategoryFeed, { CategoryFeedArticle } from "./CategoryFeed";
 import LiveCricketWidget from "@/components/LiveCricketWidget";
 
-const CATEGORIES = [
-  "health",
-  "cricket",
-  "markets",
-  "tech",
-  "india",
-  "politics",
-  "world",
-  "sports",
-  "festivals",
-  "entertainment",
-  "ramayana",
-  "explainers",
-];
+import { ALL_CATEGORIES } from "@/data/categories";
+
+const CATEGORIES: readonly string[] = ALL_CATEGORIES;
 
 const CATEGORY_TITLES: Record<string, { title: string; subtitle: string }> = {
   health: {
