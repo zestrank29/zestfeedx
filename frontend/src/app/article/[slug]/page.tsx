@@ -247,7 +247,7 @@ export default async function ArticlePage({ params }: Props) {
               <li>
                 <Link
                   href={`/category/${article.category}/`}
-                  className="hover:text-[#0B1020] dark:hover:text-white uppercase font-bold text-[10px] text-[#0E7C86]"
+                  className="hover:text-[#0B1020] dark:hover:text-white uppercase font-bold text-xs text-[#0E7C86]"
                 >
                   {article.category}
                 </Link>
@@ -288,7 +288,7 @@ export default async function ArticlePage({ params }: Props) {
                   >
                     {article.author.name}
                   </Link>
-                  <p className="text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                  <p className="text-xs text-[#525866] dark:text-[#94A3B8]">
                     {article.author.role}
                   </p>
                 </div>
@@ -311,7 +311,7 @@ export default async function ArticlePage({ params }: Props) {
                     <span>Updated: {formatISTDate(article.updated_at!, true)}</span>
                   </div>
                 )}
-                <div className="flex items-center gap-2 mt-0.5 text-[11px]">
+                <div className="flex items-center gap-2 mt-0.5 text-xs">
                   <span className="flex items-center gap-1">
                     <Clock className="w-3 h-3" />
                     <span>{article.reading_time_mins} min read</span>
@@ -356,7 +356,7 @@ export default async function ArticlePage({ params }: Props) {
                     <span className="font-bold uppercase tracking-wider text-amber-900 dark:text-amber-300">
                       {article.event_type}
                     </span>
-                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-200 dark:bg-amber-900 text-amber-900 dark:text-amber-100">
+                    <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-amber-200 dark:bg-amber-900 text-amber-900 dark:text-amber-100">
                       Advance Verified Preview
                     </span>
                   </div>
@@ -375,7 +375,7 @@ export default async function ArticlePage({ params }: Props) {
                     <span className="w-2 h-2 rounded-full bg-[#D7263D] animate-ping" />
                     Live Cricket Match Centre
                   </span>
-                  <span className="font-mono text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                  <span className="font-mono text-xs text-[#525866] dark:text-[#94A3B8]">
                     Score verified: {article.score_verified_at || formatISTDate(article.updated_at || article.published_at, true)}
                   </span>
                 </div>
@@ -419,11 +419,11 @@ export default async function ArticlePage({ params }: Props) {
               <span className="leading-snug">{article.hero_image_caption}</span>
               <div className="flex items-center gap-2 shrink-0 flex-wrap">
                 {article.is_preview && (
-                  <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-700 dark:text-amber-400 border border-amber-500/20">
+                  <span className="text-xs font-bold px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-700 dark:text-amber-400 border border-amber-500/20">
                     File Photo
                   </span>
                 )}
-                <span className="font-mono text-[10px] text-[#94A3B8] dark:text-[#64748B]">
+                <span className="font-mono text-xs text-[#94A3B8] dark:text-[#64748B]">
                   {article.image_photographer
                     ? `Photo: ${article.image_photographer} (${article.image_license || "Editorial Wire"})`
                     : `Photo: ${article.hero_image_credit}`}
@@ -433,7 +433,7 @@ export default async function ArticlePage({ params }: Props) {
                     href={article.citations[0].url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[10px] font-semibold text-[#FF5A1F] hover:underline flex items-center gap-0.5"
+                    className="text-xs font-semibold text-[#FF5A1F] hover:underline flex items-center gap-0.5"
                     title="View original primary source report"
                   >
                     <span>Source Link</span>
@@ -586,7 +586,7 @@ export default async function ArticlePage({ params }: Props) {
               <ul className="space-y-1.5 text-xs">
                 {article.citations.map((c, i) => (
                   <li key={i} className="flex items-center gap-1.5">
-                    <span className="text-[#0E7C86] font-mono text-[10px]">[{i + 1}]</span>
+                    <span className="text-[#0E7C86] font-mono text-xs">[{i + 1}]</span>
                     <a
                       href={c.url}
                       target="_blank"
@@ -619,7 +619,7 @@ export default async function ArticlePage({ params }: Props) {
                   <h4 className="font-display text-base font-bold text-[#0B1020] dark:text-[#F1F5F9]">
                     About {article.author.name}
                   </h4>
-                  <p className="text-[11px] text-[#0E7C86] font-semibold">{article.author.role}</p>
+                  <p className="text-xs text-[#0E7C86] font-semibold">{article.author.role}</p>
                 </div>
                 <Link
                   href={`/author/${article.author.slug}/`}
@@ -655,7 +655,7 @@ export default async function ArticlePage({ params }: Props) {
                         className="object-cover group-hover:scale-105 transition-transform duration-300"
                       />
                     </Link>
-                    <span className="text-[10px] font-bold uppercase text-[#0E7C86]">
+                    <span className="text-xs font-bold uppercase text-[#0E7C86]">
                       {rel.category}
                     </span>
                     <Link href={`/article/${rel.slug}/`} className="block">

@@ -173,7 +173,7 @@ export default function AdvertiseContent() {
       <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
         {/* Hero Section */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FF5A1F]/10 text-[#FF5A1F] text-[10px] font-bold uppercase tracking-widest mb-3 font-mono">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FF5A1F]/10 text-[#FF5A1F] text-xs font-bold uppercase tracking-widest mb-3 font-mono">
             Commercial & Sponsored Partnerships 2026
           </span>
           <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#0B1020] dark:text-[#F1F5F9] leading-tight">
@@ -213,7 +213,7 @@ export default function AdvertiseContent() {
             <span className="font-display text-lg font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
               Editorial Review
             </span>
-            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">Human-reviewed sponsored placements</span>
+            <span className="text-xs text-[#525866] dark:text-[#94A3B8]">Human-reviewed sponsored placements</span>
           </div>
 
           <div className="bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-xl p-5 text-center shadow-xs">
@@ -221,7 +221,7 @@ export default function AdvertiseContent() {
             <span className="font-display text-lg font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
               Bilingual Reach
             </span>
-            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">English &amp; Hindi editions</span>
+            <span className="text-xs text-[#525866] dark:text-[#94A3B8]">English &amp; Hindi editions</span>
           </div>
 
           <div className="bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-xl p-5 text-center shadow-xs">
@@ -229,7 +229,7 @@ export default function AdvertiseContent() {
             <span className="font-display text-lg font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
               Clear Disclosure
             </span>
-            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">Explicit Sponsored &amp; Partner labelling</span>
+            <span className="text-xs text-[#525866] dark:text-[#94A3B8]">Explicit Sponsored &amp; Partner labelling</span>
           </div>
         </div>
 
@@ -259,7 +259,7 @@ export default function AdvertiseContent() {
                     }`}
                 >
                   {prod.recommended && (
-                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#FF5A1F] text-white text-[9px] font-bold uppercase tracking-widest px-2.5 py-0.5 rounded-full shadow-xs">
+                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#FF5A1F] text-white text-xs font-bold uppercase tracking-widest px-2.5 py-0.5 rounded-full shadow-xs">
                       {prod.badge}
                     </span>
                   )}
@@ -272,10 +272,10 @@ export default function AdvertiseContent() {
                       <span className="font-display text-3xl font-bold text-[#0B1020] dark:text-[#F1F5F9]">
                         {displayPrice}
                       </span>
-                      {isINR && <span className="text-[10px] text-[#94A3B8] block">+ 18% GST</span>}
+                      {isINR && <span className="text-xs text-[#94A3B8] block">+ 18% GST</span>}
                     </div>
 
-                    <div className="text-[10px] font-mono text-[#0E7C86] mb-4">
+                    <div className="text-xs font-mono text-[#0E7C86] mb-4">
                       Turnaround: {prod.delivery}
                     </div>
 
@@ -343,7 +343,7 @@ export default function AdvertiseContent() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="text-[11px] font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
+                    <label className="text-xs font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
                       Your Full Name *
                     </label>
                     <input
@@ -357,7 +357,7 @@ export default function AdvertiseContent() {
                   </div>
 
                   <div>
-                    <label className="text-[11px] font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
+                    <label className="text-xs font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
                       Company / Organization *
                     </label>
                     <input
@@ -373,7 +373,7 @@ export default function AdvertiseContent() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="text-[11px] font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
+                    <label className="text-xs font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
                       Business Email Address *
                     </label>
                     <input
@@ -387,7 +387,7 @@ export default function AdvertiseContent() {
                   </div>
 
                   <div>
-                    <label className="text-[11px] font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
+                    <label className="text-xs font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
                       Website URL
                     </label>
                     <input
@@ -403,7 +403,7 @@ export default function AdvertiseContent() {
                 {isINR && (
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="text-[11px] font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
+                      <label className="text-xs font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
                         GSTIN (for B2B Tax Credit)
                       </label>
                       <input
@@ -416,7 +416,7 @@ export default function AdvertiseContent() {
                     </div>
 
                     <div>
-                      <label className="text-[11px] font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
+                      <label className="text-xs font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
                         Registered Billing Address
                       </label>
                       <input
@@ -431,7 +431,7 @@ export default function AdvertiseContent() {
                 )}
 
                 <div>
-                  <label className="text-[11px] font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
+                  <label className="text-xs font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
                     Proposed Story Headline or Topic Angle *
                   </label>
                   <input
@@ -445,7 +445,7 @@ export default function AdvertiseContent() {
                 </div>
 
                 <div>
-                  <label className="text-[11px] font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
+                  <label className="text-xs font-bold uppercase tracking-wider text-[#525866] dark:text-[#94A3B8] block mb-1">
                     Outline or Draft Content
                   </label>
                   <textarea
@@ -463,7 +463,7 @@ export default function AdvertiseContent() {
                     <span className="font-semibold text-[#0B1020] dark:text-[#F1F5F9]">
                       Total Payable ({currentPlan.title}):
                     </span>
-                    <p className="text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                    <p className="text-xs text-[#525866] dark:text-[#94A3B8]">
                       {isINR ? `₹${basePrice.toLocaleString("en-IN")} + ₹${gstAmount.toLocaleString("en-IN")} (18% GST)` : `$${basePrice} USD (Zero Tax)`}
                     </p>
                   </div>
@@ -509,7 +509,7 @@ export default function AdvertiseContent() {
               </h4>
               <p>
                 Every guest post and sponsored article carries a visible disclosure box and explicit{" "}
-                <code className="text-[10px] font-mono bg-white dark:bg-black/30 px-1 py-0.5 rounded">
+                <code className="text-xs font-mono bg-white dark:bg-black/30 px-1 py-0.5 rounded">
                   rel=&quot;sponsored nofollow&quot;
                 </code>{" "}
                 link tags. We never sell unlabelled dofollow links.

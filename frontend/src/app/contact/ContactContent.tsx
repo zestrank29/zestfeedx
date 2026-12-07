@@ -91,7 +91,7 @@ export default function ContactContent() {
                 <p className="text-xs text-[#525866] dark:text-[#94A3B8] leading-relaxed">
                   Monday – Friday: 08:30 – 21:00 IST<br />
                   Weekend Wire: 09:00 – 18:00 IST<br />
-                  <span className="text-[10px] text-[#94A3B8] block mt-1">24x7 automated verified wire ingest</span>
+                  <span className="text-xs text-[#94A3B8] block mt-1">24x7 automated verified wire ingest</span>
                 </p>
               </div>
             </div>

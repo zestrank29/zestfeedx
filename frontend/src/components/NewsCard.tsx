@@ -251,13 +251,13 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
           {/* Floating Category Pill with LED beacon */}
           <div className="absolute top-2.5 left-2.5 z-20 flex items-center gap-1.5 px-2.5 py-0.5 rounded-full backdrop-blur-md bg-slate-900/85 border border-white/20 shadow-md">
             <span className={`w-2 h-2 rounded-full bg-[#d32f2f] animate-pulse`} />
-            <span className={`text-[10px] font-black uppercase tracking-wider text-white`}>
+            <span className={`text-xs font-black uppercase tracking-wider text-white`}>
               {article.category}
             </span>
           </div>
 
           {/* Verification Badge */}
-          <div className="absolute top-2.5 right-2.5 z-20 flex items-center gap-1 px-2 py-0.5 rounded-full backdrop-blur-md bg-emerald-950/85 border border-emerald-500/40 text-[9px] font-bold text-emerald-300 shadow">
+          <div className="absolute top-2.5 right-2.5 z-20 flex items-center gap-1 px-2 py-0.5 rounded-full backdrop-blur-md bg-emerald-950/85 border border-emerald-500/40 text-xs font-bold text-emerald-300 shadow">
             <ShieldCheck className="w-3 h-3 text-emerald-400" />
             <span>Verified</span>
           </div>
@@ -265,7 +265,7 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
 
         {/* Photo Attribution Courtesy */}
         {article.image_courtesy && (
-          <p className="text-[10px] text-slate-500 dark:text-slate-500 italic truncate mb-2">
+          <p className="text-xs text-slate-500 dark:text-slate-500 italic truncate mb-2">
             {article.image_courtesy}
           </p>
         )}
@@ -299,7 +299,7 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
           <button
             onClick={(e) => handleReaction(e, "fire")}
             aria-label="React with fire to breaking news"
-            className="flex items-center gap-1 px-2.5 py-1 min-h-[30px] rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/80 dark:hover:bg-rose-950/80 border border-slate-200 dark:border-slate-700/60 text-[10px] text-slate-700 dark:text-slate-300 hover:text-rose-600 dark:hover:text-rose-300 transition-colors cursor-pointer"
+            className="flex items-center gap-1 px-2.5 py-1 min-h-[30px] rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/80 dark:hover:bg-rose-950/80 border border-slate-200 dark:border-slate-700/60 text-xs text-slate-700 dark:text-slate-300 hover:text-rose-600 dark:hover:text-rose-300 transition-colors cursor-pointer"
             title="React: Fire Breaking News"
           >
             <span>🔥</span>
@@ -308,7 +308,7 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
           <button
             onClick={(e) => handleReaction(e, "shock")}
             aria-label="React with shock to trending curiosity"
-            className="flex items-center gap-1 px-2.5 py-1 min-h-[30px] rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/80 dark:hover:bg-amber-950/80 border border-slate-200 dark:border-slate-700/60 text-[10px] text-slate-700 dark:text-slate-300 hover:text-amber-600 dark:hover:text-amber-300 transition-colors cursor-pointer"
+            className="flex items-center gap-1 px-2.5 py-1 min-h-[30px] rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/80 dark:hover:bg-amber-950/80 border border-slate-200 dark:border-slate-700/60 text-xs text-slate-700 dark:text-slate-300 hover:text-amber-600 dark:hover:text-amber-300 transition-colors cursor-pointer"
             title="React: Trending Curiosity"
           >
             <span>⚡</span>
@@ -317,7 +317,7 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
           <button
             onClick={(e) => handleReaction(e, "boost")}
             aria-label="React with insight to deep analysis"
-            className="flex items-center gap-1 px-2.5 py-1 min-h-[30px] rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/80 dark:hover:bg-cyan-950/80 border border-slate-200 dark:border-slate-700/60 text-[10px] text-slate-700 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors cursor-pointer"
+            className="flex items-center gap-1 px-2.5 py-1 min-h-[30px] rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/80 dark:hover:bg-cyan-950/80 border border-slate-200 dark:border-slate-700/60 text-xs text-slate-700 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors cursor-pointer"
             title="React: Deep Insight"
           >
             <span>💡</span>
@@ -326,18 +326,18 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
         </div>
 
         {/* Explicit News Date & Single Source Attribution */}
-        <div className="flex items-center justify-between text-[11px] pt-2 border-t border-slate-100 dark:border-slate-800/80">
+        <div className="flex items-center justify-between text-xs pt-2 border-t border-slate-100 dark:border-slate-800/80">
           <span className="font-semibold text-red-600 dark:text-red-400 flex items-center gap-1 truncate max-w-[60%]">
             <span className="w-1.5 h-1.5 rounded-full bg-red-600 dark:bg-red-400 shrink-0" />
             <span className="truncate">{article.source_name || "Official Wire"}</span>
           </span>
-          <span className="flex items-center gap-1 text-slate-600 dark:text-slate-300 shrink-0 text-[10px] font-mono">
+          <span className="flex items-center gap-1 text-slate-600 dark:text-slate-300 shrink-0 text-xs font-mono">
             <Calendar className="w-3 h-3 text-slate-500 dark:text-slate-400 shrink-0" />
             {formatDate(article.published_at)}
           </span>
         </div>
 
-        <div className="flex items-center justify-between text-[11px] text-slate-600 dark:text-slate-300">
+        <div className="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300">
           <a
             href="https://zestfeedx.com/about"
             onClick={(e) => e.stopPropagation()}
@@ -346,7 +346,7 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
             <UserCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
             By {article.author_name || "ZestFeedX Desk"}
           </a>
-          <div className="flex items-center gap-2 font-mono text-[10px]">
+          <div className="flex items-center gap-2 font-mono text-xs">
             <span className="flex items-center gap-1">
               <Clock className="w-3 h-3 text-slate-500 dark:text-slate-400" />
               {article.read_time}
@@ -369,7 +369,7 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
                 onSelect(article);
               }
             }}
-            className="text-[10px] font-semibold text-cyan-400 flex items-center gap-1 group-hover:translate-x-1 transition-transform hover:underline"
+            className="text-xs font-semibold text-cyan-400 flex items-center gap-1 group-hover:translate-x-1 transition-transform hover:underline"
           >
             Read Full Dispatch
             <ArrowUpRight className="w-3.5 h-3.5" />

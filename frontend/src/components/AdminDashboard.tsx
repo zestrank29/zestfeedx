@@ -301,7 +301,7 @@ export default function AdminDashboard({
             <LayoutDashboard className="w-5 h-5 text-[#FF5A1F]" />
             <div>
               <div className="font-bold text-sm tracking-tight">ZestFeedX Admin</div>
-              <div className="text-[11px] text-slate-400">Newsroom CMS</div>
+              <div className="text-xs text-slate-400">Newsroom CMS</div>
             </div>
           </div>
 
@@ -529,7 +529,7 @@ export default function AdminDashboard({
                             )}
                             <div>
                               <div className="font-bold text-sm leading-snug line-clamp-1">{art.title}</div>
-                              <div className="flex items-center gap-3 mt-1 text-[11px]">
+                              <div className="flex items-center gap-3 mt-1 text-xs">
                                 <button
                                   type="button"
                                   onClick={() => setEditingArticle(art)}
@@ -557,7 +557,7 @@ export default function AdminDashboard({
                         </td>
                         <td className="p-3 align-top">
                           <div className="font-medium">{art.author_name}</div>
-                          {art.source_name && <div className="text-[11px] text-slate-500">{art.source_name}</div>}
+                          {art.source_name && <div className="text-xs text-slate-500">{art.source_name}</div>}
                         </td>
                         <td className="p-3 align-top">
                           <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 capitalize font-semibold">
@@ -762,7 +762,7 @@ export default function AdminDashboard({
                   className="bg-white dark:bg-[#0F172A] border border-slate-200 dark:border-slate-800 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
                 >
                   <div>
-                    <div className="flex items-center gap-2 text-[11px] font-bold uppercase mb-1">
+                    <div className="flex items-center gap-2 text-xs font-bold uppercase mb-1">
                       <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">
                         {item.language} • {item.category}
                       </span>

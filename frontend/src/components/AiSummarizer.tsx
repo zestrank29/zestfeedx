@@ -68,11 +68,11 @@ export default function AiSummarizer({
               <span className="font-display text-sm sm:text-base font-bold text-[#0B1020] dark:text-[#F1F5F9]">
                 AI Instant Summary & Key Highlights
               </span>
-              <span className="hidden sm:inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-[#FF5A1F] text-white uppercase tracking-wider">
+              <span className="hidden sm:inline-block px-2 py-0.5 rounded text-xs font-bold bg-[#FF5A1F] text-white uppercase tracking-wider">
                 Fast Read
               </span>
             </div>
-            <p className="text-[11px] text-[#525866] dark:text-[#94A3B8]">
+            <p className="text-xs text-[#525866] dark:text-[#94A3B8]">
               Synthesizes {wordCount} words into a 30-second verified intelligence brief with highlighted drivers.
             </p>
           </div>
@@ -149,7 +149,7 @@ export default function AiSummarizer({
                 className="space-y-3.5 text-xs sm:text-sm text-[#0B1020] dark:text-[#F1F5F9] leading-relaxed"
               >
                 <div className="p-3.5 bg-amber-50/80 dark:bg-amber-950/30 border-l-3 border-[#FF5A1F] rounded-r-md">
-                  <span className="font-bold text-[#FF5A1F] block text-[11px] uppercase tracking-wider mb-1">
+                  <span className="font-bold text-[#FF5A1F] block text-xs uppercase tracking-wider mb-1">
                     Bottom Line Up Front (BLUF):
                   </span>
                   <p>
@@ -164,10 +164,10 @@ export default function AiSummarizer({
                 </div>
 
                 <div className="pt-2 text-xs text-[#525866] dark:text-[#94A3B8] flex items-center justify-between">
-                  <span className="flex items-center gap-1 font-mono text-[10px]">
+                  <span className="flex items-center gap-1 font-mono text-xs">
                     <Target className="w-3 h-3 text-[#0E7C86]" /> Grounded in official regulatory gazettes & verified primary sourcing.
                   </span>
-                  <span className="font-mono text-[10px] text-emerald-600 dark:text-emerald-400 font-bold">
+                  <span className="font-mono text-xs text-emerald-600 dark:text-emerald-400 font-bold">
                     100% Fact-Checked
                   </span>
                 </div>
@@ -212,7 +212,7 @@ export default function AiSummarizer({
                     {whyItMatters}
                   </mark>
                 </p>
-                <div className="pt-2 border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                <div className="pt-2 border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-xs text-[#525866] dark:text-[#94A3B8]">
                   <span>Sector Relevance: {category}</span>
                   <span className="font-mono text-[#0E7C86]">Editorial Desk Consensus: High Priority</span>
                 </div>

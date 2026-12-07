@@ -31,10 +31,10 @@ export default function HeroGrid({
           <article className="lg:col-span-7 flex flex-col group">
             {/* Category & Freshness */}
             <div className="flex items-center gap-2 mb-2">
-              <span className="text-[10px] uppercase font-bold tracking-widest text-[#FF5A1F] bg-[#FF5A1F]/10 px-2 py-0.5 rounded">
+              <span className="text-xs uppercase font-bold tracking-widest text-[#FF5A1F] bg-[#FF5A1F]/10 px-2 py-0.5 rounded">
                 {isHindi ? `विशेष अन्वेषण • ${leadStory.category.toUpperCase()}` : `Lead Investigation • ${leadStory.category.toUpperCase()}`}
               </span>
-              <span className="text-[11px] text-[#525866] dark:text-[#94A3B8] flex items-center gap-1 font-mono">
+              <span className="text-xs text-[#525866] dark:text-[#94A3B8] flex items-center gap-1 font-mono">
                 <Clock className="w-3 h-3" />
                 {formatRelativeTimeIST(leadStory.published_at)}
               </span>
@@ -73,7 +73,7 @@ export default function HeroGrid({
                   >
                     {isHindi ? `लेखक: ${leadStory.author.name}` : `By ${leadStory.author.name}`}
                   </Link>
-                  <p className="text-[10px] text-[#525866] dark:text-[#94A3B8]">
+                  <p className="text-xs text-[#525866] dark:text-[#94A3B8]">
                     {leadStory.author.role} • {leadStory.reading_time_mins} {isHindi ? "मिनट पठन" : "min read"}
                   </p>
                 </div>
@@ -95,9 +95,9 @@ export default function HeroGrid({
                 className="object-cover group-hover:scale-[1.015] transition-transform duration-500 ease-out"
               />
             </Link>
-            <figcaption className="text-[11px] text-[#525866] dark:text-[#94A3B8] mt-1.5 flex items-center justify-between">
+            <figcaption className="text-xs text-[#525866] dark:text-[#94A3B8] mt-1.5 flex items-center justify-between">
               <span className="truncate pr-2">{leadStory.hero_image_caption}</span>
-              <span className="shrink-0 font-mono text-[10px] text-[#94A3B8] dark:text-[#64748B]">
+              <span className="shrink-0 font-mono text-xs text-[#94A3B8] dark:text-[#64748B]">
                 Photo: {leadStory.hero_image_credit}
               </span>
             </figcaption>
@@ -113,10 +113,10 @@ export default function HeroGrid({
                   className="group pb-5 border-b border-[#E8E4DC] dark:border-[#1E293B] last:border-b-0 last:pb-0"
                 >
                   <div className="flex items-center gap-2 mb-1.5">
-                    <span className="text-[9px] uppercase font-bold tracking-widest text-[#0E7C86] bg-[#0E7C86]/10 px-1.5 py-0.5 rounded">
+                    <span className="text-xs uppercase font-bold tracking-widest text-[#0E7C86] bg-[#0E7C86]/10 px-1.5 py-0.5 rounded">
                       {art.category.toUpperCase()}
                     </span>
-                    <span className="text-[10px] text-[#525866] dark:text-[#94A3B8] font-mono">
+                    <span className="text-xs text-[#525866] dark:text-[#94A3B8] font-mono">
                       {formatRelativeTimeIST(art.published_at)}
                     </span>
                   </div>
@@ -131,7 +131,7 @@ export default function HeroGrid({
                       <p className={`mt-1 text-xs text-[#525866] dark:text-[#94A3B8] line-clamp-2 ${isHindi ? "font-hindi leading-[1.6]!" : ""}`}>
                         {isHindi && art.deck_hi ? art.deck_hi : art.deck}
                       </p>
-                      <div className="mt-2 flex items-center justify-between text-[10px] text-[#525866] dark:text-[#94A3B8]">
+                      <div className="mt-2 flex items-center justify-between text-xs text-[#525866] dark:text-[#94A3B8]">
                         <span>
                           <span className="font-semibold text-[#0B1020] dark:text-[#F1F5F9]">
                             {art.author.name}
@@ -165,7 +165,7 @@ export default function HeroGrid({
                 <h4 className="font-display text-sm font-bold uppercase tracking-wider text-[#0B1020] dark:text-[#F1F5F9]">
                   {isHindi ? "प्रमुख ५ सत्यापित समाचार" : "Top 5 Curated Dispatches"}
                 </h4>
-                <span className="text-[10px] font-mono text-[#525866] dark:text-[#94A3B8]">
+                <span className="text-xs font-mono text-[#525866] dark:text-[#94A3B8]">
                   {isHindi ? "सत्यापित स्रोत" : "Verified Sources"}
                 </span>
               </div>
@@ -185,7 +185,7 @@ export default function HeroGrid({
                       >
                         {isHindi && brief.title_hi ? brief.title_hi : brief.title}
                       </a>
-                      <div className="flex items-center gap-2 mt-1 text-[10px] text-[#525866] dark:text-[#94A3B8]">
+                      <div className="flex items-center gap-2 mt-1 text-xs text-[#525866] dark:text-[#94A3B8]">
                         <span className="font-semibold text-[#0E7C86]">{brief.source_name}</span>
                         <span>•</span>
                         <span>{formatRelativeTimeIST(brief.published_at)}</span>

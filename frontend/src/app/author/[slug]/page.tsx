@@ -218,7 +218,7 @@ export default async function AuthorProfilePage({ params }: Props) {
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
                     />
-                    <div className="absolute top-2 left-2 px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-black/80 text-white backdrop-blur-sm">
+                    <div className="absolute top-2 left-2 px-2.5 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-black/80 text-white backdrop-blur-sm">
                       {art.category}
                     </div>
                   </div>
@@ -286,7 +286,7 @@ export default async function AuthorProfilePage({ params }: Props) {
                   </p>
                 </div>
 
-                <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800 text-[11px] font-mono text-slate-500">
+                <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800 text-xs font-mono text-slate-500">
                   <span>{s.category.toUpperCase()}</span>
                   <Link href={`/article/${s.slug}/`} className="text-red-600 font-sans font-semibold hover:underline">
                     Read &rarr;

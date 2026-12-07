@@ -191,23 +191,23 @@ export default function CategoryFeed({ articles, categoryTitle }: CategoryFeedPr
                     className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                   />
                   <div className="absolute top-2.5 left-2.5 z-10 flex flex-wrap gap-1.5">
-                    <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-md backdrop-blur-md bg-[#0B1020]/80 text-white border border-white/20 text-[10px] font-bold uppercase tracking-wider">
+                    <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-md backdrop-blur-md bg-[#0B1020]/80 text-white border border-white/20 text-xs font-bold uppercase tracking-wider">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#FF5A1F]" />
                       <span>{article.topic || article.category}</span>
                     </div>
                     {article.medical_reviewed && (
-                      <div className="flex items-center gap-1 px-2 py-0.5 rounded-md backdrop-blur-md bg-emerald-700/90 text-white text-[10px] font-bold">
+                      <div className="flex items-center gap-1 px-2 py-0.5 rounded-md backdrop-blur-md bg-emerald-700/90 text-white text-xs font-bold">
                         <CheckCircle2 className="w-3 h-3" />
                         <span>Reviewed</span>
                       </div>
                     )}
                     {article.event_date_formatted && (
-                      <div className="flex items-center gap-1 px-2 py-0.5 rounded-md backdrop-blur-md bg-amber-600/90 text-white text-[10px] font-bold">
+                      <div className="flex items-center gap-1 px-2 py-0.5 rounded-md backdrop-blur-md bg-amber-600/90 text-white text-xs font-bold">
                         <span>🗓️ {article.event_date_formatted}</span>
                       </div>
                     )}
                     {article.is_live_cricket && article.live_score && (
-                      <div className="flex items-center gap-1 px-2 py-0.5 rounded-md backdrop-blur-md bg-red-600/90 text-white text-[10px] font-bold font-mono">
+                      <div className="flex items-center gap-1 px-2 py-0.5 rounded-md backdrop-blur-md bg-red-600/90 text-white text-xs font-bold font-mono">
                         <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping" />
                         <span>{article.live_score}</span>
                       </div>
@@ -216,7 +216,7 @@ export default function CategoryFeed({ articles, categoryTitle }: CategoryFeedPr
                 </Link>
 
                 <div className="p-5">
-                  <div className="flex items-center justify-between text-[11px] text-[#525866] dark:text-[#94A3B8] mb-2 font-mono">
+                  <div className="flex items-center justify-between text-xs text-[#525866] dark:text-[#94A3B8] mb-2 font-mono">
                     <span className="flex items-center gap-1">
                       <Clock className="w-3 h-3" />
                       {article.published_at ? formatRelativeTimeIST(article.published_at) : article.read_time}
@@ -239,7 +239,7 @@ export default function CategoryFeed({ articles, categoryTitle }: CategoryFeedPr
                   </p>
 
                   {article.why_it_matters_today && (
-                    <div className="mt-3 p-2 rounded bg-[#FAF8F4] dark:bg-[#080C16] border border-[#E8E4DC] dark:border-[#1E293B] text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                    <div className="mt-3 p-2 rounded bg-[#FAF8F4] dark:bg-[#080C16] border border-[#E8E4DC] dark:border-[#1E293B] text-xs text-[#525866] dark:text-[#94A3B8]">
                       <strong className="text-[#0E7C86]">Why It Matters: </strong>
                       {article.why_it_matters_today}
                     </div>

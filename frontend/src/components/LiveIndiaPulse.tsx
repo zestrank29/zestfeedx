@@ -45,7 +45,7 @@ export default function LiveIndiaPulse({ currentLanguage }: { currentLanguage: "
 
   return (
     <div className="w-full bg-white dark:bg-[#0B1020] border-b border-[#E8E4DC] dark:border-[#1E293B] py-2">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-3 overflow-x-auto scrollbar-none text-[11px] font-medium">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-3 overflow-x-auto scrollbar-none text-xs font-medium">
         <span className="shrink-0 font-bold uppercase tracking-wider text-[#FF5A1F] flex items-center gap-1">
           <Radio className="w-3 h-3 animate-pulse" />
           {isHindi ? "लाइव पल्स" : "India Pulse"}

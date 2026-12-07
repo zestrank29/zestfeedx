@@ -190,7 +190,7 @@ export function HomePageContent({
                     className="p-4 bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-lg flex flex-col justify-between"
                   >
                     <div>
-                      <span className="text-[10px] uppercase font-bold text-[#FF5A1F]">
+                      <span className="text-xs uppercase font-bold text-[#FF5A1F]">
                         {art.category}
                       </span>
                       <Link href={`/article/${art.slug}/`}>
@@ -202,7 +202,7 @@ export function HomePageContent({
                         {isHindi && art.deck_hi ? art.deck_hi : art.deck}
                       </p>
                     </div>
-                    <div className="mt-4 pt-3 border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                    <div className="mt-4 pt-3 border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-xs text-[#525866] dark:text-[#94A3B8]">
                       <span>{art.author.name}</span>
                       <ReaderCounter slug={art.slug} compact={true} />
                     </div>
@@ -300,14 +300,14 @@ export function HomePageContent({
                             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                             className="object-cover group-hover:scale-105 transition-transform duration-500"
                           />
-                          <span className="absolute top-2.5 left-2.5 bg-[#0B1020]/90 backdrop-blur-xs text-white text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded shadow-xs">
+                          <span className="absolute top-2.5 left-2.5 bg-[#0B1020]/90 backdrop-blur-xs text-white text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded shadow-xs">
                             {article.category}
                           </span>
                         </Link>
 
                         {/* Content */}
                         <div className="p-4">
-                          <div className="flex items-center gap-2 text-[10px] text-[#525866] dark:text-[#94A3B8] mb-2 font-mono">
+                          <div className="flex items-center gap-2 text-xs text-[#525866] dark:text-[#94A3B8] mb-2 font-mono">
                             <Clock className="w-3 h-3" />
                             <span>{formatRelativeTimeIST(article.published_at)}</span>
                             <span>•</span>
@@ -330,7 +330,7 @@ export function HomePageContent({
                       </div>
 
                       {/* Footer Byline & Stats */}
-                      <div className="px-4 py-3 bg-white dark:bg-[#0F172A] border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-[11px] text-[#525866] dark:text-[#94A3B8]">
+                      <div className="px-4 py-3 bg-white dark:bg-[#0F172A] border-t border-[#E8E4DC] dark:border-[#1E293B] flex items-center justify-between text-xs text-[#525866] dark:text-[#94A3B8]">
                         <span className="font-medium text-[#0B1020] dark:text-[#F1F5F9]">
                           {article.author.name}
                         </span>

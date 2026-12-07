@@ -22,7 +22,7 @@ export default function NewsletterBanner() {
           <div className="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-[#FF5A1F]/15 rounded-full blur-3xl pointer-events-none" />
 
           <div className="relative z-10 text-center max-w-2xl mx-auto">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-[#FF5A1F] text-[10px] font-bold uppercase tracking-widest mb-3">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-[#FF5A1F] text-xs font-bold uppercase tracking-widest mb-3">
               <Mail className="w-3 h-3" />
               Daily Morning Intelligence
             </span>
@@ -60,7 +60,7 @@ export default function NewsletterBanner() {
               </form>
             )}
 
-            <div className="mt-5 flex items-center justify-center gap-2 text-[10px] text-slate-400">
+            <div className="mt-5 flex items-center justify-center gap-2 text-xs text-slate-400">
               <span>Presented with support from</span>
               <span className="font-semibold text-slate-200">ZestFeedX Corporate Partners</span>
               <span>•</span>

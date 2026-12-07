@@ -85,17 +85,17 @@ export default function HeroBanner({
 
               {/* Badges on Image */}
               <div className="absolute top-3 left-3 flex items-center gap-1.5 flex-wrap">
-                <span className="text-[10px] font-black uppercase tracking-wider bg-[#d32f2f] text-white px-2.5 py-0.5 rounded shadow-sm">
+                <span className="text-xs font-black uppercase tracking-wider bg-[#d32f2f] text-white px-2.5 py-0.5 rounded shadow-sm">
                   {art.category}
                 </span>
                 {art.fomo_badge && (
-                  <span className="text-[10px] font-semibold bg-slate-950/80 backdrop-blur-md text-amber-300 border border-amber-500/40 px-2 py-0.5 rounded shadow">
+                  <span className="text-xs font-semibold bg-slate-950/80 backdrop-blur-md text-amber-300 border border-amber-500/40 px-2 py-0.5 rounded shadow">
                     {art.fomo_badge}
                   </span>
                 )}
               </div>
 
-              <div className="absolute top-3 right-3 flex items-center gap-1 px-2 py-0.5 rounded backdrop-blur-md bg-emerald-950/80 border border-emerald-500/40 text-[9px] font-bold text-emerald-300 shadow">
+              <div className="absolute top-3 right-3 flex items-center gap-1 px-2 py-0.5 rounded backdrop-blur-md bg-emerald-950/80 border border-emerald-500/40 text-xs font-bold text-emerald-300 shadow">
                 <ShieldCheck className="w-3 h-3 text-emerald-400" />
                 <span>Verified</span>
               </div>
@@ -113,17 +113,17 @@ export default function HeroBanner({
               </div>
 
               {/* Card Footer Credit with Source & Date */}
-              <div className="pt-2 mt-3 border-t border-slate-100 dark:border-slate-800/80 flex flex-col gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <div className="pt-2 mt-3 border-t border-slate-100 dark:border-slate-800/80 flex flex-col gap-1.5 text-xs text-slate-500 dark:text-slate-400">
                 <div className="flex items-center justify-between">
                   <span className="font-semibold text-red-600 dark:text-red-400 truncate max-w-[65%]">
                     {art.source_name || "Official Wire"}
                   </span>
-                  <span className="flex items-center gap-1 text-[10px] font-mono text-slate-500">
+                  <span className="flex items-center gap-1 text-xs font-mono text-slate-500">
                     <Calendar className="w-3 h-3 text-slate-400" />
                     {formatDate(art.published_at)}
                   </span>
                 </div>
-                <div className="flex items-center justify-between text-[10px]">
+                <div className="flex items-center justify-between text-xs">
                   <a
                     href="https://zestfeedx.com/about/"
                     onClick={(e) => e.stopPropagation()}
@@ -152,7 +152,7 @@ export default function HeroBanner({
             <span>⚡ 24×7 Continuous News Stream</span>
           </h2>
         </div>
-        <span className="text-[11px] text-slate-500 dark:text-slate-400 font-mono hidden sm:inline">
+        <span className="text-xs text-slate-500 dark:text-slate-400 font-mono hidden sm:inline">
           Gliding auto-feed • Hover to pause
         </span>
       </div>

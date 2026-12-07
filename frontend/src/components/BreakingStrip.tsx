@@ -29,7 +29,7 @@ export default function BreakingStrip({ currentLanguage, items = [] }: BreakingS
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-3">
         {/* Pulsing Breaking Badge */}
-        <div className="shrink-0 flex items-center gap-1.5 bg-[#D7263D] text-white px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest shadow-xs">
+        <div className="shrink-0 flex items-center gap-1.5 bg-[#D7263D] text-white px-2.5 py-0.5 rounded text-xs font-bold uppercase tracking-widest shadow-xs">
           <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping" />
           <span>{isHindi ? "ताज़ा ख़बर" : "Breaking"}</span>
         </div>
@@ -48,7 +48,7 @@ export default function BreakingStrip({ currentLanguage, items = [] }: BreakingS
                     <span className={`font-semibold underline-offset-4 group-hover:underline ${isHindi ? "font-hindi text-sm" : ""}`}>
                       {activeHeadline}
                     </span>
-                    <span className="text-[10px] text-[#525866] dark:text-[#94A3B8] font-mono">
+                    <span className="text-xs text-[#525866] dark:text-[#94A3B8] font-mono">
                       [{item.source}]
                     </span>
                     <ArrowRight className="w-3 h-3 text-[#FF5A1F] group-hover:translate-x-0.5 transition-transform" />

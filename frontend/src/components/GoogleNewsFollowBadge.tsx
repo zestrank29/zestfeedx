@@ -31,7 +31,7 @@ export default function GoogleNewsFollowBadge({
             </svg>
           </div>
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-wider text-blue-400 block mb-0.5">
+            <span className="text-xs font-bold uppercase tracking-wider text-blue-400 block mb-0.5">
               Google Preferred Source
             </span>
             <h4 className="text-sm font-bold text-white leading-snug">
@@ -80,7 +80,7 @@ export default function GoogleNewsFollowBadge({
         <span className="font-semibold text-white group-hover:text-blue-300 transition-colors">
           Follow on Google News
         </span>
-        <span className="text-[10px] bg-blue-950/90 text-blue-300 border border-blue-800 px-1.5 py-0.5 rounded font-bold">
+        <span className="text-xs bg-blue-950/90 text-blue-300 border border-blue-800 px-1.5 py-0.5 rounded font-bold">
           Preferred Source
         </span>
       </a>
@@ -94,7 +94,7 @@ export default function GoogleNewsFollowBadge({
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Follow ZestFeedX on Google News"
-      className={`inline-flex items-center gap-1.5 px-2.5 py-1 min-h-[32px] bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-blue-500/60 rounded text-[11px] font-medium text-slate-200 hover:text-white transition-all group ${className}`}
+      className={`inline-flex items-center gap-1.5 px-2.5 py-1 min-h-[32px] bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-blue-500/60 rounded text-xs font-medium text-slate-200 hover:text-white transition-all group ${className}`}
       title="Add ZestFeedX to Google Preferred Sources"
     >
       <div className="w-3.5 h-3.5 shrink-0">
@@ -110,7 +110,7 @@ export default function GoogleNewsFollowBadge({
         </svg>
       </div>
       <span className="group-hover:text-blue-300 transition-colors">Google News</span>
-      <span className="text-[9px] bg-blue-950 text-blue-400 border border-blue-800/80 px-1 py-0.2 rounded font-bold">
+      <span className="text-xs bg-blue-950 text-blue-400 border border-blue-800/80 px-1 py-0.2 rounded font-bold">
         Follow
       </span>
     </a>

@@ -59,7 +59,7 @@ export default function LiveCricketWidget({ compact = false }: { compact?: boole
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-3 pb-3.5 mb-4 border-b border-[#E8E4DC] dark:border-[#1E293B]">
         <div className="flex items-center gap-2.5">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#D7263D] text-white">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#D7263D] text-white">
             <Radio className="w-3 h-3 animate-pulse" />
             Live Cricket
           </span>
@@ -69,7 +69,7 @@ export default function LiveCricketWidget({ compact = false }: { compact?: boole
           </h2>
         </div>
 
-        <div className="flex items-center gap-3 text-[11px] text-[#525866] dark:text-[#94A3B8]">
+        <div className="flex items-center gap-3 text-xs text-[#525866] dark:text-[#94A3B8]">
           {updatedAt && (
             <span>
               Updated{" "}
@@ -115,7 +115,7 @@ export default function LiveCricketWidget({ compact = false }: { compact?: boole
             >
               <div className="flex items-center justify-between gap-2">
                 <span
-                  className={`inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded ${
+                  className={`inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded ${
                     m.isLive
                       ? "bg-red-500/15 text-[#D7263D] dark:text-red-400"
                       : "bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300"

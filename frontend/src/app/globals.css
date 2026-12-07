@@ -42,10 +42,25 @@ body {
   background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), sans-serif;
+  font-size: 16px;
   overflow-x: hidden;
   line-height: 1.6;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+}
+
+@media (max-width: 640px) {
+  header button,
+  header nav a,
+  footer button,
+  footer a,
+  [role="region"][aria-label="Cookie and Privacy Consent"] button,
+  [role="region"][aria-label="Cookie and Privacy Consent"] a {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
 }
 
 /* Fraunces Editorial Display Type */

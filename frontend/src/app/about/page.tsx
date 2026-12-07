@@ -141,7 +141,7 @@ export default function AboutPage() {
                   <p className="text-xs text-[#525866] dark:text-[#94A3B8] mt-2 line-clamp-3">
                     {pankhudi.bio}
                   </p>
-                  <p className="text-[10px] text-[#94A3B8] font-mono mt-2">{pankhudi.email}</p>
+                  <p className="text-xs text-[#94A3B8] font-mono mt-2">{pankhudi.email}</p>
                 </div>
               </div>
 
@@ -158,7 +158,7 @@ export default function AboutPage() {
                   <p className="text-xs text-[#525866] dark:text-[#94A3B8] mt-2 line-clamp-3">
                     {rohan.bio}
                   </p>
-                  <p className="text-[10px] text-[#94A3B8] font-mono mt-2">{rohan.email}</p>
+                  <p className="text-xs text-[#94A3B8] font-mono mt-2">{rohan.email}</p>
                 </div>
               </div>
             </div>

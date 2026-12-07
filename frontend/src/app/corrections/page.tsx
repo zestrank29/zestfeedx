@@ -192,7 +192,7 @@ export default function CorrectionsPage() {
                       <Clock className="w-3.5 h-3.5" />
                       {log.date}
                     </span>
-                    <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-teal-100 text-teal-800 dark:bg-teal-950/70 dark:text-teal-300">
+                    <span className="px-2 py-0.5 rounded text-xs font-bold bg-teal-100 text-teal-800 dark:bg-teal-950/70 dark:text-teal-300">
                       {log.status}
                     </span>
                   </div>

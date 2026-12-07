@@ -30,10 +30,10 @@ export default function MorningBriefCard({ currentLanguage = "en" }: MorningBrie
               </div>
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#FF5A1F] font-mono">
+                  <span className="text-xs font-bold uppercase tracking-widest text-[#FF5A1F] font-mono">
                     {isHindi ? "संपादकीय बुलेटिन" : "Official Executive Intelligence"}
                   </span>
-                  <span className="text-[10px] text-[#525866] dark:text-[#94A3B8]">
+                  <span className="text-xs text-[#525866] dark:text-[#94A3B8]">
                     • {dateLabel}
                   </span>
                 </div>
@@ -54,11 +54,11 @@ export default function MorningBriefCard({ currentLanguage = "en" }: MorningBrie
                   className="object-cover"
                 />
               </div>
-              <div className="text-[11px]">
+              <div className="text-xs">
                 <p className="font-semibold text-[#0B1020] dark:text-[#F1F5F9]">
                   {isHindi ? `संपादक: ${brief.editor.name}` : `Curated by ${brief.editor.name}`}
                 </p>
-                <p className="text-[9px] text-[#525866] dark:text-[#94A3B8] font-mono">
+                <p className="text-xs text-[#525866] dark:text-[#94A3B8] font-mono">
                   {isHindi ? `डेस्क प्रेषण @ ${brief.published_time_ist}` : `Desk Dispatch @ ${brief.published_time_ist}`}
                 </p>
               </div>
@@ -87,14 +87,14 @@ export default function MorningBriefCard({ currentLanguage = "en" }: MorningBrie
                   <h4 className={`font-display text-xs font-bold text-[#0B1020] dark:text-[#F1F5F9] mb-1 line-clamp-1 ${isHindi ? "font-hindi" : ""}`}>
                     {isHindi && item.title_hi ? item.title_hi : item.title}
                   </h4>
-                  <p className={`text-[11px] text-[#525866] dark:text-[#94A3B8] leading-snug line-clamp-3 ${isHindi ? "font-hindi" : ""}`}>
+                  <p className={`text-xs text-[#525866] dark:text-[#94A3B8] leading-snug line-clamp-3 ${isHindi ? "font-hindi" : ""}`}>
                     {isHindi && item.text_hi ? item.text_hi : item.text}
                   </p>
                 </div>
 
                 <Link
                   href={item.link}
-                  className="mt-3 text-[10px] font-bold text-[#0E7C86] dark:text-[#14B8A6] flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
+                  className="mt-3 text-xs font-bold text-[#0E7C86] dark:text-[#14B8A6] flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
                 >
                   <span>{isHindi ? "पूरी रिपोर्ट पढ़ें" : "Read report"}</span>
                   <ArrowRight className="w-2.5 h-2.5" />

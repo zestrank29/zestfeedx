@@ -76,7 +76,7 @@ export default function VerticalSection({
                   </Link>
 
                   <div className="p-4">
-                    <div className="flex items-center gap-2 mb-2 text-[10px] text-[#525866] dark:text-[#94A3B8]">
+                    <div className="flex items-center gap-2 mb-2 text-xs text-[#525866] dark:text-[#94A3B8]">
                       <span className="font-bold uppercase tracking-wider text-[#0E7C86]">
                         Original Report
                       </span>
@@ -96,13 +96,13 @@ export default function VerticalSection({
                   </div>
                 </div>
 
-                <div className="p-4 pt-2 border-t border-[#F0ECE1] dark:border-[#1E293B] mt-2 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                <div className="p-4 pt-2 border-t border-[#F0ECE1] dark:border-[#1E293B] mt-2 flex flex-wrap items-center justify-between gap-2 text-xs">
                   <span className="font-semibold text-[#0B1020] dark:text-[#F1F5F9]">
                     By {art.author.name}
                   </span>
                   <div className="flex items-center gap-2">
                     <ReaderCounter slug={art.slug} compact={true} />
-                    <span className="text-[#94A3B8] font-mono text-[10px]">
+                    <span className="text-[#94A3B8] font-mono text-xs">
                       {formatRelativeTimeIST(art.published_at)}
                     </span>
                   </div>
@@ -122,7 +122,7 @@ export default function VerticalSection({
                   Wire Dispatch & External Sources
                 </h4>
               </div>
-              <span className="text-[10px] font-mono text-[#525866] dark:text-[#94A3B8]">
+              <span className="text-xs font-mono text-[#525866] dark:text-[#94A3B8]">
                 Links out to publisher • Verified metadata
               </span>
             </div>
@@ -134,7 +134,7 @@ export default function VerticalSection({
                   className="p-3.5 bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-md flex flex-col justify-between group hover:border-[#0E7C86] transition-colors"
                 >
                   <div>
-                    <div className="flex items-center justify-between text-[10px] mb-1.5">
+                    <div className="flex items-center justify-between text-xs mb-1.5">
                       <span className="font-bold text-[#0E7C86]">{brief.source_name}</span>
                       <span className="text-[#94A3B8] font-mono">
                         {formatRelativeTimeIST(brief.published_at)}
@@ -150,7 +150,7 @@ export default function VerticalSection({
                       {brief.title}
                     </a>
 
-                    <p className="text-[11px] text-[#525866] dark:text-[#94A3B8] leading-relaxed line-clamp-2">
+                    <p className="text-xs text-[#525866] dark:text-[#94A3B8] leading-relaxed line-clamp-2">
                       {brief.summary}
                     </p>
                   </div>
@@ -159,7 +159,7 @@ export default function VerticalSection({
                     href={brief.source_url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-3 text-[10px] font-semibold text-[#0E7C86] flex items-center gap-1 hover:underline"
+                    className="mt-3 text-xs font-semibold text-[#0E7C86] flex items-center gap-1 hover:underline"
                   >
                     <span>Read on {brief.source_name}</span>
                     <ArrowUpRight className="w-2.5 h-2.5" />

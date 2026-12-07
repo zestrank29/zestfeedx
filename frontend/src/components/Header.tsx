@@ -93,7 +93,7 @@ export default function Header({
   return (
     <header className="w-full bg-white dark:bg-[#0a0f1d] border-b border-slate-200 dark:border-slate-800 text-slate-900 dark:text-slate-100 p-0 m-0 shadow-xs dark:shadow-2xl transition-colors duration-200">
       {/* 1. Times of India (TOI) Market Pulse & Real-Time IST Digital Strip */}
-      <div className="border-b border-slate-200 dark:border-slate-800 text-[11px] text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-[#060a14] px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-3">
+      <div className="border-b border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-[#060a14] px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-3">
         {/* Left: Financial Pulse & IST Clock */}
         <div className="flex items-center gap-3 flex-wrap">
           {/* Live IST Clock */}
@@ -134,7 +134,7 @@ export default function Header({
           <span className="text-slate-300 dark:text-slate-700 hidden sm:inline">|</span>
 
           {/* Edition Tag */}
-          <div className="hidden sm:inline-block px-1.5 py-0.2 text-[10px] font-bold uppercase tracking-wider bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded border border-slate-300 dark:border-slate-700">
+          <div className="hidden sm:inline-block px-1.5 py-0.2 text-xs font-bold uppercase tracking-wider bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded border border-slate-300 dark:border-slate-700">
             EDITION: INDIA
           </div>
         </div>
@@ -145,7 +145,7 @@ export default function Header({
           <button
             onClick={toggleTheme}
             aria-label={theme === "dark" ? "Switch to Light Broadsheet Mode" : "Switch to Dark Mode"}
-            className="flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-1 min-h-[36px] rounded border transition-all cursor-pointer bg-white text-slate-800 border-slate-300 hover:bg-slate-50 dark:bg-slate-900 dark:text-amber-300 dark:border-slate-700 dark:hover:bg-slate-800 shadow-xs"
+            className="flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 min-h-[36px] rounded border transition-all cursor-pointer bg-white text-slate-800 border-slate-300 hover:bg-slate-50 dark:bg-slate-900 dark:text-amber-300 dark:border-slate-700 dark:hover:bg-slate-800 shadow-xs"
             title={theme === "dark" ? "Switch to Light Broadsheet Mode" : "Switch to Dark Mode"}
           >
             {theme === "dark" ? (
@@ -165,7 +165,7 @@ export default function Header({
 
           {/* Dual Language Switcher */}
           {onToggleLanguage && (
-            <div className="flex items-center bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded p-0.5 text-[11px] font-bold shadow-xs">
+            <div className="flex items-center bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded p-0.5 text-xs font-bold shadow-xs">
               <button
                 onClick={() => onToggleLanguage("en")}
                 aria-label="Switch to English Broadsheet Mode"
@@ -205,7 +205,7 @@ export default function Header({
             onClick={onTriggerScrape}
             disabled={isScraping}
             aria-label="Trigger hourly news refresh and aggregation"
-            className="flex items-center gap-1.5 text-[11px] text-red-700 dark:text-red-400 hover:text-red-800 dark:hover:text-red-300 font-semibold px-2.5 py-1 min-h-[36px] rounded bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-500/30 transition-colors cursor-pointer"
+            className="flex items-center gap-1.5 text-xs text-red-700 dark:text-red-400 hover:text-red-800 dark:hover:text-red-300 font-semibold px-2.5 py-1 min-h-[36px] rounded bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-500/30 transition-colors cursor-pointer"
             title="Trigger hourly fetch & publish"
           >
             <RotateCw className={`w-3.5 h-3.5 ${isScraping ? "animate-spin text-red-600 dark:text-red-400" : ""}`} />
@@ -233,14 +233,14 @@ export default function Header({
             </div>
 
             {/* Tagline */}
-            <p className="text-[10px] sm:text-xs font-serif uppercase tracking-[0.25em] text-slate-600 dark:text-slate-300 mt-1.5 flex items-center gap-2">
+            <p className="text-xs sm:text-xs font-serif uppercase tracking-[0.25em] text-slate-600 dark:text-slate-300 mt-1.5 flex items-center gap-2">
               <span className="h-[1px] w-12 bg-slate-300 dark:bg-slate-700" />
               <span>THE TIMES OF DIGITAL JOURNALISM • INDEPENDENT INVESTIGATIVE INTELLIGENCE</span>
               <span className="h-[1px] w-12 bg-slate-300 dark:bg-slate-700" />
             </p>
 
             {/* Editor Byline (Strict: links to /about, zero mention of ZestRank) */}
-            <div className="mt-2 text-[11px] text-slate-500 dark:text-slate-400 flex items-center gap-2">
+            <div className="mt-2 text-xs text-slate-500 dark:text-slate-400 flex items-center gap-2">
               <span className="text-slate-300 dark:text-slate-600">•</span>
               <span className="flex items-center gap-1">
                 <UserCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
