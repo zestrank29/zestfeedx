@@ -382,7 +382,7 @@ export default function ThreeHeroGlobe({
 
           <div className="hidden md:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-xs font-medium backdrop-blur-md">
             <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-            <span>Grok AI Fact-Checked</span>
+            <span>Editorial Desk</span>
           </div>
         </div>
 

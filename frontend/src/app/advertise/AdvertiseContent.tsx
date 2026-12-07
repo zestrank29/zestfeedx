@@ -72,7 +72,7 @@ const PRODUCTS: ProductPlan[] = [
     delivery: "Same-day publishing",
     features: [
       "Official publication in ZestFeedX Corporate Wire",
-      "Instant Google News and NewsML syndication feed pickup",
+      "Syndication-ready structured metadata and canonical attribution",
       "Unmodified company statement with multimedia embeds",
       "Permanent archived URL with canonical attribution",
     ],
@@ -86,8 +86,7 @@ const PRODUCTS: ProductPlan[] = [
     delivery: "Scheduled 07:00 IST morning slot",
     features: [
       "Exclusive sole header sponsor across 5 consecutive morning editions",
-      "45,000+ verified active subscribers (founders, CXOs, NRI investors)",
-      "Industry-leading 42% average open rate",
+      "Direct placement in The Dispatch morning briefing",
       "Click-through tracking with custom UTM tag support",
     ],
   },
@@ -207,38 +206,30 @@ export default function AdvertiseContent() {
           </div>
         </div>
 
-        {/* Media Kit Demographics Cards */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+        {/* Editorial Standards Highlights */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12">
           <div className="bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-xl p-5 text-center shadow-xs">
             <Users className="w-5 h-5 text-[#FF5A1F] mx-auto mb-2" />
-            <span className="font-display text-2xl sm:text-3xl font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
-              250k+
+            <span className="font-display text-lg font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
+              Editorial Review
             </span>
-            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">Monthly Readers</span>
+            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">Human-reviewed sponsored placements</span>
           </div>
 
           <div className="bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-xl p-5 text-center shadow-xs">
             <Globe2 className="w-5 h-5 text-[#0E7C86] mx-auto mb-2" />
-            <span className="font-display text-2xl sm:text-3xl font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
-              38%
+            <span className="font-display text-lg font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
+              Bilingual Reach
             </span>
-            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">Global Diaspora (US, UK, UAE)</span>
+            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">English &amp; Hindi editions</span>
           </div>
 
           <div className="bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-xl p-5 text-center shadow-xs">
             <TrendingUp className="w-5 h-5 text-emerald-600 mx-auto mb-2" />
-            <span className="font-display text-2xl sm:text-3xl font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
-              4.2 min
+            <span className="font-display text-lg font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
+              Clear Disclosure
             </span>
-            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">Average Read Time</span>
-          </div>
-
-          <div className="bg-white dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] rounded-xl p-5 text-center shadow-xs">
-            <Mail className="w-5 h-5 text-purple-600 mx-auto mb-2" />
-            <span className="font-display text-2xl sm:text-3xl font-bold text-[#0B1020] dark:text-[#F1F5F9] block">
-              42%
-            </span>
-            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">Newsletter Open Rate</span>
+            <span className="text-[11px] text-[#525866] dark:text-[#94A3B8]">Explicit Sponsored &amp; Partner labelling</span>
           </div>
         </div>
 

@@ -359,7 +359,7 @@ export default function NewsCard({ article, onSelect, language = "en" }: NewsCar
             className="flex items-center gap-1 text-slate-700 dark:text-slate-300 hover:text-[#d32f2f] dark:hover:text-red-400 underline decoration-slate-300 dark:decoration-slate-600 transition-colors font-medium"
           >
             <UserCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-            By {article.author_name || "Pankhudi Sharma"}
+            By {article.author_name || "ZestFeedX Desk"}
           </a>
           <div className="flex items-center gap-2 font-mono text-[10px]">
             <span className="flex items-center gap-1">

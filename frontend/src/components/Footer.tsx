@@ -134,7 +134,7 @@ export default function Footer() {
         {/* Bottom Bar: Copyright & Back to Top */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] gap-3">
           <p>
-            © {new Date().getFullYear()} ZestFeedX Media Group. All rights reserved. Registered under the Press and Registration of Periodicals Act.
+            © {new Date().getFullYear()} ZestFeedX. All rights reserved.
           </p>
           <button
             onClick={scrollToTop}

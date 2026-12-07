@@ -192,7 +192,7 @@ export default async function CategoryPage({ params }: Props) {
       image_photographer: a.image_photographer,
       image_license: a.image_license,
       image_url: a.image_url,
-      author: a.author_name || (isHi ? "वरिष्ठ डिजिटल संपादक" : "Pankhudi Sharma"),
+      author: a.author_name || (isHi ? "संपादकीय डेस्क" : "ZestFeedX Desk"),
       read_time: a.read_time,
       language: isHi ? "hi" : "en",
       is_original: false,

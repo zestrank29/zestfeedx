@@ -398,10 +398,10 @@ export default function ArticleModal({
             <ShieldCheck className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
             <div>
               <p className="text-xs font-bold text-emerald-300 uppercase tracking-wide mb-0.5">
-                {article.fact_check_status || "Fact Checked & Verified by Grok AI Desk"}
+                {article.fact_check_status || "Editorial Review"}
               </p>
               <p className="text-xs text-emerald-200/90 leading-relaxed">
-                This report is cross-checked across primary press wires, official government communiqués, and real-time verification algorithms powered by Grok AI fact-checking protocols. Zero factual inaccuracies detected.
+                This report is cross-checked against primary sources and official releases where cited.
               </p>
             </div>
           </div>
@@ -737,12 +737,12 @@ export default function ArticleModal({
           {/* Enhanced Author Profile Card (Pankhudi Sharma) */}
           <div className="my-8 p-6 bg-slate-50 dark:bg-[#0a0f1d] border border-slate-200 dark:border-slate-800 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 shadow-sm dark:shadow-xl">
             <div className="flex items-start sm:items-center gap-4">
-              <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-emerald-500/60 shadow-lg shrink-0 bg-slate-200 dark:bg-slate-800">
+              <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-emerald-500/60 shadow-lg shrink-0 bg-slate-200 dark:bg-slate-800 flex items-center justify-center">
                 <Image
-                  src="/images/pankhudi-sharma.jpg"
-                  alt="Pankhudi Sharma - Senior Digital Editor at ZestFeedX"
+                  src="/logo.svg"
+                  alt="ZestFeedX Editorial Desk"
                   fill
-                  className="object-cover"
+                  className="object-contain p-2"
                 />
               </div>
               <div>
@@ -751,14 +751,14 @@ export default function ArticleModal({
                     href="https://zestfeedx.com/about/"
                     className="font-bold text-slate-900 dark:text-white hover:text-red-500 transition-colors text-base sm:text-lg underline"
                   >
-                    Pankhudi Sharma
+                    {article.author_name || "ZestFeedX Editorial Desk"}
                   </a>
                   <span className="text-[10px] bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-800 px-2 py-0.5 rounded font-semibold">
-                    Senior Digital Editor
+                    Editorial Desk
                   </span>
                 </div>
                 <p className="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                  Senior Digital Editor covering national policy, frontier tech, and lifestyle trends with over 15 years of newsroom experience delivering high-impact investigative reporting and ground-reality journalism.
+                  Reporting on national policy, markets, technology, and public-interest developments at ZestFeedX.
                 </p>
                 <div className="flex items-center gap-3 mt-2 text-xs text-slate-500 dark:text-slate-400 flex-wrap">
                   <span>Newsroom: <strong className="text-slate-800 dark:text-slate-200">ZestFeedX National Bureau</strong></span>

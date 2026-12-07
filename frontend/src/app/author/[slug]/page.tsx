@@ -30,8 +30,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         name: slug.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" "),
         slug,
         role: "Senior Digital Editor & Investigative Lead",
-        bio: "Senior journalist and investigative reporter leading digital coverage across Indian national policy, economic intelligence, and cultural affairs.",
-        avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+        bio: "ZestFeedX editorial desk covering Indian national policy, economic intelligence, and cultural affairs.",
+        avatar: "/logo.svg",
         email: "news@zestfeedx.com",
       };
 
@@ -71,8 +71,8 @@ export default async function AuthorProfilePage({ params }: Props) {
         name: slug.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" "),
         slug,
         role: "Senior Digital Editor & Macro Lead",
-        bio: "Senior journalist covering Indian economic policy, regulatory frameworks, and national dispatches. Based in New Delhi, leading investigative desk reporting for ZestFeedX.",
-        avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+        bio: "ZestFeedX editorial desk covering Indian economic policy, regulatory frameworks, and national dispatches.",
+        avatar: "/logo.svg",
         email: "news@zestfeedx.com",
         twitter: "https://twitter.com/zestfeedx",
       };

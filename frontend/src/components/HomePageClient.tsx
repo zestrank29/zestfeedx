@@ -33,6 +33,11 @@ function seedToOriginalArticle(art: any): OriginalArticle {
     ? cat
     : cat === "politics" ? "india" : (cat === "ramayana" ? "festivals" : "markets");
 
+  const contentMd = isHi ? (art.content_hi || art.content || "") : (art.content_en || art.content || "");
+  const wordCount = contentMd.trim() ? contentMd.trim().split(/\s+/).length : 0;
+  const readingTimeMins = wordCount > 0 ? Math.max(1, Math.round(wordCount / 200)) : 1;
+  const authorName = (art.author_name && art.author_name !== "Pankhudi Sharma") ? art.author_name : "ZestFeedX Desk";
+
   return {
     id: `seed-${art.id}`,
     slug: art.slug,
@@ -64,43 +69,33 @@ function seedToOriginalArticle(art: any): OriginalArticle {
     match_status: art.match_status,
     score_verified_at: art.score_verified_at,
     author: {
-      id: "pankhudi-sharma",
-      name: art.author_name || "Pankhudi Sharma",
-      slug: "pankhudi-sharma",
-      role: isHi ? "वरिष्ठ डिजिटल संपादक" : "Senior Digital Editor",
-      bio: isHi
-        ? "राष्ट्रीय नीति, प्रौद्योगिकी और आर्थिक रुझानों पर 15 वर्षों से अधिक के अनुभव के साथ खोजी पत्रकारिता।"
-        : (art.author_bio || "Senior Digital Editor covering national policy, frontier tech, and lifestyle trends with over 15 years of investigative journalism experience."),
-      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+      id: "zestfeedx-desk",
+      name: authorName,
+      slug: "zestfeedx-desk",
+      role: isHi ? "संपादकीय डेस्क" : "Editorial Desk",
+      bio: art.author_bio || "",
+      avatar: "/logo.svg",
       email: "news@zestfeedx.com",
     },
     published_at: art.published_at || new Date().toISOString(),
-    reading_time_mins: parseInt(art.read_time) || 6,
-    word_count: 1100,
-    hero_image: art.image_url || "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1600&q=85",
+    reading_time_mins: readingTimeMins,
+    word_count: wordCount,
+    hero_image: art.image_url || "/logo.svg",
     hero_image_caption: art.image_alt || art.title,
-    hero_image_credit: art.image_courtesy || "ZestFeedX Digital Archives",
-    key_takeaways: isHi
-      ? [
-        "विभागीय समीक्षा एवं उच्चस्तरीय वैधानिक निगरानी सक्रिय।",
-        "विधिक दिशा-निर्देशों के अनुरूप शत-प्रतिशत अनुपालन सुनिश्चित।",
-        "संपादकीय अनुसंधान डेस्क द्वारा नीतिगत प्रभावों का लगातार विश्लेषण।",
-      ]
-      : [
-        art.summary_en || art.summary || "Verified multi-source investigative dispatch.",
-        "Primary agency and gazette cross-verification completed.",
-        "Strategic implications monitored by editorial research desk.",
-      ],
-    content_markdown: isHi ? (art.content_hi || art.content || "") : (art.content_en || art.content || ""),
+    hero_image_credit: art.image_courtesy || "ZestFeedX",
+    key_takeaways: Array.isArray(art.key_takeaways) ? art.key_takeaways : [],
+    content_markdown: contentMd,
     why_it_matters: isHi ? (art.summary_hi || art.summary || "") : (art.summary_en || art.summary || ""),
-    citations: [
-      {
-        label: art.source_name || "Verified Press Wire",
-        url: art.source_url || `https://zestfeedx.com/article/${art.slug}`,
-        publisher: art.source_name || "Official Wire",
-      },
-    ],
-    tags: art.tags ? (typeof art.tags === "string" ? art.tags.split(",").map((t: string) => t.trim()) : art.tags) : [art.category, "Breaking"],
+    citations: art.source_url
+      ? [
+          {
+            label: art.source_name || "Source",
+            url: art.source_url,
+            publisher: art.source_name || "Source",
+          },
+        ]
+      : [],
+    tags: art.tags ? (typeof art.tags === "string" ? art.tags.split(",").map((t: string) => t.trim()) : art.tags) : [art.category],
     is_lead_story: false,
     is_secondary_story: false,
     is_trending: true,

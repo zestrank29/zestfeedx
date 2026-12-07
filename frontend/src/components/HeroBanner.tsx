@@ -125,11 +125,11 @@ export default function HeroBanner({
                 </div>
                 <div className="flex items-center justify-between text-[10px]">
                   <a
-                    href="https://zestfeedx.com/about"
+                    href="https://zestfeedx.com/about/"
                     onClick={(e) => e.stopPropagation()}
                     className="font-medium text-slate-700 dark:text-slate-300 hover:text-[#d32f2f] dark:hover:text-red-400 underline decoration-slate-300 dark:decoration-slate-600 transition-colors"
                   >
-                    By Pankhudi Sharma
+                    By {art.author_name || "ZestFeedX Desk"}
                   </a>
                   <span className="flex items-center gap-1 text-slate-500 dark:text-cyan-400 font-mono">
                     <Clock className="w-3 h-3 text-slate-400" /> {art.read_time || "4 min read"}

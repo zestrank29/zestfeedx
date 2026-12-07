@@ -71,14 +71,15 @@ export default function TopBar({
 
   // Cycle through hubs/cities every 5 seconds
   useEffect(() => {
+    if (activeCityList.length === 0) return;
     const timer = setInterval(() => {
       setActiveCityIdx((prev) => (prev + 1) % activeCityList.length);
     }, 5000);
     return () => clearInterval(timer);
   }, [activeCityList.length]);
 
-  const currentCity = CITY_METRICS[activeCityIdx % CITY_METRICS.length];
-  const currentDiasporaHub = DIASPORA_HUBS[activeCityIdx % DIASPORA_HUBS.length];
+  const currentCity = CITY_METRICS.length > 0 ? CITY_METRICS[activeCityIdx % CITY_METRICS.length] : null;
+  const currentDiasporaHub = DIASPORA_HUBS.length > 0 ? DIASPORA_HUBS[activeCityIdx % DIASPORA_HUBS.length] : null;
   const activeTickers = currentEdition === "world" ? DIASPORA_TICKERS : liveMarketTickers;
 
   return (
@@ -133,7 +134,7 @@ export default function TopBar({
           </div>
 
           {/* Live City Weather & AQI Metrics */}
-          {currentEdition === "india" ? (
+          {currentEdition === "india" && currentCity ? (
             <div className="hidden md:flex items-center gap-2 border-l border-[#E8E4DC] dark:border-[#1E293B] pl-3">
               <span className="flex items-center gap-1 text-[#0B1020] dark:text-[#F1F5F9]">
                 <MapPin className="w-3 h-3 text-[#FF5A1F]" />
@@ -161,7 +162,7 @@ export default function TopBar({
                 </span>
               </span>
             </div>
-          ) : (
+          ) : currentEdition === "world" && currentDiasporaHub ? (
             <div className="hidden md:flex items-center gap-2 border-l border-[#E8E4DC] dark:border-[#1E293B] pl-3">
               <span className="flex items-center gap-1 text-[#0B1020] dark:text-[#F1F5F9]">
                 <Building2 className="w-3 h-3 text-[#FF5A1F]" />
@@ -176,7 +177,7 @@ export default function TopBar({
                 {currentLanguage === "hi" ? "प्रवासी डेस्क" : "Global Hub"}
               </span>
             </div>
-          )}
+          ) : null}
         </div>
 
         {/* Right Side: Live Market Ticker & Dark Mode */}

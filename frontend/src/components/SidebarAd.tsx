@@ -77,7 +77,7 @@ export default function SidebarAd() {
           Long-Form Broadsheet Journalism &amp; Multi-Agency Verification
         </p>
         <p className="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
-          Google News India and ANI News wires synchronized hourly. Claims corroborated against official bulletins, press archives, and Grok AI intelligence desks.
+          Claims are cross-checked against official bulletins, primary releases, and editorial review before publication.
         </p>
       </div>
 
@@ -85,12 +85,12 @@ export default function SidebarAd() {
       <div className="p-3.5 bg-slate-50 dark:bg-[#0a0f1d] border border-slate-200 dark:border-slate-800 rounded mb-4">
         <div className="flex items-center gap-2 mb-1.5">
           <UserCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-          <Link href="/about" className="text-xs font-bold text-slate-900 dark:text-white hover:text-[#d32f2f] underline transition-colors">
-            Editorial Lead: Pankhudi Sharma
+          <Link href="/about/" className="text-xs font-bold text-slate-900 dark:text-white hover:text-[#d32f2f] underline transition-colors">
+            ZestFeedX Editorial Desk
           </Link>
         </div>
         <p className="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">
-          Veteran media professional with over 15 years of experience in investigative journalism and digital storytelling at <strong className="text-slate-900 dark:text-slate-200">ZestFeedX</strong>.
+          Independent digital reporting and policy coverage published by <strong className="text-slate-900 dark:text-slate-200">ZestFeedX</strong>.
         </p>
         <Link
           href="/about/"

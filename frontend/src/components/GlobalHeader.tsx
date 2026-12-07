@@ -189,6 +189,7 @@ export default function GlobalHeader() {
   const activeCityList = currentEdition === "world" ? DIASPORA_HUBS : CITY_METRICS;
 
   useEffect(() => {
+    if (activeCityList.length === 0) return;
     const timer = setInterval(() => {
       setActiveCityIdx((prev) => (prev + 1) % activeCityList.length);
     }, 5000);
@@ -196,8 +197,8 @@ export default function GlobalHeader() {
   }, [activeCityList.length]);
 
   const activeTickers = currentEdition === "world" ? DIASPORA_TICKERS : liveMarketTickers;
-  const currentCity = CITY_METRICS[activeCityIdx % CITY_METRICS.length];
-  const currentDiasporaHub = DIASPORA_HUBS[activeCityIdx % DIASPORA_HUBS.length];
+  const currentCity = CITY_METRICS.length > 0 ? CITY_METRICS[activeCityIdx % CITY_METRICS.length] : null;
+  const currentDiasporaHub = DIASPORA_HUBS.length > 0 ? DIASPORA_HUBS[activeCityIdx % DIASPORA_HUBS.length] : null;
 
   const todayIST = new Intl.DateTimeFormat("en-IN", {
     timeZone: "Asia/Kolkata",
@@ -261,27 +262,29 @@ export default function GlobalHeader() {
             </div>
 
             {/* Weather / AQI Chip */}
-            <div className="hidden lg:flex items-center gap-1.5 pl-3 border-l border-[#E8E4DC] dark:border-[#1E293B]">
-              <span className="text-[#0B1020] dark:text-[#F1F5F9] font-semibold">
-                {currentEdition === "world" ? currentDiasporaHub.city : currentCity.city}
-              </span>
-              <span>•</span>
-              <span className="text-[#0E7C86] font-semibold">
-                {currentEdition === "world" ? currentDiasporaHub.temp : currentCity.temp}
-              </span>
-              {currentEdition === "india" && (
-                <>
-                  <span>•</span>
-                  <span className="text-[#525866] dark:text-[#94A3B8]">AQI:</span>
-                  <span
-                    className="font-mono font-bold px-1 py-0.2 rounded text-[10px] text-white"
-                    style={{ backgroundColor: currentCity.aqi_color }}
-                  >
-                    {currentCity.aqi}
-                  </span>
-                </>
-              )}
-            </div>
+            {(currentEdition === "world" ? currentDiasporaHub : currentCity) && (
+              <div className="hidden lg:flex items-center gap-1.5 pl-3 border-l border-[#E8E4DC] dark:border-[#1E293B]">
+                <span className="text-[#0B1020] dark:text-[#F1F5F9] font-semibold">
+                  {currentEdition === "world" ? currentDiasporaHub?.city : currentCity?.city}
+                </span>
+                <span>•</span>
+                <span className="text-[#0E7C86] font-semibold">
+                  {currentEdition === "world" ? currentDiasporaHub?.temp : currentCity?.temp}
+                </span>
+                {currentEdition === "india" && currentCity && (
+                  <>
+                    <span>•</span>
+                    <span className="text-[#525866] dark:text-[#94A3B8]">AQI:</span>
+                    <span
+                      className="font-mono font-bold px-1 py-0.2 rounded text-[10px] text-white"
+                      style={{ backgroundColor: currentCity.aqi_color }}
+                    >
+                      {currentCity.aqi}
+                    </span>
+                  </>
+                )}
+              </div>
+            )}
           </div>
 
           {/* Right: Real-time Live Financial Tickers & Dark Mode */}

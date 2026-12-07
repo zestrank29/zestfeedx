@@ -352,17 +352,19 @@ export default async function ArticlePage({ params }: Props) {
               <LiveCricketWidget compact />
             )}
 
-            {/* Medical / Clinical Review Verified Banner (Only when review happened) */}
-            {article.medical_reviewed && (
+            {/* Medical / Clinical Review Verified Banner (Only when a real reviewer is recorded) */}
+            {article.medical_reviewed && article.medical_reviewer_name && (
               <div className="mt-4 p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-500/30 flex items-start gap-3">
                 <CheckCircle className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                 <div className="text-xs">
                   <h4 className="font-bold text-emerald-800 dark:text-emerald-300">
-                    Clinically Reviewed by {article.medical_reviewer_name || "Dr. Ananya Mukherjee, MBBS, MD"}
+                    Clinically Reviewed by {article.medical_reviewer_name}
                   </h4>
-                  <p className="text-emerald-700 dark:text-emerald-400/90 mt-0.5 leading-relaxed">
-                    Credentials: {article.medical_reviewer_credentials || "MBBS, MD (Internal Medicine), Clinical Consultant"}. This health dispatch has undergone independent medical fact-checking to verify pharmacological, dosage, and diagnostic claims against ICMR and WHO clinical benchmarks.
-                  </p>
+                  {article.medical_reviewer_credentials && (
+                    <p className="text-emerald-700 dark:text-emerald-400/90 mt-0.5 leading-relaxed">
+                      Credentials: {article.medical_reviewer_credentials}
+                    </p>
+                  )}
                 </div>
               </div>
             )}
@@ -464,26 +466,28 @@ export default async function ArticlePage({ params }: Props) {
             </figcaption>
           </figure>
 
-          {/* Key Takeaways Box */}
-          <section
-            aria-label="Key Takeaways"
-            className="mb-8 p-5 sm:p-6 bg-[#F6F2EA] dark:bg-[#0F172A] border-l-4 border-[#FF5A1F] rounded-r-lg"
-          >
-            <div className="flex items-center gap-2 mb-3">
-              <BookOpen className="w-4 h-4 text-[#FF5A1F]" />
-              <h2 className="font-display text-sm font-bold uppercase tracking-wider text-[#0B1020] dark:text-[#F1F5F9]">
-                Executive Takeaways
-              </h2>
-            </div>
-            <ul className="space-y-2.5">
-              {article.key_takeaways.map((point, i) => (
-                <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#0B1020] dark:text-[#F1F5F9] leading-relaxed">
-                  <CheckCircle className="w-4 h-4 text-[#0E7C86] shrink-0 mt-0.5" />
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
-          </section>
+          {/* Key Takeaways Box (only shown when real takeaways exist) */}
+          {article.key_takeaways && article.key_takeaways.length > 0 && (
+            <section
+              aria-label="Key Takeaways"
+              className="mb-8 p-5 sm:p-6 bg-[#F6F2EA] dark:bg-[#0F172A] border-l-4 border-[#FF5A1F] rounded-r-lg"
+            >
+              <div className="flex items-center gap-2 mb-3">
+                <BookOpen className="w-4 h-4 text-[#FF5A1F]" />
+                <h2 className="font-display text-sm font-bold uppercase tracking-wider text-[#0B1020] dark:text-[#F1F5F9]">
+                  Executive Takeaways
+                </h2>
+              </div>
+              <ul className="space-y-2.5">
+                {article.key_takeaways.map((point, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#0B1020] dark:text-[#F1F5F9] leading-relaxed">
+                    <CheckCircle className="w-4 h-4 text-[#0E7C86] shrink-0 mt-0.5" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {/* Article Main Text Content with 60-Second Brief vs Full Deep-Dive Toggle */}
           <ArticleReaderToggle
