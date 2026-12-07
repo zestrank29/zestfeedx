@@ -91,14 +91,16 @@ export function getHomePageData(lang: "en" | "hi") {
   });
 
   const convertedSeeds = filteredSeeds.map(seedToSlimArticle);
-  const slimOriginals: OriginalArticle[] = isHindi
-    ? []
-    : ORIGINAL_ARTICLES.map((a) => ({
-        ...a,
-        content_markdown: "",
-        key_takeaways: [],
-        citations: [],
-      }));
+  const slimOriginals: OriginalArticle[] = ORIGINAL_ARTICLES.filter((a) =>
+    isHindi ? Boolean(a.title_hi) : true
+  ).map((a) => ({
+    ...a,
+    title: isHindi ? (a.title_hi || a.title) : a.title,
+    deck: isHindi ? (a.deck_hi || a.deck) : a.deck,
+    content_markdown: "",
+    key_takeaways: [],
+    citations: [],
+  }));
 
   const sorted = [...convertedSeeds, ...slimOriginals].sort((a, b) => {
     const dateA = a.published_at ? new Date(a.published_at).getTime() : 0;

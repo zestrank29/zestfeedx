@@ -22,6 +22,7 @@ export default function HeroGrid({
   currentLanguage,
 }: HeroGridProps) {
   const isHindi = currentLanguage === "hi";
+  if (!leadStory) return null;
 
   return (
     <section className="py-6 border-b border-[#E8E4DC] dark:border-[#1E293B]">

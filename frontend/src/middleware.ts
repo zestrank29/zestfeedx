@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { isAdminAuthorized, unauthorizedAdminResponse } from "@/lib/adminAuth";
+import { REMOVED_ARTICLE_SLUGS } from "@/data/removedArticleSlugs";
 
 const LINK_HEADER =
   '</llms.txt>; rel="alternate"; type="text/plain"; title="LLMs Context", </api/markdown?path=/>; rel="alternate"; type="text/markdown"; title="Markdown Version", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"';
@@ -7,6 +8,20 @@ const LINK_HEADER =
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
   const accept = req.headers.get("accept") || "";
+
+  // Return HTTP 410 Gone for removed copied/external-wire article URLs
+  if (pathname.startsWith("/article/")) {
+    const slug = pathname.slice("/article/".length).replace(/\/+$/, "");
+    if (slug && REMOVED_ARTICLE_SLUGS.has(slug)) {
+      return new NextResponse("410 Gone — Article removed", {
+        status: 410,
+        headers: {
+          "Content-Type": "text/plain; charset=utf-8",
+          "X-Robots-Tag": "noindex",
+        },
+      });
+    }
+  }
 
   // Enforce authentication on all /admin and /api/admin routes (all HTTP methods)
   if (
