@@ -70,7 +70,1961 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 736,
+    title: `Weatherald earns Australia recall after stunning Shield run`,
+    slug: `weatherald-earns-australia-recall-after-stunning-shield-run-2026`,
+    original_title: `Weatherald earns Australia recall after stunning Shield run`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:42:17Z`,
+    updated_at: `2026-12-07T03:42:17Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Weatherald earns Australia recall after stunning Shield run`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Western Australia offspinner Corey Rocchiccioli is also in the mix for a debut as Australia weigh up spin options`,
+    content: `Western Australia offspinner Corey Rocchiccioli is also in the mix for a debut as Australia weigh up spin options
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS)`,
+    title_en: `Weatherald earns Australia recall after stunning Shield run`,
+    summary_en: `Western Australia offspinner Corey Rocchiccioli is also in the mix for a debut as Australia weigh up spin options`,
+    content_en: `Western Australia offspinner Corey Rocchiccioli is also in the mix for a debut as Australia weigh up spin options
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565789.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-736`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-07 09:12:17 IST`,
+    detected_at: `2026-12-07T03:42:17Z`,
+    verified_at: `2026-12-07T03:42:17Z`,
+    approved_at: `2026-12-07T03:42:17Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Weatherald earns Australia recall after stunning Shield run.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 737,
+    title: `NZC CEO 'categorically' rules out NZ team in BBL`,
+    slug: `nzc-ceo-categorically-rules-out-nz-team-in-bbl-2026`,
+    original_title: `NZC CEO 'categorically' rules out NZ team in BBL`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:42:17Z`,
+    updated_at: `2026-12-07T03:42:17Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565785.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `NZC CEO 'categorically' rules out NZ team in BBL`,
+    image_courtesy: `Photo: Stadium Photography Wire (Unsplash License)`,
+    image_photographer: `Stadium Photography Wire`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `The NZ board remains firm on NZ20 as the future of T20 in the country`,
+    content: `The NZ board remains firm on NZ20 as the future of T20 in the country
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565785.html?ex_cid=OTC-RSS)`,
+    title_en: `NZC CEO 'categorically' rules out NZ team in BBL`,
+    summary_en: `The NZ board remains firm on NZ20 as the future of T20 in the country`,
+    content_en: `The NZ board remains firm on NZ20 as the future of T20 in the country
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565785.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-737`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Session Break`,
+    score_verified_at: `2026-12-07 09:12:17 IST`,
+    detected_at: `2026-12-07T03:42:17Z`,
+    verified_at: `2026-12-07T03:42:17Z`,
+    approved_at: `2026-12-07T03:42:17Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding NZC CEO 'categorically' rules out NZ team in BBL.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 720,
+    title: `AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage - www.pib.gov.in`,
+    slug: `ab-pm-jay-achieves-historic-milestone-of-50-crore-ayushman-cards-reinf-2026`,
+    original_title: `AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage - www.pib.gov.in`,
+    category: `health`,
+    topic: `public-health`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:36Z`,
+    updated_at: `2026-12-07T03:41:36Z`,
+    source_name: `www.pib.gov.in`,
+    source_url: `https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48`,
+    source_courtesy: `Source: www.pib.gov.in`,
+    image_url: `/images/articles/ab-pm-jay-achieves-historic-milestone-of-50-crore-ayushman-cards-reinf-2026.jpg`,
+    image_alt: `AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage - www.pib.gov.in`,
+    image_courtesy: `Image: www.pib.gov.in (External Source Attribution)`,
+    image_photographer: `www.pib.gov.in`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage www.pib.gov.in`,
+    content: `### Beneficiary base of over 60 crore people; cashless health cover of ₹5 lakh per family per year Over 14 crore hospital admissions worth more than ₹2.18 lakh crore authorised under the scheme Women account for nearly 49.4% of total Ayushman Cards created Uttar Pradesh, West Bengal, Madhya Pradesh, Maharashtra and Bihar lead in Ayushman Card generation Scheme operational across all 36 States/UTs, with seamless inter-State portability
+
+In a landmark achievement in India's journey towards Universal Health Coverage, Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY), the Government of India's flagship health assurance scheme, has crossed the milestone of 50 crore Ayushman Cards , marking a significant stride in expanding access to quality healthcare and strengthening financial protection for millions of families across the country.
+
+Implemented by the National Health Authority (NHA) under the Ministry of Health and Family Welfare, AB PM-JAY provides eligible beneficiaries with cashless health coverage of up to ₹5 lakh per family per year for secondary and tertiary care hospitalisation. The scheme covers more than 1,900 treatment packages across multiple medical specialities, enabling beneficiaries to access treatment at empanelled public and private hospitals.
+
+AB PM-JAY is an entitlement-based health assurance scheme that was originally designed to cover poor and vulnerable families identified through the deprivation criteria for rural households and occupational categories for urban households under the Socio-Economic and Caste Census (SECC) 2011. The scheme covers approximately 12 crore families, representing the bottom 40 per cent of India's population, with a beneficiary base of over 60 crore people.
+
+Over the years, the coverage of the scheme has been further expanded to include additional beneficiary categories. In March 2024, health coverage was extended to approximately 37 lakh families of Accredited Social Health Activists (ASHAs), Anganwadi Workers (AWWs) and Anganwadi Helpers (AWHs), recognising their contribution to the country's healthcare delivery system. Further, in October 2024, under the Ayushman Vay Vandana initiative, all senior citizens aged 70 years and above became eligible for health coverage irrespective of their socio-economic status. This expansion is estimated to benefit approximately 6 crore senior citizens belonging to 4.5 crore families across the country.
+
+The creation of 50 crore Ayushman Cards reflects the extensive efforts undertaken to identify and enrol eligible beneficiaries. The cards facilitate access to cashless treatment at empanelled hospitals and enable beneficiaries to avail themselves of scheme benefits across the country.
+
+Speaking on the achievement, Dr. Sunil Kumar Barnwal, CEO, National Health Authority, said, “The achievement of 50 crore Ayushman Cards is a significant milestone in the journey of AB PM-JAY and reflects the collective efforts of the Central Government, States and Union Territories, healthcare providers and frontline workers in expanding healthcare access across the country. The milestone represents more than the scale of enrolment — it reflects our continued commitment to ensuring that eligible families can access quality healthcare without facing financial hardship. As the scheme continues to expand its reach and strengthen its implementation, we remain focused on advancing the vision of Universal Health Coverage and ensuring that no one is left behind.”
+
+Progress in Ayushman Card Generation
+
+Ayushman Card generation has witnessed substantial progress across States and Union Territories. Among the larger States, Uttar Pradesh leads with over 6.15 crore cards created, followed by West Bengal with 4.75 crore, Madhya Pradesh with 4.55 crore, Maharashtra with 4.46 crore and Bihar with 4.01 crore cards.
+
+Among the smaller States, Uttarakhand leads with 63.80 lakh cards, followed by Tripura with 23.95 lakh and Meghalaya with 22.30 lakh cards. Among Union Territories, Jammu and Kashmir leads with 88.44 lakh Ayushman Cards, followed by Delhi with 9.41 lakh and Puducherry with 5.71 lakh cards.
+
+Of the total Ayushman Cards created so far, 24.69 crore have been issued to women, accounting for nearly 49.4 per cent of the total. Additionally, 1.42 crore Ayushman Vay Vandana Cards have been issued to senior citizens aged 70 years and above.
+
+The progress reflects the collective efforts of State and Union Territory Governments, implementing agencies and frontline functionaries in identifying eligible beneficiaries and facilitating their enrolment under the scheme.
+
+Over 14 Crore Hospital Admissions Authorised
+
+AB PM-JAY has significantly strengthened access to hospital-based healthcare by providing financial protection against the cost of hospitalisation. So far, over 14 crore hospital admissions worth more than ₹2.18 lakh crore have been authorised under the scheme.
+
+Women have accounted for 6.92 crore hospital admissions, representing approximately 49 per cent of the total admissions. This substantial share reflects the scheme's contribution towards facilitating access to hospital care for women across the country.
+
+Private hospitals account for 52 per cent of the total hospital admissions and 67 per cent of the authorised amount, while public hospitals account for 48 per cent of admissions and 33 per cent of the authorised amount.
+
+Among the most availed treatment procedures under the scheme are chronic haemodialysis, cataract surgery, treatment of animal bites, Caesarean delivery and treatment of acute febrile illness. General Medicine, Ophthalmology, General Surgery, Obstetrics and Gynaecology, and Medical Oncology are among the leading specialities in terms of hospital admissions.
+
+Pan-India Implementation and Seamless Portability
+
+AB PM-JAY is operational across all 36 States and Union Territories, supported by a robust network of 39,728 empanelled hospitals, including 20,846 public and 18,882 private hospitals.
+
+A key feature of the scheme is its national portability, which enables beneficiaries to avail themselves of cashless treatment at any empanelled hospital across the country, irrespective of the State or Union Territory in which their Ayushman Card was issued. This facility is particularly beneficial for migrant workers, families travelling for employment and beneficiaries requiring treatment outside their home State.
+
+As of November 2026, the scheme has recorded 33.61 lakh portability cases involving an authorised amount of ₹8,469 crore. Pradhan Mantri Arogya Mitras deployed at empanelled hospitals assist beneficiaries with identification, admission and coordination during treatment, ensuring a smoother experience while accessing healthcare services.
+
+Multiple Digital Platforms for Ayushman Card Creation
+
+To make Ayushman Card creation accessible, convenient and hassle-free, the National Health Authority has enabled multiple channels through which eligible beneficiaries can create and download their cards free of cost.
+
+Beneficiaries can visit the official beneficiary portal at beneficiary.nha.gov.in to check their eligibility, complete Aadhaar-based e-KYC and download their Ayushman Cards. The Ayushman App also facilitates self-verification and card creation through mobile phones, enabling beneficiaries to complete the process conveniently without having to visit a centre.
+
+The Ayushman Sarathi WhatsApp chatbot, available at +91 72908 23838 , provides menu-driven services to beneficiaries, including eligibility verification, card application and download, e-KYC and other card-related services. Beneficiaries can also seek assistance through Common Service Centres, empanelled hospitals and camps organised by State and Union Territory Governments.
+
+The toll-free national helpline 14555 is available round the clock to address queries, service requests and grievances related to the scheme.
+
+The achievement of 50 crore Ayushman Cards reflects the collective commitment and efforts of the Central Government, State and Union Territory Governments, empanelled healthcare providers, Pradhan Mantri Arogya Mitras and frontline health workers. The National Health Authority continues to work towards ensuring that every eligible beneficiary can access quality and cashless healthcare whenever required, thereby strengthening India's progress towards Universal Health Coverage.
+
+Further details about the scheme are available at https://pmjay.nha.gov.in .
+
+HFW/AB PMJAY Crosses 50 Crores Ayushman Cards /06 December 2026/1
+
+---
+
+**Original Source:** [www.pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48)`,
+    title_en: `AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage - www.pib.gov.in`,
+    summary_en: `AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage www.pib.gov.in`,
+    content_en: `### Beneficiary base of over 60 crore people; cashless health cover of ₹5 lakh per family per year Over 14 crore hospital admissions worth more than ₹2.18 lakh crore authorised under the scheme Women account for nearly 49.4% of total Ayushman Cards created Uttar Pradesh, West Bengal, Madhya Pradesh, Maharashtra and Bihar lead in Ayushman Card generation Scheme operational across all 36 States/UTs, with seamless inter-State portability
+
+In a landmark achievement in India's journey towards Universal Health Coverage, Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY), the Government of India's flagship health assurance scheme, has crossed the milestone of 50 crore Ayushman Cards , marking a significant stride in expanding access to quality healthcare and strengthening financial protection for millions of families across the country.
+
+Implemented by the National Health Authority (NHA) under the Ministry of Health and Family Welfare, AB PM-JAY provides eligible beneficiaries with cashless health coverage of up to ₹5 lakh per family per year for secondary and tertiary care hospitalisation. The scheme covers more than 1,900 treatment packages across multiple medical specialities, enabling beneficiaries to access treatment at empanelled public and private hospitals.
+
+AB PM-JAY is an entitlement-based health assurance scheme that was originally designed to cover poor and vulnerable families identified through the deprivation criteria for rural households and occupational categories for urban households under the Socio-Economic and Caste Census (SECC) 2011. The scheme covers approximately 12 crore families, representing the bottom 40 per cent of India's population, with a beneficiary base of over 60 crore people.
+
+Over the years, the coverage of the scheme has been further expanded to include additional beneficiary categories. In March 2024, health coverage was extended to approximately 37 lakh families of Accredited Social Health Activists (ASHAs), Anganwadi Workers (AWWs) and Anganwadi Helpers (AWHs), recognising their contribution to the country's healthcare delivery system. Further, in October 2024, under the Ayushman Vay Vandana initiative, all senior citizens aged 70 years and above became eligible for health coverage irrespective of their socio-economic status. This expansion is estimated to benefit approximately 6 crore senior citizens belonging to 4.5 crore families across the country.
+
+The creation of 50 crore Ayushman Cards reflects the extensive efforts undertaken to identify and enrol eligible beneficiaries. The cards facilitate access to cashless treatment at empanelled hospitals and enable beneficiaries to avail themselves of scheme benefits across the country.
+
+Speaking on the achievement, Dr. Sunil Kumar Barnwal, CEO, National Health Authority, said, “The achievement of 50 crore Ayushman Cards is a significant milestone in the journey of AB PM-JAY and reflects the collective efforts of the Central Government, States and Union Territories, healthcare providers and frontline workers in expanding healthcare access across the country. The milestone represents more than the scale of enrolment — it reflects our continued commitment to ensuring that eligible families can access quality healthcare without facing financial hardship. As the scheme continues to expand its reach and strengthen its implementation, we remain focused on advancing the vision of Universal Health Coverage and ensuring that no one is left behind.”
+
+Progress in Ayushman Card Generation
+
+Ayushman Card generation has witnessed substantial progress across States and Union Territories. Among the larger States, Uttar Pradesh leads with over 6.15 crore cards created, followed by West Bengal with 4.75 crore, Madhya Pradesh with 4.55 crore, Maharashtra with 4.46 crore and Bihar with 4.01 crore cards.
+
+Among the smaller States, Uttarakhand leads with 63.80 lakh cards, followed by Tripura with 23.95 lakh and Meghalaya with 22.30 lakh cards. Among Union Territories, Jammu and Kashmir leads with 88.44 lakh Ayushman Cards, followed by Delhi with 9.41 lakh and Puducherry with 5.71 lakh cards.
+
+Of the total Ayushman Cards created so far, 24.69 crore have been issued to women, accounting for nearly 49.4 per cent of the total. Additionally, 1.42 crore Ayushman Vay Vandana Cards have been issued to senior citizens aged 70 years and above.
+
+The progress reflects the collective efforts of State and Union Territory Governments, implementing agencies and frontline functionaries in identifying eligible beneficiaries and facilitating their enrolment under the scheme.
+
+Over 14 Crore Hospital Admissions Authorised
+
+AB PM-JAY has significantly strengthened access to hospital-based healthcare by providing financial protection against the cost of hospitalisation. So far, over 14 crore hospital admissions worth more than ₹2.18 lakh crore have been authorised under the scheme.
+
+Women have accounted for 6.92 crore hospital admissions, representing approximately 49 per cent of the total admissions. This substantial share reflects the scheme's contribution towards facilitating access to hospital care for women across the country.
+
+Private hospitals account for 52 per cent of the total hospital admissions and 67 per cent of the authorised amount, while public hospitals account for 48 per cent of admissions and 33 per cent of the authorised amount.
+
+Among the most availed treatment procedures under the scheme are chronic haemodialysis, cataract surgery, treatment of animal bites, Caesarean delivery and treatment of acute febrile illness. General Medicine, Ophthalmology, General Surgery, Obstetrics and Gynaecology, and Medical Oncology are among the leading specialities in terms of hospital admissions.
+
+Pan-India Implementation and Seamless Portability
+
+AB PM-JAY is operational across all 36 States and Union Territories, supported by a robust network of 39,728 empanelled hospitals, including 20,846 public and 18,882 private hospitals.
+
+A key feature of the scheme is its national portability, which enables beneficiaries to avail themselves of cashless treatment at any empanelled hospital across the country, irrespective of the State or Union Territory in which their Ayushman Card was issued. This facility is particularly beneficial for migrant workers, families travelling for employment and beneficiaries requiring treatment outside their home State.
+
+As of November 2026, the scheme has recorded 33.61 lakh portability cases involving an authorised amount of ₹8,469 crore. Pradhan Mantri Arogya Mitras deployed at empanelled hospitals assist beneficiaries with identification, admission and coordination during treatment, ensuring a smoother experience while accessing healthcare services.
+
+Multiple Digital Platforms for Ayushman Card Creation
+
+To make Ayushman Card creation accessible, convenient and hassle-free, the National Health Authority has enabled multiple channels through which eligible beneficiaries can create and download their cards free of cost.
+
+Beneficiaries can visit the official beneficiary portal at beneficiary.nha.gov.in to check their eligibility, complete Aadhaar-based e-KYC and download their Ayushman Cards. The Ayushman App also facilitates self-verification and card creation through mobile phones, enabling beneficiaries to complete the process conveniently without having to visit a centre.
+
+The Ayushman Sarathi WhatsApp chatbot, available at +91 72908 23838 , provides menu-driven services to beneficiaries, including eligibility verification, card application and download, e-KYC and other card-related services. Beneficiaries can also seek assistance through Common Service Centres, empanelled hospitals and camps organised by State and Union Territory Governments.
+
+The toll-free national helpline 14555 is available round the clock to address queries, service requests and grievances related to the scheme.
+
+The achievement of 50 crore Ayushman Cards reflects the collective commitment and efforts of the Central Government, State and Union Territory Governments, empanelled healthcare providers, Pradhan Mantri Arogya Mitras and frontline health workers. The National Health Authority continues to work towards ensuring that every eligible beneficiary can access quality and cashless healthcare whenever required, thereby strengthening India's progress towards Universal Health Coverage.
+
+Further details about the scheme are available at https://pmjay.nha.gov.in .
+
+HFW/AB PMJAY Crosses 50 Crores Ayushman Cards /06 December 2026/1
+
+---
+
+**Original Source:** [www.pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&lang=1&reg=48)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to www.pib.gov.in.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing India's Commitment to Universal Health Coverage - www.pib.gov.in.`,
+    primary_source: `www.pib.gov.in`,
+  },
+  {
+    id: 721,
+    title: `डेंगू में थ्रोम्बोसाइटोपेनिया वायरस का हमला: पीबीएम की जांच में डिटेक्ट नहीं हो रहा, रोज 20 मरीज आ रहे - Dainik Bhaskar`,
+    slug: `20-dainik-bhaskar-2026`,
+    original_title: `डेंगू में थ्रोम्बोसाइटोपेनिया वायरस का हमला: पीबीएम की जांच में डिटेक्ट नहीं हो रहा, रोज 20 मरीज आ रहे - Dainik Bhaskar`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:38Z`,
+    updated_at: `2026-12-07T03:41:38Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/rajasthan/bikaner/news/thrombocytopenia-in-dengue-virus-attack-dbp-139911237.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/20-dainik-bhaskar-2026.jpg`,
+    image_alt: `डेंगू में थ्रोम्बोसाइटोपेनिया वायरस का हमला: पीबीएम की जांच में डिटेक्ट नहीं हो रहा, रोज 20 मरीज आ रहे - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `डेंगू बुखार के मामलों में मरीजों की प्लेटलेट्स तेजी से गिरने (थ्रोम्बोसाइटोपेनिया) की स्थिति देखी जा रही है। चौंकाने वाली बात यह है कि पीबीएम अस्पताल की जांच में कई बार रिपोर्ट नेगेटिव या स्पष्ट डिटेक्ट नहीं हो पाने के बावजूद डॉक्टर मरीजों `,
+    content: `डेंगू बुखार के मामलों में मरीजों की प्लेटलेट्स तेजी से गिरने (थ्रोम्बोसाइटोपेनिया) की स्थिति देखी जा रही है। चौंकाने वाली बात यह है कि पीबीएम अस्पताल की जांच में कई बार रिपोर्ट नेगेटिव या स्पष्ट डिटेक्ट नहीं हो पाने के बावजूद डॉक्टर मरीजों के लक्षणों
+
+संभाग के सबसे बड़े पीबीएम अस्पताल में इस साल डेंगू के 170 से अधिक मरीज रिपोर्ट हो चुके हैं, जबकि सीएमएचओ के पास जिले के मरीजों का आंकड़ा 155 है। राहत की बात यह है कि यह संख्या पिछले तीन साल की तुलना में काफी कम है। इतना ही नहीं, डेंगू के मरीज एक सप्ताह से 15 दिन में ही रिकवर भी हो रहे हैं। विशेषज्ञों के अनुसार डेंगू बुखार में इस बार मरीजों की प्लेटलेट्स तेजी से गिर रही हैं, हालांकि समय पर उपचार से प्लेटलेट्स वापस बढ़ भी रही हैं। प्लेटलेट्स गिरने के लक्षणों वाले रोजाना 15-20 मरीज भर्ती हो रहे हैं। जानकारी के अनुसार पीबीएम अस्पताल की जांच में डेंगू की स्थिति स्पष्ट नहीं होने के कारण कई मरीजों को मजबूरी में निजी लैब से जांचें करानी पड़ रही हैं। उधर, डिप्टी सीएमएचओ डॉ. लोकेश गुप्ता का कहना है कि अक्टूबर और नवंबर का महीने डेंगू के लिए पीक सीजन होता है। तीन साल में ऐसा पहली बार हुआ है, जब डेंगू रोगियों का पूरे साल का आंकड़ा 200 तक भी नहीं पहुंचा है। कालू में पिछले दिनों एक साथ 17 मरीज रिपोर्ट हुए थे, जिनमें अधिकांश बाहर काम करते हैं। अब वहां पूरा नियंत्रण है और लगातार एंटी-लार्वा व सर्वे की गतिविधियां चल रही हैं।
+
+डेंगू में थ्रोम्बोसाइटोपेनिया का मतलब डेंगू वायरस के संक्रमण के दौरान शरीर में प्लेटलेट्स की संख्या सामान्य से कम हो जाना (आमतौर पर 1,50,000 प्लेटलेट्स/μL से नीचे) है। यह कोई अलग वायरस नहीं, बल्कि डेंगू संक्रमण के कारण होने वाली एक आम स्थिति है, जो खून का थक्का बनने की क्षमता को प्रभावित कर सकती है।
+
+उत्पादन में कमी: डेंगू वायरस अस्थि मज्जा (बोन मैरो) को प्रभावित कर सकता है, जिससे नए प्लेटलेट्स बनने की रफ्तार धीमी पड़ जाती है। प्लेटलेट्स का नष्ट होना: संक्रमण के दौरान प्रतिरक्षा प्रणाली (इम्यून सिस्टम) या वायरस के प्रभाव से प्लेटलेट्स जल्दी टूटने या शरीर से बाहर निकलने लगते हैं।
+
+डेंगू संक्रमण में थ्रोम्बोसाइटोपेनिया यानी प्लेटलेट्स तेजी से गिरने के मामले आ रहे हैं, लेकिन पीबीएम में सभी मरीज ठीक हो रहे हैं। इसलिए इसमें घबराने की जरूरत नहीं है। -डॉ. सुरेंद्र वर्मा, प्रिंसिपल, एसपीएमसी
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/rajasthan/bikaner/news/thrombocytopenia-in-dengue-virus-attack-dbp-139911237.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `डेंगू में थ्रोम्बोसाइटोपेनिया वायरस का हमला: पीबीएम की जांच में डिटेक्ट नहीं हो रहा, रोज 20 मरीज आ रहे - Dainik Bhaskar`,
+    summary_hi: `डेंगू बुखार के मामलों में मरीजों की प्लेटलेट्स तेजी से गिरने (थ्रोम्बोसाइटोपेनिया) की स्थिति देखी जा रही है। चौंकाने वाली बात यह है कि पीबीएम अस्पताल की जांच में कई बार रिपोर्ट नेगेटिव या स्पष्ट डिटेक्ट नहीं हो पाने के बावजूद डॉक्टर मरीजों `,
+    content_hi: `डेंगू बुखार के मामलों में मरीजों की प्लेटलेट्स तेजी से गिरने (थ्रोम्बोसाइटोपेनिया) की स्थिति देखी जा रही है। चौंकाने वाली बात यह है कि पीबीएम अस्पताल की जांच में कई बार रिपोर्ट नेगेटिव या स्पष्ट डिटेक्ट नहीं हो पाने के बावजूद डॉक्टर मरीजों के लक्षणों
+
+संभाग के सबसे बड़े पीबीएम अस्पताल में इस साल डेंगू के 170 से अधिक मरीज रिपोर्ट हो चुके हैं, जबकि सीएमएचओ के पास जिले के मरीजों का आंकड़ा 155 है। राहत की बात यह है कि यह संख्या पिछले तीन साल की तुलना में काफी कम है। इतना ही नहीं, डेंगू के मरीज एक सप्ताह से 15 दिन में ही रिकवर भी हो रहे हैं। विशेषज्ञों के अनुसार डेंगू बुखार में इस बार मरीजों की प्लेटलेट्स तेजी से गिर रही हैं, हालांकि समय पर उपचार से प्लेटलेट्स वापस बढ़ भी रही हैं। प्लेटलेट्स गिरने के लक्षणों वाले रोजाना 15-20 मरीज भर्ती हो रहे हैं। जानकारी के अनुसार पीबीएम अस्पताल की जांच में डेंगू की स्थिति स्पष्ट नहीं होने के कारण कई मरीजों को मजबूरी में निजी लैब से जांचें करानी पड़ रही हैं। उधर, डिप्टी सीएमएचओ डॉ. लोकेश गुप्ता का कहना है कि अक्टूबर और नवंबर का महीने डेंगू के लिए पीक सीजन होता है। तीन साल में ऐसा पहली बार हुआ है, जब डेंगू रोगियों का पूरे साल का आंकड़ा 200 तक भी नहीं पहुंचा है। कालू में पिछले दिनों एक साथ 17 मरीज रिपोर्ट हुए थे, जिनमें अधिकांश बाहर काम करते हैं। अब वहां पूरा नियंत्रण है और लगातार एंटी-लार्वा व सर्वे की गतिविधियां चल रही हैं।
+
+डेंगू में थ्रोम्बोसाइटोपेनिया का मतलब डेंगू वायरस के संक्रमण के दौरान शरीर में प्लेटलेट्स की संख्या सामान्य से कम हो जाना (आमतौर पर 1,50,000 प्लेटलेट्स/μL से नीचे) है। यह कोई अलग वायरस नहीं, बल्कि डेंगू संक्रमण के कारण होने वाली एक आम स्थिति है, जो खून का थक्का बनने की क्षमता को प्रभावित कर सकती है।
+
+उत्पादन में कमी: डेंगू वायरस अस्थि मज्जा (बोन मैरो) को प्रभावित कर सकता है, जिससे नए प्लेटलेट्स बनने की रफ्तार धीमी पड़ जाती है। प्लेटलेट्स का नष्ट होना: संक्रमण के दौरान प्रतिरक्षा प्रणाली (इम्यून सिस्टम) या वायरस के प्रभाव से प्लेटलेट्स जल्दी टूटने या शरीर से बाहर निकलने लगते हैं।
+
+डेंगू संक्रमण में थ्रोम्बोसाइटोपेनिया यानी प्लेटलेट्स तेजी से गिरने के मामले आ रहे हैं, लेकिन पीबीएम में सभी मरीज ठीक हो रहे हैं। इसलिए इसमें घबराने की जरूरत नहीं है। -डॉ. सुरेंद्र वर्मा, प्रिंसिपल, एसपीएमसी
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/rajasthan/bikaner/news/thrombocytopenia-in-dengue-virus-attack-dbp-139911237.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक डेंगू में थ्रोम्बोसाइटोपेनिया वायरस का हमला: पीबीएम की जांच में डिटेक्ट नहीं हो रहा, रोज 20 मरीज आ रहे - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+  {
+    id: 722,
+    title: `Israel’s Eisenkot says ready for minority government to oust Netanyahu`,
+    slug: `israels-eisenkot-says-ready-for-minority-government-to-oust-netanyahu-2026`,
+    original_title: `Israel’s Eisenkot says ready for minority government to oust Netanyahu`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:38Z`,
+    updated_at: `2026-12-07T03:41:38Z`,
+    source_name: `The Hindu`,
+    source_url: `https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece`,
+    source_courtesy: `Source: The Hindu`,
+    image_url: `/images/articles/israels-eisenkot-says-ready-for-minority-government-to-oust-netanyahu-2026.jpg`,
+    image_alt: `Israel’s Eisenkot says ready for minority government to oust Netanyahu`,
+    image_courtesy: `Image: The Hindu (External Source Attribution)`,
+    image_photographer: `The Hindu`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `JERUSALEM Gadi Eisenkot, ‌the ex-military chief who has vowed to unite a polarised Israel, said on Sunday (December 6, 2026) he had won enough support to unseat Benjamin Netanyahu through an emergency, minority government that he is still t`,
+    content: `JERUSALEM Gadi Eisenkot, ‌the ex-military chief who has vowed to unite a polarised Israel, said on Sunday (December 6, 2026) he had won enough support to unseat Benjamin Netanyahu through an emergency, minority government that he is still trying to broaden. Gadi Eisenkot | Netanyahu’s challenger storyline 1 Three hours before his mandate was set to expire, Mr.
+
+Eisenkot informed President Isaac Herzog that he would bring a government before parliament this week for approval to replace Mr. Netanyahu, Israel’s longest-serving Prime Minister. "Mr. President, I have the honour of informing you that I have decided to present the 38th government of the State of Israel to the Knesset for its approval," Mr.
+
+Eisenkot said in a statement hours before his official negotiating mandate was set to expire. An anti-climactic outcome in the Knesset elections An anti-climactic outcome in the Knesset elections While voters have reprimanded Benjamin Netanyahu for his flawed conduct, they seem to be willing to give him another chance An anti-climactic outcome in the Knesset elections opinion 1 In a video address, the stoic 66-year-old said that Mr.
+
+Netanyahu in his quest to maintain power had dragged Israel to a “new low” by inflaming social tensions and seeking to marginalise Israel’s Arab minority, on which Mr. Eisenkot will at least initially rely. “This is dangerous. It cannot continue. It is time to pull the emergency brake,” Mr.
+
+Eisenkot said. “We must halt this decline and change the country’s course,” he said. Israel’s Eisenkot condemns arson attacks by Jewish settlers in West Bank Israel’s Eisenkot condemns arson attacks by Jewish settlers in West Bank Gadi Eisenkot called the attacks ‘Jewish terrorism’, saying that ‘extremist groups that set ⁠fire to vehicles and homes are undermining regional stability, putting lives at risk and doing grave damage to Israel’s national security and foreign relations’ Israel’s Eisenkot condemns arson attacks by Jewish settlers in West Bank storyline 1 “We have no choice but to form a new government first - an emergency government - and then continue negotiations to broaden it from a position of stability and strength.” Mr.
+
+Eisenkot must bring a vote before parliament within a week and needs only a simple majority - more of the 120 lawmakers in favour than against. His announcement shows that he is confident he has more votes than Mr. Netanyahu. But he was working until the last moment to prevent defections, and he will likely face a tough task keeping together a government united by little more than antipathy to Mr.
+
+Netanyahu. ‘Still working on ultra-Orthodox’ The future of Israel’s leadership, with its major ramifications for the West Asia, came down in part to line-by-line deliberations with elderly rabbis on an offer by Mr. Eisenkot for an ultra-Orthodox party to join his coalition. Israeli protesters demand opposition ally with Arab parties to oust Netanyahu Israeli protesters demand opposition ally with Arab parties to oust Netanyahu Arab-majority parties made major gains in elections, fuelled by anger over rhetoric targeting the community from Mr.
+
+Netanyahu’s hard-right government, but opposition chief Gadi Eisenkot has not decided whether to seek a coalition with them Israeli protesters demand opposition ally with Arab parties to oust Netanyahu storyline 1 With the rabbis yet to rule, some of Mr. Eisenkot’s allies made clear they were uncomfortable with an emerging deal in which the next government would enshrine into law an exemption for religious students from mandatory military service - a sore point for many Israelis at a time when reservists are stretched by years of war.
+
+Mr. Eisenkot said that the election forced him to make “realistic compromises” and said he would keep negotiating with the ultra-Orthodox.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece)`,
+    title_en: `Israel’s Eisenkot says ready for minority government to oust Netanyahu`,
+    summary_en: `JERUSALEM Gadi Eisenkot, ‌the ex-military chief who has vowed to unite a polarised Israel, said on Sunday (December 6, 2026) he had won enough support to unseat Benjamin Netanyahu through an emergency, minority government that he is still t`,
+    content_en: `JERUSALEM Gadi Eisenkot, ‌the ex-military chief who has vowed to unite a polarised Israel, said on Sunday (December 6, 2026) he had won enough support to unseat Benjamin Netanyahu through an emergency, minority government that he is still trying to broaden. Gadi Eisenkot | Netanyahu’s challenger storyline 1 Three hours before his mandate was set to expire, Mr.
+
+Eisenkot informed President Isaac Herzog that he would bring a government before parliament this week for approval to replace Mr. Netanyahu, Israel’s longest-serving Prime Minister. "Mr. President, I have the honour of informing you that I have decided to present the 38th government of the State of Israel to the Knesset for its approval," Mr.
+
+Eisenkot said in a statement hours before his official negotiating mandate was set to expire. An anti-climactic outcome in the Knesset elections An anti-climactic outcome in the Knesset elections While voters have reprimanded Benjamin Netanyahu for his flawed conduct, they seem to be willing to give him another chance An anti-climactic outcome in the Knesset elections opinion 1 In a video address, the stoic 66-year-old said that Mr.
+
+Netanyahu in his quest to maintain power had dragged Israel to a “new low” by inflaming social tensions and seeking to marginalise Israel’s Arab minority, on which Mr. Eisenkot will at least initially rely. “This is dangerous. It cannot continue. It is time to pull the emergency brake,” Mr.
+
+Eisenkot said. “We must halt this decline and change the country’s course,” he said. Israel’s Eisenkot condemns arson attacks by Jewish settlers in West Bank Israel’s Eisenkot condemns arson attacks by Jewish settlers in West Bank Gadi Eisenkot called the attacks ‘Jewish terrorism’, saying that ‘extremist groups that set ⁠fire to vehicles and homes are undermining regional stability, putting lives at risk and doing grave damage to Israel’s national security and foreign relations’ Israel’s Eisenkot condemns arson attacks by Jewish settlers in West Bank storyline 1 “We have no choice but to form a new government first - an emergency government - and then continue negotiations to broaden it from a position of stability and strength.” Mr.
+
+Eisenkot must bring a vote before parliament within a week and needs only a simple majority - more of the 120 lawmakers in favour than against. His announcement shows that he is confident he has more votes than Mr. Netanyahu. But he was working until the last moment to prevent defections, and he will likely face a tough task keeping together a government united by little more than antipathy to Mr.
+
+Netanyahu. ‘Still working on ultra-Orthodox’ The future of Israel’s leadership, with its major ramifications for the West Asia, came down in part to line-by-line deliberations with elderly rabbis on an offer by Mr. Eisenkot for an ultra-Orthodox party to join his coalition. Israeli protesters demand opposition ally with Arab parties to oust Netanyahu Israeli protesters demand opposition ally with Arab parties to oust Netanyahu Arab-majority parties made major gains in elections, fuelled by anger over rhetoric targeting the community from Mr.
+
+Netanyahu’s hard-right government, but opposition chief Gadi Eisenkot has not decided whether to seek a coalition with them Israeli protesters demand opposition ally with Arab parties to oust Netanyahu storyline 1 With the rabbis yet to rule, some of Mr. Eisenkot’s allies made clear they were uncomfortable with an emerging deal in which the next government would enshrine into law an exemption for religious students from mandatory military service - a sore point for many Israelis at a time when reservists are stretched by years of war.
+
+Mr. Eisenkot said that the election forced him to make “realistic compromises” and said he would keep negotiating with the ultra-Orthodox.
+
+---
+
+**Original Source:** [The Hindu](https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Hindu.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Israel’s Eisenkot says ready for minority government to oust Netanyahu.`,
+    primary_source: `The Hindu`,
+  },
+  {
+    id: 723,
+    title: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    slug: `politics-breaking-report-67051-723-2026`,
+    original_title: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:40Z`,
+    updated_at: `2026-12-07T03:41:40Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/c8qlqgq010vqo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-67051-723-2026.jpg`,
+    image_alt: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.`,
+    content: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.
+
+रविवार को धार्मिक सद्भावना जन गठबंधन की ओर से तिरुपरनकुंद्रम प्रधानमंत्री मोदी के ख़िलाफ़ प्रदर्शन किया गया.
+
+प्रदर्शनकारियों का कहना है कि 6 दिसंबर को बाबरी मस्जिद गिराने की बरसी है, ऐसे में प्रधानमंत्री मोदी का तिरुपरनकुंद्रम आना निंदनीय है.
+
+उन्होंने यह भी कहा कि तिरुपरनकुंद्रम में दीप जलाने से जुड़े मामले की सुनवाई सुप्रीम कोर्ट में लंबित है, ऐसे में प्रधानमंत्री का यहां आना उचित नहीं है.
+
+मदुरै धार्मिक सद्भावना जन गठबंधन के संयोजक एम.टी. पांडियन ने बीबीसी तमिल से कहा कि तिरुपरनकुंद्रम विवाद के बाद मदुरै में तनावपूर्ण स्थिति बनी हुई है, ऐसे में प्रधानमंत्री का दौरे को मंजूर नहीं किया जा सकता.
+
+प्रदर्शन स्थल पर पुलिसकर्मियों को सुरक्षा व्यवस्था में तैनात किया गया है. पीएम के दौर के ख़िलाफ़ इस प्रदर्शन में डीएमके से निष्कासित पूर्व मंत्री मनो थंगराज भी शामिल हुए.
+
+पीपुल्स लिबरेशन फ़्रंट समेत कई संगठनों के लोग भी प्रदर्शन में शामिल हुए.
+
+### सांप्रदायिक ध्रुवीकरण बढ़ाने का आरोप
+
+इस प्रदर्शन में शामिल एआईएडीएमके से जुड़े वकील पसुम्पोन पांडियन ने बीबीसी तमिल से कहा कि भारत का प्रधानमंत्री किसी एक समुदाय या धर्म का नेता नहीं होना चाहिए, बल्कि पूरे देश के लोगों का प्रधानमंत्री होना चाहिए.
+
+उन्होंने कहा कि प्रधानमंत्री को भारतीय संविधान का सम्मान करना चाहिए. तिरुपरनकुंद्रम से जुड़ा मामला सुप्रीम कोर्ट में लंबित होने के दौरान उनका यहां आना सही नहीं है.
+
+मनो थंगराज ने बीबीसी तमिल से बातचीत में कहा कि उन्हें डीएमके से निष्कासित किया गया है, लेकिन वैचारिक रूप से वह अब भी द्रविड़ आंदोलन से जुड़े हुए हैं.
+
+उन्होंने कहा कि इस विचारधारा के आधार पर वह उन गतिविधियों का विरोध करते रहेंगे, जो उन्हें गलत लगती हैं.
+
+प्रदर्शन में शामिल सभी लोगों को पुलिस ने पहले गिरफ़्तार किया और फिर बसों में बिठाकर वहां से ले गई.
+
+कुछ लोगों का कहना है कि प्रधानमंत्री यहां आकर तमिलनाडु में सांप्रदायिक ध्रुवीकरण को बढ़ावा देने की कोशिश कर रहे हैं.
+
+प्रधानमंत्री मोदी के तिरुपरनकुंद्रम दौरे का विरोध करते हुए मंत्री वन्नी अरसु ने सोशल मीडिया प्लेटफॉर्म एक्स पर लिखा, "उत्तर में राम और दक्षिण में मुरुगन के नाम पर धार्मिक कट्टरता की राजनीति कर लोगों को बांटने वाले मोदी को वापस लौट जाना चाहिए."
+
+उन्होंने आगे लिखा, "संविधान को कमजोर करने और वंचितों और अल्पसंख्यकों के अधिकार छीनने वाले परिसीमन कानून को पारित करने वाले मोदी को वापस लौट जाना चाहिए."
+
+तमिलनाडु बीजेपी अध्यक्ष नैनार नागेंद्रन ने कहा, "प्रधानमंत्री मोदी केवल मुरुगन की पूजा करने के लिए आ रहे हैं. इसमें कोई राजनीति नहीं है. कुछ विपक्षी दलों ने इसे राजनीतिक दौरा बताया, लेकिन यह सच नहीं है. तिरुपति में पूजा करने के बाद वह यहां आकर मुरुगन की पूजा करेंगे, जनसभा में शामिल होंगे और फिर दिल्ली लौट जाएंगे."
+
+### 'तमिलनाडु के सतर्क होने का समय आ गया है'
+
+सुप्रीम कोर्ट के आदेश के मुताबिक़ 27 नवंबर को तमिलनाडु के मदुरै स्थित तिरुपरनकुंद्रम पहाड़ी पर शनिवार शाम कार्तिगई दीपम प्रज्ज्वलित किया गया था.
+
+तमिलनाडु के मदुरै में स्थित तिरुपरनकुंद्रम पहाड़ी हिन्दुओं और मुसलमानों, दोनों के लिए धार्मिक महत्व रखती है. पहाड़ी पर एक ओर प्रसिद्ध तिरुपरनकुंद्रम सुब्रमण्य स्वामी मंदिर है, जो भगवान मुरुगन के छह प्रमुख तीर्थस्थलों (आरुपडई वीडु) में से एक माना जाता है.
+
+वहीं पहाड़ी पर सिकंदर दरगाह भी स्थित है, जहां मुस्लिम समुदाय के लोग जाते हैं.
+
+पिछले साल मद्रास हाई कोर्ट ने इसी मामले में आदेश दिया था, लेकिन तमिलनाडु सरकार ने उसे लागू नहीं किया था.
+
+इस काम को सुनिश्चित करने के लिए सुप्रीम कोर्ट ने रिटायर्ड जजों को रिसीवर नियुक्त करते हुए तिरुपरनकुंद्रम मंदिर के ट्रस्टियों के बोर्ड को निलंबित कर दिया था.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+सुप्रीम कोर्ट ने कार्तिगई दीपम दिवस (24 नवंबर) पर तिरुपरनकुंद्रम पहाड़ी की चोटी पर स्थित पत्थर के स्तंभ पर एक बार दीपक जलाने की अनुमति दी थी, लेकिन उस दिन भी हमेशा की तरह उचिपिल्लैयार मंदिर के पास स्थित दीपम मंडपम में ही दीपक जलाया गया.
+
+हालांकि, इस बार सरकार के लिए सुप्रीम कोर्ट के आदेश को लागू करने से बचना मुश्किल हो गया था.
+
+कोर्ट ने चेतावनी दी थी कि आदेश का पालन नहीं करने पर गंभीर नतीजे भुगतने पड़ सकते हैं.
+
+अदालत के इस आदेश के बाद अदालत की ही निगरानी में कार्तिगाई दीप जलाया गया.
+
+प्रधानमंत्री मोदी की यात्रा का विरोध करने वालों का कहना है कि तमिलनाडु में इसके ज़रिये 'धार्मिक ध्रुवीकरण की कोशिश' हो रही है.
+
+सीपीएम के तमिलनाडु सचिव पी षणमुगम ने उनकी यात्रा का विरोध करते हुए एक्स पर लिखा, "अगर प्रधानमंत्री 6 दिसंबर को, जिस दिन अयोध्या में बाबरी मस्जिद को गिराया गया था, तिरुपरनकुंद्रम आ रहे हैं, तो यह मान लेना चाहिए कि वे किसी उद्देश्य से आ रहे हैं."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c8qlqgq010vqo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    summary_hi: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.`,
+    content_hi: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.
+
+रविवार को धार्मिक सद्भावना जन गठबंधन की ओर से तिरुपरनकुंद्रम प्रधानमंत्री मोदी के ख़िलाफ़ प्रदर्शन किया गया.
+
+प्रदर्शनकारियों का कहना है कि 6 दिसंबर को बाबरी मस्जिद गिराने की बरसी है, ऐसे में प्रधानमंत्री मोदी का तिरुपरनकुंद्रम आना निंदनीय है.
+
+उन्होंने यह भी कहा कि तिरुपरनकुंद्रम में दीप जलाने से जुड़े मामले की सुनवाई सुप्रीम कोर्ट में लंबित है, ऐसे में प्रधानमंत्री का यहां आना उचित नहीं है.
+
+मदुरै धार्मिक सद्भावना जन गठबंधन के संयोजक एम.टी. पांडियन ने बीबीसी तमिल से कहा कि तिरुपरनकुंद्रम विवाद के बाद मदुरै में तनावपूर्ण स्थिति बनी हुई है, ऐसे में प्रधानमंत्री का दौरे को मंजूर नहीं किया जा सकता.
+
+प्रदर्शन स्थल पर पुलिसकर्मियों को सुरक्षा व्यवस्था में तैनात किया गया है. पीएम के दौर के ख़िलाफ़ इस प्रदर्शन में डीएमके से निष्कासित पूर्व मंत्री मनो थंगराज भी शामिल हुए.
+
+पीपुल्स लिबरेशन फ़्रंट समेत कई संगठनों के लोग भी प्रदर्शन में शामिल हुए.
+
+### सांप्रदायिक ध्रुवीकरण बढ़ाने का आरोप
+
+इस प्रदर्शन में शामिल एआईएडीएमके से जुड़े वकील पसुम्पोन पांडियन ने बीबीसी तमिल से कहा कि भारत का प्रधानमंत्री किसी एक समुदाय या धर्म का नेता नहीं होना चाहिए, बल्कि पूरे देश के लोगों का प्रधानमंत्री होना चाहिए.
+
+उन्होंने कहा कि प्रधानमंत्री को भारतीय संविधान का सम्मान करना चाहिए. तिरुपरनकुंद्रम से जुड़ा मामला सुप्रीम कोर्ट में लंबित होने के दौरान उनका यहां आना सही नहीं है.
+
+मनो थंगराज ने बीबीसी तमिल से बातचीत में कहा कि उन्हें डीएमके से निष्कासित किया गया है, लेकिन वैचारिक रूप से वह अब भी द्रविड़ आंदोलन से जुड़े हुए हैं.
+
+उन्होंने कहा कि इस विचारधारा के आधार पर वह उन गतिविधियों का विरोध करते रहेंगे, जो उन्हें गलत लगती हैं.
+
+प्रदर्शन में शामिल सभी लोगों को पुलिस ने पहले गिरफ़्तार किया और फिर बसों में बिठाकर वहां से ले गई.
+
+कुछ लोगों का कहना है कि प्रधानमंत्री यहां आकर तमिलनाडु में सांप्रदायिक ध्रुवीकरण को बढ़ावा देने की कोशिश कर रहे हैं.
+
+प्रधानमंत्री मोदी के तिरुपरनकुंद्रम दौरे का विरोध करते हुए मंत्री वन्नी अरसु ने सोशल मीडिया प्लेटफॉर्म एक्स पर लिखा, "उत्तर में राम और दक्षिण में मुरुगन के नाम पर धार्मिक कट्टरता की राजनीति कर लोगों को बांटने वाले मोदी को वापस लौट जाना चाहिए."
+
+उन्होंने आगे लिखा, "संविधान को कमजोर करने और वंचितों और अल्पसंख्यकों के अधिकार छीनने वाले परिसीमन कानून को पारित करने वाले मोदी को वापस लौट जाना चाहिए."
+
+तमिलनाडु बीजेपी अध्यक्ष नैनार नागेंद्रन ने कहा, "प्रधानमंत्री मोदी केवल मुरुगन की पूजा करने के लिए आ रहे हैं. इसमें कोई राजनीति नहीं है. कुछ विपक्षी दलों ने इसे राजनीतिक दौरा बताया, लेकिन यह सच नहीं है. तिरुपति में पूजा करने के बाद वह यहां आकर मुरुगन की पूजा करेंगे, जनसभा में शामिल होंगे और फिर दिल्ली लौट जाएंगे."
+
+### 'तमिलनाडु के सतर्क होने का समय आ गया है'
+
+सुप्रीम कोर्ट के आदेश के मुताबिक़ 27 नवंबर को तमिलनाडु के मदुरै स्थित तिरुपरनकुंद्रम पहाड़ी पर शनिवार शाम कार्तिगई दीपम प्रज्ज्वलित किया गया था.
+
+तमिलनाडु के मदुरै में स्थित तिरुपरनकुंद्रम पहाड़ी हिन्दुओं और मुसलमानों, दोनों के लिए धार्मिक महत्व रखती है. पहाड़ी पर एक ओर प्रसिद्ध तिरुपरनकुंद्रम सुब्रमण्य स्वामी मंदिर है, जो भगवान मुरुगन के छह प्रमुख तीर्थस्थलों (आरुपडई वीडु) में से एक माना जाता है.
+
+वहीं पहाड़ी पर सिकंदर दरगाह भी स्थित है, जहां मुस्लिम समुदाय के लोग जाते हैं.
+
+पिछले साल मद्रास हाई कोर्ट ने इसी मामले में आदेश दिया था, लेकिन तमिलनाडु सरकार ने उसे लागू नहीं किया था.
+
+इस काम को सुनिश्चित करने के लिए सुप्रीम कोर्ट ने रिटायर्ड जजों को रिसीवर नियुक्त करते हुए तिरुपरनकुंद्रम मंदिर के ट्रस्टियों के बोर्ड को निलंबित कर दिया था.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+सुप्रीम कोर्ट ने कार्तिगई दीपम दिवस (24 नवंबर) पर तिरुपरनकुंद्रम पहाड़ी की चोटी पर स्थित पत्थर के स्तंभ पर एक बार दीपक जलाने की अनुमति दी थी, लेकिन उस दिन भी हमेशा की तरह उचिपिल्लैयार मंदिर के पास स्थित दीपम मंडपम में ही दीपक जलाया गया.
+
+हालांकि, इस बार सरकार के लिए सुप्रीम कोर्ट के आदेश को लागू करने से बचना मुश्किल हो गया था.
+
+कोर्ट ने चेतावनी दी थी कि आदेश का पालन नहीं करने पर गंभीर नतीजे भुगतने पड़ सकते हैं.
+
+अदालत के इस आदेश के बाद अदालत की ही निगरानी में कार्तिगाई दीप जलाया गया.
+
+प्रधानमंत्री मोदी की यात्रा का विरोध करने वालों का कहना है कि तमिलनाडु में इसके ज़रिये 'धार्मिक ध्रुवीकरण की कोशिश' हो रही है.
+
+सीपीएम के तमिलनाडु सचिव पी षणमुगम ने उनकी यात्रा का विरोध करते हुए एक्स पर लिखा, "अगर प्रधानमंत्री 6 दिसंबर को, जिस दिन अयोध्या में बाबरी मस्जिद को गिराया गया था, तिरुपरनकुंद्रम आ रहे हैं, तो यह मान लेना चाहिए कि वे किसी उद्देश्य से आ रहे हैं."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c8qlqgq010vqo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 724,
+    title: `Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know - Livemint`,
+    slug: `gold-price-crosses-130-lakh-again-despite-rbi-rate-hike-why-bullion-pr-2026`,
+    original_title: `Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know - Livemint`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:42Z`,
+    updated_at: `2026-12-07T03:41:42Z`,
+    source_name: `Livemint`,
+    source_url: `https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html`,
+    source_courtesy: `Source: Livemint`,
+    image_url: `https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know - Livemint`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Gold prices in India have climbed back above  ₹1.30 lakh per 10 grams, recovering from a sharp correction in November, even as the Reserve Bank of India (RBI) raised its benchmark repo rate by 50 basis points to 6% in its December monetary `,
+    content: `Gold prices in India have climbed back above  ₹1.30 lakh per 10 grams, recovering from a sharp correction in November, even as the Reserve Bank of India (RBI) raised its benchmark repo rate by 50 basis points to 6% in its December monetary policy review.Domestic gold bullion was trading at around  ₹1,30,250 per 10 grams on Saturday, December 5.
+
+The recovery follows a steep decline in November, highlighting the volatility in the international bullion market.The rebound also shows why an RBI rate hike does not necessarily translate into an immediate decline in domestic gold prices. International bullion movements, the US dollar, bond yields, currency fluctuations and investor demand can outweigh the impact of domestic interest rates.International spot gold rose 0.9% to around $3,768 an ounce on Friday, supported by weaker-than-expected US non-farm payroll data and a softer dollar.Why have gold prices recovered above  ₹1.30 lakh?The rebound follows a period of significant correction.
+
+MCX gold futures had touched a 15-month low of  ₹1,19,110 per 10 grams in late November before recovering in December.The recovery has been supported by bargain buying and short covering after the sharp decline. Investors looking to enter the market at lower prices have returned, helping bullion regain some of its lost ground.Expectations around US monetary policy have also influenced the recovery.
+
+Weaker US employment data has raised expectations of a less hawkish approach by the Federal Reserve, supporting demand for gold.A softer dollar generally makes gold cheaper for holders of other currencies, potentially increasing international demand. Conversely, elevated US Treasury yields can make interest-bearing investments more attractive relative to gold, limiting its gains.How does the RBI rate hike affect gold prices?The RBI's decision to increase the repo rate does not directly determine gold prices.
+
+Instead, it affects bullion through interest rates, currency movements and inflation expectations.Higher interest rates can make fixed deposits and bonds more attractive compared with gold, which does not generate regular interest income. This can reduce investment demand for the yellow metal.A rate hike may also support the Indian rupee by improving interest-rate differentials and attracting foreign capital.
+
+Since India imports most of its gold and international bullion is priced in dollars, a stronger rupee can make gold imports cheaper.However, the relationship is not always straightforward. Domestic gold prices are also influenced by international bullion rates, import costs, currency movements and geopolitical developments.Inflation concerns can further support gold demand as investors use the metal as a hedge against declining purchasing power.What should gold investors watch next?The US Federal Reserve's policy guidance will be particularly important for gold prices in the coming weeks.A less hawkish stance could support international bullion prices, particularly if the dollar weakens.
+
+Conversely, higher US bond yields and a stronger dollar could restrict gold's recovery.Investors should also track the rupee-dollar exchange rate because any depreciation in the rupee can make imported gold more expensive, even if international prices remain unchanged.Geopolitical tensions, central bank gold purchases and global investment demand will remain other important factors influencing bullion prices.The recent recovery does not necessarily signal that gold has resumed its earlier rally.
+
+Prices could remain volatile as investors assess global interest rates and economic developments.Should jewellery buyers purchase gold now?For jewellery buyers, the recovery above  ₹1.30 lakh does not necessarily mean they should rush into purchases or wait indefinitely for another correction.Those planning purchases can consider buying in stages rather than committing their entire budget at one price.
+
+This can help average out the purchase cost if prices fluctuate.Buyers should also check the prevailing gold rate before purchasing and ask jewellers for a detailed breakup of the gold value, making charges and GST.For investors, gold should be viewed as a portfolio diversifier rather than a substitute for fixed-income investments or equities.
+
+Its price movements can be volatile, and investment decisions should take into account financial goals, investment horizon and existing asset allocation.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html)`,
+    title_en: `Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know - Livemint`,
+    summary_en: `Gold prices in India have climbed back above  ₹1.30 lakh per 10 grams, recovering from a sharp correction in November, even as the Reserve Bank of India (RBI) raised its benchmark repo rate by 50 basis points to 6% in its December monetary `,
+    content_en: `Gold prices in India have climbed back above  ₹1.30 lakh per 10 grams, recovering from a sharp correction in November, even as the Reserve Bank of India (RBI) raised its benchmark repo rate by 50 basis points to 6% in its December monetary policy review.Domestic gold bullion was trading at around  ₹1,30,250 per 10 grams on Saturday, December 5.
+
+The recovery follows a steep decline in November, highlighting the volatility in the international bullion market.The rebound also shows why an RBI rate hike does not necessarily translate into an immediate decline in domestic gold prices. International bullion movements, the US dollar, bond yields, currency fluctuations and investor demand can outweigh the impact of domestic interest rates.International spot gold rose 0.9% to around $3,768 an ounce on Friday, supported by weaker-than-expected US non-farm payroll data and a softer dollar.Why have gold prices recovered above  ₹1.30 lakh?The rebound follows a period of significant correction.
+
+MCX gold futures had touched a 15-month low of  ₹1,19,110 per 10 grams in late November before recovering in December.The recovery has been supported by bargain buying and short covering after the sharp decline. Investors looking to enter the market at lower prices have returned, helping bullion regain some of its lost ground.Expectations around US monetary policy have also influenced the recovery.
+
+Weaker US employment data has raised expectations of a less hawkish approach by the Federal Reserve, supporting demand for gold.A softer dollar generally makes gold cheaper for holders of other currencies, potentially increasing international demand. Conversely, elevated US Treasury yields can make interest-bearing investments more attractive relative to gold, limiting its gains.How does the RBI rate hike affect gold prices?The RBI's decision to increase the repo rate does not directly determine gold prices.
+
+Instead, it affects bullion through interest rates, currency movements and inflation expectations.Higher interest rates can make fixed deposits and bonds more attractive compared with gold, which does not generate regular interest income. This can reduce investment demand for the yellow metal.A rate hike may also support the Indian rupee by improving interest-rate differentials and attracting foreign capital.
+
+Since India imports most of its gold and international bullion is priced in dollars, a stronger rupee can make gold imports cheaper.However, the relationship is not always straightforward. Domestic gold prices are also influenced by international bullion rates, import costs, currency movements and geopolitical developments.Inflation concerns can further support gold demand as investors use the metal as a hedge against declining purchasing power.What should gold investors watch next?The US Federal Reserve's policy guidance will be particularly important for gold prices in the coming weeks.A less hawkish stance could support international bullion prices, particularly if the dollar weakens.
+
+Conversely, higher US bond yields and a stronger dollar could restrict gold's recovery.Investors should also track the rupee-dollar exchange rate because any depreciation in the rupee can make imported gold more expensive, even if international prices remain unchanged.Geopolitical tensions, central bank gold purchases and global investment demand will remain other important factors influencing bullion prices.The recent recovery does not necessarily signal that gold has resumed its earlier rally.
+
+Prices could remain volatile as investors assess global interest rates and economic developments.Should jewellery buyers purchase gold now?For jewellery buyers, the recovery above  ₹1.30 lakh does not necessarily mean they should rush into purchases or wait indefinitely for another correction.Those planning purchases can consider buying in stages rather than committing their entire budget at one price.
+
+This can help average out the purchase cost if prices fluctuate.Buyers should also check the prevailing gold rate before purchasing and ask jewellers for a detailed breakup of the gold value, making charges and GST.For investors, gold should be viewed as a portfolio diversifier rather than a substitute for fixed-income investments or equities.
+
+Its price movements can be volatile, and investment decisions should take into account financial goals, investment horizon and existing asset allocation.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Livemint.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know - Livemint.`,
+    primary_source: `Livemint`,
+  },
+  {
+    id: 725,
+    title: `Stock Market Rule Change: शेयर बाजार में आज से नया नियम, क्लोजिंग से सेटलमेंट तक... जानें क्या-क्या बदलेगा - AajTak`,
+    slug: `stock-market-rule-change-aajtak-2026`,
+    original_title: `Stock Market Rule Change: शेयर बाजार में आज से नया नियम, क्लोजिंग से सेटलमेंट तक... जानें क्या-क्या बदलेगा - AajTak`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:48Z`,
+    updated_at: `2026-12-07T03:41:48Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/business/news/story/stock-market-new-rule-from-today-cas-timing-to-settlement-see-atoz-update-tutc-dskc-2715962-2026-12-07`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b16212e9e1e7-stock-market-rule-change-today-075957474.jpg`,
+    image_alt: `Stock Market Rule Change: शेयर बाजार में आज से नया नियम, क्लोजिंग से सेटलमेंट तक... जानें क्या-क्या बदलेगा - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `आज सप्ताह के पहले दिन सोमवार से भारतीय शेयर बाजार में बहुत कुछ बदलने जा रहा है और इसके बारे में शेयर मार्केट निवेशकों को पता होना जरूरी है. 7 दिसंबर, 2026 को शेयर बाजार खुलने के बाद से ही नया नियम लागू हो जाएगा. इसके तहत निवेशकों को बाजार क`,
+    content: `आज सप्ताह के पहले दिन सोमवार से भारतीय शेयर बाजार में बहुत कुछ बदलने जा रहा है और इसके बारे में शेयर मार्केट निवेशकों को पता होना जरूरी है. 7 दिसंबर, 2026 को शेयर बाजार खुलने के बाद से ही नया नियम लागू हो जाएगा. इसके तहत निवेशकों को बाजार के क्‍लोजिंग आवर्स, F&amp;amp;amp;O ट्रेडिंग घंटा और डेरिवेटिव्स सेटलमेंट जैसे नियमों में बदलाव देखने को मिलेगा.
+
+और पढ़ेंStock Market Rule Change की जरूरत दरअसल, इसलिए पड़ी क्योंकि क्‍लोजिंग ऑक्‍शन सेशन (CAS) फ्रेमवर्क लागू होने के बाद से ही यह नियम सवालों के घेरे में आ गया था. बहुत से निवेशकों ने इसकी शिकायत सेबी से की थी, जिसपर विचार करते हुए मार्केट रेग्युलेटर SEBI ने जांच की और अब बड़े बदलावों का ऐलान कर दिया है, जो आज से लागू हो रहे हैं.
+
+15 अक्टूबर को आया था सर्कुलरमार्केट रेग्युलेटर SEBI का रिवाइज्‍ड क्‍लोजिंग ऑक्‍शन सेशन (CAS) फ्रेमवर्क में कई तरह के बदलाव लागू किए गए हैं और ट्रेडिंग से जुड़े नियमों को सरल बनाने का प्रयास किया गया है. बता दें कि सेबी की ओर से बीते 15 अक्‍टूबर 2026 को एक सर्कुलर जारी किया गया था और इसमें कहा गया था कि शेयर बाजार के नए नियम कैश-मार्केट क्लोजिंग प्राइस तय करने और एक्सपायर हो रहे फ्यूचर्स एंड ऑप्शंस (F&amp;amp;amp;O) कॉन्ट्रैक्ट्स को सेटल करने के तरीके को बदलकर रख देंगे.
+
+Advertisement        टाइम टेबल किस तरह बदल रहा? शेयर बाजार के बदले हुए शेड्यूल और नए नियम (Stock Market New Rule) के तहत CAS एलिजिबल स्‍टॉक में रेगुलर कैश मार्केट ट्रेडिंग, जो अब तक दोपहर 3:15 बजे खत्‍म होती थी, अब सभी स्‍टॉक्‍स में दोपहर 3.30 बजे तक जारी रहेगी. क्लोजिंग ऑक्शन सेशन को भी 20 मिनट से घटाकर महज 10 मिनट किया गया है, जो दोपहर 3.30 बजे से 3.40 बजे तक चलेगा.
+
+यहां जान लीजिए कि इस समय में मार्केट और लिमिट ऑर्डर दोपहर 3:31 बजे से 3:36 बजे के बीच रखे जा सकते हैं, बदले जा सकते हैं, या फिर उन्हें कैंसिल किया जा सकता है. इसके बाद सिर्फ लिमिट ऑर्डर की परमिशन होगी, जबकि मार्केट ऑर्डर में कोई बदलाव या कैंसिलेशन नहीं किया जा सकेगा. इसके अलावा ऑर्डर एंट्री दोपहर 3:38 बजे से 3:40 बजे के बीच किसी भी समय बंद हो सकती है, ताकि आखिरी समय में ऑर्डर में हेरफेर की संभावना को टाला जा सके.
+
+ट्रेडिंग पर कब फाइनल सेटलमेंट?अब एक और खास बात कि ऑफिशियल क्लोजिंग प्राइस को एक्सपायर हो रहे स्टॉक और इंडेक्स डेरिवेटिव्स के लिए इस्तेमाल होने वाले सेटलमेंट वैल्यू से अलग किया जा रहा है. इसका मतलब है कि एक्सपायर हो रहे F&amp;amp;amp;O कॉन्ट्रैक्ट्स को CAS क्लोजिंग प्राइस के मुकाबले सेटल करने के बजाय, एक्सचेंज दोपहर 3:00 बजे से 3:30 बजे तक लगातार ट्रेडिंग विंडो के दौरान अंडरलाइंग स्टॉक या इंडेक्स कॉम्पोनेंट्स के वॉल्यूम वेटेड एवरेज प्राइस (VWAP) का इस्तेमाल करके फाइनल सेटलमेंट प्राइस कैलकुलेट होंगे.
+
+ऑक्शन के बाद किसी स्टॉक या इंडेक्स का ऑफिशियल क्लोज एक्सपायर हो रहे कॉन्ट्रैक्ट पर लागू सेटलमेंट वैल्यू से अलग हो सकता है. Advertisement        डेरिवेटिव सेगमेंट में ट्रेडिंग कट-ऑफएक्सपायरिंग इंडेक्स F&amp;amp;amp;O: एक्सपायरी वाले दिनों में ट्रेडिंग दोपहर 3:30 बजे खत्म हो जाती है, जिससे एक्सपायर हो रहे इंडेक्स कॉन्ट्रैक्ट के लिए दोपहर 3:30 बजे के बाद एग्जिट विंडो खत्म हो जाती है.
+
+नॉन-एक्सपायरिंग इंडेक्स F&amp;amp;amp;O: ट्रेडिंग के दिनों में ट्रेडिंग दोपहर 3:45 बजे तक जारी रहती है. स्टॉक F&amp;amp;amp;O: एक्सपायरिंग और नॉन-एक्सपायरिंग दोनों स्टॉक डेरिवेटिव्स दोपहर 3:45 बजे तक ट्रेडिंग के लिए खुले रहते हैं. कैश पोस्ट-क्लोज सेशन: कन्फर्म क्लोजिंग प्राइस पर दोपहर 3:50 बजे से शाम 4:00 बजे तक जारी रहेगा.
+
+नहीं तो &#039;Zero&#039; हो जाएगी ट्रेडिंग वैल्यू...ट्रेडर्स के लिए शेयर बाजार के इन बदले हुए नियमों का साफ मतलब है कि एक्सपायरी वाले दिनों में दोपहर 3:00 बजे से 3:30 बजे तक की VWAP विंडो पर करीब से नजर रखना और एक्सपायर हो रहे इंडेक्स डेरिवेटिव्स के लिए पहले वाले दोपहर 3:30 बजे के स्टॉप से ​​पहले एग्जिट टाइमिंग को एडजस्ट करना.
+
+अगर ये समय चूक जाएंगे तो आपके लगाए गए पैसों की वैल्‍यू &#039;Zero&#039; हो जाएगी.(नोट- शेयर बाजार में किसी भी तरह के निवेश से पहले अपने मार्केट एक्सपर्ट्स की सलाह जरूर लें.)---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/news/story/stock-market-new-rule-from-today-cas-timing-to-settlement-see-atoz-update-tutc-dskc-2715962-2026-12-07)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Stock Market Rule Change: शेयर बाजार में आज से नया नियम, क्लोजिंग से सेटलमेंट तक... जानें क्या-क्या बदलेगा - AajTak`,
+    summary_hi: `आज सप्ताह के पहले दिन सोमवार से भारतीय शेयर बाजार में बहुत कुछ बदलने जा रहा है और इसके बारे में शेयर मार्केट निवेशकों को पता होना जरूरी है. 7 दिसंबर, 2026 को शेयर बाजार खुलने के बाद से ही नया नियम लागू हो जाएगा. इसके तहत निवेशकों को बाजार क`,
+    content_hi: `आज सप्ताह के पहले दिन सोमवार से भारतीय शेयर बाजार में बहुत कुछ बदलने जा रहा है और इसके बारे में शेयर मार्केट निवेशकों को पता होना जरूरी है. 7 दिसंबर, 2026 को शेयर बाजार खुलने के बाद से ही नया नियम लागू हो जाएगा. इसके तहत निवेशकों को बाजार के क्‍लोजिंग आवर्स, F&amp;amp;amp;O ट्रेडिंग घंटा और डेरिवेटिव्स सेटलमेंट जैसे नियमों में बदलाव देखने को मिलेगा.
+
+और पढ़ेंStock Market Rule Change की जरूरत दरअसल, इसलिए पड़ी क्योंकि क्‍लोजिंग ऑक्‍शन सेशन (CAS) फ्रेमवर्क लागू होने के बाद से ही यह नियम सवालों के घेरे में आ गया था. बहुत से निवेशकों ने इसकी शिकायत सेबी से की थी, जिसपर विचार करते हुए मार्केट रेग्युलेटर SEBI ने जांच की और अब बड़े बदलावों का ऐलान कर दिया है, जो आज से लागू हो रहे हैं.
+
+15 अक्टूबर को आया था सर्कुलरमार्केट रेग्युलेटर SEBI का रिवाइज्‍ड क्‍लोजिंग ऑक्‍शन सेशन (CAS) फ्रेमवर्क में कई तरह के बदलाव लागू किए गए हैं और ट्रेडिंग से जुड़े नियमों को सरल बनाने का प्रयास किया गया है. बता दें कि सेबी की ओर से बीते 15 अक्‍टूबर 2026 को एक सर्कुलर जारी किया गया था और इसमें कहा गया था कि शेयर बाजार के नए नियम कैश-मार्केट क्लोजिंग प्राइस तय करने और एक्सपायर हो रहे फ्यूचर्स एंड ऑप्शंस (F&amp;amp;amp;O) कॉन्ट्रैक्ट्स को सेटल करने के तरीके को बदलकर रख देंगे.
+
+Advertisement        टाइम टेबल किस तरह बदल रहा? शेयर बाजार के बदले हुए शेड्यूल और नए नियम (Stock Market New Rule) के तहत CAS एलिजिबल स्‍टॉक में रेगुलर कैश मार्केट ट्रेडिंग, जो अब तक दोपहर 3:15 बजे खत्‍म होती थी, अब सभी स्‍टॉक्‍स में दोपहर 3.30 बजे तक जारी रहेगी. क्लोजिंग ऑक्शन सेशन को भी 20 मिनट से घटाकर महज 10 मिनट किया गया है, जो दोपहर 3.30 बजे से 3.40 बजे तक चलेगा.
+
+यहां जान लीजिए कि इस समय में मार्केट और लिमिट ऑर्डर दोपहर 3:31 बजे से 3:36 बजे के बीच रखे जा सकते हैं, बदले जा सकते हैं, या फिर उन्हें कैंसिल किया जा सकता है. इसके बाद सिर्फ लिमिट ऑर्डर की परमिशन होगी, जबकि मार्केट ऑर्डर में कोई बदलाव या कैंसिलेशन नहीं किया जा सकेगा. इसके अलावा ऑर्डर एंट्री दोपहर 3:38 बजे से 3:40 बजे के बीच किसी भी समय बंद हो सकती है, ताकि आखिरी समय में ऑर्डर में हेरफेर की संभावना को टाला जा सके.
+
+ट्रेडिंग पर कब फाइनल सेटलमेंट?अब एक और खास बात कि ऑफिशियल क्लोजिंग प्राइस को एक्सपायर हो रहे स्टॉक और इंडेक्स डेरिवेटिव्स के लिए इस्तेमाल होने वाले सेटलमेंट वैल्यू से अलग किया जा रहा है. इसका मतलब है कि एक्सपायर हो रहे F&amp;amp;amp;O कॉन्ट्रैक्ट्स को CAS क्लोजिंग प्राइस के मुकाबले सेटल करने के बजाय, एक्सचेंज दोपहर 3:00 बजे से 3:30 बजे तक लगातार ट्रेडिंग विंडो के दौरान अंडरलाइंग स्टॉक या इंडेक्स कॉम्पोनेंट्स के वॉल्यूम वेटेड एवरेज प्राइस (VWAP) का इस्तेमाल करके फाइनल सेटलमेंट प्राइस कैलकुलेट होंगे.
+
+ऑक्शन के बाद किसी स्टॉक या इंडेक्स का ऑफिशियल क्लोज एक्सपायर हो रहे कॉन्ट्रैक्ट पर लागू सेटलमेंट वैल्यू से अलग हो सकता है. Advertisement        डेरिवेटिव सेगमेंट में ट्रेडिंग कट-ऑफएक्सपायरिंग इंडेक्स F&amp;amp;amp;O: एक्सपायरी वाले दिनों में ट्रेडिंग दोपहर 3:30 बजे खत्म हो जाती है, जिससे एक्सपायर हो रहे इंडेक्स कॉन्ट्रैक्ट के लिए दोपहर 3:30 बजे के बाद एग्जिट विंडो खत्म हो जाती है.
+
+नॉन-एक्सपायरिंग इंडेक्स F&amp;amp;amp;O: ट्रेडिंग के दिनों में ट्रेडिंग दोपहर 3:45 बजे तक जारी रहती है. स्टॉक F&amp;amp;amp;O: एक्सपायरिंग और नॉन-एक्सपायरिंग दोनों स्टॉक डेरिवेटिव्स दोपहर 3:45 बजे तक ट्रेडिंग के लिए खुले रहते हैं. कैश पोस्ट-क्लोज सेशन: कन्फर्म क्लोजिंग प्राइस पर दोपहर 3:50 बजे से शाम 4:00 बजे तक जारी रहेगा.
+
+नहीं तो &#039;Zero&#039; हो जाएगी ट्रेडिंग वैल्यू...ट्रेडर्स के लिए शेयर बाजार के इन बदले हुए नियमों का साफ मतलब है कि एक्सपायरी वाले दिनों में दोपहर 3:00 बजे से 3:30 बजे तक की VWAP विंडो पर करीब से नजर रखना और एक्सपायर हो रहे इंडेक्स डेरिवेटिव्स के लिए पहले वाले दोपहर 3:30 बजे के स्टॉप से ​​पहले एग्जिट टाइमिंग को एडजस्ट करना.
+
+अगर ये समय चूक जाएंगे तो आपके लगाए गए पैसों की वैल्‍यू &#039;Zero&#039; हो जाएगी.(नोट- शेयर बाजार में किसी भी तरह के निवेश से पहले अपने मार्केट एक्सपर्ट्स की सलाह जरूर लें.)---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/business/news/story/stock-market-new-rule-from-today-cas-timing-to-settlement-see-atoz-update-tutc-dskc-2715962-2026-12-07)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Stock Market Rule Change: शेयर बाजार में आज से नया नियम, क्लोजिंग से सेटलमेंट तक... जानें क्या-क्या बदलेगा - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 726,
+    title: `Apple fans wish company went further with new Product(RED) line - BusinessLine`,
+    slug: `apple-fans-wish-company-went-further-with-new-productred-line-business-2026`,
+    original_title: `Apple fans wish company went further with new Product(RED) line - BusinessLine`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:49Z`,
+    updated_at: `2026-12-07T03:41:49Z`,
+    source_name: `BusinessLine`,
+    source_url: `https://www.thehindubusinessline.com/info-tech/apple-fans-wish-company-went-further-with-new-productred-line/article71783076.ece`,
+    source_courtesy: `Source: BusinessLine`,
+    image_url: `/images/articles/apple-fans-wish-company-went-further-with-new-productred-line-business-2026.webp`,
+    image_alt: `Apple fans wish company went further with new Product(RED) line - BusinessLine`,
+    image_courtesy: `Image: BusinessLine (External Source Attribution)`,
+    image_photographer: `BusinessLine`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `Apple Inc. is giving its Product(RED) line another shot after largely stepping back from the philanthropic partnership, but the latest wave of releases takes a noticeably subtler approach, leaving some fans intrigued and others still holdin`,
+    content: `Apple Inc. is giving its Product(RED) line another shot after largely stepping back from the philanthropic partnership, but the latest wave of releases takes a noticeably subtler approach, leaving some fans intrigued and others still holding out for a red iPhone. https://www.thehindubusinessline.com/info-tech/mobiles-tablets/apple-debuts-productred-homepod-mini-airpods-max-and-airtag/article71763685.ece#google_vignette Timed to the (RED) organization’s 20th anniversary, the tech company has issued new special-edition red versions of several products, including an entry-level speaker and high-end headphones, with a portion of the proceeds going toward an international fund to fight AIDS.
+
+Over a quarter-billion dollars in grants have been funded through the partnership, Apple says. The revival comes at a time when US aid for global HIV and AIDS efforts has fallen dramatically. An Apple spokesperson declined to comment on why the company chose to revive the tie-up now.
+
+In years past, the partnership has yielded memorable red iPods, iPhones and even an Apple Pencil case. With the bar for comparison set there, some on social media called the new lineup “a disappointment,” saying they’ve been waiting years for a new red iPhone. The company last announced a Product(RED) handset in 2022 and it phased out the special-edition red iPhone SE last year.
+
+Some of the new devices also feature just a touch of red, which for some fans is too understated an approach. While the new HomePod mini 2 goes all-in on red, that bold color takes a backseat on other devices, such as the AirPods Max 2 headphones, which have a silver finish, white mesh ear cups and a white headband.
+
+Only the Digital Crown is red, along with a splash of color inside the ear cups. Similarly, the lineup’s Apple Watch Series 12 is only red on the included wrist strap. That band can’t be be purchased separately, which could be a nonstarter for existing Apple Watch owners who would rather support the cause without buying an entirely new watch.
+
+The red AirTag, meanwhile, features a red FineWoven Key Ring along with a “(RED)” etching on the stainless steel back. And the still-white AirPods Pro 3 have a red lanyard. As one Reddit user joked, “Nothing says red like white!”  Although some social media commenters praised the Product(RED) return — “Finally, I love the red products,” one said — many criticized this year’s lineup as “low effort” and “bare minimum.” Many shared in the comments that they wanted more of the color across the series, rather than only red accents, along with the inclusion of major products like the iPhone Duo and MacBook Neo.
+
+“If they offered red iPhone, red iPad, a red MacBook Pro, and red headphones, I would single handedly fund AIDS research for the foreseeable future,” one person quipped.
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/info-tech/apple-fans-wish-company-went-further-with-new-productred-line/article71783076.ece)`,
+    title_en: `Apple fans wish company went further with new Product(RED) line - BusinessLine`,
+    summary_en: `Apple Inc. is giving its Product(RED) line another shot after largely stepping back from the philanthropic partnership, but the latest wave of releases takes a noticeably subtler approach, leaving some fans intrigued and others still holdin`,
+    content_en: `Apple Inc. is giving its Product(RED) line another shot after largely stepping back from the philanthropic partnership, but the latest wave of releases takes a noticeably subtler approach, leaving some fans intrigued and others still holding out for a red iPhone. https://www.thehindubusinessline.com/info-tech/mobiles-tablets/apple-debuts-productred-homepod-mini-airpods-max-and-airtag/article71763685.ece#google_vignette Timed to the (RED) organization’s 20th anniversary, the tech company has issued new special-edition red versions of several products, including an entry-level speaker and high-end headphones, with a portion of the proceeds going toward an international fund to fight AIDS.
+
+Over a quarter-billion dollars in grants have been funded through the partnership, Apple says. The revival comes at a time when US aid for global HIV and AIDS efforts has fallen dramatically. An Apple spokesperson declined to comment on why the company chose to revive the tie-up now.
+
+In years past, the partnership has yielded memorable red iPods, iPhones and even an Apple Pencil case. With the bar for comparison set there, some on social media called the new lineup “a disappointment,” saying they’ve been waiting years for a new red iPhone. The company last announced a Product(RED) handset in 2022 and it phased out the special-edition red iPhone SE last year.
+
+Some of the new devices also feature just a touch of red, which for some fans is too understated an approach. While the new HomePod mini 2 goes all-in on red, that bold color takes a backseat on other devices, such as the AirPods Max 2 headphones, which have a silver finish, white mesh ear cups and a white headband.
+
+Only the Digital Crown is red, along with a splash of color inside the ear cups. Similarly, the lineup’s Apple Watch Series 12 is only red on the included wrist strap. That band can’t be be purchased separately, which could be a nonstarter for existing Apple Watch owners who would rather support the cause without buying an entirely new watch.
+
+The red AirTag, meanwhile, features a red FineWoven Key Ring along with a “(RED)” etching on the stainless steel back. And the still-white AirPods Pro 3 have a red lanyard. As one Reddit user joked, “Nothing says red like white!”  Although some social media commenters praised the Product(RED) return — “Finally, I love the red products,” one said — many criticized this year’s lineup as “low effort” and “bare minimum.” Many shared in the comments that they wanted more of the color across the series, rather than only red accents, along with the inclusion of major products like the iPhone Duo and MacBook Neo.
+
+“If they offered red iPhone, red iPad, a red MacBook Pro, and red headphones, I would single handedly fund AIDS research for the foreseeable future,” one person quipped.
+
+---
+
+**Original Source:** [BusinessLine](https://www.thehindubusinessline.com/info-tech/apple-fans-wish-company-went-further-with-new-productred-line/article71783076.ece)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BusinessLine.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Apple fans wish company went further with new Product(RED) line - BusinessLine.`,
+    primary_source: `BusinessLine`,
+  },
+  {
+    id: 727,
+    title: `iPhone 18 और iPhone 18e: लॉन्च से पहले उल्लेखनीय अपग्रेड। - Vietnam.vn`,
+    slug: `iphone-18-iphone-18e-vietnamvn-2026`,
+    original_title: `iPhone 18 और iPhone 18e: लॉन्च से पहले उल्लेखनीय अपग्रेड। - Vietnam.vn`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:50Z`,
+    updated_at: `2026-12-07T03:41:50Z`,
+    source_name: `Vietnam.vn`,
+    source_url: `https://www.vietnam.vn/hi/iphone-18-va-iphone-18e-loat-nang-cap-dang-chu-y-truoc-ngay-ra-mat`,
+    source_courtesy: `Source: Vietnam.vn`,
+    image_url: `/images/articles/iphone-18-iphone-18e-vietnamvn-2026.webp`,
+    image_alt: `iPhone 18 और iPhone 18e: लॉन्च से पहले उल्लेखनीय अपग्रेड। - Vietnam.vn`,
+    image_courtesy: `Image: Vietnam.vn (External Source Attribution)`,
+    image_photographer: `Vietnam.vn`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `iPhone 18 Pro, Pro Max और iPhone Duo के लॉन्च के बाद, खबरों के मुताबिक Apple 2027 के वसंत में iPhone 18, iPhone 18e और संभवतः iPhone Air 2 के साथ अपनी उत्पाद श्रृंखला का और विस्तार करने के लिए तैयार है।`,
+    content: `iPhone 18 Pro, Pro Max और iPhone Duo के लॉन्च के बाद, खबरों के मुताबिक Apple 2027 के वसंत में iPhone 18, iPhone 18e और संभवतः iPhone Air 2 के साथ अपनी उत्पाद श्रृंखला का और विस्तार करने के लिए तैयार है।
+
+2026 के पतझड़ में iPhone 18 Pro, iPhone 18 Pro Max और फोल्डेबल iPhone Duo के लॉन्च के बाद, बाजार का ध्यान Apple के उत्पाद लाइनअप में शेष iPhone मॉडलों पर केंद्रित हो रहा है।
+
+लीक हुई जानकारी के अनुसार, कंपनी फरवरी या मार्च 2027 के आसपास स्टैंडर्ड आईफोन 18 और आईफोन 18ई लॉन्च कर सकती है। इसके अलावा, आईफोन एयर के उत्तराधिकारी के बारे में भी चर्चा चल रही है, हालांकि इसकी सटीक लॉन्च तिथि अभी स्पष्ट नहीं है।
+
+हाल ही में पेश किए गए हाई-एंड मॉडलों के विपरीत, अगली पीढ़ी के उत्पादों का लक्ष्य उन ग्राहकों को लक्षित करना है जो अगली पीढ़ी के आईफोन को अधिक किफायती कीमत पर खरीदना चाहते हैं।
+
+यह एप्पल की उत्पाद रणनीति में एक महत्वपूर्ण बदलाव भी दर्शाता है। शरद ऋतु में पूरे आईफोन लाइनअप को पेश करने पर ध्यान केंद्रित करने के बजाय, कंपनी लॉन्च शेड्यूल को पूरे वर्ष में दो चरणों में विभाजित कर सकती है।
+
+### आईफोन 18 के डिजाइन में शायद ज्यादा बदलाव नहीं होगा।
+
+शुरुआती जानकारी से पता चलता है कि iPhone 18 और iPhone 18e अपने पूर्ववर्तियों की डिजाइन शैली को बरकरार रख सकते हैं।
+
+अनुमान है कि iPhone 18 में 6.3 इंच का OLED डिस्प्ले होगा, जबकि iPhone 18e में 6.1 इंच की स्क्रीन हो सकती है। ये iPhone 17 और iPhone 17e के समान आकार के हैं।
+
+कुछ सूत्रों के अनुसार, iPhone 18 की स्क्रीन का रिज़ॉल्यूशन 1.5K और रिफ्रेश रेट 120Hz होगा। 120Hz स्पेसिफिकेशन 60Hz स्क्रीन की तुलना में स्क्रॉलिंग, ट्रांज़िशन और मोशन डिस्प्ले को अधिक स्मूथ बनाता है।
+
+इस बीच, एंट्री-लेवल और हाई-एंड वर्जन के बीच स्पेसिफिकेशन के अंतर को बनाए रखने के लिए iPhone 18e में अभी भी 60Hz डिस्प्ले का उपयोग किया जा सकता है।
+
+एक और अफवाह के अनुसार, iPhone 18 मॉडल में डायनेमिक आइलैंड का आकार छोटा हो सकता है। यह वह क्षेत्र है जो iPhone स्क्रीन पर फ्रंट कैमरा क्लस्टर के ठीक आसपास नोटिफिकेशन और एक्टिविटीज़ दिखाता है।
+
+हालांकि, अभी तक इस बात का कोई पुख्ता सबूत नहीं है कि स्टैंडर्ड वर्जन में आईफोन 18 प्रो के समान छोटा डायनेमिक आइलैंड डिजाइन अपनाया जाएगा।
+
+जहां तक ​​रियर कैमरे की बात है, iPhone 18 में पहले की तरह ही वर्टिकल रूप से व्यवस्थित डुअल 48-मेगापिक्सल कैमरा सिस्टम होने की उम्मीद है। वहीं, iPhone 18e में संभवतः सिंगल रियर कैमरा ही होगा।
+
+### फ्रंट कैमरा और प्रोसेसर को अपग्रेड किया गया है।
+
+आईफोन 18 सीरीज में फ्रंट कैमरा भी एक सुधार का बिंदु हो सकता है।
+
+लीक हुई जानकारी के अनुसार, iPhone 18e को छोड़कर iPhone 18 और इसके उच्च-स्तरीय संस्करणों में 24 मेगापिक्सल का फ्रंट कैमरा हो सकता है। इस अपग्रेड से सेल्फी और वीडियो कॉल के दौरान ली गई तस्वीरों की गुणवत्ता में सुधार होने की उम्मीद है।
+
+इस बीच, iPhone 18e में संभवतः 48-मेगापिक्सल वाइड-एंगल सेंसर वाला सिंगल रियर कैमरा कॉन्फ़िगरेशन जारी रहेगा।
+
+प्रोसेसर की बात करें तो, अनुमान है कि स्टैंडर्ड आईफोन 18 में A20 चिप का इस्तेमाल किया जाएगा, जबकि आईफोन 18 प्रो में A20 प्रो चिप का इस्तेमाल किया गया है।
+
+नई पीढ़ी के चिप्स को 2nm प्रक्रिया का उपयोग करके निर्मित किया जा रहा है। यह पिछली पीढ़ियों की तुलना में अधिक उन्नत सेमीकंडक्टर निर्माण तकनीक है, जिसका उद्देश्य प्रदर्शन को बढ़ाना और ऊर्जा दक्षता में सुधार करना है।
+
+हालांकि, मुख्यधारा के आईफोन मॉडलों में रैम की क्षमता को लेकर अनुमानों में एकरूपता नहीं है। कुछ सूत्रों का मानना ​​है कि आईफोन 18 में 12 जीबी रैम हो सकती है, जबकि अन्य का मानना ​​है कि लागत कम रखने के लिए ऐप्पल 9 जीबी रैम का विकल्प चुन सकता है।
+
+यह एक उल्लेखनीय कारक है, खासकर इसलिए क्योंकि एप्पल आईओएस 27 में कृत्रिम बुद्धिमत्ता सुविधाओं का विस्तार करना जारी रखे हुए है, जिसके लिए उपयुक्त प्रसंस्करण शक्ति और मेमोरी की आवश्यकता होती है।
+
+इसके अतिरिक्त, आईफोन 18 में ऐप्पल द्वारा विकसित नवनिर्मित सी2 मॉडेम का उपयोग किया जा सकता है, जिसका उद्देश्य सेलुलर और वायरलेस नेटवर्क कनेक्टिविटी में सुधार करना है।
+
+### बड़ी बैटरी के साथ, एप्पल शायद फिजिकल सिम कार्ड को हटा देगा।
+
+आईफोन 18 के बारे में लीक हुई जानकारी में बैटरी क्षमता भी एक महत्वपूर्ण बिंदु है।
+
+कुछ अनुमानों के अनुसार, iPhone 18 में 4,430mAh की बैटरी हो सकती है, जो iPhone 17 की तुलना में लगभग 20% अधिक है।
+
+हालांकि, बैटरी की क्षमता बढ़ाने के साथ एक और बदलाव आ सकता है: फिजिकल सिम स्लॉट को हटाना। इसका मतलब है कि डिवाइस केवल ई-सिम को ही सपोर्ट कर सकता है, जो कि फोन में सीधे इंटीग्रेटेड एक इलेक्ट्रॉनिक सिम कार्ड है।
+
+एप्पल ने पहले भी कुछ खास बाजारों में कुछ आईफोन मॉडलों पर केवल ईसिम वाला डिज़ाइन लागू किया है। अगर ये अफवाहें सच हैं, तो इसका दायरा और भी बाजारों तक बढ़ाया जा सकता है।
+
+### आईफोन एयर 2 में दूसरा कैमरा भी हो सकता है।
+
+दो स्टैंडर्ड आईफोन मॉडल के अलावा, आईफोन एयर 2 भी काफी ध्यान आकर्षित कर रहा है, हालांकि इसकी रिलीज की तारीख के बारे में जानकारी अभी भी अनिश्चित है।
+
+उल्लेखित उल्लेखनीय अपग्रेड में से एक डुअल रियर कैमरा सिस्टम है, जो पहली पीढ़ी के सिंगल कैमरे की जगह लेता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/iphone-18-va-iphone-18e-loat-nang-cap-dang-chu-y-truoc-ngay-ra-mat)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `iPhone 18 और iPhone 18e: लॉन्च से पहले उल्लेखनीय अपग्रेड। - Vietnam.vn`,
+    summary_hi: `iPhone 18 Pro, Pro Max और iPhone Duo के लॉन्च के बाद, खबरों के मुताबिक Apple 2027 के वसंत में iPhone 18, iPhone 18e और संभवतः iPhone Air 2 के साथ अपनी उत्पाद श्रृंखला का और विस्तार करने के लिए तैयार है।`,
+    content_hi: `iPhone 18 Pro, Pro Max और iPhone Duo के लॉन्च के बाद, खबरों के मुताबिक Apple 2027 के वसंत में iPhone 18, iPhone 18e और संभवतः iPhone Air 2 के साथ अपनी उत्पाद श्रृंखला का और विस्तार करने के लिए तैयार है।
+
+2026 के पतझड़ में iPhone 18 Pro, iPhone 18 Pro Max और फोल्डेबल iPhone Duo के लॉन्च के बाद, बाजार का ध्यान Apple के उत्पाद लाइनअप में शेष iPhone मॉडलों पर केंद्रित हो रहा है।
+
+लीक हुई जानकारी के अनुसार, कंपनी फरवरी या मार्च 2027 के आसपास स्टैंडर्ड आईफोन 18 और आईफोन 18ई लॉन्च कर सकती है। इसके अलावा, आईफोन एयर के उत्तराधिकारी के बारे में भी चर्चा चल रही है, हालांकि इसकी सटीक लॉन्च तिथि अभी स्पष्ट नहीं है।
+
+हाल ही में पेश किए गए हाई-एंड मॉडलों के विपरीत, अगली पीढ़ी के उत्पादों का लक्ष्य उन ग्राहकों को लक्षित करना है जो अगली पीढ़ी के आईफोन को अधिक किफायती कीमत पर खरीदना चाहते हैं।
+
+यह एप्पल की उत्पाद रणनीति में एक महत्वपूर्ण बदलाव भी दर्शाता है। शरद ऋतु में पूरे आईफोन लाइनअप को पेश करने पर ध्यान केंद्रित करने के बजाय, कंपनी लॉन्च शेड्यूल को पूरे वर्ष में दो चरणों में विभाजित कर सकती है।
+
+### आईफोन 18 के डिजाइन में शायद ज्यादा बदलाव नहीं होगा।
+
+शुरुआती जानकारी से पता चलता है कि iPhone 18 और iPhone 18e अपने पूर्ववर्तियों की डिजाइन शैली को बरकरार रख सकते हैं।
+
+अनुमान है कि iPhone 18 में 6.3 इंच का OLED डिस्प्ले होगा, जबकि iPhone 18e में 6.1 इंच की स्क्रीन हो सकती है। ये iPhone 17 और iPhone 17e के समान आकार के हैं।
+
+कुछ सूत्रों के अनुसार, iPhone 18 की स्क्रीन का रिज़ॉल्यूशन 1.5K और रिफ्रेश रेट 120Hz होगा। 120Hz स्पेसिफिकेशन 60Hz स्क्रीन की तुलना में स्क्रॉलिंग, ट्रांज़िशन और मोशन डिस्प्ले को अधिक स्मूथ बनाता है।
+
+इस बीच, एंट्री-लेवल और हाई-एंड वर्जन के बीच स्पेसिफिकेशन के अंतर को बनाए रखने के लिए iPhone 18e में अभी भी 60Hz डिस्प्ले का उपयोग किया जा सकता है।
+
+एक और अफवाह के अनुसार, iPhone 18 मॉडल में डायनेमिक आइलैंड का आकार छोटा हो सकता है। यह वह क्षेत्र है जो iPhone स्क्रीन पर फ्रंट कैमरा क्लस्टर के ठीक आसपास नोटिफिकेशन और एक्टिविटीज़ दिखाता है।
+
+हालांकि, अभी तक इस बात का कोई पुख्ता सबूत नहीं है कि स्टैंडर्ड वर्जन में आईफोन 18 प्रो के समान छोटा डायनेमिक आइलैंड डिजाइन अपनाया जाएगा।
+
+जहां तक ​​रियर कैमरे की बात है, iPhone 18 में पहले की तरह ही वर्टिकल रूप से व्यवस्थित डुअल 48-मेगापिक्सल कैमरा सिस्टम होने की उम्मीद है। वहीं, iPhone 18e में संभवतः सिंगल रियर कैमरा ही होगा।
+
+### फ्रंट कैमरा और प्रोसेसर को अपग्रेड किया गया है।
+
+आईफोन 18 सीरीज में फ्रंट कैमरा भी एक सुधार का बिंदु हो सकता है।
+
+लीक हुई जानकारी के अनुसार, iPhone 18e को छोड़कर iPhone 18 और इसके उच्च-स्तरीय संस्करणों में 24 मेगापिक्सल का फ्रंट कैमरा हो सकता है। इस अपग्रेड से सेल्फी और वीडियो कॉल के दौरान ली गई तस्वीरों की गुणवत्ता में सुधार होने की उम्मीद है।
+
+इस बीच, iPhone 18e में संभवतः 48-मेगापिक्सल वाइड-एंगल सेंसर वाला सिंगल रियर कैमरा कॉन्फ़िगरेशन जारी रहेगा।
+
+प्रोसेसर की बात करें तो, अनुमान है कि स्टैंडर्ड आईफोन 18 में A20 चिप का इस्तेमाल किया जाएगा, जबकि आईफोन 18 प्रो में A20 प्रो चिप का इस्तेमाल किया गया है।
+
+नई पीढ़ी के चिप्स को 2nm प्रक्रिया का उपयोग करके निर्मित किया जा रहा है। यह पिछली पीढ़ियों की तुलना में अधिक उन्नत सेमीकंडक्टर निर्माण तकनीक है, जिसका उद्देश्य प्रदर्शन को बढ़ाना और ऊर्जा दक्षता में सुधार करना है।
+
+हालांकि, मुख्यधारा के आईफोन मॉडलों में रैम की क्षमता को लेकर अनुमानों में एकरूपता नहीं है। कुछ सूत्रों का मानना ​​है कि आईफोन 18 में 12 जीबी रैम हो सकती है, जबकि अन्य का मानना ​​है कि लागत कम रखने के लिए ऐप्पल 9 जीबी रैम का विकल्प चुन सकता है।
+
+यह एक उल्लेखनीय कारक है, खासकर इसलिए क्योंकि एप्पल आईओएस 27 में कृत्रिम बुद्धिमत्ता सुविधाओं का विस्तार करना जारी रखे हुए है, जिसके लिए उपयुक्त प्रसंस्करण शक्ति और मेमोरी की आवश्यकता होती है।
+
+इसके अतिरिक्त, आईफोन 18 में ऐप्पल द्वारा विकसित नवनिर्मित सी2 मॉडेम का उपयोग किया जा सकता है, जिसका उद्देश्य सेलुलर और वायरलेस नेटवर्क कनेक्टिविटी में सुधार करना है।
+
+### बड़ी बैटरी के साथ, एप्पल शायद फिजिकल सिम कार्ड को हटा देगा।
+
+आईफोन 18 के बारे में लीक हुई जानकारी में बैटरी क्षमता भी एक महत्वपूर्ण बिंदु है।
+
+कुछ अनुमानों के अनुसार, iPhone 18 में 4,430mAh की बैटरी हो सकती है, जो iPhone 17 की तुलना में लगभग 20% अधिक है।
+
+हालांकि, बैटरी की क्षमता बढ़ाने के साथ एक और बदलाव आ सकता है: फिजिकल सिम स्लॉट को हटाना। इसका मतलब है कि डिवाइस केवल ई-सिम को ही सपोर्ट कर सकता है, जो कि फोन में सीधे इंटीग्रेटेड एक इलेक्ट्रॉनिक सिम कार्ड है।
+
+एप्पल ने पहले भी कुछ खास बाजारों में कुछ आईफोन मॉडलों पर केवल ईसिम वाला डिज़ाइन लागू किया है। अगर ये अफवाहें सच हैं, तो इसका दायरा और भी बाजारों तक बढ़ाया जा सकता है।
+
+### आईफोन एयर 2 में दूसरा कैमरा भी हो सकता है।
+
+दो स्टैंडर्ड आईफोन मॉडल के अलावा, आईफोन एयर 2 भी काफी ध्यान आकर्षित कर रहा है, हालांकि इसकी रिलीज की तारीख के बारे में जानकारी अभी भी अनिश्चित है।
+
+उल्लेखित उल्लेखनीय अपग्रेड में से एक डुअल रियर कैमरा सिस्टम है, जो पहली पीढ़ी के सिंगल कैमरे की जगह लेता है।
+
+---
+
+**मूल स्रोत (Original Source):** [Vietnam.vn](https://www.vietnam.vn/hi/iphone-18-va-iphone-18e-loat-nang-cap-dang-chu-y-truoc-ngay-ra-mat)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट Vietnam.vn के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक iPhone 18 और iPhone 18e: लॉन्च से पहले उल्लेखनीय अपग्रेड। - Vietnam.vn से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Vietnam.vn`,
+  },
+  {
+    id: 728,
+    title: `US says F-16 likely downed by ‘incorrect targeting’ near Iran - Al Jazeera`,
+    slug: `us-says-f-16-likely-downed-by-incorrect-targeting-near-iran-al-jazeera-2026`,
+    original_title: `US says F-16 likely downed by ‘incorrect targeting’ near Iran - Al Jazeera`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:51Z`,
+    updated_at: `2026-12-07T03:41:51Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran-al-jazeera-2026.webp`,
+    image_alt: `US says F-16 likely downed by ‘incorrect targeting’ near Iran - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `A preliminary US assessment supports Iran’s claim that another US aircraft targeted the fighter jet.`,
+    content: `A preliminary US assessment supports Iran’s claim that another US aircraft targeted the fighter jet.
+
+The United States military has said that one of its F-16 fighter jets was likely downed in a friendly fire incident near Iran on Friday.
+
+In a statement on Sunday, US Central Command (CENTCOM), which oversees operations in the Middle East, explained that a “preliminary assessment” had concluded the F-16 was subjected to “incorrect targeting by another US aircraft”.
+
+“A full investigation into the circumstances of the incident is ongoing,” CENTCOM added. “The pilot remains in good condition.”
+
+Friday’s “friendly fire” incident is one of several to have taken place since the start of the US-Israel war against Iran, which began on February 28.
+
+In early March, for instance, the military of Kuwait, a US ally, reportedly shot down three US F-15 jets by accident. All the crew members survived, as did the pilot in Friday’s incident.
+
+The latest example comes as hostilities intensify in the conflict, which entered its 10th month last week.
+
+After a lull, fighting has resumed around the Strait of Hormuz, a key waterway that Iran blocked at the start of the war.
+
+CENTCOM appeared to reference the intense fighting in Sunday’s description of the F-16’s downing, explaining that the “incident occurred in a highly dynamic operating environment”.
+
+It added that the incident followed “multiple aerial drone and missile threats near the Strait of Hormuz” from Iran’s military.
+
+Sunday’s statement also echoes Iran’s account of why the plane crashed. Although Tehran initially claimed to have downed the jet, it later withdrew the claim and said another US aircraft had fired the missile.
+
+US President Donald Trump had previously suggested that the jet may have developed a technical problem when he spoke to reporters on Friday. He emphasised investigations into the cause of the crash were ongoing.
+
+“We don’t know exactly yet,” Trump said. “Could’ve been hit, or could’ve been some kind of a problem with the plane itself. But maybe it was hit. If you shoot enough, every once in a while you hit something.”
+
+According to media reports, the pilot spent roughly an hour in the Strait of Hormuz before being rescued by an autonomous drone boat.
+
+The loss of the F-16 jet, meanwhile, is likely to contribute to the overall cost of the war on Iran. Such planes are generally valued in the tens of millions of dollars.
+
+In an October report, the US Congressional Budget Office, a nonpartisan government research agency, found that at least 81 US military aircraft had been lost or damaged since the war began in February.
+
+As of August, it estimated that equipment losses during the war amounted to between $1.9bn and $3.3bn.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran)`,
+    title_en: `US says F-16 likely downed by ‘incorrect targeting’ near Iran - Al Jazeera`,
+    summary_en: `A preliminary US assessment supports Iran’s claim that another US aircraft targeted the fighter jet.`,
+    content_en: `A preliminary US assessment supports Iran’s claim that another US aircraft targeted the fighter jet.
+
+The United States military has said that one of its F-16 fighter jets was likely downed in a friendly fire incident near Iran on Friday.
+
+In a statement on Sunday, US Central Command (CENTCOM), which oversees operations in the Middle East, explained that a “preliminary assessment” had concluded the F-16 was subjected to “incorrect targeting by another US aircraft”.
+
+“A full investigation into the circumstances of the incident is ongoing,” CENTCOM added. “The pilot remains in good condition.”
+
+Friday’s “friendly fire” incident is one of several to have taken place since the start of the US-Israel war against Iran, which began on February 28.
+
+In early March, for instance, the military of Kuwait, a US ally, reportedly shot down three US F-15 jets by accident. All the crew members survived, as did the pilot in Friday’s incident.
+
+The latest example comes as hostilities intensify in the conflict, which entered its 10th month last week.
+
+After a lull, fighting has resumed around the Strait of Hormuz, a key waterway that Iran blocked at the start of the war.
+
+CENTCOM appeared to reference the intense fighting in Sunday’s description of the F-16’s downing, explaining that the “incident occurred in a highly dynamic operating environment”.
+
+It added that the incident followed “multiple aerial drone and missile threats near the Strait of Hormuz” from Iran’s military.
+
+Sunday’s statement also echoes Iran’s account of why the plane crashed. Although Tehran initially claimed to have downed the jet, it later withdrew the claim and said another US aircraft had fired the missile.
+
+US President Donald Trump had previously suggested that the jet may have developed a technical problem when he spoke to reporters on Friday. He emphasised investigations into the cause of the crash were ongoing.
+
+“We don’t know exactly yet,” Trump said. “Could’ve been hit, or could’ve been some kind of a problem with the plane itself. But maybe it was hit. If you shoot enough, every once in a while you hit something.”
+
+According to media reports, the pilot spent roughly an hour in the Strait of Hormuz before being rescued by an autonomous drone boat.
+
+The loss of the F-16 jet, meanwhile, is likely to contribute to the overall cost of the war on Iran. Such planes are generally valued in the tens of millions of dollars.
+
+In an October report, the US Congressional Budget Office, a nonpartisan government research agency, found that at least 81 US military aircraft had been lost or damaged since the war began in February.
+
+As of August, it estimated that equipment losses during the war amounted to between $1.9bn and $3.3bn.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for US says F-16 likely downed by ‘incorrect targeting’ near Iran - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 729,
+    title: `गए नेतन्याहू, आए आइजनकोट... इजरायल में 'इमरजेंसी सरकार' का गठन - AajTak`,
+    slug: `world-breaking-report-72320-729-2026`,
+    original_title: `गए नेतन्याहू, आए आइजनकोट... इजरायल में 'इमरजेंसी सरकार' का गठन - AajTak`,
+    category: `world`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:41:56Z`,
+    updated_at: `2026-12-07T03:41:56Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/world/story/israel-elections-gadi-eizenkot-claims-new-government-benjamin-netanyahu-ntc-pvp-dskc-2715874-2026-12-07`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b15c6d1b8bd7-gadi-eisenkot-084854680.png`,
+    image_alt: `गए नेतन्याहू, आए आइजनकोट... इजरायल में 'इमरजेंसी सरकार' का गठन - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `इजरायल के विपक्षी नेता गादी आइजनकोट ने नई सरकार बनाने का ऐलान करते हुए प्रधानमंत्री बेंजामिन नेतन्याहू के नेतृत्व पर गंभीर आरोप लगाए हैं. उन्होंने कहा कि मौजूदा सरकार राष्ट्रीय हितों से ऊपर राजनीतिक हितों को रख रही है. देश में ऐसी स्थिति पै`,
+    content: `इजरायल के विपक्षी नेता गादी आइजनकोट ने नई सरकार बनाने का ऐलान करते हुए प्रधानमंत्री बेंजामिन नेतन्याहू के नेतृत्व पर गंभीर आरोप लगाए हैं. उन्होंने कहा कि मौजूदा सरकार राष्ट्रीय हितों से ऊपर राजनीतिक हितों को रख रही है. देश में ऐसी स्थिति पैदा हो गई है, जिसे अब और जारी नहीं रहने दिया जा सकता.
+
+और पढ़ेंआइजनकोट ने कहा, &#039;हमें वास्तविकता को स्वीकार करना होगा. आज इजरायल की सत्ता ऐसे नेतृत्व के हाथों में है, जो राष्ट्रीय हितों को राजनीतिक हितों के अधीन करने से नहीं हिचकता. यह नेतृत्व सैन्य अभियानों को बातचीत में सौदेबाजी के हथियार के तौर पर इस्तेमाल करने और राजनीतिक विरोधियों के खिलाफ कानून लागू करने वाली एजेंसियों के इस्तेमाल से भी नहीं हिचकता.
+
+वहीं, सड़कों पर हिंसा लगातार बढ़ रही है. यह एक खतरनाक स्थिति है. अब इस पर तत्काल रोक लगाने का समय आ गया है.&#039;आपातकालीन सरकार बनाने का ऐलानआइजनकोट ने कहा कि फिलहाल एक नई आपातकालीन सरकार बनाने के अलावा कोई दूसरा विकल्प नहीं है. इसके बाद स्थिरता और मजबूती के साथ गठबंधन का विस्तार करने के लिए बातचीत जारी रखी जाएगी.उन्होंने कहा, &#039;कुछ देर पहले मैंने राष्ट्रपति इसहाक हर्जोग को फोन किया और उन्हें अपने फैसले की जानकारी दी.
+
+बदलाव और सुधार के पक्षधर दलों के आधार पर गठित आपातकालीन सरकार को मंजूरी के लिए संसद (नेसेट) के सामने पेश करूंगा.&#039; Advertisement        नेतन्याहू की पार्टी के लिए भी खुले रखे दरवाजेआइजनकोट ने कहा कि संसद में मतदान होने तक उनके नेतृत्व वाली सरकार में शामिल होने के इच्छुक सभी दलों के लिए दरवाजे खुले रहेंगे.
+
+इनमें नेतन्याहू की लिकुड पार्टी भी शामिल है. इसके अलावा कट्टर रूढ़िवादी यहूदी दलों के साथ भी गहन बातचीत जारी रहेगी.उन्होंने कहा, &#039;मेरा मानना है कि मौजूदा सरकार को जल्द से जल्द बदलना हमारा कर्तव्य है. इस समय सही कदम एक ऐसी नई सरकार का गठन करना है, जो स्थिरता और सुरक्षा की दिशा में लंबी, कठिन लेकिन जरूरी यात्रा की शुरुआत करे.&#039;27 अक्टूबर को हुए चुनाव में किसी भी पक्ष को नहीं मिला स्पष्ट बहुमतबता दें कि इजरायल में 27 अक्टूबर को हुए चुनाव में किसी भी पक्ष को स्पष्ट बहुमत नहीं मिला था.
+
+चुनावी नतीजों के बाद न तो आइजनकोट और न ही नेतन्याहू के पास सरकार बनाने का स्पष्ट रास्ता था. ऐसे में आइजनकोट का यह ऐलान इजरायल की राजनीति में एक बड़ा घटनाक्रम माना जा रहा है.बता दें कि इजरायल में आइजेनकोट के सामने नई सरकार बनाने की समयसीमा आज ही खत्म हो रही थी. राष्ट्रपति इसाक हर्जोग ने उन्हें सरकार बनाने का जिम्मा दिया था.
+
+राष्ट्रपति की ओर से मिली चार हफ्ते की समयसीमा रविवार आधी रात को खत्म हो गई. हालांकि, कहा जा रहा था कि आइजेनकोट दो हफ्ते की अतिरिक्त मोहलत मांग सकते हैं, लेकिन रविवार आधी रात से पहले उन्होंने बयान जारी कर सरकार बनाने का दावा पेश कर दिया है. Advertisement        यह भी पढ़िएः इजरायल में सरकार बनाने का आखिरी दिन आज, बिना बहुमत सत्ता की तैयारी में आइजनकोटआइजेनकोट के पास 47 सांसदों का समर्थनइससे पहले की खबरों में सामने आया था कि आइजेनकोट ने अपने मुख्य सहयोगी दलों के साथ समझौते कर 47 सांसदों का समर्थन जुटा लिया है.
+
+एक राजनीतिक सहयोगी के अलग होने के बाद उनके पास पहले 48 सीटें थीं. सरकार बनाने के लिए 120 सदस्यीय संसद में 61 सीटों का बहुमत जरूरी है. रविवार तक आइजेनकोट धार्मिक दलों और अरब नेतृत्व वाली पार्टियों से समर्थन हासिल करने के लिए बातचीत कर रहे थे.आइजेनकोट को शनिवार को उस समय झटका लगा, जब पूर्व प्रधानमंत्री नफ्ताली बेनेट ने कहा कि अगर आइजेनकोट अरब सांसदों के समर्थन वाली सरकार बनाते हैं तो वह इसके खिलाफ वोट करेंगे.
+
+हालांकि, बेनेट की पार्टी के सदस्यों ने उनका विरोध किया और शनिवार को आइजेनकोट की पार्टी में आधिकारिक रूप से शामिल होने की बात कही. इससे आइजेनकोट के पास उनके छह वोट बने रहने की उम्मीद है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/israel-elections-gadi-eizenkot-claims-new-government-benjamin-netanyahu-ntc-pvp-dskc-2715874-2026-12-07)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गए नेतन्याहू, आए आइजनकोट... इजरायल में 'इमरजेंसी सरकार' का गठन - AajTak`,
+    summary_hi: `इजरायल के विपक्षी नेता गादी आइजनकोट ने नई सरकार बनाने का ऐलान करते हुए प्रधानमंत्री बेंजामिन नेतन्याहू के नेतृत्व पर गंभीर आरोप लगाए हैं. उन्होंने कहा कि मौजूदा सरकार राष्ट्रीय हितों से ऊपर राजनीतिक हितों को रख रही है. देश में ऐसी स्थिति पै`,
+    content_hi: `इजरायल के विपक्षी नेता गादी आइजनकोट ने नई सरकार बनाने का ऐलान करते हुए प्रधानमंत्री बेंजामिन नेतन्याहू के नेतृत्व पर गंभीर आरोप लगाए हैं. उन्होंने कहा कि मौजूदा सरकार राष्ट्रीय हितों से ऊपर राजनीतिक हितों को रख रही है. देश में ऐसी स्थिति पैदा हो गई है, जिसे अब और जारी नहीं रहने दिया जा सकता.
+
+और पढ़ेंआइजनकोट ने कहा, &#039;हमें वास्तविकता को स्वीकार करना होगा. आज इजरायल की सत्ता ऐसे नेतृत्व के हाथों में है, जो राष्ट्रीय हितों को राजनीतिक हितों के अधीन करने से नहीं हिचकता. यह नेतृत्व सैन्य अभियानों को बातचीत में सौदेबाजी के हथियार के तौर पर इस्तेमाल करने और राजनीतिक विरोधियों के खिलाफ कानून लागू करने वाली एजेंसियों के इस्तेमाल से भी नहीं हिचकता.
+
+वहीं, सड़कों पर हिंसा लगातार बढ़ रही है. यह एक खतरनाक स्थिति है. अब इस पर तत्काल रोक लगाने का समय आ गया है.&#039;आपातकालीन सरकार बनाने का ऐलानआइजनकोट ने कहा कि फिलहाल एक नई आपातकालीन सरकार बनाने के अलावा कोई दूसरा विकल्प नहीं है. इसके बाद स्थिरता और मजबूती के साथ गठबंधन का विस्तार करने के लिए बातचीत जारी रखी जाएगी.उन्होंने कहा, &#039;कुछ देर पहले मैंने राष्ट्रपति इसहाक हर्जोग को फोन किया और उन्हें अपने फैसले की जानकारी दी.
+
+बदलाव और सुधार के पक्षधर दलों के आधार पर गठित आपातकालीन सरकार को मंजूरी के लिए संसद (नेसेट) के सामने पेश करूंगा.&#039; Advertisement        नेतन्याहू की पार्टी के लिए भी खुले रखे दरवाजेआइजनकोट ने कहा कि संसद में मतदान होने तक उनके नेतृत्व वाली सरकार में शामिल होने के इच्छुक सभी दलों के लिए दरवाजे खुले रहेंगे.
+
+इनमें नेतन्याहू की लिकुड पार्टी भी शामिल है. इसके अलावा कट्टर रूढ़िवादी यहूदी दलों के साथ भी गहन बातचीत जारी रहेगी.उन्होंने कहा, &#039;मेरा मानना है कि मौजूदा सरकार को जल्द से जल्द बदलना हमारा कर्तव्य है. इस समय सही कदम एक ऐसी नई सरकार का गठन करना है, जो स्थिरता और सुरक्षा की दिशा में लंबी, कठिन लेकिन जरूरी यात्रा की शुरुआत करे.&#039;27 अक्टूबर को हुए चुनाव में किसी भी पक्ष को नहीं मिला स्पष्ट बहुमतबता दें कि इजरायल में 27 अक्टूबर को हुए चुनाव में किसी भी पक्ष को स्पष्ट बहुमत नहीं मिला था.
+
+चुनावी नतीजों के बाद न तो आइजनकोट और न ही नेतन्याहू के पास सरकार बनाने का स्पष्ट रास्ता था. ऐसे में आइजनकोट का यह ऐलान इजरायल की राजनीति में एक बड़ा घटनाक्रम माना जा रहा है.बता दें कि इजरायल में आइजेनकोट के सामने नई सरकार बनाने की समयसीमा आज ही खत्म हो रही थी. राष्ट्रपति इसाक हर्जोग ने उन्हें सरकार बनाने का जिम्मा दिया था.
+
+राष्ट्रपति की ओर से मिली चार हफ्ते की समयसीमा रविवार आधी रात को खत्म हो गई. हालांकि, कहा जा रहा था कि आइजेनकोट दो हफ्ते की अतिरिक्त मोहलत मांग सकते हैं, लेकिन रविवार आधी रात से पहले उन्होंने बयान जारी कर सरकार बनाने का दावा पेश कर दिया है. Advertisement        यह भी पढ़िएः इजरायल में सरकार बनाने का आखिरी दिन आज, बिना बहुमत सत्ता की तैयारी में आइजनकोटआइजेनकोट के पास 47 सांसदों का समर्थनइससे पहले की खबरों में सामने आया था कि आइजेनकोट ने अपने मुख्य सहयोगी दलों के साथ समझौते कर 47 सांसदों का समर्थन जुटा लिया है.
+
+एक राजनीतिक सहयोगी के अलग होने के बाद उनके पास पहले 48 सीटें थीं. सरकार बनाने के लिए 120 सदस्यीय संसद में 61 सीटों का बहुमत जरूरी है. रविवार तक आइजेनकोट धार्मिक दलों और अरब नेतृत्व वाली पार्टियों से समर्थन हासिल करने के लिए बातचीत कर रहे थे.आइजेनकोट को शनिवार को उस समय झटका लगा, जब पूर्व प्रधानमंत्री नफ्ताली बेनेट ने कहा कि अगर आइजेनकोट अरब सांसदों के समर्थन वाली सरकार बनाते हैं तो वह इसके खिलाफ वोट करेंगे.
+
+हालांकि, बेनेट की पार्टी के सदस्यों ने उनका विरोध किया और शनिवार को आइजेनकोट की पार्टी में आधिकारिक रूप से शामिल होने की बात कही. इससे आइजेनकोट के पास उनके छह वोट बने रहने की उम्मीद है.---- समाप्त ----
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/world/story/israel-elections-gadi-eizenkot-claims-new-government-benjamin-netanyahu-ntc-pvp-dskc-2715874-2026-12-07)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `World श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गए नेतन्याहू, आए आइजनकोट... इजरायल में 'इमरजेंसी सरकार' का गठन - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 730,
+    title: `Tottenham 1-1 Arsenal: Player ratings as dire Gunners rescue North London derby draw - Pain in the Arsenal`,
+    slug: `tottenham-1-1-arsenal-player-ratings-as-dire-gunners-rescue-north-lond-2026`,
+    original_title: `Tottenham 1-1 Arsenal: Player ratings as dire Gunners rescue North London derby draw - Pain in the Arsenal`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:42:01Z`,
+    updated_at: `2026-12-07T03:42:01Z`,
+    source_name: `Pain in the Arsenal`,
+    source_url: `https://paininthearsenal.com/tottenham-1-1-arsenal-player-ratings-as-dire-gunners-rescue-north-london-derby-draw`,
+    source_courtesy: `Source: Pain in the Arsenal`,
+    image_url: `/images/articles/tottenham-1-1-arsenal-player-ratings-as-dire-gunners-rescue-north-lond-2026.webp`,
+    image_alt: `Tottenham 1-1 Arsenal: Player ratings as dire Gunners rescue North London derby draw - Pain in the Arsenal`,
+    image_courtesy: `Image: Pain in the Arsenal (External Source Attribution)`,
+    image_photographer: `Pain in the Arsenal`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Arsenal came from behind to rescue a 1-1 draw with Tottenham despite a completely lacklustre performance in the North London derby.`,
+    content: `Arsenal came from behind to rescue a 1-1 draw with Tottenham despite a completely lacklustre performance in the North London derby.
+
+After watching his side draw to Brentford in midweek, Mikel Arteta reverted to full strength for this huge test. Declan Rice, Riccardo Calafiori, Kai Havertz, Ezri Konsa and Jurrien Timber were all brought in for Mikel Merino, Piero Hincapié, Viktor Gyökeres, William Saliba and Ben White.
+
+There were no real opportunities in the opening stages as both sides found it difficult to break through, with the first major chance coming 10 minutes before the break for Sandro Tonali. The Italian darted down the right side of the box and cut back onto his left to fire at goal, only to be thwarted by a good David Raya save.
+
+Spurs did break the deadlock shortly after though as Andy Robertson got the better of Timber to get in down the left side and cross into the box. Mohammed Kudus was in the right area to meet it with a sublime volley past Raya and put his team in front at the halfway point.
+
+Let's turn this around, Gunners. pic.twitter.com/PrnlRRjXyX
+
+Arsenal failed to break Spurs down for much of the second-half, but did carve out an opportunity through Eze and Bruno Guimarães. The winger sent a ball over the top for the Brazilian to collect and fire from a tight angle, but Antonin Kinsky stood firm to keep it out.
+
+It was then the hosts who had the best chance to grab the next goal. Dominic Solanke raced onto a clipped pass over the top to strike a blocked effort. James Maddison rushed in on the rebound and should have scored, but was somehow denied by Raya at close range.
+
+The Gunners finally did pull themselves level with just over 15 minutes remaining and it of course came through a set piece as Declan Rice whipped in a peach of a delivery for Gabriel to rise highest and head into the back of the net with ease.
+
+Arteta's side took control of the game from there, but couldn't find a way through for a winner as the North London derby ended level for the first time in over three years.
+
+Here are the Arsenal player ratings from their draw with Spurs.
+
+### Tottenham 1-1 Arsenal player ratings
+
+David Raya (GK) - 7/10 - Made a good save to deny Tonali in the first-half. Not much he could do about Kudus' sensational strike. Kept Maddison out at a crucial moment with another top stop.
+
+Jurrien Timber (RB) - 6/10 - Guilty of losing Robertson's run ahead of Tottenham's opener. Had a great chance to fire his side in front late on, but opted to take an extra touch rather than shoot, which was the wrong option.
+
+Ezri Konsa (CB) - 6.5/10 - Booked for pulling back Williams-Barnett late in the first-half. Steadied himself as the game went on, but far from his best.
+
+Gabriel (CB) - 7/10 - Floored by Tonali with a cutback before seeing a strike saved. Headed his side level with a brilliant effort late on. Relatively solid defensively.
+
+Riccardo Calafiori (LB) - 5/10 - Lost track of Kudus for the opener and failed to keep track of him throughout. Made some runs up-field and did score a good finish that was very clearly offside. Substituted with half-hour to play.
+
+Bruno Guimarães (CM) - 6.5/10 - Sloppy on and off the ball in the midfield. Killed a promising move with a poor over the top pass for Madueke. Denied by Kinsky from a tight angle after latching onto a pass from Eze. Did improve after the break and was replaced for the final minutes.
+
+Declan Rice (CM) - 7/10 - Set Gabriel up for the equaliser with a perfect delivery from a free kick. Arguably his side's best player as he helped command the midfield from an Arsenal perspective, but could have done a lot better.
+
+Martin Ødegaard (AM) - 4/10 - Had one bright moment with some sharp second-half skill, but it was his only real contribution, even with that coming to nothing. Taken off just after 60 minutes.
+
+Noni Madueke (RW) - 4/10 - Had the better of Robertson early on, but that soon changed and he failed to even get the better of youngster Williams-Barnett. A subpar display that ended in a 70th minute withdrawal.
+
+Kai Havertz (ST) - 3/10 - Guilty of poor touches in attacking sequences, including one in the Spurs box. Hardly involved before being hooked after an hour.
+
+Eberechi Eze (LW) - 6.5/10 - Clipped a good ball over the top for Guimarães to run onto in the box and see a strike saved. His side's most positive player in attack, but still not at his best.
+
+---
+
+**Original Source:** [Pain in the Arsenal](https://paininthearsenal.com/tottenham-1-1-arsenal-player-ratings-as-dire-gunners-rescue-north-london-derby-draw)`,
+    title_en: `Tottenham 1-1 Arsenal: Player ratings as dire Gunners rescue North London derby draw - Pain in the Arsenal`,
+    summary_en: `Arsenal came from behind to rescue a 1-1 draw with Tottenham despite a completely lacklustre performance in the North London derby.`,
+    content_en: `Arsenal came from behind to rescue a 1-1 draw with Tottenham despite a completely lacklustre performance in the North London derby.
+
+After watching his side draw to Brentford in midweek, Mikel Arteta reverted to full strength for this huge test. Declan Rice, Riccardo Calafiori, Kai Havertz, Ezri Konsa and Jurrien Timber were all brought in for Mikel Merino, Piero Hincapié, Viktor Gyökeres, William Saliba and Ben White.
+
+There were no real opportunities in the opening stages as both sides found it difficult to break through, with the first major chance coming 10 minutes before the break for Sandro Tonali. The Italian darted down the right side of the box and cut back onto his left to fire at goal, only to be thwarted by a good David Raya save.
+
+Spurs did break the deadlock shortly after though as Andy Robertson got the better of Timber to get in down the left side and cross into the box. Mohammed Kudus was in the right area to meet it with a sublime volley past Raya and put his team in front at the halfway point.
+
+Let's turn this around, Gunners. pic.twitter.com/PrnlRRjXyX
+
+Arsenal failed to break Spurs down for much of the second-half, but did carve out an opportunity through Eze and Bruno Guimarães. The winger sent a ball over the top for the Brazilian to collect and fire from a tight angle, but Antonin Kinsky stood firm to keep it out.
+
+It was then the hosts who had the best chance to grab the next goal. Dominic Solanke raced onto a clipped pass over the top to strike a blocked effort. James Maddison rushed in on the rebound and should have scored, but was somehow denied by Raya at close range.
+
+The Gunners finally did pull themselves level with just over 15 minutes remaining and it of course came through a set piece as Declan Rice whipped in a peach of a delivery for Gabriel to rise highest and head into the back of the net with ease.
+
+Arteta's side took control of the game from there, but couldn't find a way through for a winner as the North London derby ended level for the first time in over three years.
+
+Here are the Arsenal player ratings from their draw with Spurs.
+
+### Tottenham 1-1 Arsenal player ratings
+
+David Raya (GK) - 7/10 - Made a good save to deny Tonali in the first-half. Not much he could do about Kudus' sensational strike. Kept Maddison out at a crucial moment with another top stop.
+
+Jurrien Timber (RB) - 6/10 - Guilty of losing Robertson's run ahead of Tottenham's opener. Had a great chance to fire his side in front late on, but opted to take an extra touch rather than shoot, which was the wrong option.
+
+Ezri Konsa (CB) - 6.5/10 - Booked for pulling back Williams-Barnett late in the first-half. Steadied himself as the game went on, but far from his best.
+
+Gabriel (CB) - 7/10 - Floored by Tonali with a cutback before seeing a strike saved. Headed his side level with a brilliant effort late on. Relatively solid defensively.
+
+Riccardo Calafiori (LB) - 5/10 - Lost track of Kudus for the opener and failed to keep track of him throughout. Made some runs up-field and did score a good finish that was very clearly offside. Substituted with half-hour to play.
+
+Bruno Guimarães (CM) - 6.5/10 - Sloppy on and off the ball in the midfield. Killed a promising move with a poor over the top pass for Madueke. Denied by Kinsky from a tight angle after latching onto a pass from Eze. Did improve after the break and was replaced for the final minutes.
+
+Declan Rice (CM) - 7/10 - Set Gabriel up for the equaliser with a perfect delivery from a free kick. Arguably his side's best player as he helped command the midfield from an Arsenal perspective, but could have done a lot better.
+
+Martin Ødegaard (AM) - 4/10 - Had one bright moment with some sharp second-half skill, but it was his only real contribution, even with that coming to nothing. Taken off just after 60 minutes.
+
+Noni Madueke (RW) - 4/10 - Had the better of Robertson early on, but that soon changed and he failed to even get the better of youngster Williams-Barnett. A subpar display that ended in a 70th minute withdrawal.
+
+Kai Havertz (ST) - 3/10 - Guilty of poor touches in attacking sequences, including one in the Spurs box. Hardly involved before being hooked after an hour.
+
+Eberechi Eze (LW) - 6.5/10 - Clipped a good ball over the top for Guimarães to run onto in the box and see a strike saved. His side's most positive player in attack, but still not at his best.
+
+---
+
+**Original Source:** [Pain in the Arsenal](https://paininthearsenal.com/tottenham-1-1-arsenal-player-ratings-as-dire-gunners-rescue-north-london-derby-draw)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Pain in the Arsenal.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Tottenham 1-1 Arsenal: Player ratings as dire Gunners rescue North London derby draw - Pain in the Arsenal.`,
+    primary_source: `Pain in the Arsenal`,
+  },
+  {
+    id: 731,
+    title: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    slug: `sports-breaking-report-54908-731-2026`,
+    original_title: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:42:02Z`,
+    updated_at: `2026-12-07T03:42:02Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cmpdw8wv8413o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-54908-731-2026.jpg`,
+    image_alt: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.`,
+    content: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.
+
+मशहूर गीतकार और फ़िल्म पटकथा लेखक जावेद अख़्तर, पूर्व भारतीय कप्तान कपिल देव और मोहम्मद अज़हरुद्दीन ने गंभीर के बयान की आलोचना की है.
+
+वहीं, पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास ने भी इस विवाद पर प्रतिक्रिया देते हुए गंभीर को सम्मान और 'ज़िम्मेदारी का पाठ' पढ़ाया है.
+
+ज़हीर अब्बास ने उस वक़्त को याद किया जब भारत और पाकिस्तान के बीच जंग चल रही थी, तब वो और गावस्कर एक ही ड्रेसिंग रूम में थे.
+
+हालांकि, इस विवाद के बीच पूर्व क्रिकेटर योगराज सिंह ने गंभीर का समर्थन किया है. उन्होंने भारतीय टीम के मुख्य कोच की तारीफ़ की है.
+
+दरअसल, गौतम गंभीर ने न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सिरीज़ ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस में पूर्व क्रिकेटरों और कमेंटेटरों पर तीखी टिप्पणी की थी.
+
+उन्होंने कहा था कि ड्रेसिंग रूम के बाहर के लोगों की राय उनके लिए मायने नहीं रखती और "उतना ही बोलना जितना ले पाओ".
+
+बिना नाम लिए उन्होंने कमेंटेटरों पर निशाना साधते हुए कहा कि वे कौन हैं, जो सालों से 'एनआरआई स्टेटस' बनाए हुए हैं या 20 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने यह भी कहा था कि कुछ कमेंटेटरों ने कभी क्रिकेट बैट को हाथ तक नहीं लगाया.
+
+इन बयानों को सुनील गावस्कर, रवि शास्त्री और हर्षा भोगले से जोड़कर देखा गया. इसके बाद कई दिग्गज क्रिकेटरों और खेल विशेषज्ञों ने गंभीर के बयान की आलोचना की.
+
+### पूर्व पाकिस्तानी क्रिकेटर ज़हीर अब्बास ने क्या कहा
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+गौतम गंभीर और पूर्व क्रिकेटरों के बीच जारी विवाद में अब पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास की टिप्पणी भी सामने आई है. उन्होंने गंभीर की टिप्पणियों की आलोचना करते हुए कहा कि भारतीय टीम के मुख्य कोच को अपने पद की गरिमा और ज़िम्मेदारी का ध्यान रखना चाहिए.
+
+'द टेलीग्राफ ऑनलाइन' से बातचीत में ज़हीर अब्बास ने 1971 के भारत-पाकिस्तान युद्ध के दौरान ऑस्ट्रेलिया में सुनील गावस्कर के साथ बिताए समय को याद किया.
+
+उन्होंने बताया कि उस समय दोनों देशों के बीच युद्ध चल रहा था, लेकिन भारत और पाकिस्तान के क्रिकेटर एक ही टीम के ड्रेसिंग रूम में साथ थे
+
+दरअसल, तब वर्ल्ड इलेवन के दौरे पर आई टीम में शामिल 17 खिलाड़ियों में से छह भारत और पाकिस्तान के थे. गावस्कर, बिशन सिंह बेदी और फ़ारुख़ इंजीनियर तीन भारतीय खिलाड़ी थे.
+
+वहीं,अब्बास, इंतिख़ाब आलम और आसिफ़ मसूद, तीन पाकिस्तानी खिलाड़ी थे. यह दौरा दिसंबर में हुए उस युद्ध के दौरान था, जिसके बाद बांग्लादेश एक अलग देश बना था.
+
+ज़हीर अब्बास ने इस घटना का ज़िक्र करते हुए कहा कि राजनीतिक और राष्ट्रीय मतभेदों से ऊपर खेल में एक-दूसरे के प्रति सम्मान होना चाहिए.
+
+उन्होंने गंभीर को संदेश देते हुए कहा कि मुख्य कोच के तौर पर उनके शब्दों और व्यवहार का असर युवा खिलाड़ियों के साथ-साथ पूरे समाज पर पड़ता है.
+
+अब्बास ने कहा, "मैं गौतम गंभीर से कहना चाहता हूं कि सबसे पहली और महत्वपूर्ण बात सम्मान है. सम्मान इसलिए ज़रूरी है, क्योंकि इससे युवा क्रिकेटरों और समाज को एक अहम संदेश मिलता है. जब भारतीय टीम का हेड कोच इस तरह की भाषा का इस्तेमाल करता है, तो क्रिकेट को फ़ॉलो करने वाले लोगों और युवा खिलाड़ियों के बीच क्या संदेश जाएगा? भारत में क्रिकेट सबसे बड़ा खेल है और ऐसे में आपकी ज़िम्मेदारी भी बढ़ जाती है."
+
+'एशियन ब्रैडमैन' के नाम से मशहूर अब्बास ने कहा, "आज भी पाकिस्तान में गावस्कर का सम्मान किया जाता है, क्योंकि वह एक महान खिलाड़ी थे. वह खेल को अच्छी तरह समझते हैं. मैं आज की युवा पीढ़ी को याद दिलाना चाहता हूं कि 1971 के युद्ध के दौरान भारतीय और पाकिस्तानी खिलाड़ियों ने एक-दूसरे के ख़िलाफ़ भी खेला था और एक ही टीम में साथ भी खेले थे."
+
+वर्ल्ड इलेवन के ड्रेसिंग रूम में साथ बिताए समय को याद करते हुए अब्बास ने कहा, "साथी क्रिकेटर होने के नाते हम खेल भावना, ईमानदारी और सम्मान के महत्व को समझते थे. ये ऐसी बातें हैं जो मैदान की सीमा से भी आगे जाती हैं."
+
+ज़हीर अब्बास ने भारतीय क्रिकेट कंट्रोल बोर्ड (बीसीसीआई ) से भी इस मामले में हस्तक्षेप करने की अपील की.
+
+उन्होंने कहा कि बोर्ड को गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना का जवाब इस तरह नहीं दिया जाता.
+
+अब्बास के मुताबिक़, कमेंटेटर्स का काम खेल का विश्लेषण करना और खिलाड़ियों और टीम के प्रदर्शन पर अपनी राय रखना है. ऐसे में गंभीर को उनकी आलोचनाओं का जवाब मर्यादित भाषा में देना चाहिए था.
+
+उन्होंने कहा, "जनता हर चीज़ देख रही है और बीसीसीआई को गौतम गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना से निपटने का यह तरीक़ा नहीं है. कमेंटेटर्स का काम खेल का विश्लेषण करना और आलोचनात्मक टिप्पणियां करना है. फिर इस तरह की भाषा इस्तेमाल करने की क्या ज़रूरत थी?"
+
+### जावेद अख़्तर ने कहा- माफ़ी मांगों या इस्तीफ़ा दो
+
+जावेद अख़्तर ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर सुनील गावस्कर का समर्थन करते हुए उनकी जमकर तारीफ़ की.
+
+उन्होंने गावस्कर को भारतीय क्रिकेट का नेशनल आइकन बताते हुए कहा कि उनका अपमान किसी भी सूरत में स्वीकार नहीं किया जा सकता.
+
+अख़्तर ने अपनी पोस्ट में लिखा , "एक भारतीय होने के नाते मुझे गर्व है कि सुनील गावस्कर जैसे व्यक्ति का जन्म मेरे देश में हुआ. वह अब तक के महानतम खिलाड़ियों में से एक हैं. महान क्रिकेटर होने के साथ-साथ वह बेहद शालीन और सभ्य इंसान भी हैं. हम सभी को उन पर गर्व है. वह हमारे नेशनल आइकन हैं."
+
+उन्होंने आगे लिखा, "उनका अपमान करना हमारे लिए राष्ट्रीय ध्वज के अपमान जैसा है. यह स्वीकार्य नहीं है. गौतम गंभीर को या तो माफ़ी मांगनी चाहिए या अपने पद से इस्तीफ़ा दे देना चाहिए."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmpdw8wv8413o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    summary_hi: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.`,
+    content_hi: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.
+
+मशहूर गीतकार और फ़िल्म पटकथा लेखक जावेद अख़्तर, पूर्व भारतीय कप्तान कपिल देव और मोहम्मद अज़हरुद्दीन ने गंभीर के बयान की आलोचना की है.
+
+वहीं, पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास ने भी इस विवाद पर प्रतिक्रिया देते हुए गंभीर को सम्मान और 'ज़िम्मेदारी का पाठ' पढ़ाया है.
+
+ज़हीर अब्बास ने उस वक़्त को याद किया जब भारत और पाकिस्तान के बीच जंग चल रही थी, तब वो और गावस्कर एक ही ड्रेसिंग रूम में थे.
+
+हालांकि, इस विवाद के बीच पूर्व क्रिकेटर योगराज सिंह ने गंभीर का समर्थन किया है. उन्होंने भारतीय टीम के मुख्य कोच की तारीफ़ की है.
+
+दरअसल, गौतम गंभीर ने न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सिरीज़ ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस में पूर्व क्रिकेटरों और कमेंटेटरों पर तीखी टिप्पणी की थी.
+
+उन्होंने कहा था कि ड्रेसिंग रूम के बाहर के लोगों की राय उनके लिए मायने नहीं रखती और "उतना ही बोलना जितना ले पाओ".
+
+बिना नाम लिए उन्होंने कमेंटेटरों पर निशाना साधते हुए कहा कि वे कौन हैं, जो सालों से 'एनआरआई स्टेटस' बनाए हुए हैं या 20 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने यह भी कहा था कि कुछ कमेंटेटरों ने कभी क्रिकेट बैट को हाथ तक नहीं लगाया.
+
+इन बयानों को सुनील गावस्कर, रवि शास्त्री और हर्षा भोगले से जोड़कर देखा गया. इसके बाद कई दिग्गज क्रिकेटरों और खेल विशेषज्ञों ने गंभीर के बयान की आलोचना की.
+
+### पूर्व पाकिस्तानी क्रिकेटर ज़हीर अब्बास ने क्या कहा
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+गौतम गंभीर और पूर्व क्रिकेटरों के बीच जारी विवाद में अब पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास की टिप्पणी भी सामने आई है. उन्होंने गंभीर की टिप्पणियों की आलोचना करते हुए कहा कि भारतीय टीम के मुख्य कोच को अपने पद की गरिमा और ज़िम्मेदारी का ध्यान रखना चाहिए.
+
+'द टेलीग्राफ ऑनलाइन' से बातचीत में ज़हीर अब्बास ने 1971 के भारत-पाकिस्तान युद्ध के दौरान ऑस्ट्रेलिया में सुनील गावस्कर के साथ बिताए समय को याद किया.
+
+उन्होंने बताया कि उस समय दोनों देशों के बीच युद्ध चल रहा था, लेकिन भारत और पाकिस्तान के क्रिकेटर एक ही टीम के ड्रेसिंग रूम में साथ थे
+
+दरअसल, तब वर्ल्ड इलेवन के दौरे पर आई टीम में शामिल 17 खिलाड़ियों में से छह भारत और पाकिस्तान के थे. गावस्कर, बिशन सिंह बेदी और फ़ारुख़ इंजीनियर तीन भारतीय खिलाड़ी थे.
+
+वहीं,अब्बास, इंतिख़ाब आलम और आसिफ़ मसूद, तीन पाकिस्तानी खिलाड़ी थे. यह दौरा दिसंबर में हुए उस युद्ध के दौरान था, जिसके बाद बांग्लादेश एक अलग देश बना था.
+
+ज़हीर अब्बास ने इस घटना का ज़िक्र करते हुए कहा कि राजनीतिक और राष्ट्रीय मतभेदों से ऊपर खेल में एक-दूसरे के प्रति सम्मान होना चाहिए.
+
+उन्होंने गंभीर को संदेश देते हुए कहा कि मुख्य कोच के तौर पर उनके शब्दों और व्यवहार का असर युवा खिलाड़ियों के साथ-साथ पूरे समाज पर पड़ता है.
+
+अब्बास ने कहा, "मैं गौतम गंभीर से कहना चाहता हूं कि सबसे पहली और महत्वपूर्ण बात सम्मान है. सम्मान इसलिए ज़रूरी है, क्योंकि इससे युवा क्रिकेटरों और समाज को एक अहम संदेश मिलता है. जब भारतीय टीम का हेड कोच इस तरह की भाषा का इस्तेमाल करता है, तो क्रिकेट को फ़ॉलो करने वाले लोगों और युवा खिलाड़ियों के बीच क्या संदेश जाएगा? भारत में क्रिकेट सबसे बड़ा खेल है और ऐसे में आपकी ज़िम्मेदारी भी बढ़ जाती है."
+
+'एशियन ब्रैडमैन' के नाम से मशहूर अब्बास ने कहा, "आज भी पाकिस्तान में गावस्कर का सम्मान किया जाता है, क्योंकि वह एक महान खिलाड़ी थे. वह खेल को अच्छी तरह समझते हैं. मैं आज की युवा पीढ़ी को याद दिलाना चाहता हूं कि 1971 के युद्ध के दौरान भारतीय और पाकिस्तानी खिलाड़ियों ने एक-दूसरे के ख़िलाफ़ भी खेला था और एक ही टीम में साथ भी खेले थे."
+
+वर्ल्ड इलेवन के ड्रेसिंग रूम में साथ बिताए समय को याद करते हुए अब्बास ने कहा, "साथी क्रिकेटर होने के नाते हम खेल भावना, ईमानदारी और सम्मान के महत्व को समझते थे. ये ऐसी बातें हैं जो मैदान की सीमा से भी आगे जाती हैं."
+
+ज़हीर अब्बास ने भारतीय क्रिकेट कंट्रोल बोर्ड (बीसीसीआई ) से भी इस मामले में हस्तक्षेप करने की अपील की.
+
+उन्होंने कहा कि बोर्ड को गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना का जवाब इस तरह नहीं दिया जाता.
+
+अब्बास के मुताबिक़, कमेंटेटर्स का काम खेल का विश्लेषण करना और खिलाड़ियों और टीम के प्रदर्शन पर अपनी राय रखना है. ऐसे में गंभीर को उनकी आलोचनाओं का जवाब मर्यादित भाषा में देना चाहिए था.
+
+उन्होंने कहा, "जनता हर चीज़ देख रही है और बीसीसीआई को गौतम गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना से निपटने का यह तरीक़ा नहीं है. कमेंटेटर्स का काम खेल का विश्लेषण करना और आलोचनात्मक टिप्पणियां करना है. फिर इस तरह की भाषा इस्तेमाल करने की क्या ज़रूरत थी?"
+
+### जावेद अख़्तर ने कहा- माफ़ी मांगों या इस्तीफ़ा दो
+
+जावेद अख़्तर ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर सुनील गावस्कर का समर्थन करते हुए उनकी जमकर तारीफ़ की.
+
+उन्होंने गावस्कर को भारतीय क्रिकेट का नेशनल आइकन बताते हुए कहा कि उनका अपमान किसी भी सूरत में स्वीकार नहीं किया जा सकता.
+
+अख़्तर ने अपनी पोस्ट में लिखा , "एक भारतीय होने के नाते मुझे गर्व है कि सुनील गावस्कर जैसे व्यक्ति का जन्म मेरे देश में हुआ. वह अब तक के महानतम खिलाड़ियों में से एक हैं. महान क्रिकेटर होने के साथ-साथ वह बेहद शालीन और सभ्य इंसान भी हैं. हम सभी को उन पर गर्व है. वह हमारे नेशनल आइकन हैं."
+
+उन्होंने आगे लिखा, "उनका अपमान करना हमारे लिए राष्ट्रीय ध्वज के अपमान जैसा है. यह स्वीकार्य नहीं है. गौतम गंभीर को या तो माफ़ी मांगनी चाहिए या अपने पद से इस्तीफ़ा दे देना चाहिए."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmpdw8wv8413o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 732,
+    title: `LIVE! Epic of duty, family, harmony: Chinese embassy spokes praises Ranbir's Ramayana`,
+    slug: `live-epic-of-duty-family-harmony-chinese-embassy-spokes-praises-ranbir-2026`,
+    original_title: `LIVE! Epic of duty, family, harmony: Chinese embassy spokes praises Ranbir's Ramayana`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:42:05Z`,
+    updated_at: `2026-12-07T03:42:05Z`,
+    source_name: `Rediff.com`,
+    source_url: `https://m.rediff.com/news/commentary/2026/dec/07/liveupdates.htm`,
+    source_courtesy: `Source: Rediff.com`,
+    image_url: `/images/articles/live-epic-of-duty-family-harmony-chinese-embassy-spokes-praises-ranbir-2026.jpg`,
+    image_alt: `LIVE! Epic of duty, family, harmony: Chinese embassy spokes praises Ranbir's Ramayana`,
+    image_courtesy: `Image: Rediff.com (External Source Attribution)`,
+    image_photographer: `Rediff.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `LIVE! Epic of duty, family, harmony: Chinese embassy spokes praises Ranbir's Ramayana Rediff.com Ramayana Eyes Chinese New Year Release As Dangal's Historic Worldwide Box Office Record Comes Under Threat IMDb 'Ramayana: Part 1' eyes 'Dangal`,
+    content: `### Mahua Moitra responds to Kirti Azad's defamation notice
+
+### Rahul, Priyanka to visit Kheer Bhawani temple in J-K today
+
+### Cheetah, 3 new-born cubs missing in MP's Kuno
+
+### Epic of duty, family, harmony: Chinese embassy spokes praises Ranbir's Ramayana
+
+### Rahulji's affection for my family...: YS Sharmila
+
+### Chef murder: Trump says US can help New York City tackle crime "almost overnight"
+
+### Nepal hands over first flood victims' remains to families
+
+### Nobody is against women's reservation but...: CJP
+
+### 'Awful landing, pilot's speech slurred...': Air India responds to ex-NITI Aayog director
+
+### 'A flood without rain?': A Nepal survivor on the 'tsunami' that swept her home and livelihood away
+
+### Netanyahu on brink of ouster as Israel PM
+
+### I did it: Eisenkot tells Herzog he has formed government
+
+### Israel's Eisenkot says he has formed new govt
+
+---
+
+**Original Source:** [Rediff.com](https://m.rediff.com/news/commentary/2026/dec/07/liveupdates.htm)`,
+    title_en: `LIVE! Epic of duty, family, harmony: Chinese embassy spokes praises Ranbir's Ramayana`,
+    summary_en: `LIVE! Epic of duty, family, harmony: Chinese embassy spokes praises Ranbir's Ramayana Rediff.com Ramayana Eyes Chinese New Year Release As Dangal's Historic Worldwide Box Office Record Comes Under Threat IMDb 'Ramayana: Part 1' eyes 'Dangal`,
+    content_en: `### Mahua Moitra responds to Kirti Azad's defamation notice
+
+### Rahul, Priyanka to visit Kheer Bhawani temple in J-K today
+
+### Cheetah, 3 new-born cubs missing in MP's Kuno
+
+### Epic of duty, family, harmony: Chinese embassy spokes praises Ranbir's Ramayana
+
+### Rahulji's affection for my family...: YS Sharmila
+
+### Chef murder: Trump says US can help New York City tackle crime "almost overnight"
+
+### Nepal hands over first flood victims' remains to families
+
+### Nobody is against women's reservation but...: CJP
+
+### 'Awful landing, pilot's speech slurred...': Air India responds to ex-NITI Aayog director
+
+### 'A flood without rain?': A Nepal survivor on the 'tsunami' that swept her home and livelihood away
+
+### Netanyahu on brink of ouster as Israel PM
+
+### I did it: Eisenkot tells Herzog he has formed government
+
+### Israel's Eisenkot says he has formed new govt
+
+---
+
+**Original Source:** [Rediff.com](https://m.rediff.com/news/commentary/2026/dec/07/liveupdates.htm)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Rediff.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for LIVE! Epic of duty, family, harmony: Chinese embassy spokes praises Ranbir's Ramayana.`,
+    primary_source: `Rediff.com`,
+  },
+  {
+    id: 733,
+    title: `Bigg Boss Bangla 3 Winner: बिग बॉस बांग्ला के विनर बने राजवीर डे, वाइल्ड कार्ड बनकर आए, ट्रॉफी लेकर गए घर - AajTak`,
+    slug: `bigg-boss-bangla-3-winner-aajtak-2026`,
+    original_title: `Bigg Boss Bangla 3 Winner: बिग बॉस बांग्ला के विनर बने राजवीर डे, वाइल्ड कार्ड बनकर आए, ट्रॉफी लेकर गए घर - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:42:10Z`,
+    updated_at: `2026-12-07T03:42:10Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/television/story/bigg-boss-bangla-season-3-finale-winner-rajveer-dey-wins-35-lakh-rupees-prize-money-sourav-ganguly-tmovj-dskc-2715861-2026-12-06`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b15a31940124-rajveer-dey-wins-bigg-boss-bangla-season-3-060159215.jpg`,
+    image_alt: `Bigg Boss Bangla 3 Winner: बिग बॉस बांग्ला के विनर बने राजवीर डे, वाइल्ड कार्ड बनकर आए, ट्रॉफी लेकर गए घर - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `&#039;बिग बॉस बंगला 3&#039; को अपना विनर मिल गया है. शो के होस्ट और पूर्व भारतीय क्रिकेटर सौरव गांगुली ने राजवीर डे के नाम का ऐलान किया. राजवीर ने फिनाले में दुरनीबार साहा को हराकर ट्रॉफी अपने नाम कर ली. बिग बॉस की ट्रॉफी के साथ-साथ राजवीर `,
+    content: `&#039;बिग बॉस बंगला 3&#039; को अपना विनर मिल गया है. शो के होस्ट और पूर्व भारतीय क्रिकेटर सौरव गांगुली ने राजवीर डे के नाम का ऐलान किया. राजवीर ने फिनाले में दुरनीबार साहा को हराकर ट्रॉफी अपने नाम कर ली. बिग बॉस की ट्रॉफी के साथ-साथ राजवीर को इनाम के तौर पर 25 लाख रुपये और एक गाड़ी भी मिली.
+
+और पढ़ेंदिलचस्प बात ये है कि राजवीर ने शो में पहले दिन से हिस्सा नहीं लिया था. उन्होंने वाइल्ड कार्ड कंटेस्टेंट बनकर एंट्री ली थी और अब विनर बनकर बाहर आए हैं. तीन महीने तक चले इस शो में लड़ाई, दोस्ती, प्यार और खूब सारा ड्रामा देखने को मिला. लेकिन इन सबके बीच राजवीर ने अपनी अलग पहचान बनाई.कैसा था राजवीर डे का सफर?बिग बॉस बंगला 3 की शुरुआत 30 अगस्त 2026 को हुई थी.
+
+राजवीर शो शुरू होने के करीब एक हफ्ते बाद घर में आए थे. 6 सितंबर को एक्टर अनिंद्य सेनगुप्ता के बाहर होने के बाद राजवीर ने पहली वाइल्ड कार्ड एंट्री ली थी. शुरुआत में उन्हें बाकी कंटेस्टेंट के मुकाबले कम समय मिला, लेकिन उन्होंने जल्द ही अपनी जगह बना ली.राजवीर का कॉन्फिडेंस और गेम खेलने का तरीका दर्शकों को पसंद आया.
+
+वो टास्क में खुलकर हिस्सा लेते थे और घर में अपनी बात रखने से भी पीछे नहीं हटते थे. उन्होंने कैप्टन बनने की कोशिश की और एक टास्क जीतकर घर के कैप्टन भी बने. इस दौरान उन्होंने अपनी जिंदगी के मुश्किल दौर के बारे में भी बताया. धीरे-धीरे दर्शकों के बीच उनकी पहचान बढ़ती गई और वो फिनाले तक पहुंच गए.
+
+Advertisement        नंदिनी दत्ता के साथ लव स्टोरी ने बटोरी सुर्खियांशो में राजवीर के गेम के अलावा उनकी लव लाइफ भी खूब चर्चा में रही. उनकी सबसे ज्यादा चर्चा नंदिनी दत्ता के साथ रिश्ते को लेकर हुई. दोनों के बीच पहले दोस्ती हुई और फिर नजदीकियां बढ़ने लगीं. घर में दोनों के साथ बिताए पल और एक-दूसरे के लिए उनकी फीलिंग्स दर्शकों का ध्यान खींचने लगीं.
+
+शो पर दोनों बेहद इंटीमेट होते हुए भी नजर आए, जिसके लिए उनकी जमकर आलोचना भी हुई.हालांकि, दोनों का रिश्ता हमेशा अच्छा नहीं रहा. कभी प्यार तो कभी नाराजगी और झगड़े देखने को मिले. उनके रिश्ते को लेकर घर में भी कई बार बातें हुईं. मामला तब और बढ़ गया, जब नंदिनी पर राजवीर के साथ गलत तरीके से पेश आने के आरोप लगे.
+
+इस विवाद के बाद शो के होस्ट सौरव गांगुली ने नंदिनी को शो छोड़ने के लिए कहा. इस पूरे मामले ने काफी सुर्खियां बटोरीं. वहीं, राजवीर और नंदिनी की लव स्टोरी को लेकर दर्शकों के बीच भी अलग-अलग राय देखने को मिली.फिनाले में भी नंदिनी के लिए कही दिल की बातराजवीर ने फिनाले के दौरान भी नंदिनी के लिए अपनी फीलिंग्स जाहिर कीं.
+
+उन्होंने कहा कि वो जिंदगीभर एक जैसा प्यार करने का वादा नहीं कर सकते, क्योंकि समय के साथ इंसान की भावनाएं बदल सकती हैं. लेकिन वो चाहते हैं कि जब नंदिनी के बाल सफेद हो जाएं, तब भी वो उनके साथ रहें. इसके बाद उन्होंने नंदिनी से पूछा कि क्या वो उनकी जिंदगी के आखिरी 7 मिनट बनोगी? उनकी इस बात ने एक बार फिर दोनों के रिश्ते को चर्चा में ला दिया.
+
+Advertisement        दुरनीबार को हराकर जीती ट्रॉफीशो के फिनाले में छह कंटेस्टेंट पहुंचे थे. इनमें राजवीर डे, दुरनीबार साहा, सौरव दास, मोनामी घोष, तनुश्री रॉय दास और सृजला गुहा शामिल थे. सृजला छठे, मोनामी पांचवें, तनुश्री चौथे और सौरव दास तीसरे नंबर पर रहे. इसके बाद मुकाबला राजवीर और दुरनीबार के बीच रह गया.
+
+आखिर में सौरव गांगुली ने राजवीर को विनर घोषित किया.इस तरह शो में वाइल्ड कार्ड बनकर आए राजवीर ने सभी कंटेस्टेंट को पीछे छोड़ दिया. सिलीगुड़ी से मुंबई तक का उनका सफर और फिर बिग बॉस बंगला 3 की ट्रॉफी जीतना उनके लिए बड़ी कामयाबी है. अब देखना होगा कि इस जीत के बाद उनके करियर को कितना फायदा मिलता है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/story/bigg-boss-bangla-season-3-finale-winner-rajveer-dey-wins-35-lakh-rupees-prize-money-sourav-ganguly-tmovj-dskc-2715861-2026-12-06)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Bigg Boss Bangla 3 Winner: बिग बॉस बांग्ला के विनर बने राजवीर डे, वाइल्ड कार्ड बनकर आए, ट्रॉफी लेकर गए घर - AajTak`,
+    summary_hi: `&#039;बिग बॉस बंगला 3&#039; को अपना विनर मिल गया है. शो के होस्ट और पूर्व भारतीय क्रिकेटर सौरव गांगुली ने राजवीर डे के नाम का ऐलान किया. राजवीर ने फिनाले में दुरनीबार साहा को हराकर ट्रॉफी अपने नाम कर ली. बिग बॉस की ट्रॉफी के साथ-साथ राजवीर `,
+    content_hi: `&#039;बिग बॉस बंगला 3&#039; को अपना विनर मिल गया है. शो के होस्ट और पूर्व भारतीय क्रिकेटर सौरव गांगुली ने राजवीर डे के नाम का ऐलान किया. राजवीर ने फिनाले में दुरनीबार साहा को हराकर ट्रॉफी अपने नाम कर ली. बिग बॉस की ट्रॉफी के साथ-साथ राजवीर को इनाम के तौर पर 25 लाख रुपये और एक गाड़ी भी मिली.
+
+और पढ़ेंदिलचस्प बात ये है कि राजवीर ने शो में पहले दिन से हिस्सा नहीं लिया था. उन्होंने वाइल्ड कार्ड कंटेस्टेंट बनकर एंट्री ली थी और अब विनर बनकर बाहर आए हैं. तीन महीने तक चले इस शो में लड़ाई, दोस्ती, प्यार और खूब सारा ड्रामा देखने को मिला. लेकिन इन सबके बीच राजवीर ने अपनी अलग पहचान बनाई.कैसा था राजवीर डे का सफर?बिग बॉस बंगला 3 की शुरुआत 30 अगस्त 2026 को हुई थी.
+
+राजवीर शो शुरू होने के करीब एक हफ्ते बाद घर में आए थे. 6 सितंबर को एक्टर अनिंद्य सेनगुप्ता के बाहर होने के बाद राजवीर ने पहली वाइल्ड कार्ड एंट्री ली थी. शुरुआत में उन्हें बाकी कंटेस्टेंट के मुकाबले कम समय मिला, लेकिन उन्होंने जल्द ही अपनी जगह बना ली.राजवीर का कॉन्फिडेंस और गेम खेलने का तरीका दर्शकों को पसंद आया.
+
+वो टास्क में खुलकर हिस्सा लेते थे और घर में अपनी बात रखने से भी पीछे नहीं हटते थे. उन्होंने कैप्टन बनने की कोशिश की और एक टास्क जीतकर घर के कैप्टन भी बने. इस दौरान उन्होंने अपनी जिंदगी के मुश्किल दौर के बारे में भी बताया. धीरे-धीरे दर्शकों के बीच उनकी पहचान बढ़ती गई और वो फिनाले तक पहुंच गए.
+
+Advertisement        नंदिनी दत्ता के साथ लव स्टोरी ने बटोरी सुर्खियांशो में राजवीर के गेम के अलावा उनकी लव लाइफ भी खूब चर्चा में रही. उनकी सबसे ज्यादा चर्चा नंदिनी दत्ता के साथ रिश्ते को लेकर हुई. दोनों के बीच पहले दोस्ती हुई और फिर नजदीकियां बढ़ने लगीं. घर में दोनों के साथ बिताए पल और एक-दूसरे के लिए उनकी फीलिंग्स दर्शकों का ध्यान खींचने लगीं.
+
+शो पर दोनों बेहद इंटीमेट होते हुए भी नजर आए, जिसके लिए उनकी जमकर आलोचना भी हुई.हालांकि, दोनों का रिश्ता हमेशा अच्छा नहीं रहा. कभी प्यार तो कभी नाराजगी और झगड़े देखने को मिले. उनके रिश्ते को लेकर घर में भी कई बार बातें हुईं. मामला तब और बढ़ गया, जब नंदिनी पर राजवीर के साथ गलत तरीके से पेश आने के आरोप लगे.
+
+इस विवाद के बाद शो के होस्ट सौरव गांगुली ने नंदिनी को शो छोड़ने के लिए कहा. इस पूरे मामले ने काफी सुर्खियां बटोरीं. वहीं, राजवीर और नंदिनी की लव स्टोरी को लेकर दर्शकों के बीच भी अलग-अलग राय देखने को मिली.फिनाले में भी नंदिनी के लिए कही दिल की बातराजवीर ने फिनाले के दौरान भी नंदिनी के लिए अपनी फीलिंग्स जाहिर कीं.
+
+उन्होंने कहा कि वो जिंदगीभर एक जैसा प्यार करने का वादा नहीं कर सकते, क्योंकि समय के साथ इंसान की भावनाएं बदल सकती हैं. लेकिन वो चाहते हैं कि जब नंदिनी के बाल सफेद हो जाएं, तब भी वो उनके साथ रहें. इसके बाद उन्होंने नंदिनी से पूछा कि क्या वो उनकी जिंदगी के आखिरी 7 मिनट बनोगी? उनकी इस बात ने एक बार फिर दोनों के रिश्ते को चर्चा में ला दिया.
+
+Advertisement        दुरनीबार को हराकर जीती ट्रॉफीशो के फिनाले में छह कंटेस्टेंट पहुंचे थे. इनमें राजवीर डे, दुरनीबार साहा, सौरव दास, मोनामी घोष, तनुश्री रॉय दास और सृजला गुहा शामिल थे. सृजला छठे, मोनामी पांचवें, तनुश्री चौथे और सौरव दास तीसरे नंबर पर रहे. इसके बाद मुकाबला राजवीर और दुरनीबार के बीच रह गया.
+
+आखिर में सौरव गांगुली ने राजवीर को विनर घोषित किया.इस तरह शो में वाइल्ड कार्ड बनकर आए राजवीर ने सभी कंटेस्टेंट को पीछे छोड़ दिया. सिलीगुड़ी से मुंबई तक का उनका सफर और फिर बिग बॉस बंगला 3 की ट्रॉफी जीतना उनके लिए बड़ी कामयाबी है. अब देखना होगा कि इस जीत के बाद उनके करियर को कितना फायदा मिलता है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/television/story/bigg-boss-bangla-season-3-finale-winner-rajveer-dey-wins-35-lakh-rupees-prize-money-sourav-ganguly-tmovj-dskc-2715861-2026-12-06)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Bigg Boss Bangla 3 Winner: बिग बॉस बांग्ला के विनर बने राजवीर डे, वाइल्ड कार्ड बनकर आए, ट्रॉफी लेकर गए घर - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 734,
+    title: `Our culture survived for 3,000 years because epics were retold: Shashi Tharoor on 'Ramayana' - Mathrubhumi English`,
+    slug: `our-culture-survived-for-3000-years-because-epics-were-retold-shashi-t-2026`,
+    original_title: `Our culture survived for 3,000 years because epics were retold: Shashi Tharoor on 'Ramayana' - Mathrubhumi English`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:42:14Z`,
+    updated_at: `2026-12-07T03:42:14Z`,
+    source_name: `Mathrubhumi English`,
+    source_url: `https://english.mathrubhumi.com/movies-music/news/shashi-tharoor-ramayana-discovery-docuseries-interview-ptibo9gbl67`,
+    source_courtesy: `Source: Mathrubhumi English`,
+    image_url: `/images/articles/our-culture-survived-for-3000-years-because-epics-were-retold-shashi-t-2026.jpg`,
+    image_alt: `Our culture survived for 3,000 years because epics were retold: Shashi Tharoor on 'Ramayana' - Mathrubhumi English`,
+    image_courtesy: `Image: Mathrubhumi English (External Source Attribution)`,
+    image_photographer: `Mathrubhumi English`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `Shashi Tharoor defends diverse retellings of the Ramayana as he hosts Discovery India's new docuseries exploring the epic's reach across Southeast Asia.`,
+    content: `Shashi Tharoor defends diverse retellings of the Ramayana as he hosts Discovery India's new docuseries exploring the epic's reach across Southeast Asia.
+
+New Delhi: Senior politician and author Shashi Tharoor says he has little patience for "naraaz phuphas" who believe their version of the Ramayana is the right one because the story of Ram has been told and retold not just in India but across Southeast Asia with each version imbuing the tale with a fresh meaning.
+
+Tharoor has turned host for Discovery India's four-part docu series "Itihasa: Ramayana Beyond Borders", which traces the epic's journey from India to Sri Lanka and other Southeast Asian countries.
+
+"I have very little patience for this intolerance. Let me say very truthfully that these narrow-minded people are doing us a lot of discredit. Our culture has survived for 3,000 years precisely because these stories were told and retold in different parts of our country. And indeed, as we discover, in different parts of Asia. That's simply a historical fact. You can't wish it away by now deciding that only one version will be the authentic version," Tharoor told PTI in an interview.
+
+The Congress leader said those believing that only one version of the epic can be true are, in fact, doing the country a great disservice. They, he said, don't understand the greatness, the magnitude, the amplitude of Indian civilisation.
+
+"I will say that I'm very fond of this whole idea of retelling epics. My very first novel was a satirical retelling of the Mahabharata. And yes, there was a fear that some of those 'naraaz phuphas' would come around saying, 'who are you to retell the epic? You're committing sacrilege.' But fortunately, no one did. And the book won a number of literary awards," he said.
+
+Asked whether he had seen the latest iteration of the story with Ranbir Kapoor-Sai Pallavi and Yash playing Ram, Sita and Ravana, Tharoor said with the voting on delimitation-linked Constitution amendment bill recently, he hardly had any time to spare.
+
+"Actually, no, I do want to see it. But as you probably know, it's been a very hectic period in our country's politics and in my own things I was doing. And on top of that, I was also putting the finishing touches to my next book, which is a book on Indian liberalism," he said.
+
+Tharoor said when Discovery came to him with the offer, he immediately agreed because he has always been interested in the different versions of the Ramayana that have spread across Southeast Asia.
+
+"As a very young man, I headed the UN office in Singapore and that's where I discovered first hand the amazing number of versions that are out there. First of all, it was news to me how well-known the Ramayana was... In Indonesia, for example, I went to see this Wayang Kulit puppet show. It happened to be a story from the Ramayana. Their national airline is called Garuda.
+
+"The best-selling brand of clove cigars in Indonesia is called Ramayana. In Thailand, the kings all take the name Rama... And then that it exists beyond that, it goes to Cambodia, to Thailand. I even saw in Singapore a Philippines pop dance ballet of the Ramayana," he said, marveling at the extraordinary appeal of the story to people around Southeast Asia and even in India, where there are multiple retellings.
+
+Recalling his introduction to the tale of Ramayana, Tharoor said he first encountered the story as a child growing up in Kerala, like many Indians do.
+
+"In fact, in Kerala, we have a tradition called 'Ramayana Masam', where for one month, the elder women in the household just read the Ramayana. My grandmother was a very devoted reader. In fact, I think my image of her from childhood, she was always sitting in her rocking chair with a book in her hands. That was the image I had of her," he said, adding that when he started reading, he read C Rajagopalachari's translation of both the Ramayana and the Mahabharata.
+
+According to Tharoor, the diversity of the story reflects the diversity of the country.
+
+"Sometimes the more Indians you have in a room, the more stories you have that are being told. And the same also applies to the Ramayana. And what is special for us as Indians ought to be the fact that something we consider special and sacred to us has such resonance and such significance in societies far removed from us. Sometimes the names of the epic will change. It's the Ramakien in Thailand. It's the Reamker in Cambodia."
+
+One of the episodes of the show mentions the Islamic retelling of the story of Rama in Malaysia, which Tharoor said just goes on to show the cross-cultural appeal of the epic.
+
+"I mean, in India, obviously many Muslims are very familiar with the story of the Ramayana. As a Hindu, I don't say I have to keep the story to myself. I want everyone to enjoy it and value it. But there is an entire culture and a majority Muslim country telling the story."
+
+Tharoor said he was not living in India when Ramanand Sagar's serial became a major hit, but he could see the impact the serial had whenever he visited on holidays. He said most Indians are probably unaware of all of these versions across the region.
+
+"And therefore, I hope that for them too, it'll be a discovery, as the channel calls itself," Tharoor added.
+
+The series will premiere on Discovery and Discovery+ on December 7 at 9 pm, with one episode airing every week. It will be available in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.
+
+(This story has not been edited by Mathrubhumi and is published from a syndicated feed.)
+
+Published: 05 Dec 2026, 04:23 pm IST
+
+Disclaimer: Kindly avoid objectionable, derogatory, unlawful and lewd comments, while responding to reports. Such comments are punishable under cyber laws. Please keep away from personal attacks. The opinions expressed here are the personal opinions of readers and not that of Mathrubhumi.
+
+### Sharad Kelkar on dubbing for Yash as Ravana in Nitesh Tiwari's 'Ramayana': 'A hero on the wrong side'
+
+### Samantha Ruth Prabhu shares new motherhood moment with baby Dev
+
+### Salman Khan eyes Eid 2027 release for 'Monster'; Nayanthara, Arvind Swamy join cast
+
+### Amitabh Bachchan sends 60 food varieties to Prabhas; actor says he 'overate'
+
+### SS Rajamouli lauds Revanth Reddy's efforts to revive Hyderabad lakes, calls him 'Lake Man of Telangana'
+
+### Haven't watched every Marvel movie? Joe Russo picks just two films before 'Avengers: Doomsday'
+
+---
+
+**Original Source:** [Mathrubhumi English](https://english.mathrubhumi.com/movies-music/news/shashi-tharoor-ramayana-discovery-docuseries-interview-ptibo9gbl67)`,
+    title_en: `Our culture survived for 3,000 years because epics were retold: Shashi Tharoor on 'Ramayana' - Mathrubhumi English`,
+    summary_en: `Shashi Tharoor defends diverse retellings of the Ramayana as he hosts Discovery India's new docuseries exploring the epic's reach across Southeast Asia.`,
+    content_en: `Shashi Tharoor defends diverse retellings of the Ramayana as he hosts Discovery India's new docuseries exploring the epic's reach across Southeast Asia.
+
+New Delhi: Senior politician and author Shashi Tharoor says he has little patience for "naraaz phuphas" who believe their version of the Ramayana is the right one because the story of Ram has been told and retold not just in India but across Southeast Asia with each version imbuing the tale with a fresh meaning.
+
+Tharoor has turned host for Discovery India's four-part docu series "Itihasa: Ramayana Beyond Borders", which traces the epic's journey from India to Sri Lanka and other Southeast Asian countries.
+
+"I have very little patience for this intolerance. Let me say very truthfully that these narrow-minded people are doing us a lot of discredit. Our culture has survived for 3,000 years precisely because these stories were told and retold in different parts of our country. And indeed, as we discover, in different parts of Asia. That's simply a historical fact. You can't wish it away by now deciding that only one version will be the authentic version," Tharoor told PTI in an interview.
+
+The Congress leader said those believing that only one version of the epic can be true are, in fact, doing the country a great disservice. They, he said, don't understand the greatness, the magnitude, the amplitude of Indian civilisation.
+
+"I will say that I'm very fond of this whole idea of retelling epics. My very first novel was a satirical retelling of the Mahabharata. And yes, there was a fear that some of those 'naraaz phuphas' would come around saying, 'who are you to retell the epic? You're committing sacrilege.' But fortunately, no one did. And the book won a number of literary awards," he said.
+
+Asked whether he had seen the latest iteration of the story with Ranbir Kapoor-Sai Pallavi and Yash playing Ram, Sita and Ravana, Tharoor said with the voting on delimitation-linked Constitution amendment bill recently, he hardly had any time to spare.
+
+"Actually, no, I do want to see it. But as you probably know, it's been a very hectic period in our country's politics and in my own things I was doing. And on top of that, I was also putting the finishing touches to my next book, which is a book on Indian liberalism," he said.
+
+Tharoor said when Discovery came to him with the offer, he immediately agreed because he has always been interested in the different versions of the Ramayana that have spread across Southeast Asia.
+
+"As a very young man, I headed the UN office in Singapore and that's where I discovered first hand the amazing number of versions that are out there. First of all, it was news to me how well-known the Ramayana was... In Indonesia, for example, I went to see this Wayang Kulit puppet show. It happened to be a story from the Ramayana. Their national airline is called Garuda.
+
+"The best-selling brand of clove cigars in Indonesia is called Ramayana. In Thailand, the kings all take the name Rama... And then that it exists beyond that, it goes to Cambodia, to Thailand. I even saw in Singapore a Philippines pop dance ballet of the Ramayana," he said, marveling at the extraordinary appeal of the story to people around Southeast Asia and even in India, where there are multiple retellings.
+
+Recalling his introduction to the tale of Ramayana, Tharoor said he first encountered the story as a child growing up in Kerala, like many Indians do.
+
+"In fact, in Kerala, we have a tradition called 'Ramayana Masam', where for one month, the elder women in the household just read the Ramayana. My grandmother was a very devoted reader. In fact, I think my image of her from childhood, she was always sitting in her rocking chair with a book in her hands. That was the image I had of her," he said, adding that when he started reading, he read C Rajagopalachari's translation of both the Ramayana and the Mahabharata.
+
+According to Tharoor, the diversity of the story reflects the diversity of the country.
+
+"Sometimes the more Indians you have in a room, the more stories you have that are being told. And the same also applies to the Ramayana. And what is special for us as Indians ought to be the fact that something we consider special and sacred to us has such resonance and such significance in societies far removed from us. Sometimes the names of the epic will change. It's the Ramakien in Thailand. It's the Reamker in Cambodia."
+
+One of the episodes of the show mentions the Islamic retelling of the story of Rama in Malaysia, which Tharoor said just goes on to show the cross-cultural appeal of the epic.
+
+"I mean, in India, obviously many Muslims are very familiar with the story of the Ramayana. As a Hindu, I don't say I have to keep the story to myself. I want everyone to enjoy it and value it. But there is an entire culture and a majority Muslim country telling the story."
+
+Tharoor said he was not living in India when Ramanand Sagar's serial became a major hit, but he could see the impact the serial had whenever he visited on holidays. He said most Indians are probably unaware of all of these versions across the region.
+
+"And therefore, I hope that for them too, it'll be a discovery, as the channel calls itself," Tharoor added.
+
+The series will premiere on Discovery and Discovery+ on December 7 at 9 pm, with one episode airing every week. It will be available in Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.
+
+(This story has not been edited by Mathrubhumi and is published from a syndicated feed.)
+
+Published: 05 Dec 2026, 04:23 pm IST
+
+Disclaimer: Kindly avoid objectionable, derogatory, unlawful and lewd comments, while responding to reports. Such comments are punishable under cyber laws. Please keep away from personal attacks. The opinions expressed here are the personal opinions of readers and not that of Mathrubhumi.
+
+### Sharad Kelkar on dubbing for Yash as Ravana in Nitesh Tiwari's 'Ramayana': 'A hero on the wrong side'
+
+### Samantha Ruth Prabhu shares new motherhood moment with baby Dev
+
+### Salman Khan eyes Eid 2027 release for 'Monster'; Nayanthara, Arvind Swamy join cast
+
+### Amitabh Bachchan sends 60 food varieties to Prabhas; actor says he 'overate'
+
+### SS Rajamouli lauds Revanth Reddy's efforts to revive Hyderabad lakes, calls him 'Lake Man of Telangana'
+
+### Haven't watched every Marvel movie? Joe Russo picks just two films before 'Avengers: Doomsday'
+
+---
+
+**Original Source:** [Mathrubhumi English](https://english.mathrubhumi.com/movies-music/news/shashi-tharoor-ramayana-discovery-docuseries-interview-ptibo9gbl67)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Mathrubhumi English.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Our culture survived for 3,000 years because epics were retold: Shashi Tharoor on 'Ramayana' - Mathrubhumi English.`,
+    primary_source: `Mathrubhumi English`,
+  },
+  {
+    id: 735,
+    title: `रामायण' के गाने पर कॉपीराइट विवाद में फंसे एआर रहमान: 26 साल पुराने तमिल गाने की धुन चुराने का आरोप; दिल्ल... - Dainik Bhaskar`,
+    slug: `26-dainik-bhaskar-2026`,
+    original_title: `रामायण' के गाने पर कॉपीराइट विवाद में फंसे एआर रहमान: 26 साल पुराने तमिल गाने की धुन चुराने का आरोप; दिल्ल... - Dainik Bhaskar`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T03:42:15Z`,
+    updated_at: `2026-12-07T03:42:15Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/entertainment/bollywood/news/ar-rahman-ramayana-movie-copyright-controversy-delhi-high-court-notice-139904681.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/26-dainik-bhaskar-2026.jpg`,
+    image_alt: `रामायण' के गाने पर कॉपीराइट विवाद में फंसे एआर रहमान: 26 साल पुराने तमिल गाने की धुन चुराने का आरोप; दिल्ल... - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `ऑस्कर विजेता संगीतकार एआर रहमान और फिल्म ‘रामायण’ के मेकर्स कॉपीराइट विवाद में फंस गए हैं। म्यूजिक लेबल सारेगामा की याचिका पर सुनवाई करते हुए दिल्ली हाईकोर्ट ने रहमान, फिल्म के निर्माताओं और म्यूजिक कंपनी को नोटिस जारी कर जवाब मांगा है।`,
+    content: `ऑस्कर विजेता संगीतकार एआर रहमान और फिल्म ‘रामायण’ के मेकर्स कॉपीराइट विवाद में फंस गए हैं। म्यूजिक लेबल सारेगामा की याचिका पर सुनवाई करते हुए दिल्ली हाईकोर्ट ने रहमान, फिल्म के निर्माताओं और म्यूजिक कंपनी को नोटिस जारी कर जवाब मांगा है।
+
+सारेगामा का आरोप है कि फिल्म के गाने 'जय जय राम' में साल 2000 की तमिल फिल्म 'रिदम' के लोकप्रिय गीत 'थनिये थन्ननधनिये' के संगीत के एक हिस्से का बिना अनुमति इस्तेमाल किया गया है। इस मामले पर अब 8 दिसंबर को अगली सुनवाई होगी।
+
+रहमान ने आरोपों को नकारा, समानता को बताया संयोग
+
+मीडिया रिपोर्ट्स के मुताबिक, अदालत जाने से पहले सारेगामा ने इस मुद्दे पर चर्चा करने के लिए एआर रहमान से संपर्क किया था।
+
+हालांकि, संगीतकार ने कॉपीराइट उल्लंघन के आरोपों को सिरे से खारिज कर दिया। रहमान का कहना था कि दोनों गानों के संगीत के हिस्सों में जो समानता दिख रही है, वह महज एक संयोग है।
+
+इसके बाद म्यूजिक लेबल ने आवश्यक कॉपीराइट मंजूरी के बिना धुन इस्तेमाल करने का दावा करते हुए दिल्ली हाईकोर्ट में कानूनी मामला दायर कर दिया। अब अदालती कार्यवाही से तय होगा कि इन आरोपों का निपटारा कैसे होता है।
+
+अरिजीत-श्रेया ने गाया, हंस जिमर ने भी दिया है संगीत
+
+इस विवाद ने एक ही संगीतकार के दो अलग-अलग दौर के गीतों को चर्चा में ला दिया है। साल 2000 में रिलीज हुई तमिल फिल्म 'रिदम' का निर्देशन वसंत ने किया था, जिसमें अर्जुन, मीना और ज्योतिका मुख्य भूमिकाओं में थे और इसका संगीत भी खुद एआर रहमान ने ही तैयार किया था।
+
+वहीं, नितेश तिवारी के निर्देशन में बनी बड़े बजट की माइथोलॉजिकल ड्रामा 'रामायण' में रणबीर कपूर, यश और साई पल्लवी अहम किरदार निभा रहे हैं। इस फिल्म का संगीत रहमान ने हॉलीवुड कंपोजर हंस जिमर के साथ मिलकर तैयार किया है। विवादों में आए गीत 'जय जय राम' को अरिजीत सिंह और श्रेया घोषाल ने अपनी आवाज दी है, जबकि इसके बोल डॉ. कुमार विश्वास ने लिखे हैं।
+
+1,900 करोड़ की कमाई के करीब पहुंची फिल्म
+
+सैकनिल्क की रिपोर्ट के मुताबिक 'रामायण' ने रिलीज के 31वें दिन भारत में 6.30 करोड़ रुपए का नेट और 7.50 करोड़ रुपए का ग्रॉस कलेक्शन किया, जबकि विदेशों से 3.50 करोड़ रुपए की कमाई के साथ 31वें दिन का कुल वर्ल्डवाइड कलेक्शन 11 करोड़ रुपए रहा।
+
+इसके साथ ही 31 दिनों में फिल्म का कुल भारतीय नेट कलेक्शन 1,063.75 करोड़ और ग्रॉस कलेक्शन 1,270.15 करोड़ रुपए तक पहुंच गया है। वहीं, ओवरसीज मार्केट में अब तक 628 करोड़ रुपए जुटाने के बाद फिल्म की कुल वर्ल्डवाइड कमाई 1,898.15 करोड़ रुपए हो गई है।
+
+मौजूदा विदेशी बाजारों में मांग कुछ कम होने के बीच अब जापान, चीन और रूस में होने वाली आगामी रिलीज से फिल्म के 2,000 करोड़ रुपए के आंकड़े तक पहुंचने की उम्मीदें टिकी हैं।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/entertainment/bollywood/news/ar-rahman-ramayana-movie-copyright-controversy-delhi-high-court-notice-139904681.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `रामायण' के गाने पर कॉपीराइट विवाद में फंसे एआर रहमान: 26 साल पुराने तमिल गाने की धुन चुराने का आरोप; दिल्ल... - Dainik Bhaskar`,
+    summary_hi: `ऑस्कर विजेता संगीतकार एआर रहमान और फिल्म ‘रामायण’ के मेकर्स कॉपीराइट विवाद में फंस गए हैं। म्यूजिक लेबल सारेगामा की याचिका पर सुनवाई करते हुए दिल्ली हाईकोर्ट ने रहमान, फिल्म के निर्माताओं और म्यूजिक कंपनी को नोटिस जारी कर जवाब मांगा है।`,
+    content_hi: `ऑस्कर विजेता संगीतकार एआर रहमान और फिल्म ‘रामायण’ के मेकर्स कॉपीराइट विवाद में फंस गए हैं। म्यूजिक लेबल सारेगामा की याचिका पर सुनवाई करते हुए दिल्ली हाईकोर्ट ने रहमान, फिल्म के निर्माताओं और म्यूजिक कंपनी को नोटिस जारी कर जवाब मांगा है।
+
+सारेगामा का आरोप है कि फिल्म के गाने 'जय जय राम' में साल 2000 की तमिल फिल्म 'रिदम' के लोकप्रिय गीत 'थनिये थन्ननधनिये' के संगीत के एक हिस्से का बिना अनुमति इस्तेमाल किया गया है। इस मामले पर अब 8 दिसंबर को अगली सुनवाई होगी।
+
+रहमान ने आरोपों को नकारा, समानता को बताया संयोग
+
+मीडिया रिपोर्ट्स के मुताबिक, अदालत जाने से पहले सारेगामा ने इस मुद्दे पर चर्चा करने के लिए एआर रहमान से संपर्क किया था।
+
+हालांकि, संगीतकार ने कॉपीराइट उल्लंघन के आरोपों को सिरे से खारिज कर दिया। रहमान का कहना था कि दोनों गानों के संगीत के हिस्सों में जो समानता दिख रही है, वह महज एक संयोग है।
+
+इसके बाद म्यूजिक लेबल ने आवश्यक कॉपीराइट मंजूरी के बिना धुन इस्तेमाल करने का दावा करते हुए दिल्ली हाईकोर्ट में कानूनी मामला दायर कर दिया। अब अदालती कार्यवाही से तय होगा कि इन आरोपों का निपटारा कैसे होता है।
+
+अरिजीत-श्रेया ने गाया, हंस जिमर ने भी दिया है संगीत
+
+इस विवाद ने एक ही संगीतकार के दो अलग-अलग दौर के गीतों को चर्चा में ला दिया है। साल 2000 में रिलीज हुई तमिल फिल्म 'रिदम' का निर्देशन वसंत ने किया था, जिसमें अर्जुन, मीना और ज्योतिका मुख्य भूमिकाओं में थे और इसका संगीत भी खुद एआर रहमान ने ही तैयार किया था।
+
+वहीं, नितेश तिवारी के निर्देशन में बनी बड़े बजट की माइथोलॉजिकल ड्रामा 'रामायण' में रणबीर कपूर, यश और साई पल्लवी अहम किरदार निभा रहे हैं। इस फिल्म का संगीत रहमान ने हॉलीवुड कंपोजर हंस जिमर के साथ मिलकर तैयार किया है। विवादों में आए गीत 'जय जय राम' को अरिजीत सिंह और श्रेया घोषाल ने अपनी आवाज दी है, जबकि इसके बोल डॉ. कुमार विश्वास ने लिखे हैं।
+
+1,900 करोड़ की कमाई के करीब पहुंची फिल्म
+
+सैकनिल्क की रिपोर्ट के मुताबिक 'रामायण' ने रिलीज के 31वें दिन भारत में 6.30 करोड़ रुपए का नेट और 7.50 करोड़ रुपए का ग्रॉस कलेक्शन किया, जबकि विदेशों से 3.50 करोड़ रुपए की कमाई के साथ 31वें दिन का कुल वर्ल्डवाइड कलेक्शन 11 करोड़ रुपए रहा।
+
+इसके साथ ही 31 दिनों में फिल्म का कुल भारतीय नेट कलेक्शन 1,063.75 करोड़ और ग्रॉस कलेक्शन 1,270.15 करोड़ रुपए तक पहुंच गया है। वहीं, ओवरसीज मार्केट में अब तक 628 करोड़ रुपए जुटाने के बाद फिल्म की कुल वर्ल्डवाइड कमाई 1,898.15 करोड़ रुपए हो गई है।
+
+मौजूदा विदेशी बाजारों में मांग कुछ कम होने के बीच अब जापान, चीन और रूस में होने वाली आगामी रिलीज से फिल्म के 2,000 करोड़ रुपए के आंकड़े तक पहुंचने की उम्मीदें टिकी हैं।
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/entertainment/bollywood/news/ar-rahman-ramayana-movie-copyright-controversy-delhi-high-court-notice-139904681.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक रामायण' के गाने पर कॉपीराइट विवाद में फंसे एआर रहमान: 26 साल पुराने तमिल गाने की धुन चुराने का आरोप; दिल्ल... - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+{
     id: 718,
     title: `Du Plessis: Jansen has put value on international cricket and ODI World Cup`,
     slug: `du-plessis-jansen-has-put-value-on-international-cricket-and-odi-2026`,
