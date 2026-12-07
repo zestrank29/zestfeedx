@@ -72,7 +72,1610 @@ export const SEED_ARTICLES: Article[] = [
   
   
   
+  
+  
   {
+    id: 753,
+    title: `Rawat included for ODIs in South Africa after Vaishnavi fractures hand`,
+    slug: `rawat-included-for-odis-in-south-africa-after-vaishnavi-fractures-2026`,
+    original_title: `Rawat included for ODIs in South Africa after Vaishnavi fractures hand`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:46Z`,
+    updated_at: `2026-12-07T04:21:46Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565906.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Rawat included for ODIs in South Africa after Vaishnavi fractures hand`,
+    image_courtesy: `Photo: Action Sports Photography / Unsplash (Unsplash License)`,
+    image_photographer: `Action Sports Photography / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Left-arm spinner Vaishnavi Sharma fractured a bone in her right hand during the first T20 between India A and England A in Pune`,
+    content: `Left-arm spinner Vaishnavi Sharma fractured a bone in her right hand during the first T20 between India A and England A in Pune
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565906.html?ex_cid=OTC-RSS)`,
+    title_en: `Rawat included for ODIs in South Africa after Vaishnavi fractures hand`,
+    summary_en: `Left-arm spinner Vaishnavi Sharma fractured a bone in her right hand during the first T20 between India A and England A in Pune`,
+    content_en: `Left-arm spinner Vaishnavi Sharma fractured a bone in her right hand during the first T20 between India A and England A in Pune
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565906.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-india-vs-england-2026`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-07 09:51:46 IST`,
+    detected_at: `2026-12-07T04:21:45Z`,
+    verified_at: `2026-12-07T04:21:46Z`,
+    approved_at: `2026-12-07T04:21:46Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Rawat included for ODIs in South Africa after Vaishnavi fractures hand.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+  {
+    id: 754,
+    title: `Malajczuk spins Western Australia to victory on first-class debut`,
+    slug: `malajczuk-spins-western-australia-to-victory-on-first-class-debut-2026`,
+    original_title: `Malajczuk spins Western Australia to victory on first-class debut`,
+    category: `cricket`,
+    topic: `cricket`,
+    language: `en`,
+    fomo_badge: `Cricket Wire`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:46Z`,
+    updated_at: `2026-12-07T04:21:46Z`,
+    source_name: `ESPNcricinfo Wire`,
+    source_url: `https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS`,
+    source_courtesy: `Source: ESPNcricinfo Wire`,
+    image_url: `https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Malajczuk spins Western Australia to victory on first-class debut`,
+    image_courtesy: `Photo: Athletics & Cricket Media Desk (Unsplash License)`,
+    image_photographer: `Athletics & Cricket Media Desk`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Report — Attributed to Primary Source`,
+    tags: `Cricket, Sports, Match Report`,
+    summary: `Kieran Elliott also completed an outstanding all-round performance with nine wickets in the match alongside vital runs`,
+    content: `Kieran Elliott also completed an outstanding all-round performance with nine wickets in the match alongside vital runs
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS)`,
+    title_en: `Malajczuk spins Western Australia to victory on first-class debut`,
+    summary_en: `Kieran Elliott also completed an outstanding all-round performance with nine wickets in the match alongside vital runs`,
+    content_en: `Kieran Elliott also completed an outstanding all-round performance with nine wickets in the match alongside vital runs
+
+---
+
+**Original Source:** [ESPNcricinfo Wire](https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS)`,
+    author_name: `ZestFeedX Cricket Desk`,
+    author_bio: `Cricket wire dispatches attributed to primary sports sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    is_live_cricket: true,
+    match_id: `match-dispatch-754`,
+    live_score: `Score Under Official Verification`,
+    match_status: `Active Match Progress`,
+    score_verified_at: `2026-12-07 09:51:46 IST`,
+    detected_at: `2026-12-07T04:21:45Z`,
+    verified_at: `2026-12-07T04:21:46Z`,
+    approved_at: `2026-12-07T04:21:46Z`,
+    why_it_matters_today: `Tournament and championship standings impact regarding Malajczuk spins Western Australia to victory on first-class debut.`,
+    who_is_affected: `Cricket fans, fantasy sport participants, selectors, and sports analysts worldwide.`,
+  },
+{
+    id: 738,
+    title: `ICMR reviews malaria control measures in East Singhbhum`,
+    slug: `icmr-reviews-malaria-control-measures-in-east-singhbhum-2026`,
+    original_title: `ICMR reviews malaria control measures in East Singhbhum`,
+    category: `health`,
+    topic: `seasonal-illnesses`,
+    language: `en`,
+    fomo_badge: `Health Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:20:40Z`,
+    updated_at: `2026-12-07T04:20:40Z`,
+    source_name: `Indian Council of Medical Research (ICMR)`,
+    source_url: `https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms`,
+    source_courtesy: `Source: Indian Council of Medical Research (ICMR)`,
+    image_url: `https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `ICMR reviews malaria control measures in East Singhbhum`,
+    image_courtesy: `Image: Ella Olsson / Unsplash (Unsplash License)`,
+    image_photographer: `Ella Olsson / Unsplash`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by D`,
+    content: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by Dr Vineet Kumar, consultant with ICMR’s National Vector Borne Disease Control Programme, the team visited Chardih village, where two children reportedly died of cerebral malaria in Nov.
+
+The experts met the bereaved parents and collected details on the circumstances that led to the deaths of Govind Sardar (5) and Priya Sardar (10), both Chardih residents, who allegedly died on Nov 29.The team, which included an entomologist and a laboratory technician, reviewed malaria control measures being implemented by the district health department and examined treatment protocols for patients diagnosed with the disease.
+
+It visited homes of villagers diagnosed with cerebral malaria and asked about medicines prescribed and supplied by district health authorities, officials accompanying the team said.At Potka Community Health Centre (CHC), the experts inspected stocks of anti-malarial drugs and questioned local health officials on standard operating procedures followed after patients test positive for malaria.
+
+They also interacted with Sahiyas (community health workers) to assess their responsibilities and role in containing transmission.The ICMR members examined sanitation and cleanliness in affected villages and reviewed awareness campaigns meant to educate residents on malaria prevention.
+
+State health department programme officer Dr Ranjit Prasad and malaria inspector-cum-state consultant Anil Prasad Singh accompanied the team during the field visit.Civil surgeon Dr Sahir Pall said, “The ICMR team would meet him on Saturday to discuss its observations in detail and work out an effective roadmap for controlling malaria in the district.”The visit comes as East Singhbhum district recorded more than 6,500 vector-borne disease cases between January and October this year, with seven deaths reported during the same period.Stay updated with the latest Ranchi news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms)`,
+    title_en: `ICMR reviews malaria control measures in East Singhbhum`,
+    summary_en: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by D`,
+    content_en: `Jamshedpur: A seven-member team of Indian Council of Medical Research (ICMR) visited malaria-affected villages in Potka block on Friday to investigate the recurrence of cerebral malaria in the area for the second time in six months.Led by Dr Vineet Kumar, consultant with ICMR’s National Vector Borne Disease Control Programme, the team visited Chardih village, where two children reportedly died of cerebral malaria in Nov.
+
+The experts met the bereaved parents and collected details on the circumstances that led to the deaths of Govind Sardar (5) and Priya Sardar (10), both Chardih residents, who allegedly died on Nov 29.The team, which included an entomologist and a laboratory technician, reviewed malaria control measures being implemented by the district health department and examined treatment protocols for patients diagnosed with the disease.
+
+It visited homes of villagers diagnosed with cerebral malaria and asked about medicines prescribed and supplied by district health authorities, officials accompanying the team said.At Potka Community Health Centre (CHC), the experts inspected stocks of anti-malarial drugs and questioned local health officials on standard operating procedures followed after patients test positive for malaria.
+
+They also interacted with Sahiyas (community health workers) to assess their responsibilities and role in containing transmission.The ICMR members examined sanitation and cleanliness in affected villages and reviewed awareness campaigns meant to educate residents on malaria prevention.
+
+State health department programme officer Dr Ranjit Prasad and malaria inspector-cum-state consultant Anil Prasad Singh accompanied the team during the field visit.Civil surgeon Dr Sahir Pall said, “The ICMR team would meet him on Saturday to discuss its observations in detail and work out an effective roadmap for controlling malaria in the district.”The visit comes as East Singhbhum district recorded more than 6,500 vector-borne disease cases between January and October this year, with seven deaths reported during the same period.Stay updated with the latest Ranchi news.
+
+Download the TOI App.
+
+---
+
+**Original Source:** [Indian Council of Medical Research (ICMR)](https://timesofindia.indiatimes.com/city/ranchi/icmr-reviews-malaria-control-measures-in-east-singhbhum/articleshow/136459375.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Indian Council of Medical Research (ICMR).`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ICMR reviews malaria control measures in East Singhbhum.`,
+    primary_source: `Indian Council of Medical Research (ICMR)`,
+  },
+  {
+    id: 739,
+    title: `दिल्ली में इस साल अब तक डेंगू से एक भी मौत नहीं, पहली बार हुआ ऐसा, जानें कैसे लगी लगाम - AajTak`,
+    slug: `health-breaking-report-41953-739-2026`,
+    original_title: `दिल्ली में इस साल अब तक डेंगू से एक भी मौत नहीं, पहली बार हुआ ऐसा, जानें कैसे लगी लगाम - AajTak`,
+    category: `health`,
+    topic: `public-health`,
+    language: `hi`,
+    fomo_badge: `स्वास्थ्य वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:20:47Z`,
+    updated_at: `2026-12-07T04:20:47Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/health/story/delhi-zero-dengue-deaths-2026-november-successful-prevention-treatment-tvisa-dskc-2714220-2026-12-06`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b12b2c3ec166-dengue-caes-in-delhi-043201894.jpg`,
+    image_alt: `दिल्ली में इस साल अब तक डेंगू से एक भी मौत नहीं, पहली बार हुआ ऐसा, जानें कैसे लगी लगाम - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Health, News, India`,
+    summary: `दिल्ली में इस साल अब तक डेंगू से एक भी मौत दर्ज नहीं हुई है. दिल्ली नगर निगम के जनस्वास्थ्य विभाग से मिली जानकारी के मुताबिक, 2026 में नवंबर के महीने के अंत तक डेंगू से मौत का आंकड़ा शून्य है. Aajtak.in से बातचीत में स्वास्थ्य विभाग के अधिक`,
+    content: `दिल्ली में इस साल अब तक डेंगू से एक भी मौत दर्ज नहीं हुई है. दिल्ली नगर निगम के जनस्वास्थ्य विभाग से मिली जानकारी के मुताबिक, 2026 में नवंबर के महीने के अंत तक डेंगू से मौत का आंकड़ा शून्य है. Aajtak.in से बातचीत में स्वास्थ्य विभाग के अधिकारियों ने बताया कि पिछले सालों की तुलना में इस साल केस भी काफी कम आए हैं.
+
+बीते कई सालों में ऐसा पहली बार है जब जनवरी से लेकर नवंबर महीने के अंत तक इस बीमारी से किसी मरीज की जान नहीं गईहै. एक्सपर्ट्स का कहना है कि डेंगू जैसी बीमारी में एक भी मौत न होना एक बड़ी उपलब्धि है. और पढ़ेंएमसीडी के मुताबिक, डेंगू से होने वाली मौतों की पुष्टि के लिए दिल्ली सरकार के साथ मिलकर डेंगू डेथ रिव्यू कमेटी बनाई गई है.
+
+साल 2026 में कमेटी की दो बैठकें हो चुकी हैं और इनमें डेंगू से किसी मौत की पुष्टि नहीं हुई है. जनवरी 2027 में भी बैठक होगी और उसमें इस साल के अंतिम आंकड़ों को शामिल किया जाएगा. कैसे लगी डेंगू पर लगाम MCD के जनस्वास्थ्य विभाग के एक अधिकारी ने बताया कि डेंगू के मामलों में कमी लाने के लिए मच्छरों के पनपने की जगहों को खत्म करने पर विशेष ध्यान दिया गया.
+
+इसके लिए बीट वाइज एंटी लार्वा और डोमेस्टिक ब्रीडिंग चेकिंग अभियान चलाया गया. डोमेस्टिक ब्रीडिंग चेकिंग का मतलब ये है कि घरों और आसपास ऐसी जगहों की जांच की गई जहां पानी जमा होने से मच्छरों का लार्वा पनप सकता है. जांच के दौरान जहां ब्रीडिंग का रिस्क था वहां छिड़काव किया गया. Advertisement        इसके अलावा, दिल्ली में हर दिन डेंगू की रोकथाम और लोगों को जागरूक करने के लिए अभियान चलाए गए.
+
+दिल्ली नगर निगम की एंटोमोलॉजी टीम ने मच्छरों को ब्रीडिंग को रोकने के लिए विशेष सर्विलांस कार्यक्रम बनाया गया. डेंगू की रोकथाम के लिए दिल्ली विश्वविद्यालय के सहयोग से भी जागरूकता अभियान चलाया गया. बड़े स्तर पर की गई जागरूकता से लोग डेंगू को लेकर सावधान रहे और जरूरी बचाव भी किया. यह भी पढ़ें: Healthwealth summit: डेंगू में बुखार उतरते ही क्यों बढ़ जाता है खतरा?
+
+डॉक्टरों ने बताया बचाव और इलाज का सही तरीकाअस्पतालों में जांच से लेकर इलाज तक व्यवस्था बेहतर की गईडेंगू के मरीजों की समय पर पहचान और बेहतर इलाज के लिए अस्पतालों में भी व्यवस्थाएं की जाती हैं. बुखार के मरीजों की जांच के लिए फीवर क्लिनिक, NS1 एंटीजन टेस्ट, CBC और प्लेटलेट काउंट की सुविधा उपलब्ध कराई गई.
+
+संदिग्ध और पॉजिटिव मरीजों की जानकारी संबंधित स्वास्थ्य विभाग को भेजी जाती है, इससे प्रभावित इलाकों में रोकथाम के कदम उठाए जा सकें.अस्पतालों में डेंगू मरीजों के लिए अलग वार्ड और बेड आरक्षित रखे जाते हैं. मरीजों की जरूरत के मुताबिक प्लेटलेट्स, ब्लड और IV फ्लूइड्स की व्यवस्था भी रहती है.
+
+गंभीर मरीजों के लिए ICU और जरूरत पड़ने पर दूसरे अस्पताल में रेफर करने की व्यवस्था भी रखी जाती है. डॉक्टरों और नर्सिंग स्टाफ को डेंगू के चेतावनी संकेतों और मरीजों के फ्लूइड मैनेजमेंट को लेकर ट्रेनिंग भी दी गई. Advertisement        यह भी पढ़ें: भारत में पहली बार डेंगू वैक्सीन से टीकाकरण शुरू, दो डोज से 80% सुरक्षा का दावा; 4 साल के आंकड़ों में क्या आया सामने?दिल्ली नगर निगम के जनस्वास्थ्य विभाग की ओर से उपलब्ध कराए गए आंकड़ों के मुताबिक, 2023 में डेंगू के 7,493 मामले आए थे और 19 लोगों की मौत हुई थी.
+
+2024 में 5,382 मामले और 11 मौतें दर्ज हुईं. वहीं, 2025 में 1,356 मरीज मिले और 4 लोगों की जान गई. इस साल 28 नवंबर तक 1,282 मामले सामने आए हैं, लेकिन अब तक डेंगू से किसी मौत की पुष्टि नहीं हुई है.क्या हल्का स्ट्रेन होने की वजह से नहीं हुई कोई मौत?दिल्ली के लेडी हार्डिंग मेडिकल कॉलेज में मेडिसिन डिपार्टमेंट में प्रोफेसर ऑफ एक्सीलेंस डॉ.एल.
+
+एच घोटेकर ने इस बारे में बताया है. वह कहते हैं कि ये साल का आखिरी महीना चल रहा है. इस सीजन में दिल्ली में डेंगू से एक भी मौत नहीं होना बड़ी उपलब्धि है.डॉ घोटेकर कहते हैं कि ऐसा नहीं है कि इस बार डेंगू का कोई हल्का स्ट्रेन आया था. दरअसल, डेंगू के ज्यादातर मामले हल्के होते हैं, जिन मरीजों में बीमारी गंभीर होती है, उनमें देरी से इलाज शुरू होना या समय पर अस्पताल नहीं पहुंचना मौत की एक वजह होती है.
+
+सरकार और स्वास्थ्य विभाग की ओर से किए गए प्रयासों से मरीजों की समय पर पहचान और इलाज संभव हो सका है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/health/story/delhi-zero-dengue-deaths-2026-november-successful-prevention-treatment-tvisa-dskc-2714220-2026-12-06)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `दिल्ली में इस साल अब तक डेंगू से एक भी मौत नहीं, पहली बार हुआ ऐसा, जानें कैसे लगी लगाम - AajTak`,
+    summary_hi: `दिल्ली में इस साल अब तक डेंगू से एक भी मौत दर्ज नहीं हुई है. दिल्ली नगर निगम के जनस्वास्थ्य विभाग से मिली जानकारी के मुताबिक, 2026 में नवंबर के महीने के अंत तक डेंगू से मौत का आंकड़ा शून्य है. Aajtak.in से बातचीत में स्वास्थ्य विभाग के अधिक`,
+    content_hi: `दिल्ली में इस साल अब तक डेंगू से एक भी मौत दर्ज नहीं हुई है. दिल्ली नगर निगम के जनस्वास्थ्य विभाग से मिली जानकारी के मुताबिक, 2026 में नवंबर के महीने के अंत तक डेंगू से मौत का आंकड़ा शून्य है. Aajtak.in से बातचीत में स्वास्थ्य विभाग के अधिकारियों ने बताया कि पिछले सालों की तुलना में इस साल केस भी काफी कम आए हैं.
+
+बीते कई सालों में ऐसा पहली बार है जब जनवरी से लेकर नवंबर महीने के अंत तक इस बीमारी से किसी मरीज की जान नहीं गईहै. एक्सपर्ट्स का कहना है कि डेंगू जैसी बीमारी में एक भी मौत न होना एक बड़ी उपलब्धि है. और पढ़ेंएमसीडी के मुताबिक, डेंगू से होने वाली मौतों की पुष्टि के लिए दिल्ली सरकार के साथ मिलकर डेंगू डेथ रिव्यू कमेटी बनाई गई है.
+
+साल 2026 में कमेटी की दो बैठकें हो चुकी हैं और इनमें डेंगू से किसी मौत की पुष्टि नहीं हुई है. जनवरी 2027 में भी बैठक होगी और उसमें इस साल के अंतिम आंकड़ों को शामिल किया जाएगा. कैसे लगी डेंगू पर लगाम MCD के जनस्वास्थ्य विभाग के एक अधिकारी ने बताया कि डेंगू के मामलों में कमी लाने के लिए मच्छरों के पनपने की जगहों को खत्म करने पर विशेष ध्यान दिया गया.
+
+इसके लिए बीट वाइज एंटी लार्वा और डोमेस्टिक ब्रीडिंग चेकिंग अभियान चलाया गया. डोमेस्टिक ब्रीडिंग चेकिंग का मतलब ये है कि घरों और आसपास ऐसी जगहों की जांच की गई जहां पानी जमा होने से मच्छरों का लार्वा पनप सकता है. जांच के दौरान जहां ब्रीडिंग का रिस्क था वहां छिड़काव किया गया. Advertisement        इसके अलावा, दिल्ली में हर दिन डेंगू की रोकथाम और लोगों को जागरूक करने के लिए अभियान चलाए गए.
+
+दिल्ली नगर निगम की एंटोमोलॉजी टीम ने मच्छरों को ब्रीडिंग को रोकने के लिए विशेष सर्विलांस कार्यक्रम बनाया गया. डेंगू की रोकथाम के लिए दिल्ली विश्वविद्यालय के सहयोग से भी जागरूकता अभियान चलाया गया. बड़े स्तर पर की गई जागरूकता से लोग डेंगू को लेकर सावधान रहे और जरूरी बचाव भी किया. यह भी पढ़ें: Healthwealth summit: डेंगू में बुखार उतरते ही क्यों बढ़ जाता है खतरा?
+
+डॉक्टरों ने बताया बचाव और इलाज का सही तरीकाअस्पतालों में जांच से लेकर इलाज तक व्यवस्था बेहतर की गईडेंगू के मरीजों की समय पर पहचान और बेहतर इलाज के लिए अस्पतालों में भी व्यवस्थाएं की जाती हैं. बुखार के मरीजों की जांच के लिए फीवर क्लिनिक, NS1 एंटीजन टेस्ट, CBC और प्लेटलेट काउंट की सुविधा उपलब्ध कराई गई.
+
+संदिग्ध और पॉजिटिव मरीजों की जानकारी संबंधित स्वास्थ्य विभाग को भेजी जाती है, इससे प्रभावित इलाकों में रोकथाम के कदम उठाए जा सकें.अस्पतालों में डेंगू मरीजों के लिए अलग वार्ड और बेड आरक्षित रखे जाते हैं. मरीजों की जरूरत के मुताबिक प्लेटलेट्स, ब्लड और IV फ्लूइड्स की व्यवस्था भी रहती है.
+
+गंभीर मरीजों के लिए ICU और जरूरत पड़ने पर दूसरे अस्पताल में रेफर करने की व्यवस्था भी रखी जाती है. डॉक्टरों और नर्सिंग स्टाफ को डेंगू के चेतावनी संकेतों और मरीजों के फ्लूइड मैनेजमेंट को लेकर ट्रेनिंग भी दी गई. Advertisement        यह भी पढ़ें: भारत में पहली बार डेंगू वैक्सीन से टीकाकरण शुरू, दो डोज से 80% सुरक्षा का दावा; 4 साल के आंकड़ों में क्या आया सामने?दिल्ली नगर निगम के जनस्वास्थ्य विभाग की ओर से उपलब्ध कराए गए आंकड़ों के मुताबिक, 2023 में डेंगू के 7,493 मामले आए थे और 19 लोगों की मौत हुई थी.
+
+2024 में 5,382 मामले और 11 मौतें दर्ज हुईं. वहीं, 2025 में 1,356 मरीज मिले और 4 लोगों की जान गई. इस साल 28 नवंबर तक 1,282 मामले सामने आए हैं, लेकिन अब तक डेंगू से किसी मौत की पुष्टि नहीं हुई है.क्या हल्का स्ट्रेन होने की वजह से नहीं हुई कोई मौत?दिल्ली के लेडी हार्डिंग मेडिकल कॉलेज में मेडिसिन डिपार्टमेंट में प्रोफेसर ऑफ एक्सीलेंस डॉ.एल.
+
+एच घोटेकर ने इस बारे में बताया है. वह कहते हैं कि ये साल का आखिरी महीना चल रहा है. इस सीजन में दिल्ली में डेंगू से एक भी मौत नहीं होना बड़ी उपलब्धि है.डॉ घोटेकर कहते हैं कि ऐसा नहीं है कि इस बार डेंगू का कोई हल्का स्ट्रेन आया था. दरअसल, डेंगू के ज्यादातर मामले हल्के होते हैं, जिन मरीजों में बीमारी गंभीर होती है, उनमें देरी से इलाज शुरू होना या समय पर अस्पताल नहीं पहुंचना मौत की एक वजह होती है.
+
+सरकार और स्वास्थ्य विभाग की ओर से किए गए प्रयासों से मरीजों की समय पर पहचान और इलाज संभव हो सका है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/health/story/delhi-zero-dengue-deaths-2026-november-successful-prevention-treatment-tvisa-dskc-2714220-2026-12-06)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Health श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक दिल्ली में इस साल अब तक डेंगू से एक भी मौत नहीं, पहली बार हुआ ऐसा, जानें कैसे लगी लगाम - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 740,
+    title: `Pakistan says huge car bomb used in mine attack, blames India - Al Jazeera`,
+    slug: `pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india-al-jazeer-2026`,
+    original_title: `Pakistan says huge car bomb used in mine attack, blames India - Al Jazeera`,
+    category: `politics`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:20:49Z`,
+    updated_at: `2026-12-07T04:20:49Z`,
+    source_name: `Al Jazeera`,
+    source_url: `https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india`,
+    source_courtesy: `Source: Al Jazeera`,
+    image_url: `/images/articles/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india-al-jazeer-2026.webp`,
+    image_alt: `Pakistan says huge car bomb used in mine attack, blames India - Al Jazeera`,
+    image_courtesy: `Image: Al Jazeera (External Source Attribution)`,
+    image_photographer: `Al Jazeera`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `Pakistani interior minister accuses India’s intelligence agency of orchestrating the deadly assault.`,
+    content: `Pakistani interior minister accuses India’s intelligence agency of orchestrating the deadly assault.
+
+A Pakistani minister has said armed fighters who attacked a copper-gold mine site in southwestern Balochistan province set off a car bomb, accusing India’s spy agency of orchestrating the deadly assault.
+
+Pakistan’s Interior Minister Mohsin Naqvi said at a news conference on Sunday that the attack began on Saturday when a vehicle packed with 2,000kg of explosives blew up near the mining camp and that fighters drove into the compound in a second vehicle.
+
+Seven civilians, four Pakistanis and three foreigners, and a soldier were killed when separatist fighters attacked the site early on Saturday morning.
+
+Pakistan has identified the three foreigners who died as an Australian and two South Africans, and said the military killed all seven attackers.
+
+Naqvi said that 23 workers were taken hostage and that most of them were freed by security ‌forces. “Nineteen were rescued while militants killed four, including three foreigners on the first night of the incident,” he said.
+
+More than 1,300 Pakistanis and nearly 350 foreigners were in the camp of the Reko Diq project at the time, Balochistan Chief Minister Sarfraz Bugti told reporters at the news conference.
+
+The separatist Balochistan Liberation Front (BLF) claimed responsibility for the attack.
+
+Armed groups in mineral-rich Balochistan accuse the central government of exploiting the area’s resources.
+
+Naqvi, however, said on Sunday that India’s intelligence agency, known as the Research and Analysis Wing (RAW), was behind the attack and that Pakistan had evidence to support the claim.
+
+He alleged that a RAW representative met in Afghanistan’s Kandahar province in August with Pakistani armed group commander Hafiz Gul Bahadur and Balochistan Liberation Army (BLA) commander Bashir Zeb.
+
+The Pakistani government has alleged that both the BLF and the BLA ‌are acting as proxies for India.
+
+India’s Ministry of External Affairs dismissed Pakistan’s allegations as “baseless” and urged Islamabad to address its own problems and stop blaming others.
+
+Afghanistan’s Ministry of Foreign Affairs also rejected claims by Pakistani authorities that the perpetrators of the attack were trained and equipped in Afghanistan.
+
+Afghanistan “will never allow its territory to be used against other countries”, the ministry said.
+
+The Reko Diq project, which holds one of the world’s largest undeveloped copper and gold deposits, is operated by Canada’s Barrick Mining.
+
+A Barrick technical report on the project published in February 2025 listed “direct violent attack by a hostile force” among the risks to the site and said its security plans would cover kidnap and ransom.
+
+Even after mitigation measures, though, the report rated the risk of “terrorism” or other attacks as “high”.
+
+After Saturday’s attack, Barrick said it was suspending all operations at the site and gave no timeline for resuming work.
+
+The Canada-based company also said four of its employees and four contractors were killed and their families had been notified.
+
+Islamabad sees the project as a major source of future export earnings.
+
+Three weeks ago, Pakistan’s military and civilian leaders promised mining investors in Islamabad that their projects would be protected.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india)`,
+    title_en: `Pakistan says huge car bomb used in mine attack, blames India - Al Jazeera`,
+    summary_en: `Pakistani interior minister accuses India’s intelligence agency of orchestrating the deadly assault.`,
+    content_en: `Pakistani interior minister accuses India’s intelligence agency of orchestrating the deadly assault.
+
+A Pakistani minister has said armed fighters who attacked a copper-gold mine site in southwestern Balochistan province set off a car bomb, accusing India’s spy agency of orchestrating the deadly assault.
+
+Pakistan’s Interior Minister Mohsin Naqvi said at a news conference on Sunday that the attack began on Saturday when a vehicle packed with 2,000kg of explosives blew up near the mining camp and that fighters drove into the compound in a second vehicle.
+
+Seven civilians, four Pakistanis and three foreigners, and a soldier were killed when separatist fighters attacked the site early on Saturday morning.
+
+Pakistan has identified the three foreigners who died as an Australian and two South Africans, and said the military killed all seven attackers.
+
+Naqvi said that 23 workers were taken hostage and that most of them were freed by security ‌forces. “Nineteen were rescued while militants killed four, including three foreigners on the first night of the incident,” he said.
+
+More than 1,300 Pakistanis and nearly 350 foreigners were in the camp of the Reko Diq project at the time, Balochistan Chief Minister Sarfraz Bugti told reporters at the news conference.
+
+The separatist Balochistan Liberation Front (BLF) claimed responsibility for the attack.
+
+Armed groups in mineral-rich Balochistan accuse the central government of exploiting the area’s resources.
+
+Naqvi, however, said on Sunday that India’s intelligence agency, known as the Research and Analysis Wing (RAW), was behind the attack and that Pakistan had evidence to support the claim.
+
+He alleged that a RAW representative met in Afghanistan’s Kandahar province in August with Pakistani armed group commander Hafiz Gul Bahadur and Balochistan Liberation Army (BLA) commander Bashir Zeb.
+
+The Pakistani government has alleged that both the BLF and the BLA ‌are acting as proxies for India.
+
+India’s Ministry of External Affairs dismissed Pakistan’s allegations as “baseless” and urged Islamabad to address its own problems and stop blaming others.
+
+Afghanistan’s Ministry of Foreign Affairs also rejected claims by Pakistani authorities that the perpetrators of the attack were trained and equipped in Afghanistan.
+
+Afghanistan “will never allow its territory to be used against other countries”, the ministry said.
+
+The Reko Diq project, which holds one of the world’s largest undeveloped copper and gold deposits, is operated by Canada’s Barrick Mining.
+
+A Barrick technical report on the project published in February 2025 listed “direct violent attack by a hostile force” among the risks to the site and said its security plans would cover kidnap and ransom.
+
+Even after mitigation measures, though, the report rated the risk of “terrorism” or other attacks as “high”.
+
+After Saturday’s attack, Barrick said it was suspending all operations at the site and gave no timeline for resuming work.
+
+The Canada-based company also said four of its employees and four contractors were killed and their families had been notified.
+
+Islamabad sees the project as a major source of future export earnings.
+
+Three weeks ago, Pakistan’s military and civilian leaders promised mining investors in Islamabad that their projects would be protected.
+
+---
+
+**Original Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Al Jazeera.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Pakistan says huge car bomb used in mine attack, blames India - Al Jazeera.`,
+    primary_source: `Al Jazeera`,
+  },
+  {
+    id: 741,
+    title: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    slug: `politics-breaking-report-44351-741-2026`,
+    original_title: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    category: `politics`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `4 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:20:51Z`,
+    updated_at: `2026-12-07T04:20:51Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/c8qlqgq010vqo`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/politics-breaking-report-44351-741-2026.jpg`,
+    image_alt: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Politics, News, India`,
+    summary: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.`,
+    content: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.
+
+रविवार को धार्मिक सद्भावना जन गठबंधन की ओर से तिरुपरनकुंद्रम प्रधानमंत्री मोदी के ख़िलाफ़ प्रदर्शन किया गया.
+
+प्रदर्शनकारियों का कहना है कि 6 दिसंबर को बाबरी मस्जिद गिराने की बरसी है, ऐसे में प्रधानमंत्री मोदी का तिरुपरनकुंद्रम आना निंदनीय है.
+
+उन्होंने यह भी कहा कि तिरुपरनकुंद्रम में दीप जलाने से जुड़े मामले की सुनवाई सुप्रीम कोर्ट में लंबित है, ऐसे में प्रधानमंत्री का यहां आना उचित नहीं है.
+
+मदुरै धार्मिक सद्भावना जन गठबंधन के संयोजक एम.टी. पांडियन ने बीबीसी तमिल से कहा कि तिरुपरनकुंद्रम विवाद के बाद मदुरै में तनावपूर्ण स्थिति बनी हुई है, ऐसे में प्रधानमंत्री का दौरे को मंजूर नहीं किया जा सकता.
+
+प्रदर्शन स्थल पर पुलिसकर्मियों को सुरक्षा व्यवस्था में तैनात किया गया है. पीएम के दौर के ख़िलाफ़ इस प्रदर्शन में डीएमके से निष्कासित पूर्व मंत्री मनो थंगराज भी शामिल हुए.
+
+पीपुल्स लिबरेशन फ़्रंट समेत कई संगठनों के लोग भी प्रदर्शन में शामिल हुए.
+
+### सांप्रदायिक ध्रुवीकरण बढ़ाने का आरोप
+
+इस प्रदर्शन में शामिल एआईएडीएमके से जुड़े वकील पसुम्पोन पांडियन ने बीबीसी तमिल से कहा कि भारत का प्रधानमंत्री किसी एक समुदाय या धर्म का नेता नहीं होना चाहिए, बल्कि पूरे देश के लोगों का प्रधानमंत्री होना चाहिए.
+
+उन्होंने कहा कि प्रधानमंत्री को भारतीय संविधान का सम्मान करना चाहिए. तिरुपरनकुंद्रम से जुड़ा मामला सुप्रीम कोर्ट में लंबित होने के दौरान उनका यहां आना सही नहीं है.
+
+मनो थंगराज ने बीबीसी तमिल से बातचीत में कहा कि उन्हें डीएमके से निष्कासित किया गया है, लेकिन वैचारिक रूप से वह अब भी द्रविड़ आंदोलन से जुड़े हुए हैं.
+
+उन्होंने कहा कि इस विचारधारा के आधार पर वह उन गतिविधियों का विरोध करते रहेंगे, जो उन्हें गलत लगती हैं.
+
+प्रदर्शन में शामिल सभी लोगों को पुलिस ने पहले गिरफ़्तार किया और फिर बसों में बिठाकर वहां से ले गई.
+
+कुछ लोगों का कहना है कि प्रधानमंत्री यहां आकर तमिलनाडु में सांप्रदायिक ध्रुवीकरण को बढ़ावा देने की कोशिश कर रहे हैं.
+
+प्रधानमंत्री मोदी के तिरुपरनकुंद्रम दौरे का विरोध करते हुए मंत्री वन्नी अरसु ने सोशल मीडिया प्लेटफॉर्म एक्स पर लिखा, "उत्तर में राम और दक्षिण में मुरुगन के नाम पर धार्मिक कट्टरता की राजनीति कर लोगों को बांटने वाले मोदी को वापस लौट जाना चाहिए."
+
+उन्होंने आगे लिखा, "संविधान को कमजोर करने और वंचितों और अल्पसंख्यकों के अधिकार छीनने वाले परिसीमन कानून को पारित करने वाले मोदी को वापस लौट जाना चाहिए."
+
+तमिलनाडु बीजेपी अध्यक्ष नैनार नागेंद्रन ने कहा, "प्रधानमंत्री मोदी केवल मुरुगन की पूजा करने के लिए आ रहे हैं. इसमें कोई राजनीति नहीं है. कुछ विपक्षी दलों ने इसे राजनीतिक दौरा बताया, लेकिन यह सच नहीं है. तिरुपति में पूजा करने के बाद वह यहां आकर मुरुगन की पूजा करेंगे, जनसभा में शामिल होंगे और फिर दिल्ली लौट जाएंगे."
+
+### 'तमिलनाडु के सतर्क होने का समय आ गया है'
+
+सुप्रीम कोर्ट के आदेश के मुताबिक़ 27 नवंबर को तमिलनाडु के मदुरै स्थित तिरुपरनकुंद्रम पहाड़ी पर शनिवार शाम कार्तिगई दीपम प्रज्ज्वलित किया गया था.
+
+तमिलनाडु के मदुरै में स्थित तिरुपरनकुंद्रम पहाड़ी हिन्दुओं और मुसलमानों, दोनों के लिए धार्मिक महत्व रखती है. पहाड़ी पर एक ओर प्रसिद्ध तिरुपरनकुंद्रम सुब्रमण्य स्वामी मंदिर है, जो भगवान मुरुगन के छह प्रमुख तीर्थस्थलों (आरुपडई वीडु) में से एक माना जाता है.
+
+वहीं पहाड़ी पर सिकंदर दरगाह भी स्थित है, जहां मुस्लिम समुदाय के लोग जाते हैं.
+
+पिछले साल मद्रास हाई कोर्ट ने इसी मामले में आदेश दिया था, लेकिन तमिलनाडु सरकार ने उसे लागू नहीं किया था.
+
+इस काम को सुनिश्चित करने के लिए सुप्रीम कोर्ट ने रिटायर्ड जजों को रिसीवर नियुक्त करते हुए तिरुपरनकुंद्रम मंदिर के ट्रस्टियों के बोर्ड को निलंबित कर दिया था.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+सुप्रीम कोर्ट ने कार्तिगई दीपम दिवस (24 नवंबर) पर तिरुपरनकुंद्रम पहाड़ी की चोटी पर स्थित पत्थर के स्तंभ पर एक बार दीपक जलाने की अनुमति दी थी, लेकिन उस दिन भी हमेशा की तरह उचिपिल्लैयार मंदिर के पास स्थित दीपम मंडपम में ही दीपक जलाया गया.
+
+हालांकि, इस बार सरकार के लिए सुप्रीम कोर्ट के आदेश को लागू करने से बचना मुश्किल हो गया था.
+
+कोर्ट ने चेतावनी दी थी कि आदेश का पालन नहीं करने पर गंभीर नतीजे भुगतने पड़ सकते हैं.
+
+अदालत के इस आदेश के बाद अदालत की ही निगरानी में कार्तिगाई दीप जलाया गया.
+
+प्रधानमंत्री मोदी की यात्रा का विरोध करने वालों का कहना है कि तमिलनाडु में इसके ज़रिये 'धार्मिक ध्रुवीकरण की कोशिश' हो रही है.
+
+सीपीएम के तमिलनाडु सचिव पी षणमुगम ने उनकी यात्रा का विरोध करते हुए एक्स पर लिखा, "अगर प्रधानमंत्री 6 दिसंबर को, जिस दिन अयोध्या में बाबरी मस्जिद को गिराया गया था, तिरुपरनकुंद्रम आ रहे हैं, तो यह मान लेना चाहिए कि वे किसी उद्देश्य से आ रहे हैं."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c8qlqgq010vqo)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी`,
+    summary_hi: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.`,
+    content_hi: `प्रधानमंत्री नरेंद्र मोदी के तमिलनाडु में तिरुपरनकुंद्रम दौरे का कुछ संगठनों ने विरोध शुरू कर दिया है.
+
+रविवार को धार्मिक सद्भावना जन गठबंधन की ओर से तिरुपरनकुंद्रम प्रधानमंत्री मोदी के ख़िलाफ़ प्रदर्शन किया गया.
+
+प्रदर्शनकारियों का कहना है कि 6 दिसंबर को बाबरी मस्जिद गिराने की बरसी है, ऐसे में प्रधानमंत्री मोदी का तिरुपरनकुंद्रम आना निंदनीय है.
+
+उन्होंने यह भी कहा कि तिरुपरनकुंद्रम में दीप जलाने से जुड़े मामले की सुनवाई सुप्रीम कोर्ट में लंबित है, ऐसे में प्रधानमंत्री का यहां आना उचित नहीं है.
+
+मदुरै धार्मिक सद्भावना जन गठबंधन के संयोजक एम.टी. पांडियन ने बीबीसी तमिल से कहा कि तिरुपरनकुंद्रम विवाद के बाद मदुरै में तनावपूर्ण स्थिति बनी हुई है, ऐसे में प्रधानमंत्री का दौरे को मंजूर नहीं किया जा सकता.
+
+प्रदर्शन स्थल पर पुलिसकर्मियों को सुरक्षा व्यवस्था में तैनात किया गया है. पीएम के दौर के ख़िलाफ़ इस प्रदर्शन में डीएमके से निष्कासित पूर्व मंत्री मनो थंगराज भी शामिल हुए.
+
+पीपुल्स लिबरेशन फ़्रंट समेत कई संगठनों के लोग भी प्रदर्शन में शामिल हुए.
+
+### सांप्रदायिक ध्रुवीकरण बढ़ाने का आरोप
+
+इस प्रदर्शन में शामिल एआईएडीएमके से जुड़े वकील पसुम्पोन पांडियन ने बीबीसी तमिल से कहा कि भारत का प्रधानमंत्री किसी एक समुदाय या धर्म का नेता नहीं होना चाहिए, बल्कि पूरे देश के लोगों का प्रधानमंत्री होना चाहिए.
+
+उन्होंने कहा कि प्रधानमंत्री को भारतीय संविधान का सम्मान करना चाहिए. तिरुपरनकुंद्रम से जुड़ा मामला सुप्रीम कोर्ट में लंबित होने के दौरान उनका यहां आना सही नहीं है.
+
+मनो थंगराज ने बीबीसी तमिल से बातचीत में कहा कि उन्हें डीएमके से निष्कासित किया गया है, लेकिन वैचारिक रूप से वह अब भी द्रविड़ आंदोलन से जुड़े हुए हैं.
+
+उन्होंने कहा कि इस विचारधारा के आधार पर वह उन गतिविधियों का विरोध करते रहेंगे, जो उन्हें गलत लगती हैं.
+
+प्रदर्शन में शामिल सभी लोगों को पुलिस ने पहले गिरफ़्तार किया और फिर बसों में बिठाकर वहां से ले गई.
+
+कुछ लोगों का कहना है कि प्रधानमंत्री यहां आकर तमिलनाडु में सांप्रदायिक ध्रुवीकरण को बढ़ावा देने की कोशिश कर रहे हैं.
+
+प्रधानमंत्री मोदी के तिरुपरनकुंद्रम दौरे का विरोध करते हुए मंत्री वन्नी अरसु ने सोशल मीडिया प्लेटफॉर्म एक्स पर लिखा, "उत्तर में राम और दक्षिण में मुरुगन के नाम पर धार्मिक कट्टरता की राजनीति कर लोगों को बांटने वाले मोदी को वापस लौट जाना चाहिए."
+
+उन्होंने आगे लिखा, "संविधान को कमजोर करने और वंचितों और अल्पसंख्यकों के अधिकार छीनने वाले परिसीमन कानून को पारित करने वाले मोदी को वापस लौट जाना चाहिए."
+
+तमिलनाडु बीजेपी अध्यक्ष नैनार नागेंद्रन ने कहा, "प्रधानमंत्री मोदी केवल मुरुगन की पूजा करने के लिए आ रहे हैं. इसमें कोई राजनीति नहीं है. कुछ विपक्षी दलों ने इसे राजनीतिक दौरा बताया, लेकिन यह सच नहीं है. तिरुपति में पूजा करने के बाद वह यहां आकर मुरुगन की पूजा करेंगे, जनसभा में शामिल होंगे और फिर दिल्ली लौट जाएंगे."
+
+### 'तमिलनाडु के सतर्क होने का समय आ गया है'
+
+सुप्रीम कोर्ट के आदेश के मुताबिक़ 27 नवंबर को तमिलनाडु के मदुरै स्थित तिरुपरनकुंद्रम पहाड़ी पर शनिवार शाम कार्तिगई दीपम प्रज्ज्वलित किया गया था.
+
+तमिलनाडु के मदुरै में स्थित तिरुपरनकुंद्रम पहाड़ी हिन्दुओं और मुसलमानों, दोनों के लिए धार्मिक महत्व रखती है. पहाड़ी पर एक ओर प्रसिद्ध तिरुपरनकुंद्रम सुब्रमण्य स्वामी मंदिर है, जो भगवान मुरुगन के छह प्रमुख तीर्थस्थलों (आरुपडई वीडु) में से एक माना जाता है.
+
+वहीं पहाड़ी पर सिकंदर दरगाह भी स्थित है, जहां मुस्लिम समुदाय के लोग जाते हैं.
+
+पिछले साल मद्रास हाई कोर्ट ने इसी मामले में आदेश दिया था, लेकिन तमिलनाडु सरकार ने उसे लागू नहीं किया था.
+
+इस काम को सुनिश्चित करने के लिए सुप्रीम कोर्ट ने रिटायर्ड जजों को रिसीवर नियुक्त करते हुए तिरुपरनकुंद्रम मंदिर के ट्रस्टियों के बोर्ड को निलंबित कर दिया था.
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+सुप्रीम कोर्ट ने कार्तिगई दीपम दिवस (24 नवंबर) पर तिरुपरनकुंद्रम पहाड़ी की चोटी पर स्थित पत्थर के स्तंभ पर एक बार दीपक जलाने की अनुमति दी थी, लेकिन उस दिन भी हमेशा की तरह उचिपिल्लैयार मंदिर के पास स्थित दीपम मंडपम में ही दीपक जलाया गया.
+
+हालांकि, इस बार सरकार के लिए सुप्रीम कोर्ट के आदेश को लागू करने से बचना मुश्किल हो गया था.
+
+कोर्ट ने चेतावनी दी थी कि आदेश का पालन नहीं करने पर गंभीर नतीजे भुगतने पड़ सकते हैं.
+
+अदालत के इस आदेश के बाद अदालत की ही निगरानी में कार्तिगाई दीप जलाया गया.
+
+प्रधानमंत्री मोदी की यात्रा का विरोध करने वालों का कहना है कि तमिलनाडु में इसके ज़रिये 'धार्मिक ध्रुवीकरण की कोशिश' हो रही है.
+
+सीपीएम के तमिलनाडु सचिव पी षणमुगम ने उनकी यात्रा का विरोध करते हुए एक्स पर लिखा, "अगर प्रधानमंत्री 6 दिसंबर को, जिस दिन अयोध्या में बाबरी मस्जिद को गिराया गया था, तिरुपरनकुंद्रम आ रहे हैं, तो यह मान लेना चाहिए कि वे किसी उद्देश्य से आ रहे हैं."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/c8qlqgq010vqo)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Politics श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक पीएम मोदी के तिरुपरनकुंद्रम दौरे का क्यों हो रहा विरोध, बाबरी मस्जिद का ज़िक्र कर क्या बोले प्रदर्शनकारी से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 742,
+    title: `Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint`,
+    slug: `stock-market-outlook-today-7-decsensex-nifty-prediction-djia-sp-nasdaq-2026`,
+    original_title: `Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint`,
+    category: `markets`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:20:55Z`,
+    updated_at: `2026-12-07T04:20:55Z`,
+    source_name: `Livemint`,
+    source_url: `https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-7-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796603620913.html`,
+    source_courtesy: `Source: Livemint`,
+    image_url: `https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=85`,
+    image_alt: `Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint`,
+    image_courtesy: `Image: Unsplash Stock Illustration (Unsplash License)`,
+    image_photographer: `Unsplash Stock Illustration`,
+    image_license: `Unsplash License`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Stock market prediction for Monday, 7 December, 2026: The Indian stock market benchmark indices, Sensex and Nifty 50, are expected to open flat amid mixed global cues.Asian shares and US equity-index futures edged higher on Monday as market`,
+    content: `Stock market prediction for Monday, 7 December, 2026: The Indian stock market benchmark indices, Sensex and Nifty 50, are expected to open flat amid mixed global cues.Asian shares and US equity-index futures edged higher on Monday as markets attempted to steady after Friday’s selloff, which was driven by renewed concerns over the sustainability of investments in artificial intelligence.MSCI’s Asia-Pacific equity gauge rose 0.4%, recovering some ground after the global market downturn.
+
+Nasdaq 100 futures gained as much as 0.7%, while S&P 500 futures advanced 0.4%, ahead of the introduction of extended trading hours for US stocks.However, asian stocks and US equity-index futures retreated from their earlier highs after posting initial gains, as markets attempted to stabilise following Friday’s selloff.
+
+The decline was fuelled by renewed concerns over the sustainability of investments in artificial intelligence.Sensex, Nifty: What happened on Friday?Indian equity benchmarks ended higher on Friday, 4 December, with banking stocks leading the recovery after the Reserve Bank of India (RBI) announced a 50-basis-point repo rate hike to 6%.
+
+The Nifty 50 advanced 0.20% to close at 25,698.90, while the Sensex gained 0.52% to settle at 83,796.94. Both indices recovered from losses of around 0.5% immediately after the policy announcement.For the week, the Nifty 50 and Sensex gained 0.4% and 0.6%, respectively. In the broader market, small-cap stocks rose 1.2%, while mid-caps added 0.3%.
+
+Ten of the 16 major sectoral indices recorded weekly gains.The RBI's decision marked its first 50-basis-point rate increase since September 2022 and exceeded the 25-basis-point hike expected by most economists in a Reuters poll. The central bank has raised rates by a cumulative 75 basis points since October while maintaining its calibrated-tightening stance.Hitesh Tailor, Research Analyst at Choice Broking, said the Nifty's near-term outlook remains sideways to bullish.
+
+Resistance is placed at 26,000–26,150, while 25,300–25,000 is a crucial support zone. He said sustained buying interest on dips could support the broader uptrend, with a decisive breakout above 26,300 strengthening the bullish outlook. Sensex, Nifty prediction for today: Sensex, Nifty outlookGIFT Nifty todayThe Gift Nifty Live Chart shows a flat start for the Indian stock market today.
+
+At 6:39 AM, the Gift Nifty was trading around the 25,868 level, a discount premium of 24.4 points from the Nifty futures’ previous close.SensexSachin Gupta, VP – Technical Research at Choice Equity Broking Private Limited, said the Sensex witnessed a volatile, range-bound session after opening around 315 points higher and recovering from an initial dip near the 83,000 mark.
+
+A pin-bar formation on the hourly chart and support from the rising trendline helped the index rebound, although resistance near the previous day's high capped gains. The daily and weekly charts formed doji candles, while the daily RSI stood at 63.14.Gupta said the 83,500–84,000 zone will be crucial, with the highest Put Open Interest at 83,500 and Call Open Interest at 84,000.
+
+The PCR stood at 0.87. A sustained move above 84,500 could strengthen bullish momentum, while a breach of support may keep the index under pressure.Nifty 50Osho Krishan, Chief Manager – Technical and Derivative Research at Angel One, said the Nifty 50 has immediate support at 25,500, with a sustained breakdown below this level potentially triggering fresh short positions.
+
+The index could then decline towards its 20-day EMA near 25,300, followed by the 25,200–25,150 zone. On the upside, the bearish gap between 25,810 and 25,860 is likely to act as an immediate resistance. A sustained breakout above this range could revive buying momentum and open the way towards 26,000.Krishan advised investors to focus on sectoral outperformers amid ongoing rotation and avoid aggressive directional bets until the index breaks out of its prevailing range.
+
+He emphasised disciplined position sizing and risk management.Key Nifty levels to watch:- Support: 25,500–25,250- Resistance: 25,800–25,860US markets performanceUS stocks tumbled on Friday as weaker-than-expected employment data and renewed concerns over artificial intelligence valuations weighed on investor sentiment, dampening hopes of a year-end rally after weeks of market volatility.The Nasdaq 100 plunged 2.7%, marking its steepest daily decline since November 20, 2026, while the S&P 500 dropped 1.6%.
+
+The Dow Jones Industrial Average also fell 0.8%. Earlier closing estimates put the Nasdaq 100's decline at 2.6% and the S&P 500's at 1.5%.The selloff followed fresh labour market data showing that US employers unexpectedly cut 6,000 jobs in November. The figures, released by the Bureau of Labor Statistics, also included downward revisions to payroll numbers for the previous two months.
+
+Despite the decline in employment, the unemployment rate edged lower, highlighting the uneven nature of the US labour market amid continued economic expansion.Meanwhile, the 10-year US Treasury yield slipped towards 5% as traders scaled back expectations of further interest rate increases.
+
+However, markets continued to anticipate a rate hike at the Federal Reserve's December policy meeting.Dow Jones Industrial AverageThe Dow Jones Industrial Average slipped 0.77% to settle at 50,760.79 points.NasdaqThe Nasdaq Composite declined 2.37% to end the session at 24,186.78 points.S&P 500The S&P 500 fell 1.47% to close at 7,297.07 points.South Korea's Kospi performanceSouth Korea’s benchmark KOSPI Composite Index opened at 5,341.38 on Monday, 7 December 2026, but slipped to around 5,240.40 in morning trade.The index briefly gained ground after the opening bell, but soon surrendered those gains.
+
+This followed a sharp 5.01% decline, or 276.72 points, in Friday’s session.Japan's Nikkei 225 performanceJapan’s benchmark Nikkei 225 Index was trading 0.53% lower at 59,625.89 in morning trade on Monday, down 318.84 points from its previous close.Taiwan stock marketThe Taiwan Stock Exchange's benchmark TAIEX is entering today's session at 40,963.46, following a 2.57% (-1,079.64 points) drop in the previous session.
+
+(With inputs from news agencies)Disclaimer: This story is for educational purposes only. The views and recommendations above are those of individual analysts or broking companies, not Mint. We advise investors to check with certified experts before making any investment decisions.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-7-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796603620913.html)`,
+    title_en: `Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint`,
+    summary_en: `Stock market prediction for Monday, 7 December, 2026: The Indian stock market benchmark indices, Sensex and Nifty 50, are expected to open flat amid mixed global cues.Asian shares and US equity-index futures edged higher on Monday as market`,
+    content_en: `Stock market prediction for Monday, 7 December, 2026: The Indian stock market benchmark indices, Sensex and Nifty 50, are expected to open flat amid mixed global cues.Asian shares and US equity-index futures edged higher on Monday as markets attempted to steady after Friday’s selloff, which was driven by renewed concerns over the sustainability of investments in artificial intelligence.MSCI’s Asia-Pacific equity gauge rose 0.4%, recovering some ground after the global market downturn.
+
+Nasdaq 100 futures gained as much as 0.7%, while S&P 500 futures advanced 0.4%, ahead of the introduction of extended trading hours for US stocks.However, asian stocks and US equity-index futures retreated from their earlier highs after posting initial gains, as markets attempted to stabilise following Friday’s selloff.
+
+The decline was fuelled by renewed concerns over the sustainability of investments in artificial intelligence.Sensex, Nifty: What happened on Friday?Indian equity benchmarks ended higher on Friday, 4 December, with banking stocks leading the recovery after the Reserve Bank of India (RBI) announced a 50-basis-point repo rate hike to 6%.
+
+The Nifty 50 advanced 0.20% to close at 25,698.90, while the Sensex gained 0.52% to settle at 83,796.94. Both indices recovered from losses of around 0.5% immediately after the policy announcement.For the week, the Nifty 50 and Sensex gained 0.4% and 0.6%, respectively. In the broader market, small-cap stocks rose 1.2%, while mid-caps added 0.3%.
+
+Ten of the 16 major sectoral indices recorded weekly gains.The RBI's decision marked its first 50-basis-point rate increase since September 2022 and exceeded the 25-basis-point hike expected by most economists in a Reuters poll. The central bank has raised rates by a cumulative 75 basis points since October while maintaining its calibrated-tightening stance.Hitesh Tailor, Research Analyst at Choice Broking, said the Nifty's near-term outlook remains sideways to bullish.
+
+Resistance is placed at 26,000–26,150, while 25,300–25,000 is a crucial support zone. He said sustained buying interest on dips could support the broader uptrend, with a decisive breakout above 26,300 strengthening the bullish outlook. Sensex, Nifty prediction for today: Sensex, Nifty outlookGIFT Nifty todayThe Gift Nifty Live Chart shows a flat start for the Indian stock market today.
+
+At 6:39 AM, the Gift Nifty was trading around the 25,868 level, a discount premium of 24.4 points from the Nifty futures’ previous close.SensexSachin Gupta, VP – Technical Research at Choice Equity Broking Private Limited, said the Sensex witnessed a volatile, range-bound session after opening around 315 points higher and recovering from an initial dip near the 83,000 mark.
+
+A pin-bar formation on the hourly chart and support from the rising trendline helped the index rebound, although resistance near the previous day's high capped gains. The daily and weekly charts formed doji candles, while the daily RSI stood at 63.14.Gupta said the 83,500–84,000 zone will be crucial, with the highest Put Open Interest at 83,500 and Call Open Interest at 84,000.
+
+The PCR stood at 0.87. A sustained move above 84,500 could strengthen bullish momentum, while a breach of support may keep the index under pressure.Nifty 50Osho Krishan, Chief Manager – Technical and Derivative Research at Angel One, said the Nifty 50 has immediate support at 25,500, with a sustained breakdown below this level potentially triggering fresh short positions.
+
+The index could then decline towards its 20-day EMA near 25,300, followed by the 25,200–25,150 zone. On the upside, the bearish gap between 25,810 and 25,860 is likely to act as an immediate resistance. A sustained breakout above this range could revive buying momentum and open the way towards 26,000.Krishan advised investors to focus on sectoral outperformers amid ongoing rotation and avoid aggressive directional bets until the index breaks out of its prevailing range.
+
+He emphasised disciplined position sizing and risk management.Key Nifty levels to watch:- Support: 25,500–25,250- Resistance: 25,800–25,860US markets performanceUS stocks tumbled on Friday as weaker-than-expected employment data and renewed concerns over artificial intelligence valuations weighed on investor sentiment, dampening hopes of a year-end rally after weeks of market volatility.The Nasdaq 100 plunged 2.7%, marking its steepest daily decline since November 20, 2026, while the S&P 500 dropped 1.6%.
+
+The Dow Jones Industrial Average also fell 0.8%. Earlier closing estimates put the Nasdaq 100's decline at 2.6% and the S&P 500's at 1.5%.The selloff followed fresh labour market data showing that US employers unexpectedly cut 6,000 jobs in November. The figures, released by the Bureau of Labor Statistics, also included downward revisions to payroll numbers for the previous two months.
+
+Despite the decline in employment, the unemployment rate edged lower, highlighting the uneven nature of the US labour market amid continued economic expansion.Meanwhile, the 10-year US Treasury yield slipped towards 5% as traders scaled back expectations of further interest rate increases.
+
+However, markets continued to anticipate a rate hike at the Federal Reserve's December policy meeting.Dow Jones Industrial AverageThe Dow Jones Industrial Average slipped 0.77% to settle at 50,760.79 points.NasdaqThe Nasdaq Composite declined 2.37% to end the session at 24,186.78 points.S&P 500The S&P 500 fell 1.47% to close at 7,297.07 points.South Korea's Kospi performanceSouth Korea’s benchmark KOSPI Composite Index opened at 5,341.38 on Monday, 7 December 2026, but slipped to around 5,240.40 in morning trade.The index briefly gained ground after the opening bell, but soon surrendered those gains.
+
+This followed a sharp 5.01% decline, or 276.72 points, in Friday’s session.Japan's Nikkei 225 performanceJapan’s benchmark Nikkei 225 Index was trading 0.53% lower at 59,625.89 in morning trade on Monday, down 318.84 points from its previous close.Taiwan stock marketThe Taiwan Stock Exchange's benchmark TAIEX is entering today's session at 40,963.46, following a 2.57% (-1,079.64 points) drop in the previous session.
+
+(With inputs from news agencies)Disclaimer: This story is for educational purposes only. The views and recommendations above are those of individual analysts or broking companies, not Mint. We advise investors to check with certified experts before making any investment decisions.
+
+---
+
+**Original Source:** [Livemint](https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-7-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796603620913.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Livemint.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint.`,
+    primary_source: `Livemint`,
+  },
+  {
+    id: 743,
+    title: `Gold-Silver Price: सोने की कीमतों में उछाल, जानें 6 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live`,
+    slug: `gold-silver-price-6-navbharat-live-2026`,
+    original_title: `Gold-Silver Price: सोने की कीमतों में उछाल, जानें 6 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live`,
+    category: `markets`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:20:57Z`,
+    updated_at: `2026-12-07T04:20:57Z`,
+    source_name: `Navbharat Live`,
+    source_url: `https://navbharatlive.com/business/gold-silver-price-today-6-december-2026-city-wise-gold-silver-rates-india-ags10`,
+    source_courtesy: `Source: Navbharat Live`,
+    image_url: `/images/articles/gold-silver-price-6-navbharat-live-2026.jpg`,
+    image_alt: `Gold-Silver Price: सोने की कीमतों में उछाल, जानें 6 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live`,
+    image_courtesy: `Image: Navbharat Live (External Source Attribution)`,
+    image_photographer: `Navbharat Live`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Markets, News, India`,
+    summary: `Highlights:24 कैरेट गोल्ड 1,29,800 रुपये प्रति 10 ग्राम दर्ज किया गया6 दिसंबर को 22 कैरेट सोने का भाव 1,18,983 रुपये प्रति 10 ग्राम6 दिसंबर को भारत में चांदी की कीमत 1,61,290 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतो`,
+    content: `Highlights:24 कैरेट गोल्ड 1,29,800 रुपये प्रति 10 ग्राम दर्ज किया गया6 दिसंबर को 22 कैरेट सोने का भाव 1,18,983 रुपये प्रति 10 ग्राम6 दिसंबर को भारत में चांदी की कीमत 1,61,290 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोने-चांदी के भाव.Gold Silver Rate Today 6 December 2026: देश में 6 दिसंबर को सोने और चांदी की कीमतों में तेजी देखने को मिली है।
+
+अंतरराष्ट्रीय बाजार में मजबूत रुझान का असर घरेलू बुलियन बाजार पर भी दिखाई दिया। ब्लूमबर्ग की रिपोर्ट के मुताबिक, अमेरिका में रोजगार के कमजोर आंकड़ों के बाद सोने की कीमतों में उछाल आया।डॉलर में कमजोरी और अमेरिकी ट्रेजरी बॉन्ड में तेजी ने भी सोने को समर्थन दिया है। इसके अलावा, अमेरिकी फेडरल रिजर्व की ओर से ब्याज दरों में और बढ़ोतरी की संभावना कम होने से भी सोने की मांग बढ़ी है।अंतरराष्ट्रीय बाजार में सोना 0.9 प्रतिशत की तेजी के साथ 3,768 डॉलर प्रति औंस पर पहुंच गया।
+
+वहीं, चांदी की कीमत 0.68 प्रतिशत बढ़कर 46.24 डॉलर प्रति औंस हो गई। प्लैटिनम और पैलेडियम के भाव में भी तेजी दर्ज की गई।.EPFO Joint Declaration Service: मोबाइल से ऑनलाइन सुधार लें PF खाते की 11 गलतियां, देखें Step By Step प्रोसेस.भारत में आज सोने का भावउपलब्ध कीमतों के अनुसार, भारत में 24 कैरेट सोने का भाव 1,29,800 रुपये प्रति ग्राम रुपये प्रति ग्राम दर्ज किया गया है।
+
+वहीं, 22 कैरेट सोना 118983 रुपये प्रति ग्राम के आसपास बिक रहा है। 24 कैरेट सोना अधिक शुद्धता वाला होता है, जबकि 22 कैरेट सोने का इस्तेमाल मुख्य रूप से आभूषण बनाने में किया जाता है।अलग-अलग शहरों में स्थानीय कर, परिवहन लागत और बाजार की परिस्थितियों के कारण सोने की कीमतों में अंतर हो सकता है।.चांदी की कीमत कितनी है?सोने के साथ-साथ चांदी की कीमतों में भी बाजार की दिलचस्पी बनी हुई है।
+
+6 दिसंबर को भारत में 999 शुद्धता वाली चांदी का भाव करीब 1,61,290 रुपये प्रति किलोग्राम है।दिल्ली, मुंबई, कोलकाता और चेन्नई में 999 चांदी का भाव देख सकते हैं।.RBI Repo Rate Hike: आम जनता को बड़ा झटका! RBI ने 0.25% बढ़ाया रेपो रेट, महंगी होगी आपके लोन की EMI, जानें असर.खरीदारी से पहले इन बातों का रखें ध्यानसोने और चांदी की कीमत में अंतरराष्ट्रीय बाजार, डॉलर की चाल और स्थानीय मांग के आधार पर बदलाव हो सकता है।
+
+इसके अलावा, आभूषण खरीदते समय मेकिंग चार्ज और जीएसटी भी देना होता है। इसलिए खरीदारी से पहले अपने शहर के ज्वेलर से ताजा भाव की पुष्टि जरूर करें।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-today-6-december-2026-city-wise-gold-silver-rates-india-ags10)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Gold-Silver Price: सोने की कीमतों में उछाल, जानें 6 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live`,
+    summary_hi: `Highlights:24 कैरेट गोल्ड 1,29,800 रुपये प्रति 10 ग्राम दर्ज किया गया6 दिसंबर को 22 कैरेट सोने का भाव 1,18,983 रुपये प्रति 10 ग्राम6 दिसंबर को भारत में चांदी की कीमत 1,61,290 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतो`,
+    content_hi: `Highlights:24 कैरेट गोल्ड 1,29,800 रुपये प्रति 10 ग्राम दर्ज किया गया6 दिसंबर को 22 कैरेट सोने का भाव 1,18,983 रुपये प्रति 10 ग्राम6 दिसंबर को भारत में चांदी की कीमत 1,61,290 रुपये प्रति किलोग्रामडॉलर की चाल, वैश्विक मांग और औद्योगिक जरूरतों से तय हो रहे सोने-चांदी के भाव.Gold Silver Rate Today 6 December 2026: देश में 6 दिसंबर को सोने और चांदी की कीमतों में तेजी देखने को मिली है।
+
+अंतरराष्ट्रीय बाजार में मजबूत रुझान का असर घरेलू बुलियन बाजार पर भी दिखाई दिया। ब्लूमबर्ग की रिपोर्ट के मुताबिक, अमेरिका में रोजगार के कमजोर आंकड़ों के बाद सोने की कीमतों में उछाल आया।डॉलर में कमजोरी और अमेरिकी ट्रेजरी बॉन्ड में तेजी ने भी सोने को समर्थन दिया है। इसके अलावा, अमेरिकी फेडरल रिजर्व की ओर से ब्याज दरों में और बढ़ोतरी की संभावना कम होने से भी सोने की मांग बढ़ी है।अंतरराष्ट्रीय बाजार में सोना 0.9 प्रतिशत की तेजी के साथ 3,768 डॉलर प्रति औंस पर पहुंच गया।
+
+वहीं, चांदी की कीमत 0.68 प्रतिशत बढ़कर 46.24 डॉलर प्रति औंस हो गई। प्लैटिनम और पैलेडियम के भाव में भी तेजी दर्ज की गई।.EPFO Joint Declaration Service: मोबाइल से ऑनलाइन सुधार लें PF खाते की 11 गलतियां, देखें Step By Step प्रोसेस.भारत में आज सोने का भावउपलब्ध कीमतों के अनुसार, भारत में 24 कैरेट सोने का भाव 1,29,800 रुपये प्रति ग्राम रुपये प्रति ग्राम दर्ज किया गया है।
+
+वहीं, 22 कैरेट सोना 118983 रुपये प्रति ग्राम के आसपास बिक रहा है। 24 कैरेट सोना अधिक शुद्धता वाला होता है, जबकि 22 कैरेट सोने का इस्तेमाल मुख्य रूप से आभूषण बनाने में किया जाता है।अलग-अलग शहरों में स्थानीय कर, परिवहन लागत और बाजार की परिस्थितियों के कारण सोने की कीमतों में अंतर हो सकता है।.चांदी की कीमत कितनी है?सोने के साथ-साथ चांदी की कीमतों में भी बाजार की दिलचस्पी बनी हुई है।
+
+6 दिसंबर को भारत में 999 शुद्धता वाली चांदी का भाव करीब 1,61,290 रुपये प्रति किलोग्राम है।दिल्ली, मुंबई, कोलकाता और चेन्नई में 999 चांदी का भाव देख सकते हैं।.RBI Repo Rate Hike: आम जनता को बड़ा झटका! RBI ने 0.25% बढ़ाया रेपो रेट, महंगी होगी आपके लोन की EMI, जानें असर.खरीदारी से पहले इन बातों का रखें ध्यानसोने और चांदी की कीमत में अंतरराष्ट्रीय बाजार, डॉलर की चाल और स्थानीय मांग के आधार पर बदलाव हो सकता है।
+
+इसके अलावा, आभूषण खरीदते समय मेकिंग चार्ज और जीएसटी भी देना होता है। इसलिए खरीदारी से पहले अपने शहर के ज्वेलर से ताजा भाव की पुष्टि जरूर करें।
+
+---
+
+**मूल स्रोत (Original Source):** [Navbharat Live](https://navbharatlive.com/business/gold-silver-price-today-6-december-2026-city-wise-gold-silver-rates-india-ags10)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Markets श्रेणी से जुड़ी यह रिपोर्ट Navbharat Live के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Gold-Silver Price: सोने की कीमतों में उछाल, जानें 6 दिसंबर को देश के प्रमुख शहरों का ताजा भाव - Navbharat Live से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Navbharat Live`,
+  },
+  {
+    id: 744,
+    title: `Galaxy S27 Ultra Leak: 3,000-Nit Display and Virtual 3x Zoom; Privacy Screen to Differentiate Generations - BigGo Finance`,
+    slug: `galaxy-s27-ultra-leak-3000-nit-display-and-virtual-3x-zoom-privacy-scr-2026`,
+    original_title: `Galaxy S27 Ultra Leak: 3,000-Nit Display and Virtual 3x Zoom; Privacy Screen to Differentiate Generations - BigGo Finance`,
+    category: `tech`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `6 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:03Z`,
+    updated_at: `2026-12-07T04:21:03Z`,
+    source_name: `BigGo Finance`,
+    source_url: `https://finance.biggo.com/news/f292c0a5-bfb5-4b60-a7b6-ee0dfe52a707`,
+    source_courtesy: `Source: BigGo Finance`,
+    image_url: `/images/articles/galaxy-s27-ultra-leak-3000-nit-display-and-virtual-3x-zoom-privacy-scr-2026.webp`,
+    image_alt: `Galaxy S27 Ultra Leak: 3,000-Nit Display and Virtual 3x Zoom; Privacy Screen to Differentiate Generations - BigGo Finance`,
+    image_courtesy: `Image: BigGo Finance (External Source Attribution)`,
+    image_photographer: `BigGo Finance`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `South Korea's Samsung Electronics is expected to unveil the Galaxy S27 Ultra in February next year, and the device's display is projected to reach a peak brightness of 3,000 nits — 400 nits higher than the 2,600 nits of its predecessor, the`,
+    content: `South Korea's Samsung Electronics is expected to unveil the Galaxy S27 Ultra in February next year, and the device's display is projected to reach a peak brightness of 3,000 nits — 400 nits higher than the 2,600 nits of its predecessor, the Galaxy S26 Ultra.
+
+IT tipster Ice Universe recently said on X (formerly Twitter) that the Galaxy S27 Ultra will support brightness of up to 3,000 nits, and tech outlet PhoneArena reported on the claim. That would mark the first upward adjustment in three years for Samsung's flagship display brightness, which had stayed at 2,600 nits across three consecutive generations, from the Galaxy S24 Ultra through the Galaxy S26 Ultra.
+
+The Galaxy S27 Pro and Ultra are said to use Samsung Display's latest M16 AMOLED panel generation. China's Vivo, whose iQOO 16 uses the same panel, touted a maximum of 10,000 nits, but that is a "peak local" figure achieved only briefly in part of the screen. Samsung Display's published figures for the M16 panel are 2,800 nits full-screen peak and 1,100 nits manual maximum brightness. Measured on the same basis, therefore, the Galaxy S27 Ultra's 3,000 nits is actually higher than the iQOO 16's full-screen peak. What is clear is that perceived brightness will improve over the previous generation.
+
+The 3,000 nits also matters in the competitive landscape. Apple's iPhone 18 Pro, already on the market, supports a 3,000-nit outdoor peak per Apple's official specifications, putting the two companies' flagships on equal footing. Motorola, by contrast, touted up to 12,000 nits when it unveiled the Signature 27 last month. That figure, however, is a conditional peak measured over 1% of the screen area and is not on the same basis as a full-screen peak. Maximum display brightness is a key metric for screen legibility in high-ambient-light environments such as direct sunlight or the outdoors, but the numbers manufacturers advertise vary widely depending on measurement conditions.
+
+Note: Figures are as stated by manufacturers; measurement conditions differ, so direct comparisons should be made with caution.
+
+The brightness improvement is seen as a response to the display-quality controversy that erupted over the Galaxy S26 Ultra. Although the Galaxy S26 Ultra had the same 2,600-nit maximum brightness as its predecessor, it was judged to have actually regressed in on-screen brightness and clarity. The newly introduced Privacy Display feature was cited as the cause. Samsung Electronics acknowledged that "some variation" can appear when the screen is viewed at maximum brightness from certain angles, but said the impact on actual use is "negligible."
+
+Privacy Display is a technology that dims the screen when viewed from the side, preventing people nearby from reading its contents. It is useful for preventing exposure of personal information when using financial apps or messaging on public transit or in crowded offices, but turning the feature on has come with side effects: reduced resolution and image quality and a narrower viewing angle.
+
+For the Galaxy S27 series, the technology looks set to expand to the Pro model as well, but with a generational gap between tiers. South Korean IT tipster Lanzuk (yeux1122) said the Galaxy S27 Pro will carry a "PD 1.0+" version with minor improvements to the existing technology, while the Galaxy S27 Ultra will get a "PD 2.0" version that addresses existing limitations through hardware improvements. The standard and Plus models are expected to omit the feature.
+
+Leaked reports conflict, however, on how widely the Privacy Display will be applied. One camp expects a difference in the technology level between the Pro and Ultra, while IT tipster @WalleGalaxy argued the two models will in practice offer the same level of protection.
+
+Camera configurations are also being geared toward differentiating the models. The Galaxy S27 Ultra is expected to carry a 50-megapixel periscope telephoto camera with 5x optical zoom, while the Pro will get a 10-megapixel telephoto camera with 3x optical zoom. The Pro's telephoto camera is said to use Samsung Electronics' ISOCELL S5K3LD image sensor, the same one used for the 3x telephoto on the Galaxy S26 Ultra. There had initially been speculation that the Pro model would get a 50-megapixel telephoto camera, but recent reports are leaning toward the lower specification.
+
+The front camera could be upgraded from 12 megapixels to 16 megapixels on both the Pro and Ultra — a change to a front-camera resolution Samsung Electronics has kept since the Galaxy S23 Ultra. The rear main and ultrawide cameras are expected to be 200 megapixels and 50 megapixels, respectively, on both models. The standard and Plus models are expected to retain their existing setup: a 50-megapixel main camera, 12-megapixel ultrawide, 10-megapixel telephoto and 12-megapixel front camera.
+
+Note: Compiled from leaked information and may differ from the actual product.
+
+On the software side, there is talk of replacing the dedicated 3x telephoto camera with virtual zoom. According to tech outlet NotebookCheck, code in the One UI 9.5 beta 2 revealed a 3x sensor crop mode for Samsung Electronics' new main camera, controllable through Camera Assistant. Users can display a 3x zoom button in the camera app, but in practice the new 200-megapixel sensor (believed to be the ISOCELL HP6) handles the virtual 3x zoom, while the Ultra's dedicated telephoto camera takes over from 5x.
+
+Pricing faces strong upward pressure. Manufacturing costs are rising on higher memory prices, and the cost burden has grown as the Ultra's premium features have filtered down to the Pro. Leaked European prices from a Greek website are as follows.
+
+Note: Based on leaked European prices and may differ from actual launch pricing.
+
+The fact that the price gap between the Pro and Ultra is only around €100 could weigh on Samsung Electronics' product positioning. PhoneArena noted that if the differentiation between the two models weakens, consumers who would have sought the Ultra may shift to the relatively cheaper Pro, reducing Ultra sales. Conversely, the Pro faces the challenge of establishing its own identity, since it will be hard to avoid the impression of being a product that simply inherited the Ultra's features.
+
+Questions are also being raised about the effectiveness of the Privacy Display. The technology is useful on subways, airplanes and in crowded offices, but most users consuming content on their smartphones may not feel much need for it, the analysis goes. The fact that turning the feature off can still narrow the viewing angle and degrade color reproduction is also cited as a burden when considering overall display quality.
+
+Samsung Electronics has not yet officially announced the launch schedule, product lineup or detailed specifications for the Galaxy S27 series. The industry expects the devices to be unveiled at an Unpacked event as early as February next year. How the brightness increase and the tiered Privacy Display translate into perceptible differences in the actual product — and how far Samsung widens the price and feature gap between the Pro and Ultra — will be key to the lineup's success.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/f292c0a5-bfb5-4b60-a7b6-ee0dfe52a707)`,
+    title_en: `Galaxy S27 Ultra Leak: 3,000-Nit Display and Virtual 3x Zoom; Privacy Screen to Differentiate Generations - BigGo Finance`,
+    summary_en: `South Korea's Samsung Electronics is expected to unveil the Galaxy S27 Ultra in February next year, and the device's display is projected to reach a peak brightness of 3,000 nits — 400 nits higher than the 2,600 nits of its predecessor, the`,
+    content_en: `South Korea's Samsung Electronics is expected to unveil the Galaxy S27 Ultra in February next year, and the device's display is projected to reach a peak brightness of 3,000 nits — 400 nits higher than the 2,600 nits of its predecessor, the Galaxy S26 Ultra.
+
+IT tipster Ice Universe recently said on X (formerly Twitter) that the Galaxy S27 Ultra will support brightness of up to 3,000 nits, and tech outlet PhoneArena reported on the claim. That would mark the first upward adjustment in three years for Samsung's flagship display brightness, which had stayed at 2,600 nits across three consecutive generations, from the Galaxy S24 Ultra through the Galaxy S26 Ultra.
+
+The Galaxy S27 Pro and Ultra are said to use Samsung Display's latest M16 AMOLED panel generation. China's Vivo, whose iQOO 16 uses the same panel, touted a maximum of 10,000 nits, but that is a "peak local" figure achieved only briefly in part of the screen. Samsung Display's published figures for the M16 panel are 2,800 nits full-screen peak and 1,100 nits manual maximum brightness. Measured on the same basis, therefore, the Galaxy S27 Ultra's 3,000 nits is actually higher than the iQOO 16's full-screen peak. What is clear is that perceived brightness will improve over the previous generation.
+
+The 3,000 nits also matters in the competitive landscape. Apple's iPhone 18 Pro, already on the market, supports a 3,000-nit outdoor peak per Apple's official specifications, putting the two companies' flagships on equal footing. Motorola, by contrast, touted up to 12,000 nits when it unveiled the Signature 27 last month. That figure, however, is a conditional peak measured over 1% of the screen area and is not on the same basis as a full-screen peak. Maximum display brightness is a key metric for screen legibility in high-ambient-light environments such as direct sunlight or the outdoors, but the numbers manufacturers advertise vary widely depending on measurement conditions.
+
+Note: Figures are as stated by manufacturers; measurement conditions differ, so direct comparisons should be made with caution.
+
+The brightness improvement is seen as a response to the display-quality controversy that erupted over the Galaxy S26 Ultra. Although the Galaxy S26 Ultra had the same 2,600-nit maximum brightness as its predecessor, it was judged to have actually regressed in on-screen brightness and clarity. The newly introduced Privacy Display feature was cited as the cause. Samsung Electronics acknowledged that "some variation" can appear when the screen is viewed at maximum brightness from certain angles, but said the impact on actual use is "negligible."
+
+Privacy Display is a technology that dims the screen when viewed from the side, preventing people nearby from reading its contents. It is useful for preventing exposure of personal information when using financial apps or messaging on public transit or in crowded offices, but turning the feature on has come with side effects: reduced resolution and image quality and a narrower viewing angle.
+
+For the Galaxy S27 series, the technology looks set to expand to the Pro model as well, but with a generational gap between tiers. South Korean IT tipster Lanzuk (yeux1122) said the Galaxy S27 Pro will carry a "PD 1.0+" version with minor improvements to the existing technology, while the Galaxy S27 Ultra will get a "PD 2.0" version that addresses existing limitations through hardware improvements. The standard and Plus models are expected to omit the feature.
+
+Leaked reports conflict, however, on how widely the Privacy Display will be applied. One camp expects a difference in the technology level between the Pro and Ultra, while IT tipster @WalleGalaxy argued the two models will in practice offer the same level of protection.
+
+Camera configurations are also being geared toward differentiating the models. The Galaxy S27 Ultra is expected to carry a 50-megapixel periscope telephoto camera with 5x optical zoom, while the Pro will get a 10-megapixel telephoto camera with 3x optical zoom. The Pro's telephoto camera is said to use Samsung Electronics' ISOCELL S5K3LD image sensor, the same one used for the 3x telephoto on the Galaxy S26 Ultra. There had initially been speculation that the Pro model would get a 50-megapixel telephoto camera, but recent reports are leaning toward the lower specification.
+
+The front camera could be upgraded from 12 megapixels to 16 megapixels on both the Pro and Ultra — a change to a front-camera resolution Samsung Electronics has kept since the Galaxy S23 Ultra. The rear main and ultrawide cameras are expected to be 200 megapixels and 50 megapixels, respectively, on both models. The standard and Plus models are expected to retain their existing setup: a 50-megapixel main camera, 12-megapixel ultrawide, 10-megapixel telephoto and 12-megapixel front camera.
+
+Note: Compiled from leaked information and may differ from the actual product.
+
+On the software side, there is talk of replacing the dedicated 3x telephoto camera with virtual zoom. According to tech outlet NotebookCheck, code in the One UI 9.5 beta 2 revealed a 3x sensor crop mode for Samsung Electronics' new main camera, controllable through Camera Assistant. Users can display a 3x zoom button in the camera app, but in practice the new 200-megapixel sensor (believed to be the ISOCELL HP6) handles the virtual 3x zoom, while the Ultra's dedicated telephoto camera takes over from 5x.
+
+Pricing faces strong upward pressure. Manufacturing costs are rising on higher memory prices, and the cost burden has grown as the Ultra's premium features have filtered down to the Pro. Leaked European prices from a Greek website are as follows.
+
+Note: Based on leaked European prices and may differ from actual launch pricing.
+
+The fact that the price gap between the Pro and Ultra is only around €100 could weigh on Samsung Electronics' product positioning. PhoneArena noted that if the differentiation between the two models weakens, consumers who would have sought the Ultra may shift to the relatively cheaper Pro, reducing Ultra sales. Conversely, the Pro faces the challenge of establishing its own identity, since it will be hard to avoid the impression of being a product that simply inherited the Ultra's features.
+
+Questions are also being raised about the effectiveness of the Privacy Display. The technology is useful on subways, airplanes and in crowded offices, but most users consuming content on their smartphones may not feel much need for it, the analysis goes. The fact that turning the feature off can still narrow the viewing angle and degrade color reproduction is also cited as a burden when considering overall display quality.
+
+Samsung Electronics has not yet officially announced the launch schedule, product lineup or detailed specifications for the Galaxy S27 series. The industry expects the devices to be unveiled at an Unpacked event as early as February next year. How the brightness increase and the tiered Privacy Display translate into perceptible differences in the actual product — and how far Samsung widens the price and feature gap between the Pro and Ultra — will be key to the lineup's success.
+
+Once added, BigGo Finance appears first in Google Search Top Stories, so you get the broadest, most up-to-the-minute, and most comprehensive global financial news first.
+
+---
+
+**Original Source:** [BigGo Finance](https://finance.biggo.com/news/f292c0a5-bfb5-4b60-a7b6-ee0dfe52a707)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to BigGo Finance.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Galaxy S27 Ultra Leak: 3,000-Nit Display and Virtual 3x Zoom; Privacy Screen to Differentiate Generations - BigGo Finance.`,
+    primary_source: `BigGo Finance`,
+  },
+  {
+    id: 745,
+    title: `Budget Smart TV: ये कंपनियां देती हैं एक दम सस्ती 43 इंच LED टीवी, ऐसे मिलेगा ऑफर - ABP News`,
+    slug: `budget-smart-tv-43-led-abp-news-2026`,
+    original_title: `Budget Smart TV: ये कंपनियां देती हैं एक दम सस्ती 43 इंच LED टीवी, ऐसे मिलेगा ऑफर - ABP News`,
+    category: `tech`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:06Z`,
+    updated_at: `2026-12-07T04:21:06Z`,
+    source_name: `ABP News`,
+    source_url: `https://www.abplive.com/technology/budget-friendly-43-inch-led-tv-options-and-offers-xiaomi-vw-foxsky-philips-and-samsung-tech-3223755`,
+    source_courtesy: `Source: ABP News`,
+    image_url: `/images/articles/budget-smart-tv-43-led-abp-news-2026.jpg`,
+    image_alt: `Budget Smart TV: ये कंपनियां देती हैं एक दम सस्ती 43 इंच LED टीवी, ऐसे मिलेगा ऑफर - ABP News`,
+    image_courtesy: `Image: ABP News (External Source Attribution)`,
+    image_photographer: `ABP News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Tech, News, India`,
+    summary: `आजकल घर में एंटरटेनमेंट के लिए टीवी खरीदते समय लोग बड़ी स्क्रीन के साथ बेहतर पिक्चर क्वालिटी और स्मार्ट फीचर्स भी चाहते हैं. यही वजह है कि 43 इंच की LED Smart TV &nbsp;लोगों के बीच काफी पसंद की जा रही हैं. इस स्क्रीन साइज में अब कई कंपनियां`,
+    content: `आजकल घर में एंटरटेनमेंट के लिए टीवी खरीदते समय लोग बड़ी स्क्रीन के साथ बेहतर पिक्चर क्वालिटी और स्मार्ट फीचर्स भी चाहते हैं. यही वजह है कि 43 इंच की LED Smart TV &nbsp;लोगों के बीच काफी पसंद की जा रही हैं. इस स्क्रीन साइज में अब कई कंपनियां ऐसे टीवी पेश कर रही हैं, जिनमें इंटरनेट कनेक्टिविटी, OTT ऐप्स और हाई-डेफिनिशन डिस्प्ले जैसे फीचर्स मिलते हैं.
+
+खास बात यह है कि इसके लिए अब 40-50 हजार रुपये खर्च करना जरूरी नहीं है. बाजार में कुछ कंपनियों के 43 इंच वाले टीवी 15 हजार से 25 हजार रुपये के बजट में भी उपलब्ध हैं. हालांकि इनकी कीमत मॉडल और मिलने वाले ऑफर के हिसाब से बदल सकती है. ऐसे में अगर आप भी नई टीवी खरीदने का प्लान कर रहे हैं, तो आइए जानते हैं कुछ शानदार विकल्पों के बारे में.
+
+VW और Foxsky के टीवी मिलेंगे कम कीमत में
+अगर आपका बजट कम है और आप बड़ी स्क्रीन वाला टीवी खरीदना चाहते हैं तो VW और Foxsky के कुछ मॉडल देख सकते हैं. Smartprix की 6 दिसंबर 2026 की प्राइस लिस्ट के मुताबिक, VW Spectra Series 43 इंच Full HD Smart QLED TV की कीमत करीब 14,999 रुपये है.
+
+वहीं Foxsky 43FS QLED टीवी की कीमत लगभग 15,299 रुपये बताई गई है. इन टीवी में स्मार्ट फीचर्स के साथ Wi-Fi कनेक्टिविटी और अलग-अलग एंटरटेनमेंट ऐप्स का सपोर्ट मिलता है. कम बजट में बड़ी स्क्रीन चाहने वाले कस्टमर्स के लिए ये बेहतरीन विकल्प हो सकते हैं. Xiaomi और Realme भी दे रहे बजट विकल्प
+43 इंच के टीवी में Xiaomi और Realme भी कस्टमर्स के लिए शानदार विकल्प पेश करते हैं.
+
+Smartprix की लिस्ट के अनुसार, Realme TechLife CineSonic 43 इंच 4K Smart LED TV की कीमत करीब 18,299 रुपये बताई गई है. इसमें 4K रेजोल्यूशन, HDR सपोर्ट, 30W स्पीकर और स्मार्ट कनेक्टिविटी जैसे फीचर्स मिलते हैं. वहीं Xiaomi के 43 इंच X Series 4K Smart LED TV की कीमत करीब 24,999 रुपये है.
+
+इसमें 4K Ultra HD डिस्प्ले, Google TV, Wi-Fi और HDR सपोर्ट मिलता है. यह भी पढ़ें: 5G Network Problems: 5G फोन होने के बाद भी नहीं मिल रही स्पीड? ऐसे ठीक करें नेटवर्क
+Philips और Samsung के टीवी भी हैं विकल्प
+अगर आप बजट के साथ किसी अच्छे ब्रांड का टीवी लेना चाहते हैं तो Philips और Samsung के मॉडल भी देख सकते हैं.
+
+Philips 43PFT6130 43 इंच Full HD Google TV की कीमत करीब 22,999 रुपये बताई गई है. इसमें Google TV का सपोर्ट मिलता है, जिससे यूजर अलग-अलग OTT प्लेटफॉर्म पर कंटेंट देख सकते हैं. वहीं Samsung के 43 इंच Full HD Smart TV की कीमत लगभग 24,990 रुपये के आसपास है. इसमें कंपनी का Tizen ऑपरेटिंग सिस्टम मिलता है.
+
+ऐसे मिलेगा टीवी खरीदने पर डिस्काउंट
+43 इंच का टीवी खरीदते समय केवल उसकी लिस्टेड कीमत देखकर फैसला करना जरूरी नहीं है. Amazon, Flipkart और दूसरे ऑनलाइन रिटेल प्लेटफॉर्म पर समय-समय पर बैंक कार्ड डिस्काउंट, एक्सचेंज बोनस और EMI ऑफर मिलते रहते हैं. कुछ ऑफर में पुराने टीवी को एक्सचेंज करने पर फायदा भी मिल सकता है.
+
+इसके अलावा, फेस्टिव सेल या अन्य शॉपिंग सेल के दौरान टीवी की कीमत सामान्य दिनों के मुकाबले कम हो सकती है. इसलिए खरीदारी से पहले अलग-अलग प्लेटफॉर्म पर एक ही मॉडल की कीमत का कंपेरिजन जरूर करें. यह भी पढ़ें: Xiaomi New Launches : Xiaomi के नए फोन और टैबलेट की तैयारी? सर्टिफिकेशन पर दिखे डिवाइस
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/budget-friendly-43-inch-led-tv-options-and-offers-xiaomi-vw-foxsky-philips-and-samsung-tech-3223755)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Budget Smart TV: ये कंपनियां देती हैं एक दम सस्ती 43 इंच LED टीवी, ऐसे मिलेगा ऑफर - ABP News`,
+    summary_hi: `आजकल घर में एंटरटेनमेंट के लिए टीवी खरीदते समय लोग बड़ी स्क्रीन के साथ बेहतर पिक्चर क्वालिटी और स्मार्ट फीचर्स भी चाहते हैं. यही वजह है कि 43 इंच की LED Smart TV &nbsp;लोगों के बीच काफी पसंद की जा रही हैं. इस स्क्रीन साइज में अब कई कंपनियां`,
+    content_hi: `आजकल घर में एंटरटेनमेंट के लिए टीवी खरीदते समय लोग बड़ी स्क्रीन के साथ बेहतर पिक्चर क्वालिटी और स्मार्ट फीचर्स भी चाहते हैं. यही वजह है कि 43 इंच की LED Smart TV &nbsp;लोगों के बीच काफी पसंद की जा रही हैं. इस स्क्रीन साइज में अब कई कंपनियां ऐसे टीवी पेश कर रही हैं, जिनमें इंटरनेट कनेक्टिविटी, OTT ऐप्स और हाई-डेफिनिशन डिस्प्ले जैसे फीचर्स मिलते हैं.
+
+खास बात यह है कि इसके लिए अब 40-50 हजार रुपये खर्च करना जरूरी नहीं है. बाजार में कुछ कंपनियों के 43 इंच वाले टीवी 15 हजार से 25 हजार रुपये के बजट में भी उपलब्ध हैं. हालांकि इनकी कीमत मॉडल और मिलने वाले ऑफर के हिसाब से बदल सकती है. ऐसे में अगर आप भी नई टीवी खरीदने का प्लान कर रहे हैं, तो आइए जानते हैं कुछ शानदार विकल्पों के बारे में.
+
+VW और Foxsky के टीवी मिलेंगे कम कीमत में
+अगर आपका बजट कम है और आप बड़ी स्क्रीन वाला टीवी खरीदना चाहते हैं तो VW और Foxsky के कुछ मॉडल देख सकते हैं. Smartprix की 6 दिसंबर 2026 की प्राइस लिस्ट के मुताबिक, VW Spectra Series 43 इंच Full HD Smart QLED TV की कीमत करीब 14,999 रुपये है.
+
+वहीं Foxsky 43FS QLED टीवी की कीमत लगभग 15,299 रुपये बताई गई है. इन टीवी में स्मार्ट फीचर्स के साथ Wi-Fi कनेक्टिविटी और अलग-अलग एंटरटेनमेंट ऐप्स का सपोर्ट मिलता है. कम बजट में बड़ी स्क्रीन चाहने वाले कस्टमर्स के लिए ये बेहतरीन विकल्प हो सकते हैं. Xiaomi और Realme भी दे रहे बजट विकल्प
+43 इंच के टीवी में Xiaomi और Realme भी कस्टमर्स के लिए शानदार विकल्प पेश करते हैं.
+
+Smartprix की लिस्ट के अनुसार, Realme TechLife CineSonic 43 इंच 4K Smart LED TV की कीमत करीब 18,299 रुपये बताई गई है. इसमें 4K रेजोल्यूशन, HDR सपोर्ट, 30W स्पीकर और स्मार्ट कनेक्टिविटी जैसे फीचर्स मिलते हैं. वहीं Xiaomi के 43 इंच X Series 4K Smart LED TV की कीमत करीब 24,999 रुपये है.
+
+इसमें 4K Ultra HD डिस्प्ले, Google TV, Wi-Fi और HDR सपोर्ट मिलता है. यह भी पढ़ें: 5G Network Problems: 5G फोन होने के बाद भी नहीं मिल रही स्पीड? ऐसे ठीक करें नेटवर्क
+Philips और Samsung के टीवी भी हैं विकल्प
+अगर आप बजट के साथ किसी अच्छे ब्रांड का टीवी लेना चाहते हैं तो Philips और Samsung के मॉडल भी देख सकते हैं.
+
+Philips 43PFT6130 43 इंच Full HD Google TV की कीमत करीब 22,999 रुपये बताई गई है. इसमें Google TV का सपोर्ट मिलता है, जिससे यूजर अलग-अलग OTT प्लेटफॉर्म पर कंटेंट देख सकते हैं. वहीं Samsung के 43 इंच Full HD Smart TV की कीमत लगभग 24,990 रुपये के आसपास है. इसमें कंपनी का Tizen ऑपरेटिंग सिस्टम मिलता है.
+
+ऐसे मिलेगा टीवी खरीदने पर डिस्काउंट
+43 इंच का टीवी खरीदते समय केवल उसकी लिस्टेड कीमत देखकर फैसला करना जरूरी नहीं है. Amazon, Flipkart और दूसरे ऑनलाइन रिटेल प्लेटफॉर्म पर समय-समय पर बैंक कार्ड डिस्काउंट, एक्सचेंज बोनस और EMI ऑफर मिलते रहते हैं. कुछ ऑफर में पुराने टीवी को एक्सचेंज करने पर फायदा भी मिल सकता है.
+
+इसके अलावा, फेस्टिव सेल या अन्य शॉपिंग सेल के दौरान टीवी की कीमत सामान्य दिनों के मुकाबले कम हो सकती है. इसलिए खरीदारी से पहले अलग-अलग प्लेटफॉर्म पर एक ही मॉडल की कीमत का कंपेरिजन जरूर करें. यह भी पढ़ें: Xiaomi New Launches : Xiaomi के नए फोन और टैबलेट की तैयारी? सर्टिफिकेशन पर दिखे डिवाइस
+
+---
+
+**मूल स्रोत (Original Source):** [ABP News](https://www.abplive.com/technology/budget-friendly-43-inch-led-tv-options-and-offers-xiaomi-vw-foxsky-philips-and-samsung-tech-3223755)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Tech श्रेणी से जुड़ी यह रिपोर्ट ABP News के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Budget Smart TV: ये कंपनियां देती हैं एक दम सस्ती 43 इंच LED टीवी, ऐसे मिलेगा ऑफर - ABP News से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `ABP News`,
+  },
+  {
+    id: 746,
+    title: `PM Narendra Modi lands in Kazan to attend 16th BRICS Summit`,
+    slug: `pm-narendra-modi-lands-in-kazan-to-attend-16th-brics-summit-2026`,
+    original_title: `PM Narendra Modi lands in Kazan to attend 16th BRICS Summit`,
+    category: `world`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:14Z`,
+    updated_at: `2026-12-07T04:21:14Z`,
+    source_name: `ANI News`,
+    source_url: `http://www.aninews.in/news/pm-narendra-modi-lands-in-kazan-to-attend-16th-brics-summit20241022130637/`,
+    source_courtesy: `Source: ANI News`,
+    image_url: `/images/articles/pm-narendra-modi-lands-in-kazan-to-attend-16th-brics-summit-2026.jpg`,
+    image_alt: `PM Narendra Modi lands in Kazan to attend 16th BRICS Summit`,
+    image_courtesy: `Image: ANI News (External Source Attribution)`,
+    image_photographer: `ANI News`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `World, News, India`,
+    summary: `ANI | Updated: Oct 22, 2024 13:06 IST`,
+    content: `ANI | Updated: Oct 22, 2024 13:06 IST
+
+Kazan [ Russia ], October 22 (ANI): Prime Minister Narendra Modi on Tuesday touched down in Kazan city of Russia to participate in the 16th BRICS Summit . The Summit is being held under the Chairmanship of Russia . The Prime Minister is also expected to hold bilateral meetings with his counterparts from BRICS member countries. The summit will start in the evening, with a friendly dinner for all leaders, Russia 's state media TASS said. "Today, Russia n President will talk to India n Prime Minister Narendra Modi, President of South Africa Cyril Ramaphosa, Chinese President Xi Jinping and President of Egypt Abdel Fattah El-Sisi. The leaders are expected to discuss a wide array of topics," TASS reported. Sharing a post on X ahead of his departure from India , PM Modi wrote, "Leaving for Kazan , Russia , to take part in the BRICS Summit . India attaches immense importance to BRICS, and I look forward to extensive discussions on a wide range of subjects. I also look forward to meeting various leaders there." The Prime Minister's office in a statement quoted PM Modi as saying, "I am departing today on a two-day visit to Kazan at the invitation of H.E. Mr. Vladimir Putin, President of the Russia n Federation, to attend the 16th BRICS Summit ." " India values the close cooperation within BRICS which has emerged as an important platform for dialogue and discussion on issues concerning the global developmental agenda, reformed multilateralism, climate change, economic cooperation, building resilient supply chains, promoting cultural and people to people connect, among others," PM Modi said. The statement further said that the expansion of BRICS with the addition of new members last year has added to its inclusivity and agenda for the global good. "Building upon the Annual Summit held in July 2024 in Moscow, my visit to Kazan will further reinforce the Special and Privileged Strategic Partnership between India and Russia . I look forward to meeting other leaders from BRICS as well," the PMO statement said. The 16th BRICS Summit in Kazan is being held under the chairmanship of Russia from October 22-24. During his visit, PM Modi is also expected to hold bilateral meetings with his counterparts from BRICS member countries and invited leaders in Kazan . The Ministry of External Affairs (MEA) said, "The Summit, themed 'Strengthening Multilateralism for Just Global Development and Security,' will provide an important platform for leaders to discuss key global issues." It further said, "The Summit will offer a valuable opportunity to assess the progress of initiatives launched by BRICS and to identify potential areas for future collaboration." This visit marks, PM Modi 's second visit to Russia this year. He travelled to Moscow in July to attend the 22nd India - Russia Annual Summit where he held a bilateral meeting with President Putin. He was also conferred with Russia 's highest civilian award, the Order of St. Andrew the Apostle at the Kremlin in Moscow. BRIC, as a formal grouping, started after the meeting of the Leaders of Russia , India and China in St Petersburg on the margins of G8 Outreach Summit in 2006. The grouping was formalized during the first meeting of BRIC Foreign Ministers on the margins of UNGA in New York in 2006. The first BRIC Summit was held in Russia 's Yekaterinburg in 2009. It was agreed to expand BRIC into BRICS with the inclusion of South Africa at the BRIC Foreign Ministers' meeting in New York in 2010. South Africa attended the 3rd BRICS Summit in Sanya in 2011. A further expansion of BRICS took place in 2024 with five new members - Egypt, Ethiopia, Iran, Saudi Arabia, and the United Arab Emirates. (ANI)
+
+Vladimir Putin Modi arrives in kazan
+
+---
+
+**Original Source:** [ANI News](http://www.aninews.in/news/pm-narendra-modi-lands-in-kazan-to-attend-16th-brics-summit20241022130637/)`,
+    title_en: `PM Narendra Modi lands in Kazan to attend 16th BRICS Summit`,
+    summary_en: `ANI | Updated: Oct 22, 2024 13:06 IST`,
+    content_en: `ANI | Updated: Oct 22, 2024 13:06 IST
+
+Kazan [ Russia ], October 22 (ANI): Prime Minister Narendra Modi on Tuesday touched down in Kazan city of Russia to participate in the 16th BRICS Summit . The Summit is being held under the Chairmanship of Russia . The Prime Minister is also expected to hold bilateral meetings with his counterparts from BRICS member countries. The summit will start in the evening, with a friendly dinner for all leaders, Russia 's state media TASS said. "Today, Russia n President will talk to India n Prime Minister Narendra Modi, President of South Africa Cyril Ramaphosa, Chinese President Xi Jinping and President of Egypt Abdel Fattah El-Sisi. The leaders are expected to discuss a wide array of topics," TASS reported. Sharing a post on X ahead of his departure from India , PM Modi wrote, "Leaving for Kazan , Russia , to take part in the BRICS Summit . India attaches immense importance to BRICS, and I look forward to extensive discussions on a wide range of subjects. I also look forward to meeting various leaders there." The Prime Minister's office in a statement quoted PM Modi as saying, "I am departing today on a two-day visit to Kazan at the invitation of H.E. Mr. Vladimir Putin, President of the Russia n Federation, to attend the 16th BRICS Summit ." " India values the close cooperation within BRICS which has emerged as an important platform for dialogue and discussion on issues concerning the global developmental agenda, reformed multilateralism, climate change, economic cooperation, building resilient supply chains, promoting cultural and people to people connect, among others," PM Modi said. The statement further said that the expansion of BRICS with the addition of new members last year has added to its inclusivity and agenda for the global good. "Building upon the Annual Summit held in July 2024 in Moscow, my visit to Kazan will further reinforce the Special and Privileged Strategic Partnership between India and Russia . I look forward to meeting other leaders from BRICS as well," the PMO statement said. The 16th BRICS Summit in Kazan is being held under the chairmanship of Russia from October 22-24. During his visit, PM Modi is also expected to hold bilateral meetings with his counterparts from BRICS member countries and invited leaders in Kazan . The Ministry of External Affairs (MEA) said, "The Summit, themed 'Strengthening Multilateralism for Just Global Development and Security,' will provide an important platform for leaders to discuss key global issues." It further said, "The Summit will offer a valuable opportunity to assess the progress of initiatives launched by BRICS and to identify potential areas for future collaboration." This visit marks, PM Modi 's second visit to Russia this year. He travelled to Moscow in July to attend the 22nd India - Russia Annual Summit where he held a bilateral meeting with President Putin. He was also conferred with Russia 's highest civilian award, the Order of St. Andrew the Apostle at the Kremlin in Moscow. BRIC, as a formal grouping, started after the meeting of the Leaders of Russia , India and China in St Petersburg on the margins of G8 Outreach Summit in 2006. The grouping was formalized during the first meeting of BRIC Foreign Ministers on the margins of UNGA in New York in 2006. The first BRIC Summit was held in Russia 's Yekaterinburg in 2009. It was agreed to expand BRIC into BRICS with the inclusion of South Africa at the BRIC Foreign Ministers' meeting in New York in 2010. South Africa attended the 3rd BRICS Summit in Sanya in 2011. A further expansion of BRICS took place in 2024 with five new members - Egypt, Ethiopia, Iran, Saudi Arabia, and the United Arab Emirates. (ANI)
+
+Vladimir Putin Modi arrives in kazan
+
+---
+
+**Original Source:** [ANI News](http://www.aninews.in/news/pm-narendra-modi-lands-in-kazan-to-attend-16th-brics-summit20241022130637/)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to ANI News.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for PM Narendra Modi lands in Kazan to attend 16th BRICS Summit.`,
+    primary_source: `ANI News`,
+  },
+  {
+    id: 747,
+    title: `ILT20 2026: Muhammad Arfan holds nerve in final over as Dubai Capitals clinch thriller over Desert Vipers - Cricbuzz`,
+    slug: `ilt20-2026-muhammad-arfan-holds-nerve-in-final-over-as-dubai-capitals-2026`,
+    original_title: `ILT20 2026: Muhammad Arfan holds nerve in final over as Dubai Capitals clinch thriller over Desert Vipers - Cricbuzz`,
+    category: `sports`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:22Z`,
+    updated_at: `2026-12-07T04:21:22Z`,
+    source_name: `Cricbuzz`,
+    source_url: `https://www.cricbuzz.com/cricket-news/141183/arfan-holds-nerve-in-final-over-as-dubai-capitals-clinch-thriller`,
+    source_courtesy: `Source: Cricbuzz`,
+    image_url: `/images/articles/ilt20-2026-muhammad-arfan-holds-nerve-in-final-over-as-dubai-capitals-2026.webp`,
+    image_alt: `ILT20 2026: Muhammad Arfan holds nerve in final over as Dubai Capitals clinch thriller over Desert Vipers - Cricbuzz`,
+    image_courtesy: `Image: Cricbuzz (External Source Attribution)`,
+    image_photographer: `Cricbuzz`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `Muhammad Arfan, who had not bowled all night, defended 15 in the final over as Dubai Capitals beat Desert Vipers by four runs in the ILT20 on Sunday (December 6). The win took the Capitals above the Vipers into fourth place on the table. As`,
+    content: `Muhammad Arfan, who had not bowled all night, defended 15 in the final over as Dubai Capitals beat Desert Vipers by four runs in the ILT20 on Sunday (December 6). The win took the Capitals above the Vipers into fourth place on the table. Asked to bat, Capitals were 76 for 5 at one stage before Rovman Powell and Hassan Khan lifted them to 154/6.
+
+Vipers lost regular wickets but Shimron Hetmyer's 45 off 26 took the chase to the last over before Arfan had him caught off the third ball and completed a fine over to help Capitals prevail in a thrilling finish. The Capitals started well in the first innings as Phil Salt and Faf du Plessis added 53 in quick time.
+
+Salt also reached 9000 T20 runs with a pulled six off Mujeeb Ur Rahman. The partnership ended when du Plessis was out for 19, pulling Tom Curran to deep mid-wicket in the final over of the Powerplay. The spinners then turned the innings. Nangeyalia Kharoti removed Sediqullah Atal and Sam Billings, and Shadab Khan accounted for Marcus Stoinis and Salt, who was out for 48 off 33, as four wickets fell for 23 runs.
+
+Kharoti and Shadab gave away only 38 runs between them in their eight overs for four wickets. Powell and Hassan then provided the late lift as they added 78. Hassan got some much-needed boundaries off the spinners in the middle overs before Powell's blitz in the death overs. The West Indian struck three sixes off Curran in the 19th over and added another maximum in the final over off David Payne as he finished with 41 off 29, while Hassan was not out on 34 off 24, with the pair taking the Capitals past 150.
+
+The Vipers suffered an early setback in the chase, losing Babar Azam in the second over as he was caught at slip off Mark Adair for 3. Joe Clarke struck a six and a four off Hassan before getting caught as Powell ran in from long-off to take a good catch. Andries Gous hit three fours and a six in his 26 off 22, but Noor Ahmad bowled him with the first ball of his spell.
+
+Muhammad Zuhaib then had Shadab caught at long-off and Salt ran out Hasan Nawaz with a direct hit from sweeper cover, leaving the Vipers at 85/5, needing 70 off 35. Hetmyer kept them in the game, striking two successive sixes in the 18th over off Dushmantha Chameera after he missed his yorkers.
+
+Powell then put down a tough chance at long-on in Stoinis' over, and Hetmyer followed with a six over backward square, leaving 16 to get off the last six balls. Captain Billings turned to Arfan, who bowled round the wicket and kept it full outside off. Hetmyer charged down the pitch for a big hit and got a toe-end to Powell at long-off.
+
+Kharoti then hit a four and ran two more off the last three balls, but the Vipers finished five short of the target. <b>Brief scores:</b> Dubai Capitals 154/6 in 20 overs (Phil Salt 48, Rovman Powell 41; Nangeyalia Kharoti 2-18, Shadab Khan 2-20) beat Desert Vipers 150/8 in 20 overs (Shimron Hetmyer 45, Andries Gous 26; Mark Adair 2-28, Muhammad Zuhaib 1-9) by 4 runs.
+
+---
+
+**Original Source:** [Cricbuzz](https://www.cricbuzz.com/cricket-news/141183/arfan-holds-nerve-in-final-over-as-dubai-capitals-clinch-thriller)`,
+    title_en: `ILT20 2026: Muhammad Arfan holds nerve in final over as Dubai Capitals clinch thriller over Desert Vipers - Cricbuzz`,
+    summary_en: `Muhammad Arfan, who had not bowled all night, defended 15 in the final over as Dubai Capitals beat Desert Vipers by four runs in the ILT20 on Sunday (December 6). The win took the Capitals above the Vipers into fourth place on the table. As`,
+    content_en: `Muhammad Arfan, who had not bowled all night, defended 15 in the final over as Dubai Capitals beat Desert Vipers by four runs in the ILT20 on Sunday (December 6). The win took the Capitals above the Vipers into fourth place on the table. Asked to bat, Capitals were 76 for 5 at one stage before Rovman Powell and Hassan Khan lifted them to 154/6.
+
+Vipers lost regular wickets but Shimron Hetmyer's 45 off 26 took the chase to the last over before Arfan had him caught off the third ball and completed a fine over to help Capitals prevail in a thrilling finish. The Capitals started well in the first innings as Phil Salt and Faf du Plessis added 53 in quick time.
+
+Salt also reached 9000 T20 runs with a pulled six off Mujeeb Ur Rahman. The partnership ended when du Plessis was out for 19, pulling Tom Curran to deep mid-wicket in the final over of the Powerplay. The spinners then turned the innings. Nangeyalia Kharoti removed Sediqullah Atal and Sam Billings, and Shadab Khan accounted for Marcus Stoinis and Salt, who was out for 48 off 33, as four wickets fell for 23 runs.
+
+Kharoti and Shadab gave away only 38 runs between them in their eight overs for four wickets. Powell and Hassan then provided the late lift as they added 78. Hassan got some much-needed boundaries off the spinners in the middle overs before Powell's blitz in the death overs. The West Indian struck three sixes off Curran in the 19th over and added another maximum in the final over off David Payne as he finished with 41 off 29, while Hassan was not out on 34 off 24, with the pair taking the Capitals past 150.
+
+The Vipers suffered an early setback in the chase, losing Babar Azam in the second over as he was caught at slip off Mark Adair for 3. Joe Clarke struck a six and a four off Hassan before getting caught as Powell ran in from long-off to take a good catch. Andries Gous hit three fours and a six in his 26 off 22, but Noor Ahmad bowled him with the first ball of his spell.
+
+Muhammad Zuhaib then had Shadab caught at long-off and Salt ran out Hasan Nawaz with a direct hit from sweeper cover, leaving the Vipers at 85/5, needing 70 off 35. Hetmyer kept them in the game, striking two successive sixes in the 18th over off Dushmantha Chameera after he missed his yorkers.
+
+Powell then put down a tough chance at long-on in Stoinis' over, and Hetmyer followed with a six over backward square, leaving 16 to get off the last six balls. Captain Billings turned to Arfan, who bowled round the wicket and kept it full outside off. Hetmyer charged down the pitch for a big hit and got a toe-end to Powell at long-off.
+
+Kharoti then hit a four and ran two more off the last three balls, but the Vipers finished five short of the target. <b>Brief scores:</b> Dubai Capitals 154/6 in 20 overs (Phil Salt 48, Rovman Powell 41; Nangeyalia Kharoti 2-18, Shadab Khan 2-20) beat Desert Vipers 150/8 in 20 overs (Shimron Hetmyer 45, Andries Gous 26; Mark Adair 2-28, Muhammad Zuhaib 1-9) by 4 runs.
+
+---
+
+**Original Source:** [Cricbuzz](https://www.cricbuzz.com/cricket-news/141183/arfan-holds-nerve-in-final-over-as-dubai-capitals-clinch-thriller)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Cricbuzz.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for ILT20 2026: Muhammad Arfan holds nerve in final over as Dubai Capitals clinch thriller over Desert Vipers - Cricbuzz.`,
+    primary_source: `Cricbuzz`,
+  },
+  {
+    id: 748,
+    title: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    slug: `sports-breaking-report-80179-748-2026`,
+    original_title: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    category: `sports`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `5 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:23Z`,
+    updated_at: `2026-12-07T04:21:23Z`,
+    source_name: `BBC`,
+    source_url: `https://www.bbc.com/hindi/articles/cmpdw8wv8413o`,
+    source_courtesy: `Source: BBC`,
+    image_url: `/images/articles/sports-breaking-report-80179-748-2026.jpg`,
+    image_alt: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    image_courtesy: `Image: BBC (External Source Attribution)`,
+    image_photographer: `BBC`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Sports, News, India`,
+    summary: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.`,
+    content: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.
+
+मशहूर गीतकार और फ़िल्म पटकथा लेखक जावेद अख़्तर, पूर्व भारतीय कप्तान कपिल देव और मोहम्मद अज़हरुद्दीन ने गंभीर के बयान की आलोचना की है.
+
+वहीं, पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास ने भी इस विवाद पर प्रतिक्रिया देते हुए गंभीर को सम्मान और 'ज़िम्मेदारी का पाठ' पढ़ाया है.
+
+ज़हीर अब्बास ने उस वक़्त को याद किया जब भारत और पाकिस्तान के बीच जंग चल रही थी, तब वो और गावस्कर एक ही ड्रेसिंग रूम में थे.
+
+हालांकि, इस विवाद के बीच पूर्व क्रिकेटर योगराज सिंह ने गंभीर का समर्थन किया है. उन्होंने भारतीय टीम के मुख्य कोच की तारीफ़ की है.
+
+दरअसल, गौतम गंभीर ने न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सिरीज़ ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस में पूर्व क्रिकेटरों और कमेंटेटरों पर तीखी टिप्पणी की थी.
+
+उन्होंने कहा था कि ड्रेसिंग रूम के बाहर के लोगों की राय उनके लिए मायने नहीं रखती और "उतना ही बोलना जितना ले पाओ".
+
+बिना नाम लिए उन्होंने कमेंटेटरों पर निशाना साधते हुए कहा कि वे कौन हैं, जो सालों से 'एनआरआई स्टेटस' बनाए हुए हैं या 20 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने यह भी कहा था कि कुछ कमेंटेटरों ने कभी क्रिकेट बैट को हाथ तक नहीं लगाया.
+
+इन बयानों को सुनील गावस्कर, रवि शास्त्री और हर्षा भोगले से जोड़कर देखा गया. इसके बाद कई दिग्गज क्रिकेटरों और खेल विशेषज्ञों ने गंभीर के बयान की आलोचना की.
+
+### पूर्व पाकिस्तानी क्रिकेटर ज़हीर अब्बास ने क्या कहा
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+गौतम गंभीर और पूर्व क्रिकेटरों के बीच जारी विवाद में अब पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास की टिप्पणी भी सामने आई है. उन्होंने गंभीर की टिप्पणियों की आलोचना करते हुए कहा कि भारतीय टीम के मुख्य कोच को अपने पद की गरिमा और ज़िम्मेदारी का ध्यान रखना चाहिए.
+
+'द टेलीग्राफ ऑनलाइन' से बातचीत में ज़हीर अब्बास ने 1971 के भारत-पाकिस्तान युद्ध के दौरान ऑस्ट्रेलिया में सुनील गावस्कर के साथ बिताए समय को याद किया.
+
+उन्होंने बताया कि उस समय दोनों देशों के बीच युद्ध चल रहा था, लेकिन भारत और पाकिस्तान के क्रिकेटर एक ही टीम के ड्रेसिंग रूम में साथ थे
+
+दरअसल, तब वर्ल्ड इलेवन के दौरे पर आई टीम में शामिल 17 खिलाड़ियों में से छह भारत और पाकिस्तान के थे. गावस्कर, बिशन सिंह बेदी और फ़ारुख़ इंजीनियर तीन भारतीय खिलाड़ी थे.
+
+वहीं,अब्बास, इंतिख़ाब आलम और आसिफ़ मसूद, तीन पाकिस्तानी खिलाड़ी थे. यह दौरा दिसंबर में हुए उस युद्ध के दौरान था, जिसके बाद बांग्लादेश एक अलग देश बना था.
+
+ज़हीर अब्बास ने इस घटना का ज़िक्र करते हुए कहा कि राजनीतिक और राष्ट्रीय मतभेदों से ऊपर खेल में एक-दूसरे के प्रति सम्मान होना चाहिए.
+
+उन्होंने गंभीर को संदेश देते हुए कहा कि मुख्य कोच के तौर पर उनके शब्दों और व्यवहार का असर युवा खिलाड़ियों के साथ-साथ पूरे समाज पर पड़ता है.
+
+अब्बास ने कहा, "मैं गौतम गंभीर से कहना चाहता हूं कि सबसे पहली और महत्वपूर्ण बात सम्मान है. सम्मान इसलिए ज़रूरी है, क्योंकि इससे युवा क्रिकेटरों और समाज को एक अहम संदेश मिलता है. जब भारतीय टीम का हेड कोच इस तरह की भाषा का इस्तेमाल करता है, तो क्रिकेट को फ़ॉलो करने वाले लोगों और युवा खिलाड़ियों के बीच क्या संदेश जाएगा? भारत में क्रिकेट सबसे बड़ा खेल है और ऐसे में आपकी ज़िम्मेदारी भी बढ़ जाती है."
+
+'एशियन ब्रैडमैन' के नाम से मशहूर अब्बास ने कहा, "आज भी पाकिस्तान में गावस्कर का सम्मान किया जाता है, क्योंकि वह एक महान खिलाड़ी थे. वह खेल को अच्छी तरह समझते हैं. मैं आज की युवा पीढ़ी को याद दिलाना चाहता हूं कि 1971 के युद्ध के दौरान भारतीय और पाकिस्तानी खिलाड़ियों ने एक-दूसरे के ख़िलाफ़ भी खेला था और एक ही टीम में साथ भी खेले थे."
+
+वर्ल्ड इलेवन के ड्रेसिंग रूम में साथ बिताए समय को याद करते हुए अब्बास ने कहा, "साथी क्रिकेटर होने के नाते हम खेल भावना, ईमानदारी और सम्मान के महत्व को समझते थे. ये ऐसी बातें हैं जो मैदान की सीमा से भी आगे जाती हैं."
+
+ज़हीर अब्बास ने भारतीय क्रिकेट कंट्रोल बोर्ड (बीसीसीआई ) से भी इस मामले में हस्तक्षेप करने की अपील की.
+
+उन्होंने कहा कि बोर्ड को गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना का जवाब इस तरह नहीं दिया जाता.
+
+अब्बास के मुताबिक़, कमेंटेटर्स का काम खेल का विश्लेषण करना और खिलाड़ियों और टीम के प्रदर्शन पर अपनी राय रखना है. ऐसे में गंभीर को उनकी आलोचनाओं का जवाब मर्यादित भाषा में देना चाहिए था.
+
+उन्होंने कहा, "जनता हर चीज़ देख रही है और बीसीसीआई को गौतम गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना से निपटने का यह तरीक़ा नहीं है. कमेंटेटर्स का काम खेल का विश्लेषण करना और आलोचनात्मक टिप्पणियां करना है. फिर इस तरह की भाषा इस्तेमाल करने की क्या ज़रूरत थी?"
+
+### जावेद अख़्तर ने कहा- माफ़ी मांगों या इस्तीफ़ा दो
+
+जावेद अख़्तर ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर सुनील गावस्कर का समर्थन करते हुए उनकी जमकर तारीफ़ की.
+
+उन्होंने गावस्कर को भारतीय क्रिकेट का नेशनल आइकन बताते हुए कहा कि उनका अपमान किसी भी सूरत में स्वीकार नहीं किया जा सकता.
+
+अख़्तर ने अपनी पोस्ट में लिखा , "एक भारतीय होने के नाते मुझे गर्व है कि सुनील गावस्कर जैसे व्यक्ति का जन्म मेरे देश में हुआ. वह अब तक के महानतम खिलाड़ियों में से एक हैं. महान क्रिकेटर होने के साथ-साथ वह बेहद शालीन और सभ्य इंसान भी हैं. हम सभी को उन पर गर्व है. वह हमारे नेशनल आइकन हैं."
+
+उन्होंने आगे लिखा, "उनका अपमान करना हमारे लिए राष्ट्रीय ध्वज के अपमान जैसा है. यह स्वीकार्य नहीं है. गौतम गंभीर को या तो माफ़ी मांगनी चाहिए या अपने पद से इस्तीफ़ा दे देना चाहिए."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmpdw8wv8413o)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र`,
+    summary_hi: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.`,
+    content_hi: `भारतीय क्रिकेट टीम के हेड कोच गौतम गंभीर और पूर्व क्रिकेटरों व कमेंटेटर्स के बीच जारी विवाद अब तूल पकड़ता जा रहा है.
+
+मशहूर गीतकार और फ़िल्म पटकथा लेखक जावेद अख़्तर, पूर्व भारतीय कप्तान कपिल देव और मोहम्मद अज़हरुद्दीन ने गंभीर के बयान की आलोचना की है.
+
+वहीं, पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास ने भी इस विवाद पर प्रतिक्रिया देते हुए गंभीर को सम्मान और 'ज़िम्मेदारी का पाठ' पढ़ाया है.
+
+ज़हीर अब्बास ने उस वक़्त को याद किया जब भारत और पाकिस्तान के बीच जंग चल रही थी, तब वो और गावस्कर एक ही ड्रेसिंग रूम में थे.
+
+हालांकि, इस विवाद के बीच पूर्व क्रिकेटर योगराज सिंह ने गंभीर का समर्थन किया है. उन्होंने भारतीय टीम के मुख्य कोच की तारीफ़ की है.
+
+दरअसल, गौतम गंभीर ने न्यूज़ीलैंड के ख़िलाफ़ टेस्ट सिरीज़ ड्रॉ होने के बाद प्रेस कॉन्फ़्रेंस में पूर्व क्रिकेटरों और कमेंटेटरों पर तीखी टिप्पणी की थी.
+
+उन्होंने कहा था कि ड्रेसिंग रूम के बाहर के लोगों की राय उनके लिए मायने नहीं रखती और "उतना ही बोलना जितना ले पाओ".
+
+बिना नाम लिए उन्होंने कमेंटेटरों पर निशाना साधते हुए कहा कि वे कौन हैं, जो सालों से 'एनआरआई स्टेटस' बनाए हुए हैं या 20 साल से कमेंट्री बॉक्स में बैठे हैं. उन्होंने यह भी कहा था कि कुछ कमेंटेटरों ने कभी क्रिकेट बैट को हाथ तक नहीं लगाया.
+
+इन बयानों को सुनील गावस्कर, रवि शास्त्री और हर्षा भोगले से जोड़कर देखा गया. इसके बाद कई दिग्गज क्रिकेटरों और खेल विशेषज्ञों ने गंभीर के बयान की आलोचना की.
+
+### पूर्व पाकिस्तानी क्रिकेटर ज़हीर अब्बास ने क्या कहा
+
+बीबीसी हिन्दी के संपादक आपके लिए लेकर आए हैं स्पेशल स्टोरीज़
+
+गौतम गंभीर और पूर्व क्रिकेटरों के बीच जारी विवाद में अब पाकिस्तान के पूर्व दिग्गज बल्लेबाज़ ज़हीर अब्बास की टिप्पणी भी सामने आई है. उन्होंने गंभीर की टिप्पणियों की आलोचना करते हुए कहा कि भारतीय टीम के मुख्य कोच को अपने पद की गरिमा और ज़िम्मेदारी का ध्यान रखना चाहिए.
+
+'द टेलीग्राफ ऑनलाइन' से बातचीत में ज़हीर अब्बास ने 1971 के भारत-पाकिस्तान युद्ध के दौरान ऑस्ट्रेलिया में सुनील गावस्कर के साथ बिताए समय को याद किया.
+
+उन्होंने बताया कि उस समय दोनों देशों के बीच युद्ध चल रहा था, लेकिन भारत और पाकिस्तान के क्रिकेटर एक ही टीम के ड्रेसिंग रूम में साथ थे
+
+दरअसल, तब वर्ल्ड इलेवन के दौरे पर आई टीम में शामिल 17 खिलाड़ियों में से छह भारत और पाकिस्तान के थे. गावस्कर, बिशन सिंह बेदी और फ़ारुख़ इंजीनियर तीन भारतीय खिलाड़ी थे.
+
+वहीं,अब्बास, इंतिख़ाब आलम और आसिफ़ मसूद, तीन पाकिस्तानी खिलाड़ी थे. यह दौरा दिसंबर में हुए उस युद्ध के दौरान था, जिसके बाद बांग्लादेश एक अलग देश बना था.
+
+ज़हीर अब्बास ने इस घटना का ज़िक्र करते हुए कहा कि राजनीतिक और राष्ट्रीय मतभेदों से ऊपर खेल में एक-दूसरे के प्रति सम्मान होना चाहिए.
+
+उन्होंने गंभीर को संदेश देते हुए कहा कि मुख्य कोच के तौर पर उनके शब्दों और व्यवहार का असर युवा खिलाड़ियों के साथ-साथ पूरे समाज पर पड़ता है.
+
+अब्बास ने कहा, "मैं गौतम गंभीर से कहना चाहता हूं कि सबसे पहली और महत्वपूर्ण बात सम्मान है. सम्मान इसलिए ज़रूरी है, क्योंकि इससे युवा क्रिकेटरों और समाज को एक अहम संदेश मिलता है. जब भारतीय टीम का हेड कोच इस तरह की भाषा का इस्तेमाल करता है, तो क्रिकेट को फ़ॉलो करने वाले लोगों और युवा खिलाड़ियों के बीच क्या संदेश जाएगा? भारत में क्रिकेट सबसे बड़ा खेल है और ऐसे में आपकी ज़िम्मेदारी भी बढ़ जाती है."
+
+'एशियन ब्रैडमैन' के नाम से मशहूर अब्बास ने कहा, "आज भी पाकिस्तान में गावस्कर का सम्मान किया जाता है, क्योंकि वह एक महान खिलाड़ी थे. वह खेल को अच्छी तरह समझते हैं. मैं आज की युवा पीढ़ी को याद दिलाना चाहता हूं कि 1971 के युद्ध के दौरान भारतीय और पाकिस्तानी खिलाड़ियों ने एक-दूसरे के ख़िलाफ़ भी खेला था और एक ही टीम में साथ भी खेले थे."
+
+वर्ल्ड इलेवन के ड्रेसिंग रूम में साथ बिताए समय को याद करते हुए अब्बास ने कहा, "साथी क्रिकेटर होने के नाते हम खेल भावना, ईमानदारी और सम्मान के महत्व को समझते थे. ये ऐसी बातें हैं जो मैदान की सीमा से भी आगे जाती हैं."
+
+ज़हीर अब्बास ने भारतीय क्रिकेट कंट्रोल बोर्ड (बीसीसीआई ) से भी इस मामले में हस्तक्षेप करने की अपील की.
+
+उन्होंने कहा कि बोर्ड को गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना का जवाब इस तरह नहीं दिया जाता.
+
+अब्बास के मुताबिक़, कमेंटेटर्स का काम खेल का विश्लेषण करना और खिलाड़ियों और टीम के प्रदर्शन पर अपनी राय रखना है. ऐसे में गंभीर को उनकी आलोचनाओं का जवाब मर्यादित भाषा में देना चाहिए था.
+
+उन्होंने कहा, "जनता हर चीज़ देख रही है और बीसीसीआई को गौतम गंभीर के साथ बैठकर उन्हें समझाना चाहिए कि आलोचना से निपटने का यह तरीक़ा नहीं है. कमेंटेटर्स का काम खेल का विश्लेषण करना और आलोचनात्मक टिप्पणियां करना है. फिर इस तरह की भाषा इस्तेमाल करने की क्या ज़रूरत थी?"
+
+### जावेद अख़्तर ने कहा- माफ़ी मांगों या इस्तीफ़ा दो
+
+जावेद अख़्तर ने सोशल मीडिया प्लेटफ़ॉर्म एक्स पर सुनील गावस्कर का समर्थन करते हुए उनकी जमकर तारीफ़ की.
+
+उन्होंने गावस्कर को भारतीय क्रिकेट का नेशनल आइकन बताते हुए कहा कि उनका अपमान किसी भी सूरत में स्वीकार नहीं किया जा सकता.
+
+अख़्तर ने अपनी पोस्ट में लिखा , "एक भारतीय होने के नाते मुझे गर्व है कि सुनील गावस्कर जैसे व्यक्ति का जन्म मेरे देश में हुआ. वह अब तक के महानतम खिलाड़ियों में से एक हैं. महान क्रिकेटर होने के साथ-साथ वह बेहद शालीन और सभ्य इंसान भी हैं. हम सभी को उन पर गर्व है. वह हमारे नेशनल आइकन हैं."
+
+उन्होंने आगे लिखा, "उनका अपमान करना हमारे लिए राष्ट्रीय ध्वज के अपमान जैसा है. यह स्वीकार्य नहीं है. गौतम गंभीर को या तो माफ़ी मांगनी चाहिए या अपने पद से इस्तीफ़ा दे देना चाहिए."
+
+---
+
+**मूल स्रोत (Original Source):** [BBC](https://www.bbc.com/hindi/articles/cmpdw8wv8413o)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Sports श्रेणी से जुड़ी यह रिपोर्ट BBC के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक गौतम गंभीर का विवाद हुआ और 'गंभीर', पूर्व पाकिस्तानी क्रिकेटर को 1971 की जंग का करना पड़ा ज़िक्र से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `BBC`,
+  },
+  {
+    id: 749,
+    title: `Javed Akhtar says Aamir Khan is more script-savvy than Shah Rukh Khan and Salman Khan: ‘Ask a chartered a`,
+    slug: `javed-akhtar-says-aamir-khan-is-more-script-savvy-than-shah-rukh-khan-2026`,
+    original_title: `Javed Akhtar says Aamir Khan is more script-savvy than Shah Rukh Khan and Salman Khan: ‘Ask a chartered a`,
+    category: `entertainment`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:25Z`,
+    updated_at: `2026-12-07T04:21:25Z`,
+    source_name: `The Times of India`,
+    source_url: `https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-says-aamir-khan-is-more-script-savvy-than-shah-rukh-khan-and-salman-khan-ask-a-chartered-accountant-who-is-financially-more-savvy-out-of-the-three/articleshow/136502244.cms`,
+    source_courtesy: `Source: The Times of India`,
+    image_url: `/images/articles/javed-akhtar-says-aamir-khan-is-more-script-savvy-than-shah-rukh-khan-2026.jpg`,
+    image_alt: `Javed Akhtar says Aamir Khan is more script-savvy than Shah Rukh Khan and Salman Khan: ‘Ask a chartered a`,
+    image_courtesy: `Image: The Times of India (External Source Attribution)`,
+    image_photographer: `The Times of India`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `Veteran lyricist and screenwriter Javed Akhtar believes Aamir Khan has a better understanding of scripts than his contemporaries Shah Rukh Khan and Salman Khan. During a recent conversation with Komal Nahta, Javed was asked to assess the th`,
+    content: `Veteran lyricist and screenwriter Javed Akhtar believes Aamir Khan has a better understanding of scripts than his contemporaries Shah Rukh Khan and Salman Khan. During a recent conversation with Komal Nahta, Javed was asked to assess the three Bollywood superstars on various parameters, including their financial acumen and ability to identify good scripts.
+
+While he chose not to weigh in on their financial decisions, he was quick to name his pick when it came to script selection.When asked which of the three actors was the most financially savvy, Akhtar refrained from making a choice, saying he had no experience of handling financial dealings with them.
+
+He said, “I can't answer who is the most financially savvy. Please ask that question to some Chartered Accountant! I don't know about it as I have never done financial deals with them. Toh main kaise bata sakta hoon?”However, he had a definite answer when the conversation shifted to their script choices.
+
+The screenwriter picked Aamir, pointing out that the actor has consistently explored a wider variety of subjects and roles compared to Shah Rukh and Salman. Explaining his preference, he said, “As for who is the most script-savvy, I feel it would be Aamir. The number of variations that Aamir has attempted, neither the other two nor the other actors have attempted.
+
+Hence, I would choose Aamir.”On work front, Aamir Khan was last seen in R. S. Prasanna's 'Sitaare Zameen Par'. Released in June 2025, the film was positioned as a spiritual sequel to his 2007 release 'Taare Zameen Par'. It starred Genelia D'Souza as the female lead and revolved around a suspended basketball coach who is assigned community service.
+
+As part of his punishment, he must train a team of players with disabilities for an upcoming basketball tournament. The film is currently available for streaming on SonyLIV.Salman Khan, meanwhile, is currently seen in theatres with his latest release, 'Maatrubhumi: May War Rest in Peace'.
+
+Directed by Apoorva Lakhia, the film draws inspiration from the 2020 India-China border clashes. Salman plays Colonel Sandeep, also known as Sandy, while Chitrangada Singh essays the role of Sakshi.Shah Rukh Khan, on the other hand, is preparing for the release of his upcoming film 'King'.
+
+Helmed by Siddharth Anand, the action entertainer features Suhana Khan, Abhishek Bachchan, Deepika Padukone, Anil Kapoor, Rani Mukerji, Jaideep Ahlawat, Raghav Juyal and Abhay Verma in key roles. The film is scheduled to arrive in cinemas on December 24.Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-says-aamir-khan-is-more-script-savvy-than-shah-rukh-khan-and-salman-khan-ask-a-chartered-accountant-who-is-financially-more-savvy-out-of-the-three/articleshow/136502244.cms)`,
+    title_en: `Javed Akhtar says Aamir Khan is more script-savvy than Shah Rukh Khan and Salman Khan: ‘Ask a chartered a`,
+    summary_en: `Veteran lyricist and screenwriter Javed Akhtar believes Aamir Khan has a better understanding of scripts than his contemporaries Shah Rukh Khan and Salman Khan. During a recent conversation with Komal Nahta, Javed was asked to assess the th`,
+    content_en: `Veteran lyricist and screenwriter Javed Akhtar believes Aamir Khan has a better understanding of scripts than his contemporaries Shah Rukh Khan and Salman Khan. During a recent conversation with Komal Nahta, Javed was asked to assess the three Bollywood superstars on various parameters, including their financial acumen and ability to identify good scripts.
+
+While he chose not to weigh in on their financial decisions, he was quick to name his pick when it came to script selection.When asked which of the three actors was the most financially savvy, Akhtar refrained from making a choice, saying he had no experience of handling financial dealings with them.
+
+He said, “I can't answer who is the most financially savvy. Please ask that question to some Chartered Accountant! I don't know about it as I have never done financial deals with them. Toh main kaise bata sakta hoon?”However, he had a definite answer when the conversation shifted to their script choices.
+
+The screenwriter picked Aamir, pointing out that the actor has consistently explored a wider variety of subjects and roles compared to Shah Rukh and Salman. Explaining his preference, he said, “As for who is the most script-savvy, I feel it would be Aamir. The number of variations that Aamir has attempted, neither the other two nor the other actors have attempted.
+
+Hence, I would choose Aamir.”On work front, Aamir Khan was last seen in R. S. Prasanna's 'Sitaare Zameen Par'. Released in June 2025, the film was positioned as a spiritual sequel to his 2007 release 'Taare Zameen Par'. It starred Genelia D'Souza as the female lead and revolved around a suspended basketball coach who is assigned community service.
+
+As part of his punishment, he must train a team of players with disabilities for an upcoming basketball tournament. The film is currently available for streaming on SonyLIV.Salman Khan, meanwhile, is currently seen in theatres with his latest release, 'Maatrubhumi: May War Rest in Peace'.
+
+Directed by Apoorva Lakhia, the film draws inspiration from the 2020 India-China border clashes. Salman plays Colonel Sandeep, also known as Sandy, while Chitrangada Singh essays the role of Sakshi.Shah Rukh Khan, on the other hand, is preparing for the release of his upcoming film 'King'.
+
+Helmed by Siddharth Anand, the action entertainer features Suhana Khan, Abhishek Bachchan, Deepika Padukone, Anil Kapoor, Rani Mukerji, Jaideep Ahlawat, Raghav Juyal and Abhay Verma in key roles. The film is scheduled to arrive in cinemas on December 24.Get the latest Bollywood & Entertainment News, and more.
+
+Download the TOI app.Give your child the gift of confidence! Claim your exclusive TOI Masterclass spot today!
+
+---
+
+**Original Source:** [The Times of India](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-says-aamir-khan-is-more-script-savvy-than-shah-rukh-khan-and-salman-khan-ask-a-chartered-accountant-who-is-financially-more-savvy-out-of-the-three/articleshow/136502244.cms)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to The Times of India.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Javed Akhtar says Aamir Khan is more script-savvy than Shah Rukh Khan and Salman Khan: ‘Ask a chartered a.`,
+    primary_source: `The Times of India`,
+  },
+  {
+    id: 750,
+    title: `Salman Khan Maatrubhumi: माइनस में तापमान, कम ऑक्सीजन... सलमान की फिल्म मातृभूमि की शूटिंग में बेहोश हुए लोग, एक्टर का खुलासा - AajTak`,
+    slug: `salman-khan-maatrubhumi-aajtak-2026`,
+    original_title: `Salman Khan Maatrubhumi: माइनस में तापमान, कम ऑक्सीजन... सलमान की फिल्म मातृभूमि की शूटिंग में बेहोश हुए लोग, एक्टर का खुलासा - AajTak`,
+    category: `entertainment`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `2 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:31Z`,
+    updated_at: `2026-12-07T04:21:31Z`,
+    source_name: `AajTak`,
+    source_url: `https://www.aajtak.in/entertainment/bollywood-news/story/salman-khan-maatrubhumi-ladakh-shooting-difficulties-actor-reveals-amid-box-office-struggle-tmovj-dskc-2715813-2026-12-06`,
+    source_courtesy: `Source: AajTak`,
+    image_url: `https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b1581539311b-maatrubhumi-ladakh-shoot-and-difficulties-063754521.jpg`,
+    image_alt: `Salman Khan Maatrubhumi: माइनस में तापमान, कम ऑक्सीजन... सलमान की फिल्म मातृभूमि की शूटिंग में बेहोश हुए लोग, एक्टर का खुलासा - AajTak`,
+    image_courtesy: `Image: AajTak (External Source Attribution)`,
+    image_photographer: `AajTak`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Entertainment, News, India`,
+    summary: `सलमान खान की फिल्म मातृभूमि मे वॉर रेस्ट इन पीस को लेकर काफी चर्चा हो रही है. फिल्म सिनेमाघरों में रिलीज हो चुकी है, जिसे ऑडियंस से मिला-जुला रिस्पॉन्स मिल रहा है. इसकी कहानी बॉर्डर पर मौजूद जवानों के संघर्ष और बलिदान के साथ उनके इमोशन्स को`,
+    content: `सलमान खान की फिल्म मातृभूमि मे वॉर रेस्ट इन पीस को लेकर काफी चर्चा हो रही है. फिल्म सिनेमाघरों में रिलीज हो चुकी है, जिसे ऑडियंस से मिला-जुला रिस्पॉन्स मिल रहा है. इसकी कहानी बॉर्डर पर मौजूद जवानों के संघर्ष और बलिदान के साथ उनके इमोशन्स को भी दिखाती है. फिल्म शूटिंग लद्दाख में हुई थी, जहां कड़ाके की ठंड और कम ऑक्सीजन के बीच पूरी टीम को काम करना पड़ा.
+
+और पढ़ेंफिल्म में चीनी सैनिक का रोल निभाने वाले एक्टर तेनजिन बोद ने शूटिंग के दौरान आई मुश्किलों के बारे में बताया है. उन्होंने खुलासा किया कि सेट पर कई लोग घायल हुए थे. कुछ लोगों को फ्रैक्चर तक हो गया था, जबकि कई लोग शूटिंग के दौरान बेहोश भी हो गए थे.शूटिंग के दौरान घायल हुए कई लोगन्यूज18 से बातचीत में तेनजिन बोद ने बताया कि लद्दाख में फिल्म की शूटिंग करना आसान नहीं था.
+
+वहां का मौसम और हालात इतने मुश्किल थे कि कई लोगों को चोट लग गई थी. इनमें जूनियर आर्टिस्ट भी शामिल थे.एक्टर ने कहा- सेट पर कई लोग घायल हुए थे. बहुत से लोगों को चोट लगी थी, जिनमें जूनियर आर्टिस्ट भी शामिल थे. कुछ लोगों को फ्रैक्चर भी हुआ था. मुझे लगता है कि ऐसा एक मामला सामने आया था.
+
+तेनजिन ने बताया कि शूटिंग के दौरान लोगों को काफी परेशानियों का सामना करना पड़ा. हालांकि, मेकर्स ने मेडिकल मदद के लिए पहले से इंतजाम किए हुए थे. सेट पर एंबुलेंस और ऑक्सीजन की सुविधा मौजूद रहती थी. Advertisement        एक्टर ने कहा- सेट पर हमेशा एंबुलेंस और ऑक्सीजन की सुविधा मौजूद रहती थी.
+
+इसलिए मेडिकल मदद के मामले में कोई बड़ी परेशानी नहीं हुई. लेकिन हां, काफी दिक्कतें थीं और लोगों को शूटिंग के दौरान मुश्किलों का सामना करना पड़ा. कई लोग तो बेहोश भी हो गए थे.सलमान के करियर की सबसे मुश्किल फिल्म इससे पहले फिल्म के डायरेक्टर अपूर्व लाखिया ने भी लद्दाख में शूटिंग के मुश्किल अनुभव शेयर किए थे.
+
+उन्होंने बताया था कि फिल्म की टीम ने करीब 40 दिन लद्दाख में शूटिंग की. वहां ऑक्सीजन की कमी और जमा देने वाली ठंड के कारण काम करना काफी मुश्किल था. सलमान ने भी इस फिल्म को उनके करियर की सबसे मुश्किल बताया था, क्योंकि उन्हें इसके लिए काफी मेहनत करनी पड़ी थी. बात करें फिल्म मातृभूमि के बॉक्स ऑफिस कलेक्शन की, तो ये दो दिनों में अभी तक 13 करोड़ के आसपास कमा पाई है.
+
+सलमान के स्टारडम के मुताबिक ये कमाई कम तो है. अब देखना है कि रविवार को क्या हाल होता है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/salman-khan-maatrubhumi-ladakh-shooting-difficulties-actor-reveals-amid-box-office-struggle-tmovj-dskc-2715813-2026-12-06)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `Salman Khan Maatrubhumi: माइनस में तापमान, कम ऑक्सीजन... सलमान की फिल्म मातृभूमि की शूटिंग में बेहोश हुए लोग, एक्टर का खुलासा - AajTak`,
+    summary_hi: `सलमान खान की फिल्म मातृभूमि मे वॉर रेस्ट इन पीस को लेकर काफी चर्चा हो रही है. फिल्म सिनेमाघरों में रिलीज हो चुकी है, जिसे ऑडियंस से मिला-जुला रिस्पॉन्स मिल रहा है. इसकी कहानी बॉर्डर पर मौजूद जवानों के संघर्ष और बलिदान के साथ उनके इमोशन्स को`,
+    content_hi: `सलमान खान की फिल्म मातृभूमि मे वॉर रेस्ट इन पीस को लेकर काफी चर्चा हो रही है. फिल्म सिनेमाघरों में रिलीज हो चुकी है, जिसे ऑडियंस से मिला-जुला रिस्पॉन्स मिल रहा है. इसकी कहानी बॉर्डर पर मौजूद जवानों के संघर्ष और बलिदान के साथ उनके इमोशन्स को भी दिखाती है. फिल्म शूटिंग लद्दाख में हुई थी, जहां कड़ाके की ठंड और कम ऑक्सीजन के बीच पूरी टीम को काम करना पड़ा.
+
+और पढ़ेंफिल्म में चीनी सैनिक का रोल निभाने वाले एक्टर तेनजिन बोद ने शूटिंग के दौरान आई मुश्किलों के बारे में बताया है. उन्होंने खुलासा किया कि सेट पर कई लोग घायल हुए थे. कुछ लोगों को फ्रैक्चर तक हो गया था, जबकि कई लोग शूटिंग के दौरान बेहोश भी हो गए थे.शूटिंग के दौरान घायल हुए कई लोगन्यूज18 से बातचीत में तेनजिन बोद ने बताया कि लद्दाख में फिल्म की शूटिंग करना आसान नहीं था.
+
+वहां का मौसम और हालात इतने मुश्किल थे कि कई लोगों को चोट लग गई थी. इनमें जूनियर आर्टिस्ट भी शामिल थे.एक्टर ने कहा- सेट पर कई लोग घायल हुए थे. बहुत से लोगों को चोट लगी थी, जिनमें जूनियर आर्टिस्ट भी शामिल थे. कुछ लोगों को फ्रैक्चर भी हुआ था. मुझे लगता है कि ऐसा एक मामला सामने आया था.
+
+तेनजिन ने बताया कि शूटिंग के दौरान लोगों को काफी परेशानियों का सामना करना पड़ा. हालांकि, मेकर्स ने मेडिकल मदद के लिए पहले से इंतजाम किए हुए थे. सेट पर एंबुलेंस और ऑक्सीजन की सुविधा मौजूद रहती थी. Advertisement        एक्टर ने कहा- सेट पर हमेशा एंबुलेंस और ऑक्सीजन की सुविधा मौजूद रहती थी.
+
+इसलिए मेडिकल मदद के मामले में कोई बड़ी परेशानी नहीं हुई. लेकिन हां, काफी दिक्कतें थीं और लोगों को शूटिंग के दौरान मुश्किलों का सामना करना पड़ा. कई लोग तो बेहोश भी हो गए थे.सलमान के करियर की सबसे मुश्किल फिल्म इससे पहले फिल्म के डायरेक्टर अपूर्व लाखिया ने भी लद्दाख में शूटिंग के मुश्किल अनुभव शेयर किए थे.
+
+उन्होंने बताया था कि फिल्म की टीम ने करीब 40 दिन लद्दाख में शूटिंग की. वहां ऑक्सीजन की कमी और जमा देने वाली ठंड के कारण काम करना काफी मुश्किल था. सलमान ने भी इस फिल्म को उनके करियर की सबसे मुश्किल बताया था, क्योंकि उन्हें इसके लिए काफी मेहनत करनी पड़ी थी. बात करें फिल्म मातृभूमि के बॉक्स ऑफिस कलेक्शन की, तो ये दो दिनों में अभी तक 13 करोड़ के आसपास कमा पाई है.
+
+सलमान के स्टारडम के मुताबिक ये कमाई कम तो है. अब देखना है कि रविवार को क्या हाल होता है.---- समाप्त ----      ये भी देखें
+
+---
+
+**मूल स्रोत (Original Source):** [AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/salman-khan-maatrubhumi-ladakh-shooting-difficulties-actor-reveals-amid-box-office-struggle-tmovj-dskc-2715813-2026-12-06)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Entertainment श्रेणी से जुड़ी यह रिपोर्ट AajTak के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक Salman Khan Maatrubhumi: माइनस में तापमान, कम ऑक्सीजन... सलमान की फिल्म मातृभूमि की शूटिंग में बेहोश हुए लोग, एक्टर का खुलासा - AajTak से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `AajTak`,
+  },
+  {
+    id: 751,
+    title: `Shashi Tharoor to host docuseries Itihasa: Ramayana Beyond Borders; show to premiere on December 7 - Moneycontrol.com`,
+    slug: `shashi-tharoor-to-host-docuseries-itihasa-ramayana-beyond-borders-show-2026`,
+    original_title: `Shashi Tharoor to host docuseries Itihasa: Ramayana Beyond Borders; show to premiere on December 7 - Moneycontrol.com`,
+    category: `ramayana`,
+    topic: ``,
+    language: `en`,
+    fomo_badge: `News Wire`,
+    read_time: `3 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:41Z`,
+    updated_at: `2026-12-07T04:21:41Z`,
+    source_name: `Moneycontrol.com`,
+    source_url: `https://www.moneycontrol.com/entertainment/shashi-tharoor-to-host-docuseries-itihasa-ramayana-beyond-borders-show-to-premiere-on-december-7-article-14095103.html`,
+    source_courtesy: `Source: Moneycontrol.com`,
+    image_url: `/images/articles/shashi-tharoor-to-host-docuseries-itihasa-ramayana-beyond-borders-show-2026.jpg`,
+    image_alt: `Shashi Tharoor to host docuseries Itihasa: Ramayana Beyond Borders; show to premiere on December 7 - Moneycontrol.com`,
+    image_courtesy: `Image: Moneycontrol.com (External Source Attribution)`,
+    image_photographer: `Moneycontrol.com`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `The Ramayana is an epic that has travelled far beyond India, finding different interpretations and a place in the cultural traditions of several countries. Exploring this fascinating journey, Discovery India is bringing a new four-part docu`,
+    content: `The Ramayana is an epic that has travelled far beyond India, finding different interpretations and a place in the cultural traditions of several countries. Exploring this fascinating journey, Discovery India is bringing a new four-part docuseries titled Itihasa: Ramayana Beyond Borders with Shashi Tharoor.
+
+Hosted by historian, bestselling author and parliamentarian Dr Shashi Tharoor, the series will premiere on December 7, 2026, at 9 PM on Discovery and discovery+.
+
+A documentary series that delves into the roots of the Ramayana in India and discovers how the characters, stories, and significance of the epic were adapted as it made its journey through Sri Lanka and Southeast Asia. Each episode concentrates on a single character from the four protagonists – Rama, Sita, Hanuman, and Ravana – looking at how these characters have been represented differently.
+
+The series also marks Dr. Shashi Tharoor's first appearance as the host of a docuseries exploring the Ramayana. Sharing his thoughts on the project, he said, “What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures. Its journey is one of transformation, with different societies embracing its stories and making the epic their own. This series offered an opportunity to explore the many cultural interpretations of the Ramayana across the world. It has been wonderful to see the team bring together diverse perspectives. I hope Itihasa: Ramayana Beyond Borders inspires audiences to rediscover this timeless epic and its remarkable global legacy.”
+
+Moving beyond the familiar versions of the epic, the series will look at how its characters have been interpreted in different parts of the world. Rama, who is revered in India for his commitment to duty and righteous rule, is portrayed as Preah Ream, a compassionate Bodhisattva in Cambodia. In Thailand, the character of Phra Ram represents the ideals of kingship.
+
+Sita's journey also takes on different dimensions across cultures. While she is remembered in India for her strength and perseverance, Indonesian interpretations present her as a fearless warrior, while Cambodia portrays her as a woman who determines her own destiny.
+
+While Hanuman is normally revered as the embodiment of loyalty and servitude to Rama, in Thailand he is seen as a valiant commander and clever hero. At the same time, Ravana is also depicted in diverse ways besides the villain we know. King of Sri Lanka and as a father in Cambodia, these countries portray him in alternate and more complex ways.
+
+Under the direction of Sujata Kulshreshtha and Abhimanyu Tewari from Wide Angle Films, Itihasa: Ramayana Beyond Borders with Shashi Tharoor is set to explore the epic through ancient sites, temple sculptures, scenic views and vibrant cultures.
+
+The documentary also features insights from historians, scholars and cultural practitioners from India, Sri Lanka, Cambodia, Indonesia and the Philippines. Their contributions will help audiences understand the historical influences and cultural exchanges that shaped the Ramayana's many versions across the region.
+
+The four-part series will release one episode every week and will be available in seven languages — Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.
+
+Itihasa: Ramayana Beyond Borders with Shashi Tharoor premieres on December 7, 2026, at 9 PM on Discovery and discovery+.
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/entertainment/shashi-tharoor-to-host-docuseries-itihasa-ramayana-beyond-borders-show-to-premiere-on-december-7-article-14095103.html)`,
+    title_en: `Shashi Tharoor to host docuseries Itihasa: Ramayana Beyond Borders; show to premiere on December 7 - Moneycontrol.com`,
+    summary_en: `The Ramayana is an epic that has travelled far beyond India, finding different interpretations and a place in the cultural traditions of several countries. Exploring this fascinating journey, Discovery India is bringing a new four-part docu`,
+    content_en: `The Ramayana is an epic that has travelled far beyond India, finding different interpretations and a place in the cultural traditions of several countries. Exploring this fascinating journey, Discovery India is bringing a new four-part docuseries titled Itihasa: Ramayana Beyond Borders with Shashi Tharoor.
+
+Hosted by historian, bestselling author and parliamentarian Dr Shashi Tharoor, the series will premiere on December 7, 2026, at 9 PM on Discovery and discovery+.
+
+A documentary series that delves into the roots of the Ramayana in India and discovers how the characters, stories, and significance of the epic were adapted as it made its journey through Sri Lanka and Southeast Asia. Each episode concentrates on a single character from the four protagonists – Rama, Sita, Hanuman, and Ravana – looking at how these characters have been represented differently.
+
+The series also marks Dr. Shashi Tharoor's first appearance as the host of a docuseries exploring the Ramayana. Sharing his thoughts on the project, he said, “What I have found fascinating about the Ramayana is the journey it has undertaken across borders, taking on new forms and finding a home in different cultures. Its journey is one of transformation, with different societies embracing its stories and making the epic their own. This series offered an opportunity to explore the many cultural interpretations of the Ramayana across the world. It has been wonderful to see the team bring together diverse perspectives. I hope Itihasa: Ramayana Beyond Borders inspires audiences to rediscover this timeless epic and its remarkable global legacy.”
+
+Moving beyond the familiar versions of the epic, the series will look at how its characters have been interpreted in different parts of the world. Rama, who is revered in India for his commitment to duty and righteous rule, is portrayed as Preah Ream, a compassionate Bodhisattva in Cambodia. In Thailand, the character of Phra Ram represents the ideals of kingship.
+
+Sita's journey also takes on different dimensions across cultures. While she is remembered in India for her strength and perseverance, Indonesian interpretations present her as a fearless warrior, while Cambodia portrays her as a woman who determines her own destiny.
+
+While Hanuman is normally revered as the embodiment of loyalty and servitude to Rama, in Thailand he is seen as a valiant commander and clever hero. At the same time, Ravana is also depicted in diverse ways besides the villain we know. King of Sri Lanka and as a father in Cambodia, these countries portray him in alternate and more complex ways.
+
+Under the direction of Sujata Kulshreshtha and Abhimanyu Tewari from Wide Angle Films, Itihasa: Ramayana Beyond Borders with Shashi Tharoor is set to explore the epic through ancient sites, temple sculptures, scenic views and vibrant cultures.
+
+The documentary also features insights from historians, scholars and cultural practitioners from India, Sri Lanka, Cambodia, Indonesia and the Philippines. Their contributions will help audiences understand the historical influences and cultural exchanges that shaped the Ramayana's many versions across the region.
+
+The four-part series will release one episode every week and will be available in seven languages — Hindi, English, Tamil, Telugu, Bengali, Malayalam and Kannada.
+
+Itihasa: Ramayana Beyond Borders with Shashi Tharoor premieres on December 7, 2026, at 9 PM on Discovery and discovery+.
+
+Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!
+
+Find the best of Al News in one place, specially curated for you every
+        weekend.
+
+Stay on top of the latest tech trends and biggest startup news.
+
+You are already a Moneycontrol Pro user.
+
+---
+
+**Original Source:** [Moneycontrol.com](https://www.moneycontrol.com/entertainment/shashi-tharoor-to-host-docuseries-itihasa-ramayana-beyond-borders-show-to-premiere-on-december-7-article-14095103.html)`,
+    title_hi: ``,
+    summary_hi: ``,
+    content_hi: ``,
+    author_name: `ZestFeedX Wire Desk`,
+    author_bio: `Aggregated wire summary attributed to primary news sources.`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Full report attributed to Moneycontrol.com.`,
+    who_is_affected: `Readers tracking verified news updates across India.`,
+    what_readers_are_searching_for: `Complete coverage and source attribution for Shashi Tharoor to host docuseries Itihasa: Ramayana Beyond Borders; show to premiere on December 7 - Moneycontrol.com.`,
+    primary_source: `Moneycontrol.com`,
+  },
+  {
+    id: 752,
+    title: `माता लाल देवी मंदिर में रामायण प्रसंग का वर्णन, भगवान राम पंचवटी पहुंचे - Dainik Bhaskar`,
+    slug: `ramayana-breaking-report-83671-752-2026`,
+    original_title: `माता लाल देवी मंदिर में रामायण प्रसंग का वर्णन, भगवान राम पंचवटी पहुंचे - Dainik Bhaskar`,
+    category: `ramayana`,
+    topic: ``,
+    language: `hi`,
+    fomo_badge: `न्यूज़ वायर`,
+    read_time: `1 min read`,
+    views_count: 0,
+    shares_count: 0,
+    published_at: `2026-12-07T04:21:44Z`,
+    updated_at: `2026-12-07T04:21:44Z`,
+    source_name: `Dainik Bhaskar`,
+    source_url: `https://www.bhaskar.com/local/punjab/amritsar/news/narration-of-ramayana-episode-in-mata-lal-devi-temple-lord-rama-reached-panchavati-dbp-139909237.html`,
+    source_courtesy: `Source: Dainik Bhaskar`,
+    image_url: `/images/articles/ramayana-breaking-report-83671-752-2026.jpg`,
+    image_alt: `माता लाल देवी मंदिर में रामायण प्रसंग का वर्णन, भगवान राम पंचवटी पहुंचे - Dainik Bhaskar`,
+    image_courtesy: `Image: Dainik Bhaskar (External Source Attribution)`,
+    image_photographer: `Dainik Bhaskar`,
+    image_license: `External Source Attribution`,
+    fact_check_status: `Wire Summary — Attributed to Primary Source`,
+    tags: `Ramayana, News, India`,
+    summary: `माता लाल देवी मंदिर में चल रहे रामायण पाठ के दौरान भगवान श्रीराम की वन यात्रा से जुड़े प्रसंग का भावपूर्ण वर्णन किया गया। कथा के अनुसार, ठाकुर जी चित्रकूट से प्रस्थान कर दंडकारण्य वन से होते हुए पंचवटी पहुंचे। इस यात्रा के दौरान उनकी भेंट ग`,
+    content: `माता लाल देवी मंदिर में चल रहे रामायण पाठ के दौरान भगवान श्रीराम की वन यात्रा से जुड़े प्रसंग का भावपूर्ण वर्णन किया गया। कथा के अनुसार, ठाकुर जी चित्रकूट से प्रस्थान कर दंडकारण्य वन से होते हुए पंचवटी पहुंचे। इस यात्रा के दौरान उनकी भेंट गिद्धराज जटायु से हुई।
+
+इसके उपरांत भगवान श्रीराम ने अगस्त्य मुनि से भेंट की और फिर माता सीता व लक्ष्मण जी सहित पंचवटी में निवास किया। कथा के दौरान बताया गया कि भगवान श्रीराम ने माता सीता जी के साथ वार्तालाप करते हुए उन्हें अग्नि में प्रवेश करवाया। यह लीला रावण के उद्धार और आगे होने वाली घटनाओं से जुड़ी हुई थी।
+
+इसके बाद रावण द्वारा सीता जी के हरण और उन्हें लंका की अशोक वाटिका में रखे जाने के प्रसंग का वर्णन किया गया। मंदिर में उपस्थित श्रद्धालुओं ने भक्ति भाव के साथ कथा का श्रवण किया।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/punjab/amritsar/news/narration-of-ramayana-episode-in-mata-lal-devi-temple-lord-rama-reached-panchavati-dbp-139909237.html)`,
+    title_en: ``,
+    summary_en: ``,
+    content_en: ``,
+    title_hi: `माता लाल देवी मंदिर में रामायण प्रसंग का वर्णन, भगवान राम पंचवटी पहुंचे - Dainik Bhaskar`,
+    summary_hi: `माता लाल देवी मंदिर में चल रहे रामायण पाठ के दौरान भगवान श्रीराम की वन यात्रा से जुड़े प्रसंग का भावपूर्ण वर्णन किया गया। कथा के अनुसार, ठाकुर जी चित्रकूट से प्रस्थान कर दंडकारण्य वन से होते हुए पंचवटी पहुंचे। इस यात्रा के दौरान उनकी भेंट ग`,
+    content_hi: `माता लाल देवी मंदिर में चल रहे रामायण पाठ के दौरान भगवान श्रीराम की वन यात्रा से जुड़े प्रसंग का भावपूर्ण वर्णन किया गया। कथा के अनुसार, ठाकुर जी चित्रकूट से प्रस्थान कर दंडकारण्य वन से होते हुए पंचवटी पहुंचे। इस यात्रा के दौरान उनकी भेंट गिद्धराज जटायु से हुई।
+
+इसके उपरांत भगवान श्रीराम ने अगस्त्य मुनि से भेंट की और फिर माता सीता व लक्ष्मण जी सहित पंचवटी में निवास किया। कथा के दौरान बताया गया कि भगवान श्रीराम ने माता सीता जी के साथ वार्तालाप करते हुए उन्हें अग्नि में प्रवेश करवाया। यह लीला रावण के उद्धार और आगे होने वाली घटनाओं से जुड़ी हुई थी।
+
+इसके बाद रावण द्वारा सीता जी के हरण और उन्हें लंका की अशोक वाटिका में रखे जाने के प्रसंग का वर्णन किया गया। मंदिर में उपस्थित श्रद्धालुओं ने भक्ति भाव के साथ कथा का श्रवण किया।
+
+### अधूरा नहीं! पढ़िए पूरा! पढ़ें पूरी खबर दैनिक भास्कर ऐप पर
+
+---
+
+**मूल स्रोत (Original Source):** [Dainik Bhaskar](https://www.bhaskar.com/local/punjab/amritsar/news/narration-of-ramayana-episode-in-mata-lal-devi-temple-lord-rama-reached-panchavati-dbp-139909237.html)`,
+    author_name: `ZestFeedX न्यूज़ डेस्क`,
+    author_bio: `प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।`,
+    author_url: `https://zestfeedx.com/about/`,
+    medical_reviewed: false,
+    medical_reviewer_name: ``,
+    medical_reviewer_credentials: ``,
+    why_it_matters_today: `Ramayana श्रेणी से जुड़ी यह रिपोर्ट Dainik Bhaskar के प्राथमिक समाचार बुलेटिन पर आधारित है।`,
+    who_is_affected: `संबंधित पाठक, नागरिक एवं नीति-निर्माता।`,
+    what_readers_are_searching_for: `पाठक माता लाल देवी मंदिर में रामायण प्रसंग का वर्णन, भगवान राम पंचवटी पहुंचे - Dainik Bhaskar से जुड़ी आधिकारिक जानकारी और ताज़ा अपडेट देख रहे हैं।`,
+    primary_source: `Dainik Bhaskar`,
+  },
+{
     id: 736,
     title: `Weatherald earns Australia recall after stunning Shield run`,
     slug: `weatherald-earns-australia-recall-after-stunning-shield-run-2026`,
