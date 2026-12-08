@@ -45,15 +45,55 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   const data = getHomePageData("en");
+  const lead = data.initialArticles[0];
+  const homeSchema = lead
+    ? {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://zestfeedx.com/#webpage",
+        url: "https://zestfeedx.com/",
+        name: "Latest News, Breaking News & India Headlines | ZestFeedX",
+        datePublished: lead.published_at,
+        dateModified: lead.updated_at || lead.published_at,
+        author: {
+          "@type": "Person",
+          name: lead.author.name,
+          url: `https://zestfeedx.com/author/${lead.author.slug}/`,
+        },
+        publisher: { "@id": "https://zestfeedx.com/#organization" },
+        mainEntity: {
+          "@type": "NewsArticle",
+          headline: lead.title,
+          url: `https://zestfeedx.com/article/${lead.slug}/`,
+          datePublished: lead.published_at,
+          dateModified: lead.updated_at || lead.published_at,
+          author: {
+            "@type": "Person",
+            name: lead.author.name,
+            url: `https://zestfeedx.com/author/${lead.author.slug}/`,
+          },
+          publisher: { "@id": "https://zestfeedx.com/#organization" },
+        },
+      }
+    : null;
+
   return (
-    <Suspense fallback={<div className="min-h-screen bg-[#FAF8F4] dark:bg-[#080C16]" />}>
-      <HomePageContent
-        initialLanguage="en"
-        initialArticles={data.initialArticles}
-        initialCuratedReads={data.curatedReads}
-        initialCuratedBriefs={data.curatedBriefs}
-        breakingItems={data.breakingItems}
-      />
-    </Suspense>
+    <>
+      {homeSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }}
+        />
+      )}
+      <Suspense fallback={<div className="min-h-screen bg-[#FAF8F4] dark:bg-[#080C16]" />}>
+        <HomePageContent
+          initialLanguage="en"
+          initialArticles={data.initialArticles}
+          initialCuratedReads={data.curatedReads}
+          initialCuratedBriefs={data.curatedBriefs}
+          breakingItems={data.breakingItems}
+        />
+      </Suspense>
+    </>
   );
 }

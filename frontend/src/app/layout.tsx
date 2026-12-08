@@ -101,7 +101,7 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["NewsMediaOrganization", "Organization"],
+        "@type": "Organization",
         "@id": "https://zestfeedx.com/#organization",
         name: "ZestFeedX",
         url: "https://zestfeedx.com/",

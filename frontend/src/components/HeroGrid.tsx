@@ -35,10 +35,10 @@ export default function HeroGrid({
               <span className="text-xs uppercase font-bold tracking-widest text-[#FF5A1F] bg-[#FF5A1F]/10 px-2 py-0.5 rounded">
                 {isHindi ? `विशेष अन्वेषण • ${leadStory.category.toUpperCase()}` : `Lead Investigation • ${leadStory.category.toUpperCase()}`}
               </span>
-              <span className="text-xs text-[#525866] dark:text-[#94A3B8] flex items-center gap-1 font-mono">
+              <time dateTime={leadStory.published_at} className="text-xs text-[#525866] dark:text-[#94A3B8] flex items-center gap-1 font-mono">
                 <Clock className="w-3 h-3" />
                 {formatRelativeTimeIST(leadStory.published_at)}
-              </span>
+              </time>
             </div>
 
             {/* Headline */}
@@ -70,6 +70,7 @@ export default function HeroGrid({
                 <div className="text-xs">
                   <Link
                     href={`/author/${leadStory.author.slug}/`}
+                    rel="author"
                     className="font-semibold text-[#0B1020] dark:text-[#F1F5F9] hover:underline"
                   >
                     {isHindi ? `लेखक: ${leadStory.author.name}` : `By ${leadStory.author.name}`}

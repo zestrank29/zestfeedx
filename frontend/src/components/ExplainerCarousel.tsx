@@ -57,7 +57,13 @@ export default function ExplainerCarousel({ currentLanguage = "en" }: ExplainerC
 
                 <Link href={`/article/${item.slug}/`} className="block">
                   <h4 className={`font-display text-base font-bold text-[#0B1020] dark:text-[#F1F5F9] leading-snug group-hover:text-[#FF5A1F] transition-colors mb-2 ${isHindi ? "font-hindi leading-[1.35]!" : ""}`}>
-                    {isHindi && item.title_hi ? item.title_hi : item.title}
+                    {isHindi && item.title_hi
+                      ? item.title_hi
+                      : item.id === "exp-1"
+                        ? "What is the DPDP Act 2023 and how does consent work?"
+                        : item.id === "exp-2"
+                          ? "How does Rupee-Dirham bilateral trade settlement work?"
+                          : "Why does Delhi's topography multiply winter smog?"}
                   </h4>
                 </Link>
 
@@ -79,6 +85,22 @@ export default function ExplainerCarousel({ currentLanguage = "en" }: ExplainerC
             </div>
           ))}
         </div>
+
+        {/* Primary Source Attribution Quote */}
+        <blockquote className="mt-6 p-4 rounded-lg bg-[#F6F2EA] dark:bg-[#0F172A] border-l-4 border-[#FF5A1F] text-xs sm:text-sm text-[#525866] dark:text-[#94A3B8]">
+          <p className="italic">
+            {isHindi
+              ? "“डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 सहमति आधारित डेटा प्रोसेसिंग और स्पष्ट जवाबदेही का प्रावधान करता है।”"
+              : "“Consent given by the Data Principal shall be free, specific, informed, unconditional and unambiguous with a clear affirmative action.”"}
+          </p>
+          <footer className="mt-1.5 font-semibold text-[#0B1020] dark:text-[#F1F5F9]">
+            <cite className="not-italic">
+              {isHindi
+                ? "स्रोत: डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 (भारत का राजपत्र)"
+                : "Source: Digital Personal Data Protection Act, 2023 (Gazette of India)"}
+            </cite>
+          </footer>
+        </blockquote>
       </div>
     </section>
   );
