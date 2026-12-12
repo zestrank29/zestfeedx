@@ -10,7 +10,7 @@ def deploy():
     password = os.environ.get("HOSTINGER_FTP_PASSWORD") or os.environ.get("FTP_PASSWORD") or ""
 
     if not server or not username or not password:
-        print("💡 HOSTINGER_FTP_SERVER / HOSTINGER_FTP_USERNAME / HOSTINGER_FTP_PASSWORD not set. Skipping cloud FTPS.")
+        print("HOSTINGER_FTP_SERVER / HOSTINGER_FTP_USERNAME / HOSTINGER_FTP_PASSWORD not set. Skipping cloud FTPS.")
         return 0
 
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

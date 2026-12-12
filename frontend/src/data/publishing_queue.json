@@ -1,5 +1,150 @@
 {
-  "collected": [],
+  "collected": [
+    {
+      "title": "ICMR Crosses 100 Technology Transfers, Signs 20 Licensing Agreements at Health Research Summit",
+      "category": "health",
+      "language": "en",
+      "source_name": "Indian Council of Medical Research (ICMR)",
+      "source_url": "https://ddnews.gov.in/en/icmr-crosses-100-technology-transfers-signs-20-licensing-agreements-at-health-research-summit/",
+      "collected_at": "2026-12-12T06:37:58Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "ब्रेस्ट-सर्वाइकल कैंसर से बचाव में वैक्सीन कारगर, टीकाकरण से 10-15 साल में घट सकते हैं मामले - Dainik Bhaskar",
+      "category": "health",
+      "language": "hi",
+      "source_name": "Dainik Bhaskar",
+      "source_url": "https://www.bhaskar.com/local/rajasthan/jodhpur/news/vaccines-are-effective-in-preventing-breast-and-cervical-cancer-cases-may-decrease-in-10-15-years-dbp-139960679.html",
+      "collected_at": "2026-12-12T06:38:01Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "category": "politics",
+      "language": "en",
+      "source_name": "BBC",
+      "source_url": "https://www.bbc.com/news/articles/cxq6e15l223vo",
+      "collected_at": "2026-12-12T06:38:03Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "टोरंटो में PM मोदी ने गिनवाईं बड़ी उपलब्धियां, कहा- '2047 तक भारत विकसित देश बन जाएगा' - India TV Hindi",
+      "category": "politics",
+      "language": "hi",
+      "source_name": "India TV Hindi",
+      "source_url": "https://www.indiatv.in/world/us/pm-modi-canada-visit-address-indian-diaspora-in-rogers-centre-toronto-2026-12-12-1259332",
+      "collected_at": "2026-12-12T06:38:04Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound; Airline Shares Soar as Oil Prices Sink - Investopedia",
+      "category": "markets",
+      "language": "en",
+      "source_name": "Investopedia",
+      "source_url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899",
+      "collected_at": "2026-12-12T06:38:06Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट, जानें 11 दिसंबर को देश के प्रमुख शहरों का भाव - Navbharat Live",
+      "category": "markets",
+      "language": "hi",
+      "source_name": "Navbharat Live",
+      "source_url": "https://navbharatlive.com/business/gold-silver-price-11-december-2026-city-wise-gold-silver-rates-india-aks03",
+      "collected_at": "2026-12-12T06:38:08Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "Wordle today: The answer and hints for December 12, 2026 - Mashable",
+      "category": "tech",
+      "language": "en",
+      "source_name": "Mashable",
+      "source_url": "https://mashable.com/entertainment/wordle-today-answer-december-12-2026",
+      "collected_at": "2026-12-12T06:38:10Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "लाखों गूगल क्रोम यूज़र्स के लिए सरकार ने जारी की 'गंभीर' चेतावनी - Inshorts",
+      "category": "tech",
+      "language": "hi",
+      "source_name": "Inshorts",
+      "source_url": "https://inshorts.com/hi/news/%E0%A4%B2-%E0%A4%96---%E0%A4%97-%E0%A4%97%E0%A4%B2-%E0%A4%95-%E0%A4%B0-%E0%A4%AE-%E0%A4%AF-%E0%A4%9C-%E0%A4%B0-%E0%A4%B8-%E0%A4%95--%E0%A4%B2-%E0%A4%8F-%E0%A4%B8%E0%A4%B0%E0%A4%95-%E0%A4%B0-%E0%A4%A8--%E0%A4%9C-%E0%A4%B0--%E0%A4%95---%E0%A4%97-%E0%A4%AD-%E0%A4%B0--%E0%A4%9A-%E0%A4%A4-%E0%A4%B5%E0%A4%A8--1797009068767",
+      "collected_at": "2026-12-12T06:38:12Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’",
+      "category": "world",
+      "language": "en",
+      "source_name": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece",
+      "collected_at": "2026-12-12T06:38:13Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "इसराइल: सत्ता गंवाने के फ़ौरन बाद वापसी की योजना बनाने वाले नेतन्याहू का अब क्या होगा?",
+      "category": "world",
+      "language": "hi",
+      "source_name": "BBC",
+      "source_url": "https://www.bbc.com/hindi/articles/cr3egye8x5w7o",
+      "collected_at": "2026-12-12T06:38:15Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "Sindarov Reveals Team Behind World Title, Including Shevchenko, In New Chess.com Video - Chess.com",
+      "category": "sports",
+      "language": "en",
+      "source_name": "Chess.com",
+      "source_url": "https://www.chess.com/news/view/sindarov-world-championship-team-shevchenko-video",
+      "collected_at": "2026-12-12T06:38:17Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "वही तारीख, वही श्रीलंका और वेडिंग एनिवर्सरी... रोहित शर्मा फिर देंगे पत्नी रीतिका सजदेह को खास तोहफा? - AajTak",
+      "category": "sports",
+      "language": "hi",
+      "source_name": "AajTak",
+      "source_url": "https://www.aajtak.in/sports/cricket/story/rohit-sharma-wedding-anniversary-special-coincidence-ahead-of-ind-vs-sl-1st-odi-in-visakhapatnam-ritika-sajdeh-tspoa-dskc-2719495-2026-12-12",
+      "collected_at": "2026-12-12T06:38:19Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "Angelina Jolie tries her hand at weaving Banarasi saree in Varanasi, heads to Mumbai as part of India tri",
+      "category": "entertainment",
+      "language": "en",
+      "source_name": "The Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/angelina-jolie-tries-her-hand-at-weaving-banarasi-saree-in-varanasi-heads-to-mumbai-as-part-of-india-trip-pics/articleshow/136669226.cms",
+      "collected_at": "2026-12-12T06:38:20Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "Smriti Irani on Sara Ali Khan: 'किसकी चाची कौन...', सारा-इब्राहिम की चर्चा में स्मृति ईरानी की एंट्री, मारा ताना? - AajTak",
+      "category": "entertainment",
+      "language": "hi",
+      "source_name": "AajTak",
+      "source_url": "https://www.aajtak.in/entertainment/bollywood-news/story/did-smriti-irani-took-a-dig-on-sara-ali-khan-chachi-remark-for-alia-bhatt-ibrahim-ali-khan-tmova-dskc-2719846-2026-12-11",
+      "collected_at": "2026-12-12T06:38:22Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "Does today’s India know what to make of the Ramayana? - Himal Southasian",
+      "category": "ramayana",
+      "language": "en",
+      "source_name": "Himal Southasian",
+      "source_url": "https://www.himalmag.com/ramayana-ranbir-kapoor-india-hindutva/",
+      "collected_at": "2026-12-12T06:38:24Z",
+      "status": "unpublished_draft"
+    },
+    {
+      "title": "Ramayana Collection: 'रामायण' का बॉक्स ऑफिस पर जलवा बरकरार, 37वें दिन भी कमाई के मामले में नहीं थमी रफ्तार - Navbharat Live",
+      "category": "ramayana",
+      "language": "hi",
+      "source_name": "Navbharat Live",
+      "source_url": "https://navbharatlive.com/entertainment/ramayana-box-office-collection-day-37-ranbir-kapoor-yash-ott-release-suj05",
+      "collected_at": "2026-12-12T06:38:27Z",
+      "status": "unpublished_draft"
+    }
+  ],
   "approved": [],
   "published_history": [
     "two-thirds-of-adolescents-in-india-are-deficient-in-vitamin-b12-icmr-s-2026",
