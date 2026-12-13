@@ -562,24 +562,101 @@ def fetch_feed_items(url, category, error_log):
         })
     return items
 
-def build_unpublished_draft(item):
-    """Create an unpublished draft (headline + source link only; no copied body or source image)."""
+def _truncate_words(text, max_words=40):
+    words = (text or "").strip().split()
+    if len(words) <= max_words:
+        return " ".join(words)
+    return " ".join(words[:max_words]) + "..."
+
+
+def build_wire_brief(item, art_id):
+    """Create an attributed wire brief (<=40-word RSS summary + source link; no copied full body or hotlinked external images)."""
     raw_title = item["title"]
     clean_title = re.sub(r'^[\"\']|[\"\']$', '', raw_title)
     clean_title = re.sub(r'\s*-\s*(ANI News|The Hindu|The Times of India|NDTV|BBC|Reuters|Business Standard|Rediff|News On AIR|DD News|PIB).*$', '', clean_title).strip()
+    category = item["category"]
+    slug = make_slug(clean_title, category, art_id)
     source_url = decode_source_url(item.get("link", ""))
     source_name = item.get("source_name", "Official Wire")
     is_hindi = bool(re.search(r'[\u0900-\u097F]', clean_title))
+    now_iso = now_utc().strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    raw_desc = re.sub(r'<[^>]+>', ' ', item.get("desc") or "").strip()
+    raw_desc = re.sub(r'\s+', ' ', raw_desc)
+    summary_text = _truncate_words(raw_desc, 40) if raw_desc and raw_desc.lower() != clean_title.lower() else _truncate_words(clean_title, 40)
+    content_markdown = f"{summary_text}\n\n---\n\n**Source:** [{source_name}]({source_url})"
+    lang_code = "hi" if is_hindi else "en"
 
     return {
+        "id": art_id,
         "title": clean_title,
-        "category": item["category"],
-        "language": "hi" if is_hindi else "en",
+        "slug": slug,
+        "original_title": clean_title,
+        "category": category,
+        "topic": "",
+        "language": lang_code,
+        "fomo_badge": "न्यूज़ वायर" if is_hindi else "News Wire",
+        "read_time": "1 min read",
+        "views_count": 0,
+        "shares_count": 0,
+        "published_at": now_iso,
+        "updated_at": now_iso,
         "source_name": source_name,
         "source_url": source_url,
-        "collected_at": now_utc().strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "status": "unpublished_draft",
+        "source_courtesy": f"Source: {source_name}",
+        "image_url": "/google-news/wide-logo-light.png",
+        "image_alt": clean_title,
+        "image_courtesy": "ZestFeedX",
+        "image_photographer": "ZestFeedX",
+        "image_license": "Editorial Wire Brief",
+        "fact_check_status": "Wire Summary — Attributed to Primary Source",
+        "tags": category,
+        "summary": summary_text,
+        "content": content_markdown,
+        "title_en": "" if is_hindi else clean_title,
+        "summary_en": "" if is_hindi else summary_text,
+        "content_en": "" if is_hindi else content_markdown,
+        "title_hi": clean_title if is_hindi else "",
+        "summary_hi": summary_text if is_hindi else "",
+        "content_hi": content_markdown if is_hindi else "",
+        "author_name": "ZestFeedX न्यूज़ डेस्क" if is_hindi else "ZestFeedX Wire Desk",
+        "author_bio": "प्राथमिक समाचार स्रोतों पर आधारित संपादकीय वायर डेस्क।" if is_hindi else "Attributed wire summary desk.",
+        "author_url": "https://zestfeedx.com/about/",
+        "medical_reviewed": False,
+        "medical_reviewer_name": "",
+        "medical_reviewer_credentials": "",
+        "why_it_matters_today": "",
+        "who_is_affected": "",
+        "what_readers_are_searching_for": "",
+        "primary_source": source_name,
     }
+
+
+def write_wire_briefs_to_seed(new_articles):
+    if not new_articles:
+        return 0
+    existing_items = []
+    if os.path.exists(SEED_FILE):
+        with open(SEED_FILE, "r", encoding="utf-8") as f:
+            txt = f.read()
+        # Extract existing JSON-compatible object blocks if present
+        m = re.search(r'export const SEED_ARTICLES:\s*Article\[\]\s*=\s*(\[[\s\S]*\]);?', txt)
+        if m:
+            try:
+                existing_items = json.loads(m.group(1))
+            except Exception:
+                existing_items = []
+
+    merged = (new_articles + existing_items)[:60]
+    ts_content = (
+        'import { Article } from "../types/news";\n\n'
+        'export const SEED_ARTICLES: Article[] = '
+        + json.dumps(merged, indent=2, ensure_ascii=False)
+        + ';\n'
+    )
+    with open(SEED_FILE, "w", encoding="utf-8") as f:
+        f.write(ts_content)
+    return len(new_articles)
     raw_title = item["title"]
     clean_title = re.sub(r'^[\"\']|[\"\']$', '', raw_title)
     clean_title = re.sub(r'\s*-\s*(ANI News|The Hindu|The Times of India|NDTV|BBC|Reuters|Business Standard|Rediff|News On AIR|DD News|PIB).*$', '', clean_title).strip()
@@ -821,20 +898,26 @@ def main():
                         if test_slug in existing_slugs or any(a.get("slug") == test_slug for a in queue.get("approved", [])):
                             continue
 
-                        draft = build_unpublished_draft(item)
-                        collected_this_run.append(draft)
+                        brief = build_wire_brief(item, current_id)
+                        collected_this_run.append(brief)
                         existing_titles.add(title)
+                        existing_slugs.add(brief["slug"])
+                        current_id += 1
                         lang_collected += 1
-                        print(f"  ✓ Draft queued: [{cat.upper()}/{lang.upper()}] {draft['title'][:60]}... ({draft['source_name']})")
+                        print(f"  ✓ Wire brief published: [{cat.upper()}/{lang.upper()}] {brief['title'][:60]}... ({brief['source_name']})")
 
                         if lang_collected >= 1:
                             break
                     if lang_collected >= 1:
                         break
 
-        # Store ONLY unpublished drafts (headline + link) in collected queue for human writers
-        existing_collected = queue.get("collected", [])
-        queue["collected"] = (collected_this_run + existing_collected)[:100]
+        published_now = write_wire_briefs_to_seed(collected_this_run)
+
+        history = queue.get("published_history", [])
+        queue["published_history"] = (
+            [{"title": a["title"], "slug": a["slug"], "published_at": a["published_at"]} for a in collected_this_run]
+            + history
+        )[:200]
         save_queue(queue)
 
         update_status({
@@ -846,10 +929,10 @@ def main():
             "published_count": len(existing_slugs),
             "failure_count": len(recent_errors),
             "recent_errors": recent_errors[-10:],
-            "last_run_summary": f"Queued {len(collected_this_run)} unpublished headline+link drafts for human review. Auto-publishing disabled."
+            "last_run_summary": f"Published {published_now} attributed <=40-word wire briefs to seedArticles.ts."
         })
 
-        print(f"\n✅ Queued {len(collected_this_run)} unpublished drafts in {QUEUE_FILE}. Auto-publishing is disabled.")
+        print(f"\n✅ Published {published_now} fresh attributed wire briefs to {SEED_FILE}.")
 
     finally:
         release_lock()

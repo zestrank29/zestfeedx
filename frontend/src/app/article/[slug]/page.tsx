@@ -124,7 +124,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: [absImage],
     },
     robots: {
-      index: true,
+      index: !article.id.startsWith("seed-"),
       follow: true,
       "max-image-preview": "large",
       "max-snippet": -1,

@@ -1,18 +1,51 @@
-name: Build & Deploy (Manual)
+name: Auto News Update & Deploy
 
 on:
-  workflow_dispatch: # Manual trigger only; scraping is separated from build/deploy
+  schedule:
+    - cron: '0 */4 * * *' # Every 4 hours
+  workflow_dispatch:
 
-# Prevent overlapping runs
 concurrency:
   group: auto-news-pipeline
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
+  scrape-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 📥 Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 🐍 Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 📰 Fetch Fresh Attributed Wire Briefs
+        run: python scripts/auto_scrape_and_publish.py
+
+      - name: 💾 Commit & Push Fresh News
+        run: |
+          git config user.name "ZestFeedX News Bot"
+          git config user.email "news@zestfeedx.com"
+          git add frontend/src/data/seedArticles.ts frontend/src/data/publishing_queue.json frontend/src/data/publishing_status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "news: auto-update wire briefs $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push origin main
+          else
+            echo "No new wire briefs to commit."
+          fi
+
   build-and-deploy:
+    needs: scrape-and-publish
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
@@ -56,4 +89,3 @@ jobs:
           HOSTINGER_FTP_DIR: ${{ secrets.HOSTINGER_FTP_DIR }}
         run: |
           python scripts/deploy_ftps.py
-

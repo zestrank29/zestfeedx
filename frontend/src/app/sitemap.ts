@@ -70,14 +70,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     );
   }
 
-  // Seed articles (deduplicated by URL)
-  for (const art of SEED_ARTICLES) {
-    if (!art.slug) continue;
-    add(
-      `${BASE_URL}/article/${art.slug}/`,
-      toValidDate((art as any).updated_at || art.published_at)
-    );
-  }
-
   return entries;
 }
