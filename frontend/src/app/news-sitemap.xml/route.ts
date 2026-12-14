@@ -15,10 +15,9 @@ function escapeXml(str: string): string {
     .replace(/'/g, "&apos;");
 }
 
-function isOriginalDeskItem(art: any): boolean {
-  const src = (art.source_name || "").toLowerCase();
-  if (!src) return true;
-  return src.includes("zestfeedx");
+function isIndexableNewsItem(art: any): boolean {
+  const words = (art.content || art.content_en || art.content_hi || "").trim().split(/\s+/).length;
+  return words >= 200;
 }
 
 export async function GET() {
@@ -34,7 +33,7 @@ export async function GET() {
       language: a.language || "en",
       original: true,
     })),
-    ...SEED_ARTICLES.filter(isOriginalDeskItem).map((a) => ({
+    ...SEED_ARTICLES.filter(isIndexableNewsItem).map((a) => ({
       slug: a.slug,
       title: a.language === "hi" ? (a.title_hi || a.title) : (a.title_en || a.title),
       published_at: a.published_at,

@@ -145,9 +145,9 @@ CATEGORY_HD_IMAGES = {
 FEEDS = {
     "health": {
         "en": [
-            "https://news.google.com/rss/search?q=ICMR+health+India+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
-            "https://news.google.com/rss/search?q=%22Ministry+of+Health%22+India+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
-            "https://news.google.com/rss/search?q=%22air+pollution%22+OR+%22AQI%22+Delhi+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+            "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-IN&gl=IN&ceid=IN:en",
+            "https://news.google.com/rss/search?q=WHO+OR+ICMR+health+alert+breakthrough+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+            "https://feeds.bbci.co.uk/news/health/rss.xml",
             "https://aninews.in/rss/feed/category/health.xml",
         ],
         "hi": [
@@ -158,17 +158,22 @@ FEEDS = {
         "en": [
             "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
             "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en",
+            "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+            "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
             "https://aninews.in/rss/feed/category/national.xml",
         ],
         "hi": [
             "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi",
             "https://news.google.com/rss/headlines/section/topic/NATION?hl=hi&gl=IN&ceid=IN:hi",
+            "https://www.bhaskar.com/rss-v1--category-1061.xml",
         ],
     },
     "markets": {
         "en": [
             "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en",
-            "https://aninews.in/rss/feed/category/business.xml",
+            "https://www.moneycontrol.com/rss/latestnews.xml",
+            "https://www.livemint.com/rss/markets",
+            "https://feeds.bbci.co.uk/news/business/rss.xml",
         ],
         "hi": [
             "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=hi&gl=IN&ceid=IN:hi",
@@ -176,8 +181,11 @@ FEEDS = {
     },
     "tech": {
         "en": [
+            "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en",
             "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en",
-            "https://aninews.in/rss/feed/category/tech.xml",
+            "https://techcrunch.com/feed/",
+            "https://www.theverge.com/rss/index.xml",
+            "https://feeds.bbci.co.uk/news/technology/rss.xml",
         ],
         "hi": [
             "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=hi&gl=IN&ceid=IN:hi",
@@ -185,17 +193,29 @@ FEEDS = {
     },
     "world": {
         "en": [
+            "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
             "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en",
-            "https://aninews.in/rss/feed/category/world.xml",
+            "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "https://www.aljazeera.com/xml/rss/all.xml",
         ],
         "hi": [
             "https://news.google.com/rss/headlines/section/topic/WORLD?hl=hi&gl=IN&ceid=IN:hi",
+            "https://feeds.bbci.co.uk/hindi/rss.xml",
+        ],
+    },
+    "cricket": {
+        "en": [
+            "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
+            "https://news.google.com/rss/search?q=India+cricket+OR+IPL+OR+ICC+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+        ],
+        "hi": [
+            "https://news.google.com/rss/search?q=%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%87%E0%A4%9F+OR+IPL+when:2d&hl=hi&gl=IN&ceid=IN:hi",
         ],
     },
     "sports": {
         "en": [
             "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en",
-            "https://aninews.in/rss/feed/category/sports.xml",
+            "https://feeds.bbci.co.uk/sport/rss.xml",
         ],
         "hi": [
             "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=hi&gl=IN&ceid=IN:hi",
@@ -204,17 +224,18 @@ FEEDS = {
     "entertainment": {
         "en": [
             "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-IN&gl=IN&ceid=IN:en",
+            "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en",
         ],
         "hi": [
             "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=hi&gl=IN&ceid=IN:hi",
         ],
     },
-    "ramayana": {
+    "festivals": {
         "en": [
-            "https://news.google.com/rss/search?q=Ramayana+culture+India+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+            "https://news.google.com/rss/search?q=India+festival+OR+Ramayana+OR+culture+when:5d&hl=en-IN&gl=IN&ceid=IN:en",
         ],
         "hi": [
-            "https://news.google.com/rss/search?q=%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3&hl=hi&gl=IN&ceid=IN:hi",
+            "https://news.google.com/rss/search?q=%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B9%E0%A4%BE%E0%A4%B0+OR+%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3+when:5d&hl=hi&gl=IN&ceid=IN:hi",
         ],
     },
 }
@@ -780,27 +801,105 @@ def update_status(status_update):
     except Exception as e:
         print(f"[Status] Error saving status: {e}")
 
+BORING_KEYWORDS = (
+    "wordle", "connections hint", "strands hint", "crossword", "sudoku",
+    "horoscope", "rashifal", "राशिफल", "पंचांग", "panchang", "lottery", "samrudhi", "karunya",
+    "morning quiz", "daily puzzle", "stamps", "consultation on"
+)
+
+def is_boring_filler(title):
+    low = (title or "").lower()
+    return any(b in low for b in BORING_KEYWORDS)
+
+def fetch_trending_keywords():
+    """Fetch live Google Trends topics for India & Global (US) to prioritize high-interest trending stories."""
+    trends = []
+    for geo in ("IN", "US"):
+        try:
+            url = f"https://trends.google.com/trending/rss?geo={geo}"
+            req = urllib.request.Request(url, headers=FEED_HEADERS)
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                xml_data = resp.read()
+            root = ET.fromstring(xml_data)
+            for item in root.findall(".//item")[:25]:
+                t = (item.findtext("title") or "").strip().lower()
+                if t and len(t) >= 3:
+                    trends.append(t)
+        except Exception:
+            pass
+    print(f"[Trends] Loaded {len(trends)} live Google Trends topics (IN + US).")
+    return trends
+
+def _title_tokens(title):
+    words = re.findall(r'[a-z0-9\u0900-\u097F]{3,}', (title or "").lower())
+    stop = {"the", "and", "for", "with", "from", "that", "this", "after", "over", "into", "amid", "says", "india", "news", "latest", "live", "update"}
+    return {w for w in words if w not in stop}
+
+def rank_trending_candidates(items, trending_keywords):
+    """Score candidates by Google Trends match, cross-portal coverage cluster, and breaking interest."""
+    token_sets = [_title_tokens(it["title"]) for it in items]
+    scored = []
+    for idx, it in enumerate(items):
+        if is_boring_filler(it["title"]):
+            continue
+        title_low = it["title"].lower()
+        score = 0
+
+        # 1. Google Trends match (+50 per matching trend topic)
+        for tk in trending_keywords:
+            if tk in title_low or (len(tk.split()) >= 2 and all(w in title_low for w in tk.split()[:2])):
+                score += 50
+                break
+
+        # 2. Cross-portal coverage bonus (+30 per independent portal covering same story)
+        t_set = token_sets[idx]
+        if len(t_set) >= 3:
+            cluster_sources = {it.get("source_name", "")}
+            for j, other_set in enumerate(token_sets):
+                if j == idx or not other_set:
+                    continue
+                inter = len(t_set & other_set)
+                union = len(t_set | other_set)
+                if union > 0 and (inter / union) >= 0.30:
+                    cluster_sources.add(items[j].get("source_name", ""))
+            if len(cluster_sources) >= 2:
+                score += (len(cluster_sources) - 1) * 30
+
+        # 3. High-interest breaking / global / viral signals
+        high_interest = (
+            "breaking", "alert", "surge", "crash", "record", "ban", "war", "attack",
+            "earthquake", "ai", "openai", "google", "apple", "tesla", "rbi", "sensex",
+            "nifty", "gold", "bitcoin", "world cup", "ipl", "kohli", "rohit", "modi",
+            "trump", "isro", "nasa", "virus", "cancer", "भूकंप", "अलर्ट", "रिकॉर्ड", "बड़ा फैसला"
+        )
+        if any(h in title_low for h in high_interest):
+            score += 15
+
+        scored.append((score, idx, it))
+
+    scored.sort(key=lambda x: (-x[0], x[1]))
+    return [(s, it) for s, _, it in scored]
+
 def main():
     print("=" * 65)
-    print("🚀 ZESTFEEDX RESILIENT PUBLISHING & HEALTH LEAD ENGINE")
+    print("🚀 ZESTFEEDX TRENDING & FULL-ARTICLE PUBLISHING ENGINE")
     print("=" * 65)
 
     if not acquire_lock():
         sys.exit(0)
 
     recent_errors = []
-    published_count = 0
 
     try:
         existing_slugs, existing_titles, existing_images, max_id = get_existing_metadata()
         seen_images = set(existing_images)
         queue = load_queue()
+        trending_keywords = fetch_trending_keywords()
 
         print(f"Loaded {len(existing_slugs)} published articles. Current max ID: {max_id}")
-        print(f"Queue Status: {len(queue.get('approved', []))} approved pending, {len(queue.get('collected', []))} collected.")
 
-        # Step 1: Collect fresh stories from feeds
-        print("\n--- PHASE 1: STORY COLLECTION & VERIFICATION ---")
+        # Step 1: Collect & rank trending stories across all portals per category
+        print("\n--- PHASE 1: CROSS-PORTAL TRENDING ANALYSIS & FULL EXTRACTION ---")
         current_id = max_id + 1
         collected_this_run = []
 
@@ -809,38 +908,40 @@ def main():
                 urls = lang_feeds.get(lang, [])
                 if not urls:
                     continue
-                print(f"Checking {cat.upper()} [{lang.upper()}] ({len(urls)} feeds)...")
-                lang_collected = 0
+                print(f"Analyzing {cat.upper()} [{lang.upper()}] across {len(urls)} portals...")
+                raw_candidates = []
+                seen_cand_titles = set()
                 for url in urls:
-                    items = fetch_feed_items(url, cat, recent_errors)
-                    for item in items:
-                        title = item["title"]
+                    for it in fetch_feed_items(url, cat, recent_errors):
+                        title = it["title"]
                         has_devanagari = bool(re.search(r'[\u0900-\u097F]', title))
-                        # Enforce strict language separation at ingestion time
                         if lang == "en" and has_devanagari:
                             continue
                         if lang == "hi" and not has_devanagari:
                             continue
-
-                        if title in existing_titles or any(c["title"] == title for c in queue.get("collected", [])):
+                        if title in existing_titles or title in seen_cand_titles:
                             continue
+                        seen_cand_titles.add(title)
+                        raw_candidates.append(it)
 
-                        test_slug = make_slug(title, cat, current_id)
-                        if test_slug in existing_slugs or any(a.get("slug") == test_slug for a in queue.get("approved", [])):
-                            continue
+                ranked = rank_trending_candidates(raw_candidates, trending_keywords)
+                lang_collected = 0
+                for trend_score, item in ranked:
+                    title = item["title"]
+                    test_slug = make_slug(title, cat, current_id)
+                    if test_slug in existing_slugs:
+                        continue
 
-                        article = build_full_article(item, current_id, seen_images)
-                        if not article:
-                            continue
-                        collected_this_run.append(article)
-                        existing_titles.add(title)
-                        existing_slugs.add(article["slug"])
-                        current_id += 1
-                        lang_collected += 1
-                        print(f"  ✓ Full article published: [{cat.upper()}/{lang.upper()}] {article['title'][:60]}... ({article['source_name']}) -> {article['image_url']}")
+                    article = build_full_article(item, current_id, seen_images)
+                    if not article:
+                        continue
+                    collected_this_run.append(article)
+                    existing_titles.add(title)
+                    existing_slugs.add(article["slug"])
+                    current_id += 1
+                    lang_collected += 1
+                    print(f"  ✓ Trending [{cat.upper()}/{lang.upper()} | score={trend_score}] {article['title'][:58]}... ({article['source_name']}) -> {article['image_url']}")
 
-                        if lang_collected >= 1:
-                            break
                     if lang_collected >= 1:
                         break
 
