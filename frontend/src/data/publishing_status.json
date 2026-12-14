@@ -1,6 +1,6 @@
 {
-  "last_run_at": "2026-12-13T01:22:45Z",
-  "last_run_ist": "2026-12-13 06:52:45 IST",
+  "last_run_at": "2026-12-14T10:31:32Z",
+  "last_run_ist": "2026-12-14 16:01:32 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
@@ -9,5 +9,5 @@
   "published_count": 16,
   "failure_count": 0,
   "recent_errors": [],
-  "last_run_summary": "Published 16 attributed <=40-word wire briefs to seedArticles.ts."
+  "last_run_summary": "Published 16 full articles with unique original feature images to seedArticles.ts."
 }

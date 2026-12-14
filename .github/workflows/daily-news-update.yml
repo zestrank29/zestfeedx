@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "ZestFeedX News Bot"
           git config user.email "news@zestfeedx.com"
-          git add frontend/src/data/seedArticles.ts frontend/src/data/publishing_queue.json frontend/src/data/publishing_status.json
+          git add frontend/src/data/seedArticles.ts frontend/src/data/publishing_queue.json frontend/src/data/publishing_status.json frontend/public/images/articles/
           if ! git diff --cached --quiet; then
             git commit -m "news: auto-update wire briefs $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push origin main
