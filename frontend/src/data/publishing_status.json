@@ -1,13 +1,19 @@
 {
-  "last_run_at": "2026-12-13T18:44:02Z",
-  "last_run_ist": "2026-12-14 00:14:02 IST",
+  "last_run_at": "2026-12-14T08:51:36Z",
+  "last_run_ist": "2026-12-14 14:21:36 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
   "status": "healthy",
   "approved_queue_size": 0,
-  "published_count": 32,
-  "failure_count": 0,
-  "recent_errors": [],
-  "last_run_summary": "Published 16 attributed <=40-word wire briefs to seedArticles.ts."
+  "published_count": 47,
+  "failure_count": 1,
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-14 14:21:30 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=hi&gl=IN&ceid=IN:hi",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "last_run_summary": "Published 15 attributed <=40-word wire briefs to seedArticles.ts."
 }
