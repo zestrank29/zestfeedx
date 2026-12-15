@@ -28,8 +28,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 📰 Fetch Fresh Attributed Wire Briefs
-        run: python scripts/auto_scrape_and_publish.py
+      - name: 📦 Install Python Scraper Dependencies
+        run: pip install -q beautifulsoup4 googlenewsdecoder pillow requests
+
+      - name: 📰 Fetch Trending Full Articles
+        run: python -u scripts/auto_scrape_and_publish.py
 
       - name: 💾 Commit & Push Fresh News
         run: |
@@ -37,10 +40,11 @@ jobs:
           git config user.email "news@zestfeedx.com"
           git add frontend/src/data/seedArticles.ts frontend/src/data/publishing_queue.json frontend/src/data/publishing_status.json frontend/public/images/articles/
           if ! git diff --cached --quiet; then
-            git commit -m "news: auto-update wire briefs $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git commit -m "news: auto-update trending articles $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase origin main
             git push origin main
           else
-            echo "No new wire briefs to commit."
+            echo "No new articles to commit."
           fi
 
   build-and-deploy:
