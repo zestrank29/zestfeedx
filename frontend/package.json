@@ -29,7 +29,7 @@
     "playwright": "^1.65.1",
     "postcss": "^8.5.32",
     "postgres": "^4.1.1",
-    "react": "19.3.0",
+    "react": "19.3.1",
     "react-dom": "19.3.0",
     "tailwind-merge": "^3.7.0",
     "three": "^0.187.0"
