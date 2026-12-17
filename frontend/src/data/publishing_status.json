@@ -1,13 +1,29 @@
 {
-  "last_run_at": "2026-12-17T17:31:24Z",
-  "last_run_ist": "2026-12-17 23:01:24 IST",
+  "last_run_at": "2026-12-17T23:18:09Z",
+  "last_run_ist": "2026-12-18 04:48:09 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
-  "status": "healthy",
+  "status": "warning",
   "approved_queue_size": 0,
-  "published_count": 78,
-  "failure_count": 0,
-  "recent_errors": [],
-  "last_run_summary": "Published 18 full articles with unique original feature images to seedArticles.ts."
+  "published_count": 77,
+  "failure_count": 3,
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-18 04:47:23 IST",
+      "source": "https://www.moneycontrol.com/rss/latestnews.xml",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "timestamp": "2026-12-18 04:48:01 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "timestamp": "2026-12-18 04:48:09 IST",
+      "source": "https://news.google.com/rss/search?q=%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B9%E0%A4%BE%E0%A4%B0+OR+%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3+when:5d&hl=hi&gl=IN&ceid=IN:hi",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "last_run_summary": "Published 17 full articles with unique original feature images to seedArticles.ts."
 }
