@@ -1,13 +1,34 @@
 {
-  "last_run_at": "2026-12-20T09:52:37Z",
-  "last_run_ist": "2026-12-20 15:22:37 IST",
+  "last_run_at": "2026-12-20T16:37:37Z",
+  "last_run_ist": "2026-12-20 22:07:37 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
-  "status": "healthy",
+  "status": "warning",
   "approved_queue_size": 0,
-  "published_count": 78,
-  "failure_count": 0,
-  "recent_errors": [],
-  "last_run_summary": "Published 18 full articles with unique original feature images to seedArticles.ts."
+  "published_count": 77,
+  "failure_count": 4,
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-20 22:06:18 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "timestamp": "2026-12-20 22:06:23 IST",
+      "source": "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "timestamp": "2026-12-20 22:06:28 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "timestamp": "2026-12-20 22:06:35 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=hi&gl=IN&ceid=IN:hi",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "last_run_summary": "Published 17 full articles with unique original feature images to seedArticles.ts."
 }
