@@ -6,30 +6,26 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Corrections & Public Policy | ZestFeedX",
+    absolute: "ZestFeedX Corrections Policy & Public Clarifications",
   },
   description:
-    "ZestFeedX is committed to accuracy. Read our formal corrections procedure, public clarifications log, and how to submit factual corrections.",
+    "See how ZestFeedX handles accuracy, publishes public clarifications, and accepts factual correction requests.",
   alternates: {
     canonical: "https://zestfeedx.com/corrections/",
   },
   openGraph: {
-    title: {
-    absolute: "Corrections & Public Policy | ZestFeedX",
-  },
+    title: "ZestFeedX Corrections Policy & Public Clarifications",
     description:
-      "ZestFeedX is committed to uncompromising accuracy. Read our formal corrections procedure and public clarifications log.",
+      "See how ZestFeedX handles accuracy, publishes public clarifications, and accepts factual correction requests.",
     url: "https://zestfeedx.com/corrections/",
     siteName: "ZestFeedX",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: {
-    absolute: "Corrections & Public Policy | ZestFeedX",
-  },
+    title: "ZestFeedX Corrections Policy & Public Clarifications",
     description:
-      "ZestFeedX is committed to uncompromising accuracy. Read our formal corrections procedure and public clarifications log.",
+      "See how ZestFeedX handles accuracy, publishes public clarifications, and accepts factual correction requests.",
   },
 };
 

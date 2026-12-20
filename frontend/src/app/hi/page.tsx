@@ -5,10 +5,10 @@ import { getHomePageData } from "@/lib/homeData";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "ताजा समाचार, ब्रेकिंग न्यूज़, मुख्य समाचार | ZestFeedX हिंदी",
+    absolute: "ZestFeedX – ताज़ा समाचार, ब्रेकिंग न्यूज़, मुख्य समाचार",
   },
   description:
-    "जेस्टफीडएक्स (ZestFeedX) पर पढ़ें भारत और दुनिया के ताज़ा समाचार, ब्रेकिंग न्यूज़, बिज़नेस, शेयर बाज़ार, राजनीति व समसामयिक विषयों के लाइव अपडेट व गहन विश्लेषण।",
+    "भारत और दुनिया के ताज़ा समाचार, ब्रेकिंग न्यूज़, बिज़नेस, शेयर बाज़ार, राजनीति और विश्लेषण के लाइव अपडेट।",
   alternates: {
     canonical: "https://zestfeedx.com/hi/",
     languages: {
@@ -18,8 +18,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "ताजा समाचार, ब्रेकिंग न्यूज़, मुख्य समाचार | ZestFeedX हिंदी",
-    description: "जेस्टफीडएक्स (ZestFeedX) पर पढ़ें भारत और दुनिया के ताज़ा समाचार, ब्रेकिंग न्यूज़, बिज़नेस व राजनीति के लाइव अपडेट।",
+    title: "ZestFeedX – ताज़ा समाचार, ब्रेकिंग न्यूज़, मुख्य समाचार",
+    description: "भारत और दुनिया के ताज़ा समाचार, ब्रेकिंग न्यूज़, बिज़नेस, शेयर बाज़ार, राजनीति और विश्लेषण के लाइव अपडेट।",
     url: "https://zestfeedx.com/hi/",
     siteName: "ZestFeedX",
     type: "website",
@@ -29,14 +29,14 @@ export const metadata: Metadata = {
         url: "https://zestfeedx.com/google-news/wide-logo-light.png",
         width: 1200,
         height: 630,
-        alt: "ZestFeedX हिंदी",
+        alt: "ZestFeedX हिंदी — ताज़ा समाचार",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "ताजा समाचार, ब्रेकिंग न्यूज़, मुख्य समाचार | ZestFeedX हिंदी",
-    description: "जेस्टफीडएक्स (ZestFeedX) पर पढ़ें भारत और दुनिया के ताज़ा समाचार, ब्रेकिंग न्यूज़, बिज़नेस व राजनीति के लाइव अपडेट।",
+    title: "ZestFeedX – ताज़ा समाचार, ब्रेकिंग न्यूज़, मुख्य समाचार",
+    description: "भारत और दुनिया के ताज़ा समाचार, ब्रेकिंग न्यूज़, बिज़नेस, शेयर बाज़ार, राजनीति और विश्लेषण के लाइव अपडेट।",
   },
 };
 

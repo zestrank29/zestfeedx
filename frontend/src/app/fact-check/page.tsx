@@ -6,17 +6,17 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Fact-Check Bureau Policy | ZestFeedX",
+    absolute: "ZestFeedX Fact-Check Bureau: Verification Standards",
   },
   description:
-    "Explore the rigorous multi-tier fact-checking protocols, regulatory verification chains, and data auditing standards governing ZestFeedX.",
+    "Explore our rigorous multi-tier fact-checking protocols, regulatory verification chains, and data-audit practices.",
   alternates: {
     canonical: "https://zestfeedx.com/fact-check/",
   },
   openGraph: {
-    title: "Fact-Checking Methodology & Protocols | ZestFeedX",
+    title: "ZestFeedX Fact-Check Bureau: Verification Standards",
     description:
-      "Explore the rigorous multi-tier fact-checking protocols, regulatory verification chains, and data auditing standards governing ZestFeedX.",
+      "Explore our rigorous multi-tier fact-checking protocols, regulatory verification chains, and data-audit practices.",
     url: "https://zestfeedx.com/fact-check/",
     siteName: "ZestFeedX",
     locale: "en_IN",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fact-Checking Methodology & Protocols | ZestFeedX",
+    title: "ZestFeedX Fact-Check Bureau: Verification Standards",
     description:
-      "Explore the rigorous multi-tier fact-checking protocols, regulatory verification chains, and data auditing standards governing ZestFeedX.",
+      "Explore our rigorous multi-tier fact-checking protocols, regulatory verification chains, and data-audit practices.",
     images: ["https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80"],
   },
 };

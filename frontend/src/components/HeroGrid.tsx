@@ -90,7 +90,7 @@ export default function HeroGrid({
             >
               <Image
                 src={leadStory.hero_image}
-                alt={leadStory.title}
+                alt={`Featured ${leadStory.category} news image: ${leadStory.title}`}
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 60vw"

@@ -29,11 +29,11 @@ const notoHindi = Noto_Sans_Devanagari({
 export const metadata: Metadata = {
   metadataBase: new URL("https://zestfeedx.com"),
   title: {
-    default: "Latest News, Breaking News & India Headlines | ZestFeedX",
+    default: "ZestFeedX – Latest Indian News & Breaking Headlines",
     template: "%s | ZestFeedX",
   },
   description:
-    "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
+    "Read the freshest Indian news, breaking headlines, market updates, politics & tech stories on ZestFeedX. Stay informed, stay ahead.",
   authors: [{ name: "ZestFeedX Editorial Desk", url: "https://zestfeedx.com/about/" }],
   creator: "ZestFeedX Editorial Desk",
   publisher: "ZestFeedX",
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Latest News, Breaking News, India News & Top Headlines | ZestFeedX",
+    title: "ZestFeedX – Latest Indian News & Breaking Headlines",
     description:
-      "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
+      "Read the freshest Indian news, breaking headlines, market updates, politics & tech stories on ZestFeedX. Stay informed, stay ahead.",
     url: "https://zestfeedx.com/",
     siteName: "ZestFeedX",
     locale: "en_IN",
@@ -63,9 +63,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Latest News, Breaking News, India News & Top Headlines | ZestFeedX",
+    title: "ZestFeedX – Latest Indian News & Breaking Headlines",
     description:
-      "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech and top headlines today on ZestFeedX.",
+      "Read the freshest Indian news, breaking headlines, market updates, politics & tech stories on ZestFeedX. Stay informed, stay ahead.",
   },
   robots: {
     index: true,

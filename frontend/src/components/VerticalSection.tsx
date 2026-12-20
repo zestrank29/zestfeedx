@@ -64,7 +64,7 @@ export default function VerticalSection({
                   >
                     <Image
                       src={art.hero_image}
-                      alt={art.title}
+                      alt={`Featured ${art.category} news image: ${art.title}`}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"

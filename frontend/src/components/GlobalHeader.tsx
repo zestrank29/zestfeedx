@@ -579,19 +579,8 @@ export default function GlobalHeader() {
                   );
                 })}
 
-                {/* Direct Telemetry & Calendar Admin Links */}
+                {/* Direct Bureau Links */}
                 <div className="pt-4 mt-4 border-t border-[#E8E4DC] dark:border-[#1E293B] space-y-2">
-                  <Link
-                    href="/admin/publishing-status/"
-                    onClick={() => setMobileDrawerOpen(false)}
-                    className="flex items-center justify-between p-2.5 rounded-lg text-xs font-semibold bg-[#FAF8F4] dark:bg-[#0F172A] border border-[#E8E4DC] dark:border-[#1E293B] text-[#525866] dark:text-[#94A3B8]"
-                  >
-                    <span className="flex items-center gap-2">
-                      <Layers className="w-3.5 h-3.5 text-[#0E7C86]" />
-                      Publishing Status & Telemetry
-                    </span>
-                    <ChevronRight className="w-3.5 h-3.5" />
-                  </Link>
                   <Link
                     href="/category/health/"
                     onClick={() => setMobileDrawerOpen(false)}

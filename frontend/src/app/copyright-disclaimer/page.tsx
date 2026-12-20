@@ -6,30 +6,26 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Copyright & Fair Dealing | ZestFeedX",
+    absolute: "ZestFeedX Copyright Policy & Fair Dealing (India Act 1957)",
   },
   description:
-    "Review ZestFeedX copyright ownership, fair dealing standards under the Indian Copyright Act 1957, and DMCA/copyright notice takedown procedures.",
+    "Understand ZestFeedX’s copyright ownership, fair-dealing limits under Indian law, and DMCA takedown procedures.",
   alternates: {
     canonical: "https://zestfeedx.com/copyright-disclaimer/",
   },
   openGraph: {
-    title: {
-    absolute: "Copyright & Fair Dealing | ZestFeedX",
-  },
+    title: "ZestFeedX Copyright Policy & Fair Dealing (India Act 1957)",
     description:
-      "Review ZestFeedX copyright ownership, fair dealing standards under the Indian Copyright Act 1957, and DMCA/copyright notice takedown procedures.",
+      "Understand ZestFeedX’s copyright ownership, fair-dealing limits under Indian law, and DMCA takedown procedures.",
     url: "https://zestfeedx.com/copyright-disclaimer/",
     siteName: "ZestFeedX",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: {
-    absolute: "Copyright & Fair Dealing | ZestFeedX",
-  },
+    title: "ZestFeedX Copyright Policy & Fair Dealing (India Act 1957)",
     description:
-      "Review ZestFeedX copyright ownership, fair dealing standards under the Indian Copyright Act 1957, and DMCA/copyright notice takedown procedures.",
+      "Understand ZestFeedX’s copyright ownership, fair-dealing limits under Indian law, and DMCA takedown procedures.",
   },
 };
 

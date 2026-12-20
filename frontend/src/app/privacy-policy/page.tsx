@@ -6,17 +6,17 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Privacy Policy & Security | ZestFeedX",
+    absolute: "ZestFeedX Privacy Policy & Data Security",
   },
   description:
-    "Review ZestFeedX’s privacy practices compliant with India’s Digital Personal Data Protection (DPDP) Act 2023 and the EU GDPR.",
+    "Review our compliance with India’s DPDP Act 2023 and GDPR, covering data collection, usage, and user rights.",
   alternates: {
     canonical: "https://zestfeedx.com/privacy-policy/",
   },
   openGraph: {
-    title: "Privacy Policy (DPDP Act 2023 & GDPR) | ZestFeedX",
+    title: "ZestFeedX Privacy Policy & Data Security",
     description:
-      "Review ZestFeedX’s privacy practices compliant with India’s Digital Personal Data Protection (DPDP) Act 2023 and the EU GDPR.",
+      "Review our compliance with India’s DPDP Act 2023 and GDPR, covering data collection, usage, and user rights.",
     url: "https://zestfeedx.com/privacy-policy/",
     siteName: "ZestFeedX",
     locale: "en_IN",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Privacy Policy (DPDP Act 2023 & GDPR) | ZestFeedX",
+    title: "ZestFeedX Privacy Policy & Data Security",
     description:
-      "Review ZestFeedX’s privacy practices compliant with India’s Digital Personal Data Protection (DPDP) Act 2023 and the EU GDPR.",
+      "Review our compliance with India’s DPDP Act 2023 and GDPR, covering data collection, usage, and user rights.",
     images: ["https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80"],
   },
 };

@@ -6,30 +6,26 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Terms of Service & Rules | ZestFeedX",
+    absolute: "ZestFeedX Terms of Service & Legal Policies",
   },
   description:
-    "Review ZestFeedX terms of use, content syndication policies, intellectual property rights, and commercial advertiser guidelines.",
+    "Review ZestFeedX’s terms of use, content syndication rules, IP rights, and commercial advertiser guidelines.",
   alternates: {
     canonical: "https://zestfeedx.com/terms/",
   },
   openGraph: {
-    title: {
-    absolute: "Terms of Service & Rules | ZestFeedX",
-  },
+    title: "ZestFeedX Terms of Service & Legal Policies",
     description:
-      "Review ZestFeedX terms of use, content syndication policies, intellectual property rights, and commercial advertiser guidelines.",
+      "Review ZestFeedX’s terms of use, content syndication rules, IP rights, and commercial advertiser guidelines.",
     url: "https://zestfeedx.com/terms/",
     siteName: "ZestFeedX",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: {
-    absolute: "Terms of Service & Rules | ZestFeedX",
-  },
+    title: "ZestFeedX Terms of Service & Legal Policies",
     description:
-      "Review ZestFeedX terms of use, content syndication policies, intellectual property rights, and commercial advertiser guidelines.",
+      "Review ZestFeedX’s terms of use, content syndication rules, IP rights, and commercial advertiser guidelines.",
   },
 };
 

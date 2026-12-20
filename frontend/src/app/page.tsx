@@ -5,10 +5,10 @@ import { getHomePageData } from "@/lib/homeData";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Latest News, Breaking News & India Headlines | ZestFeedX",
+    absolute: "ZestFeedX – Latest Indian News & Breaking Headlines",
   },
   description:
-    "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech, cricket and top headlines today on ZestFeedX.",
+    "Read the freshest Indian news, breaking headlines, market updates, politics & tech stories on ZestFeedX. Stay informed, stay ahead.",
   alternates: {
     canonical: "https://zestfeedx.com/",
     languages: {
@@ -18,9 +18,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Latest News, Breaking News & India Headlines | ZestFeedX",
+    title: "ZestFeedX – Latest Indian News & Breaking Headlines",
     description:
-      "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech, cricket and top headlines today on ZestFeedX.",
+      "Read the freshest Indian news, breaking headlines, market updates, politics & tech stories on ZestFeedX. Stay informed, stay ahead.",
     url: "https://zestfeedx.com/",
     siteName: "ZestFeedX",
     locale: "en_IN",
@@ -36,9 +36,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Latest News, Breaking News & India Headlines | ZestFeedX",
+    title: "ZestFeedX – Latest Indian News & Breaking Headlines",
     description:
-      "Read latest news, breaking news from India and world. Get live updates, market insights, politics, tech, cricket and top headlines today on ZestFeedX.",
+      "Read the freshest Indian news, breaking headlines, market updates, politics & tech stories on ZestFeedX. Stay informed, stay ahead.",
     images: ["https://zestfeedx.com/google-news/wide-logo-light.png"],
   },
 };

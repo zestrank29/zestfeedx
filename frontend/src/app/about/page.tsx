@@ -8,17 +8,17 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "About Newsroom & Byline Standards | ZestFeedX",
+    absolute: "ZestFeedX Newsroom: Editorial Standards & Byline Policies",
   },
   description:
-    "Learn about ZestFeedX: independent broadsheet journalism, economic intelligence, and newsroom editorial leadership by Pankhudi Sharma and Rohan Sen.",
+    "Discover ZestFeedX’s independent newsroom, editorial leadership, and strict byline standards that guarantee trustworthy journalism.",
   alternates: {
     canonical: "https://zestfeedx.com/about/",
   },
   openGraph: {
-    title: "About Us, Newsroom Leadership & Ownership | ZestFeedX",
+    title: "ZestFeedX Newsroom: Editorial Standards & Byline Policies",
     description:
-      "Learn about ZestFeedX: independent broadsheet journalism, economic intelligence, and newsroom editorial leadership by Pankhudi Sharma and Rohan Sen.",
+      "Discover ZestFeedX’s independent newsroom, editorial leadership, and strict byline standards that guarantee trustworthy journalism.",
     url: "https://zestfeedx.com/about/",
     siteName: "ZestFeedX",
     locale: "en_IN",
@@ -28,15 +28,15 @@ export const metadata: Metadata = {
         url: "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80",
         width: 1200,
         height: 630,
-        alt: "About ZestFeedX",
+        alt: "ZestFeedX Newsroom Editorial Desk",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Us, Newsroom Leadership & Ownership | ZestFeedX",
+    title: "ZestFeedX Newsroom: Editorial Standards & Byline Policies",
     description:
-      "Learn about ZestFeedX: independent broadsheet journalism, economic intelligence, and newsroom editorial leadership by Pankhudi Sharma and Rohan Sen.",
+      "Discover ZestFeedX’s independent newsroom, editorial leadership, and strict byline standards that guarantee trustworthy journalism.",
     images: ["https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80"],
   },
 };

@@ -6,17 +6,17 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Editorial Policy & Ethics | ZestFeedX",
+    absolute: "ZestFeedX Editorial Policy & Ethics Guidelines",
   },
   description:
-    "Read the editorial guidelines, AI-assistance disclosures, multi-tier fact checking, and formal corrections policy governing ZestFeedX.",
+    "Learn our editorial standards, AI-assistance disclosures, multi-tier fact-checking, and formal corrections process.",
   alternates: {
     canonical: "https://zestfeedx.com/editorial-policy/",
   },
   openGraph: {
-    title: "Editorial Policy, AI Disclosure & Corrections | ZestFeedX",
+    title: "ZestFeedX Editorial Policy & Ethics Guidelines",
     description:
-      "Read the editorial guidelines, AI-assistance disclosures, multi-tier fact checking, and formal corrections policy governing ZestFeedX.",
+      "Learn our editorial standards, AI-assistance disclosures, multi-tier fact-checking, and formal corrections process.",
     url: "https://zestfeedx.com/editorial-policy/",
     siteName: "ZestFeedX",
     locale: "en_IN",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Editorial Policy, AI Disclosure & Corrections | ZestFeedX",
+    title: "ZestFeedX Editorial Policy & Ethics Guidelines",
     description:
-      "Read the editorial guidelines, AI-assistance disclosures, multi-tier fact checking, and formal corrections policy governing ZestFeedX.",
+      "Learn our editorial standards, AI-assistance disclosures, multi-tier fact-checking, and formal corrections process.",
     images: ["https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80"],
   },
 };
