@@ -1,24 +1,19 @@
 {
-  "last_run_at": "2026-12-20T23:00:56Z",
-  "last_run_ist": "2026-12-21 04:30:56 IST",
+  "last_run_at": "2026-12-21T03:26:54Z",
+  "last_run_ist": "2026-12-21 08:56:54 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
   "status": "healthy",
   "approved_queue_size": 0,
-  "published_count": 77,
-  "failure_count": 2,
+  "published_count": 78,
+  "failure_count": 1,
   "recent_errors": [
     {
-      "timestamp": "2026-12-21 04:29:45 IST",
-      "source": "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=hi&gl=IN&ceid=IN:hi",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "timestamp": "2026-12-21 04:29:54 IST",
+      "timestamp": "2026-12-21 08:55:52 IST",
       "source": "https://www.moneycontrol.com/rss/latestnews.xml",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "not well-formed (invalid token): line 6, column 305"
     }
   ],
-  "last_run_summary": "Published 17 full articles with unique original feature images to seedArticles.ts."
+  "last_run_summary": "Published 18 full articles with unique original feature images to seedArticles.ts."
 }
