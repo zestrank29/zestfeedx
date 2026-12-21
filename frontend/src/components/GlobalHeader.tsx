@@ -373,27 +373,35 @@ export default function GlobalHeader() {
           </div>
         </div>
 
-        {/* Collapsible Search */}
-        {searchOpen && (
-          <div className="pt-3 pb-1 transition-all">
-            <div className="relative max-w-xl mx-auto">
-              <input
-                type="text"
-                placeholder="Search verified news, Sensex, AI chips, Bastar, RBI, cricket..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" && searchQuery.trim()) {
-                    window.location.href = `/?search=${encodeURIComponent(searchQuery.trim())}`;
-                  }
-                }}
-                className="w-full bg-[#FFFFFF] dark:bg-[#0F172A] border border-[#DDD7CD] dark:border-[#1E293B] rounded-lg px-3.5 py-2 pl-9 text-xs text-[#0B1020] dark:text-[#F1F5F9] placeholder-[#94A3B8] focus:outline-hidden focus:border-[#FF5A1F] shadow-xs"
-                autoFocus
-              />
-              <Search className="w-3.5 h-3.5 text-[#94A3B8] absolute left-3 top-2.5" />
-            </div>
-          </div>
-        )}
+        {/* Collapsible Search (always in DOM with WebMCP form annotations) */}
+        <div className={searchOpen ? "pt-3 pb-1 transition-all" : "sr-only"}>
+          <form
+            action="/"
+            method="GET"
+            onSubmit={(e) => {
+              if (searchQuery.trim()) {
+                e.preventDefault();
+                window.location.href = `/?search=${encodeURIComponent(searchQuery.trim())}`;
+              }
+            }}
+            {...({
+              toolname: "search_zestfeedx_news",
+              tooldescription: "Search latest English and Hindi news articles on ZestFeedX by keyword.",
+            } as Record<string, string>)}
+            className="relative max-w-xl mx-auto"
+          >
+            <input
+              type="text"
+              name="search"
+              placeholder="Search verified news, Sensex, AI chips, Bastar, RBI, cricket..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              tabIndex={searchOpen ? 0 : -1}
+              className="w-full bg-[#FFFFFF] dark:bg-[#0F172A] border border-[#DDD7CD] dark:border-[#1E293B] rounded-lg px-3.5 py-2 pl-9 text-xs text-[#0B1020] dark:text-[#F1F5F9] placeholder-[#94A3B8] focus:outline-hidden focus:border-[#FF5A1F] shadow-xs"
+            />
+            <Search className="w-3.5 h-3.5 text-[#94A3B8] absolute left-3 top-2.5" />
+          </form>
+        </div>
       </div>
 
       {/* 3. PERMANENT STICKY CATEGORY NAVIGATION MENU (DESKTOP & MOBILE) */}

@@ -108,6 +108,8 @@ export default async function RootLayout({
         "@id": "https://zestfeedx.com/#organization",
         name: "ZestFeedX",
         url: "https://zestfeedx.com/",
+        description:
+          "Independent bilingual (English & Hindi) digital newsroom covering Indian policy, markets, technology, health, cricket, and global affairs.",
         logo: {
           "@type": "ImageObject",
           url: "https://zestfeedx.com/google-news/square-logo-512.png",
@@ -116,6 +118,17 @@ export default async function RootLayout({
         },
         email: "news@zestfeedx.com",
         foundingDate: "2024",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "New Delhi",
+          addressCountry: "IN",
+        },
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "editorial",
+          email: "news@zestfeedx.com",
+          url: "https://zestfeedx.com/contact/",
+        },
         sameAs: [
           "https://twitter.com/zestfeedx",
           "https://www.instagram.com/zestfeedx",
