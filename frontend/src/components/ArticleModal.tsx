@@ -723,7 +723,7 @@ export default function ArticleModal({
             <div className="flex items-start sm:items-center gap-4">
               <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-emerald-500/60 shadow-lg shrink-0 bg-slate-200 dark:bg-slate-800 flex items-center justify-center">
                 <Image
-                  src="/logo.svg"
+                  src="/google-news/square-logo-512.png"
                   alt="ZestFeedX Editorial Desk"
                   fill
                   className="object-contain p-2"

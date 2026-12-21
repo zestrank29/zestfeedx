@@ -20,6 +20,14 @@ export const metadata: Metadata = {
     url: "https://zestfeedx.com/terms/",
     siteName: "ZestFeedX",
     type: "website",
+    images: [
+      {
+        url: "https://zestfeedx.com/google-news/wide-logo-light.png",
+        width: 1200,
+        height: 630,
+        alt: "ZestFeedX Terms of Service",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import { Fraunces, Inter, Noto_Sans_Devanagari } from "next/font/google";
 import "./globals.css";
 
@@ -92,11 +93,13 @@ export const metadata: Metadata = {
     : {}),
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const hdrs = await headers();
+  const htmlLang = hdrs.get("x-zest-lang") === "hi" ? "hi" : "en";
   const globalOrganizationSchema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -138,7 +141,7 @@ export default function RootLayout({
 
   return (
     <html
-      lang="en"
+      lang={htmlLang}
       suppressHydrationWarning
       className={`${fraunces.variable} ${inter.variable} ${notoHindi.variable}`}
     >

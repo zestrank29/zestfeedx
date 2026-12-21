@@ -11,11 +11,6 @@ export const metadata: Metadata = {
     "Get live news updates, market insights, politics, tech, explainers & top headlines from India and the world.",
   alternates: {
     canonical: "https://zestfeedx.com/",
-    languages: {
-      "en-IN": "https://zestfeedx.com/",
-      "hi-IN": "https://zestfeedx.com/hi/",
-      "x-default": "https://zestfeedx.com/",
-    },
   },
   robots: {
     index: false,

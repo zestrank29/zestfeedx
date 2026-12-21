@@ -9,7 +9,7 @@ export const MORNING_BRIEF = {
     slug: "zestfeedx-desk",
     role: "Editorial Desk",
     bio: "",
-    avatar: "/logo.svg",
+    avatar: "/google-news/square-logo-512.png",
   },
   published_time_ist: "07:00 IST",
   summary: "Key developments across national policy, markets, technology, and regional affairs.",

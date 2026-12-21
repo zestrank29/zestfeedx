@@ -221,7 +221,7 @@ export default async function ArticlePage({ params }: Props) {
       <ReadingProgressBar />
 
       {/* Structured Data */}
-      {!article.id.startsWith("seed-") && (
+      {(!article.id.startsWith("seed-") || article.word_count >= 200) && (
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

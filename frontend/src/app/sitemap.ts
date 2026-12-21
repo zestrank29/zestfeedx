@@ -32,9 +32,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  // Core landing & language pages
+  // Core landing & language pages (exclude noindexed /en/ alias)
   add(`${BASE_URL}/`, latestArticleDate);
-  add(`${BASE_URL}/en/`, latestArticleDate);
   add(`${BASE_URL}/hi/`, latestArticleDate);
 
   // Editorial & institutional pages (excluding noindexed/unavailable data pages)
@@ -70,9 +69,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     );
   }
 
-  // Published news articles
+  // Published news articles (only indexable >= 200 words)
   for (const art of SEED_ARTICLES) {
     if (!art.slug) continue;
+    const rawBody = ((art as any).content || (art as any).content_en || (art as any).content_hi || "").trim();
+    if (rawBody.split(/\s+/).length < 200) continue;
     add(
       `${BASE_URL}/article/${art.slug}/`,
       toValidDate((art as any).updated_at || art.published_at)

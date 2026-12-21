@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         slug,
         role: "Senior Digital Editor & Investigative Lead",
         bio: "ZestFeedX editorial desk covering Indian national policy, economic intelligence, and cultural affairs.",
-        avatar: "/logo.svg",
+        avatar: "/google-news/square-logo-512.png",
         email: "news@zestfeedx.com",
       };
 
@@ -72,7 +72,7 @@ export default async function AuthorProfilePage({ params }: Props) {
         slug,
         role: "Senior Digital Editor & Macro Lead",
         bio: "ZestFeedX editorial desk covering Indian economic policy, regulatory frameworks, and national dispatches.",
-        avatar: "/logo.svg",
+        avatar: "/google-news/square-logo-512.png",
         email: "news@zestfeedx.com",
         twitter: "https://twitter.com/zestfeedx",
       };

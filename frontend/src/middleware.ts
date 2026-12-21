@@ -48,7 +48,14 @@ export function middleware(req: NextRequest) {
     return NextResponse.rewrite(mdUrl);
   }
 
-  const res = NextResponse.next();
+  const requestHeaders = new Headers(req.headers);
+  requestHeaders.set("x-zest-lang", pathname === "/hi" || pathname === "/hi/" ? "hi" : "en");
+
+  const res = NextResponse.next({
+    request: {
+      headers: requestHeaders,
+    },
+  });
   if (pathname === "/" || pathname === "/hi" || pathname === "/hi/") {
     res.headers.set("Link", LINK_HEADER);
     res.headers.set("Vary", "Accept");
