@@ -33,22 +33,24 @@ export default function WebMcpProvider() {
           },
         },
         execute: async (args) => {
-          const params = new URLSearchParams();
-          if (args.query) params.set("search", String(args.query));
-          if (args.category) params.set("category", String(args.category));
-          if (args.lang) params.set("lang", String(args.lang));
-          const res = await fetch(`/api/admin/articles?${params.toString()}`);
-          const data = await res.json();
-          return {
-            articles: (data.articles || []).slice(0, 10).map((a: any) => ({
-              title: a.title,
-              url: `https://zestfeedx.com/article/${a.slug}/`,
-              category: a.category,
-              language: a.language,
-              published_at: a.published_at,
-              summary: a.summary,
-            })),
-          };
+          const res = await fetch("/api/mcp/", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              jsonrpc: "2.0",
+              id: 1,
+              method: "tools/call",
+              params: {
+                name: "search_news",
+                arguments: {
+                  query: args.query ? String(args.query) : "",
+                  category: args.category ? String(args.category) : undefined,
+                  lang: args.lang ? String(args.lang) : "all",
+                },
+              },
+            }),
+          });
+          return res.json();
         },
       });
 
