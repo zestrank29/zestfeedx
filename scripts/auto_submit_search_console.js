@@ -1,4 +1,5 @@
 const https = require('https');
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 
@@ -69,25 +70,23 @@ async function main() {
   console.log("🚀 INITIATING AUTOMATED SEARCH CONSOLE & ENGINE SUBMISSION");
   console.log("==================================================");
 
-  // Read URLs from seedArticles
+  // Read URLs from seedArticles (supports quoted or unquoted keys)
   const raw = fs.readFileSync(SEED_FILE, 'utf8');
-  const slugRegex = /slug:\s*[`'"]([^`'"]+)[`'"]/g;
+  const slugRegex = /["']?slug["']?:\s*[`'"]([^`'"]+)[`'"]/g;
   const urls = [
     `https://${HOST}/`,
-    `https://${HOST}/en/`,
     `https://${HOST}/hi/`,
     `https://${HOST}/explainers/`,
+    `https://${HOST}/category/health/`,
+    `https://${HOST}/category/cricket/`,
     `https://${HOST}/category/markets/`,
     `https://${HOST}/category/tech/`,
     `https://${HOST}/category/india/`,
+    `https://${HOST}/category/politics/`,
     `https://${HOST}/category/world/`,
-    `https://${HOST}/category/health/`,
     `https://${HOST}/category/sports/`,
+    `https://${HOST}/category/festivals/`,
     `https://${HOST}/category/entertainment/`,
-    `https://${HOST}/category/ramayana/`,
-    `https://${HOST}/topic/delhi-aqi/`,
-    `https://${HOST}/data/gold-silver-price-india/`,
-    `https://${HOST}/data/petrol-diesel-price-india/`
   ];
 
   let match;
@@ -107,10 +106,70 @@ async function main() {
   await pingSitemap('Bing (Main Sitemap)', `https://www.bing.com/ping?sitemap=https://${HOST}/sitemap.xml`);
   await pingSitemap('Bing (News Sitemap)', `https://www.bing.com/ping?sitemap=https://${HOST}/news-sitemap.xml`);
 
-  // 3. IndexNow real-time push
+  // 3. IndexNow real-time push (https://api.indexnow.org/indexnow)
   console.log("\n⚡ Submitting URLs to IndexNow Protocol for Instant Crawl...");
-  // IndexNow accepts batches up to 10,000 URLs
   await submitToIndexNow(urls.slice(0, 500));
+
+  // 4. Google Indexing API (if GOOGLE_INDEXING_CREDENTIALS_JSON is configured)
+  const credJson = process.env.GOOGLE_INDEXING_CREDENTIALS_JSON;
+  if (credJson) {
+    try {
+      const creds = JSON.parse(credJson);
+      const now = Math.floor(Date.now() / 1000);
+      const header = Buffer.from(JSON.stringify({ alg: 'RS256', typ: 'JWT' })).toString('base64url');
+      const claim = Buffer.from(JSON.stringify({
+        iss: creds.client_email,
+        scope: 'https://www.googleapis.com/auth/indexing',
+        aud: 'https://oauth2.googleapis.com/token',
+        exp: now + 3600,
+        iat: now,
+      })).toString('base64url');
+      const sign = crypto.createSign('RSA-SHA256');
+      sign.update(`${header}.${claim}`);
+      const jwt = `${header}.${claim}.${sign.sign(creds.private_key, 'base64url')}`;
+      const tokenBody = `grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Ajwt-bearer&assertion=${encodeURIComponent(jwt)}`;
+      const tokenResp = await new Promise((resolve, reject) => {
+        const req = https.request('https://oauth2.googleapis.com/token', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'Content-Length': Buffer.byteLength(tokenBody) }
+        }, (res) => {
+          let d = '';
+          res.on('data', c => d += c);
+          res.on('end', () => resolve(JSON.parse(d)));
+        });
+        req.on('error', reject);
+        req.write(tokenBody);
+        req.end();
+      });
+      if (tokenResp.access_token) {
+        const targetUrls = urls.slice(0, 25);
+        for (const u of targetUrls) {
+          const body = JSON.stringify({ url: u, type: 'URL_UPDATED' });
+          await new Promise((resolve) => {
+            const req = https.request('https://indexing.googleapis.com/v3/urlNotifications:publish', {
+              method: 'POST',
+              headers: {
+                Authorization: `Bearer ${tokenResp.access_token}`,
+                'Content-Type': 'application/json',
+                'Content-Length': Buffer.byteLength(body)
+              }
+            }, (res) => {
+              res.resume();
+              res.on('end', () => resolve(res.statusCode));
+            });
+            req.on('error', () => resolve('error'));
+            req.write(body);
+            req.end();
+          });
+        }
+        console.log(`[Google Indexing API] Submitted ${targetUrls.length} URLs.`);
+      }
+    } catch (err) {
+      console.warn('[Google Indexing API] Skipped:', err.message);
+    }
+  } else {
+    console.log('[Google Indexing API] GOOGLE_INDEXING_CREDENTIALS_JSON not set; relying on sitemap.xml & news-sitemap.xml.');
+  }
 
   console.log("\n✅ Automated Search Console & Engine submission completed successfully!");
 }

@@ -47,6 +47,11 @@ jobs:
             echo "No new articles to commit."
           fi
 
+      - name: 📡 Submit Updated URLs to Search Console & IndexNow
+        env:
+          GOOGLE_INDEXING_CREDENTIALS_JSON: ${{ secrets.GOOGLE_INDEXING_CREDENTIALS_JSON }}
+        run: node scripts/auto_submit_search_console.js
+
   build-and-deploy:
     needs: scrape-and-publish
     if: github.event_name == 'workflow_dispatch'
