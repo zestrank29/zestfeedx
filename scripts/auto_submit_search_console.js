@@ -110,8 +110,9 @@ async function main() {
   console.log("\n⚡ Submitting URLs to IndexNow Protocol for Instant Crawl...");
   await submitToIndexNow(urls.slice(0, 500));
 
-  // 4. Google Indexing API (if GOOGLE_INDEXING_CREDENTIALS_JSON is configured)
-  const credJson = process.env.GOOGLE_INDEXING_CREDENTIALS_JSON;
+  // 4. Google Indexing API (if GOOGLE_INDEXING_CREDENTIALS_JSON or local config/google-service-account.json is present)
+  const localCredPath = path.join(__dirname, '../config/google-service-account.json');
+  const credJson = process.env.GOOGLE_INDEXING_CREDENTIALS_JSON || (fs.existsSync(localCredPath) ? fs.readFileSync(localCredPath, 'utf8') : '');
   if (credJson) {
     try {
       const creds = JSON.parse(credJson);
