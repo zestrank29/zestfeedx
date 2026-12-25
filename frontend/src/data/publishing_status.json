@@ -1,13 +1,39 @@
 {
-  "last_run_at": "2026-12-25T15:24:31Z",
-  "last_run_ist": "2026-12-25 20:54:31 IST",
+  "last_run_at": "2026-12-25T21:03:05Z",
+  "last_run_ist": "2026-12-26 02:33:05 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
-  "status": "healthy",
+  "status": "warning",
   "approved_queue_size": 0,
-  "published_count": 78,
-  "failure_count": 0,
-  "recent_errors": [],
-  "last_run_summary": "Published 18 full articles with unique original feature images to seedArticles.ts."
+  "published_count": 77,
+  "failure_count": 5,
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-26 02:31:52 IST",
+      "source": "https://news.google.com/rss/search?q=WHO+OR+ICMR+health+alert+breakthrough+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "timestamp": "2026-12-26 02:32:05 IST",
+      "source": "https://www.moneycontrol.com/rss/latestnews.xml",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "timestamp": "2026-12-26 02:32:08 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "timestamp": "2026-12-26 02:32:13 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "timestamp": "2026-12-26 02:32:22 IST",
+      "source": "https://news.google.com/rss/search?q=India+cricket+OR+IPL+OR+ICC+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "last_run_summary": "Published 17 full articles with unique original feature images to seedArticles.ts."
 }
