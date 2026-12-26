@@ -1,13 +1,19 @@
 {
-  "last_run_at": "2026-12-26T04:02:36Z",
-  "last_run_ist": "2026-12-26 09:32:36 IST",
+  "last_run_at": "2026-12-26T11:03:52Z",
+  "last_run_ist": "2026-12-26 16:33:52 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
   "status": "healthy",
   "approved_queue_size": 0,
   "published_count": 78,
-  "failure_count": 0,
-  "recent_errors": [],
+  "failure_count": 1,
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-26 16:32:13 IST",
+      "source": "https://news.google.com/rss/search?q=WHO+OR+ICMR+health+alert+breakthrough+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "last_run_summary": "Published 18 full articles with unique original feature images to seedArticles.ts."
 }
