@@ -1,6 +1,6 @@
 {
-  "last_run_at": "2026-12-27T23:26:18Z",
-  "last_run_ist": "2026-12-28 04:56:18 IST",
+  "last_run_at": "2026-12-28T04:10:11Z",
+  "last_run_ist": "2026-12-28 09:40:11 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
@@ -10,14 +10,14 @@
   "failure_count": 2,
   "recent_errors": [
     {
-      "timestamp": "2026-12-28 04:55:21 IST",
+      "timestamp": "2026-12-28 09:37:39 IST",
       "source": "https://www.bhaskar.com/rss-v1--category-1061.xml",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "timestamp": "2026-12-28 04:55:24 IST",
-      "source": "https://www.moneycontrol.com/rss/latestnews.xml",
-      "error": "HTTP Error 403: Forbidden"
+      "timestamp": "2026-12-28 09:39:20 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "last_run_summary": "Published 18 full articles with unique original feature images to seedArticles.ts."
