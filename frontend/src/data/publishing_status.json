@@ -1,24 +1,24 @@
 {
-  "last_run_at": "2026-12-30T11:30:59Z",
-  "last_run_ist": "2026-12-30 17:00:59 IST",
+  "last_run_at": "2026-12-30T18:57:13Z",
+  "last_run_ist": "2026-12-31 00:27:13 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
   "status": "healthy",
   "approved_queue_size": 0,
-  "published_count": 77,
+  "published_count": 78,
   "failure_count": 2,
   "recent_errors": [
     {
-      "timestamp": "2026-12-30 16:59:18 IST",
+      "timestamp": "2026-12-31 00:25:20 IST",
       "source": "https://www.bhaskar.com/rss-v1--category-1061.xml",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "timestamp": "2026-12-30 17:00:59 IST",
-      "source": "https://news.google.com/rss/search?q=%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B9%E0%A4%BE%E0%A4%B0+OR+%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3+when:5d&hl=hi&gl=IN&ceid=IN:hi",
-      "error": "HTTP Error 429: Too Many Requests"
+      "timestamp": "2026-12-31 00:25:31 IST",
+      "source": "https://www.moneycontrol.com/rss/latestnews.xml",
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
-  "last_run_summary": "Published 17 full articles with unique original feature images to seedArticles.ts."
+  "last_run_summary": "Published 18 full articles with unique original feature images to seedArticles.ts."
 }
