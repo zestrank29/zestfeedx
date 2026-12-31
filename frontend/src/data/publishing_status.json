@@ -1,6 +1,6 @@
 {
-  "last_run_at": "2026-12-30T18:57:13Z",
-  "last_run_ist": "2026-12-31 00:27:13 IST",
+  "last_run_at": "2026-12-31T00:49:00Z",
+  "last_run_ist": "2026-12-31 06:19:00 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
@@ -10,12 +10,12 @@
   "failure_count": 2,
   "recent_errors": [
     {
-      "timestamp": "2026-12-31 00:25:20 IST",
+      "timestamp": "2026-12-31 06:17:57 IST",
       "source": "https://www.bhaskar.com/rss-v1--category-1061.xml",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "timestamp": "2026-12-31 00:25:31 IST",
+      "timestamp": "2026-12-31 06:18:00 IST",
       "source": "https://www.moneycontrol.com/rss/latestnews.xml",
       "error": "HTTP Error 403: Forbidden"
     }
