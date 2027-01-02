@@ -1,33 +1,38 @@
 {
-  "last_run_at": "2027-01-01T21:55:42Z",
-  "last_run_ist": "2027-01-02 03:25:42 IST",
+  "last_run_at": "2027-01-02T04:22:23Z",
+  "last_run_ist": "2027-01-02 09:52:23 IST",
   "next_scheduled_run_ist": "2026-11-28 12:25:00 IST (Hourly slot) & 2026-11-29 10:00:00 IST (Owner 10:00 AM slot)",
   "timezone": "Asia/Kolkata (IST, UTC+05:30)",
   "configured_daily_time_ist": "10:00 AM IST",
   "status": "warning",
   "approved_queue_size": 0,
   "published_count": 78,
-  "failure_count": 4,
+  "failure_count": 5,
   "recent_errors": [
     {
-      "timestamp": "2027-01-02 03:24:48 IST",
+      "timestamp": "2027-01-02 09:50:27 IST",
       "source": "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi",
-      "error": "not well-formed (invalid token): line 1, column 55454"
+      "error": "not well-formed (invalid token): line 1, column 52805"
     },
     {
-      "timestamp": "2027-01-02 03:24:49 IST",
+      "timestamp": "2027-01-02 09:50:28 IST",
       "source": "https://www.bhaskar.com/rss-v1--category-1061.xml",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "timestamp": "2027-01-02 03:24:55 IST",
-      "source": "https://www.moneycontrol.com/rss/latestnews.xml",
-      "error": "HTTP Error 403: Forbidden"
+      "timestamp": "2027-01-02 09:51:00 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "timestamp": "2027-01-02 03:25:02 IST",
+      "timestamp": "2027-01-02 09:51:05 IST",
+      "source": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "timestamp": "2027-01-02 09:51:08 IST",
       "source": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=hi&gl=IN&ceid=IN:hi",
-      "error": "not well-formed (invalid token): line 1, column 7702"
+      "error": "not well-formed (invalid token): line 1, column 14212"
     }
   ],
   "last_run_summary": "Published 18 full articles with unique original feature images to seedArticles.ts."
